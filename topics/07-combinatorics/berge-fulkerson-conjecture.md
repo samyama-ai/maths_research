@@ -4,10 +4,11 @@ title: "Berge-Fulkerson Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Berge-Fulkerson Conjecture
@@ -78,13 +79,15 @@ Proven: the fractional relaxation ($\exists k$: $3k$ matchings covering each edg
 
 The precise missing step is an *integral rounding of the perfect matching polytope at denominator 2*: converting the certificate $\tfrac13\mathbf{1}_E \in \mathrm{PM}(G)$ into a representation as an average of six vertices of $\mathrm{PM}(G)$, uniformly over all snarks. Equivalently, closing the gap from "three matchings cover $\ge \tfrac{27}{35}|E|$" and "four matchings can fail" to "five matchings always suffice". A second, equally acceptable route is a structure theorem for snarks strong enough to support induction across cyclic 4- and 5-cuts with a bounded set of boundary patterns.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Approximate covering ratios.** Groups around Grenoble (Esperet), Modena (Mazzuoccolo) and Prague (Král', Šámal) continue pushing the fraction of $E$ covered by 2, 3 or 4 perfect matchings, and the associated normal/strong-edge-colouring parameters. Any bound of the form "four matchings cover $\ge (1-\varepsilon)|E|$ with a controlled remainder" would be a major step. *(frontier — verify)*
 - **Petersen colourings and normal colourings.** Máčajová, Škoviera and coauthors (Bratislava) study normal 5-edge-colourings and normal 6-edge-colourings, a chain of statements between Berge–Fulkerson and the Petersen colouring conjecture.
 - **Oddness and resistance parameters.** Steffen's programme relates oddness, resistance $r(G)$ (edges to delete for Class 1) and cover length; extending Berge–Fulkerson from oddness 2 to oddness 4 is an actively attacked target. *(frontier — verify)*
 - **Computational extension.** Goedgebeur's snark generation code (Ghent) has been extended past $n=36$ for restricted girth/connectivity classes; no counterexample has surfaced. *(frontier — verify)*
 - **SAT/ILP certificates.** Encoding the six-matching condition into SAT with symmetry breaking is used to test candidate hard instances (Loupekine, permutation and superposition snarks) quickly.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Karabáš et al. (2025) on *Berge's Conjecture for Cubic Graphs With Small Colouring Defect* ([DOI](https://doi.org/10.1002/jgt.23231)); and Ma et al. (2025) on *Sets of r-Graphs that Color All r-Graphs* ([DOI](https://doi.org/10.1007/s00493-025-00144-4)).
 
 ## 8. Future Work
 
@@ -96,20 +99,22 @@ The precise missing step is an *integral rounding of the perfect matching polyto
 
 ## 9. Key References
 
-- **[Foundational]** D. R. Fulkerson. *Blocking and anti-blocking pairs of polyhedra.* Mathematical Programming 1 (1971), 168–194.
-- **[Foundational]** P. D. Seymour. *On multi-colourings of cubic graphs, and conjectures of Fulkerson and Tutte.* Proceedings of the London Mathematical Society (3) 38 (1979), 423–460.
+- **[Foundational]** D. R. Fulkerson. *Blocking and anti-blocking pairs of polyhedra.* Mathematical Programming 1 (1971), 168–194. [DOI](https://doi.org/10.1007/bf01584085)
+- **[Foundational]** P. D. Seymour. *On multi-colourings of cubic graphs, and conjectures of Fulkerson and Tutte.* Proceedings of the London Mathematical Society (3) 38 (1979), 423–460. [DOI](https://doi.org/10.1112/plms/s3-38.3.423)
 - **[Foundational]** F. Jaeger. *Nowhere-zero flow problems.* In: Selected Topics in Graph Theory 3, Academic Press, 1988, 71–95.
 - **[Key]** G. Fan, A. Raspaud. *Fulkerson's Conjecture and Circuit Covers.* Journal of Combinatorial Theory, Series B 61 (1994), 133–138.
-- **[Key]** E. Máčajová, M. Škoviera. *Fano colourings of cubic graphs and the Fulkerson conjecture.* Theoretical Computer Science 349 (2005), 112–120.
-- **[Key]** T. Kaiser, D. Král', S. Norine. *Unions of perfect matchings in cubic graphs.* In: Topics in Discrete Mathematics, Algorithms and Combinatorics 26, Springer, 2006, 225–230.
-- **[Key]** G. Mazzuoccolo. *The equivalence of two conjectures of Berge and Fulkerson.* Journal of Graph Theory 68 (2011), 125–128.
-- **[SOTA / Recent]** L. Esperet, G. Mazzuoccolo. *On cubic bridgeless graphs whose edge-set cannot be covered by four perfect matchings.* Journal of Graph Theory 77 (2014), 144–157.
-- **[SOTA / Recent]** G. Brinkmann, J. Goedgebeur, J. Hägglund, K. Markström. *Generation and properties of snarks.* Journal of Combinatorial Theory, Series B 103 (2013), 468–488.
-- **[SOTA / Recent]** J. Hägglund, E. Steffen. *Petersen colorings and some families of snarks.* Ars Mathematica Contemporanea 7 (2014), 161–173.
-- **[SOTA / Recent]** E. Steffen. *1-factor and cycle covers of cubic graphs.* Journal of Graph Theory 78 (2015), 195–206.
-- **[Partial]** R. Hao, J. Niu, X. Wang, C.-Q. Zhang, T. Zhang. *A note on Berge–Fulkerson coloring.* Discrete Mathematics 309 (2009), 4235–4240.
-- **[Related bound]** T. Kaiser, D. Král', B. Lidický, P. Nejedlý, R. Šámal. *Short cycle covers of graphs with minimum degree three.* SIAM Journal on Discrete Mathematics 24 (2010), 330–355.
-- **[Survey / Book]** C.-Q. Zhang. *Circuit Double Cover of Graphs.* London Mathematical Society Lecture Note Series 399, Cambridge University Press, 2012.
+- **[Key]** E. Máčajová, M. Škoviera. *Fano colourings of cubic graphs and the Fulkerson conjecture.* Theoretical Computer Science 349 (2005), 112–120. [DOI](https://doi.org/10.1016/j.tcs.2005.09.034)
+- **[Key]** T. Kaiser, D. Král', S. Norine. *Unions of perfect matchings in cubic graphs.* In: Topics in Discrete Mathematics, Algorithms and Combinatorics 26, Springer, 2006, 225–230. [DOI](https://doi.org/10.1007/3-540-33700-8_14)
+- **[Key]** G. Mazzuoccolo. *The equivalence of two conjectures of Berge and Fulkerson.* Journal of Graph Theory 68 (2011), 125–128. [DOI](https://doi.org/10.1002/jgt.20545)
+- **[SOTA / Recent]** L. Esperet, G. Mazzuoccolo. *On cubic bridgeless graphs whose edge-set cannot be covered by four perfect matchings.* Journal of Graph Theory 77 (2014), 144–157. [DOI](https://doi.org/10.1002/jgt.21778)
+- **[SOTA / Recent]** G. Brinkmann, J. Goedgebeur, J. Hägglund, K. Markström. *Generation and properties of snarks.* Journal of Combinatorial Theory, Series B 103 (2013), 468–488. [DOI](https://doi.org/10.1016/j.jctb.2013.05.001)
+- **[SOTA / Recent]** J. Hägglund, E. Steffen. *Petersen colorings and some families of snarks.* Ars Mathematica Contemporanea 7 (2014), 161–173. [DOI](https://doi.org/10.26493/1855-3974.288.11a)
+- **[SOTA / Recent]** E. Steffen. *1-factor and cycle covers of cubic graphs.* Journal of Graph Theory 78 (2015), 195–206. [DOI](https://doi.org/10.1002/jgt.21798)
+- **[Partial]** R. Hao, J. Niu, X. Wang, C.-Q. Zhang, T. Zhang. *A note on Berge–Fulkerson coloring.* Discrete Mathematics 309 (2009), 4235–4240. [DOI](https://doi.org/10.1016/j.disc.2008.12.024)
+- **[Related bound]** T. Kaiser, D. Král', B. Lidický, P. Nejedlý, R. Šámal. *Short cycle covers of graphs with minimum degree three.* SIAM Journal on Discrete Mathematics 24 (2010), 330–355. [DOI](https://doi.org/10.1137/080717468)
+- **[Survey / Book]** C.-Q. Zhang. *Circuit Double Cover of Graphs.* London Mathematical Society Lecture Note Series 399, Cambridge University Press, 2012. [DOI](https://doi.org/10.1017/cbo9780511863158)
+- **[SOTA]** Ján Karabáš, Edita Máčajová, et al.. *Berge's Conjecture for Cubic Graphs With Small Colouring Defect.* 2025. — [DOI](https://doi.org/10.1002/jgt.23231)
+- **[SOTA]** Yulai Ma, Davide Mattiolo, et al.. *Sets of r-Graphs that Color All r-Graphs.* 2025. — [DOI](https://doi.org/10.1007/s00493-025-00144-4)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Global Regularity for the d-bar Neumann Problem"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Global Regularity for the $\bar\partial$-Neumann Problem
@@ -102,13 +103,15 @@ Section 1 asks for an equivalence. The gap has three concrete components:
 2. **The index threshold.** Is $\mathrm{DF}(\Omega)=1$ sufficient for global regularity? Partial results exist; the general implication is open, as is whether $\mathrm{DF}(\Omega)<1$ ever forces irregularity.
 3. **A priori $\Rightarrow$ exact.** Whether the a priori Sobolev estimate on $\Omega$ implies the exact estimate is open; a positive answer would collapse much of the theory onto the good-vector-field condition.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Diederich–Fornæss index school** (B. Liu; Harrington; Krantz–Peloso–Liu; Fornæss–Herbig): computing the index for explicit families and converting index bounds into Sobolev estimates. The exact-index computation for worms and for Levi-flat-boundary models is the most active thread *(frontier — verify)*.
 - **Boas–Straube vector-field program**, continued in Straube's school (Texas A&M) and by Şahutoğlu: sharpening the de Rham/cohomological criterion on the infinite-type set; classifying which Levi-flat sets in $\partial\Omega$ obstruct.
 - **Compactness characterization**: Fu, Straube, Şahutoğlu, Çelik — property $(\widetilde P_q)$ (McNeal), and the question whether compactness is equivalent to $(P_q)$ outside the convex/Hartogs classes.
 - **Nonsmooth and Lipschitz boundaries**: Harrington's extension of the psh-exhaustion machinery to Lipschitz domains; Sobolev estimates in fractional ranges.
 - **Worm variants**: quantitative analysis of the Bergman kernel of model worms (Krantz–Peloso, Barrett–Şahutoğlu), aiming at the exact Sobolev-boundedness threshold as a function of $\beta$ *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Khanh et al. (2025) on *Local regularity of the Bergman projection on a class of pseudoconvex domains of finite type* ([DOI](https://doi.org/10.1016/j.jfa.2025.110855)).
 
 ## 8. Future Work
 
@@ -122,24 +125,25 @@ Section 1 asks for an equivalence. The gap has three concrete components:
 ## 9. Key References
 
 - **[Foundational]** J. J. Kohn. *Harmonic integrals on strongly pseudo-convex manifolds, I and II.* Annals of Mathematics **78** (1963), 112–148; **79** (1964), 450–472.
-- **[Foundational]** L. Hörmander. *$L^2$ estimates and existence theorems for the $\bar\partial$ operator.* Acta Mathematica **113** (1965), 89–152.
-- **[Foundational]** J. J. Kohn and L. Nirenberg. *Non-coercive boundary value problems.* Communications on Pure and Applied Mathematics **18** (1965), 443–492.
+- **[Foundational]** L. Hörmander. *$L^2$ estimates and existence theorems for the $\bar\partial$ operator.* Acta Mathematica **113** (1965), 89–152. [DOI](https://doi.org/10.1007/bf02391775)
+- **[Foundational]** J. J. Kohn and L. Nirenberg. *Non-coercive boundary value problems.* Communications on Pure and Applied Mathematics **18** (1965), 443–492. [DOI](https://doi.org/10.1002/cpa.3160180305)
 - **[Foundational]** K. Diederich and J. E. Fornæss. *Pseudoconvex domains: an example with nontrivial Nebenhülle.* Mathematische Annalen **225** (1977), 275–292.
-- **[Foundational]** K. Diederich and J. E. Fornæss. *Pseudoconvex domains with real-analytic boundary.* Annals of Mathematics **107** (1978), 371–384.
-- **[Foundational]** J. P. D'Angelo. *Real hypersurfaces, orders of contact, and applications.* Annals of Mathematics **115** (1982), 615–637.
+- **[Foundational]** K. Diederich and J. E. Fornæss. *Pseudoconvex domains with real-analytic boundary.* Annals of Mathematics **107** (1978), 371–384. [DOI](https://doi.org/10.2307/1971120)
+- **[Foundational]** J. P. D'Angelo. *Real hypersurfaces, orders of contact, and applications.* Annals of Mathematics **115** (1982), 615–637. [DOI](https://doi.org/10.2307/2007015)
 - **[SOTA]** D. Catlin. *Subelliptic estimates for the $\bar\partial$-Neumann problem on pseudoconvex domains.* Annals of Mathematics **126** (1987), 131–191.
 - **[SOTA]** D. Catlin. *Global regularity of the $\bar\partial$-Neumann problem.* Proceedings of Symposia in Pure Mathematics **41**, AMS, 1984, 39–49.
 - **[SOTA]** H. P. Boas and E. J. Straube. *Sobolev estimates for the $\bar\partial$-Neumann operator on domains in $\mathbb{C}^n$ admitting a defining function that is plurisubharmonic on the boundary.* Mathematische Zeitschrift **206** (1991), 81–88.
-- **[SOTA]** H. P. Boas and E. J. Straube. *de Rham cohomology of manifolds containing the points of infinite type, and Sobolev estimates for the $\bar\partial$-Neumann problem.* Journal of Geometric Analysis **3** (1993), 225–235.
+- **[SOTA]** H. P. Boas and E. J. Straube. *de Rham cohomology of manifolds containing the points of infinite type, and Sobolev estimates for the $\bar\partial$-Neumann problem.* Journal of Geometric Analysis **3** (1993), 225–235. [DOI](https://doi.org/10.1007/bf02921391)
 - **[SOTA]** D. E. Barrett. *Behavior of the Bergman projection on the Diederich–Fornæss worm.* Acta Mathematica **168** (1992), 1–10.
 - **[SOTA]** M. Christ. *Global $C^\infty$ irregularity of the $\bar\partial$-Neumann problem for worm domains.* Journal of the American Mathematical Society **9** (1996), 1171–1185.
-- **[SOTA]** J. J. Kohn. *Superlogarithmic estimates on pseudoconvex domains and CR manifolds.* Annals of Mathematics **156** (2002), 213–248.
+- **[SOTA]** J. J. Kohn. *Superlogarithmic estimates on pseudoconvex domains and CR manifolds.* Annals of Mathematics **156** (2002), 213–248. [DOI](https://doi.org/10.2307/3597189)
 - **[SOTA]** S. Fu and E. J. Straube. *Compactness of the $\bar\partial$-Neumann problem on convex domains.* Journal of Functional Analysis **159** (1998), 629–641.
 - **[SOTA]** B. Liu. *The Diederich–Fornæss index I: for domains of non-trivial index.* Advances in Mathematics **353** (2019), 776–801.
 - **[SOTA]** P. S. Harrington. *Global regularity for the $\bar\partial$-Neumann operator and bounded plurisubharmonic exhaustion functions.* Advances in Mathematics **228** (2011), 2522–2551.
 - **[Survey]** E. J. Straube. *Lectures on the $\mathcal{L}^2$-Sobolev Theory of the $\bar\partial$-Neumann Problem.* ESI Lectures in Mathematics and Physics, European Mathematical Society, 2010.
 - **[Survey]** H. P. Boas and E. J. Straube. *Global regularity of the $\bar\partial$-Neumann problem: a survey of the $L^2$-Sobolev theory.* In *Several Complex Variables* (M. Schneider, Y.-T. Siu, eds.), MSRI Publications **37**, Cambridge University Press, 1999, 79–111.
-- **[Survey]** S.-C. Chen and M.-C. Shaw. *Partial Differential Equations in Several Complex Variables.* AMS/IP Studies in Advanced Mathematics **19**, 2001.
+- **[Survey]** S.-C. Chen and M.-C. Shaw. *Partial Differential Equations in Several Complex Variables.* AMS/IP Studies in Advanced Mathematics **19**, 2001. [DOI](https://doi.org/10.1090/amsip/019)
+- **[SOTA]** Tran Vu Khanh, Andrew S. Raich. *Local regularity of the Bergman projection on a class of pseudoconvex domains of finite type.* 2025. — [DOI](https://doi.org/10.1016/j.jfa.2025.110855)
 
 ## 10. Worked Example / Concrete Special Case
 

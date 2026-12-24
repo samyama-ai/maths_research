@@ -4,10 +4,11 @@ title: "Goormaghtigh Conjecture"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Goormaghtigh Conjecture
@@ -94,7 +95,7 @@ Leading number theorists have suggested that instead of waiting for continuous m
 - **[Foundational]** R. Goormaghtigh. *L'Intermédiaire des Mathématiciens*, 24, 88. Gauthier-Villars, 1917.
 - **[SOTA / Recent]** Y. Bugeaud, M. Mignotte. *On the Diophantine equation $(x^n - 1)/(x - 1) = (y^m - 1)/(y - 1)$ II*. Proceedings of the American Mathematical Society, 128(10): 2779-2781, 2000.
 - **[SOTA / Recent]** R. Balasubramanian, T. N. Shorey. *On the equation $a (x^m-1)/(x-1) = b (y^n-1)/(y-1)$*. Mathematica Scandinavica, 46: 177-182, 1980.
-- **[Survey]** T. N. Shorey, R. Tijdeman. *Exponential Diophantine Equations*. Cambridge Tracts in Mathematics 87. Cambridge University Press, 1986.
+- **[Survey]** T. N. Shorey, R. Tijdeman. *Exponential Diophantine Equations*. Cambridge Tracts in Mathematics 87. Cambridge University Press, 1986. [DOI](https://doi.org/10.1017/cbo9780511566042)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Forcing Axiom for Cohen Reals"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Forcing Axiom for Cohen Reals
@@ -102,17 +103,17 @@ The exact step is a **length-$\omega_4$ iteration theorem**: an iteration $\lang
 
 ## 9. Key References
 
-- **[Foundational]** Paul J. Cohen. *The Independence of the Continuum Hypothesis.* Proceedings of the National Academy of Sciences 50 (1963), 1143–1148.
-- **[Foundational]** Robert M. Solovay and Stanley Tennenbaum. *Iterated Cohen extensions and Souslin's problem.* Annals of Mathematics 94 (1971), 201–245.
-- **[Foundational]** Saharon Shelah. *A weak generalization of MA to higher cardinals.* Israel Journal of Mathematics 30 (1978), 297–306.
-- **[Foundational]** James E. Baumgartner. *Iterated forcing.* In: A. R. D. Mathias (ed.), *Surveys in Set Theory*, London Math. Soc. Lecture Note Series 87, Cambridge University Press, 1983, 1–59.
-- **[SOTA / Recent]** Avner Landver. *Baire numbers, uncountable Cohen sets and perfect-set forcing.* Journal of Symbolic Logic 57 (1992), 1086–1107.
-- **[SOTA / Recent]** James Cummings and Saharon Shelah. *Cardinal invariants above the continuum.* Annals of Pure and Applied Logic 75 (1995), 251–268.
+- **[Foundational]** Paul J. Cohen. *The Independence of the Continuum Hypothesis.* Proceedings of the National Academy of Sciences 50 (1963), 1143–1148. [DOI](https://doi.org/10.1073/pnas.50.6.1143)
+- **[Foundational]** Robert M. Solovay and Stanley Tennenbaum. *Iterated Cohen extensions and Souslin's problem.* Annals of Mathematics 94 (1971), 201–245. [DOI](https://doi.org/10.2307/1970860)
+- **[Foundational]** Saharon Shelah. *A weak generalization of MA to higher cardinals.* Israel Journal of Mathematics 30 (1978), 297–306. [DOI](https://doi.org/10.1007/bf02761994)
+- **[Foundational]** James E. Baumgartner. *Iterated forcing.* In: A. R. D. Mathias (ed.), *Surveys in Set Theory*, London Math. Soc. Lecture Note Series 87, Cambridge University Press, 1983, 1–59. [DOI](https://doi.org/10.1017/cbo9780511758867.002)
+- **[SOTA / Recent]** Avner Landver. *Baire numbers, uncountable Cohen sets and perfect-set forcing.* Journal of Symbolic Logic 57 (1992), 1086–1107. [DOI](https://doi.org/10.2307/2275450)
+- **[SOTA / Recent]** James Cummings and Saharon Shelah. *Cardinal invariants above the continuum.* Annals of Pure and Applied Logic 75 (1995), 251–268. [DOI](https://doi.org/10.1016/0168-0072(95)00003-y)
 - **[SOTA / Recent]** Jörg Brendle, Andrew Brooke-Taylor, Sy-David Friedman, Diana Carolina Montoya. *Cichoń's diagram for uncountable cardinals.* Israel Journal of Mathematics 225 (2018), 959–1010.
 - **[Survey]** Tomek Bartoszyński and Haim Judah. *Set Theory: On the Structure of the Real Line.* A K Peters, 1995.
 - **[Survey]** Kenneth Kunen. *Set Theory.* College Publications, 2011.
 - **[Survey]** David H. Fremlin. *Consequences of Martin's Axiom.* Cambridge University Press, 1984.
-- **[Survey]** Sy-David Friedman, Tapani Hyttinen, Vadim Kulikov. *Generalized Descriptive Set Theory and Classification Theory.* Memoirs of the American Mathematical Society 230, no. 1081, 2014.
+- **[Survey]** Sy-David Friedman, Tapani Hyttinen, Vadim Kulikov. *Generalized Descriptive Set Theory and Classification Theory.* Memoirs of the American Mathematical Society 230, no. 1081, 2014. [DOI](https://doi.org/10.1090/memo/1081)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Integer Factorization in P"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Integer Factorization in P
@@ -117,24 +118,24 @@ The precise barrier is one number: the exponent $\alpha$ in $L_N[\alpha, c]$. Ev
 
 ## 9. Key References
 
-- **[Foundational]** R. L. Rivest, A. Shamir, L. Adleman. *A Method for Obtaining Digital Signatures and Public-Key Cryptosystems.* Communications of the ACM 21(2):120–126, 1978.
+- **[Foundational]** R. L. Rivest, A. Shamir, L. Adleman. *A Method for Obtaining Digital Signatures and Public-Key Cryptosystems.* Communications of the ACM 21(2):120–126, 1978. [DOI](https://doi.org/10.1145/359340.359342)
 - **[Foundational]** G. L. Miller. *Riemann's Hypothesis and Tests for Primality.* Journal of Computer and System Sciences 13(3):300–317, 1976.
-- **[Foundational]** J. D. Dixon. *Asymptotically Fast Factorization of Integers.* Mathematics of Computation 36(153):255–260, 1981.
-- **[Foundational]** H. W. Lenstra Jr. *Factoring Integers with Elliptic Curves.* Annals of Mathematics 126(3):649–673, 1987.
-- **[Foundational]** A. K. Lenstra, H. W. Lenstra Jr. (eds.). *The Development of the Number Field Sieve.* Lecture Notes in Mathematics 1554, Springer, 1993.
-- **[Foundational]** H. W. Lenstra Jr., C. Pomerance. *A Rigorous Time Bound for Factoring Integers.* Journal of the AMS 5(3):483–516, 1992.
+- **[Foundational]** J. D. Dixon. *Asymptotically Fast Factorization of Integers.* Mathematics of Computation 36(153):255–260, 1981. [DOI](https://doi.org/10.1090/s0025-5718-1981-0595059-1)
+- **[Foundational]** H. W. Lenstra Jr. *Factoring Integers with Elliptic Curves.* Annals of Mathematics 126(3):649–673, 1987. [DOI](https://doi.org/10.2307/1971363)
+- **[Foundational]** A. K. Lenstra, H. W. Lenstra Jr. (eds.). *The Development of the Number Field Sieve.* Lecture Notes in Mathematics 1554, Springer, 1993. [DOI](https://doi.org/10.1007/bfb0091534)
+- **[Foundational]** H. W. Lenstra Jr., C. Pomerance. *A Rigorous Time Bound for Factoring Integers.* Journal of the AMS 5(3):483–516, 1992. [DOI](https://doi.org/10.1090/s0894-0347-1992-1137100-0)
 - **[Foundational]** P. W. Shor. *Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer.* SIAM Journal on Computing 26(5):1484–1509, 1997.
-- **[Foundational]** M. Agrawal, N. Kayal, N. Saxena. *PRIMES is in P.* Annals of Mathematics 160(2):781–793, 2004.
-- **[Structural]** D. Coppersmith. *Small Solutions to Polynomial Equations, and Low Exponent RSA Vulnerabilities.* Journal of Cryptology 10(4):233–260, 1997.
-- **[Structural]** J.-S. Coron, A. May. *Deterministic Polynomial-Time Equivalence of Computing the RSA Secret Key and Factoring.* Journal of Cryptology 20(1):39–50, 2007.
-- **[Structural]** M. R. Fellows, N. Koblitz. *Self-Witnessing Polynomial-Time Complexity and Prime Factorization.* Designs, Codes and Cryptography 2(3):231–235, 1992.
+- **[Foundational]** M. Agrawal, N. Kayal, N. Saxena. *PRIMES is in P.* Annals of Mathematics 160(2):781–793, 2004. [DOI](https://doi.org/10.4007/annals.2004.160.781)
+- **[Structural]** D. Coppersmith. *Small Solutions to Polynomial Equations, and Low Exponent RSA Vulnerabilities.* Journal of Cryptology 10(4):233–260, 1997. [DOI](https://doi.org/10.1007/s001459900030)
+- **[Structural]** J.-S. Coron, A. May. *Deterministic Polynomial-Time Equivalence of Computing the RSA Secret Key and Factoring.* Journal of Cryptology 20(1):39–50, 2007. [DOI](https://doi.org/10.1007/s00145-006-0433-6)
+- **[Structural]** M. R. Fellows, N. Koblitz. *Self-Witnessing Polynomial-Time Complexity and Prime Factorization.* Designs, Codes and Cryptography 2(3):231–235, 1992. [DOI](https://doi.org/10.1007/bf00141967)
 - **[Structural]** A. Shamir. *Factoring Numbers in $O(\log n)$ Arithmetic Steps.* Information Processing Letters 8(1):28–31, 1979.
 - **[SOTA / Recent]** F. Boudot, P. Gaudry, A. Guillevic, N. Heninger, E. Thomé, P. Zimmermann. *Comparing the Difficulty of Factorization and Discrete Logarithm: A 240-Digit Experiment.* CRYPTO 2020, LNCS 12171, Springer.
-- **[SOTA / Recent]** O. Regev. *An Efficient Quantum Factoring Algorithm.* arXiv:2308.06572, 2023.
-- **[SOTA / Recent]** D. J. Bernstein. *Detecting Perfect Powers in Essentially Linear Time.* Mathematics of Computation 67(223):1253–1283, 1998.
+- **[SOTA / Recent]** O. Regev. *An Efficient Quantum Factoring Algorithm.* arXiv:2308.06572, 2023. [DOI](https://doi.org/10.1145/3708471)
+- **[SOTA / Recent]** D. J. Bernstein. *Detecting Perfect Powers in Essentially Linear Time.* Mathematics of Computation 67(223):1253–1283, 1998. [DOI](https://doi.org/10.1090/s0025-5718-98-00952-1)
 - **[Survey]** C. Pomerance. *A Tale of Two Sieves.* Notices of the AMS 43(12):1473–1485, 1996.
 - **[Survey]** R. Crandall, C. Pomerance. *Prime Numbers: A Computational Perspective.* 2nd ed., Springer, 2005.
-- **[Survey]** A. May. *Using LLL-Reduction for Solving RSA and Factorization Problems.* In *The LLL Algorithm*, Springer, 2010, pp. 315–348.
+- **[Survey]** A. May. *Using LLL-Reduction for Solving RSA and Factorization Problems.* In *The LLL Algorithm*, Springer, 2010, pp. 315–348. [DOI](https://doi.org/10.1007/978-3-642-02295-1_10)
 
 ## 10. Worked Example / Concrete Special Case
 

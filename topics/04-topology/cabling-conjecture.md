@@ -4,10 +4,11 @@ title: "Cabling Conjecture"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cabling Conjecture
@@ -87,12 +88,14 @@ Missing: a single mechanism showing that for a **hyperbolic** knot $K$ and integ
 1. an a priori bound on the number of punctures $|\partial P|$ of a minimal reducing planar surface, which would make the Gordon–Luecke graph analysis finite; or
 2. a Floer- or gauge-theoretic obstruction to $S^3_n(K) \cong L(a,b) \,\\#\, Y$ that does not require $K$ to be an L-space knot — for instance a genus bound forcing $2g(K)-1 < |n|$ directly from $\widehat{HFK}(K)$ in the reducible case.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Lattice embeddings beyond L-spaces.** Extending Greene's changemaker technology to non-L-space knots using the full $\mathbb{Z}\oplus\mathbb{Z}$-filtered knot Floer complex $CFK^\infty$ rather than just $\widehat{HFK}$ *(frontier — verify)*. Groups at Georgia Tech (Hom), UT Austin, and Princeton are active here.
 - **Instanton and $SU(2)$ methods.** Kronheimer–Mrowka-style $SU(2)$ representation obstructions to reducible surgeries; the observation that $\pi_1(S^3_n(K))$ surjects onto a free product $\pi_1(Y_1) * \pi_1(Y_2)$ gives an abundance of irreducible $SU(2)$ representations, potentially contradicting instanton surgery formulas.
 - **Refined graph combinatorics.** Continued work on great $x$-cycles and Scharlemann cycles (in the tradition of Hoffman, Matignon, Sayari, Valdez-Sánchez) aiming at bridge-number bounds beyond 3.
 - **Computational screening.** Systematic SnapPy/HFK verification that no census hyperbolic knot admits a reducible filling, together with the Berge-style enumeration of lens-space summands *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Baker et al. (2026) on *The search for alternating surgeries* ([DOI](https://doi.org/10.1112/topo.70081)); and Sorya (2024) on *Characterizing slopes for satellite knots* ([DOI](https://doi.org/10.1016/j.aim.2024.109746)).
 
 ## 8. Future Work
 
@@ -117,6 +120,8 @@ Missing: a single mechanism showing that for a **hyperbolic** knot $K$ and integ
 - **[SOTA]** J. Hom, Ç. Karakurt, T. Lidman. *Surgery obstructions and Heegaard Floer homology.* Geometry & Topology **20** (2016), 2219–2251. [DOI](https://doi.org/10.2140/gt.2016.20.2219)
 - **[Survey]** C. McA. Gordon. *Dehn surgery on knots.* Proceedings of the ICM, Kyoto 1990, Springer, 631–642.
 - **[Survey]** S. Boyer. *Dehn surgery on knots.* In *Handbook of Geometric Topology*, Elsevier, 2002, 165–218. [DOI](https://doi.org/10.1016/b978-044482432-5/50005-6)
+- **[SOTA]** Kenneth L. Baker, Marc Kegel, Duncan McCoy. *The search for alternating surgeries.* 2026. — [DOI](https://doi.org/10.1112/topo.70081)
+- **[SOTA]** Patricia Sorya. *Characterizing slopes for satellite knots.* 2024. — [DOI](https://doi.org/10.1016/j.aim.2024.109746)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Space Bounded Pseudorandom Generators"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Space Bounded Pseudorandom Generators
@@ -83,13 +84,15 @@ Proven: $O(\log^2 n)$ seed for the full class (Nisan/INW), and $O(\log n)$-type 
 
 The precise gap is a factor of $\log n$ arising from the hybrid argument: one must show that a *single* seed can be reused across all $\log n$ recursion levels, or that the accumulated error over $n$ layers is $O(\varepsilon)$ rather than $n\varepsilon'$. Concretely: eliminate the per-level $\Omega(\log(w/\varepsilon))$ expander-degree charge in the INW recursion for *irregular* programs. Equivalently (Cheng–Hoza), build an explicit hitting set of size $\mathrm{poly}(n)$ for poly-width ROBPs at threshold $1/2$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **WPRG and inverse-Laplacian analysis.** Richardson-iteration and shortcutting techniques (Chen–Hoza–Lyu–Tal–Wu, FOCS 2023) push weighted generators toward $\tilde{O}(\log^{1.5}n)$-type parameters for restricted widths *(frontier — verify)*. Groups: UT Austin (Zuckerman, Hoza's lineage), Harvard (Vadhan, Pyne), Stanford (Sidford), Weizmann (Raz, Tal).
 - **Spectral / Laplacian toolkit.** Derandomized square, spectral sparsification in small space, and Eulerian Laplacian solvers extend the AKMPSV line to broader digraph classes and to estimating stationary distributions to inverse-polynomial precision.
 - **Hardness vs. randomness for $\mathbf{BPL}$.** Doron–Pyne–Tell (STOC 2024) "open up the distinguisher", using structural properties of $\mathbf{BPL}$ rather than black-box hardness; direction: unconditional $\mathbf{BPL}=\mathbf{L}$ from lower bounds far weaker than the classical NW requirement.
 - **Catalytic and shared-memory models.** Pyne and collaborators derandomize logspace given a small full "hard drive" — a model-theoretic route that has already produced new $\mathbf{BPL}$ simulations *(frontier — verify)*.
 - **Fourier growth.** Bounding $L_1$ Fourier growth of ROBPs at each level (Chattopadhyay–Hatami–Hosseini–Lovett polarizing random walks; Tal's line) is the leading candidate for a unified constant-width analysis.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hatami et al. (2024) on *Paradigms for Unconditional Pseudorandom Generators* ([DOI](https://doi.org/10.1561/0400000109)); and Doron et al. (2024) on *Opening Up the Distinguisher: A Hardness to Randomness Approach for BPL=L That Uses Properties of BPL* ([DOI](https://doi.org/10.1145/3618260.3649772)).
 
 ## 8. Future Work
 
@@ -101,25 +104,27 @@ The precise gap is a factor of $\log n$ arising from the hybrid argument: one mu
 
 ## 9. Key References
 
-- **[Foundational]** N. Nisan. *Pseudorandom generators for space-bounded computation.* Combinatorica 12(4):449–461, 1992.
-- **[Foundational]** R. Impagliazzo, N. Nisan, A. Wigderson. *Pseudorandomness for network algorithms.* STOC 1994, 356–364.
-- **[Foundational]** N. Nisan, D. Zuckerman. *Randomness is linear in space.* Journal of Computer and System Sciences 52(1):43–52, 1996.
+- **[Foundational]** N. Nisan. *Pseudorandom generators for space-bounded computation.* Combinatorica 12(4):449–461, 1992. [DOI](https://doi.org/10.1007/bf01305237)
+- **[Foundational]** R. Impagliazzo, N. Nisan, A. Wigderson. *Pseudorandomness for network algorithms.* STOC 1994, 356–364. [DOI](https://doi.org/10.1145/195058.195190)
+- **[Foundational]** N. Nisan, D. Zuckerman. *Randomness is linear in space.* Journal of Computer and System Sciences 52(1):43–52, 1996. [DOI](https://doi.org/10.1006/jcss.1996.0004)
 - **[Foundational]** M. Saks, S. Zhou. *$\mathrm{BP}_H\mathrm{SPACE}(S)\subseteq \mathrm{DSPACE}(S^{3/2})$.* JCSS 58(2):376–403, 1999.
-- **[Foundational]** O. Reingold. *Undirected connectivity in log-space.* Journal of the ACM 55(4), Article 17, 2008.
-- **[Structural]** M. Braverman, A. Rao, R. Raz, A. Yehudayoff. *Pseudorandom generators for regular branching programs.* SIAM Journal on Computing 43(3):973–986, 2014.
+- **[Foundational]** O. Reingold. *Undirected connectivity in log-space.* Journal of the ACM 55(4), Article 17, 2008. [DOI](https://doi.org/10.1145/1391289.1391291)
+- **[Structural]** M. Braverman, A. Rao, R. Raz, A. Yehudayoff. *Pseudorandom generators for regular branching programs.* SIAM Journal on Computing 43(3):973–986, 2014. [DOI](https://doi.org/10.1137/120875673)
 - **[Structural]** M. Koucký, P. Nimbhorkar, P. Pudlák. *Pseudorandom generators for group products.* STOC 2011, 263–272.
 - **[Structural]** A. Bogdanov, Z. Dvir, E. Verbin, A. Yehudayoff. *Pseudorandomness for width-2 branching programs.* Theory of Computing 9:283–293, 2013.
 - **[SOTA / Recent]** R. Meka, O. Reingold, A. Tal. *Pseudorandom generators for width-3 branching programs.* STOC 2019, 626–637.
-- **[SOTA / Recent]** M. Forbes, Z. Kelley. *Pseudorandom generators for read-once branching programs, in any order.* FOCS 2018, 946–955.
-- **[SOTA / Recent]** M. Braverman, G. Cohen, S. Garg. *Pseudorandom pseudo-distributions with near-optimal error for read-once branching programs.* SIAM Journal on Computing 49(5):STOC18-242–299, 2020.
-- **[SOTA / Recent]** E. Chattopadhyay, J.-J. Liao. *Optimal error pseudodistributions for read-once branching programs.* CCC 2020, 25:1–25:27.
-- **[SOTA / Recent]** W. M. Hoza, D. Zuckerman. *Simple optimal hitting sets for small-success RL.* SIAM Journal on Computing 49(4):811–820, 2020.
+- **[SOTA / Recent]** M. Forbes, Z. Kelley. *Pseudorandom generators for read-once branching programs, in any order.* FOCS 2018, 946–955. [DOI](https://doi.org/10.1109/focs.2018.00093)
+- **[SOTA / Recent]** M. Braverman, G. Cohen, S. Garg. *Pseudorandom pseudo-distributions with near-optimal error for read-once branching programs.* SIAM Journal on Computing 49(5):STOC18-242–299, 2020. [DOI](https://doi.org/10.1137/18m1197734)
+- **[SOTA / Recent]** E. Chattopadhyay, J.-J. Liao. *Optimal error pseudodistributions for read-once branching programs.* CCC 2020, 25:1–25:27. [DOI](https://doi.org/10.4230/lipics.ccc.2020.25)
+- **[SOTA / Recent]** W. M. Hoza, D. Zuckerman. *Simple optimal hitting sets for small-success RL.* SIAM Journal on Computing 49(4):811–820, 2020. [DOI](https://doi.org/10.1137/19m1268707)
 - **[SOTA / Recent]** K. Cheng, W. M. Hoza. *Hitting sets give two-sided derandomization of small space.* CCC 2020, 10:1–10:25.
-- **[SOTA / Recent]** W. M. Hoza. *Better pseudodistributions and derandomization for space-bounded computation.* RANDOM 2021, 28:1–28:23.
-- **[SOTA / Recent]** A. Ahmadinejad, J. Kelner, J. Murtagh, J. Peebles, A. Sidford, S. Vadhan. *High-precision estimation of random walks in small space.* FOCS 2020, 1295–1306.
-- **[SOTA / Recent]** E. Pyne, R. Raz, W. Zhan. *Certified hardness vs. randomness for log-space.* FOCS 2023.
+- **[SOTA / Recent]** W. M. Hoza. *Better pseudodistributions and derandomization for space-bounded computation.* RANDOM 2021, 28:1–28:23. [DOI](https://doi.org/10.4230/lipics.approx/random.2021.28)
+- **[SOTA / Recent]** A. Ahmadinejad, J. Kelner, J. Murtagh, J. Peebles, A. Sidford, S. Vadhan. *High-precision estimation of random walks in small space.* FOCS 2020, 1295–1306. [DOI](https://doi.org/10.1109/focs46700.2020.00123)
+- **[SOTA / Recent]** E. Pyne, R. Raz, W. Zhan. *Certified hardness vs. randomness for log-space.* FOCS 2023. [DOI](https://doi.org/10.1109/focs57990.2023.00061)
 - **[Survey]** W. M. Hoza. *Recent progress on derandomizing space-bounded computation.* Bulletin of the EATCS 138, 2022.
 - **[Survey]** S. P. Vadhan. *Pseudorandomness.* Foundations and Trends in Theoretical Computer Science 7(1–3):1–336, 2012.
+- **[SOTA]** Pooya Hatami, William M. Hoza. *Paradigms for Unconditional Pseudorandom Generators.* 2024. — [DOI](https://doi.org/10.1561/0400000109)
+- **[SOTA]** Dean Doron, Edward Pyne, Roei Tell. *Opening Up the Distinguisher: A Hardness to Randomness Approach for BPL=L That Uses Properties of BPL.* 2024. — [DOI](https://doi.org/10.1145/3618260.3649772)
 
 ## 10. Worked Example / Concrete Special Case
 

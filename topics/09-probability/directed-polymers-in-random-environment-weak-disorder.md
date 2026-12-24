@@ -4,10 +4,11 @@ title: "Directed Polymers in Random Environment Weak Disorder"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Directed Polymers in Random Environment Weak Disorder
@@ -108,9 +109,9 @@ Leading probabilists (e.g., Francis Comets, Martin Hairer) point toward several 
 
 - **[Foundational]** Imbrie, J. Z., & Spencer, T. *Diffusion of directed polymers in a random environment.* Journal of Statistical Physics, 52, 609-626, 1988.
 - **[Foundational]** Bolthausen, E. *A note on the diffusion of directed polymers in a random environment.* Communications in Mathematical Physics, 123(4), 529-534, 1989.
-- **[SOTA / Recent]** Caravenna, F., Sun, R., & Zygouras, N. *Universality in marginally relevant disordered systems.* Annals of Applied Probability, 27(5), 3050-3112, 2017.
+- **[SOTA / Recent]** Caravenna, F., Sun, R., & Zygouras, N. *Universality in marginally relevant disordered systems.* Annals of Applied Probability, 27(5), 3050-3112, 2017. [DOI](https://doi.org/10.1214/17-aap1276)
 - **[SOTA / Recent]** Cosco, C., & Nakajima, S. *On the fractional moments of the partition function for directed polymers.* Probability Theory and Related Fields, 180, 1109-1144, 2021.
-- **[Survey]** Comets, F. *Directed Polymers in Random Environments.* Lecture Notes in Mathematics, Vol. 2175, Springer, 2017.
+- **[Survey]** Comets, F. *Directed Polymers in Random Environments.* Lecture Notes in Mathematics, Vol. 2175, Springer, 2017. [DOI](https://doi.org/10.1007/978-3-319-50487-2)
 
 ## 10. Worked Example / Concrete Special Case
 

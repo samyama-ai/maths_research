@@ -4,10 +4,11 @@ title: "Chow Ring Conjecture for Hyperkähler Manifolds (Beauville-Voisin)"
 topic: 03-geometry
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Chow Ring Conjecture for Hyperkähler Manifolds (Beauville–Voisin)
@@ -91,12 +92,14 @@ Three concrete steps close the gap:
 2. Prove that an MCK decomposition exists for all hyperkähler $X$ and that $CH^1(X)\subseteq CH^1_{(0)}$, $c_i(T_X)\subseteq CH^i_{(0)}$.
 3. Prove $CH^*_{(0)}\hookrightarrow H^*$ unconditionally, i.e. remove the Bloch–Beilinson input — currently only possible in low dimension or when $CH_0$ is controlled by a surface.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Motivic/tautological approach.** Neguț–Oberdieck–Yin's multiplicative motivic decomposition for $S^{[n]}$ is being pushed toward general moduli of sheaves on K3s; the aim is a uniform proof for all $K3^{[n]}$-type varieties with no bound on $n$. *(frontier — verify)*
 - **Franchetta programme.** Fu–Laterveer–Vial's generalized Franchetta conjecture — that a cycle on the universal family restricting to a homologically trivial class on each fibre is fibrewise zero — is now the main organizing statement; new cases for OG10 and Debarre–Voisin twentyfolds are appearing. *(frontier — verify)*
 - **Constant-cycle geometry.** Following Huybrechts and Voisin, work on constant-cycle Lagrangians, uniruled divisors and O'Grady's filtration on $CH_0$ continues (Paris–Orsay/Collège de France, Bonn, Cambridge, Milan, Strasbourg).
 - **Hyperkähler moduli input.** Verbitsky's global Torelli and Markman's monodromy results are used to spread relations across a deformation family — the recurring difficulty is that Chow-theoretic statements are not open or closed conditions in moduli.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Floccari et al. (2026) on *The Hodge conjecture for Weil fourfolds with discriminant 1 via singular OG6-varieties* ([DOI](https://doi.org/10.1016/j.matpur.2026.103876)).
 
 ## 8. Future Work
 
@@ -107,21 +110,22 @@ Three concrete steps close the gap:
 
 ## 9. Key References
 
-- **[Foundational]** A. Beauville, C. Voisin. *On the Chow ring of a K3 surface.* Journal of Algebraic Geometry 13 (2004), 417–426.
-- **[Foundational]** A. Beauville. *On the splitting of the Bloch–Beilinson filtration.* In *Algebraic Cycles and Motives*, Vol. 2, LMS Lecture Note Series 344, Cambridge University Press, 2007, 38–53.
-- **[Foundational]** D. Mumford. *Rational equivalence of 0-cycles on surfaces.* J. Math. Kyoto Univ. 9 (1968), 195–204.
-- **[Foundational]** S. Bloch, V. Srinivas. *Remarks on correspondences and algebraic cycles.* American Journal of Mathematics 105 (1983), 1235–1253.
+- **[Foundational]** A. Beauville, C. Voisin. *On the Chow ring of a K3 surface.* Journal of Algebraic Geometry 13 (2004), 417–426. [DOI](https://doi.org/10.1090/s1056-3911-04-00341-8)
+- **[Foundational]** A. Beauville. *On the splitting of the Bloch–Beilinson filtration.* In *Algebraic Cycles and Motives*, Vol. 2, LMS Lecture Note Series 344, Cambridge University Press, 2007, 38–53. [DOI](https://doi.org/10.1017/cbo9781107325968.004)
+- **[Foundational]** D. Mumford. *Rational equivalence of 0-cycles on surfaces.* J. Math. Kyoto Univ. 9 (1968), 195–204. [DOI](https://doi.org/10.1215/kjm/1250523940)
+- **[Foundational]** S. Bloch, V. Srinivas. *Remarks on correspondences and algebraic cycles.* American Journal of Mathematics 105 (1983), 1235–1253. [DOI](https://doi.org/10.2307/2374341)
 - **[SOTA / Recent]** C. Voisin. *On the Chow ring of certain algebraic hyper-Kähler manifolds.* Pure and Applied Mathematics Quarterly 4 (2008), no. 3, 613–649.
 - **[SOTA / Recent]** M. Shen, C. Vial. *The Fourier transform for certain hyperKähler fourfolds.* Memoirs of the American Mathematical Society 240 (2016), no. 1139.
-- **[SOTA / Recent]** L. Fu. *Beauville–Voisin conjecture for generalized Kummer varieties.* International Mathematics Research Notices 2015, no. 12, 3878–3898.
-- **[SOTA / Recent]** U. Riess. *On the Chow ring of birational irreducible symplectic varieties.* Manuscripta Mathematica 145 (2014), 473–501.
-- **[SOTA / Recent]** Q. Yin. *Finite-dimensionality and cycles on powers of K3 surfaces.* Commentarii Mathematici Helvetici 90 (2015), 503–511.
+- **[SOTA / Recent]** L. Fu. *Beauville–Voisin conjecture for generalized Kummer varieties.* International Mathematics Research Notices 2015, no. 12, 3878–3898. [DOI](https://doi.org/10.1093/imrn/rnu053)
+- **[SOTA / Recent]** U. Riess. *On the Chow ring of birational irreducible symplectic varieties.* Manuscripta Mathematica 145 (2014), 473–501. [DOI](https://doi.org/10.1007/s00229-014-0698-2)
+- **[SOTA / Recent]** Q. Yin. *Finite-dimensionality and cycles on powers of K3 surfaces.* Commentarii Mathematici Helvetici 90 (2015), 503–511. [DOI](https://doi.org/10.4171/cmh/362)
 - **[SOTA / Recent]** A. Neguț, G. Oberdieck, Q. Yin. *Motivic decompositions for the Hilbert scheme of points of a K3 surface.* Journal für die reine und angewandte Mathematik 778 (2021), 65–95.
 - **[SOTA / Recent]** L. Fu, R. Laterveer, C. Vial. *The generalized Franchetta conjecture for some hyper-Kähler varieties.* Journal de Mathématiques Pures et Appliquées 130 (2019), 1–35.
-- **[SOTA / Recent]** F. Charles, E. Markman. *The standard conjectures for holomorphic symplectic varieties deformation equivalent to Hilbert schemes of K3 surfaces.* Compositio Mathematica 149 (2013), 481–494.
-- **[Survey]** C. Voisin. *Chow Rings, Decomposition of the Diagonal, and the Topology of Families.* Annals of Mathematics Studies 187, Princeton University Press, 2014.
-- **[Survey]** D. Huybrechts. *Lectures on K3 Surfaces.* Cambridge Studies in Advanced Mathematics 158, Cambridge University Press, 2016 (Chapter 13: the Chow ring).
+- **[SOTA / Recent]** F. Charles, E. Markman. *The standard conjectures for holomorphic symplectic varieties deformation equivalent to Hilbert schemes of K3 surfaces.* Compositio Mathematica 149 (2013), 481–494. [DOI](https://doi.org/10.1112/s0010437x12000607)
+- **[Survey]** C. Voisin. *Chow Rings, Decomposition of the Diagonal, and the Topology of Families.* Annals of Mathematics Studies 187, Princeton University Press, 2014. [DOI](https://doi.org/10.1515/9781400850532)
+- **[Survey]** D. Huybrechts. *Lectures on K3 Surfaces.* Cambridge Studies in Advanced Mathematics 158, Cambridge University Press, 2016 (Chapter 13: the Chow ring). [DOI](https://doi.org/10.1017/cbo9781316594193)
 - **[Survey]** C. Voisin. *Remarks and questions on coisotropic subvarieties and 0-cycles of hyper-Kähler varieties.* In *K3 Surfaces and Their Moduli*, Progress in Mathematics 315, Birkhäuser, 2016, 365–399.
+- **[SOTA]** Salvatore Floccari, Lie Fu. *The Hodge conjecture for Weil fourfolds with discriminant 1 via singular OG6-varieties.* 2026. — [DOI](https://doi.org/10.1016/j.matpur.2026.103876)
 
 ## 10. Worked Example / Concrete Special Case
 

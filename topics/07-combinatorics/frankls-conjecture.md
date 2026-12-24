@@ -4,10 +4,11 @@ title: "Frankl's Union-Closed Sets Conjecture"
 topic: 07-combinatorics
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Frankl's Union-Closed Sets Conjecture
@@ -102,7 +103,7 @@ Proven: $c^\star \ge 0.38234$; conjectured $c^\star = 1/2$. The gap is a **const
 
 Verified cases ($m \le 12$, $n \le 50$, dense families, semimodular lattices) cover no infinite "generic" regime: sparse families on large ground sets with all frequencies near $0.4n$ remain entirely untouched.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Refining the entropy constant.** Post-2023 work (Cambie; Yu; Liu) squeezes the Gilmer–Sawin framework with better scalar inequalities and dimension-free formulations. Gains are in the fourth decimal place; consensus is that the method is exhausted near $0.3824$. *(frontier — verify)*
 - **Approximate and asymmetric versions.** Chase–Lovett's "approximate union-closed" statement — for any $\epsilon$, a family with all frequencies $< (1/2-\epsilon)n$ must be far from union-closed in a measurable sense — is being sharpened into a stability theorem.
@@ -110,6 +111,8 @@ Verified cases ($m \le 12$, $n \le 50$, dense families, semimodular lattices) co
 - **Graph formulation.** Bruhn–Schaudt-style work (Hamburg, Bergen) keeps adding graph classes; the current frontier is graphs of bounded treewidth and $H$-free classes. *(frontier — verify)*
 - **Computer search and SAT/ILP.** Verification beyond $m = 12$ is bounded by the double-exponential count of union-closed families; targeted searches now look for families with $\alpha < 0.45$ rather than exhaustive enumeration.
 - **Formalization.** Portions of the Gilmer–Sawin argument have been checked in Lean/mathlib-adjacent projects. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hughes (2026) on *Frankl Union-Closed Picard-FC Theory: Upper-Layer Dichotomy, 3-Set Star Separation, Steiner Transition, Minimax Floors, and Cross-Fiber Seesaw Barriers* ([DOI](https://doi.org/10.5281/zenodo.24754566)); and Wang (2026) on *The union-closed sets conjecture for families with at most 78 members* ([DOI](https://doi.org/10.5281/zenodo.24982312)).
 
 ## 8. Future Work
 
@@ -121,23 +124,25 @@ Verified cases ($m \le 12$, $n \le 50$, dense families, semimodular lattices) co
 
 ## 9. Key References
 
-- **[Foundational]** Bjorn Poonen. *Union-closed families.* Journal of Combinatorial Theory, Series A, 59(2):253–268, 1992.
+- **[Foundational]** Bjorn Poonen. *Union-closed families.* Journal of Combinatorial Theory, Series A, 59(2):253–268, 1992. [DOI](https://doi.org/10.1016/0097-3165(92)90068-6)
 - **[Foundational]** Edward Knill. *Graph generated union-closed families of sets.* arXiv:math/9409215, 1994.
-- **[Foundational]** Jürgen Reinhold. *Frankl's conjecture is true for lower semimodular lattices.* Algebra Universalis, 43:267–271, 2000.
-- **[Partial]** Piotr Wójcik. *Union-closed families of sets.* Discrete Mathematics, 199:173–182, 1999.
-- **[Partial]** David Reimer. *An average set size theorem.* Combinatorics, Probability and Computing, 12:89–93, 2003.
-- **[Partial]** Ivica Bošnjak, Petar Marković. *The 11-element case of Frankl's conjecture.* Electronic Journal of Combinatorics, 15:R88, 2008.
+- **[Foundational]** Jürgen Reinhold. *Frankl's conjecture is true for lower semimodular lattices.* Algebra Universalis, 43:267–271, 2000. [DOI](https://doi.org/10.1007/s003730050008)
+- **[Partial]** Piotr Wójcik. *Union-closed families of sets.* Discrete Mathematics, 199:173–182, 1999. [DOI](https://doi.org/10.1016/s0012-365x(98)00208-8)
+- **[Partial]** David Reimer. *An average set size theorem.* Combinatorics, Probability and Computing, 12:89–93, 2003. [DOI](https://doi.org/10.1017/s0963548302005230)
+- **[Partial]** Ivica Bošnjak, Petar Marković. *The 11-element case of Frankl's conjecture.* Electronic Journal of Combinatorics, 15:R88, 2008. [DOI](https://doi.org/10.37236/812)
 - **[Partial]** Ian Roberts, Jamie Simpson. *A note on the union-closed sets conjecture.* Australasian Journal of Combinatorics, 47:265–267, 2010.
-- **[Partial]** Igor Balla, Béla Bollobás, Tom Eccles. *Union-closed families of sets.* Journal of Combinatorial Theory, Series A, 120:531–544, 2013.
-- **[Partial]** Henning Bruhn, Pierre Charbit, Oliver Schaudt, Jan Arne Telle. *The graph formulation of the union-closed sets conjecture.* European Journal of Combinatorics, 43:210–219, 2015.
+- **[Partial]** Igor Balla, Béla Bollobás, Tom Eccles. *Union-closed families of sets.* Journal of Combinatorial Theory, Series A, 120:531–544, 2013. [DOI](https://doi.org/10.1016/j.jcta.2012.10.005)
+- **[Partial]** Henning Bruhn, Pierre Charbit, Oliver Schaudt, Jan Arne Telle. *The graph formulation of the union-closed sets conjecture.* European Journal of Combinatorics, 43:210–219, 2015. [DOI](https://doi.org/10.1016/j.ejc.2014.08.030)
 - **[Partial]** Ilan Karpas. *Two results on union-closed families.* arXiv:1708.01434, 2017.
 - **[Partial]** Bojan Vučković, Miodrag Živković. *The 12-element case of Frankl's conjecture.* IPSI BgD Transactions on Internet Research, 13(1):65–71, 2017.
 - **[SOTA]** Justin Gilmer. *A constant lower bound for the union-closed sets conjecture.* arXiv:2211.09055, 2022.
 - **[SOTA]** Will Sawin. *An improved lower bound for the union-closed set conjecture.* arXiv:2211.11504, 2022.
 - **[SOTA]** Zachary Chase, Shachar Lovett. *Approximate union closed conjecture.* arXiv:2211.11689, 2022.
-- **[SOTA]** Ryan Alweiss, Brice Huang, Mark Sellke. *Improved lower bound for Frankl's union-closed sets conjecture.* Electronic Journal of Combinatorics, 31(1):P1.11, 2024.
+- **[SOTA]** Ryan Alweiss, Brice Huang, Mark Sellke. *Improved lower bound for Frankl's union-closed sets conjecture.* Electronic Journal of Combinatorics, 31(1):P1.11, 2024. [DOI](https://doi.org/10.37236/12232)
 - **[SOTA]** Luke Pebody. *Extension of a method of Gilmer.* arXiv:2211.13139, 2022.
-- **[Survey]** Henning Bruhn, Oliver Schaudt. *The journey of the union-closed sets conjecture.* Graphs and Combinatorics, 31:2043–2074, 2015.
+- **[Survey]** Henning Bruhn, Oliver Schaudt. *The journey of the union-closed sets conjecture.* Graphs and Combinatorics, 31:2043–2074, 2015. [DOI](https://doi.org/10.1007/s00373-014-1515-0)
+- **[SOTA]** Tyler B. Hughes. *Frankl Union-Closed Picard-FC Theory: Upper-Layer Dichotomy, 3-Set Star Separation, Steiner Transition, Minimax Floors, and Cross-Fiber Seesaw Barriers.* 2026. — [DOI](https://doi.org/10.5281/zenodo.24754566)
+- **[SOTA]** Kaibo Wang. *The union-closed sets conjecture for families with at most 78 members.* 2026. — [DOI](https://doi.org/10.5281/zenodo.24982312)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Erdős-Lovász Tihany Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Erdős–Lovász Tihany Conjecture
@@ -86,13 +87,15 @@ Together the claw-free and $\alpha \le 2$ results mean every known counterexampl
 
 Everything proven splits into two families: (i) small fixed $\min(s,t) \le 3$, by finite case analysis; (ii) restricted graph classes closed under structure theorems. The general statement needs a proof for $s,t \ge 4$ on graphs with an induced claw and $\alpha \ge 3$ — precisely where neither induction on $s$ nor structural decomposition is available. The single missing step is a mechanism that converts the *global* inequality $\chi(G) \ge s+t-1$ together with $\chi(G) > \omega(G)$ into a *constructive* bipartition, i.e. an extremal or potential-function argument certifying $\chi(G[S]) \ge s$ without exhibiting a critical subgraph. Even the first unknown pair, $(s,t)=(4,4)$ with $\chi(G)=7$, is open.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Ilmenau / Odense school (Stiebitz, Schweser, Toft).** Hypergraph and variable-degeneracy generalisations of partition theorems; the 2024 monograph *Brooks' Theorem* consolidates the Mozhan-partition machinery and states ELT as a central open problem.
 - **Illinois / Novosibirsk (Kostochka and coauthors).** Extensions of the line-graph and quasi-line arguments toward graphs with bounded "clique cover" structure; also list-colouring analogues where $\chi$ is replaced by the list chromatic number $\chi_\ell$. *(frontier — verify)*
 - **Princeton / Columbia (Chudnovsky and coauthors).** Induced-subgraph structure for classes forbidding small claws, aiming at the first claw-containing family with $\alpha \ge 3$. *(frontier — verify)*
 - **Central Florida (Song and coauthors).** Continued work on double-critical graphs and minor-based bounds, targeting $k = 8$.
 - **Computational search.** Exhaustive checks over vertex-critical graphs of small order have found no counterexample; no published search reaches $\chi \ge 7$ at scale. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Longbrake et al. (2025) on *Some cases of the Erdős-Lovász Tihany conjecture for claw-free graphs* ([DOI](https://doi.org/10.1016/j.disc.2025.114770)).
 
 ## 8. Future Work
 
@@ -106,17 +109,18 @@ Everything proven splits into two families: (i) small fixed $\min(s,t) \le 3$, b
 
 - **[Foundational]** P. Erdős. *Problems.* In: **Theory of Graphs** (Proc. Colloq. Tihany, 1966), P. Erdős and G. Katona (eds.), Academic Press / Akadémiai Kiadó, 1968.
 - **[Foundational]** L. Lovász. *On decompositions of graphs.* Studia Scientiarum Mathematicarum Hungarica **1** (1966), 237–238.
-- **[Foundational]** W. G. Brown and H. A. Jung. *On odd circuits in chromatic graphs.* Acta Mathematica Academiae Scientiarum Hungaricae **20** (1969), 129–134.
+- **[Foundational]** W. G. Brown and H. A. Jung. *On odd circuits in chromatic graphs.* Acta Mathematica Academiae Scientiarum Hungaricae **20** (1969), 129–134. [DOI](https://doi.org/10.1007/bf01894573)
 - **[Foundational]** M. Stiebitz. *$K_5$ is the only double-critical 5-chromatic graph.* Discrete Mathematics **64** (1987), 91–93.
 - **[Foundational]** N. N. Mozhan. *Twice critical graphs with chromatic number five* (in Russian). Metody Diskretnogo Analiza **46** (1987), 50–59.
-- **[SOTA]** A. V. Kostochka and M. Stiebitz. *Partitions and edge colourings of multigraphs.* Electronic Journal of Combinatorics **15** (2008), #N25.
+- **[SOTA]** A. V. Kostochka and M. Stiebitz. *Partitions and edge colourings of multigraphs.* Electronic Journal of Combinatorics **15** (2008), #N25. [DOI](https://doi.org/10.37236/900)
 - **[SOTA]** J. Balogh, A. V. Kostochka, N. Prince and M. Stiebitz. *The Erdős–Lovász Tihany conjecture for quasi-line graphs.* Discrete Mathematics **309** (2009), 3985–3991.
-- **[SOTA]** K. Kawarabayashi, A. S. Pedersen and B. Toft. *Double-critical graphs and complete minors.* Electronic Journal of Combinatorics **17** (2010), #R87.
-- **[SOTA]** M. Chudnovsky, A. O. Fradkin and M. Plumettaz. *On the Erdős–Lovász Tihany conjecture for claw-free graphs.* arXiv:1311.4235 (2013).
+- **[SOTA]** K. Kawarabayashi, A. S. Pedersen and B. Toft. *Double-critical graphs and complete minors.* Electronic Journal of Combinatorics **17** (2010), #R87. [DOI](https://doi.org/10.37236/359)
+- **[SOTA]** M. Chudnovsky, A. O. Fradkin and M. Plumettaz. *On the Erdős–Lovász Tihany conjecture for claw-free graphs.* arXiv:1309.1020 (2013).
 - **[SOTA]** M. Stiebitz. *A relaxed version of the Erdős–Lovász Tihany conjecture.* Journal of Graph Theory **85** (2017), 278–287.
-- **[SOTA]** M. Rolek and Z-X. Song. *Double-critical graph conjecture for claw-free graphs.* Discrete Mathematics **340** (2017), 1633–1638.
-- **[Survey]** T. R. Jensen and B. Toft. **Graph Coloring Problems.** Wiley-Interscience, 1995.
+- **[SOTA]** M. Rolek and Z-X. Song. *Double-critical graph conjecture for claw-free graphs.* Discrete Mathematics **340** (2017), 1633–1638. [DOI](https://doi.org/10.1016/j.disc.2017.03.005)
+- **[Survey]** T. R. Jensen and B. Toft. **Graph Coloring Problems.** Wiley-Interscience, 1995. [DOI](https://doi.org/10.1002/9781118032497)
 - **[Survey]** M. Stiebitz, T. Schweser and B. Toft. **Brooks' Theorem: Graph Colouring and Critical Graphs.** Springer Monographs in Mathematics, 2024.
+- **[SOTA]** Sean Longbrake, Juvaria Tariq. *Some cases of the Erdős-Lovász Tihany conjecture for claw-free graphs.* 2025. — [DOI](https://doi.org/10.1016/j.disc.2025.114770)
 
 ## 10. Worked Example / Concrete Special Case
 

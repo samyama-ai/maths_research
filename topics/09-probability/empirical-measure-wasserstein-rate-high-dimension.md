@@ -4,10 +4,11 @@ title: "Optimal Transport Cost Between Empirical and True Measures in High Dimen
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Transport Cost Between Empirical and True Measures in High Dimension
@@ -98,13 +99,15 @@ Proven: $c_1 n^{-1/d} \le \mathbb{E}W_p(\mu_n,\mu)\le c_2 n^{-1/d}$ for $d>2p$, 
 
 Missing: the single step of showing that the rescaled cost $n^{p/d}W_p^p(\mu_n,\mu)$ *localizes* — that it decomposes, up to $o(1)$, into a sum over cells of side $\varepsilon \gg n^{-1/d}$ of independent local matching costs, each asymptotically the Poisson-process matching constant $\beta(p,d)$ times the local density factor $f^{(d-p)/d}$. For $p=1$ this localization is Dobrić–Yukich's subadditivity lemma. For $p>1$, no localization lemma exists: the obstruction is bounding the *cross-cell* transport, which for $p>1$ is not controlled by the mass imbalance alone.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **PDE/Sobolev school** (Ambrosio, Goldman, Trevisan, Trillos, Peyre–Otto): extending the $d=2$ regularization method upward; partial results for $d\ge3$ in the *semi-discrete* and *bipartite matching* settings. *(frontier — verify)* Reports of a rigorous localization at $d=3$ under smoothness of $f$ circulate as preprints but no complete constant.
 - **Statistical OT** (Niles-Weed, Manole, Rigollet, Munk's Göttingen group, Bach/Chizat in Paris): shifting from empirical measures to *estimators* — wavelet, kernel, and smoothed plug-ins that achieve $n^{-(s+1)/(2s+d)}$ and thus dodge the curse when the density is smooth.
 - **Entropic regularization** as an analytic bridge: rates interpolating between $\varepsilon^{-d/2}n^{-1/2}$ and $n^{-1/d}$ as $\varepsilon\to0$; the joint scaling $\varepsilon = \varepsilon(n)$ that recovers the unregularized constant is open.
 - **Structured/low-dimensional models**: spiked transport, manifold supports, and $d^*_p(\mu)$-sharpness; the question of whether $d^*_p$ is *the* right functional for all $\mu$ (Question 3 above) is actively pursued.
 - **High-dimensional asymptotics of $\beta(p,d)$**: the conjecture $\beta(2,d)^{1/2}\sim \sqrt{d/(2\pi e)}$ as $d\to\infty$, by analogy with quantization/random assignment constants. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Manole et al. (2024) on *Plugin estimation of smooth optimal transport maps* ([DOI](https://doi.org/10.1214/24-aos2379)); and Goldfeld et al. (2024) on *Limit theorems for entropic optimal transport maps and Sinkhorn divergence* ([DOI](https://doi.org/10.1214/24-ejs2217)).
 
 ## 8. Future Work
 
@@ -116,22 +119,24 @@ Missing: the single step of showing that the rescaled cost $n^{p/d}W_p^p(\mu_n,\
 
 ## 9. Key References
 
-- **[Foundational]** R. M. Dudley. *The speed of mean Glivenko–Cantelli convergence.* Annals of Mathematical Statistics 40 (1969), 40–50.
-- **[Foundational]** M. Ajtai, J. Komlós, G. Tusnády. *On optimal matchings.* Combinatorica 4 (1984), 259–264.
-- **[Foundational]** V. Dobrić, J. E. Yukich. *Asymptotics for transportation cost in high dimensions.* Journal of Theoretical Probability 8 (1995), 97–118.
-- **[SOTA]** N. Fournier, A. Guillin. *On the rate of convergence in Wasserstein distance of the empirical measure.* Probability Theory and Related Fields 162 (2015), 707–738.
-- **[SOTA]** J. Weed, F. Bach. *Sharp asymptotic and finite-sample rates of convergence of empirical measures in Wasserstein distance.* Bernoulli 25 (2019), 2620–2648.
+- **[Foundational]** R. M. Dudley. *The speed of mean Glivenko–Cantelli convergence.* Annals of Mathematical Statistics 40 (1969), 40–50. [DOI](https://doi.org/10.1214/aoms/1177697802)
+- **[Foundational]** M. Ajtai, J. Komlós, G. Tusnády. *On optimal matchings.* Combinatorica 4 (1984), 259–264. [DOI](https://doi.org/10.1007/bf02579135)
+- **[Foundational]** V. Dobrić, J. E. Yukich. *Asymptotics for transportation cost in high dimensions.* Journal of Theoretical Probability 8 (1995), 97–118. [DOI](https://doi.org/10.1007/bf02213456)
+- **[SOTA]** N. Fournier, A. Guillin. *On the rate of convergence in Wasserstein distance of the empirical measure.* Probability Theory and Related Fields 162 (2015), 707–738. [DOI](https://doi.org/10.1007/s00440-014-0583-7)
+- **[SOTA]** J. Weed, F. Bach. *Sharp asymptotic and finite-sample rates of convergence of empirical measures in Wasserstein distance.* Bernoulli 25 (2019), 2620–2648. [DOI](https://doi.org/10.3150/18-bej1065)
 - **[SOTA]** L. Ambrosio, F. Stra, D. Trevisan. *A PDE approach to a 2-dimensional matching problem.* Probability Theory and Related Fields 173 (2019), 433–477.
-- **[SOTA]** L. Ambrosio, M. Goldman, D. Trevisan. *On the quadratic random matching problem in two-dimensional domains.* Electronic Journal of Probability 27 (2022), paper 129.
-- **[SOTA]** T. Manole, J. Niles-Weed. *Sharp convergence rates for empirical optimal transport with smooth costs.* Annals of Applied Probability 34 (2024), 1108–1135.
-- **[SOTA]** J. Niles-Weed, Q. Berthet. *Minimax estimation of smooth densities in Wasserstein distance.* Annals of Statistics 50 (2022), 1519–1540.
-- **[SOTA]** E. del Barrio, J.-M. Loubes. *Central limit theorems for empirical transportation cost in general dimension.* Annals of Probability 47 (2019), 926–951.
-- **[SOTA]** S. Hundrieser, T. Staudt, A. Munk. *Empirical optimal transport between different measures adapts to lower complexity.* Annales de l'Institut Henri Poincaré (B) 60 (2024).
-- **[SOTA]** A. Genevay, L. Chizat, F. Bach, M. Cuturi, G. Peyré. *Sample complexity of Sinkhorn divergences.* AISTATS 2019, PMLR 89, 1574–1583.
-- **[Survey]** S. Bobkov, M. Ledoux. *One-dimensional empirical measures, order statistics, and Kantorovich transport distances.* Memoirs of the AMS 261 (2019), no. 1259.
+- **[SOTA]** L. Ambrosio, M. Goldman, D. Trevisan. *On the quadratic random matching problem in two-dimensional domains.* Electronic Journal of Probability 27 (2022), paper 129. [DOI](https://doi.org/10.1214/22-ejp784)
+- **[SOTA]** T. Manole, J. Niles-Weed. *Sharp convergence rates for empirical optimal transport with smooth costs.* Annals of Applied Probability 34 (2024), 1108–1135. [DOI](https://doi.org/10.1214/23-aap1986)
+- **[SOTA]** J. Niles-Weed, Q. Berthet. *Minimax estimation of smooth densities in Wasserstein distance.* Annals of Statistics 50 (2022), 1519–1540. [DOI](https://doi.org/10.1214/21-aos2161)
+- **[SOTA]** E. del Barrio, J.-M. Loubes. *Central limit theorems for empirical transportation cost in general dimension.* Annals of Probability 47 (2019), 926–951. [DOI](https://doi.org/10.1214/18-aop1275)
+- **[SOTA]** S. Hundrieser, T. Staudt, A. Munk. *Empirical optimal transport between different measures adapts to lower complexity.* Annales de l'Institut Henri Poincaré (B) 60 (2024). [DOI](https://doi.org/10.1214/23-aihp1369)
+- **[SOTA]** A. Genevay, L. Chizat, F. Bach, M. Cuturi, G. Peyré. *Sample complexity of Sinkhorn divergences.* AISTATS 2019, PMLR 89, 1574–1583. [arXiv:1810.02733](https://arxiv.org/abs/1810.02733)
+- **[Survey]** S. Bobkov, M. Ledoux. *One-dimensional empirical measures, order statistics, and Kantorovich transport distances.* Memoirs of the AMS 261 (2019), no. 1259. [DOI](https://doi.org/10.1090/memo/1259)
 - **[Survey]** M. Talagrand. *Upper and Lower Bounds for Stochastic Processes.* Springer, 2014.
-- **[Survey]** C. Villani. *Optimal Transport: Old and New.* Grundlehren der mathematischen Wissenschaften 338, Springer, 2009.
-- **[Survey]** G. Peyré, M. Cuturi. *Computational Optimal Transport.* Foundations and Trends in Machine Learning 11 (2019), 355–607.
+- **[Survey]** C. Villani. *Optimal Transport: Old and New.* Grundlehren der mathematischen Wissenschaften 338, Springer, 2009. [DOI](https://doi.org/10.1007/978-3-540-71050-9)
+- **[Survey]** G. Peyré, M. Cuturi. *Computational Optimal Transport.* Foundations and Trends in Machine Learning 11 (2019), 355–607. [arXiv:1803.00567](https://arxiv.org/abs/1803.00567)
+- **[SOTA]** Tudor Manole, Sivaraman Balakrishnan, et al.. *Plugin estimation of smooth optimal transport maps.* 2024. — [DOI](https://doi.org/10.1214/24-aos2379)
+- **[SOTA]** Ziv Goldfeld, Kengo Kato, et al.. *Limit theorems for entropic optimal transport maps and Sinkhorn divergence.* 2024. — [DOI](https://doi.org/10.1214/24-ejs2217)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Chang Conjecture"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Chang Conjecture
@@ -98,19 +99,19 @@ Proven: each Chang instance in isolation, at a known or bounded strength; and on
 
 ## 9. Key References
 
-- **[Foundational]** C. C. Chang. *A note on the two cardinal problem.* Proceedings of the American Mathematical Society 16 (1965), 1148–1155.
+- **[Foundational]** C. C. Chang. *A note on the two cardinal problem.* Proceedings of the American Mathematical Society 16 (1965), 1148–1155. [DOI](https://doi.org/10.1090/s0002-9939-1965-0193016-3)
 - **[Foundational]** R. L. Vaught. *The Löwenheim–Skolem theorem.* In: Logic, Methodology and Philosophy of Science (Proc. 1964 Int. Congress), North-Holland, 1965.
-- **[Foundational]** J. Silver. *Some applications of model theory in set theory.* Annals of Mathematical Logic 3 (1971), 45–110.
-- **[Foundational]** H.-D. Donder, J.-P. Levinski. *Some principles related to Chang's conjecture.* Annals of Pure and Applied Logic 45 (1989), 39–101.
+- **[Foundational]** J. Silver. *Some applications of model theory in set theory.* Annals of Mathematical Logic 3 (1971), 45–110. [DOI](https://doi.org/10.1016/0003-4843(71)90010-6)
+- **[Foundational]** H.-D. Donder, J.-P. Levinski. *Some principles related to Chang's conjecture.* Annals of Pure and Applied Logic 45 (1989), 39–101. [DOI](https://doi.org/10.1016/0168-0072(89)90030-4)
 - **[Foundational]** H.-D. Donder, P. Koepke. *On the consistency strength of "accessible" Jónsson cardinals and of the weak Chang conjecture.* Annals of Pure and Applied Logic 25 (1983), 233–261.
 - **[SOTA]** J.-P. Levinski, M. Magidor, S. Shelah. *Chang's conjecture for $\aleph_\omega$.* Israel Journal of Mathematics 69 (1990), 161–172.
-- **[SOTA]** M. Foreman, M. Magidor, S. Shelah. *Martin's Maximum, saturated ideals, and nonregular ultrafilters. Part I.* Annals of Mathematics 127 (1988), 1–47.
-- **[SOTA]** S. Shelah. *Cardinal Arithmetic.* Oxford Logic Guides 29, Oxford University Press, 1994.
-- **[SOTA / Recent]** M. Foreman. *Smoke and mirrors: combinatorial properties of small cardinals equiconsistent with huge cardinals.* Advances in Mathematics 222 (2009), 565–595.
-- **[SOTA / Recent]** M. Eskew, Y. Hayut. *On the consistency of local and global versions of Chang's conjecture.* Transactions of the American Mathematical Society 370 (2018), 2879–2905.
+- **[SOTA]** M. Foreman, M. Magidor, S. Shelah. *Martin's Maximum, saturated ideals, and nonregular ultrafilters. Part I.* Annals of Mathematics 127 (1988), 1–47. [DOI](https://doi.org/10.2307/1971415)
+- **[SOTA]** S. Shelah. *Cardinal Arithmetic.* Oxford Logic Guides 29, Oxford University Press, 1994. [DOI](https://doi.org/10.1093/oso/9780198537854.001.0001)
+- **[SOTA / Recent]** M. Foreman. *Smoke and mirrors: combinatorial properties of small cardinals equiconsistent with huge cardinals.* Advances in Mathematics 222 (2009), 565–595. [DOI](https://doi.org/10.1016/j.aim.2009.05.006)
+- **[SOTA / Recent]** M. Eskew, Y. Hayut. *On the consistency of local and global versions of Chang's conjecture.* Transactions of the American Mathematical Society 370 (2018), 2879–2905. [DOI](https://doi.org/10.1090/tran/7260)
 - **[SOTA / Recent]** B. Sharpe, P. Welch. *Greatly Erdős cardinals with some generalizations to the Chang and Ramsey properties.* Annals of Pure and Applied Logic 162 (2011), 863–902.
-- **[Survey]** M. Foreman. *Ideals and generic elementary embeddings.* In: Handbook of Set Theory (Foreman, Kanamori, eds.), Springer, 2010.
-- **[Survey]** T. Jech. *Set Theory.* 3rd millennium edition, Springer, 2003 (Chapters 8, 33).
+- **[Survey]** M. Foreman. *Ideals and generic elementary embeddings.* In: Handbook of Set Theory (Foreman, Kanamori, eds.), Springer, 2010. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_14)
+- **[Survey]** T. Jech. *Set Theory.* 3rd millennium edition, Springer, 2003 (Chapters 8, 33). [DOI](https://doi.org/10.1007/3-540-44761-x)
 
 ## 10. Worked Example / Concrete Special Case
 

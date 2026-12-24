@@ -4,10 +4,11 @@ title: "Art Gallery Problem Complexity"
 topic: 10-theoretical-cs
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Art Gallery Problem Complexity
@@ -95,13 +96,15 @@ The gap is the interval between $1+\varepsilon$ and $O(\log \mathrm{OPT})$. Clos
 
 A second, sharper gap: for orthogonal polygons with integer vertices, no irrational-guard example is known and no NP-membership proof is known. The exact step needed is a *rationality theorem*: show every orthogonal instance has an optimum on a polynomial-size grid (e.g. half-integral), which would place it in NP; or transfer the AAM gadgets to axis-parallel geometry, which currently fails because the perspective gadgets that implement multiplication need non-axis-parallel sightlines.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **$\exists\mathbb{R}$ as a geometry-wide framework.** Groups at TU Eindhoven (Miltzow), Utrecht, FU Berlin (Mulzer, Cardinal), and Copenhagen (Abrahamsen) are pushing $\exists\mathbb{R}$-completeness through packing, Nash equilibria, geometric embedding and training neural networks; art gallery is the template reduction.
 - **Topological universality.** Stade and Tucker-Foltz (SoCG 2024) show art gallery solution spaces are universal, implying no "combinatorial normal form" for optima can exist — a strong structural barrier.
 - **Boundary and restricted-guard variants.** Stade's $\exists\mathbb{R}$-hardness for point-boundary guarding closes one of the main sub-cases left open in the JACM paper.
 - **Approximation.** Continuing effort on constant-factor point guarding of simple polygons via weak-visibility decomposition; incremental improvements to constants for weak-visibility and monotone polygons. *(frontier — verify: several arXiv preprints claim $O(1)$ approximations for restricted classes; none is accepted for the general simple-polygon point-guard case.)*
 - **Exact practical solvers.** Cutting-plane and semi-infinite-programming solvers converging to provable optima on polygons with hundreds of vertices, including irrational witnesses handled symbolically.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Schaefer et al. (2026) on *The Existential Theory of the Reals as a Complexity Class: A Compendium* ([DOI](https://doi.org/10.1007/978-3-032-10503-5_5)); and Meijer et al. (2026) on *Sometimes Two Irrational Guards are Needed* ([DOI](https://doi.org/10.46298/dmtcs.11563)).
 
 ## 8. Future Work
 
@@ -114,22 +117,24 @@ A second, sharper gap: for orthogonal polygons with integer vertices, no irratio
 
 ## 9. Key References
 
-- **[Foundational]** V. Chvátal. *A combinatorial theorem in plane geometry.* Journal of Combinatorial Theory, Series B, 18(1):39–41, 1975.
+- **[Foundational]** V. Chvátal. *A combinatorial theorem in plane geometry.* Journal of Combinatorial Theory, Series B, 18(1):39–41, 1975. [DOI](https://doi.org/10.1016/0095-8956(75)90061-1)
 - **[Foundational]** S. Fisk. *A short proof of Chvátal's watchman theorem.* Journal of Combinatorial Theory, Series B, 24(3):374, 1978.
-- **[Foundational]** J. Kahn, M. Klawe, D. Kleitman. *Traditional galleries require fewer watchmen.* SIAM Journal on Algebraic and Discrete Methods, 4(2):194–206, 1983.
-- **[Foundational]** D. T. Lee, A. K. Lin. *Computational complexity of art gallery problems.* IEEE Transactions on Information Theory, 32(2):276–282, 1986.
-- **[Foundational]** J. Canny. *Some algebraic and geometric computations in PSPACE.* Proc. 20th ACM Symposium on Theory of Computing (STOC), 460–467, 1988.
+- **[Foundational]** J. Kahn, M. Klawe, D. Kleitman. *Traditional galleries require fewer watchmen.* SIAM Journal on Algebraic and Discrete Methods, 4(2):194–206, 1983. [DOI](https://doi.org/10.1137/0604020)
+- **[Foundational]** D. T. Lee, A. K. Lin. *Computational complexity of art gallery problems.* IEEE Transactions on Information Theory, 32(2):276–282, 1986. [DOI](https://doi.org/10.1109/tit.1986.1057165)
+- **[Foundational]** J. Canny. *Some algebraic and geometric computations in PSPACE.* Proc. 20th ACM Symposium on Theory of Computing (STOC), 460–467, 1988. [DOI](https://doi.org/10.1145/62212.62257)
 - **[SOTA]** M. Abrahamsen, A. Adamaszek, T. Miltzow. *The Art Gallery Problem is $\exists\mathbb{R}$-complete.* Journal of the ACM, 69(1), Article 4, 2022. (Conference version: STOC 2018.)
-- **[SOTA]** M. Abrahamsen, A. Adamaszek, T. Miltzow. *Irrational guards are sometimes needed.* Proc. 33rd International Symposium on Computational Geometry (SoCG), 2017.
-- **[SOTA]** É. Bonnet, T. Miltzow. *An approximation algorithm for the art gallery problem.* Proc. 33rd International Symposium on Computational Geometry (SoCG), 2017.
+- **[SOTA]** M. Abrahamsen, A. Adamaszek, T. Miltzow. *Irrational guards are sometimes needed.* Proc. 33rd International Symposium on Computational Geometry (SoCG), 2017. [DOI](https://doi.org/10.4230/lipics.socg.2017.3)
+- **[SOTA]** É. Bonnet, T. Miltzow. *An approximation algorithm for the art gallery problem.* Proc. 33rd International Symposium on Computational Geometry (SoCG), 2017. [DOI](https://doi.org/10.4230/lipics.socg.2017.20)
 - **[SOTA]** J. Stade, J. Tucker-Foltz. *Topological universality of the art gallery problem.* Proc. 40th International Symposium on Computational Geometry (SoCG), 2024.
 - **[Recent]** S. Hengeveld, T. Miltzow. *A practical algorithm with performance guarantees for the art gallery problem.* Proc. 37th International Symposium on Computational Geometry (SoCG), 2021.
-- **[Recent]** M. Gibson, G. Kanade, E. Krohn, K. Varadarajan. *An approximation scheme for terrain guarding.* APPROX-RANDOM, LNCS 5687, 140–148, 2009.
-- **[Recent]** J. King, E. Krohn. *Terrain guarding is NP-hard.* SIAM Journal on Computing, 40(5):1316–1339, 2011.
-- **[Recent]** S. Eidenbenz, C. Stamm, P. Widmayer. *Inapproximability results for guarding polygons and terrains.* Algorithmica, 31(1):79–113, 2001.
+- **[Recent]** M. Gibson, G. Kanade, E. Krohn, K. Varadarajan. *An approximation scheme for terrain guarding.* APPROX-RANDOM, LNCS 5687, 140–148, 2009. [DOI](https://doi.org/10.1007/978-3-642-03685-9_11)
+- **[Recent]** J. King, E. Krohn. *Terrain guarding is NP-hard.* SIAM Journal on Computing, 40(5):1316–1339, 2011. [DOI](https://doi.org/10.1137/100791506)
+- **[Recent]** S. Eidenbenz, C. Stamm, P. Widmayer. *Inapproximability results for guarding polygons and terrains.* Algorithmica, 31(1):79–113, 2001. [DOI](https://doi.org/10.1007/s00453-001-0040-8)
 - **[Survey]** J. O'Rourke. *Art Gallery Theorems and Algorithms.* Oxford University Press, 1987.
-- **[Survey]** S. K. Ghosh. *Visibility Algorithms in the Plane.* Cambridge University Press, 2007.
-- **[Survey]** M. Schaefer, D. Štefankovič. *Fixed points, Nash equilibria, and the existential theory of the reals.* Theory of Computing Systems, 60(2):172–193, 2017.
+- **[Survey]** S. K. Ghosh. *Visibility Algorithms in the Plane.* Cambridge University Press, 2007. [DOI](https://doi.org/10.1017/cbo9780511543340)
+- **[Survey]** M. Schaefer, D. Štefankovič. *Fixed points, Nash equilibria, and the existential theory of the reals.* Theory of Computing Systems, 60(2):172–193, 2017. [DOI](https://doi.org/10.1007/s00224-015-9662-0)
+- **[SOTA]** Marcus Schaefer, Jean Cardinal, Tillmann Miltzow. *The Existential Theory of the Reals as a Complexity Class: A Compendium.* 2026. — [DOI](https://doi.org/10.1007/978-3-032-10503-5_5)
+- **[SOTA]** Lucas Meijer, Tillmann Miltzow. *Sometimes Two Irrational Guards are Needed.* 2026. — [DOI](https://doi.org/10.46298/dmtcs.11563)
 
 ## 10. Worked Example / Concrete Special Case
 

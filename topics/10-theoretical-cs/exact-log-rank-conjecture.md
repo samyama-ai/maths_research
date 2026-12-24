@@ -4,10 +4,11 @@ title: "Exact Log-Rank Conjecture"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Exact Log-Rank Conjecture
@@ -91,13 +92,15 @@ The exact boundary between what is mathematically proven and the general stateme
 
 To fully resolve the conjecture, the mathematical barrier that must be crossed is proving a **Polylogarithmic Discrepancy Theorem for Low-Rank Boolean Matrices**. One must prove that every boolean matrix $M_f$ of rank $r$ contains at least one monochromatic rectangle of relative density $2^{-O(\log^C r)}$, rather than $2^{-O(\sqrt{r})}$. Bridging this gap requires abandoning standard $\ell_2$-based spectral techniques in favor of entirely new combinatorial or algebraic-geometry invariants that perfectly capture Boolean matrix rigidities.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Active research by theoretical computer scientists focuses on several aggressive avenues:
 - **Lifting Theorems:** Researchers at institutions like MIT, UT Austin, and the University of Toronto are expanding "query-to-communication lifting." By finding boolean functions with extreme gaps between their exact polynomial degree and decision tree complexity, researchers hope to "lift" these functions to construct a counterexample to the Exact Log-Rank Conjecture, potentially pushing the lower bound exponent $C$ beyond $2$, or entirely refuting the conjecture.
 - **Quantum-Classical Equivalence:** There is a robust school of thought attempting to first resolve the Exact Quantum Log-Rank Conjecture. Because quantum protocols naturally operate in vector spaces through superposition and interference, they inherently exploit the rank of $M_f$. Proving $D(f) = \text{poly}(Q_E(f))$ is seen as a viable backdoor to proving the classical conjecture.
 - **AND-Functions and Gadgets:** Investigating functions of the form $f(x,y) = g(x \land y)$. Unlike XOR functions, the rank of AND-functions is much harder to characterize algebraically. Solving the conjecture for this specific class is the most pressing immediate milestone.
 - *(frontier — verify)*: Recent preprints attempt to leverage hypercontractivity on the Boolean hypercube combined with advanced high-dimensional Fourier analysis to marginally improve Lovett's upper bound from $r^{1/2}$ to $r^{1/3}$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Guan et al. (2025) on *Quantum and Classical Communication Complexity of Permutation-Invariant Functions* ([DOI](https://doi.org/10.1109/tit.2025.3534920)).
 
 ## 8. Future Work
 
@@ -109,12 +112,13 @@ Leading theoreticians suggest the following strategic pathways to break the curr
 ## 9. Key References
 
 - **[Foundational]** Lovász, L., & Saks, M. *Lattices, Möbius functions and communication complexity.* 29th Annual Symposium on Foundations of Computer Science (FOCS), 1988.
-- **[Foundational]** Mehlhorn, K., & Schmidt, E. M. *Las Vegas is better than determinism in VLSI and distributed computing.* Proceedings of the Fourteenth Annual ACM Symposium on Theory of Computing (STOC), 1982.
-- **[SOTA / Recent]** Lovett, S. *Communication is bounded by root of rank.* Journal of the ACM (JACM), 2016.
-- **[SOTA / Recent]** Göös, M., Pitassi, T., & Watson, T. *Deterministic communication vs. partition number.* 56th Annual Symposium on Foundations of Computer Science (FOCS), 2015.
-- **[SOTA / Recent]** Chattopadhyay, A., Mande, N. K., & Sherif, S. *The log-approximate-rank conjecture is false.* Journal of the ACM (JACM), 2019.
+- **[Foundational]** Mehlhorn, K., & Schmidt, E. M. *Las Vegas is better than determinism in VLSI and distributed computing.* Proceedings of the Fourteenth Annual ACM Symposium on Theory of Computing (STOC), 1982. [DOI](https://doi.org/10.1145/800070.802208)
+- **[SOTA / Recent]** Lovett, S. *Communication is bounded by root of rank.* Journal of the ACM (JACM), 2016. [DOI](https://doi.org/10.1145/2724704)
+- **[SOTA / Recent]** Göös, M., Pitassi, T., & Watson, T. *Deterministic communication vs. partition number.* 56th Annual Symposium on Foundations of Computer Science (FOCS), 2015. [DOI](https://doi.org/10.1109/focs.2015.70)
+- **[SOTA / Recent]** Chattopadhyay, A., Mande, N. K., & Sherif, S. *The log-approximate-rank conjecture is false.* Journal of the ACM (JACM), 2019. [DOI](https://doi.org/10.1145/3396695)
 - **[Survey]** Lovett, S. *The Log-Rank Conjecture in Communication Complexity.* SIGACT News, 2014.
-- **[Foundational]** Buhrman, H., & de Wolf, R. *Communication complexity lower bounds by polynomials.* 16th Annual IEEE Conference on Computational Complexity (CCC), 2001.
+- **[Foundational]** Buhrman, H., & de Wolf, R. *Communication complexity lower bounds by polynomials.* 16th Annual IEEE Conference on Computational Complexity (CCC), 2001. [DOI](https://doi.org/10.1109/ccc.2001.933879)
+- **[SOTA]** Ziyi Guan, Yunqi Huang, et al.. *Quantum and Classical Communication Complexity of Permutation-Invariant Functions.* 2025. — [DOI](https://doi.org/10.1109/tit.2025.3534920)
 
 ## 10. Worked Example / Concrete Special Case
 

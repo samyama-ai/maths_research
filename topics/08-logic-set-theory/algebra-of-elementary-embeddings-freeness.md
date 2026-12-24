@@ -4,10 +4,11 @@ title: "Algebra of Elementary Embeddings Freeness"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Algebra of Elementary Embeddings Freeness
@@ -80,13 +81,15 @@ Proven: injectivity of $F_{\{x\}} \to \mathcal{A}_j$. Wanted: injectivity of $F_
 
 The precise missing step is an *irreflexivity-plus-separation* statement for several generators: for distinct $a,b \in F_{\{x_1,\dots,x_n\}}$ one must produce embeddings $j_1,\dots,j_n$ and an ordinal-valued invariant (in the monogenic case, the critical point) that takes different values at $a$ and $b$. In the monogenic case linearity of $<_{\mathrm{L}}$ supplies the invariant for free: two distinct terms are comparable, and comparable terms have different critical points. For $n \ge 2$, $<_{\mathrm{L}}$ is only a partial order, so incomparable terms carry no known distinguishing invariant. Crossing the gap means either (i) inventing a finer invariant on $\mathcal{E}_\lambda$ than the critical point, or (ii) constructing generators whose critical sequences are "independent" in a sense strong enough to reconstruct the term from its value.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Laver-table structure theory.** Dehornoy and Lebed's 2- and 3-cocycle computations on $A_n$ (JKTR 2014) and subsequent work by Lebed connect Laver tables to braided cohomology and knot invariants; the hope is that cohomological invariants distinguish multi-generator terms. *(frontier — verify)*
 - **Reverse mathematics / proof theory.** Ongoing attempts to calibrate $\pi(n)\to\infty$ against fast-growing hierarchies, in the style of the Dougherty–Jech bounds; a proof in ZFC (or a demonstration that it needs strength beyond ZFC) would be the single most informative result available. *(frontier — verify)*
 - **Set-theoretic school.** Work on rank-into-rank axioms by groups around Vienna (Kurt Gödel Research Center), Bonn, and Bristol continues to map the I0–I3 region; the algebra of embeddings is studied as a source of concrete combinatorial consequences.
 - **Self-distributive structures community.** Racks, quandles and skew braces (Vendramin and collaborators) supply candidate finite LD-quotients; none is yet known to separate $n$-generated free LD terms.
 - No published preprint since 2020 claims progress on the $n \ge 2$ case; the problem is quoted as open in survey material.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Mohammd (2026) on *Berkeley cardinals and Vopěnka’s principle* ([DOI](https://doi.org/10.1142/s0219061326500108)).
 
 ## 8. Future Work
 
@@ -98,18 +101,19 @@ The precise missing step is an *irreflexivity-plus-separation* statement for sev
 
 ## 9. Key References
 
-- **[Foundational]** Kenneth Kunen. *Elementary embeddings and infinitary combinatorics.* Journal of Symbolic Logic 36 (1971), 407–413.
-- **[Foundational]** Richard Laver. *The left distributive law and the freeness of an algebra of elementary embeddings.* Advances in Mathematics 91 (1992), 209–231.
+- **[Foundational]** Kenneth Kunen. *Elementary embeddings and infinitary combinatorics.* Journal of Symbolic Logic 36 (1971), 407–413. [DOI](https://doi.org/10.2307/2269948)
+- **[Foundational]** Richard Laver. *The left distributive law and the freeness of an algebra of elementary embeddings.* Advances in Mathematics 91 (1992), 209–231. [DOI](https://doi.org/10.1016/0001-8708(92)90016-e)
 - **[Foundational]** Richard Laver. *On the algebra of elementary embeddings of a rank into itself.* Advances in Mathematics 110 (1995), 334–346.
-- **[Foundational]** Patrick Dehornoy. *Free distributive groupoids.* Journal of Pure and Applied Algebra 61 (1989), 123–146.
-- **[SOTA]** Randall Dougherty. *Critical points in an algebra of elementary embeddings.* Annals of Pure and Applied Logic 65 (1993), 211–241.
-- **[SOTA]** Randall Dougherty and Thomas Jech. *Finite left-distributive algebras and embedding algebras.* Advances in Mathematics 130 (1997), 201–241.
-- **[SOTA]** Aleš Drápal. *Persistence of cyclic left distributive algebras.* Journal of Pure and Applied Algebra 105 (1995), 137–165.
-- **[SOTA]** Patrick Dehornoy and Victoria Lebed. *Two- and three-cocycles for Laver tables.* Journal of Knot Theory and Its Ramifications 23 (2014), 1450017.
-- **[Survey]** Patrick Dehornoy. *Braids and Self-Distributivity.* Progress in Mathematics 192, Birkhäuser, 2000.
-- **[Survey]** Patrick Dehornoy. *Elementary embeddings and algebra.* In: M. Foreman, A. Kanamori (eds.), *Handbook of Set Theory*, Springer, 2010, pp. 737–774.
-- **[Survey]** Akihiro Kanamori. *The Higher Infinite.* 2nd ed., Springer, 2003 (Chapter 24: rank-into-rank axioms).
-- **[Related]** Patrick Dehornoy. *Braid groups and left distributive operations.* Transactions of the AMS 345 (1994), 115–150.
+- **[Foundational]** Patrick Dehornoy. *Free distributive groupoids.* Journal of Pure and Applied Algebra 61 (1989), 123–146. [DOI](https://doi.org/10.1016/0022-4049(89)90009-1)
+- **[SOTA]** Randall Dougherty. *Critical points in an algebra of elementary embeddings.* Annals of Pure and Applied Logic 65 (1993), 211–241. [DOI](https://doi.org/10.1016/0168-0072(93)90012-3)
+- **[SOTA]** Randall Dougherty and Thomas Jech. *Finite left-distributive algebras and embedding algebras.* Advances in Mathematics 130 (1997), 201–241. [DOI](https://doi.org/10.1006/aima.1997.1655)
+- **[SOTA]** Aleš Drápal. *Persistence of cyclic left distributive algebras.* Journal of Pure and Applied Algebra 105 (1995), 137–165. [DOI](https://doi.org/10.1016/0022-4049(94)00142-1)
+- **[SOTA]** Patrick Dehornoy and Victoria Lebed. *Two- and three-cocycles for Laver tables.* Journal of Knot Theory and Its Ramifications 23 (2014), 1450017. [DOI](https://doi.org/10.1142/s0218216514500175)
+- **[Survey]** Patrick Dehornoy. *Braids and Self-Distributivity.* Progress in Mathematics 192, Birkhäuser, 2000. [DOI](https://doi.org/10.1007/978-3-0348-8442-6)
+- **[Survey]** Patrick Dehornoy. *Elementary embeddings and algebra.* In: M. Foreman, A. Kanamori (eds.), *Handbook of Set Theory*, Springer, 2010, pp. 737–774. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_12)
+- **[Survey]** Akihiro Kanamori. *The Higher Infinite.* 2nd ed., Springer, 2003 (Chapter 24: rank-into-rank axioms). [DOI](https://doi.org/10.1007/978-3-540-88867-3)
+- **[Related]** Patrick Dehornoy. *Braid groups and left distributive operations.* Transactions of the AMS 345 (1994), 115–150. [DOI](https://doi.org/10.1090/s0002-9947-1994-1214782-4)
+- **[SOTA]** Marwan Salam Mohammd. *Berkeley cardinals and Vopěnka’s principle.* 2026. — [DOI](https://doi.org/10.1142/s0219061326500108)
 
 ## 10. Worked Example / Concrete Special Case
 

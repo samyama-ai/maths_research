@@ -4,10 +4,11 @@ title: "Aldous-Lyons Conjecture on Unimodular Networks"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Aldous-Lyons Conjecture on Unimodular Networks
@@ -100,18 +101,18 @@ Proven: soficity for amenable/treeable/sofic-group-derived networks (Section 4).
 
 ## 9. Key References
 
-- **[Foundational]** D. Aldous, R. Lyons. *Processes on Unimodular Random Networks.* Electronic Journal of Probability **12** (2007), paper 54, 1454–1508.
-- **[Foundational]** I. Benjamini, O. Schramm. *Recurrence of Distributional Limits of Finite Planar Graphs.* Electronic Journal of Probability **6** (2001), paper 23.
-- **[Foundational]** M. Gromov. *Endomorphisms of symbolic algebraic varieties.* Journal of the European Mathematical Society **1** (1999), 109–197.
+- **[Foundational]** D. Aldous, R. Lyons. *Processes on Unimodular Random Networks.* Electronic Journal of Probability **12** (2007), paper 54, 1454–1508. [DOI](https://doi.org/10.1214/ejp.v12-463)
+- **[Foundational]** I. Benjamini, O. Schramm. *Recurrence of Distributional Limits of Finite Planar Graphs.* Electronic Journal of Probability **6** (2001), paper 23. [DOI](https://doi.org/10.1214/ejp.v6-96)
+- **[Foundational]** M. Gromov. *Endomorphisms of symbolic algebraic varieties.* Journal of the European Mathematical Society **1** (1999), 109–197. [DOI](https://doi.org/10.1007/pl00011162)
 - **[Foundational]** B. Weiss. *Sofic groups and dynamical systems.* Sankhyā Ser. A **62** (2000), 350–359.
 - **[SOTA / Recent]** L. Bowen, M. Chapman, A. Lubotzky, T. Vidick. *Subgroup tests and the Aldous–Lyons conjecture.* arXiv:2408.00110 (2024); STOC 2025.
 - **[SOTA / Recent]** Z. Ji, A. Natarajan, T. Vidick, J. Wright, H. Yuen. *MIP\*=RE.* Communications of the ACM **64** (11), 2021; arXiv:2001.04383.
-- **[Related]** G. Elek, G. Lippner. *Sofic equivalence relations.* Journal of Functional Analysis **258** (2010), 1692–1708.
-- **[Related]** G. Elek, E. Szabó. *Sofic groups and direct finiteness.* Journal of Algebra **280** (2004), 426–434.
-- **[Related]** L. Bowen. *Measure conjugacy invariants for actions of countable sofic groups.* Journal of the AMS **23** (2010), 217–245.
-- **[Related]** O. Becker, A. Lubotzky, A. Thom. *Stability and invariant random subgroups.* Duke Mathematical Journal **168** (2019), 2207–2234.
-- **[Related]** H. Hatami, L. Lovász, B. Szegedy. *Limits of locally–globally convergent graph sequences.* GAFA **24** (2014), 269–296.
-- **[Survey]** R. Lyons, Y. Peres. *Probability on Trees and Networks.* Cambridge University Press, 2016 (Chapter 8).
+- **[Related]** G. Elek, G. Lippner. *Sofic equivalence relations.* Journal of Functional Analysis **258** (2010), 1692–1708. [DOI](https://doi.org/10.1016/j.jfa.2009.10.013)
+- **[Related]** G. Elek, E. Szabó. *Sofic groups and direct finiteness.* Journal of Algebra **280** (2004), 426–434. [DOI](https://doi.org/10.1016/j.jalgebra.2004.06.023)
+- **[Related]** L. Bowen. *Measure conjugacy invariants for actions of countable sofic groups.* Journal of the AMS **23** (2010), 217–245. [DOI](https://doi.org/10.1090/s0894-0347-09-00637-7)
+- **[Related]** O. Becker, A. Lubotzky, A. Thom. *Stability and invariant random subgroups.* Duke Mathematical Journal **168** (2019), 2207–2234. [DOI](https://doi.org/10.1215/00127094-2019-0024)
+- **[Related]** H. Hatami, L. Lovász, B. Szegedy. *Limits of locally–globally convergent graph sequences.* GAFA **24** (2014), 269–296. [DOI](https://doi.org/10.1007/s00039-014-0258-7)
+- **[Survey]** R. Lyons, Y. Peres. *Probability on Trees and Networks.* Cambridge University Press, 2016 (Chapter 8). [DOI](https://doi.org/10.1017/9781316672815)
 - **[Survey]** V. Pestov. *Hyperlinear and sofic groups: a brief guide.* Bulletin of Symbolic Logic **14** (2008), 449–480.
 - **[Survey]** N. Ozawa. *Hyperlinearity, sofic groups and applications to group theory.* Lecture notes, 2009.
 

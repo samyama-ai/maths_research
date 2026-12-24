@@ -4,10 +4,11 @@ title: "Fractional Brownian Motion Local Time Existence"
 topic: 09-probability
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Fractional Brownian Motion Local Time Existence
@@ -91,13 +92,15 @@ The existence dichotomy is now complete: local time exists $\iff Hd<1$. The rema
 2. **Critical self-intersections.** Existence/renormalization at $Hd=3/2$ and beyond.
 3. **Beyond Gaussian.** Transfer to solutions of rough differential equations driven by $B^H$ with $H<1/4$, where no SLND is available for the solution.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Potential theory of Gaussian fields.** Dalang (EPFL), Mueller (Rochester), Xiao (Michigan State) continue the critical-dimension programme, extending polarity results to systems of stochastic heat and wave equations, where the solution behaves like an anisotropic fBm.
 - **Malliavin calculus and chaos expansions.** Nualart-school work (Hu, Song, Xu) on limit theorems for additive functionals $\int_0^T f(B^H_s)ds$, with the local time appearing as the limit object; central and non-central limit theorems depend on $Hd$ crossing thresholds.
 - **Rough paths and regularization by noise.** Local time and its space regularity are the key input to Catellier–Gubinelli-type results: fBm regularises ODEs precisely because $L(x,t)$ is $\rho$-irregular. Sharp $H$-dependent thresholds are being pushed. *(frontier — verify)*
 - **Anisotropic and operator-scaling fields.** Existence and joint continuity criteria for operator-scaling stable and Gaussian fields, where the condition $Hd<1$ becomes $\sum_j 1/H_j > d$. *(frontier — verify)*
 - **Numerical/statistical use.** Local-time estimators of $H$ from a single path, and occupation-time functionals in long-memory finance models.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dalang et al. (2026) on *Stochastic Partial Differential Equations, Space-Time White Noise and Random Fields* ([DOI](https://doi.org/10.1007/978-3-032-01650-8)); and Butkovsky et al. (2025) on *Stochastic equations with singular drift driven by fractional Brownian motion* ([DOI](https://doi.org/10.2140/pmp.2025.6.857)).
 
 ## 8. Future Work
 
@@ -110,19 +113,21 @@ The existence dichotomy is now complete: local time exists $\iff Hd<1$. The rema
 ## 9. Key References
 
 - **[Foundational]** A. N. Kolmogorov. *Wienersche Spiralen und einige andere interessante Kurven im Hilbertschen Raum.* C. R. (Doklady) Acad. Sci. URSS 26 (1940), 115–118.
-- **[Foundational]** B. B. Mandelbrot, J. W. Van Ness. *Fractional Brownian motions, fractional noises and applications.* SIAM Review 10 (1968), 422–437.
-- **[Foundational]** S. M. Berman. *Local nondeterminism and local times of Gaussian processes.* Indiana University Mathematics Journal 23 (1973), 69–94.
+- **[Foundational]** B. B. Mandelbrot, J. W. Van Ness. *Fractional Brownian motions, fractional noises and applications.* SIAM Review 10 (1968), 422–437. [DOI](https://doi.org/10.1137/1010093)
+- **[Foundational]** S. M. Berman. *Local nondeterminism and local times of Gaussian processes.* Indiana University Mathematics Journal 23 (1973), 69–94. [DOI](https://doi.org/10.1512/iumj.1974.23.23006)
 - **[Foundational]** L. D. Pitt. *Local times for Gaussian vector fields.* Indiana University Mathematics Journal 27 (1978), 309–330.
-- **[Survey]** D. Geman, J. Horowitz. *Occupation densities.* Annals of Probability 8 (1980), 1–67.
-- **[Survey]** Y. Xiao. *Sample path properties of anisotropic Gaussian random fields.* In: A Minicourse on Stochastic Partial Differential Equations, Lecture Notes in Mathematics 1962, Springer, 2009, 145–212.
-- **[Book]** M. B. Marcus, J. Rosen. *Markov Processes, Gaussian Processes, and Local Times.* Cambridge University Press, 2006.
-- **[Book]** D. Nualart. *The Malliavin Calculus and Related Topics.* 2nd ed., Springer, 2006.
-- **[SOTA]** R. C. Dalang, C. Mueller, Y. Xiao. *Polarity of points for Gaussian random fields.* Annals of Probability 45 (2017), 4700–4751.
-- **[SOTA]** Y. Hu, D. Nualart. *Renormalized self-intersection local time for fractional Brownian motion.* Annals of Probability 33 (2005), 948–983.
-- **[SOTA]** A. Ayache, D. Wu, Y. Xiao. *Joint continuity of the local times of fractional Brownian sheets.* Annales de l'IHP Probabilités et Statistiques 44 (2008), 727–748.
+- **[Survey]** D. Geman, J. Horowitz. *Occupation densities.* Annals of Probability 8 (1980), 1–67. [DOI](https://doi.org/10.1214/aop/1176994824)
+- **[Survey]** Y. Xiao. *Sample path properties of anisotropic Gaussian random fields.* In: A Minicourse on Stochastic Partial Differential Equations, Lecture Notes in Mathematics 1962, Springer, 2009, 145–212. [DOI](https://doi.org/10.1007/978-3-540-85994-9_5)
+- **[Book]** M. B. Marcus, J. Rosen. *Markov Processes, Gaussian Processes, and Local Times.* Cambridge University Press, 2006. [DOI](https://doi.org/10.1017/cbo9780511617997)
+- **[Book]** D. Nualart. *The Malliavin Calculus and Related Topics.* 2nd ed., Springer, 2006. [DOI](https://doi.org/10.1007/3-540-28329-3)
+- **[SOTA]** R. C. Dalang, C. Mueller, Y. Xiao. *Polarity of points for Gaussian random fields.* Annals of Probability 45 (2017), 4700–4751. [DOI](https://doi.org/10.1214/17-aop1176)
+- **[SOTA]** Y. Hu, D. Nualart. *Renormalized self-intersection local time for fractional Brownian motion.* Annals of Probability 33 (2005), 948–983. [DOI](https://doi.org/10.1214/009117905000000017)
+- **[SOTA]** A. Ayache, D. Wu, Y. Xiao. *Joint continuity of the local times of fractional Brownian sheets.* Annales de l'IHP Probabilités et Statistiques 44 (2008), 727–748. [DOI](https://doi.org/10.1214/07-aihp131)
 - **[Recent]** D. Baraka, T. Mountford, Y. Xiao. *Hölder properties of local times for fractional Brownian motions.* Metrika 69 (2009), 125–152.
-- **[Recent]** M. Talagrand. *Hausdorff measure of trajectories of multiparameter fractional Brownian motion.* Annals of Probability 23 (1995), 767–775.
-- **[Recent]** Y. Hu, D. Nualart, F. Xu. *Central limit theorem for an additive functional of the fractional Brownian motion.* Annals of Probability 42 (2014), 168–203.
+- **[Recent]** M. Talagrand. *Hausdorff measure of trajectories of multiparameter fractional Brownian motion.* Annals of Probability 23 (1995), 767–775. [DOI](https://doi.org/10.1214/aop/1176988288)
+- **[Recent]** Y. Hu, D. Nualart, F. Xu. *Central limit theorem for an additive functional of the fractional Brownian motion.* Annals of Probability 42 (2014), 168–203. [DOI](https://doi.org/10.1214/12-aop825)
+- **[SOTA]** Robert C. Dalang, Marta Sanz–Solé. *Stochastic Partial Differential Equations, Space-Time White Noise and Random Fields.* 2026. — [DOI](https://doi.org/10.1007/978-3-032-01650-8)
+- **[SOTA]** Oleg Butkovsky, Khoa Lê, Leonid Mytnik. *Stochastic equations with singular drift driven by fractional Brownian motion.* 2025. — [DOI](https://doi.org/10.2140/pmp.2025.6.857)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Montgomery Pair Correlation"
 topic: 05-analysis
 status: empirically-supported
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Montgomery Pair Correlation Conjecture
@@ -83,13 +84,15 @@ Proved: $F(\alpha) \to \alpha$ on $[0,1]$. Conjectured: $F(\alpha)\to 1$ on $[1,
 $$\sum_{n \le x} \Lambda(n)\Lambda(n+h) = \mathfrak{S}(h)\,x + O_\varepsilon\!\left(x\,(\log x)^{-B}\right)$$
 with $\mathfrak{S}$ the singular series, uniformly for $1\le h\le x^{1-\varepsilon}$ — and the conjecture follows (Goldston–Montgomery, Bogomolny–Keating). No weaker arithmetic input is known to suffice.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Fourier optimization / semidefinite programming.** Carneiro, Chirre, Gonçalves, Milinovich, Littmann and collaborators convert conditional pair-correlation information into optimal bounds on simple zeros, gaps, and $S(t)$ by solving extremal problems in de Branges / Paley–Wiener spaces. This is the most active line and produces steadily improved constants. *(frontier — verify: numerically improved simple-zero proportions announced in 2024–2026 preprints.)*
 - **Alternative hypothesis and Landau–Siegel zeros.** Baluyot (2016) and successors quantify how much of AH survives partial pair-correlation knowledge; connections to Conrey–Iwaniec's class-number work remain the sharpest available leverage.
 - **Random matrix refinements.** Bogomolny–Keating-style arithmetic corrections, and the Conrey–Farmer–Keating–Rubinstein–Snaith moment/ratios recipes, are used to predict lower-order terms in $F(\alpha)$ of size $\log^{-1}T$ and to test them numerically (Odlyzko-scale computations extended by Platt and others).
 - **Function-field and large-$q$ families.** Groups at Tel Aviv (Rudnick), Bristol/Oxford (Keating, Snaith), and IMPA (Carneiro) study $\mathbb{F}_q[t]$ analogues where correlations are theorems, seeking transferable mechanisms.
 - **Shifted convolutions.** Progress on averaged Chowla/Hardy–Littlewood statements (Matomäki–Radziwiłł–Tao) gives correlations *on average over $h$*; adapting these to the fixed-shift uniformity that $F(\alpha)$ demands is an open technical target. *(frontier — verify.)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Baluyot et al. (2024) on *An unconditional Montgomery theorem for pair correlation of zeros of the Riemann zeta-function* ([DOI](https://doi.org/10.4064/aa230612-20-3)).
 
 ## 8. Future Work
 
@@ -101,7 +104,7 @@ with $\mathfrak{S}$ the singular series, uniformly for $1\le h\le x^{1-\varepsil
 
 ## 9. Key References
 
-- **[Foundational]** H. L. Montgomery. *The pair correlation of zeros of the zeta function.* In *Analytic Number Theory* (Proc. Sympos. Pure Math. XXIV, St. Louis 1972), AMS, 1973, pp. 181–193.
+- **[Foundational]** H. L. Montgomery. *The pair correlation of zeros of the zeta function.* In *Analytic Number Theory* (Proc. Sympos. Pure Math. XXIV, St. Louis 1972), AMS, 1973, pp. 181–193. [DOI](https://doi.org/10.1090/pspum/024/9944)
 - **[Foundational]** F. J. Dyson. *Statistical theory of the energy levels of complex systems. I–III.* Journal of Mathematical Physics 3 (1962), 140–156, 157–165, 166–175. [DOI](https://doi.org/10.1063/1.1703775)
 - **[Foundational]** M. L. Mehta. *Random Matrices*, 3rd edition. Elsevier/Academic Press, 2004.
 - **[Computational]** A. M. Odlyzko. *On the distribution of spacings between zeros of the zeta function.* Mathematics of Computation 48 (1987), 273–308. [DOI](https://doi.org/10.1090/s0025-5718-1987-0866115-0)
@@ -109,16 +112,17 @@ with $\mathfrak{S}$ the singular series, uniformly for $1\le h\le x^{1-\varepsil
 - **[Equivalence]** D. A. Goldston, H. L. Montgomery. *Pair correlation of zeros and primes in short intervals.* In *Analytic Number Theory and Diophantine Problems*, Progress in Mathematics 70, Birkhäuser, 1987, pp. 183–203. [DOI](https://doi.org/10.1007/978-1-4612-4816-3_10)
 - **[SOTA]** Z. Rudnick, P. Sarnak. *Zeros of principal L-functions and random matrix theory.* Duke Mathematical Journal 81 (1996), 269–322. [DOI](https://doi.org/10.1215/s0012-7094-96-08115-6)
 - **[SOTA]** D. A. Hejhal. *On the triple correlation of zeros of the zeta function.* International Mathematics Research Notices 1994, no. 7, 293–302.
-- **[SOTA]** D. A. Goldston, S. M. Gonek, A. E. Özlük, C. Snyder. *On the pair correlation of zeros of the Riemann zeta-function.* Proceedings of the London Mathematical Society (3) 80 (2000), 31–49.
+- **[SOTA]** D. A. Goldston, S. M. Gonek, A. E. Özlük, C. Snyder. *On the pair correlation of zeros of the Riemann zeta-function.* Proceedings of the London Mathematical Society (3) 80 (2000), 31–49. [DOI](https://doi.org/10.1112/s0024611500012211)
 - **[SOTA]** A. E. Özlük. *On the q-analogue of the pair correlation conjecture.* Journal of Number Theory 59 (1996), 319–351.
 - **[SOTA / Recent]** E. Carneiro, V. Chandee, F. Littmann, M. B. Milinovich. *Hilbert spaces and the pair correlation of zeros of the Riemann zeta-function.* Journal für die reine und angewandte Mathematik (Crelle) 725 (2017), 143–182.
 - **[SOTA / Recent]** A. Chirre, F. Gonçalves, D. de Laat. *Pair correlation estimates for the zeros of the zeta function via semidefinite programming.* Advances in Mathematics 361 (2020), 106926. [DOI](https://doi.org/10.1016/j.aim.2019.106926)
 - **[SOTA / Recent]** S. Baluyot. *On the pair correlation conjecture and the alternative hypothesis.* Journal of Number Theory 169 (2016), 183–226. [DOI](https://doi.org/10.1016/j.jnt.2016.05.007)
 - **[Heuristics]** E. B. Bogomolny, J. P. Keating. *Random matrix theory and the Riemann zeros I, II.* Nonlinearity 8 (1995), 1115–1131; 9 (1996), 911–935.
 - **[Survey]** N. M. Katz, P. Sarnak. *Zeroes of zeta functions and symmetry.* Bulletin of the AMS 36 (1999), 1–26. [DOI](https://doi.org/10.1090/s0273-0979-99-00766-1)
-- **[Survey]** J. B. Conrey. *L-functions and random matrices.* In *Mathematics Unlimited — 2001 and Beyond*, Springer, 2001, pp. 331–352.
+- **[Survey]** J. B. Conrey. *L-functions and random matrices.* In *Mathematics Unlimited — 2001 and Beyond*, Springer, 2001, pp. 331–352 — [DOI](https://doi.org/10.1007/978-3-642-56478-9_14)
 - **[Related]** J. B. Conrey, H. Iwaniec. *Spacing of zeros of Hecke L-functions and the class number problem.* Acta Arithmetica 103 (2002), 259–312. [DOI](https://doi.org/10.4064/aa103-3-5)
-- **[Related]** A. Y. Cheer, D. A. Goldston. *Simple zeros of the Riemann zeta-function.* Proceedings of the AMS 118 (1993), 365–372.
+- **[Related]** A. Y. Cheer, D. A. Goldston. *Simple zeros of the Riemann zeta-function.* Proceedings of the AMS 118 (1993), 365–372. [DOI](https://doi.org/10.1090/s0002-9939-1993-1132849-0)
+- **[SOTA]** Siegfred Alan C. Baluyot, D. A. Goldston, et al.. *An unconditional Montgomery theorem for pair correlation of zeros of the Riemann zeta-function.* 2024. — [DOI](https://doi.org/10.4064/aa230612-20-3)
 
 ## 10. Worked Example / Concrete Special Case
 

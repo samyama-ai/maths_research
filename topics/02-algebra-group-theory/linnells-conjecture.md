@@ -4,10 +4,11 @@ title: "Linnell's Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Linnell's Conjecture
@@ -88,13 +89,15 @@ Conjectured: **all** groups with $\operatorname{lcm}(G)<\infty$.
 
 The exact missing step: given an arbitrary torsion-free $G$, construct a division ring $D$ with $\mathbb{C}G\hookrightarrow D\subseteq\mathcal{U}(G)$, or equivalently show that the Sylvester matrix rank function on $M(\mathbb{C}G)$ induced by $\dim_{\mathcal{N}(G)}$ takes only integer values. For **locally indicable** $G$ this reduces (Jaikin-Zapirain, Selecta Math. 27, 2021) to the existence of a Hughes-free division $\mathbb{Q}G$-ring, which is itself open. For groups that are not locally indicable — e.g. torsion-free hyperbolic groups with property (T) — even the reduction is unavailable.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Hughes-free programme (Madrid; Jaikin-Zapirain and collaborators).** Uniqueness/universality of Hughes-free division rings is settled; the drive is existence for all locally indicable groups, which would give the conjecture for that class. Existence is known for free-by-cyclic, one-relator, and locally indicable groups that are residually (torsion-free amenable).
 - **Sylvester rank functions and approximation (Bonn/Madrid/Warwick).** Continuity of rank functions under Lück approximation, positive-characteristic analogues, and $\ell^2$-torsion; Kielak's RFRS/agrarian techniques provide a second route to division rings via Malcev–Neumann series over ordered groups. *(frontier — verify current scope)*
 - **Agrarian invariants.** Henneke–Kielak and successors formalize embeddings $\mathbb{Z}G\hookrightarrow D$ as "agrarian maps"; the aim is to derive integrality from existence of *any* such $D$ compatible with the trace. *(frontier — verify)*
 - **Sofic/hyperlinear angle.** Elek–Szabó-style arguments and Lück approximation over sofic approximations, seeking uniform spectral gap estimates that would force atom quantization.
 - **Computational spectral work.** High-precision numerical spectral measures for hyperbolic and Coxeter-type groups, used to search for a bounded-torsion counterexample; no candidate has emerged.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kirstein et al. (2025) on *Some problems and conjectures about 𝐿²-invariants* ([DOI](https://doi.org/10.1090/conm/816/16349)); and Fisher et al. (2024) on *Division rings for group algebras of virtually compact special groups and 3-manifold groups* ([DOI](https://doi.org/10.4171/jca/89)).
 
 ## 8. Future Work
 
@@ -112,7 +115,7 @@ The exact missing step: given an arbitrary torsion-free $G$, construct a divisio
 - **[Foundational]** J. Lewin. *Fields of fractions for group algebras of free groups.* Transactions of the AMS **192** (1974), 339–346. [DOI](https://doi.org/10.1090/s0002-9947-1974-0338055-4)
 - **[Foundational]** I. Hughes. *Division rings of fractions for group rings.* Communications on Pure and Applied Mathematics **23** (1970), 181–188. [DOI](https://doi.org/10.1002/cpa.3160230205)
 - **[Survey]** W. Lück. *$L^2$-Invariants: Theory and Applications to Geometry and K-Theory.* Ergebnisse der Mathematik 44, Springer, 2002 (Chapter 10).
-- **[Survey]** A. Jaikin-Zapirain. *$L^2$-Betti numbers and their analogues in positive characteristic.* In *Groups St Andrews 2017*, LMS Lecture Note Series 455, Cambridge Univ. Press, 2019.
+- **[Survey]** A. Jaikin-Zapirain. *$L^2$-Betti numbers and their analogues in positive characteristic.* In *Groups St Andrews 2017*, LMS Lecture Note Series 455, Cambridge Univ. Press, 2019. [DOI](https://doi.org/10.1017/9781108692397.015)
 - **[Partial results]** T. Schick. *Integrality of $L^2$-Betti numbers.* Mathematische Annalen **317** (2000), 727–750. [DOI](https://doi.org/10.1007/pl00004421)
 - **[Partial results]** J. Dodziuk, P. Linnell, V. Mathai, T. Schick, S. Yates. *Approximating $L^2$-invariants and the Atiyah conjecture.* Comm. Pure Appl. Math. **56** (2003), 839–873.
 - **[Partial results]** P. Linnell, T. Schick. *Finite group extensions and the Atiyah conjecture.* Journal of the AMS **20** (2007), 1003–1051. [DOI](https://doi.org/10.1090/s0894-0347-07-00561-9)
@@ -125,6 +128,8 @@ The exact missing step: given an arbitrary torsion-free $G$, construct a divisio
 - **[Counterexamples]** R. Grigorchuk, P. Linnell, T. Schick, A. Żuk. *On a question of Atiyah.* C. R. Acad. Sci. Paris **331** (2000), 663–668.
 - **[Context]** G. Gardam. *A counterexample to the unit conjecture for group rings.* Annals of Mathematics **194** (2021), 967–979. [DOI](https://doi.org/10.4007/annals.2021.194.3.9)
 - **[Context]** I. Agol. *The virtual Haken conjecture.* Documenta Mathematica **18** (2013), 1045–1087.
+- **[SOTA]** Dominik Kirstein, Christian Kremer, Wolfgang Lück. *Some problems and conjectures about 𝐿²-invariants.* 2025. — [DOI](https://doi.org/10.1090/conm/816/16349)
+- **[SOTA]** Sam P. Fisher, Pablo Sánchez-Peralta. *Division rings for group algebras of virtually compact special groups and 3-manifold groups.* 2024. — [DOI](https://doi.org/10.4171/jca/89)
 
 ## 10. Worked Example / Concrete Special Case
 

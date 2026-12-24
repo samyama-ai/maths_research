@@ -4,10 +4,11 @@ title: "Infinitude of Wall-Sun-Sun Primes"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Infinitude of Wall-Sun-Sun Primes
@@ -77,8 +78,8 @@ The gap between current knowledge and a full resolution of the conjecture is two
 
 ## 9. Key References
 
-- **[Foundational]** Wall, D. D. *Fibonacci Series Modulo m.* American Mathematical Monthly, 1960.
-- **[Foundational]** Sun, Z.-H. and Sun, Z.-W. *Fibonacci numbers and Fermat's last theorem.* Acta Arithmetica, 1992.
+- **[Foundational]** Wall, D. D. *Fibonacci Series Modulo m.* American Mathematical Monthly, 1960. [DOI](https://doi.org/10.1080/00029890.1960.11989541)
+- **[Foundational]** Sun, Z.-H. and Sun, Z.-W. *Fibonacci numbers and Fermat's last theorem.* Acta Arithmetica, 1992. [DOI](https://doi.org/10.4064/aa-60-4-371-388)
 - **[SOTA / Recent]** Dorais, F. G. and Klyve, D. *A Wieferich Prime Search up to $6.7 \times 10^{15}$.* Journal of Integer Sequences, 2011.
 - **[SOTA / Recent]** McIntosh, R. J. and Roettger, E. L. *A search for Fibonacci-Wieferich and Wolstenholme primes.* Mathematics of Computation, 2007. [DOI](https://doi.org/10.1090/s0025-5718-07-01955-2)
 - **[Survey]** Ribenboim, P. *My Numbers, My Friends: Popular Lectures on Number Theory.* Springer-Verlag, 2000. [DOI](https://doi.org/10.2307/3621797)

@@ -4,10 +4,11 @@ title: "Survival Probability of Branching Random Walks with Selection"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Survival Probability of Branching Random Walks with Selection
@@ -87,7 +88,7 @@ Crossing it requires a *sharp* description of the rate at which the near-critica
 
 For $N$-BRW the analogous gap is between $\Theta(\log^{-2}N)$-type theorems for restricted step laws and the conjectured full expansion $v_N=v_c-\frac{\pi^2\chi}{2}\big[(\log N+3\log\log N)^{-2}+O(\log^{-3}N)\big]$ for general laws with exponential moments.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Sharp prefactors via spine and Yaglom-type methods.** Groups in Paris (LPSM/Sorbonne; Shi, Aïdékon and collaborators), Bath/Warwick, and Vienna (Maillard) push spine decompositions and Yaglom limits for critical killed BRW toward constant-level precision. *(frontier — verify)*
 - **Genealogy beyond Bolthausen–Sznitman.** Refined coalescent approximations with $(\log N)^{-1}$ corrections; work connecting $N$-BRW genealogies to the Brunet–Derrida universality class in continuous state space. *(frontier — verify)*
@@ -95,6 +96,8 @@ For $N$-BRW the analogous gap is between $\Theta(\log^{-2}N)$-type theorems for 
 - **Heavy tails and non-universality.** Extending Bérard–Maillard to intermediate tail classes (stretched exponentials), where the crossover between the $\log^{-2}N$ law and stable behaviour occurs.
 - **Large deviations.** Derrida–Shi's programme on slower/faster deviations of BBM maxima under selection or coalescence, giving rate functions that encode the same $\sqrt\epsilon$ scaling.
 - **Numerics.** High-precision simulation of $N$ up to $10^{12}$-equivalents via the $Y$-functional and exponential-record representations, testing the $\epsilon^\alpha$ prefactor exponent. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Tourniaire (2024) on *A branching particle system as a model of semipushed fronts* ([DOI](https://doi.org/10.1214/24-aop1691)); and Maillard et al. (2024) on *Branching random walk with non‐local competition* ([DOI](https://doi.org/10.1112/jlms.12919)).
 
 ## 8. Future Work
 
@@ -106,23 +109,25 @@ For $N$-BRW the analogous gap is between $\Theta(\log^{-2}N)$-type theorems for 
 
 ## 9. Key References
 
-- **[Foundational]** H. Kesten. *Branching Brownian motion with absorption.* Stochastic Processes and their Applications 7 (1978), 9–47.
+- **[Foundational]** H. Kesten. *Branching Brownian motion with absorption.* Stochastic Processes and their Applications 7 (1978), 9–47. [DOI](https://doi.org/10.1016/0304-4149(78)90035-2)
 - **[Foundational]** J. D. Biggins, B. D. Lubachevsky, A. Shwartz, A. Weiss. *A branching random walk with a barrier.* Annals of Applied Probability 1 (1991), 573–581.
 - **[Foundational]** É. Brunet, B. Derrida. *Shift in the velocity of a front due to a cutoff.* Physical Review E 56 (1997), 2597–2604.
 - **[Foundational]** B. Derrida, D. Simon. *The survival probability of a branching random walk in presence of an absorbing wall.* Europhysics Letters 78 (2007), 60006.
 - **[Foundational]** D. Simon, B. Derrida. *Quasi-stationary regime of a branching random walk in presence of an absorbing wall.* Journal of Statistical Physics 131 (2008), 203–233.
-- **[Foundational]** É. Brunet, B. Derrida, A. H. Mueller, S. Munier. *Effect of selection on ancestry: an exactly soluble case and its phenomenological generalization.* Physical Review E 76 (2007), 041104.
-- **[SOTA]** J. Bérard, J.-B. Gouéré. *Brunet–Derrida behavior of branching-selection particle systems on the line.* Communications in Mathematical Physics 298 (2010), 323–342.
+- **[Foundational]** É. Brunet, B. Derrida, A. H. Mueller, S. Munier. *Effect of selection on ancestry: an exactly soluble case and its phenomenological generalization.* Physical Review E 76 (2007), 041104. [DOI](https://doi.org/10.1103/physreve.76.041104)
+- **[SOTA]** J. Bérard, J.-B. Gouéré. *Brunet–Derrida behavior of branching-selection particle systems on the line.* Communications in Mathematical Physics 298 (2010), 323–342. [DOI](https://doi.org/10.1007/s00220-010-1067-y)
 - **[SOTA]** N. Gantert, Y. Hu, Z. Shi. *Asymptotics for the survival probability in a killed branching random walk.* Annales de l'IHP Probabilités et Statistiques 47 (2011), 111–129.
 - **[SOTA]** E. Aïdékon, B. Jaffuel. *Survival of branching random walks with absorption.* Stochastic Processes and their Applications 121 (2011), 1901–1937.
-- **[SOTA]** J. Berestycki, N. Berestycki, J. Schweinsberg. *Survival of near-critical branching Brownian motion.* Journal of Statistical Physics 143 (2011), 833–854.
-- **[SOTA]** J. Berestycki, N. Berestycki, J. Schweinsberg. *The genealogy of branching Brownian motion with absorption.* Annals of Probability 41 (2013), 527–618.
+- **[SOTA]** J. Berestycki, N. Berestycki, J. Schweinsberg. *Survival of near-critical branching Brownian motion.* Journal of Statistical Physics 143 (2011), 833–854. [DOI](https://doi.org/10.1007/s10955-011-0224-9)
+- **[SOTA]** J. Berestycki, N. Berestycki, J. Schweinsberg. *The genealogy of branching Brownian motion with absorption.* Annals of Probability 41 (2013), 527–618. [DOI](https://doi.org/10.1214/11-aop728)
 - **[SOTA]** J. Bérard, P. Maillard. *The limiting process of N-particle branching random walk with polynomial tails.* Electronic Journal of Probability 19 (2014), paper 22.
 - **[SOTA]** P. Maillard. *Speed and fluctuations of N-particle branching Brownian motion with spatial selection.* Probability Theory and Related Fields 166 (2016), 1061–1173.
 - **[SOTA]** J. Schweinsberg. *Rigorous results for a population model with selection I: evolution of the population size; II: genealogy of the population.* Electronic Journal of Probability 22 (2017).
 - **[SOTA]** M. Pain. *Velocity of the $L$-branching Brownian motion.* Electronic Journal of Probability 21 (2016), paper 28.
-- **[Recent]** B. Derrida, Z. Shi. *Large deviations for the branching Brownian motion in presence of selection or coalescence.* Journal of Statistical Physics 163 (2016), 1285–1311.
-- **[Survey]** Z. Shi. *Branching Random Walks.* École d'Été de Probabilités de Saint-Flour XLII (2012), Lecture Notes in Mathematics 2151, Springer, 2015.
+- **[Recent]** B. Derrida, Z. Shi. *Large deviations for the branching Brownian motion in presence of selection or coalescence.* Journal of Statistical Physics 163 (2016), 1285–1311. [DOI](https://doi.org/10.1007/s10955-016-1522-z)
+- **[Survey]** Z. Shi. *Branching Random Walks.* École d'Été de Probabilités de Saint-Flour XLII (2012), Lecture Notes in Mathematics 2151, Springer, 2015. [DOI](https://doi.org/10.1007/978-3-319-25372-5)
+- **[SOTA]** Julie Tourniaire. *A branching particle system as a model of semipushed fronts.* 2024. — [DOI](https://doi.org/10.1214/24-aop1691)
+- **[SOTA]** Pascal Maillard, Sarah Penington. *Branching random walk with non‐local competition.* 2024. — [DOI](https://doi.org/10.1112/jlms.12919)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Exact Escape Rate on Galton-Watson Trees"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Exact Escape Rate on Galton-Watson Trees
@@ -84,12 +85,14 @@ Proved: existence, positivity threshold, $\lambda=1$ formula, $b$-ary formula, a
 
 The precise barrier is (2.1): one must either **solve the conductance RDE** for a non-degenerate $p$, or find a **second stationarity identity** for $\lambda \ne 1$ that plays the role degree-biasing plays at $\lambda = 1$ — e.g. an explicit cocycle or an entropy identity linking $\ell$, the dimension of harmonic measure, and the Hausdorff dimension $\log m$ of the boundary.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **RDE analysis.** Groups working on recursive distributional equations (Aldous–Bandyopadhyay school; INRIA/Paris and Oxford probability) study regularity and tail behaviour of solutions of (2.1); partial regularity of the law of $\mathcal{C}$ has been claimed for offspring laws with bounded support *(frontier — verify)*.
 - **Monotonicity at moderate bias.** Extensions of the Ben Arous–Fribergh–Sidoravicius method (NYU, Montréal) aim to lower $\lambda_0(p)$; the case $\lambda$ near $1$ is being attacked by Einstein-relation perturbation *(frontier — verify)*.
 - **Trapping and scaling limits.** Fractional-kinetics and Fontes–Isopi–Newman-type limits for the zero-speed regime on trees with leaves continue to be refined; connections to biased walks on supercritical percolation clusters of $\mathbb{Z}^d$ are the main motivation.
 - **Harmonic measure.** Dimension-drop questions ($\dim \mathbf{HARM} < \log m$) and the Curien–Le Gall analysis of harmonic measure on random trees supply the dual viewpoint on the same invariant measure.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Andrés et al. (2024) on *Biased random walk on dynamical percolation* ([DOI](https://doi.org/10.1214/23-aop1679)).
 
 ## 8. Future Work
 
@@ -101,20 +104,21 @@ The precise barrier is (2.1): one must either **solve the conductance RDE** for 
 
 ## 9. Key References
 
-- **[Foundational]** R. Lyons. *Random walks and percolation on trees.* Annals of Probability 18 (1990), 931–958.
+- **[Foundational]** R. Lyons. *Random walks and percolation on trees.* Annals of Probability 18 (1990), 931–958. [DOI](https://doi.org/10.1214/aop/1176990730)
 - **[Foundational]** R. Lyons, R. Pemantle. *Random walk in a random environment and first-passage percolation on trees.* Annals of Probability 20 (1992), 125–136.
-- **[Foundational]** R. Lyons, R. Pemantle, Y. Peres. *Ergodic theory on Galton–Watson trees: speed of random walk and dimension of harmonic measure.* Ergodic Theory and Dynamical Systems 15 (1995), 593–619.
-- **[Foundational]** R. Lyons, R. Pemantle, Y. Peres. *Biased random walks on Galton–Watson trees.* Probability Theory and Related Fields 106 (1996), 249–264.
-- **[Survey]** R. Lyons, R. Pemantle, Y. Peres. *Unsolved problems concerning random walks on trees.* In *Classical and Modern Branching Processes*, IMA Vol. Math. Appl. 84, Springer, 1997, 223–237.
-- **[Survey / Book]** R. Lyons with Y. Peres. *Probability on Trees and Networks.* Cambridge University Press, 2016.
+- **[Foundational]** R. Lyons, R. Pemantle, Y. Peres. *Ergodic theory on Galton–Watson trees: speed of random walk and dimension of harmonic measure.* Ergodic Theory and Dynamical Systems 15 (1995), 593–619. [DOI](https://doi.org/10.1017/s0143385700008543)
+- **[Foundational]** R. Lyons, R. Pemantle, Y. Peres. *Biased random walks on Galton–Watson trees.* Probability Theory and Related Fields 106 (1996), 249–264. [DOI](https://doi.org/10.1007/s004400050064)
+- **[Survey]** R. Lyons, R. Pemantle, Y. Peres. *Unsolved problems concerning random walks on trees.* In *Classical and Modern Branching Processes*, IMA Vol. Math. Appl. 84, Springer, 1997, 223–237. [DOI](https://doi.org/10.1007/978-1-4612-1862-3_18)
+- **[Survey / Book]** R. Lyons with Y. Peres. *Probability on Trees and Networks.* Cambridge University Press, 2016. [DOI](https://doi.org/10.1017/9781316672815)
 - **[Survey]** O. Zeitouni. *Random walks in random environment.* Lecture Notes in Mathematics 1837 (École d'Été de Probabilités de Saint-Flour XXXI), Springer, 2004.
 - **[SOTA]** E. Aïdékon. *Speed of the biased random walk on a Galton–Watson tree.* Probability Theory and Related Fields 159 (2014), 597–617.
-- **[SOTA]** G. Ben Arous, A. Fribergh, N. Gantert, A. Hammond. *Biased random walks on Galton–Watson trees with leaves.* Annals of Probability 40 (2012), 280–338.
-- **[SOTA]** G. Ben Arous, A. Fribergh, V. Sidoravicius. *Lyons–Pemantle–Peres monotonicity problem for high biases.* Communications on Pure and Applied Mathematics 67 (2014), 519–530.
-- **[SOTA]** Y. Peres, O. Zeitouni. *A central limit theorem for biased random walks on Galton–Watson trees.* Probability Theory and Related Fields 140 (2008), 595–629.
-- **[SOTA]** G. Ben Arous, Y. Hu, S. Olla, O. Zeitouni. *Einstein relation for biased random walk on Galton–Watson trees.* Annales de l'IHP Probabilités et Statistiques 49 (2013), 698–721.
-- **[Recent]** A. Dembo, N. Sun. *Central limit theorem for biased random walk on multi-type Galton–Watson trees.* Electronic Journal of Probability 17 (2012), paper 75.
-- **[Recent]** A. Bowditch. *A quenched central limit theorem for biased random walks on supercritical Galton–Watson trees.* Journal of Applied Probability 55 (2018), 610–626.
+- **[SOTA]** G. Ben Arous, A. Fribergh, N. Gantert, A. Hammond. *Biased random walks on Galton–Watson trees with leaves.* Annals of Probability 40 (2012), 280–338. [DOI](https://doi.org/10.1214/10-aop620)
+- **[SOTA]** G. Ben Arous, A. Fribergh, V. Sidoravicius. *Lyons–Pemantle–Peres monotonicity problem for high biases.* Communications on Pure and Applied Mathematics 67 (2014), 519–530. [DOI](https://doi.org/10.1002/cpa.21505)
+- **[SOTA]** Y. Peres, O. Zeitouni. *A central limit theorem for biased random walks on Galton–Watson trees.* Probability Theory and Related Fields 140 (2008), 595–629. [DOI](https://doi.org/10.1007/s00440-007-0077-y)
+- **[SOTA]** G. Ben Arous, Y. Hu, S. Olla, O. Zeitouni. *Einstein relation for biased random walk on Galton–Watson trees.* Annales de l'IHP Probabilités et Statistiques 49 (2013), 698–721. [DOI](https://doi.org/10.1214/12-aihp486)
+- **[Recent]** A. Dembo, N. Sun. *Central limit theorem for biased random walk on multi-type Galton–Watson trees.* Electronic Journal of Probability 17 (2012), paper 75. [DOI](https://doi.org/10.1214/ejp.v17-2294)
+- **[Recent]** A. Bowditch. *A quenched central limit theorem for biased random walks on supercritical Galton–Watson trees.* Journal of Applied Probability 55 (2018), 610–626. [DOI](https://doi.org/10.1017/jpr.2018.38)
+- **[SOTA]** Sebastián Andrés, Nina Gantert, et al.. *Biased random walk on dynamical percolation.* 2024. — [DOI](https://doi.org/10.1214/23-aop1679)
 
 ## 10. Worked Example / Concrete Special Case
 

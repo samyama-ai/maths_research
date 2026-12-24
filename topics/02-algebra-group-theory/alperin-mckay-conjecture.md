@@ -4,10 +4,11 @@ title: "Alperin-McKay Conjecture"
 topic: 02-algebra-group-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Alperin-McKay Conjecture
@@ -93,13 +94,15 @@ The reduction theorem converts the conjecture into a finite (but enormous) check
 
 The remaining gap is precisely: **iAM for blocks of quasi-simple groups of Lie type at odd primes $\ell \neq p$ (non-defining characteristic), especially non-unipotent and quasi-isolated blocks at bad primes, with full equivariance under the outer automorphism group and correct behaviour on central characters.** The parallel McKay statement was reached by Cabanes–Späth via a "$\ell$-adic" parametrisation of $\mathrm{Irr}_{\ell'}$ of $N$ and a character-triple argument; upgrading that argument block-wise requires tracking which height-zero characters lie in a given block $B$ — a condition invisible to the McKay-level bookkeeping.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Späth's school (Bergische Universität Wuppertal).** Systematic verification of iAM and its Galois-equivariant strengthening; Cabanes–Späth's McKay machinery is being adapted to blocks. *(frontier — verify)*
 - **Ruhstorfer (Wuppertal/Kaiserslautern).** Jordan decomposition for AM; extension of the $p=2$ argument to odd primes via $\ell$-adic cohomology of Deligne–Lusztig varieties and Bonnafé–Dat–Rouquier equivalences.
 - **Malle, Navarro, Schaeffer Fry, Tiep.** Post-BHZ programme: consequences and refinements (Galois–AM, Isaacs–Navarro congruences, characterisations of defect groups from character degrees).
 - **Linckelmann, Kessar (City, University of London).** Structural finiteness (Donovan's conjecture, block invariant bounds) that would make block-by-block verification of small defect uniform.
 - **Computational.** GAP character-table library and CHEVIE checks for sporadic and small Lie-type groups; Sambale's classification programme for blocks of small defect.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Rossi (2025) on *A reduction theorem for the Character Triple Conjecture* ([DOI](https://doi.org/10.1112/plms.70090)); and Martínez et al. (2026) on *The Alperin weight conjecture and the Glauberman correspondence via character triples* ([DOI](https://doi.org/10.2140/ant.2026.20.333)).
 
 ## 8. Future Work
 
@@ -111,22 +114,24 @@ The remaining gap is precisely: **iAM for blocks of quasi-simple groups of Lie t
 
 ## 9. Key References
 
-- **[Foundational]** J. L. Alperin. *The main problem of block theory.* In: Proceedings of the Conference on Finite Groups (Park City, Utah, 1975), Academic Press, 1976, pp. 341–356.
-- **[Foundational]** J. McKay. *Irreducible representations of odd degree.* Journal of Algebra 20 (1972), 416–418.
-- **[Foundational]** E. C. Dade. *Blocks with cyclic defect groups.* Annals of Mathematics 84 (1966), 20–48.
+- **[Foundational]** J. L. Alperin. *The main problem of block theory.* In: Proceedings of the Conference on Finite Groups (Park City, Utah, 1975), Academic Press, 1976, pp. 341–356. [DOI](https://doi.org/10.1016/b978-0-12-633650-4.50025-4)
+- **[Foundational]** J. McKay. *Irreducible representations of odd degree.* Journal of Algebra 20 (1972), 416–418. [DOI](https://doi.org/10.1016/0021-8693(72)90066-x)
+- **[Foundational]** E. C. Dade. *Blocks with cyclic defect groups.* Annals of Mathematics 84 (1966), 20–48. [DOI](https://doi.org/10.2307/1970529)
 - **[Foundational]** T. Okuyama, M. Wajima. *Character correspondence and $p$-blocks of $p$-solvable groups.* Osaka Journal of Mathematics 17 (1980), 801–806.
-- **[Foundational]** J. B. Olsson. *McKay numbers and heights of characters.* Mathematica Scandinavica 38 (1976), 25–42.
+- **[Foundational]** J. B. Olsson. *McKay numbers and heights of characters.* Mathematica Scandinavica 38 (1976), 25–42. [DOI](https://doi.org/10.7146/math.scand.a-11614)
 - **[Foundational]** M. Broué. *Isométries parfaites, types de blocs, catégories dérivées.* Astérisque 181–182 (1990), 61–92.
-- **[Key]** M. Isaacs, G. Malle, G. Navarro. *A reduction theorem for the McKay conjecture.* Inventiones Mathematicae 170 (2007), 33–101.
-- **[Key]** B. Späth. *A reduction theorem for the Alperin–McKay conjecture.* Journal für die reine und angewandte Mathematik 680 (2013), 153–189.
-- **[Key]** D. Craven, C. W. Eaton, R. Kessar, M. Linckelmann. *The structure of blocks with a Klein four defect group.* Mathematische Zeitschrift 268 (2011), 441–476.
-- **[Key]** R. Kessar, G. Malle. *Quasi-isolated blocks and Brauer's height zero conjecture.* Annals of Mathematics 178 (2013), 321–384.
-- **[SOTA / Recent]** L. Ruhstorfer. *Jordan decomposition for the Alperin–McKay conjecture.* Advances in Mathematics 394 (2022), 108031.
+- **[Key]** M. Isaacs, G. Malle, G. Navarro. *A reduction theorem for the McKay conjecture.* Inventiones Mathematicae 170 (2007), 33–101. [DOI](https://doi.org/10.1007/s00222-007-0057-y)
+- **[Key]** B. Späth. *A reduction theorem for the Alperin–McKay conjecture.* Journal für die reine und angewandte Mathematik 680 (2013), 153–189. [DOI](https://doi.org/10.1515/crelle.2012.035)
+- **[Key]** D. Craven, C. W. Eaton, R. Kessar, M. Linckelmann. *The structure of blocks with a Klein four defect group.* Mathematische Zeitschrift 268 (2011), 441–476. [DOI](https://doi.org/10.1007/s00209-010-0679-4)
+- **[Key]** R. Kessar, G. Malle. *Quasi-isolated blocks and Brauer's height zero conjecture.* Annals of Mathematics 178 (2013), 321–384. [DOI](https://doi.org/10.4007/annals.2013.178.1.6)
+- **[SOTA / Recent]** L. Ruhstorfer. *Jordan decomposition for the Alperin–McKay conjecture.* Advances in Mathematics 394 (2022), 108031. [DOI](https://doi.org/10.1016/j.aim.2021.108031)
 - **[SOTA / Recent]** L. Ruhstorfer. *The Alperin–McKay conjecture for the prime 2.* arXiv:2204.06373 (2022).
-- **[SOTA / Recent]** G. Malle, G. Navarro, A. A. Schaeffer Fry, P. H. Tiep. *Brauer's Height Zero Conjecture.* Annals of Mathematics 200 (2024), 557–608.
-- **[SOTA / Recent]** M. Cabanes, B. Späth. *The McKay conjecture on character degrees.* arXiv preprint, 2024.
-- **[Survey]** G. Navarro. *Character Theory and the McKay Conjecture.* Cambridge Studies in Advanced Mathematics 175, Cambridge University Press, 2018.
-- **[Survey]** B. Sambale. *Blocks of Finite Groups and Their Invariants.* Lecture Notes in Mathematics 2127, Springer, 2014.
+- **[SOTA / Recent]** G. Malle, G. Navarro, A. A. Schaeffer Fry, P. H. Tiep. *Brauer's Height Zero Conjecture.* Annals of Mathematics 200 (2024), 557–608. [DOI](https://doi.org/10.4007/annals.2024.200.2.4)
+- **[SOTA / Recent]** M. Cabanes, B. Späth. *The McKay conjecture on character degrees.* arXiv preprint, 2024. [DOI](https://doi.org/10.4007/annals.2026.203.3.5)
+- **[Survey]** G. Navarro. *Character Theory and the McKay Conjecture.* Cambridge Studies in Advanced Mathematics 175, Cambridge University Press, 2018. [DOI](https://doi.org/10.1017/9781108552790)
+- **[Survey]** B. Sambale. *Blocks of Finite Groups and Their Invariants.* Lecture Notes in Mathematics 2127, Springer, 2014. [DOI](https://doi.org/10.1007/978-3-319-12006-5)
+- **[SOTA]** Damiano Rossi. *A reduction theorem for the Character Triple Conjecture.* 2025. — [DOI](https://doi.org/10.1112/plms.70090)
+- **[SOTA]** J. Miquel Martínez, Noelia Rizo, Damiano Rossi. *The Alperin weight conjecture and the Glauberman correspondence via character triples.* 2026. — [DOI](https://doi.org/10.2140/ant.2026.20.333)
 
 ## 10. Worked Example / Concrete Special Case
 

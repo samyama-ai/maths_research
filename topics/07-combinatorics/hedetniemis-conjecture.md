@@ -4,10 +4,11 @@ title: "Hedetniemi's Conjecture"
 topic: 07-combinatorics
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hedetniemi's Conjecture
@@ -92,12 +93,14 @@ The precise remaining boundary has two components.
 1. **The threshold.** Determine the least $n_0$ with $f(n_0)<n_0$. Currently $5\le n_0\le 14$. Closing this needs either an El-Zahar–Sauer-style argument for $K_5$ — i.e. showing $\chi(K_5^{H})\le 5$ forces $H\to K_5$ — or a counterexample construction whose parameters survive at $n=5$.
 2. **Boundedness.** Decide whether $\sup_n f(n)<\infty$. By Poljak's theorem the answer is either "$f(n)\le 9$ for all $n$" or "$f(n)\to\infty$"; no method currently distinguishes these. Equivalently: is there a fixed $c$ and graphs $G_k,H_k$ with $\chi(G_k),\chi(H_k)\to\infty$ but $\chi(G_k\times H_k)\le c$?
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Quantitative Shitov programme** (Tardif, Zhu, and collaborators in Canada/Taiwan/China). Systematic reduction of counterexample size: $10^{10000}\to 125\to 14$. Further reductions target $n=10$ and below; each step replaces a probabilistic estimate with an explicit gadget. *(frontier — verify)*
 - **Growth rate of $n-f(n)$.** Attempts to show the defect is unbounded, which would rule out $f$ being bounded by a fixed small constant in a strong sense. No unconditional result yet.
 - **Multiplicativity beyond cliques.** Classifying multiplicative graphs — circular cliques, Kneser graphs, graphs with loops — remains active; the failure for $K_n$ makes the classification question sharper rather than moot.
 - **Directed and fractional analogues.** The digraph version (Poljak–Rödl arc-chromatic connection) and generalisations to constraint-satisfaction/homomorphism dualities are studied by the CSP-complexity community (Wrochna, Brandts, Bulín), where "multiplicativity" corresponds to a promise-CSP hardness gadget property. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhu (2025) on *A survey on Hedetniemi’s conjecture* ([DOI](https://doi.org/10.1016/j.cosrev.2025.100794)).
 
 ## 8. Future Work
 
@@ -108,17 +111,18 @@ The precise remaining boundary has two components.
 
 ## 9. Key References
 
-- **[Foundational]** S. T. Hedetniemi. *Homomorphisms of graphs and automata.* Technical Report 03105-44-T, University of Michigan, 1966.
+- **[Foundational]** S. T. Hedetniemi. *Homomorphisms of graphs and automata.* Technical Report 03105-44-T, University of Michigan, 1966. [DOI](https://doi.org/10.7302/14840)
 - **[Foundational]** M. El-Zahar and N. Sauer. *The chromatic number of the product of two 4-chromatic graphs is 4.* Combinatorica **5** (1985), 121–126.
 - **[Foundational]** S. Poljak and V. Rödl. *On the arc-chromatic number of a digraph.* Journal of Combinatorial Theory, Series B **31** (1981), 190–198.
 - **[Foundational]** S. Poljak. *Coloring digraphs by iterated antichains.* Commentationes Mathematicae Universitatis Carolinae **32** (1991), 209–212.
 - **[SOTA]** Y. Shitov. *Counterexamples to Hedetniemi's conjecture.* Annals of Mathematics **190** (2019), 663–667.
-- **[SOTA]** X. Zhu. *Relatively small counterexamples to Hedetniemi's conjecture.* Journal of Combinatorial Theory, Series B **146** (2021), 141–150.
-- **[SOTA]** C. Tardif. *The chromatic number of the product of 14-chromatic graphs can be 13.* Combinatorica **43** (2023).
-- **[Related]** X. Zhu. *The fractional version of Hedetniemi's conjecture is true.* European Journal of Combinatorics **32** (2011), 1168–1175.
+- **[SOTA]** X. Zhu. *Relatively small counterexamples to Hedetniemi's conjecture.* Journal of Combinatorial Theory, Series B **146** (2021), 141–150. [DOI](https://doi.org/10.1016/j.jctb.2020.09.005)
+- **[SOTA]** C. Tardif. *The chromatic number of the product of 14-chromatic graphs can be 13.* Combinatorica **43** (2023). [DOI](https://doi.org/10.1007/s00493-021-4781-5)
+- **[Related]** X. Zhu. *The fractional version of Hedetniemi's conjecture is true.* European Journal of Combinatorics **32** (2011), 1168–1175. [DOI](https://doi.org/10.1016/j.ejc.2011.03.004)
 - **[Survey]** N. Sauer. *Hedetniemi's conjecture — a survey.* Discrete Mathematics **229** (2001), 261–292.
 - **[Survey]** C. Tardif. *Hedetniemi's conjecture, 40 years later.* Graph Theory Notes of New York **54** (2008), 46–57.
-- **[Book]** P. Hell and J. Nešetřil. *Graphs and Homomorphisms.* Oxford University Press, 2004.
+- **[Book]** P. Hell and J. Nešetřil. *Graphs and Homomorphisms.* Oxford University Press, 2004. [DOI](https://doi.org/10.1093/acprof:oso/9780198528173.001.0001)
+- **[SOTA]** Xuding Zhu. *A survey on Hedetniemi’s conjecture.* 2025. — [DOI](https://doi.org/10.1016/j.cosrev.2025.100794)
 
 ## 10. Worked Example / Concrete Special Case
 

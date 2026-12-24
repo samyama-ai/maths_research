@@ -4,10 +4,11 @@ title: "Caccetta-Häggkvist Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Caccetta-Häggkvist Conjecture
@@ -101,13 +102,15 @@ For $k=3$ the entire gap is the interval
 $$\alpha\in[\,1/3,\;0.3465\,],\qquad 0.3465-1/3\approx 0.0132 .$$
 Concretely: no known theorem excludes a triangle-free digraph with $\delta^+ = 0.34n$. For general $k$ the gap is the difference between $\lceil n/r\rceil + 73$ (proved) and $\lceil n/r\rceil$ (conjectured), which is vacuous when $n/r$ is large but is the whole content when $k=n/r$ is a fixed small integer — i.e. for $r\ge 6$ and $k\in\{3,4,\dots\}$ nothing exact is known. The single step to be crossed: a tight-by-construction argument showing that in a triangle-free digraph, the local independence of every $N^+(v)$ propagates to a global out-degree deficit, with no loss beyond the $C_{3r+1}$ configuration.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Higher-order flag algebras and directed limits.** Extensions of the Hladký–Král'–Norin SDP with additional structural flags and symmetry reductions; the bottleneck is SDP size growth and rounding to exact rational certificates. *(frontier — verify)* No published improvement on $0.3465$ has been confirmed.
 - **Rainbow/colourful reformulations.** Following Aharoni et al. (2020), work continues on rainbow versions of Mantel and Turán-type theorems as a route to the $k=3$ case; groups associated with Aharoni (Technion), Šámal (Charles University) and DeVos (SFU) are active here.
 - **Second-neighbourhood programme.** Improvements to the Chen–Shen–Yuster constant $\gamma\approx 0.657$ and proofs of SNC for further classes (digraphs with small independence number, oriented graphs of bounded degree). *(frontier — verify)*
 - **Chudnovsky–Seymour–Sullivan line.** Successive improvements of $\beta\le c\,\gamma$ for triangle-free digraphs below $c=0.88$.
 - **Computer-assisted exhaustive search.** Verification of the conjecture for all digraphs up to modest $n$ and structured families (circulants, Cayley digraphs of small groups) via SAT/ILP encodings.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Mingchang (2026) on *An additive-four bound for directed girth* ([DOI](https://doi.org/10.5281/zenodo.24892099)); and Xiang (2026) on *Improved Out-Degree Density Thresholds for the Caccetta–Häggkvist Conjecture via Exact-Rational Order-6 Flag Algebra Certificates* ([DOI](https://doi.org/10.5281/zenodo.24792730)).
 
 ## 8. Future Work
 
@@ -120,22 +123,24 @@ Concretely: no known theorem excludes a triangle-free digraph with $\delta^+ = 0
 ## 9. Key References
 
 - **[Foundational]** L. Caccetta and R. Häggkvist. *On minimal digraphs with given girth.* Congressus Numerantium XXI (Proc. 9th S.E. Conf. on Combinatorics, Graph Theory and Computing), 181–187, 1978.
-- **[Foundational]** V. Chvátal and E. Szemerédi. *Short cycles in directed graphs.* Journal of Combinatorial Theory, Series B 35(3):323–327, 1983.
+- **[Foundational]** V. Chvátal and E. Szemerédi. *Short cycles in directed graphs.* Journal of Combinatorial Theory, Series B 35(3):323–327, 1983. [DOI](https://doi.org/10.1016/0095-8956(83)90059-x)
 - **[Partial case]** C. T. Hoàng and B. Reed. *A note on short cycles in digraphs.* Discrete Mathematics 66(1–2):103–107, 1987.
-- **[Partial case]** Y. O. Hamidoune. *A note on minimal directed graphs with given girth.* Journal of Combinatorial Theory, Series B 43(3):343–348, 1987.
+- **[Partial case]** Y. O. Hamidoune. *A note on minimal directed graphs with given girth.* Journal of Combinatorial Theory, Series B 43(3):343–348, 1987. [DOI](https://doi.org/10.1016/0095-8956(87)90009-8)
 - **[Method]** J. A. Bondy. *Counting subgraphs: a new approach to the Caccetta–Häggkvist conjecture.* Discrete Mathematics 165/166:71–80, 1997.
-- **[Bound]** J. Shen. *Directed triangles in digraphs.* Journal of Combinatorial Theory, Series B 74(2):405–407, 1998.
-- **[Bound]** J. Shen. *On the girth of digraphs.* Discrete Mathematics 211(1–3):167–181, 2000.
+- **[Bound]** J. Shen. *Directed triangles in digraphs.* Journal of Combinatorial Theory, Series B 74(2):405–407, 1998. [DOI](https://doi.org/10.1006/jctb.1998.1839)
+- **[Bound]** J. Shen. *On the girth of digraphs.* Discrete Mathematics 211(1–3):167–181, 2000. [DOI](https://doi.org/10.1016/s0012-365x(99)00323-4)
 - **[Bound]** J. Shen. *On the Caccetta–Häggkvist conjecture.* Graphs and Combinatorics 18(3):645–654, 2002.
-- **[Bound]** P. Hamburger, P. Haxell and A. Kostochka. *On directed triangles in digraphs.* Electronic Journal of Combinatorics 14(1), Note 19, 2007.
-- **[SOTA]** J. Hladký, D. Král' and S. Norin. *Counting flags in triangle-free digraphs.* Combinatorica 37(1):49–76, 2017.
+- **[Bound]** P. Hamburger, P. Haxell and A. Kostochka. *On directed triangles in digraphs.* Electronic Journal of Combinatorics 14(1), Note 19, 2007. [DOI](https://doi.org/10.37236/1020)
+- **[SOTA]** J. Hladký, D. Král' and S. Norin. *Counting flags in triangle-free digraphs.* Combinatorica 37(1):49–76, 2017. [DOI](https://doi.org/10.1007/s00493-015-2662-5)
 - **[SOTA]** A. Razborov. *On the Caccetta–Häggkvist conjecture with forbidden subgraphs.* Journal of Graph Theory 74(2):236–248, 2013.
-- **[Related]** M. Chudnovsky, P. Seymour and B. Sullivan. *Cycles in dense digraphs.* Combinatorica 28(1):1–18, 2008.
-- **[Related]** G. Chen, J. Shen and R. Yuster. *Second neighborhood via first neighborhood in digraphs.* Annals of Combinatorics 7(1):15–20, 2003.
+- **[Related]** M. Chudnovsky, P. Seymour and B. Sullivan. *Cycles in dense digraphs.* Combinatorica 28(1):1–18, 2008. [DOI](https://doi.org/10.1007/s00493-008-2331-z)
+- **[Related]** G. Chen, J. Shen and R. Yuster. *Second neighborhood via first neighborhood in digraphs.* Annals of Combinatorics 7(1):15–20, 2003. [DOI](https://doi.org/10.1007/s000260300001)
 - **[Related]** D. C. Fisher. *Squaring a tournament: a proof of Dean's conjecture.* Journal of Graph Theory 23(1):43–48, 1996.
 - **[Related]** R. Aharoni, M. DeVos, S. González Hermosillo de la Maza, A. Montejano and R. Šámal. *A rainbow version of Mantel's theorem.* Advances in Combinatorics, 2020:2.
 - **[Survey]** B. D. Sullivan. *A summary of problems and results related to the Caccetta–Häggkvist conjecture.* arXiv:math/0605646, 2006.
 - **[Book]** J. Bang-Jensen and G. Gutin. *Digraphs: Theory, Algorithms and Applications.* Springer, 2nd edition, 2009.
+- **[SOTA]** Liu Mingchang. *An additive-four bound for directed girth.* 2026. — [DOI](https://doi.org/10.5281/zenodo.24892099)
+- **[SOTA]** Chucheng Xiang. *Improved Out-Degree Density Thresholds for the Caccetta–Häggkvist Conjecture via Exact-Rational Order-6 Flag Algebra Certificates.* 2026. — [DOI](https://doi.org/10.5281/zenodo.24792730)
 
 ## 10. Worked Example / Concrete Special Case
 

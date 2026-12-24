@@ -4,10 +4,11 @@ title: "Composite Knot Crossing Number Conjecture"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Composite Knot Crossing Number Conjecture
@@ -85,12 +86,14 @@ Proven: additivity when both summands lie in a class where a *diagrammatic* inva
 
 Wanted: the same for arbitrary summands. The precise missing step is a **sharp additive lower bound**: an invariant $L$ with $L \le c$ universally, $L$ additive under $\\#$, and $L$ within $o(c)$ of $c$. Equivalently, one must upgrade Lackenby's constant from $1/152$ to $1$. Every known proof of the constant-factor bound counts intersections of the composite sphere with a sweep-out of a diagram-induced handle structure, and each of the several "wasteful" steps (Euler-characteristic bookkeeping, normalization of the thin position, discarding non-essential product regions) costs a multiplicative factor. Closing the gap requires either a loss-free version of this counting, or an entirely new certificate of diagram minimality valid for non-adequate knots.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Improving Lackenby's constant.** Refinements of the thin-position/normal-surface argument aiming to replace $1/152$ by a small explicit fraction such as $1/5$ or $1/2$ have circulated in preprint form *(frontier — verify)*. No published proof of a constant near $1$ exists.
 - **Khovanov-homological width bounds.** Groups at Warwick, Bonn and Regensburg study whether homological width or $sl_N$-homology support gives an additive-and-sharper substitute for $\operatorname{span}V$; Khovanov homology of a connected sum is a tensor product over the base ring, so additivity of any width-type invariant is automatic — the open half is sharpness against $c$ *(frontier — verify)*.
 - **Census asymptotics.** Following Malyutin, work on whether hyperbolic knots are generic by crossing number is now understood as constraining additivity: a proof of genericity would disprove additivity for *some* pair. This raises the possibility that the conjecture is false, contrary to classical expectation.
 - **Machine-assisted search.** Reinforcement-learning and SAT/ILP diagram-simplification pipelines (Burton's *Regina*, knot-tabulation groups at Monash and Sydney) test composite diagrams of tabulated summands up to ~24 crossings for cheaper representatives; nothing sub-additive found *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Prisa et al. (2026) on *Turk’s head knots and links: A survey* ([DOI](https://doi.org/10.1016/j.exmath.2026.125777)).
 
 ## 8. Future Work
 
@@ -112,11 +115,12 @@ Wanted: the same for arbitrary summands. The precise missing step is a **sharp a
 - **[Key partial result]** H. Gruber. *Estimates for the minimal crossing number.* Preprint, arXiv:math/0303273, 2003.
 - **[SOTA]** M. Lackenby. *The crossing number of composite knots.* Journal of Topology 2(4), 747–768, 2009. [DOI](https://doi.org/10.1112/jtopol/jtp028)
 - **[SOTA]** M. Lackenby. *The crossing number of satellite knots.* Algebraic & Geometric Topology 14(4), 2379–2409, 2014. [DOI](https://doi.org/10.2140/agt.2014.14.2379)
-- **[SOTA]** A. V. Malyutin. *On the question of genericity of hyperbolic knots.* International Mathematics Research Notices, 2020.
-- **[Computational]** B. A. Burton. *The next 350 million knots.* Proceedings of the 36th International Symposium on Computational Geometry (SoCG), 2020.
+- **[SOTA]** A. V. Malyutin. *On the question of genericity of hyperbolic knots.* International Mathematics Research Notices, 2020. [DOI](https://doi.org/10.1093/imrn/rny220)
+- **[Computational]** B. A. Burton. *The next 350 million knots.* Proceedings of the 36th International Symposium on Computational Geometry (SoCG), 2020. [DOI](https://doi.org/10.4230/lipics.socg.2020.25)
 - **[Survey]** C. C. Adams. *The Knot Book.* American Mathematical Society, 2004.
-- **[Survey]** P. Cromwell. *Knots and Links.* Cambridge University Press, 2004.
-- **[Problem list]** R. Kirby (ed.). *Problems in Low-Dimensional Topology.* AMS/IP Studies in Advanced Mathematics 2.2, 1997 (Problem 1.67).
+- **[Survey]** P. Cromwell. *Knots and Links.* Cambridge University Press, 2004. [DOI](https://doi.org/10.1090/chel/346)
+- **[Problem list]** R. Kirby (ed.). *Problems in Low-Dimensional Topology.* AMS/IP Studies in Advanced Mathematics 2.2, 1997 (Problem 1.67). [DOI](https://doi.org/10.1090/amsip/002.2/02)
+- **[SOTA]** Alessio Di Prisa, Oğuz Şavk. *Turk’s head knots and links: A survey.* 2026. — [DOI](https://doi.org/10.1016/j.exmath.2026.125777)
 
 ## 10. Worked Example / Concrete Special Case
 

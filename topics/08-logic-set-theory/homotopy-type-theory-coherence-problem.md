@@ -4,10 +4,11 @@ title: "Homotopy Type Theory Coherence Problem"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Homotopy Type Theory Coherence Problem
@@ -81,13 +82,15 @@ Precisely: we can strictify (i) presentable homotopy theories, using classical s
 2. a strictification for **non-presentable** settings, chiefly elementary $\infty$-toposes, where no model category is available;
 3. an **invariance theorem**: the assignment $\mathcal{M}\mapsto$ (strict model) is functorial and equivalence-invariant, so that "HoTT is the internal language of $\infty$-toposes" becomes a theorem rather than a program.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Internal-language conjectures.** Work extending Kapulkin–Lumsdaine's homotopy theory of type theories toward a full equivalence between a homotopy theory of type theories and one of locally cartesian closed $(\infty,1)$-categories. Groups: Western Ontario (Kapulkin), Stockholm/Nottingham (Lumsdaine, Kraus), Aarhus (Gratzer, Birkedal). *(frontier — verify)*
 - **Synthetic Tait computability and internal-language methods** (Sterling, Angiuli, Gratzer): normalization and canonicity proofs presented as constructions in a glued topos, reducing coherence bookkeeping to sheaf-theoretic arguments.
 - **Higher observational type theory** (Altenkirch, Kaposi, Shulman and collaborators): identity types defined by recursion on type structure, aiming at strict computation rules that dissolve some coherence obligations. *(frontier — verify)*
 - **Bocquet–Kaposi–Sattler**-style coherence theorems: replacing strict equalities in a type theory by equivalences, giving general "internal sameness is enough" statements.
 - **Elementary $\infty$-topos program** (Rasekh, Shulman): axiomatics of elementary $\infty$-toposes and the search for object classifiers that strictify.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ahrens et al. (2025) on *The Univalence Principle* ([DOI](https://doi.org/10.1090/memo/1541)); and Nguyen et al. (2025) on *∞-type theories* ([DOI](https://doi.org/10.21136/hs.2025.04)).
 
 ## 8. Future Work
 
@@ -99,21 +102,23 @@ Precisely: we can strictify (i) presentable homotopy theories, using classical s
 
 ## 9. Key References
 
-- **[Foundational]** Martin Hofmann, Thomas Streicher. *The groupoid interpretation of type theory.* In *Twenty-Five Years of Constructive Type Theory*, Oxford University Press, 1998.
-- **[Foundational]** Martin Hofmann. *On the interpretation of type theory in locally cartesian closed categories.* CSL 1994, LNCS 933, Springer, 1995.
-- **[Foundational]** John Cartmell. *Generalised algebraic theories and contextual categories.* Annals of Pure and Applied Logic 32, 1986.
-- **[Foundational]** The Univalent Foundations Program. *Homotopy Type Theory: Univalent Foundations of Mathematics.* Institute for Advanced Study, 2013.
-- **[SOTA]** Peter LeFanu Lumsdaine, Michael A. Warren. *The local universes model: an overlooked coherence construction for dependent type theories.* ACM Transactions on Computational Logic 16(3), 2015.
-- **[SOTA]** Chris Kapulkin, Peter LeFanu Lumsdaine. *The simplicial model of univalent foundations (after Voevodsky).* Journal of the European Mathematical Society 23(6), 2021.
+- **[Foundational]** Martin Hofmann, Thomas Streicher. *The groupoid interpretation of type theory.* In *Twenty-Five Years of Constructive Type Theory*, Oxford University Press, 1998. [DOI](https://doi.org/10.1093/oso/9780198501275.003.0008)
+- **[Foundational]** Martin Hofmann. *On the interpretation of type theory in locally cartesian closed categories.* CSL 1994, LNCS 933, Springer, 1995. [DOI](https://doi.org/10.1007/bfb0022273)
+- **[Foundational]** John Cartmell. *Generalised algebraic theories and contextual categories.* Annals of Pure and Applied Logic 32, 1986. [DOI](https://doi.org/10.1016/0168-0072(86)90053-9)
+- **[Foundational]** The Univalent Foundations Program. *Homotopy Type Theory: Univalent Foundations of Mathematics.* Institute for Advanced Study, 2013. [arXiv:1308.0729](https://arxiv.org/abs/1308.0729)
+- **[SOTA]** Peter LeFanu Lumsdaine, Michael A. Warren. *The local universes model: an overlooked coherence construction for dependent type theories.* ACM Transactions on Computational Logic 16(3), 2015. [DOI](https://doi.org/10.1145/2754931)
+- **[SOTA]** Chris Kapulkin, Peter LeFanu Lumsdaine. *The simplicial model of univalent foundations (after Voevodsky).* Journal of the European Mathematical Society 23(6), 2021. [DOI](https://doi.org/10.4171/jems/1050)
 - **[SOTA]** Michael Shulman. *All $(\infty,1)$-toposes have strict univalent universes.* arXiv:1904.07004, 2019.
-- **[SOTA]** Michael Shulman. *Univalence for inverse diagrams and homotopy canonicity.* Mathematical Structures in Computer Science 25(5), 2015.
+- **[SOTA]** Michael Shulman. *Univalence for inverse diagrams and homotopy canonicity.* Mathematical Structures in Computer Science 25(5), 2015. [DOI](https://doi.org/10.1017/s0960129514000565)
 - **[SOTA]** Cyril Cohen, Thierry Coquand, Simon Huber, Anders Mörtberg. *Cubical Type Theory: a constructive interpretation of the univalence axiom.* TYPES 2015, LIPIcs, 2018.
-- **[SOTA]** Danil Annenkov, Paolo Capriotti, Nicolai Kraus, Christian Sattler. *Two-level type theory and applications.* Mathematical Structures in Computer Science 33(8), 2023.
-- **[SOTA]** Chris Kapulkin, Peter LeFanu Lumsdaine. *The homotopy theory of type theories.* Advances in Mathematics 337, 2018.
-- **[SOTA]** Steve Awodey. *Natural models of homotopy type theory.* Mathematical Structures in Computer Science 28(2), 2018.
-- **[Survey]** Pierre-Louis Curien, Richard Garner, Martin Hofmann. *Revisiting the categorical interpretation of dependent type theory.* Theoretical Computer Science 546, 2014.
-- **[Survey]** Hugo Herbelin. *A dependently-typed construction of semi-simplicial types.* Mathematical Structures in Computer Science 25(5), 2015.
+- **[SOTA]** Danil Annenkov, Paolo Capriotti, Nicolai Kraus, Christian Sattler. *Two-level type theory and applications.* Mathematical Structures in Computer Science 33(8), 2023. [DOI](https://doi.org/10.1017/s0960129523000130)
+- **[SOTA]** Chris Kapulkin, Peter LeFanu Lumsdaine. *The homotopy theory of type theories.* Advances in Mathematics 337, 2018. [DOI](https://doi.org/10.1016/j.aim.2018.08.003)
+- **[SOTA]** Steve Awodey. *Natural models of homotopy type theory.* Mathematical Structures in Computer Science 28(2), 2018. [DOI](https://doi.org/10.1017/s0960129516000268)
+- **[Survey]** Pierre-Louis Curien, Richard Garner, Martin Hofmann. *Revisiting the categorical interpretation of dependent type theory.* Theoretical Computer Science 546, 2014. [DOI](https://doi.org/10.1016/j.tcs.2014.03.003)
+- **[Survey]** Hugo Herbelin. *A dependently-typed construction of semi-simplicial types.* Mathematical Structures in Computer Science 25(5), 2015. [DOI](https://doi.org/10.1017/s0960129514000528)
 - **[Survey]** Benno van den Berg, Richard Garner. *Types are weak $\omega$-groupoids.* Proceedings of the London Mathematical Society 102(2), 2011.
+- **[SOTA]** Benedikt Ahrens, Paige Randall North, et al.. *The Univalence Principle.* 2025. — [DOI](https://doi.org/10.1090/memo/1541)
+- **[SOTA]** Hoang Kim Nguyen, Taichi Uemura. *∞-type theories.* 2025. — [DOI](https://doi.org/10.21136/hs.2025.04)
 
 ## 10. Worked Example / Concrete Special Case
 

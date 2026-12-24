@@ -4,10 +4,11 @@ title: "Krzyz Conjecture"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Krzyż Conjecture
@@ -98,13 +99,15 @@ $$\Big|\sum_{k=2}^{n}\frac{(-1)^k}{k!}\sum_{j_1+\cdots+j_k=n}c_{j_1}\cdots c_{j_
 
 cannot push $|a_n|$ past the value $2t e^{-t}\big|_{t=1}$ achieved by the single-atom, $n$-fold-symmetric configuration. Equivalently: prove that the maximiser of a degree-$n$ polynomial over the Carathéodory moment body is always the $n$-fold symmetric point-mass configuration — a rigidity statement for which no $n$-uniform argument exists.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Hardy-space / operator reformulations.** The Martín–Sawyer–Uriarte-Tuero–Vukotić line recasts the bound as an inequality for Hankel- or Toeplitz-type forms associated with $\log(1/f)$, hoping for a positivity certificate valid for all $n$. Active in Madrid (UAM) and Michigan State. *(frontier — verify)*
 - **Semidefinite / moment relaxations.** Lasserre-hierarchy relaxations of the trigonometric-moment problem attached to (2.1) give numerically sharp upper bounds for $n\le 10$–$12$; converting a numerical SDP certificate into an exact rational one, and finding an $n$-uniform hierarchy level, is the open computational goal. *(frontier — verify)*
 - **Löwner-theoretic attacks.** Reformulation via controlled Löwner–Kufarev evolutions in the non-vanishing class, searching for a de Branges-style monotone functional.
 - **Extremal-measure rigidity.** Refining HSZ's result that the extremal Herglotz measure is singular towards "the extremal measure has at most $n$ atoms, equally spaced" — the conjecture would follow from this plus the $n$-fold symmetric computation.
 - Periodic announcements of full proofs circulate on preprint servers; none has been accepted by a refereed journal. Treat any claim of a general proof as unverified.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ступин (2024) on *A new method of estimation of moduli of initial Taylor coefficients on the class of bounded non-vanishing functions* ([DOI](https://doi.org/10.20310/2686-9667-2024-29-145-98-120)); and Ступин (2025) on *Sharp estimate of the third coefficient for bounded non-vanishing holomorphic functions with real coefficients* ([DOI](https://doi.org/10.20310/2686-9667-2025-30-149-79-92)).
 
 ## 8. Future Work
 
@@ -126,6 +129,8 @@ cannot push $|a_n|$ past the value $2t e^{-t}\big|_{t=1}$ achieved by the single
 - **[Survey]** D. V. Prokhorov. *Coefficients of holomorphic functions.* Journal of Mathematical Sciences 106 (2001), 3518–3544. [DOI](https://doi.org/10.1023/a:1011975914158)
 - **[Background]** P. L. Duren. *Theory of $H^p$ Spaces.* Academic Press, 1970.
 - **[Background]** Ch. Pommerenke. *Univalent Functions.* Vandenhoeck & Ruprecht, Göttingen, 1975 (Carathéodory class, Herglotz representation).
+- **[SOTA]** Денис Ступин. *A new method of estimation of moduli of initial Taylor coefficients on the class of bounded non-vanishing functions.* 2024. — [DOI](https://doi.org/10.20310/2686-9667-2024-29-145-98-120)
+- **[SOTA]** Денис Ступин. *Sharp estimate of the third coefficient for bounded non-vanishing holomorphic functions with real coefficients.* 2025. — [DOI](https://doi.org/10.20310/2686-9667-2025-30-149-79-92)
 
 ## 10. Worked Example / Concrete Special Case
 

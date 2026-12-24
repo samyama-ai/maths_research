@@ -4,10 +4,11 @@ title: "Fox Trapezoidal Conjecture"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Fox Trapezoidal Conjecture
@@ -92,7 +93,7 @@ Leading researchers suggest three primary pathways toward a full resolution:
 - **[Foundational]** Hartley, R. I. *On two-bridged knot polynomials*. Journal of the Australian Mathematical Society, 28(2), 241-249, 1979. [DOI](https://doi.org/10.1017/s1446788700015743)
 - **[SOTA / Recent]** Ozsváth, P., & Szabó, Z. *Heegaard Floer homology and alternating knots*. Geometry & Topology, 7(1), 225-254, 2003. [DOI](https://doi.org/10.2140/gt.2003.7.225)
 - **[SOTA / Recent]** Stoimenow, A. *On the coefficients of the Alexander polynomial*. Journal of Topology, 2005.
-- **[SOTA / Recent]** Hafner, P., Mészáros, K., & Vidinas, A. *Lorentzian polynomials and the Fox Trapezoidal Conjecture for special alternating links*. arXiv:2311.17135, 2023.
+- **[SOTA / Recent]** Hafner, E., Mészáros, K., & Vidinas, A. *On Fox's trapezoidal conjecture*. [arXiv:2406.08662](https://arxiv.org/abs/2406.08662), 2024. [DOI](https://doi.org/10.1007/978-3-031-72913-3_3)
 
 ## 10. Worked Example / Concrete Special Case
 

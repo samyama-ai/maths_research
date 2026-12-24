@@ -4,10 +4,11 @@ title: "Lenstra-Pomerance-Wagstaff Conjecture"
 topic: 01-number-theory
 status: empirically-supported
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Lenstra-Pomerance-Wagstaff Conjecture
@@ -116,13 +117,15 @@ $$
 
 on average over $p \le x$ with an *unconditional* Mertens-type estimate valid uniformly for moduli $2p$ against $y = 2^{p/2}$, together with a sieve that converts this product into a genuine prime count. No known technique does either half. Even the far weaker statement $\mathcal{M}(x) \to \infty$ is open, and so is its negation-adjacent partner: infinitely many composite $M_p$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **GIMPS.** Distributed testing continues past $p \approx 1.4\times10^8$, now GPU-dominated (Durant's 2024 find used a cloud GPU network). Priorities: extending the double-checked verified range and closing gaps below $10^8$ with PRP + Gerbicz–Pietrzak certificates, which give cheap verifiable proofs of PRP tests. *(frontier — verify)*
 - **Heuristic refinement.** Work in the Bateman–Horn / Chebotarev-heuristic tradition on second-order terms and on the variance of $\mathcal{M}(x)$ (is the count Poisson with mean $2.5695\log x$, or over-dispersed?). The observed excess of 52 over the predicted $\approx 48$ is well inside Poisson noise.
 - **Divisors of $2^n-1$.** Ongoing work on the multiplicative structure of $2^n-1$ — number of prime divisors, squarefree-ness (open even for a single case: no $p$ with $M_p$ non-squarefree is known), Wieferich-type criteria — from the Cunningham Project and from Diophantine-approximation groups following Stewart.
 - **abc-conditional results.** Silverman-style arguments (abc $\Rightarrow$ infinitely many non-Wieferich primes) show what a strong Diophantine hypothesis buys; extending this to counting Mersenne primes remains out of reach.
 - **Institutions.** Purdue (Wagstaff, Cunningham Project), Dartmouth (Pomerance), Leiden (Lenstra school), Waterloo (Stewart), plus the GIMPS/Mersenne Research Inc. community.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kovač et al. (2026) on *On the Number of Divisors of Mersenne Numbers* ([DOI](https://doi.org/10.1080/10586458.2026.2636060)).
 
 ## 8. Future Work
 
@@ -144,9 +147,10 @@ on average over $p \le x$ with an *unconditional* Mertens-type estimate valid un
 - **[SOTA / Structural]** C. L. Stewart. *On divisors of Fermat, Fibonacci, Lucas and Lehmer numbers.* Proceedings of the London Mathematical Society **35** (1977), 425–447. [DOI](https://doi.org/10.1112/plms/s3-35.3.425)
 - **[Structural]** A. Schinzel. *On primitive prime factors of $a^n-b^n$.* Proceedings of the Cambridge Philosophical Society **58** (1962), 555–562.
 - **[Conditional]** J. H. Silverman. *Wieferich's criterion and the abc-conjecture.* Journal of Number Theory **30** (1988), 226–237.
-- **[Survey]** R. K. Guy. *Unsolved Problems in Number Theory*, 3rd ed., Springer, 2004, Section A3.
+- **[Survey]** R. K. Guy. *Unsolved Problems in Number Theory*, 3rd ed., Springer, 2004, Section A3. [DOI](https://doi.org/10.1017/s0025557200178817)
 - **[Survey]** R. Crandall, C. Pomerance. *Prime Numbers: A Computational Perspective*, 2nd ed., Springer, 2005, Chapters 1 and 4.
 - **[Survey]** P. Ribenboim. *The New Book of Prime Number Records*, Springer, 1996. [DOI](https://doi.org/10.1007/978-1-4612-0759-7)
+- **[SOTA]** Vjekoslav Kovač, Florian Luca. *On the Number of Divisors of Mersenne Numbers.* 2026. — [DOI](https://doi.org/10.1080/10586458.2026.2636060)
 
 ## 10. Worked Example / Concrete Special Case
 

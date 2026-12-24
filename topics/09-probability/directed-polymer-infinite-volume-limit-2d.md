@@ -4,10 +4,11 @@ title: "Infinite Volume Limit for 2D Directed Polymers"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Infinite Volume Limit for 2D Directed Polymers
@@ -80,13 +81,15 @@ To cross this gap, mathematicians must formulate a purely probabilistic robustne
 $$ \mathbb{P} \left( \forall x,y, \lim_{n \to \infty} \left[ \log Z_{x, v_n} - \log Z_{y, v_n} \right] \text{ exists and forms a curl-free field} \right) = 1 $$
 without relying on exact stationary representations of the field.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Active research follows several tracks, mostly anchored by the Busemann process framework developed heavily at the University of Utah (Seppäläinen, Rassoul-Agha) and Wisconsin-Madison. 
 
 1. **Coalescence of Paths:** Bates and Chatterjee have explored the coalescence of polymer paths. Current methodologies attempt to show that for general bounded environments, two semi-infinite polymer paths with the same asymptotic direction $\theta$ must intersect and coalesce almost surely in finite time.
 2. **Coupling to the Directed Landscape:** The Virág school is attempting to show that macroscopic geometric features of the general discrete model couple tightly enough to the Directed Landscape to inherit its strict concavity.
 3. **Uniform Strict Concavity:** * (frontier — verify) * Recent preprints suggest techniques leveraging chaotic expansion and concentration of measure to bound the curvature of $g(\theta)$ away from zero for specific classes of compactly supported, bounded continuous environments.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zygouras (2024) on *Directed polymers in a random environment: A review of the phase transitions* ([DOI](https://doi.org/10.1016/j.spa.2024.104431)); and Barraquand et al. (2024) on *KPZ exponents for the half-space log-gamma polymer* ([DOI](https://doi.org/10.1007/s00440-024-01324-x)).
 
 ## 8. Future Work
 
@@ -97,11 +100,13 @@ Leading mathematicians suggest the following open pathways:
 
 ## 9. Key References
 
-- **[Foundational]** Huse, D. A., & Henley, C. L. *Pinning and roughening of domain walls in Ising systems due to random impurities*. Physical Review Letters, 1985.
+- **[Foundational]** Huse, D. A., & Henley, C. L. *Pinning and roughening of domain walls in Ising systems due to random impurities*. Physical Review Letters, 1985. [DOI](https://doi.org/10.1103/physrevlett.54.2708)
 - **[Foundational]** Imbrie, J. Z., & Spencer, T. *Directed polymers in a random environment*. Journal of Statistical Physics, 1988.
-- **[SOTA / Recent]** Dauvergne, C., Ortmann, J., & Virág, B. *The directed landscape*. Acta Mathematica, 2022.
+- **[SOTA / Recent]** Dauvergne, C., Ortmann, J., & Virág, B. *The directed landscape*. Acta Mathematica, 2022. [DOI](https://doi.org/10.4310/acta.2022.v229.n2.a1)
 - **[SOTA / Recent]** Janjigian, C., Rassoul-Agha, F., & Seppäläinen, T. *Busemann functions and joint distributions for directed polymers*. Annals of Probability, 2019.
-- **[Survey]** Comets, F. *Directed Polymers in Random Environments*. Springer Lecture Notes in Mathematics 2175, 2017.
+- **[Survey]** Comets, F. *Directed Polymers in Random Environments*. Springer Lecture Notes in Mathematics 2175, 2017. [DOI](https://doi.org/10.1007/978-3-319-50487-2)
+- **[SOTA]** Nikos Zygouras. *Directed polymers in a random environment: A review of the phase transitions.* 2024. — [DOI](https://doi.org/10.1016/j.spa.2024.104431)
+- **[SOTA]** Guillaume Barraquand, Ivan Corwin, Sayan Das. *KPZ exponents for the half-space log-gamma polymer.* 2024. — [DOI](https://doi.org/10.1007/s00440-024-01324-x)
 
 ## 10. Worked Example / Concrete Special Case
 

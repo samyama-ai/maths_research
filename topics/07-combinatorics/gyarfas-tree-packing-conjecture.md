@@ -4,10 +4,11 @@ title: "Gyárfás' Tree Packing Conjecture"
 topic: 07-combinatorics
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Gyárfás' Tree Packing Conjecture
@@ -92,13 +93,15 @@ The precise barrier is **an exact packing method insensitive to maximum degree**
 2. An absorber whose reservoir tolerates high-degree residual edges, so that $o(n^2)$ leftover edges can be redistributed when the remaining trees are stars.
 3. Control of the interaction: a proof must handle sequences that mix bounded-degree trees (where current tools work) with stars (where the recursion of Section 2 works) — no framework currently spans both regimes at once.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Birmingham / Warwick / Heidelberg (Kühn, Osthus, Joos, Kim, Montgomery).** Extending approximate-decomposition blow-up machinery to trees of degree $n^{o(1)}$, and to host graphs that are only quasirandom. *(frontier — verify)* Announced progress raising the admissible degree bound from $O(1)$ to $n^{c}$ for small $c$.
 - **LSE / FU Berlin / Hamburg (Allen, Böttcher, Clemens, Taraz).** The degeneracy-plus-leaves route: replacing $\Delta \le D$ with $d(T)\le D$ and $L(T)\ge \alpha n$, then trying to weaken the leaf hypothesis toward $L(T) \ge n^{1-o(1)}$.
 - **Oxford / ETH (Pokrovskiy, Sudakov, Keevash, Staden).** Transporting Ringel-conjecture technology — random greedy tree embeddings with rainbow structure, and Ringel's conjecture in quasirandom hosts — to the multi-tree setting.
 - **Star-heavy exact analysis.** The recursion "if $T_n$ is a star, delete its centre" gives a clean induction; work is ongoing on hybrid sequences where a bounded number of stars appear at arbitrary positions. *(frontier — verify)*
 - **Computation.** Exhaustive verification remains limited by the super-exponential number of sequences ($\prod_i t_i$, where $t_i$ counts trees on $i$ vertices); SAT/ILP formulations have been used for spot checks at moderate $n$ rather than complete ranges. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Keevash et al. (2025) on *Ringel’s tree packing conjecture in quasirandom graphs* ([DOI](https://doi.org/10.4171/jems/1604)); and Sudakov (2026) on *Restricted subgraphs of edge-colored graphs and applications* ([DOI](https://doi.org/10.4171/9ecm/3)).
 
 ## 8. Future Work
 
@@ -111,19 +114,21 @@ The precise barrier is **an exact packing method insensitive to maximum degree**
 ## 9. Key References
 
 - **[Foundational]** A. Gyárfás, J. Lehel. *Packing trees of different order into $K_n$.* Combinatorics (Proc. Fifth Hungarian Colloq., Keszthely 1976), Colloq. Math. Soc. János Bolyai 18, North-Holland, 1978, 463–469.
-- **[Foundational]** B. Bollobás. *Some remarks on packing trees.* Discrete Mathematics 46 (1983), 203–204.
-- **[Foundational]** P. C. Fishburn. *Packing graphs with odd and even trees.* Journal of Graph Theory 7 (1983), 369–383.
-- **[Foundational]** A. M. Hobbs, B. A. Bourgeois, J. Kasiraj. *Packing trees in complete graphs.* Discrete Mathematics 67 (1987), 27–42.
+- **[Foundational]** B. Bollobás. *Some remarks on packing trees.* Discrete Mathematics 46 (1983), 203–204. [DOI](https://doi.org/10.1016/0012-365x(83)90254-6)
+- **[Foundational]** P. C. Fishburn. *Packing graphs with odd and even trees.* Journal of Graph Theory 7 (1983), 369–383. [DOI](https://doi.org/10.1002/jgt.3190070309)
+- **[Foundational]** A. M. Hobbs, B. A. Bourgeois, J. Kasiraj. *Packing trees in complete graphs.* Discrete Mathematics 67 (1987), 27–42. [DOI](https://doi.org/10.1016/0012-365x(87)90164-6)
 - **[Partial]** J. Balogh, C. Palmer. *On the tree packing conjecture.* SIAM Journal on Discrete Mathematics 27 (2013), 1995–2006.
-- **[Partial]** J. Böttcher, J. Hladký, D. Piguet, A. Taraz. *An approximate version of the tree packing conjecture.* Israel Journal of Mathematics 211 (2016), 191–221.
-- **[SOTA]** F. Joos, J. Kim, D. Kühn, D. Osthus. *Optimal packings of bounded degree trees.* Journal of the European Mathematical Society 21 (2019), 3573–3647.
-- **[SOTA / Tools]** J. Kim, D. Kühn, D. Osthus, M. Tyomkyn. *A blow-up lemma for approximate decompositions.* Transactions of the American Mathematical Society 371 (2019), 4655–4742.
+- **[Partial]** J. Böttcher, J. Hladký, D. Piguet, A. Taraz. *An approximate version of the tree packing conjecture.* Israel Journal of Mathematics 211 (2016), 191–221. [DOI](https://doi.org/10.1007/s11856-015-1277-2)
+- **[SOTA]** F. Joos, J. Kim, D. Kühn, D. Osthus. *Optimal packings of bounded degree trees.* Journal of the European Mathematical Society 21 (2019), 3573–3647. [DOI](https://doi.org/10.4171/jems/909)
+- **[SOTA / Tools]** J. Kim, D. Kühn, D. Osthus, M. Tyomkyn. *A blow-up lemma for approximate decompositions.* Transactions of the American Mathematical Society 371 (2019), 4655–4742. [DOI](https://doi.org/10.1090/tran/7411)
 - **[SOTA / Related]** R. Montgomery, A. Pokrovskiy, B. Sudakov. *A proof of Ringel's conjecture.* Geometric and Functional Analysis 31 (2021), 663–720.
-- **[Related]** S. Messuti, V. Rödl, M. Schacht. *Packing minor-closed families of graphs into complete graphs.* Journal of Combinatorial Theory Series B 119 (2016), 245–265.
-- **[Related]** A. Ferber, C. Lee, F. Mousset. *Packing spanning graphs from separable families.* Israel Journal of Mathematics 219 (2017), 959–982.
-- **[Related]** A. Ferber, W. Samotij. *Packing trees of unbounded degrees in random graphs.* Journal of the London Mathematical Society 99 (2019), 653–677.
-- **[Preprint]** P. Allen, J. Böttcher, D. Clemens, A. Taraz. *Perfectly packing graphs with bounded degeneracy and many leaves.* arXiv:1906.11558, 2019.
-- **[Survey]** R. Yuster. *Combinatorial and computational aspects of graph packing and graph decomposition.* Computer Science Review 1 (2007), 12–26.
+- **[Related]** S. Messuti, V. Rödl, M. Schacht. *Packing minor-closed families of graphs into complete graphs.* Journal of Combinatorial Theory Series B 119 (2016), 245–265. [DOI](https://doi.org/10.1016/j.jctb.2016.03.003)
+- **[Related]** A. Ferber, C. Lee, F. Mousset. *Packing spanning graphs from separable families.* Israel Journal of Mathematics 219 (2017), 959–982. [DOI](https://doi.org/10.1007/s11856-017-1504-0)
+- **[Related]** A. Ferber, W. Samotij. *Packing trees of unbounded degrees in random graphs.* Journal of the London Mathematical Society 99 (2019), 653–677. [DOI](https://doi.org/10.1112/jlms.12179)
+- **[Preprint]** P. Allen, J. Böttcher, D. Clemens, A. Taraz. *Perfectly packing graphs with bounded degeneracy and many leaves.* arXiv:1906.11558, 2019. [DOI](https://doi.org/10.1007/s11856-022-2447-7)
+- **[Survey]** R. Yuster. *Combinatorial and computational aspects of graph packing and graph decomposition.* Computer Science Review 1 (2007), 12–26. [DOI](https://doi.org/10.1016/j.cosrev.2007.07.002)
+- **[SOTA]** Peter Keevash, Katherine Staden. *Ringel’s tree packing conjecture in quasirandom graphs.* 2025. — [DOI](https://doi.org/10.4171/jems/1604)
+- **[SOTA]** Benny Sudakov. *Restricted subgraphs of edge-colored graphs and applications.* 2026. — [DOI](https://doi.org/10.4171/9ecm/3)
 
 ## 10. Worked Example / Concrete Special Case
 

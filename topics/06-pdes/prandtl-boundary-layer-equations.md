@@ -4,10 +4,11 @@ title: "Prandtl Boundary Layer Equations"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Prandtl Boundary Layer Equations
@@ -101,13 +102,15 @@ Precisely three fronts.
 
 The step to cross for (2): an a priori bound on the boundary-layer vorticity in the $\nu$-sublayer that is uniform in $\nu$ and uses only finite regularity — equivalently, ruling out the transient algebraic growth of order $\nu^{-1/4}$ that the linearized Navier–Stokes operator near a shear layer genuinely produces.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Gevrey optimality and hydrostatic analogues.** Gérard-Varet (Paris Cité), Masmoudi (NYU/NYUAD), Dietert (Jussieu): transfer of the Gevrey-$2$ method to hydrostatic Euler, MHD boundary layers (where a transverse magnetic field restores Sobolev well-posedness — Liu–Xie–Yang), and compressible layers.
 - **Instability and transition.** Grenier (ENS Lyon), Nguyen (Penn State): sharp Tollmien–Schlichting growth rates $\nu^{-1/4}$ and construction of Navier–Stokes solutions violating the Prandtl expansion. *(frontier — verify)* Recent work aims at instability for **monotone, spectrally stable** Euler data, which would show that Prandtl well-posedness does not imply expansion validity.
 - **Separation.** Wang–Zhang (Peking), Dalibard–Masmoudi: rigorous steady separation with adverse pressure gradient; the unsteady analogue remains partly numerical.
 - **Steady 3D and moving boundaries.** Iyer–Masmoudi program on steady Prandtl over a plate, including global-in-$x$ stability of Blasius and the Triple Deck.
 - **Data-driven/numerical.** High-precision Lagrangian computations of van Dommelen–Shen-type blow-up rates; spectral verification of the $\sqrt{|\xi|}$ growth law.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Iyer et al. (2026) on *Global inviscid limit of 2D, stationary Navier-Stokes and stability of Prandtl expansions* ([DOI](https://doi.org/10.1017/fmp.2026.10027)); and Iyer et al. (2024) on *Boundary Layer Expansions for the Stationary Navier-Stokes Equations* ([DOI](https://doi.org/10.15781/64dc-7z92)).
 
 ## 8. Future Work
 
@@ -120,21 +123,23 @@ The step to cross for (2): an a priori bound on the boundary-layer vorticity in 
 ## 9. Key References
 
 - **[Foundational]** L. Prandtl. *Über Flüssigkeitsbewegung bei sehr kleiner Reibung.* Verh. III. Int. Math.-Kongr., Heidelberg, 1904, pp. 484–491.
-- **[Foundational]** O. A. Oleinik, V. N. Samokhin. *Mathematical Models in Boundary Layer Theory.* Chapman & Hall/CRC, 1999.
+- **[Foundational]** O. A. Oleinik, V. N. Samokhin. *Mathematical Models in Boundary Layer Theory.* Chapman & Hall/CRC, 1999. [DOI](https://doi.org/10.1201/9780203749364)
 - **[Foundational]** M. Sammartino, R. E. Caflisch. *Zero viscosity limit for analytic solutions of the Navier–Stokes equation on a half-space, I & II.* Comm. Math. Phys. 192 (1998), 433–461 and 463–491.
-- **[Foundational]** T. Kato. *Remarks on zero viscosity limit for nonstationary Navier–Stokes flows with boundary.* In: Seminar on Nonlinear PDE, MSRI Publ. 2, Springer, 1984.
-- **[Key]** W. E, B. Engquist. *Blowup of solutions of the unsteady Prandtl's equation.* Comm. Pure Appl. Math. 50 (1997), 1287–1293.
-- **[Key]** D. Gérard-Varet, E. Dormy. *On the ill-posedness of the Prandtl equation.* J. Amer. Math. Soc. 23 (2010), 591–609.
-- **[Key]** R. Alexandre, Y.-G. Wang, C.-J. Xu, T. Yang. *Well-posedness of the Prandtl equation in Sobolev spaces.* J. Amer. Math. Soc. 28 (2015), 745–784.
-- **[Key]** N. Masmoudi, T. K. Wong. *Local-in-time existence and uniqueness of solutions to the Prandtl equations by energy methods.* Comm. Pure Appl. Math. 68 (2015), 1683–1741.
-- **[SOTA]** H. Dietert, D. Gérard-Varet. *Well-posedness of the Prandtl equations without any structural assumption.* Analysis & PDE 12 (2019), 1273–1297.
-- **[SOTA]** D. Gérard-Varet, N. Masmoudi. *Well-posedness for the Prandtl system without analyticity or monotonicity.* Ann. Sci. Éc. Norm. Supér. 48 (2015), 1273–1325.
-- **[SOTA]** Y. Maekawa. *On the inviscid limit problem of the vorticity equations for viscous incompressible flows in the half-plane.* Comm. Pure Appl. Math. 67 (2014), 1045–1128.
-- **[SOTA]** E. Grenier, T. Nguyen. *$L^\infty$ instability of Prandtl layers.* Annals of PDE 5 (2019), Article 18.
-- **[SOTA]** I. Kukavica, V. Vicol, F. Wang. *The van Dommelen and Shen singularity in the Prandtl equations.* Advances in Mathematics 307 (2017), 288–311.
-- **[Key]** C.-J. Liu, Y.-G. Wang, T. Yang. *On the ill-posedness of the Prandtl equations in three-dimensional space.* Arch. Ration. Mech. Anal. 220 (2016), 83–108.
+- **[Foundational]** T. Kato. *Remarks on zero viscosity limit for nonstationary Navier–Stokes flows with boundary.* In: Seminar on Nonlinear PDE, MSRI Publ. 2, Springer, 1984. [DOI](https://doi.org/10.1007/978-1-4612-1110-5_6)
+- **[Key]** W. E, B. Engquist. *Blowup of solutions of the unsteady Prandtl's equation.* Comm. Pure Appl. Math. 50 (1997), 1287–1293. [DOI](https://doi.org/10.1002/(sici)1097-0312(199712)50:12<1287::aid-cpa4>3.0.co;2-4)
+- **[Key]** D. Gérard-Varet, E. Dormy. *On the ill-posedness of the Prandtl equation.* J. Amer. Math. Soc. 23 (2010), 591–609. [DOI](https://doi.org/10.1090/s0894-0347-09-00652-3)
+- **[Key]** R. Alexandre, Y.-G. Wang, C.-J. Xu, T. Yang. *Well-posedness of the Prandtl equation in Sobolev spaces.* J. Amer. Math. Soc. 28 (2015), 745–784. [DOI](https://doi.org/10.1090/s0894-0347-2014-00813-4)
+- **[Key]** N. Masmoudi, T. K. Wong. *Local-in-time existence and uniqueness of solutions to the Prandtl equations by energy methods.* Comm. Pure Appl. Math. 68 (2015), 1683–1741. [DOI](https://doi.org/10.1002/cpa.21595)
+- **[SOTA]** H. Dietert, D. Gérard-Varet. *Well-posedness of the Prandtl equations without any structural assumption.* Analysis & PDE 12 (2019), 1273–1297. [DOI](https://doi.org/10.1007/s40818-019-0063-6)
+- **[SOTA]** D. Gérard-Varet, N. Masmoudi. *Well-posedness for the Prandtl system without analyticity or monotonicity.* Ann. Sci. Éc. Norm. Supér. 48 (2015), 1273–1325. [DOI](https://doi.org/10.24033/asens.2270)
+- **[SOTA]** Y. Maekawa. *On the inviscid limit problem of the vorticity equations for viscous incompressible flows in the half-plane.* Comm. Pure Appl. Math. 67 (2014), 1045–1128. [DOI](https://doi.org/10.1002/cpa.21516)
+- **[SOTA]** E. Grenier, T. Nguyen. *$L^\infty$ instability of Prandtl layers.* Annals of PDE 5 (2019), Article 18. [DOI](https://doi.org/10.1007/s40818-019-0074-3)
+- **[SOTA]** I. Kukavica, V. Vicol, F. Wang. *The van Dommelen and Shen singularity in the Prandtl equations.* Advances in Mathematics 307 (2017), 288–311. [DOI](https://doi.org/10.1016/j.aim.2016.11.013)
+- **[Key]** C.-J. Liu, Y.-G. Wang, T. Yang. *On the ill-posedness of the Prandtl equations in three-dimensional space.* Arch. Ration. Mech. Anal. 220 (2016), 83–108. [DOI](https://doi.org/10.1007/s00205-015-0927-1)
 - **[Survey]** D. Gérard-Varet, E. Dormy, M. Prestipino / D. Gérard-Varet, *Recent progress on the Prandtl equations*, and E. Grenier, *Boundary layers*, in: Handbook of Mathematical Fluid Dynamics, Vol. 3, North-Holland, 2004.
-- **[Survey]** Y. Maekawa, A. Mazzucato. *The inviscid limit and boundary layers for Navier–Stokes flows.* In: Handbook of Mathematical Analysis in Mechanics of Viscous Fluids, Springer, 2018.
+- **[Survey]** Y. Maekawa, A. Mazzucato. *The inviscid limit and boundary layers for Navier–Stokes flows.* In: Handbook of Mathematical Analysis in Mechanics of Viscous Fluids, Springer, 2018. [DOI](https://doi.org/10.1007/978-3-319-13344-7_15)
+- **[SOTA]** Sameer Iyer, Nader Masmoudi. *Global inviscid limit of 2D, stationary Navier-Stokes and stability of Prandtl expansions.* 2026. — [DOI](https://doi.org/10.1017/fmp.2026.10027)
+- **[SOTA]** Sameer Iyer, Nader Masmoudi. *Boundary Layer Expansions for the Stationary Navier-Stokes Equations.* 2024. — [DOI](https://doi.org/10.15781/64dc-7z92)
 
 ## 10. Worked Example / Concrete Special Case
 

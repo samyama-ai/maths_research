@@ -4,10 +4,11 @@ title: "Carmichael's Totient Function Conjecture"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Carmichael's Totient Function Conjecture
@@ -75,7 +76,7 @@ Leading number theorists suggest that an unconditional proof of Carmichael's con
 
 - **[Foundational]** Carmichael, R. D. *On Euler's $\phi$-function*. Bulletin of the American Mathematical Society, 1907.
 - **[Foundational]** Klee, V. L. *On a conjecture of Carmichael*. Bulletin of the American Mathematical Society, 1947. [DOI](https://doi.org/10.1090/s0002-9904-1947-08940-0)
-- **[SOTA / Recent]** Ford, K. *The number of solutions of $\phi(x) = m$*. Annals of Mathematics, 1999.
+- **[SOTA / Recent]** Ford, K. *The number of solutions of $\phi(x) = m$*. Annals of Mathematics, 1999. [arXiv:math/9907204](https://arxiv.org/abs/math/9907204)
 - **[SOTA / Recent]** Pomerance, C. *On Carmichael's conjecture*. Proceedings of the American Mathematical Society, 1974.
 - **[Survey]** Schlafly, A., and Wagon, S. *Carmichael's conjecture on the Euler function is valid below $10^{10^7}$*. Mathematics of Computation, 1994. [DOI](https://doi.org/10.2307/2153585)
 

@@ -4,10 +4,11 @@ title: "Continuous Local Search Hardness (CLS = PPAD ∩ PLS)"
 topic: 10-theoretical-cs
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Continuous Local Search Hardness (CLS = PPAD ∩ PLS)
@@ -93,12 +94,14 @@ Proven: $\mathrm{CLS}=\mathrm{EOPL}=\mathrm{PPAD}\cap\mathrm{PLS}$, with 2D grad
 2. **Hardness from standard assumptions.** Bridge the gap between "PPAD-hard from sub-exponential LWE" and "PPAD∩PLS-hard from iO". Missing ingredient: a cryptographic object whose security reduces to finding a local optimum of a monotone potential.
 3. **Structure above the collapse.** Is $\mathrm{PPAD}\cap\mathrm{PLS}$ closed under Turing reductions? Does it equal its own "unique-solution" variant? These are open even relative to oracles.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Oxford / EPFL / Liverpool (Hollender, Goldberg, Savani, Fearnley).** Extending the gradient-descent completeness programme to structured objectives: after the 2024 quadratic-program result, the target is KKT hardness under *sparsity* or *low-rank* restrictions on $Q$, and hardness for second-order stationary points. *(frontier — verify)*
 - **Proof complexity route (Göös, Robere, Pitassi, and collaborators).** Characterizing $\mathrm{TFNP}$ subclasses by propositional proof systems: $\mathrm{PLS} \leftrightarrow$ resolution, $\mathrm{PPADS} \leftrightarrow$ unary Nullstellensatz, $\mathrm{EOPL} \leftrightarrow$ "reversible resolution". Separating $\mathrm{UEOPL}$ would follow from an appropriate proof-system separation. *(frontier — verify)*
 - **MIT / Berkeley (Daskalakis, Rubinstein, Zampetakis).** $\mathrm{PPAD}\cap\mathrm{PLS}$ as the right home for min-max and GAN-style equilibrium computation; extending completeness to constrained min-max with smoothness and to online learning dynamics.
 - **Cryptography-meets-TFNP.** Post-2021 work on SNARGs for $\mathrm{P}$ has made $\mathrm{PPAD}$-hardness standard-assumption-based; several groups are attempting the $\mathrm{PLS}$ analogue via incrementally verifiable computation over monotone tapes. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Göös et al. (2024) on *Separations in Proof Complexity and TFNP* ([DOI](https://doi.org/10.1145/3663758)); and Chen et al. (2025) on *Computing a Fixed Point of Contraction Maps in Polynomial Queries* ([DOI](https://doi.org/10.1145/3744738)).
 
 ## 8. Future Work
 
@@ -110,21 +113,23 @@ Proven: $\mathrm{CLS}=\mathrm{EOPL}=\mathrm{PPAD}\cap\mathrm{PLS}$, with 2D grad
 
 ## 9. Key References
 
-- **[Foundational]** D. Johnson, C. Papadimitriou, M. Yannakakis. *How easy is local search?* Journal of Computer and System Sciences, 37(1):79–100, 1988.
-- **[Foundational]** C. Papadimitriou. *On the complexity of the parity argument and other inefficient proofs of existence.* JCSS, 48(3):498–532, 1994.
-- **[Foundational]** N. Megiddo, C. Papadimitriou. *On total functions, existence theorems and computational complexity.* Theoretical Computer Science, 81(2):317–324, 1991.
-- **[Foundational]** C. Daskalakis, C. Papadimitriou. *Continuous Local Search.* SODA 2011, pp. 790–804.
-- **[SOTA]** J. Fearnley, P. Goldberg, A. Hollender, R. Savani. *The Complexity of Gradient Descent: CLS = PPAD ∩ PLS.* STOC 2021; Journal of the ACM, 70(1), Article 7, 2023.
-- **[SOTA]** Y. Babichenko, A. Rubinstein. *Settling the complexity of Nash equilibrium in congestion games.* STOC 2021.
-- **[SOTA]** M. Göös, A. Hollender, S. Jain, G. Maystre, W. Pires, R. Robere, R. Tao. *Further Collapses in TFNP.* CCC 2022.
-- **[SOTA]** J. Fearnley, P. Goldberg, A. Hollender, R. Savani. *The Complexity of Computing KKT Solutions of Quadratic Programs.* STOC 2024.
-- **[Recent]** C. Daskalakis, S. Skoulakis, M. Zampetakis. *The complexity of constrained min-max optimization.* STOC 2021.
-- **[Recent]** C. Daskalakis, C. Tzamos, M. Zampetakis. *A converse to Banach's fixed point theorem and its CLS completeness.* STOC 2018.
-- **[Recent]** J. Fearnley, S. Gordon, R. Mehta, R. Savani. *Unique End of Potential Line.* ICALP 2019; JCSS, 114:1–35, 2020.
-- **[Recent]** P. Hubáček, E. Yogev. *Hardness of continuous local search: query complexity and cryptographic lower bounds.* SODA 2017; SIAM Journal on Computing, 49(6):1128–1172, 2020.
+- **[Foundational]** D. Johnson, C. Papadimitriou, M. Yannakakis. *How easy is local search?* Journal of Computer and System Sciences, 37(1):79–100, 1988. [DOI](https://doi.org/10.1016/0022-0000(88)90046-3)
+- **[Foundational]** C. Papadimitriou. *On the complexity of the parity argument and other inefficient proofs of existence.* JCSS, 48(3):498–532, 1994. [DOI](https://doi.org/10.1016/s0022-0000(05)80063-7)
+- **[Foundational]** N. Megiddo, C. Papadimitriou. *On total functions, existence theorems and computational complexity.* Theoretical Computer Science, 81(2):317–324, 1991. [DOI](https://doi.org/10.1016/0304-3975(91)90200-l)
+- **[Foundational]** C. Daskalakis, C. Papadimitriou. *Continuous Local Search.* SODA 2011, pp. 790–804. [DOI](https://doi.org/10.1137/1.9781611973082.62)
+- **[SOTA]** J. Fearnley, P. Goldberg, A. Hollender, R. Savani. *The Complexity of Gradient Descent: CLS = PPAD ∩ PLS.* STOC 2021; Journal of the ACM, 70(1), Article 7, 2023. [DOI](https://doi.org/10.1145/3568163)
+- **[SOTA]** Y. Babichenko, A. Rubinstein. *Settling the complexity of Nash equilibrium in congestion games.* STOC 2021. [DOI](https://doi.org/10.1137/21m1430042)
+- **[SOTA]** M. Göös, A. Hollender, S. Jain, G. Maystre, W. Pires, R. Robere, R. Tao. *Further Collapses in TFNP.* CCC 2022. [DOI](https://doi.org/10.4230/lipics.ccc.2022.33)
+- **[SOTA]** J. Fearnley, P. Goldberg, A. Hollender, R. Savani. *The Complexity of Computing KKT Solutions of Quadratic Programs.* STOC 2024. [DOI](https://doi.org/10.1145/3745017)
+- **[Recent]** C. Daskalakis, S. Skoulakis, M. Zampetakis. *The complexity of constrained min-max optimization.* STOC 2021. [DOI](https://doi.org/10.1145/3406325.3451125)
+- **[Recent]** C. Daskalakis, C. Tzamos, M. Zampetakis. *A converse to Banach's fixed point theorem and its CLS completeness.* STOC 2018. [DOI](https://doi.org/10.1145/3188745.3188968)
+- **[Recent]** J. Fearnley, S. Gordon, R. Mehta, R. Savani. *Unique End of Potential Line.* ICALP 2019; JCSS, 114:1–35, 2020. [DOI](https://doi.org/10.1016/j.jcss.2020.05.007)
+- **[Recent]** P. Hubáček, E. Yogev. *Hardness of continuous local search: query complexity and cryptographic lower bounds.* SODA 2017; SIAM Journal on Computing, 49(6):1128–1172, 2020. [DOI](https://doi.org/10.1137/17m1118014)
 - **[Recent]** A. R. Choudhuri, P. Hubáček, C. Kamath, K. Pietrzak, A. Rosen, G. Rothblum. *Finding a Nash equilibrium is no easier than breaking Fiat-Shamir.* STOC 2019.
-- **[Separations]** P. Beame, S. Cook, J. Edmonds, R. Impagliazzo, T. Pitassi. *The relative complexity of NP search problems.* JCSS, 57(1):3–19, 1998.
+- **[Separations]** P. Beame, S. Cook, J. Edmonds, R. Impagliazzo, T. Pitassi. *The relative complexity of NP search problems.* JCSS, 57(1):3–19, 1998. [DOI](https://doi.org/10.1006/jcss.1998.1575)
 - **[Survey]** A. Hollender. *Structural Results for Total Search Complexity Classes with Applications to Game Theory and Optimization.* PhD thesis, University of Oxford, 2021.
+- **[SOTA]** Mika Göös, Alexandros Hollender, et al.. *Separations in Proof Complexity and TFNP.* 2024. — [DOI](https://doi.org/10.1145/3663758)
+- **[SOTA]** Xi Chen, Yuhao Li, Mihalis Yannakakis. *Computing a Fixed Point of Contraction Maps in Polynomial Queries.* 2025. — [DOI](https://doi.org/10.1145/3744738)
 
 ## 10. Worked Example / Concrete Special Case
 

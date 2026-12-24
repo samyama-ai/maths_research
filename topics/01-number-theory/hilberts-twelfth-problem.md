@@ -4,10 +4,11 @@ title: "Hilbert's Twelfth Problem"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hilbert's Twelfth Problem
@@ -83,7 +84,7 @@ Leading mathematicians have outlined several pathways for future research:
 
 ## 9. Key References
 
-- **[Foundational]** Hilbert, D. *Mathematical Problems*. Bulletin of the American Mathematical Society, 1902.
+- **[Foundational]** Hilbert, D. *Mathematical Problems*. Bulletin of the American Mathematical Society, 1902. [DOI](https://doi.org/10.1090/s0002-9904-1902-00923-3)
 - **[Foundational]** Stark, H. M. *L-functions at $s=1$. I*. Advances in Mathematics, 7(3), 301-343, 1971.
 - **[SOTA / Recent]** Dasgupta, S., & Kakde, M. *On the Brumer-Stark conjecture*. Annals of Mathematics, 197(1), 289-388, 2023. [DOI](https://doi.org/10.4007/annals.2023.197.1.5)
 - **[SOTA / Recent]** Darmon, H., & Vonk, J. *Singular moduli for real quadratic fields: a rigid analytic approach*. Duke Mathematical Journal, 170(1), 23-93, 2021. [DOI](https://doi.org/10.1215/00127094-2020-0035)

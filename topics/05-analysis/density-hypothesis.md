@@ -4,10 +4,11 @@ title: "Density Hypothesis"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Density Hypothesis
@@ -91,13 +92,15 @@ Concretely, the missing step is a large-value theorem of the form: for $|a_n|\le
 $$R(N,V) \;\ll\; N^{o(1)}\big(N^{2}V^{-2} + T\,N^{?}V^{-?}\big)$$
 in which the second term never exceeds $T^{2-2\sigma}$. Equivalently: prove that a Dirichlet polynomial of length $N$ can be large ($\ge N^{1/4}$, say) on at most $\approx N^{3/2}$ separated points of an interval of length $N^{2}$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Guth–Maynard programme (MIT / Oxford).** The 2024 large-value estimate is being extended: work on other exponent ranges, on Dirichlet $L$-functions, and on removing the restriction $\sigma\ge\tfrac34$. Whether the method can be iterated to reach $A=2$ near $\sigma=\tfrac34$ is the central question. *(frontier — verify)*
 - **Systematic optimisation (Tao, Trudgian, Yang; UCLA / UNSW Canberra).** The Analytic Number Theory Exponent Database mechanises the combination of exponent pairs, large-value theorems, additive-energy bounds and zero-density estimates, producing incremental improvements to $A(\sigma)$ on subintervals and certifying which classical inputs are binding. *(frontier — verify)*
 - **Decoupling and incidence geometry (Bourgain school; Demeter, Guth, Maynard, Zahl).** Treating $\{n^{-it}\}$ as points on a moment-type curve and applying $\ell^2$-decoupling / Kakeya-type incidence bounds.
 - **Additive energy of large-value sets.** Bounding $E(\{t_r\})$ and using Heath-Brown's higher-moment identities to break the $V^{-6}$ term.
 - **Explicit and numerically effective density estimates.** Kadiri, Lumley, Ng, Platt and collaborators produce explicit constants in $N(\sigma,T)$ bounds for use in explicit prime-counting results.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Tao et al. (2025) on *New exponent pairs, zero density estimates, and zero additive energy estimates: A systematic approach* ([DOI](https://doi.org/10.1090/mcom/4138)); and Matomäki et al. (2026) on *Higher uniformity of arithmetic functions in short intervals II. Almost all intervals* ([DOI](https://doi.org/10.1007/s00222-026-01408-6)).
 
 ## 8. Future Work
 
@@ -111,16 +114,18 @@ in which the second term never exceeds $T^{2-2\sigma}$. Equivalently: prove that
 
 - **[Foundational]** A. E. Ingham. *On the estimation of $N(\sigma,T)$.* Quarterly Journal of Mathematics (Oxford) 11 (1940), 291–292.
 - **[Foundational]** A. Selberg. *Contributions to the theory of the Riemann zeta-function.* Archiv for Mathematik og Naturvidenskab B 48 (1946), 89–155.
-- **[Foundational]** H. L. Montgomery. *Topics in Multiplicative Number Theory.* Lecture Notes in Mathematics 227, Springer, 1971.
+- **[Foundational]** H. L. Montgomery. *Topics in Multiplicative Number Theory.* Lecture Notes in Mathematics 227, Springer, 1971. [DOI](https://doi.org/10.1007/bfb0060851)
 - **[Foundational]** M. N. Huxley. *On the difference between consecutive primes.* Inventiones Mathematicae 15 (1972), 164–170. [DOI](https://doi.org/10.1007/bf01418933)
 - **[Partial results]** M. Jutila. *Zero-density estimates for $L$-functions.* Acta Arithmetica 32 (1977), 55–62. [DOI](https://doi.org/10.4064/aa-32-1-55-62)
 - **[Partial results]** D. R. Heath-Brown. *Zero density estimates for the Riemann zeta-function and Dirichlet $L$-functions.* Journal of the London Mathematical Society (2) 19 (1979), 221–232. [DOI](https://doi.org/10.1112/jlms/s2-19.2.221)
 - **[Partial results]** J. Bourgain. *On large values estimates for Dirichlet polynomials and the density hypothesis for the Riemann zeta function.* International Mathematics Research Notices 2000, no. 3, 133–146.
-- **[SOTA / Recent]** L. Guth and J. Maynard. *New large value estimates for Dirichlet polynomials.* arXiv:2405.20552, 2024.
-- **[SOTA / Recent]** T. Tao, T. Trudgian and A. Yang. *New exponent pairs, zero density estimates, and zero additive energy estimates: a systematic approach.* arXiv:2306.05599, 2023.
+- **[SOTA / Recent]** L. Guth and J. Maynard. *New large value estimates for Dirichlet polynomials.* arXiv:2405.20552, 2024. [DOI](https://doi.org/10.4007/annals.2026.203.2.6)
+- **[SOTA / Recent]** T. Tao, T. Trudgian and A. Yang. *New exponent pairs, zero density estimates, and zero additive energy estimates: a systematic approach.* arXiv:2306.05599, 2023. [DOI](https://doi.org/10.1090/mcom/3993)
 - **[Survey]** A. Ivić. *The Riemann Zeta-Function: Theory and Applications.* Wiley, 1985; reprinted Dover, 2003 (Chapters 11–12 on density theorems).
 - **[Survey]** E. C. Titchmarsh. *The Theory of the Riemann Zeta-Function*, 2nd ed., revised by D. R. Heath-Brown. Oxford University Press, 1986 (Chapter IX).
-- **[Survey]** H. Iwaniec and E. Kowalski. *Analytic Number Theory.* AMS Colloquium Publications 53, 2004 (Chapters 9–10).
+- **[Survey]** H. Iwaniec and E. Kowalski. *Analytic Number Theory.* AMS Colloquium Publications 53, 2004 (Chapters 9–10). [DOI](https://doi.org/10.1090/coll/053)
+- **[SOTA]** Terence C. Tao, Tim Trudgian, Andrew Z. Yang. *New exponent pairs, zero density estimates, and zero additive energy estimates: A systematic approach.* 2025. — [DOI](https://doi.org/10.1090/mcom/4138)
+- **[SOTA]** Kaisa Matomäki, Maksym Radziwiłł, et al.. *Higher uniformity of arithmetic functions in short intervals II. Almost all intervals.* 2026. — [DOI](https://doi.org/10.1007/s00222-026-01408-6)
 
 ## 10. Worked Example / Concrete Special Case
 

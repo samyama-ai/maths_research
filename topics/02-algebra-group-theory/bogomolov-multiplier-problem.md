@@ -4,10 +4,11 @@ title: "Bogomolov Multiplier Vanishing Problem"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bogomolov Multiplier Vanishing Problem
@@ -94,13 +95,15 @@ Proven: complete answers for $|G|\in\{p^{\le4}\}\cup\{32,64,128\}$ and $|G|=p^5$
 
 The concrete gap is a **local-to-global step**: one needs a mechanism that converts information about restrictions to bicyclic subgroups into a bound on $M(G)/M_0(G)$ valid uniformly in $|G|$. Every existing proof either (i) exploits a special structure ($[G,G]$ cyclic, $G$ simple), or (ii) exhausts an isoclinism list. Neither scales. For part (2) of Section 1, the gap is the absence of any candidate invariant strictly between $\mathrm{B}_0$ and retract rationality.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Ljubljana school (Moravec, Jezernik).** Commutativity-preserving extensions, "$\mathrm{B}_0$-defect" of a presentation, and GAP implementations; recent work relates $\mathrm{B}_0$ to the Bogomolov multiplier of the associated graded Lie ring, giving vanishing for groups of exponent $p$ and class $<p$ *(frontier — verify)*.
 - **Taipei/Tokyo (Kang, Hoshi, Yamasaki).** Systematic computation of $H^3_{\mathrm{nr}}$ for $p$-groups of order $p^5$–$p^6$; the aim is examples with $\mathrm{B}_0=0$ but $H^3_{\mathrm{nr}}\neq0$, which would refute the naive converse to Saltman.
 - **Bogomolov, Böhning, and collaborators.** Stable cohomology of wreath products and of $\mathrm{GL}_n(\mathbb{F}_p)$-related groups; "stable cohomology" as a refinement carrying more than $\mathrm{B}_0$.
 - **Lie-theoretic transfer.** Bogomolov multipliers of Lie algebras (a $\mathrm{B}_0$ for $\mathfrak{g}$ defined via the exterior square modulo commuting pairs) and Lazard correspondence transfer for $p$-groups of small class *(frontier — verify)*.
 - **Computational classification.** Ongoing attempts to enumerate $\mathrm{B}_0$ for all groups of order $3^6=729$ and $2^8=256$ using nilpotent quotient algorithms; partial data exists for restricted isoclinism families.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hidalgo (2024) on *Extending finite free actions of surfaces* ([DOI](https://doi.org/10.1112/blms.13068)); and Esser et al. (2024) on *Quotient singularities in the Grothendieck ring of varieties* ([DOI](https://doi.org/10.1090/jag/832)).
 
 ## 8. Future Work
 
@@ -112,22 +115,24 @@ The concrete gap is a **local-to-global step**: one needs a mechanism that conve
 
 ## 9. Key References
 
-- **[Foundational]** E. Noether. *Gleichungen mit vorgeschriebener Gruppe.* Mathematische Annalen 78 (1918), 221–229.
-- **[Foundational]** D. J. Saltman. *Noether's problem over an algebraically closed field.* Inventiones Mathematicae 77 (1984), 71–84.
-- **[Foundational]** D. J. Saltman. *Retract rational fields and cyclic Galois extensions.* Israel Journal of Mathematics 47 (1984), 165–215.
-- **[Foundational]** F. A. Bogomolov. *The Brauer group of quotient spaces by linear group actions.* Izv. Akad. Nauk SSSR Ser. Mat. 51 (1987), 485–516; English transl. Math. USSR-Izvestiya 30 (1988), 455–485.
+- **[Foundational]** E. Noether. *Gleichungen mit vorgeschriebener Gruppe.* Mathematische Annalen 78 (1918), 221–229. [DOI](https://doi.org/10.1007/bf01457099)
+- **[Foundational]** D. J. Saltman. *Noether's problem over an algebraically closed field.* Inventiones Mathematicae 77 (1984), 71–84. [DOI](https://doi.org/10.1007/bf01389135)
+- **[Foundational]** D. J. Saltman. *Retract rational fields and cyclic Galois extensions.* Israel Journal of Mathematics 47 (1984), 165–215. [DOI](https://doi.org/10.1007/bf02760515)
+- **[Foundational]** F. A. Bogomolov. *The Brauer group of quotient spaces by linear group actions.* Izv. Akad. Nauk SSSR Ser. Mat. 51 (1987), 485–516; English transl. Math. USSR-Izvestiya 30 (1988), 455–485. [DOI](https://doi.org/10.1070/im1988v030n03abeh001024)
 - **[Foundational]** J.-L. Colliot-Thélène, M. Ojanguren. *Variétés unirationnelles non rationnelles: au-delà de l'exemple d'Artin et Mumford.* Inventiones Mathematicae 97 (1989), 141–158.
-- **[SOTA]** H. Chu, S.-J. Hu, M. Kang, Y. G. Prokhorov. *Noether's problem for groups of order 32.* Journal of Algebra 320 (2008), 3022–3035.
-- **[SOTA]** H. Chu, S.-J. Hu, M. Kang, B. E. Kunyavskii. *Noether's problem and the unramified Brauer groups for groups of order 64.* International Mathematics Research Notices 2010, no. 12, 2329–2366.
-- **[SOTA]** B. E. Kunyavskii. *The Bogomolov multiplier of finite simple groups.* In: Cohomological and Geometric Approaches to Rationality Problems, Progress in Mathematics 282, Birkhäuser, 2010, 209–217.
-- **[SOTA]** P. Moravec. *Unramified Brauer groups of finite and infinite groups.* American Journal of Mathematics 134 (2012), 1679–1704.
+- **[SOTA]** H. Chu, S.-J. Hu, M. Kang, Y. G. Prokhorov. *Noether's problem for groups of order 32.* Journal of Algebra 320 (2008), 3022–3035. [DOI](https://doi.org/10.1016/j.jalgebra.2008.07.007)
+- **[SOTA]** H. Chu, S.-J. Hu, M. Kang, B. E. Kunyavskii. *Noether's problem and the unramified Brauer groups for groups of order 64.* International Mathematics Research Notices 2010, no. 12, 2329–2366. [DOI](https://doi.org/10.1093/imrn/rnp217)
+- **[SOTA]** B. E. Kunyavskii. *The Bogomolov multiplier of finite simple groups.* In: Cohomological and Geometric Approaches to Rationality Problems, Progress in Mathematics 282, Birkhäuser, 2010, 209–217. [DOI](https://doi.org/10.1007/978-0-8176-4934-0_8)
+- **[SOTA]** P. Moravec. *Unramified Brauer groups of finite and infinite groups.* American Journal of Mathematics 134 (2012), 1679–1704. [DOI](https://doi.org/10.1353/ajm.2012.0046)
 - **[SOTA]** P. Moravec. *Groups of order $p^5$ and their unramified Brauer groups.* Journal of Algebra 372 (2012), 420–427.
-- **[SOTA]** A. Hoshi, M. Kang, B. E. Kunyavskii. *Noether's problem and unramified Brauer groups.* Asian Journal of Mathematics 17 (2013), 689–714.
-- **[SOTA]** F. A. Bogomolov, C. Böhning. *Isoclinism and stable cohomology of wreath products.* In: Birational Geometry, Rational Curves, and Arithmetic, Springer, 2013, 57–76.
-- **[SOTA / Recent]** U. Jezernik, P. Moravec. *Universal commutator relations, Bogomolov multipliers, and commuting probability.* Journal of Algebra 428 (2015), 1–25.
-- **[Computational]** U. Jezernik, P. Moravec. *Bogomolov multipliers of groups of order 128.* Experimental Mathematics 23 (2014), 174–180.
-- **[Recent]** A. Hoshi, M. Kang, A. Yamasaki. *Degree three unramified cohomology groups and Noether's problem for groups of order 243.* Journal of Algebra 544 (2020), 262–301.
+- **[SOTA]** A. Hoshi, M. Kang, B. E. Kunyavskii. *Noether's problem and unramified Brauer groups.* Asian Journal of Mathematics 17 (2013), 689–714. [DOI](https://doi.org/10.4310/ajm.2013.v17.n4.a8)
+- **[SOTA]** F. A. Bogomolov, C. Böhning. *Isoclinism and stable cohomology of wreath products.* In: Birational Geometry, Rational Curves, and Arithmetic, Springer, 2013, 57–76. [DOI](https://doi.org/10.1007/978-1-4614-6482-2_3)
+- **[SOTA / Recent]** U. Jezernik, P. Moravec. *Universal commutator relations, Bogomolov multipliers, and commuting probability.* Journal of Algebra 428 (2015), 1–25. [DOI](https://doi.org/10.1016/j.jalgebra.2014.12.034)
+- **[Computational]** U. Jezernik, P. Moravec. *Bogomolov multipliers of groups of order 128.* Experimental Mathematics 23 (2014), 174–180. [DOI](https://doi.org/10.1080/10586458.2014.886980)
+- **[Recent]** A. Hoshi, M. Kang, A. Yamasaki. *Degree three unramified cohomology groups and Noether's problem for groups of order 243.* Journal of Algebra 544 (2020), 262–301. [DOI](https://doi.org/10.1016/j.jalgebra.2019.08.008)
 - **[Survey]** J.-L. Colliot-Thélène, J.-J. Sansuc. *The rationality problem for fields of invariants under linear algebraic groups (with special regard to the Brauer group).* In: Algebraic Groups and Homogeneous Spaces, TIFR Studies in Mathematics, Narosa, 2007, 113–186.
+- **[SOTA]** Rubén A. Hidalgo. *Extending finite free actions of surfaces.* 2024. — [DOI](https://doi.org/10.1112/blms.13068)
+- **[SOTA]** Louis Esser, Federico Scavia. *Quotient singularities in the Grothendieck ring of varieties.* 2024. — [DOI](https://doi.org/10.1090/jag/832)
 
 ## 10. Worked Example / Concrete Special Case
 

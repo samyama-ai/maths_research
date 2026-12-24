@@ -4,10 +4,11 @@ title: "Existence of Exotic Smooth Structures on S^3 x R"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Existence of Exotic Smooth Structures on $S^3 \times \mathbb{R}$
@@ -82,13 +83,15 @@ The precise barrier is the biconditional
 $$\exists\ \text{doubly collared exotic } S^3\times\mathbb{R}\quad\Longleftrightarrow\quad \exists\ \Sigma^4 \text{ homotopy 4-sphere with } \Sigma\not\cong_{\mathrm{diff}} S^4 .$$
 Crossing it requires either (i) a smooth invariant that is nontrivial on some homotopy 4-sphere — none currently exists, since $\Sigma$ has no homology to support gauge-theoretic counts — or (ii) a handle-calculus proof that every $\Sigma$ is standard, which needs a smooth 4-dimensional Whitney trick.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Zero-surgery candidates.** Manolescu–Piccirillo's program converts knots with the same 0-surgery into candidate exotic pairs; extensions to homotopy-sphere production remain the most systematic current source of test cases. Several candidate families have been standardized rather than confirmed exotic.
 - **Diffeomorphism groups of 4-manifolds.** Budney–Gabai's proof that $\pi_0\mathrm{Diff}(S^1\times D^3)$ is not finitely generated, and Gabai's 4-dimensional light bulb theorem, are being adapted to the isotopy questions governing how ends can be glued. Whether these detect end-phenomena on $S^3\times\mathbb{R}$ is unresolved *(frontier — verify)*.
 - **Khovanov/skein obstructions.** Rasmussen's $s$ and its refinements remain the only invariants that could in principle certify an exotic $\Sigma$; every computed candidate to date has returned the standard value.
 - **Open-manifold smoothing theory.** Gompf's minimal-genera work on open 4-manifolds continues to be the technical toolbox for controlling ends; refined end sums and "engulfing at infinity" arguments are the active technique.
 - **Groups.** Texas (Gompf), Berkeley/MSRI-adjacent groups, Princeton/Stanford (Manolescu), UCLA, Rényi and Budapest (Stipsicz), Michigan/Gabai's circle at Princeton.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Orson et al. (2025) on *Mapping class groups of simply connected 4-manifolds with boundary* ([DOI](https://doi.org/10.4310/jdg/1755544135)); and Manolescu et al. (2024) on *Relative genus bounds in indefinite four-manifolds* ([DOI](https://doi.org/10.1007/s00208-023-02787-4)).
 
 ## 8. Future Work
 
@@ -100,25 +103,27 @@ Crossing it requires either (i) a smooth invariant that is nontrivial on some ho
 
 ## 9. Key References
 
-- **[Foundational]** M. H. Freedman. *The topology of four-dimensional manifolds.* Journal of Differential Geometry 17 (1982), 357–453.
+- **[Foundational]** M. H. Freedman. *The topology of four-dimensional manifolds.* Journal of Differential Geometry 17 (1982), 357–453. [DOI](https://doi.org/10.4310/jdg/1214437136)
 - **[Foundational]** F. Quinn. *Ends of maps, III: Dimensions 4 and 5.* Journal of Differential Geometry 17 (1982), 503–521.
 - **[Foundational]** J. Cerf. *Sur les difféomorphismes de la sphère de dimension trois ($\Gamma_4=0$).* Lecture Notes in Mathematics 53, Springer, 1968.
-- **[Foundational]** A. Hatcher. *A proof of the Smale conjecture, $\mathrm{Diff}(S^3)\simeq O(4)$.* Annals of Mathematics 117 (1983), 553–607.
+- **[Foundational]** A. Hatcher. *A proof of the Smale conjecture, $\mathrm{Diff}(S^3)\simeq O(4)$.* Annals of Mathematics 117 (1983), 553–607. [DOI](https://doi.org/10.2307/2007035)
 - **[Foundational]** R. E. Gompf. *Three exotic $\mathbb{R}^4$'s and other anomalies.* Journal of Differential Geometry 18 (1983), 317–328.
 - **[Foundational]** R. E. Gompf. *An infinite set of exotic $\mathbb{R}^4$'s.* Journal of Differential Geometry 21 (1985), 283–300.
-- **[Foundational]** M. H. Freedman and L. R. Taylor. *A universal smoothing of four-space.* Journal of Differential Geometry 24 (1986), 69–78.
-- **[Foundational]** C. H. Taubes. *Gauge theory on asymptotically periodic 4-manifolds.* Journal of Differential Geometry 25 (1987), 363–430.
-- **[SOTA / Recent]** S. DeMichelis and M. H. Freedman. *Uncountably many exotic $\mathbb{R}^4$'s in standard 4-space.* Journal of Differential Geometry 35 (1992), 219–254.
-- **[SOTA / Recent]** R. E. Gompf. *An exotic menagerie.* Journal of Differential Geometry 37 (1993), 199–223.
+- **[Foundational]** M. H. Freedman and L. R. Taylor. *A universal smoothing of four-space.* Journal of Differential Geometry 24 (1986), 69–78. [DOI](https://doi.org/10.4310/jdg/1214440258)
+- **[Foundational]** C. H. Taubes. *Gauge theory on asymptotically periodic 4-manifolds.* Journal of Differential Geometry 25 (1987), 363–430. [DOI](https://doi.org/10.4310/jdg/1214440981)
+- **[SOTA / Recent]** S. DeMichelis and M. H. Freedman. *Uncountably many exotic $\mathbb{R}^4$'s in standard 4-space.* Journal of Differential Geometry 35 (1992), 219–254. [DOI](https://doi.org/10.4310/jdg/1214447810)
+- **[SOTA / Recent]** R. E. Gompf. *An exotic menagerie.* Journal of Differential Geometry 37 (1993), 199–223. [DOI](https://doi.org/10.4310/jdg/1214453429)
 - **[SOTA / Recent]** Ž. Bižaca and J. B. Etnyre. *Smooth structures on collarable ends of 4-manifolds.* Topology 37 (1998), 461–467.
-- **[SOTA / Recent]** S. Akbulut. *Cappell–Shaneson homotopy spheres are standard.* Annals of Mathematics 171 (2010), 2171–2175.
-- **[SOTA / Recent]** M. Freedman, R. Gompf, S. Morrison, K. Walker. *Man and machine thinking about the smooth 4-dimensional Poincaré conjecture.* Quantum Topology 1 (2010), 171–208.
+- **[SOTA / Recent]** S. Akbulut. *Cappell–Shaneson homotopy spheres are standard.* Annals of Mathematics 171 (2010), 2171–2175. [DOI](https://doi.org/10.4007/annals.2010.171.2171)
+- **[SOTA / Recent]** M. Freedman, R. Gompf, S. Morrison, K. Walker. *Man and machine thinking about the smooth 4-dimensional Poincaré conjecture.* Quantum Topology 1 (2010), 171–208. [DOI](https://doi.org/10.4171/qt/5)
 - **[SOTA / Recent]** R. E. Gompf. *Minimal genera of open 4-manifolds.* Geometry & Topology 21 (2017), 107–155.
-- **[SOTA / Recent]** C. Manolescu and L. Piccirillo. *From zero surgeries to candidates for exotic definite four-manifolds.* Journal of the London Mathematical Society, 2023.
+- **[SOTA / Recent]** C. Manolescu and L. Piccirillo. *From zero surgeries to candidates for exotic definite four-manifolds.* Journal of the London Mathematical Society, 2023. [DOI](https://doi.org/10.1112/jlms.12800)
 - **[SOTA / Recent]** R. Budney and D. Gabai. *Knotted 3-balls in $S^4$.* (2019; published version in Geometry & Topology, 2023.)
 - **[Survey]** M. H. Freedman and F. Quinn. *Topology of 4-Manifolds.* Princeton Mathematical Series 39, Princeton University Press, 1990.
-- **[Survey]** R. E. Gompf and A. I. Stipsicz. *4-Manifolds and Kirby Calculus.* Graduate Studies in Mathematics 20, American Mathematical Society, 1999.
-- **[Survey]** R. Kirby and L. Siebenmann. *Foundational Essays on Topological Manifolds, Smoothings, and Triangulations.* Annals of Mathematics Studies 88, Princeton University Press, 1977.
+- **[Survey]** R. E. Gompf and A. I. Stipsicz. *4-Manifolds and Kirby Calculus.* Graduate Studies in Mathematics 20, American Mathematical Society, 1999. [DOI](https://doi.org/10.1090/gsm/020)
+- **[Survey]** R. Kirby and L. Siebenmann. *Foundational Essays on Topological Manifolds, Smoothings, and Triangulations.* Annals of Mathematics Studies 88, Princeton University Press, 1977. [DOI](https://doi.org/10.1112/blms/10.3.346)
+- **[SOTA]** Patrick Orson, Mark Powell. *Mapping class groups of simply connected 4-manifolds with boundary.* 2025. — [DOI](https://doi.org/10.4310/jdg/1755544135)
+- **[SOTA]** Ciprian Manolescu, Marco Marengon, Lisa Piccirillo. *Relative genus bounds in indefinite four-manifolds.* 2024. — [DOI](https://doi.org/10.1007/s00208-023-02787-4)
 
 ## 10. Worked Example / Concrete Special Case
 

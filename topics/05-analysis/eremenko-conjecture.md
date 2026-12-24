@@ -4,10 +4,11 @@ title: "Eremenko Conjecture"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Eremenko Conjecture
@@ -93,12 +94,14 @@ The exact boundary between what is verified and what remains unproven is perfect
 
 We know that for these functions, the escaping components are not necessarily curves (the strong conjecture fails). We know that outside of $\mathcal{B}$, escaping components can be bounded (the general conjecture fails). The specific mathematical barrier that must be crossed is determining whether a bounded singular set $S(f)$ exerts enough global rigidity on the Julia set to prevent the formation of isolated, bounded escaping continua, or whether infinite order $\rho(f) = \infty$ provides enough local analytical freedom to simulate "Lakes of Wada" topologies purely within the Julia set. 
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Research in this domain is aggressively pursuing two distinct paradigms:
 
 1. **Topological rigidities of Class $\mathcal{B}$**: Many researchers are attempting to prove the conjecture for $\mathcal{B}$ by investigating the potential theory and harmonic measure of components of $J(f)$. If one can prove that the absence of escaping Fatou components in $\mathcal{B}$ categorically forbids the topological structures that generate "maverick points", the conjecture would be validated. 
 2. **Advanced Approximation Spaces *(frontier — verify)***: A competing school of thought is actively attempting to adapt Arakelyan-style approximations to restricted function spaces. Recent preprints have explored "quasiconformal folding" and modified Cauchy transforms to build entire functions that approximate targeted dynamics while actively suppressing the creation of extraneous singular values. If a constructive approximation theorem can be derived that enforces $f \in \mathcal{B}$, a counterexample is likely imminent.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bergweiler et al. (2025) on *The Escaping Set in Transcendental Dynamics* ([DOI](https://doi.org/10.1365/s13291-025-00300-1)); and Fagella et al. (2026) on *From pathological to paradigmatic: A retrospective on Eremenko and Lyubich's entire functions* ([DOI](https://doi.org/10.1112/jlms.70382)).
 
 ## 8. Future Work
 
@@ -115,6 +118,8 @@ Leading mathematicians in transcendental dynamics (such as Rempe, Rippon, Stalla
 - **[SOTA / Class $\mathcal{B}$ Disproof]** G. Rottenfußer, J. Rückert, L. Rempe, D. Schleicher. *Dynamic rays of bounded-type entire functions.* Annals of Mathematics, 2011. [DOI](https://doi.org/10.4007/annals.2011.173.1.3)
 - **[Survey / Spider's Webs]** P. J. Rippon, G. M. Stallard. *Boundaries of escaping Fatou components.* Proceedings of the American Mathematical Society, 2011. [DOI](https://doi.org/10.1090/s0002-9939-2011-10842-6)
 - **[Survey]** L. Rempe-Gillen. *Transcendental dynamics.* In Complex Dynamics, A K Peters/CRC Press, 2020.
+- **[SOTA]** Walter Bergweiler, Lasse Rempe. *The Escaping Set in Transcendental Dynamics.* 2025. — [DOI](https://doi.org/10.1365/s13291-025-00300-1)
+- **[SOTA]** Núria Fagella, Leticia Pardo‐Simón. *From pathological to paradigmatic: A retrospective on Eremenko and Lyubich's entire functions.* 2026. — [DOI](https://doi.org/10.1112/jlms.70382)
 
 ## 10. Worked Example / Concrete Special Case
 

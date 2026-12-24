@@ -4,10 +4,11 @@ title: "Khavinson-Shapiro Conjecture"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Khavinson-Shapiro Conjecture
@@ -95,12 +96,14 @@ The precise missing step: **show that for a bounded domain with $\deg P = 2k \ge
 
 Concretely, the open sub-problem is: *classify all homogeneous $R$ of degree $2k \ge 4$, nonnegative on $\mathbb{R}^n$, for which $R \cdot Q$ is harmonic for some $Q \neq 0$.* If the only such $R$ with $R \ge 0$ are the degenerate ones excluded by boundedness, the conjecture follows.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Fischer-operator school (Render, Dublin; Lundberg, Florida Atlantic).** Extending the real Bargmann-space estimates to weights $e^{-|x|^2}$ twisted by degenerate $P_{2k}$; work on Fischer decompositions for entire functions and for the Helmholtz and polyharmonic operators, aiming at the non-elliptic case. *(frontier — verify)* Recent preprints report the conjecture for $P_{2k}$ a product of positive semidefinite quadratic forms with pairwise transverse zero sets.
 - **Quadrature-domain / free-boundary approach (Khavinson, South Florida; Gustafsson, KTH).** Reading PDP as an algebraic property of the Schwarz potential and its singularity set.
 - **Real algebraic geometry input.** Treating "$RQ$ harmonic" as a system of linear conditions on the coefficients of $Q$ and studying the resulting determinantal varieties; connects to the classification of harmonic divisors and to positivity certificates (sums of squares) for $P_{2k}$.
 - **Computational verification.** Symbolic linear algebra on $\mathcal{F}_P$ over $\mathcal{P}_d$ for explicit quartic and sextic boundaries in $\mathbb{R}^2, \mathbb{R}^3$, confirming non-surjectivity degree by degree; no counterexample has surfaced.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Aldaz et al. (2026) on *Division of polynomials, Fischer decompositions, and a variation on the Dirichlet problem* ([DOI](https://doi.org/10.1007/s10476-026-00212-x)).
 
 ## 8. Future Work
 
@@ -124,7 +127,8 @@ Concretely, the open sub-problem is: *classify all homogeneous $R$ of degree $2k
 - **[Related]** M. Chamberland, D. Siegel. *Polynomial solutions to Dirichlet problems.* Proceedings of the American Mathematical Society **129** (2001), 211–217. [DOI](https://doi.org/10.1090/s0002-9939-00-05512-x)
 - **[Survey]** D. Khavinson, E. Lundberg. *Linear Holomorphic Partial Differential Equations and Classical Potential Theory.* Mathematical Surveys and Monographs **232**, American Mathematical Society, 2018. [DOI](https://doi.org/10.1090/surv/232)
 - **[Survey]** D. Khavinson, E. Lundberg. *A tale of ellipsoids in potential theory.* Notices of the American Mathematical Society **61**(2) (2014), 148–156. [DOI](https://doi.org/10.1090/noti1082)
-- **[Survey]** P. Ebenfelt, D. Khavinson, H. S. Shapiro. *Algebraic aspects of the Dirichlet problem.* In *Quadrature Domains and Their Applications*, Operator Theory: Advances and Applications **156**, Birkhäuser, 2005, 151–172.
+- **[Survey]** P. Ebenfelt, D. Khavinson, H. S. Shapiro. *Algebraic aspects of the Dirichlet problem.* In *Quadrature Domains and Their Applications*, Operator Theory: Advances and Applications **156**, Birkhäuser, 2005, 151–172. [DOI](https://doi.org/10.1007/3-7643-7316-4_7)
+- **[SOTA]** J. M. Aldaz, A. Bravo, Hermann Render. *Division of polynomials, Fischer decompositions, and a variation on the Dirichlet problem.* 2026. — [DOI](https://doi.org/10.1007/s10476-026-00212-x)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Boussinesq Equations Regularity"
 topic: 06-pdes
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Boussinesq Equations Regularity
@@ -104,13 +105,15 @@ The exact step is: construct a **stable, self-similar (or nearly self-similar) b
 $$-(1+c_\omega)\Omega+(c_l\, y\cdot\nabla)\Omega+U\cdot\nabla\Omega=\partial_1 H,\qquad -2c_\omega H+(c_l\,y\cdot\nabla)H+U\cdot\nabla H=0$$
 in self-similar variables $y=x/(T^*-t)^{c_l}$, whose linearization has no unstable eigenvalue apart from those killed by symmetry — *or* prove an a priori bound on $\|\nabla\theta\|_{L^\infty}$ for free-space data that rules such profiles out. Equivalently: remove the boundary from the Chen–Hou construction, or find the missing conserved structure.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Caltech / NYU (Hou, Chen, Elgindi, Jeong).** Extending computer-assisted, nearly-self-similar frameworks from boundary to free space; refining $C^{1,\alpha}$-to-$C^\infty$ transfer. *(frontier — verify)* Reports of interior-blowup scenarios for smooth Boussinesq data with a degenerate (non-boundary) hyperbolic point remain unpublished.
 - **Princeton / Duke / Rice (Kiselev, Yao, and collaborators).** Small-scale creation and growth-rate lower bounds: double-exponential gradient growth for related 2D active-scalar systems, aiming at nonlinear amplification without a wall.
 - **Oklahoma State / Notre Dame / Chinese groups (Wu and collaborators).** Sharpening the $(\alpha,\beta)$ dissipation frontier: current work pushes global regularity toward $\alpha+\beta$ strictly below $1$ under structural assumptions, and treats damping-only ($-\nu u$) and partially-damped models.
 - **Stability-of-equilibrium school (Elgindi, Widmayer, Bianchini, Coti Zelati).** Global existence for small perturbations of stably stratified states $\theta_0=x_2$, where the buoyancy frequency provides dispersion.
 - **Rigorous numerics / neural self-similar profiles.** Physics-informed-network searches for Boussinesq/Euler self-similar profiles followed by interval-arithmetic validation. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kiselev et al. (2025) on *Small scale formation for the 2-dimensional Boussinesq equation* ([DOI](https://doi.org/10.2140/apde.2025.18.171)); and Kang et al. (2024) on *Global well-posedness and stability of the 2D Boussinesq equations with partial dissipation near a hydrostatic equilibrium* ([DOI](https://doi.org/10.1016/j.jde.2024.02.016)).
 
 ## 8. Future Work
 
@@ -122,7 +125,7 @@ in self-similar variables $y=x/(T^*-t)^{c_l}$, whose linearization has no unstab
 
 ## 9. Key References
 
-- **[Foundational]** A. Majda and A. Bertozzi. *Vorticity and Incompressible Flow.* Cambridge Texts in Applied Mathematics, Cambridge University Press, 2002.
+- **[Foundational]** A. Majda and A. Bertozzi. *Vorticity and Incompressible Flow.* Cambridge Texts in Applied Mathematics, Cambridge University Press, 2002. [DOI](https://doi.org/10.1017/cbo9780511613203)
 - **[Foundational]** D. Chae and H.-S. Nam. *Local existence and blow-up criterion for the Boussinesq equations.* Proceedings of the Royal Society of Edinburgh Section A, 127(5):935–946, 1997. [DOI](https://doi.org/10.1017/s0308210500026810)
 - **[Foundational]** T. Y. Hou and C. Li. *Global well-posedness of the viscous Boussinesq equations.* Discrete and Continuous Dynamical Systems, 12(1):1–12, 2005. [DOI](https://doi.org/10.3934/dcds.2005.12.1)
 - **[Foundational]** D. Chae. *Global regularity for the 2D Boussinesq equations with partial viscosity terms.* Advances in Mathematics, 203(2):497–513, 2006. [DOI](https://doi.org/10.1016/j.aim.2005.05.001)
@@ -132,10 +135,12 @@ in self-similar variables $y=x/(T^*-t)^{c_l}$, whose linearization has no unstab
 - **[SOTA]** C. Cao and J. Wu. *Global regularity for the two-dimensional anisotropic Boussinesq equations with vertical dissipation.* Archive for Rational Mechanics and Analysis, 208(3):985–1004, 2013. [DOI](https://doi.org/10.1007/s00205-013-0610-3)
 - **[SOTA / Recent]** T. M. Elgindi and I.-J. Jeong. *Finite-time singularity formation for strong solutions to the Boussinesq system.* Annals of PDE, 6, article 5, 2020. [DOI](https://doi.org/10.1007/s40818-020-00080-0)
 - **[SOTA / Recent]** J. Chen and T. Y. Hou. *Finite time blowup of 2D Boussinesq and 3D Euler equations with $C^{1,\alpha}$ velocity and boundary.* Communications in Mathematical Physics, 383:1559–1667, 2021. [DOI](https://doi.org/10.1007/s00220-021-04067-1)
-- **[SOTA / Recent]** J. Chen and T. Y. Hou. *Stable nearly self-similar blowup of the 2D Boussinesq and 3D Euler equations with smooth data.* Parts I (Analysis) and II (Rigorous numerics), arXiv preprints 2210.07191 and 2305.05660, 2022–2023.
+- **[SOTA / Recent]** J. Chen and T. Y. Hou. *Stable nearly self-similar blowup of the 2D Boussinesq and 3D Euler equations with smooth data.* Parts I (Analysis) and II (Rigorous numerics), arXiv preprints 2210.07191 and 2305.05660, 2022–2023. [arXiv:2210.07191](https://arxiv.org/abs/2210.07191)
 - **[Computational]** G. Luo and T. Y. Hou. *Potentially singular solutions of the 3D axisymmetric Euler equations.* Proceedings of the National Academy of Sciences USA, 111(36):12968–12973, 2014. [DOI](https://doi.org/10.1073/pnas.1405238111)
 - **[Model equations]** A. Kiselev and C. Tan. *Finite time blow up in the hyperbolic Boussinesq system.* Advances in Mathematics, 325:34–55, 2018. [DOI](https://doi.org/10.1016/j.aim.2017.11.019)
 - **[Survey]** T. M. Elgindi and I.-J. Jeong. Expository work on singularity formation for incompressible fluids; see also J. Wu, *Well-posedness of a class of partial differential equations with applications to fluids*, lecture notes/monograph series, and D. Chae, P. Constantin and J. Wu, *An incompressible 2D didactic model with singularity and explicit solutions of the 2D Boussinesq equations*, Journal of Mathematical Fluid Mechanics, 16:473–480, 2014.
+- **[SOTA]** Alexander A. Kiselev, Jaemin Park, Yao Yao. *Small scale formation for the 2-dimensional Boussinesq equation.* 2025. — [DOI](https://doi.org/10.2140/apde.2025.18.171)
+- **[SOTA]** Kyungkeun Kang, Jihoon Lee, Dinh Duong Nguyen. *Global well-posedness and stability of the 2D Boussinesq equations with partial dissipation near a hydrostatic equilibrium.* 2024. — [DOI](https://doi.org/10.1016/j.jde.2024.02.016)
 
 ## 10. Worked Example / Concrete Special Case
 

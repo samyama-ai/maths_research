@@ -4,10 +4,11 @@ title: "The Finite Axiomatizability Problem for Bounded Arithmetic Hierarchy"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # The Finite Axiomatizability Problem for Bounded Arithmetic Hierarchy
@@ -88,13 +89,15 @@ Proven (Section 4): strictness holds *relative to an oracle*, at every level, wi
 
 The exact missing step: exhibit, for some fixed $i$, a $\Sigma^b_{i+1}$ (or $\forall\Sigma^b_i$) sentence $\varphi$ and a model $M \models S_2^i + \neg\varphi$ with $T_2^i \vdash \varphi$, *without* an auxiliary oracle predicate. Equivalently, in complexity terms: separate the class of provably total $\mathrm{NP}$ search problems of $T_2^i$ from that of $S_2^i$ in the standard model of computation. For $i=1$ this is precisely "prove $\mathrm{PLS} \not\subseteq \mathrm{FP}$ in a form that is witnessed by a first-order model," which implies $\mathrm{P} \ne \mathrm{NP}$-adjacent lower bounds. The barrier is not technical polish; it is the absence of any unrelativized lower-bound method that survives the Buss witnessing translation.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Search-problem taxonomy.** The Prague school (Krajíček, Pudlák, Thapen and collaborators at the Czech Academy of Sciences) continues to classify total $\mathrm{NP}$ search problems ($\mathrm{TFNP}$ subclasses: $\mathrm{PLS}$, $\mathrm{PPA}$, $\mathrm{PPAD}$, $\mathrm{CLS}$, $\mathrm{PLS}^k$) by the exact fragment of bounded arithmetic that proves their totality. The unconditional separations of $\mathrm{TFNP}$ subclasses obtained by propositional-proof-complexity methods (reflection principles, Turán-type lower bounds) are the most active source of new bounds. *(frontier — verify)*
 - **Approximate counting and the weak pigeonhole principle.** Kołodziejczyk–Thapen-style analysis of $\mathrm{APC}_k$ theories continues to refine what $T_2^i$ can prove about counting; this bears on whether the $\Sigma^b_i$/$\Sigma^b_{i+1}$ boundary can be crossed by counting arguments.
 - **Proof complexity of constant-depth Frege with counting gates.** Progress on $\mathrm{AC}^0[p]$-Frege lower bounds would directly translate into fragment separations; the current frontier remains depth-$d$ Frege lower bounds for the pigeonhole principle beyond Ajtai/Pitassi–Beame–Impagliazzo. *(frontier — verify)*
 - **Consistency and provability of complexity statements.** Following Cook–Krajíček's work on provability of $\mathrm{NP} \subseteq \mathrm{P}/\mathrm{poly}$, several groups study whether a $\mathrm{PH}$ collapse could be *unprovable* in $S_2$, which would let $S_2$ be non-finitely-axiomatizable even in a collapsed world.
 - **Institutions.** Czech Academy of Sciences (Institute of Mathematics), Charles University Prague, University of California San Diego (Buss and students), University of Toronto, University of Leeds, Warsaw.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Oliveira (2025) on *SIGACT News Complexity Theory Column 124 Meta-Mathematics of Computational Complexity Theory* ([DOI](https://doi.org/10.1145/3726856.3726862)); and Li et al. (2026) on *Finding Bugs in Short Proofs: The Metamathematics of Resolution Lower Bounds* ([DOI](https://doi.org/10.1145/3798129.3800793)).
 
 ## 8. Future Work
 
@@ -107,18 +110,20 @@ The exact missing step: exhibit, for some fixed $i$, a $\Sigma^b_{i+1}$ (or $\fo
 ## 9. Key References
 
 - **[Foundational]** Samuel R. Buss. *Bounded Arithmetic.* Bibliopolis, Naples, 1986 (Studies in Proof Theory, Lecture Notes 3; revised version of the 1985 Princeton PhD thesis).
-- **[Foundational]** Jan Krajíček, Pavel Pudlák, Gaisi Takeuti. *Bounded arithmetic and the polynomial hierarchy.* Annals of Pure and Applied Logic, 52 (1991), 143–153.
-- **[Foundational]** Alex Wilkie, Jeff Paris. *On the scheme of induction for bounded arithmetic formulas.* Annals of Pure and Applied Logic, 35 (1987), 261–302.
-- **[SOTA]** Samuel R. Buss, Jan Krajíček. *An application of Boolean complexity to separation problems in bounded arithmetic.* Proceedings of the London Mathematical Society, 69 (1994), 1–21.
-- **[SOTA]** Samuel R. Buss. *Relating the bounded arithmetic and polynomial time hierarchies.* Annals of Pure and Applied Logic, 75 (1995), 67–77.
-- **[SOTA]** Domenico Zambella. *Notes on polynomially bounded arithmetic.* Journal of Symbolic Logic, 61 (1996), 942–966.
-- **[SOTA]** Mario Chiari, Jan Krajíček. *Witnessing functions in bounded arithmetic and search problems.* Journal of Symbolic Logic, 63 (1998), 1095–1115.
-- **[SOTA]** Alan Skelley, Neil Thapen. *The provably total search problems of bounded arithmetic.* Proceedings of the London Mathematical Society, 103 (2011), 106–138.
+- **[Foundational]** Jan Krajíček, Pavel Pudlák, Gaisi Takeuti. *Bounded arithmetic and the polynomial hierarchy.* Annals of Pure and Applied Logic, 52 (1991), 143–153. [DOI](https://doi.org/10.1016/0168-0072(91)90043-l)
+- **[Foundational]** Alex Wilkie, Jeff Paris. *On the scheme of induction for bounded arithmetic formulas.* Annals of Pure and Applied Logic, 35 (1987), 261–302. [DOI](https://doi.org/10.1016/0168-0072(87)90066-2)
+- **[SOTA]** Samuel R. Buss, Jan Krajíček. *An application of Boolean complexity to separation problems in bounded arithmetic.* Proceedings of the London Mathematical Society, 69 (1994), 1–21. [DOI](https://doi.org/10.1112/plms/s3-69.1.1)
+- **[SOTA]** Samuel R. Buss. *Relating the bounded arithmetic and polynomial time hierarchies.* Annals of Pure and Applied Logic, 75 (1995), 67–77. [DOI](https://doi.org/10.1016/0168-0072(94)00057-a)
+- **[SOTA]** Domenico Zambella. *Notes on polynomially bounded arithmetic.* Journal of Symbolic Logic, 61 (1996), 942–966. [DOI](https://doi.org/10.2307/2275794)
+- **[SOTA]** Mario Chiari, Jan Krajíček. *Witnessing functions in bounded arithmetic and search problems.* Journal of Symbolic Logic, 63 (1998), 1095–1115. [DOI](https://doi.org/10.2307/2586729)
+- **[SOTA]** Alan Skelley, Neil Thapen. *The provably total search problems of bounded arithmetic.* Proceedings of the London Mathematical Society, 103 (2011), 106–138. [DOI](https://doi.org/10.1112/plms/pdq044)
 - **[SOTA]** Stephen A. Cook, Jan Krajíček. *Consequences of the provability of $\mathrm{NP} \subseteq \mathrm{P}/\mathrm{poly}$.* Journal of Symbolic Logic, 72 (2007), 1353–1371.
-- **[Survey / Book]** Jan Krajíček. *Bounded Arithmetic, Propositional Logic, and Complexity Theory.* Cambridge University Press, 1995.
-- **[Survey / Book]** Stephen Cook, Phuong Nguyen. *Logical Foundations of Proof Complexity.* Cambridge University Press, 2010.
-- **[Survey / Book]** Petr Hájek, Pavel Pudlák. *Metamathematics of First-Order Arithmetic.* Springer, 1993.
-- **[Related]** David S. Johnson, Christos H. Papadimitriou, Mihalis Yannakakis. *How easy is local search?* Journal of Computer and System Sciences, 37 (1988), 79–100.
+- **[Survey / Book]** Jan Krajíček. *Bounded Arithmetic, Propositional Logic, and Complexity Theory.* Cambridge University Press, 1995. [DOI](https://doi.org/10.1017/cbo9780511529948)
+- **[Survey / Book]** Stephen Cook, Phuong Nguyen. *Logical Foundations of Proof Complexity.* Cambridge University Press, 2010. [DOI](https://doi.org/10.1017/cbo9780511676277)
+- **[Survey / Book]** Petr Hájek, Pavel Pudlák. *Metamathematics of First-Order Arithmetic.* Springer, 1993. [DOI](https://doi.org/10.1007/978-3-662-22156-3)
+- **[Related]** David S. Johnson, Christos H. Papadimitriou, Mihalis Yannakakis. *How easy is local search?* Journal of Computer and System Sciences, 37 (1988), 79–100. [DOI](https://doi.org/10.1016/0022-0000(88)90046-3)
+- **[SOTA]** Igor Carboni Oliveira. *SIGACT News Complexity Theory Column 124 Meta-Mathematics of Computational Complexity Theory.* 2025. — [DOI](https://doi.org/10.1145/3726856.3726862)
+- **[SOTA]** Jiawei Li, Yuhao Li, Hanlin Ren. *Finding Bugs in Short Proofs: The Metamathematics of Resolution Lower Bounds.* 2026. — [DOI](https://doi.org/10.1145/3798129.3800793)
 
 ## 10. Worked Example / Concrete Special Case
 

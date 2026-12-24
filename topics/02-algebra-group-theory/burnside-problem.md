@@ -4,10 +4,11 @@ title: "Burnside Problem"
 topic: 02-algebra-group-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Burnside Problem
@@ -95,13 +96,15 @@ notably every $n \notin \{1,2,3,4,6\}$ below $101$. Two distinct barriers must b
 1. **Downward (infiniteness).** Make the graded small-cancellation induction work when the relator $A^n$ is short relative to $|A|$ — i.e. remove the $n \ge 101$ constant. Nothing in the method is known to fail at $n = 5$; the estimates simply cease to be provable.
 2. **Upward (finiteness).** For a specific small $n$ such as $5$, show $B(2,n) = R(2,n)$, i.e. that $B(2,n)$ is residually finite. No technique produces residual finiteness from an exponent identity.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Geometric periodic quotients.** R. Coulon's programme constructs periodic quotients of torsion-free hyperbolic groups and of groups acting on hyperbolic spaces, giving uniform "critical exponent" statements; joint work with Gruber and with Dahmani extends this to relatively hyperbolic and acylindrically hyperbolic settings. Focus: lowering the exponent bound by replacing combinatorial diagrams with curvature estimates. *(frontier — verify current thresholds)*
 - **Rips-school cancellation theory.** Rips, Tent and Atkarskaya have developed graded ring/group cancellation frameworks aimed at a conceptually cleaner Novikov–Adian theorem; several preprints since 2021 target both readability and smaller exponents. *(frontier — verify)*
 - **Lie-theoretic descent to $n=5$.** Continuation of Kostrikin's Around Burnside programme: characterising $B(2,5)$ via sandwich algebras and thin Lie algebras (Caranti, Mattarei, Vaughan-Lee school). No proof of finiteness or infiniteness has emerged.
 - **Computational group theory.** Newman–O'Brien-style $p$-quotient and nilpotent-quotient algorithms in GAP/Magma continue to push exponent-$5$ and exponent-$7$ class bounds; these bound $R(m,n)$, not $B(m,n)$.
 - **Burnside phenomena elsewhere.** Analogues in the Grigorchuk/Gupta–Sidki family of finitely generated infinite torsion groups of intermediate growth, and Burnside-type questions for automaton groups and for groups of homeomorphisms.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes d’Elbée (2025) on *Wilson conjecture for omega-categorical Lie algebras, the case 4-Engel characteristic 3* ([DOI](https://doi.org/10.1016/j.jalgebra.2025.06.012)); and Goffer et al. (2026) on *Asymptotic Burnside laws* ([DOI](https://doi.org/10.1016/j.aim.2026.111106)).
 
 ## 8. Future Work
 
@@ -131,6 +134,8 @@ notably every $n \notin \{1,2,3,4,6\}$ below $101$. Two distinct barriers must b
 - **[Survey]** M. Vaughan-Lee. *The Restricted Burnside Problem.* 2nd ed., London Mathematical Society Monographs, Oxford University Press, 1993. [DOI](https://doi.org/10.1093/oso/9780198537861.001.0001)
 - **[Survey]** A. Yu. Ol'shanskii. *Geometry of Defining Relations in Groups.* Kluwer, 1991. [DOI](https://doi.org/10.1007/978-94-011-3618-1)
 - **[Survey]** S. I. Adian. *The Burnside problem and related topics.* Russian Mathematical Surveys, 65 (2010), 805–855. [DOI](https://doi.org/10.1070/rm2010v065n05abeh004702)
+- **[SOTA]** Christian d’Elbée. *Wilson conjecture for omega-categorical Lie algebras, the case 4-Engel characteristic 3.* 2025. — [DOI](https://doi.org/10.1016/j.jalgebra.2025.06.012)
+- **[SOTA]** Gil Goffer, Be’eri Greenfeld, Alexander Yu. Olshanskii. *Asymptotic Burnside laws.* 2026. — [DOI](https://doi.org/10.1016/j.aim.2026.111106)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Casas-Alvero Conjecture"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Casas-Alvero Conjecture
@@ -82,13 +83,15 @@ Proven: $\mathcal{C}_n=\{0\}$ for $n \in \{p^k,2p^k,3p^k,4p^k\}$, plus the real-
 
 The gap is arithmetic, not analytic. Every known proof factors through a prime $p$ with $v_p(n)$ large enough that reducing a would-be counterexample mod $p$ forces $f^{(i)} \equiv 0$ for a controlled set of $i$, producing a contradiction with the binomial coefficients $\binom{n}{i} \bmod p$ (Lucas' theorem on base-$p$ digits). When $n$ has at least three distinct prime factors and no large prime-power part — $n = 30$ being minimal — no single prime dominates, each reduction leaves too many derivatives alive, and the argument produces no contradiction. **Crossing the gap means either (a) a mod-$p$ argument that combines several primes simultaneously rather than choosing one, or (b) a characteristic-$0$ mechanism (transcendental, tropical, or geometric) that has no mod-$p$ shadow at all** — necessarily so, since the statement is false mod $p$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Multi-prime reductions.** Attempts to run the Graf von Bothmer et al. degeneration at two primes at once, tracking the Newton polygon of a counterexample in the $p$-adic and $q$-adic valuations simultaneously. This is the most direct route to degree $30$. *(frontier — verify)*
 - **Tropical / valuation-theoretic methods.** Encoding the $n-1$ incidence conditions as tropical intersection data on the weighted cone $\mathcal{C}_n$, hoping stable intersection forces the origin. *(frontier — verify)*
 - **Analytic estimates on root configurations.** Refinements of the Ounaïes-style approach: quantitative bounds showing that a root of $f^{(i)}$ close to a root of $f$ for all $i$ forces the roots of $f$ into a shrinking cluster. Complete for large $i$, still open for the middle range $i \approx n/2$.
 - **Certified computation.** Extending exact verification past degree $12$ using symmetric-function coordinates (power sums instead of coefficients) and modular Gröbner bases; the practical wall is around degree $14$–$16$. *(frontier — verify)*
 - **Groups.** Work has been carried out at KU Leuven and Ghent (Castryck), Strasbourg (Ounaïes, Laterveer), RICAM/Linz (Schicho), Eindhoven (Draisma), and Barcelona (Casas-Alvero's school), with the singularity-theory framing kept alive on the geometry side.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Schaub et al. (2024) on *On the set of bad primes in the study of the Casas–Alvero conjecture* ([DOI](https://doi.org/10.1007/s40687-024-00444-z)); and Schaub et al. (2025) on *ON THE CASAS-ALVERO CONJECTURE* ([DOI](https://doi.org/10.1216/jca.2025.17.199)).
 
 ## 8. Future Work
 
@@ -100,12 +103,14 @@ The gap is arithmetic, not analytic. Every known proof factors through a prime $
 
 ## 9. Key References
 
-- **[Foundational]** Eduardo Casas-Alvero. *Higher order polar germs.* Journal of Algebra **240** (2001), 326–337.
-- **[Foundational / SOTA]** Hans-Christian Graf von Bothmer, Oliver Labs, Josef Schicho, Christiaan van de Woestijne. *The Casas-Alvero conjecture for infinitely many degrees.* Journal of Algebra **316** (2007), 224–230.
+- **[Foundational]** Eduardo Casas-Alvero. *Higher order polar germs.* Journal of Algebra **240** (2001), 326–337. [DOI](https://doi.org/10.1006/jabr.2000.8727)
+- **[Foundational / SOTA]** Hans-Christian Graf von Bothmer, Oliver Labs, Josef Schicho, Christiaan van de Woestijne. *The Casas-Alvero conjecture for infinitely many degrees.* Journal of Algebra **316** (2007), 224–230. [DOI](https://doi.org/10.1016/j.jalgebra.2007.06.017)
 - **[SOTA / Recent]** Wouter Castryck, Robert Laterveer, Myriam Ounaïes. *Constraints on counterexamples to the Casas-Alvero conjecture and a verification in degree 12.* Mathematics of Computation **83** (2014), 3017–3037.
 - **[Survey]** Jan Draisma, Johan P. de Jong. *On the Casas-Alvero conjecture.* European Mathematical Society Newsletter **80** (2011), 29–33.
-- **[Background]** Eduardo Casas-Alvero. *Singularities of Plane Curves.* London Mathematical Society Lecture Note Series 276, Cambridge University Press, 2000.
+- **[Background]** Eduardo Casas-Alvero. *Singularities of Plane Curves.* London Mathematical Society Lecture Note Series 276, Cambridge University Press, 2000. [DOI](https://doi.org/10.1017/cbo9780511569326)
 - **[Background]** Morris Marden. *Geometry of Polynomials.* Mathematical Surveys No. 3, American Mathematical Society, 2nd ed., 1966. (Gauss–Lucas and root-derivative geometry.)
+- **[SOTA]** Daniel Schaub, Mark Spivakovsky. *On the set of bad primes in the study of the Casas–Alvero conjecture.* 2024. — [DOI](https://doi.org/10.1007/s40687-024-00444-z)
+- **[SOTA]** Daniel Schaub, Mark Spivakovsky. *ON THE CASAS-ALVERO CONJECTURE.* 2025. — [DOI](https://doi.org/10.1216/jca.2025.17.199)
 
 ## 10. Worked Example / Concrete Special Case
 

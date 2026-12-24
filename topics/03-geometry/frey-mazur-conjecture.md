@@ -4,10 +4,11 @@ title: "Serre's Uniformity and Frey-Mazur Conjecture on Isogeny of Elliptic Curv
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Serre's Uniformity and Frey-Mazur Conjecture on Isogeny of Elliptic Curves
@@ -99,13 +100,15 @@ Section 4 proves this for $p \le 13$ and for all curves carrying an auxiliary is
 
 For (B): what is proved is finiteness for each fixed $(E,p)$ and boundedness in the geometric/function-field setting. The gap is the passage from "finite for each $E$" to "the finite set is the trivial one, for all $E$, once $p > 17$" — i.e. an effective, uniform height bound on $X_E(p)(\mathbb{Q})$ independent of $E$. No current method produces bounds independent of the Faltings height of $E$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Quadratic and higher Chabauty–Kim.** Groups at Oxford, Duke, Groningen, and MIT (Balakrishnan, Dogra, Müller, Tuitman, Vonk and collaborators) push explicit nonabelian Chabauty to higher genus and to $X_{ns}^{+}(17)$; the bottleneck is computing a plane model and $p$-adic heights. *(frontier — verify)*
 - **Group-theoretic reduction.** Furio and Lombardo have recent work reducing Serre uniformity to images equal to the *full* normalizer $N_{ns}(p)$, eliminating proper subgroups for all but small $p$; combined with Le Fourn–Lemos this narrows the target considerably. *(frontier — verify)*
 - **Isogeny and height methods.** Effective Faltings-style bounds (Le Fourn, Lombardo, von Känel–Matschke) and integral-point methods on modular curves aim at conductor-explicit versions of Serre's bound.
 - **Uniform Mordell–Lang.** Applications of Dimitrov–Gao–Habegger and Kühne to families of twists $X_E(p)$; the missing input is a uniform rank bound.
 - **Databases.** Continued extension of LMFDB isogeny/congruence data and Sutherland's `galrep` computations to larger conductor ranges, testing both conjectures empirically.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bourdon et al. (2026) on *Sporadic points of odd degree on X1(N) coming from ℚ-curves* ([DOI](https://doi.org/10.2140/ant.2026.20.1901)); and Mayle et al. (2025) on *An effective open image theorem for products of principally polarized abelian varieties* ([DOI](https://doi.org/10.1016/j.jnt.2024.12.011)).
 
 ## 8. Future Work
 
@@ -118,21 +121,23 @@ For (B): what is proved is finiteness for each fixed $(E,p)$ and boundedness in 
 ## 9. Key References
 
 - **[Foundational]** J.-P. Serre. *Propriétés galoisiennes des points d'ordre fini des courbes elliptiques.* Inventiones Mathematicae **15** (1972), 259–331.
-- **[Foundational]** B. Mazur. *Rational isogenies of prime degree.* Inventiones Mathematicae **44** (1978), 129–162.
-- **[Foundational]** B. Mazur. *Rational points on modular curves.* In: Modular Functions of One Variable V, Lecture Notes in Math. **601**, Springer, 1977.
+- **[Foundational]** B. Mazur. *Rational isogenies of prime degree.* Inventiones Mathematicae **44** (1978), 129–162. [DOI](https://doi.org/10.1007/bf01390348)
+- **[Foundational]** B. Mazur. *Rational points on modular curves.* In: Modular Functions of One Variable V, Lecture Notes in Math. **601**, Springer, 1977. [DOI](https://doi.org/10.1007/bfb0063947)
 - **[Foundational]** A. Kraus, J. Oesterlé. *Sur une question de B. Mazur.* Mathematische Annalen **293** (1992), 259–275.
-- **[SOTA]** Y. Bilu, P. Parent. *Serre's uniformity problem in the split Cartan case.* Annals of Mathematics **173** (2011), 569–584.
-- **[SOTA]** Y. Bilu, P. Parent, M. Rebolledo. *Rational points on $X_0^{+}(p^r)$.* Annales de l'Institut Fourier **63** (2013), 957–984.
-- **[SOTA]** J. Balakrishnan, N. Dogra, J. S. Müller, J. Tuitman, J. Vonk. *Explicit Chabauty–Kim for the split Cartan modular curve of level 13.* Annals of Mathematics **189** (2019), 885–944.
-- **[SOTA]** J. Balakrishnan, N. Dogra, J. S. Müller, J. Tuitman, J. Vonk. *Quadratic Chabauty for modular curves: algorithms and examples.* Compositio Mathematica **159** (2023), 1111–1152.
-- **[SOTA]** T. Bakker, J. Tsimerman. *$p$-torsion monodromy representations of elliptic curves over geometric function fields.* Annals of Mathematics **184** (2016), 709–744.
-- **[SOTA]** J. Cremona, N. Freitas. *Global methods for the symplectic type of congruences between elliptic curves.* Revista Matemática Iberoamericana **38** (2022), 1–32.
+- **[SOTA]** Y. Bilu, P. Parent. *Serre's uniformity problem in the split Cartan case.* Annals of Mathematics **173** (2011), 569–584. [DOI](https://doi.org/10.4007/annals.2011.173.1.13)
+- **[SOTA]** Y. Bilu, P. Parent, M. Rebolledo. *Rational points on $X_0^{+}(p^r)$.* Annales de l'Institut Fourier **63** (2013), 957–984. [DOI](https://doi.org/10.5802/aif.2781)
+- **[SOTA]** J. Balakrishnan, N. Dogra, J. S. Müller, J. Tuitman, J. Vonk. *Explicit Chabauty–Kim for the split Cartan modular curve of level 13.* Annals of Mathematics **189** (2019), 885–944. [DOI](https://doi.org/10.4007/annals.2019.189.3.6)
+- **[SOTA]** J. Balakrishnan, N. Dogra, J. S. Müller, J. Tuitman, J. Vonk. *Quadratic Chabauty for modular curves: algorithms and examples.* Compositio Mathematica **159** (2023), 1111–1152. [DOI](https://doi.org/10.1112/s0010437x23007170)
+- **[SOTA]** T. Bakker, J. Tsimerman. *$p$-torsion monodromy representations of elliptic curves over geometric function fields.* Annals of Mathematics **184** (2016), 709–744. [DOI](https://doi.org/10.4007/annals.2016.184.3.2)
+- **[SOTA]** J. Cremona, N. Freitas. *Global methods for the symplectic type of congruences between elliptic curves.* Revista Matemática Iberoamericana **38** (2022), 1–32. [DOI](https://doi.org/10.4171/rmi/1269)
 - **[SOTA]** J. Rouse, A. V. Sutherland, D. Zureick-Brown. *$\ell$-adic images of Galois for elliptic curves over $\mathbb{Q}$.* Forum of Mathematics, Sigma **10** (2022), e62.
-- **[Computational]** A. V. Sutherland. *Computing images of Galois representations attached to elliptic curves.* Forum of Mathematics, Sigma **4** (2016), e4.
+- **[Computational]** A. V. Sutherland. *Computing images of Galois representations attached to elliptic curves.* Forum of Mathematics, Sigma **4** (2016), e4. [DOI](https://doi.org/10.1017/fms.2015.33)
 - **[Partial results]** S. Le Fourn, P. Lemos. *Residual Galois representations of elliptic curves with image contained in the normaliser of a nonsplit Cartan.* Algebra & Number Theory **15** (2021), 747–771.
-- **[Partial results]** P. Lemos. *Serre's uniformity conjecture for elliptic curves with rational cyclic isogenies.* Transactions of the AMS **371** (2019), 137–146.
+- **[Partial results]** P. Lemos. *Serre's uniformity conjecture for elliptic curves with rational cyclic isogenies.* Transactions of the AMS **371** (2019), 137–146. [DOI](https://doi.org/10.1090/tran/7198)
 - **[Survey]** K. Rubin, A. Silverberg. *Families of elliptic curves with constant mod $p$ representations.* In: Elliptic Curves, Modular Forms & Fermat's Last Theorem, International Press, 1995.
-- **[Survey]** B. Baran. *An exceptional isomorphism between modular curves of level 13.* Journal of Number Theory **145** (2014), 273–300.
+- **[Survey]** B. Baran. *An exceptional isomorphism between modular curves of level 13.* Journal of Number Theory **145** (2014), 273–300. [DOI](https://doi.org/10.1016/j.jnt.2014.05.017)
+- **[SOTA]** Abbey Bourdon, Filip Najman. *Sporadic points of odd degree on X1(N) coming from ℚ-curves.* 2026. — [DOI](https://doi.org/10.2140/ant.2026.20.1901)
+- **[SOTA]** Jacob Mayle, Tian Wang. *An effective open image theorem for products of principally polarized abelian varieties.* 2025. — [DOI](https://doi.org/10.1016/j.jnt.2024.12.011)
 
 ## 10. Worked Example / Concrete Special Case
 

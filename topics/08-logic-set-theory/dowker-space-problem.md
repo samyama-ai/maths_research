@@ -4,10 +4,11 @@ title: "Dowker Space Problem"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Dowker Space Problem
@@ -89,9 +90,9 @@ Leading mathematicians outline the following strategic pathways to break the dea
 
 ## 9. Key References
 
-- **[Foundational]** Dowker, C. H. *On countably paracompact spaces.* Canadian Journal of Mathematics, 1951.
+- **[Foundational]** Dowker, C. H. *On countably paracompact spaces.* Canadian Journal of Mathematics, 1951. [DOI](https://doi.org/10.4153/cjm-1951-026-2)
 - **[Foundational]** Rudin, M. E. *A normal space $X$ for which $X \times I$ is not normal.* Fundamenta Mathematicae, 1971.
-- **[Foundational]** Balogh, Z. *A small Dowker space in ZFC.* Proceedings of the American Mathematical Society, 1998.
+- **[Foundational]** Balogh, Z. *A small Dowker space in ZFC.* Proceedings of the American Mathematical Society, 1998. [DOI](https://doi.org/10.1090/s0002-9939-96-03610-6)
 - **[Foundational]** Kojman, M., and Shelah, S. *A ZFC Dowker space in $\aleph_{\omega+1}$: an application of PCF theory to topology.* Proceedings of the American Mathematical Society, 1998.
 - **[SOTA / Recent]** Juhász, I., and Szentmiklóssy, Z. *Dowker spaces and elementary submodels.* Topology and its Applications, 2012.
 - **[Survey]** Juhász, I. *Cardinal functions in topology - ten years later.* Mathematical Centre Tracts, 1980.

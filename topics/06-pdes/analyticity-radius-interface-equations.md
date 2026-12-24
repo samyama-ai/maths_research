@@ -4,10 +4,11 @@ title: "Analyticity Radius Lower Bounds for Solutions of the Muskat and SQG Equa
 topic: 06-pdes
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Analyticity Radius Lower Bounds for Solutions of the Muskat and SQG Equations
@@ -86,12 +87,14 @@ Proven: (a) instant analyticity plus $\tau(t)\gtrsim t$ for Muskat *below an exp
 
 Missing: a lower bound on $\tau(t)$ for stable Muskat solutions that (i) does not require small Wiener norm, (ii) is quantitative in the slope $\|\partial_xf\|_{L^\infty}$, and (iii) survives to $t=\infty$. The single obstruction is an estimate showing that for RT-stable data the complexified interface cannot self-intersect — i.e. that $\inf_{|\xi|<\tau}\inf_\alpha|\alpha^2+(f(x+i\xi)-f(x+i\xi-\alpha))^2|$ stays bounded away from $0$ — for slopes of arbitrary size. For SQG, the gap is to decide whether $\tau(t)>0$ can fail while $\|\theta(t)\|_{H^s}$ stays finite; no example is known in either direction.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Madrid / ICMAT school (Córdoba, Gancedo, Gómez-Serrano, Lazar).** Extending the complex-strip technology from small-data Muskat to the finite-slope regime, and computer-assisted control of the complexified kernel. *(frontier — verify)* Reported quantitative $\tau(t)$ bounds for $\|\partial_xf_0\|_\infty<1$ in preprint form.
 - **Paris (Alazard, Nguyen).** Paradifferential and Lyapunov-functional methods (Alazard–Meunier–Smets) reformulate Muskat as a gradient flow; whether the Lyapunov structure propagates Gevrey norms is being studied.
 - **Princeton/Duke (Kiselev, Zlatoš, Yao and collaborators).** Modified-SQG patch singularities and their analyticity-radius signature; the goal is to transplant the boundary-based blow-up to the whole plane.
 - **Numerics.** High-precision spectral fits of $\tau(t)$ for SQG following Sulem–Sulem–Frisch; current computations show exponential, not finite-time, decay up to resolvable times. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes García-Juárez et al. (2024) on *Desingularization of Small Moving Corners for the Muskat Equation* ([DOI](https://doi.org/10.1007/s40818-024-00175-y)); and Castro et al. (2025) on *Entropy solutions to the macroscopic incompressible porous media equation* ([DOI](https://doi.org/10.2140/apde.2025.18.2241)).
 
 ## 8. Future Work
 
@@ -104,22 +107,24 @@ Missing: a lower bound on $\tau(t)$ for stable Muskat solutions that (i) does no
 ## 9. Key References
 
 - **[Foundational]** P. Constantin, A. J. Majda, E. Tabak. *Formation of strong fronts in the 2-D quasigeostrophic thermal active scalar.* Nonlinearity 7 (1994), 1495–1533.
-- **[Foundational]** C. Foias, R. Temam. *Gevrey class regularity for the solutions of the Navier–Stokes equations.* J. Funct. Anal. 87 (1989), 359–369.
-- **[Foundational]** C. Sulem, P.-L. Sulem, H. Frisch. *Tracing complex singularities with spectral methods.* J. Comput. Phys. 50 (1983), 138–161.
-- **[Foundational]** A. Córdoba, C. Fefferman. *Growth of solutions for QG and 2D Euler equations.* J. Amer. Math. Soc. 15 (2002), 665–670.
-- **[SOTA]** P. Constantin, D. Córdoba, F. Gancedo, R. M. Strain. *On the global existence for the Muskat problem.* J. Eur. Math. Soc. 15 (2013), 201–227.
-- **[SOTA]** P. Constantin, D. Córdoba, F. Gancedo, L. Rodríguez-Piazza, R. M. Strain. *On the Muskat problem: global in time results in 2D and 3D.* Amer. J. Math. 138 (2016), 1455–1494.
-- **[SOTA]** A. Castro, D. Córdoba, C. Fefferman, F. Gancedo, M. López-Fernández. *Rayleigh–Taylor breakdown for the Muskat problem with applications to water waves.* Ann. of Math. 175 (2012), 909–948.
-- **[SOTA]** A. Castro, D. Córdoba, C. Fefferman, F. Gancedo. *Breakdown of smoothness for the Muskat problem.* Arch. Ration. Mech. Anal. 208 (2013), 805–909.
-- **[SOTA]** S. Cameron. *Global well-posedness for the two-dimensional Muskat problem with slope less than 1.* Anal. PDE 12 (2019), 997–1022.
-- **[SOTA]** D. Córdoba, O. Lazar. *Global well-posedness for the 2D stable Muskat problem in $H^{3/2}$.* Ann. Sci. Éc. Norm. Supér. 54 (2021), 1315–1351.
+- **[Foundational]** C. Foias, R. Temam. *Gevrey class regularity for the solutions of the Navier–Stokes equations.* J. Funct. Anal. 87 (1989), 359–369. [DOI](https://doi.org/10.1016/0022-1236(89)90015-3)
+- **[Foundational]** C. Sulem, P.-L. Sulem, H. Frisch. *Tracing complex singularities with spectral methods.* J. Comput. Phys. 50 (1983), 138–161. [DOI](https://doi.org/10.1016/0021-9991(83)90045-1)
+- **[Foundational]** A. Córdoba, C. Fefferman. *Growth of solutions for QG and 2D Euler equations.* J. Amer. Math. Soc. 15 (2002), 665–670. [DOI](https://doi.org/10.1090/s0894-0347-02-00394-6)
+- **[SOTA]** P. Constantin, D. Córdoba, F. Gancedo, R. M. Strain. *On the global existence for the Muskat problem.* J. Eur. Math. Soc. 15 (2013), 201–227. [DOI](https://doi.org/10.4171/jems/360)
+- **[SOTA]** P. Constantin, D. Córdoba, F. Gancedo, L. Rodríguez-Piazza, R. M. Strain. *On the Muskat problem: global in time results in 2D and 3D.* Amer. J. Math. 138 (2016), 1455–1494. [DOI](https://doi.org/10.1353/ajm.2016.0044)
+- **[SOTA]** A. Castro, D. Córdoba, C. Fefferman, F. Gancedo, M. López-Fernández. *Rayleigh–Taylor breakdown for the Muskat problem with applications to water waves.* Ann. of Math. 175 (2012), 909–948. [DOI](https://doi.org/10.4007/annals.2012.175.2.9)
+- **[SOTA]** A. Castro, D. Córdoba, C. Fefferman, F. Gancedo. *Breakdown of smoothness for the Muskat problem.* Arch. Ration. Mech. Anal. 208 (2013), 805–909. [DOI](https://doi.org/10.1007/s00205-013-0616-x)
+- **[SOTA]** S. Cameron. *Global well-posedness for the two-dimensional Muskat problem with slope less than 1.* Anal. PDE 12 (2019), 997–1022. [DOI](https://doi.org/10.2140/apde.2019.12.997)
+- **[SOTA]** D. Córdoba, O. Lazar. *Global well-posedness for the 2D stable Muskat problem in $H^{3/2}$.* Ann. Sci. Éc. Norm. Supér. 54 (2021), 1315–1351. [DOI](https://doi.org/10.24033/asens.2483)
 - **[SOTA]** F. Gancedo, O. Lazar. *Global well-posedness for the 3D Muskat problem in the critical Sobolev space.* Arch. Ration. Mech. Anal. 246 (2022), 141–207.
-- **[SOTA]** H. Dong, D. Li. *Spatial analyticity of the solutions to the subcritical dissipative quasi-geostrophic equations.* Arch. Ration. Mech. Anal. 189 (2008), 131–158.
-- **[SOTA]** A. Kiselev, L. Ryzhik, Y. Yao, A. Zlatoš. *Finite time singularity for the modified SQG patch equation.* Ann. of Math. 184 (2016), 909–948.
-- **[SOTA]** T. Alazard, O. Lazar. *Paralinearization of the Muskat equation and application to the Cauchy problem.* Arch. Ration. Mech. Anal. 237 (2020), 545–583.
+- **[SOTA]** H. Dong, D. Li. *Spatial analyticity of the solutions to the subcritical dissipative quasi-geostrophic equations.* Arch. Ration. Mech. Anal. 189 (2008), 131–158. [DOI](https://doi.org/10.1007/s00205-007-0100-6)
+- **[SOTA]** A. Kiselev, L. Ryzhik, Y. Yao, A. Zlatoš. *Finite time singularity for the modified SQG patch equation.* Ann. of Math. 184 (2016), 909–948. [DOI](https://doi.org/10.4007/annals.2016.184.3.7)
+- **[SOTA]** T. Alazard, O. Lazar. *Paralinearization of the Muskat equation and application to the Cauchy problem.* Arch. Ration. Mech. Anal. 237 (2020), 545–583. [DOI](https://doi.org/10.1007/s00205-020-01514-6)
 - **[Survey]** F. Gancedo. *A survey for the Muskat problem and a new estimate.* SeMA J. 74 (2017), 21–35.
-- **[Survey]** A. Kiselev. *Regularity and blow up for active scalars.* Math. Model. Nat. Phenom. 5 (2010), 225–255.
-- **[Survey]** I. Kukavica, V. Vicol. *On the analyticity and Gevrey-class regularity up to the boundary for the Euler equations.* Nonlinearity 24 (2011), 765–796.
+- **[Survey]** A. Kiselev. *Regularity and blow up for active scalars.* Math. Model. Nat. Phenom. 5 (2010), 225–255. [DOI](https://doi.org/10.1051/mmnp/20105410)
+- **[Survey]** I. Kukavica, V. Vicol. *On the analyticity and Gevrey-class regularity up to the boundary for the Euler equations.* Nonlinearity 24 (2011), 765–796. [DOI](https://doi.org/10.1088/0951-7715/24/3/004)
+- **[SOTA]** Eduardo García-Juárez, Javier Gómez-Serrano, et al.. *Desingularization of Small Moving Corners for the Muskat Equation.* 2024. — [DOI](https://doi.org/10.1007/s40818-024-00175-y)
+- **[SOTA]** Ángel Castro, Daniel Faraco, Björn Gebhard. *Entropy solutions to the macroscopic incompressible porous media equation.* 2025. — [DOI](https://doi.org/10.2140/apde.2025.18.2241)
 
 ## 10. Worked Example / Concrete Special Case
 

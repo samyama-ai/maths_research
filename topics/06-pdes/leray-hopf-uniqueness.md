@@ -4,10 +4,11 @@ title: "Leray Hopf Uniqueness"
 topic: 06-pdes
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Uniqueness of Leray–Hopf Weak Solutions to the 3D Navier–Stokes Equations
@@ -96,13 +97,15 @@ together with the removal of the force. Two concrete crossing steps:
 1. **Toward non-uniqueness:** verify the spectral instability of a $(-1)$-homogeneous (or discretely self-similar) profile rigorously, or build an unforced analogue of the Vishik vortex; then the Jia–Šverák bifurcation supplies two Leray–Hopf solutions from one datum.
 2. **Toward uniqueness:** obtain any a priori bound on Leray–Hopf solutions strictly above the $3/2$ line — even $L^p_tL^q_x$ with $2/p+3/q = 3/2 - \varepsilon$ for the *class*, not for individual solutions — which no known method provides.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Rigorous instability spectra.** Groups around Albritton (Wisconsin), Brué (Bocconi), Colombo (EPFL), and De Lellis (IAS) are pushing the unstable-vortex mechanism toward the unforced 3D case and toward 2D Euler/hypodissipative Navier–Stokes. *(frontier — verify)*
 - **Computer-assisted spectral proofs.** Interval-arithmetic verification of the Jia–Šverák eigenvalue condition, following Guillod–Šverák's numerics, is an active line; success would settle non-uniqueness. *(frontier — verify)*
 - **Intermittent convex integration at the dissipation threshold.** Cheskidov, Luo, Buckmaster, Vicol and collaborators continue to sharpen non-uniqueness in supercritical LPS classes and for hypodissipative $(-\Delta)^\alpha$, $\alpha<5/4$.
 - **Selection principles.** Vanishing-viscosity, stochastic (Flandoli–Romito), and maximal-dissipation selections aim to single out a canonical solution even if uniqueness fails — well-posedness "by selection" rather than by PDE.
 - **Regularity criteria in Besov/Morrey and one-component form** continue to shrink the class where non-uniqueness could hide.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Li et al. (2024) on *Sharp non-uniqueness for the 3D hyperdissipative Navier-Stokes equations: Beyond the Lions exponent* ([DOI](https://doi.org/10.1016/j.matpur.2024.103602)); and Li et al. (2024) on *Sharp non-uniqueness of weak solutions to 3D magnetohydrodynamic equations: Beyond the Lions exponent* ([DOI](https://doi.org/10.1016/j.jfa.2024.110528)).
 
 ## 8. Future Work
 
@@ -116,16 +119,18 @@ together with the removal of the force. Two concrete crossing steps:
 - **[Foundational]** J. Leray. *Sur le mouvement d'un liquide visqueux emplissant l'espace.* Acta Mathematica 63 (1934), 193–248.
 - **[Foundational]** E. Hopf. *Über die Anfangswertaufgabe für die hydrodynamischen Grundgleichungen.* Mathematische Nachrichten 4 (1951), 213–231.
 - **[Foundational]** G. Prodi. *Un teorema di unicità per le equazioni di Navier–Stokes.* Annali di Matematica Pura ed Applicata 48 (1959), 173–182.
-- **[Foundational]** J. Serrin. *On the interior regularity of weak solutions of the Navier–Stokes equations.* Archive for Rational Mechanics and Analysis 9 (1962), 187–195.
-- **[Foundational]** L. Caffarelli, R. Kohn, L. Nirenberg. *Partial regularity of suitable weak solutions of the Navier–Stokes equations.* Communications on Pure and Applied Mathematics 35 (1982), 771–831.
+- **[Foundational]** J. Serrin. *On the interior regularity of weak solutions of the Navier–Stokes equations.* Archive for Rational Mechanics and Analysis 9 (1962), 187–195. [DOI](https://doi.org/10.1007/bf00253344)
+- **[Foundational]** L. Caffarelli, R. Kohn, L. Nirenberg. *Partial regularity of suitable weak solutions of the Navier–Stokes equations.* Communications on Pure and Applied Mathematics 35 (1982), 771–831. [DOI](https://doi.org/10.1002/cpa.3160350604)
 - **[Foundational]** L. Escauriaza, G. Seregin, V. Šverák. *$L_{3,\infty}$-solutions of Navier–Stokes equations and backward uniqueness.* Russian Mathematical Surveys 58 (2003), 211–250.
-- **[SOTA]** T. Buckmaster, V. Vicol. *Nonuniqueness of weak solutions to the Navier–Stokes equation.* Annals of Mathematics 189 (2019), 101–144.
-- **[SOTA]** D. Albritton, E. Brué, M. Colombo. *Non-uniqueness of Leray solutions of the forced Navier–Stokes equations.* Annals of Mathematics 196 (2022), 415–455.
-- **[SOTA]** A. Cheskidov, X. Luo. *Sharp nonuniqueness for the Navier–Stokes equations.* Inventiones Mathematicae 229 (2022), 987–1054.
+- **[SOTA]** T. Buckmaster, V. Vicol. *Nonuniqueness of weak solutions to the Navier–Stokes equation.* Annals of Mathematics 189 (2019), 101–144. [DOI](https://doi.org/10.4007/annals.2019.189.1.3)
+- **[SOTA]** D. Albritton, E. Brué, M. Colombo. *Non-uniqueness of Leray solutions of the forced Navier–Stokes equations.* Annals of Mathematics 196 (2022), 415–455. [DOI](https://doi.org/10.4007/annals.2022.196.1.3)
+- **[SOTA]** A. Cheskidov, X. Luo. *Sharp nonuniqueness for the Navier–Stokes equations.* Inventiones Mathematicae 229 (2022), 987–1054. [DOI](https://doi.org/10.1007/s00222-022-01116-x)
 - **[SOTA]** H. Jia, V. Šverák. *Local-in-space estimates near initial time.* Inventiones Mathematicae 196 (2014), 233–265; and *Are the incompressible d-dimensional Navier–Stokes equations locally ill-posed in the natural energy space?* Journal of Functional Analysis 268 (2015), 3734–3766.
-- **[Survey]** J. C. Robinson, J. L. Rodrigo, W. Sadowski. *The Three-Dimensional Navier–Stokes Equations: Classical Theory.* Cambridge University Press, 2016.
-- **[Survey]** P. G. Lemarié-Rieusset. *The Navier–Stokes Problem in the 21st Century.* CRC Press, 2016.
+- **[Survey]** J. C. Robinson, J. L. Rodrigo, W. Sadowski. *The Three-Dimensional Navier–Stokes Equations: Classical Theory.* Cambridge University Press, 2016. [DOI](https://doi.org/10.1017/cbo9781139095143)
+- **[Survey]** P. G. Lemarié-Rieusset. *The Navier–Stokes Problem in the 21st Century.* CRC Press, 2016. [DOI](https://doi.org/10.1201/b19556)
 - **[Survey]** C. L. Fefferman. *Existence and smoothness of the Navier–Stokes equation.* Clay Mathematics Institute Millennium Problem description, 2000.
+- **[SOTA]** Yachun Li, Peng Qu, et al.. *Sharp non-uniqueness for the 3D hyperdissipative Navier-Stokes equations: Beyond the Lions exponent.* 2024. — [DOI](https://doi.org/10.1016/j.matpur.2024.103602)
+- **[SOTA]** Yachun Li, Zirong Zeng, Deng Zhang. *Sharp non-uniqueness of weak solutions to 3D magnetohydrodynamic equations: Beyond the Lions exponent.* 2024. — [DOI](https://doi.org/10.1016/j.jfa.2024.110528)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Gieseker Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Gieseker Conjecture
@@ -102,13 +103,15 @@ $$
 
 for regular singular stratified bundles on $U$. One needs a **projective moduli space of log-semistable parabolic/logarithmic sheaves on $(X,D)$** whose numerical invariants are stable under the identification $\sigma_i$, together with an equality of the form $\deg_H E_i=p\deg_H E_{i+1}$ for parabolic degrees, so that Hrushovski's theorem can again be applied. No such compatibility between Frobenius pullback and parabolic weights has been established in dimension $\ge2$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Berlin / Freie Universität (Esnault school)** and collaborators continue on the tame conjecture (G1) and on companions/$\ell$-adic analogues; the guiding heuristic is that regular singular stratified bundles should behave like tame $\ell$-adic local systems. *(frontier — verify)*
 - **Warsaw (Langer)** — semipositivity and nearby-cycle techniques in char $p$, aimed at extending boundedness to logarithmic settings; a log-version of the restriction theorem is the announced target. *(frontier — verify)*
 - **Kindler and coauthors** — parabolic and log-$\mathcal{D}$-module formalism, and Lefschetz-type reductions from $\dim\ge3$ to surfaces for tame coverings.
 - **dos Santos and the Tannakian group school (IMPA / Brazil)** — explicit computation of $\pi^{\mathrm{strat}}$ for concrete families (abelian varieties, homogeneous spaces, curves), feeding (G3).
 - **Model-theoretic side** — attempts to make the difference-scheme step effective for fixed rank; nothing beyond rank $2$ is announced. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Adroja et al. (2025) on *On an extension of Nori and local fundamental group schemes* ([DOI](https://doi.org/10.1080/00927872.2025.2481092)).
 
 ## 8. Future Work
 
@@ -122,7 +125,7 @@ for regular singular stratified bundles on $U$. One needs a **projective moduli 
 
 - **[Foundational]** D. Gieseker. *Flat bundles and the fundamental group in non-zero characteristics.* Annali della Scuola Normale Superiore di Pisa, Classe di Scienze (4) **2** (1975), 1–31.
 - **[Foundational]** H. Lange, U. Stuhler. *Vektorbündel auf Kurven und Darstellungen der algebraischen Fundamentalgruppe.* Mathematische Zeitschrift **156** (1977), 73–83. [DOI](https://doi.org/10.1007/bf01215129)
-- **[Foundational]** M. V. Nori. *The fundamental group-scheme.* Proceedings of the Indian Academy of Sciences (Math. Sci.) **91** (1982), 73–122.
+- **[Foundational]** M. V. Nori. *The fundamental group-scheme.* Proceedings of the Indian Academy of Sciences (Math. Sci.) **91** (1982), 73–122. [DOI](https://doi.org/10.1007/bf02967978)
 - **[SOTA]** H. Esnault, V. Mehta. *Simply connected projective manifolds in characteristic $p>0$ have no nontrivial stratified bundles.* Inventiones Mathematicae **181** (2010), 449–465. [DOI](https://doi.org/10.1007/s00222-010-0250-2)
 - **[SOTA]** E. Hrushovski. *The elementary theory of the Frobenius automorphisms.* arXiv:math/0406514.
 - **[SOTA]** A. Langer. *Semistable sheaves in positive characteristic.* Annals of Mathematics **159** (2004), 251–276. [DOI](https://doi.org/10.4007/annals.2004.159.251)
@@ -133,6 +136,7 @@ for regular singular stratified bundles on $U$. One needs a **projective moduli 
 - **[SOTA]** H. Esnault, A. Langer. *On a positive equicharacteristic variant of the $p$-curvature conjecture.* Documenta Mathematica **18** (2013), 23–50. [DOI](https://doi.org/10.4171/dm/390)
 - **[Related]** A. J. de Jong. *A conjecture on arithmetic fundamental groups.* Israel Journal of Mathematics **121** (2001), 61–84. [DOI](https://doi.org/10.1007/bf02802496)
 - **[Survey]** H. Esnault. *Flat bundles in characteristic $0$ and $p>0$.* Proceedings of the 6th European Congress of Mathematics (Kraków 2012), EMS Publishing House, 2013.
+- **[SOTA]** Pavan Adroja, Sanjay Amrutiya. *On an extension of Nori and local fundamental group schemes.* 2025. — [DOI](https://doi.org/10.1080/00927872.2025.2481092)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Kurosh Problem"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kurosh Problem
@@ -123,8 +124,8 @@ The residual gap has three sharp edges:
 - **[Survey]** E. Zelmanov. *Some open problems in the theory of infinite dimensional algebras.* Journal of the Korean Mathematical Society **44** (2007), 1185–1195. [DOI](https://doi.org/10.4134/jkms.2007.44.5.1185)
 - **[Survey]** A. Smoktunowicz. *Some results in noncommutative ring theory.* Proceedings of the ICM, Madrid 2006, Vol. II, EMS, 259–269. [DOI](https://doi.org/10.4171/022-2/12)
 - **[Survey]** M. Ershov. *Golod–Shafarevich groups: a survey.* International Journal of Algebra and Computation **22** (2012), 1230001. [DOI](https://doi.org/10.1142/s0218196712300010)
-- **[Book]** G. R. Krause, T. H. Lenagan. *Growth of Algebras and Gelfand–Kirillov Dimension.* Graduate Studies in Mathematics 22, AMS, 2000.
-- **[Book]** I. N. Herstein. *Noncommutative Rings.* Carus Mathematical Monographs 15, MAA, 1968.
+- **[Book]** G. R. Krause, T. H. Lenagan. *Growth of Algebras and Gelfand–Kirillov Dimension.* Graduate Studies in Mathematics 22, AMS, 2000. [DOI](https://doi.org/10.1090/gsm/022)
+- **[Book]** I. N. Herstein. *Noncommutative Rings.* Carus Mathematical Monographs 15, MAA, 1968. [DOI](https://doi.org/10.2307/2315243)
 
 ## 10. Worked Example / Concrete Special Case
 

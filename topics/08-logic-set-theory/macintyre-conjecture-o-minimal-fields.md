@@ -4,10 +4,11 @@ title: "Macintyre's Conjecture on O-minimal Fields"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Macintyre's Conjecture on O-minimal Fields
@@ -99,22 +100,22 @@ Schanuel yields this by a transcendence-degree count. Nothing weaker is currentl
 
 ## 9. Key References
 
-- **[Foundational]** A. Tarski. *A Decision Method for Elementary Algebra and Geometry.* RAND Corporation / University of California Press, 1951.
-- **[Foundational]** A. Pillay, C. Steinhorn. *Definable Sets in Ordered Structures I.* Transactions of the AMS 295 (1986), 565–592.
-- **[Foundational]** A. J. Wilkie. *Model completeness results for expansions of the ordered field of real numbers by restricted Pfaffian functions and the exponential function.* Journal of the AMS 9 (1996), 1051–1094.
+- **[Foundational]** A. Tarski. *A Decision Method for Elementary Algebra and Geometry.* RAND Corporation / University of California Press, 1951. [DOI](https://doi.org/10.1525/9780520348097)
+- **[Foundational]** A. Pillay, C. Steinhorn. *Definable Sets in Ordered Structures I.* Transactions of the AMS 295 (1986), 565–592. [DOI](https://doi.org/10.1090/s0002-9947-1986-0833697-x)
+- **[Foundational]** A. J. Wilkie. *Model completeness results for expansions of the ordered field of real numbers by restricted Pfaffian functions and the exponential function.* Journal of the AMS 9 (1996), 1051–1094. [DOI](https://doi.org/10.1090/s0894-0347-96-00216-0)
 - **[Foundational / SOTA]** A. Macintyre, A. J. Wilkie. *On the decidability of the real exponential field.* In *Kreiseliana: About and Around Georg Kreisel* (P. Odifreddi, ed.), A K Peters, 1996, 441–467.
-- **[Foundational]** A. G. Khovanskii. *Fewnomials.* Translations of Mathematical Monographs 88, American Mathematical Society, 1991.
-- **[Foundational]** J. Denef, L. van den Dries. *$p$-adic and real subanalytic sets.* Annals of Mathematics 128 (1988), 79–138.
-- **[Foundational]** L. van den Dries, A. Macintyre, D. Marker. *The elementary theory of restricted analytic fields with exponentiation.* Annals of Mathematics 140 (1994), 183–205.
+- **[Foundational]** A. G. Khovanskii. *Fewnomials.* Translations of Mathematical Monographs 88, American Mathematical Society, 1991. [DOI](https://doi.org/10.1090/mmono/088)
+- **[Foundational]** J. Denef, L. van den Dries. *$p$-adic and real subanalytic sets.* Annals of Mathematics 128 (1988), 79–138. [DOI](https://doi.org/10.2307/1971463)
+- **[Foundational]** L. van den Dries, A. Macintyre, D. Marker. *The elementary theory of restricted analytic fields with exponentiation.* Annals of Mathematics 140 (1994), 183–205. [DOI](https://doi.org/10.2307/2118545)
 - **[Foundational]** D. Richardson. *Some undecidable problems involving elementary functions of a real variable.* Journal of Symbolic Logic 33 (1968), 514–520.
 - **[SOTA / Recent]** A. Berarducci, T. Servi. *An effective version of Wilkie's theorem of the complement and some effective o-minimality results.* Annals of Pure and Applied Logic 125 (2004), 43–74.
 - **[SOTA / Recent]** T. Servi. *On the First-Order Theory of Real Exponentiation.* Tesi, Scuola Normale Superiore di Pisa (Nuova Serie) 6, Edizioni della Normale, 2008.
 - **[SOTA / Recent]** G. O. Jones, T. Servi. *On the decidability of the real field with a generic power function.* Journal of Symbolic Logic 76 (2011), 1418–1428.
-- **[SOTA / Recent]** A. Macintyre. *Turing meets Schanuel.* Annals of Pure and Applied Logic 167 (2016), 901–938.
+- **[SOTA / Recent]** A. Macintyre. *Turing meets Schanuel.* Annals of Pure and Applied Logic 167 (2016), 901–938. [DOI](https://doi.org/10.1016/j.apal.2015.10.003)
 - **[SOTA / Recent]** P. Speissegger. *The Pfaffian closure of an o-minimal structure.* Journal für die reine und angewandte Mathematik 508 (1999), 189–211.
 - **[Survey]** L. van den Dries. *Tame Topology and O-minimal Structures.* LMS Lecture Note Series 248, Cambridge University Press, 1998.
-- **[Survey]** C. Miller. *Exponentiation is hard to avoid.* Proceedings of the AMS 122 (1994), 257–259.
-- **[Survey]** D. Marker. *Model Theory: An Introduction.* Graduate Texts in Mathematics 217, Springer, 2002 (Chapter 3 on o-minimality).
+- **[Survey]** C. Miller. *Exponentiation is hard to avoid.* Proceedings of the AMS 122 (1994), 257–259. [DOI](https://doi.org/10.1090/s0002-9939-1994-1195484-5)
+- **[Survey]** D. Marker. *Model Theory: An Introduction.* Graduate Texts in Mathematics 217, Springer, 2002 (Chapter 3 on o-minimality). [DOI](https://doi.org/10.1007/b98860)
 
 ## 10. Worked Example / Concrete Special Case
 

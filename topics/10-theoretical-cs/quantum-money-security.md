@@ -4,10 +4,11 @@ title: "Quantum Money Security"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Quantum Money Security
@@ -110,20 +111,20 @@ by an efficiently evaluable public description $D_A$ such that (i) $D_A$ decides
 ## 9. Key References
 
 - **[Foundational]** Stephen Wiesner. *Conjugate Coding.* SIGACT News 15(1):78–88, 1983.
-- **[Foundational]** W. K. Wootters and W. H. Zurek. *A single quantum cannot be cloned.* Nature 299:802–803, 1982.
-- **[Foundational]** Scott Aaronson. *Quantum Copy-Protection and Quantum Money.* IEEE Conference on Computational Complexity (CCC), 2009.
-- **[Foundational]** Scott Aaronson and Paul Christiano. *Quantum Money from Hidden Subspaces.* STOC 2012.
-- **[SOTA]** Mark Zhandry. *Quantum Lightning Never Strikes the Same State Twice.* EUROCRYPT 2019.
-- **[SOTA]** Mark Zhandry. *Quantum Money from Abelian Group Actions.* ITCS 2024.
-- **[SOTA]** Jiahui Liu, Hart Montgomery, Mark Zhandry. *Another Round of Breaking and Making Quantum Money: How to Not Build It from Lattices, and More.* EUROCRYPT 2023.
-- **[SOTA]** Bhaskar Roberts. *Security Analysis of Quantum Lightning.* EUROCRYPT 2021.
+- **[Foundational]** W. K. Wootters and W. H. Zurek. *A single quantum cannot be cloned.* Nature 299:802–803, 1982. [DOI](https://doi.org/10.1038/299802a0)
+- **[Foundational]** Scott Aaronson. *Quantum Copy-Protection and Quantum Money.* IEEE Conference on Computational Complexity (CCC), 2009. [DOI](https://doi.org/10.1109/ccc.2009.42)
+- **[Foundational]** Scott Aaronson and Paul Christiano. *Quantum Money from Hidden Subspaces.* STOC 2012. [DOI](https://doi.org/10.1145/2213977.2213983)
+- **[SOTA]** Mark Zhandry. *Quantum Lightning Never Strikes the Same State Twice.* EUROCRYPT 2019. [DOI](https://doi.org/10.1007/978-3-030-17659-4_14)
+- **[SOTA]** Mark Zhandry. *Quantum Money from Abelian Group Actions.* ITCS 2024. [DOI](https://doi.org/10.4230/lipics.itcs.2024.101)
+- **[SOTA]** Jiahui Liu, Hart Montgomery, Mark Zhandry. *Another Round of Breaking and Making Quantum Money: How to Not Build It from Lattices, and More.* EUROCRYPT 2023. [DOI](https://doi.org/10.1007/978-3-031-30545-0_21)
+- **[SOTA]** Bhaskar Roberts. *Security Analysis of Quantum Lightning.* EUROCRYPT 2021. [DOI](https://doi.org/10.1007/978-3-030-77886-6_19)
 - **[SOTA]** Omri Shmueli. *Public-key Quantum Money with a Classical Bank.* STOC 2022.
-- **[Analysis]** Abel Molina, Thomas Vidick, John Watrous. *Optimal counterfeiting attacks and generalizations for Wiesner's quantum money.* TQC 2012, LNCS 7582.
-- **[Analysis]** Daniel Nagaj, Or Sattath, Aharon Brodutch, Dominique Unruh. *An adaptive attack on Wiesner's quantum money.* Quantum Information and Computation 16(11–12), 2016.
-- **[Construction]** Edward Farhi, David Gosset, Avinatan Hassidim, Andrew Lutomirski, Peter Shor. *Quantum money from knots.* ITCS 2012.
-- **[Construction]** Daniel M. Kane, Shahed Sharif, Alice Silverberg. *Quantum money from quaternion algebras.* Mathematical Cryptology, 2022.
-- **[Cryptanalysis]** Marta Conde Pena, Raúl Durán Díaz, Jean-Charles Faugère, Luis Hernández Encinas, Ludovic Perret. *Non-quantum cryptanalysis of the noisy version of Aaronson–Christiano's quantum money scheme.* IET Information Security 13(4), 2019.
-- **[Survey]** Zhengfeng Ji, Yi-Kai Liu, Fang Song. *Pseudorandom Quantum States.* CRYPTO 2018.
+- **[Analysis]** Abel Molina, Thomas Vidick, John Watrous. *Optimal counterfeiting attacks and generalizations for Wiesner's quantum money.* TQC 2012, LNCS 7582. [DOI](https://doi.org/10.1007/978-3-642-35656-8_4)
+- **[Analysis]** Daniel Nagaj, Or Sattath, Aharon Brodutch, Dominique Unruh. *An adaptive attack on Wiesner's quantum money.* Quantum Information and Computation 16(11–12), 2016. [DOI](https://doi.org/10.26421/qic16.11-12-7)
+- **[Construction]** Edward Farhi, David Gosset, Avinatan Hassidim, Andrew Lutomirski, Peter Shor. *Quantum money from knots.* ITCS 2012. [DOI](https://doi.org/10.1145/2090236.2090260)
+- **[Construction]** Daniel M. Kane, Shahed Sharif, Alice Silverberg. *Quantum money from quaternion algebras.* Mathematical Cryptology, 2022. [arXiv:2109.12643](https://arxiv.org/abs/2109.12643)
+- **[Cryptanalysis]** Marta Conde Pena, Raúl Durán Díaz, Jean-Charles Faugère, Luis Hernández Encinas, Ludovic Perret. *Non-quantum cryptanalysis of the noisy version of Aaronson–Christiano's quantum money scheme.* IET Information Security 13(4), 2019. [DOI](https://doi.org/10.1049/iet-ifs.2018.5307)
+- **[Survey]** Zhengfeng Ji, Yi-Kai Liu, Fang Song. *Pseudorandom Quantum States.* CRYPTO 2018. [DOI](https://doi.org/10.1007/978-3-319-96878-0_5)
 
 ## 10. Worked Example / Concrete Special Case
 

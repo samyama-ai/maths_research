@@ -4,10 +4,11 @@ title: "Gross Pitaevskii Vortex Dynamics"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Gross–Pitaevskii Vortex Dynamics
@@ -114,21 +115,21 @@ Precisely: all theorems hold on $[0,T_c)$ where $T_c$ is the first collision/rec
 
 ## 9. Key References
 
-- **[Foundational]** F. Bethuel, H. Brezis, F. Hélein. *Ginzburg–Landau Vortices.* Birkhäuser, Progress in Nonlinear Differential Equations and Their Applications 13, 1994.
+- **[Foundational]** F. Bethuel, H. Brezis, F. Hélein. *Ginzburg–Landau Vortices.* Birkhäuser, Progress in Nonlinear Differential Equations and Their Applications 13, 1994. [DOI](https://doi.org/10.1007/978-1-4612-0287-5)
 - **[Foundational]** J. E. Colliander, R. L. Jerrard. *Vortex dynamics for the Ginzburg–Landau–Schrödinger equation.* International Mathematics Research Notices, 1998, no. 7, 333–358.
 - **[Foundational]** F.-H. Lin, J. X. Xin. *On the incompressible fluid limit and the vortex motion law of the nonlinear Schrödinger equation.* Communications in Mathematical Physics 200 (1999), 249–274.
 - **[Foundational]** C. A. Jones, P. H. Roberts. *Motions in a Bose condensate IV: Axisymmetric solitary waves.* Journal of Physics A: Mathematical and General 15 (1982), 2599–2619.
 - **[SOTA / Recent]** R. L. Jerrard, D. Spirn. *Refined Jacobian estimates and Gross–Pitaevskii vortex dynamics.* Archive for Rational Mechanics and Analysis 190 (2008), 425–475.
 - **[SOTA / Recent]** R. L. Jerrard. *Vortex filament dynamics for Gross–Pitaevskii type equations.* Annali della Scuola Normale Superiore di Pisa, Cl. Sci. (5) 1 (2002), 733–768.
 - **[SOTA / Recent]** R. L. Jerrard, D. Smets. *On the motion of a curve by its binormal curvature.* Journal of the European Mathematical Society 17 (2015), 1487–1515.
-- **[SOTA / Recent]** F. Bethuel, R. L. Jerrard, D. Smets. *On the NLS dynamics for infinite energy vortex configurations on the plane.* Revista Matemática Iberoamericana 24 (2008), 671–702.
-- **[SOTA / Recent]** S. Serfaty. *Mean field limits of the Gross–Pitaevskii and parabolic Ginzburg–Landau equations.* Journal of the American Mathematical Society 30 (2017), 713–768.
-- **[SOTA / Recent]** A. Contreras, R. L. Jerrard. *Nearly parallel vortex filaments in the 3D Ginzburg–Landau equations.* Geometric and Functional Analysis 27 (2017), 1161–1230.
-- **[SOTA / Recent]** M. Kurzke, J. L. Marzuola, D. Spirn. *Gross–Pitaevskii vortex motion with critically-scaled inhomogeneities.* SIAM Journal on Mathematical Analysis 49 (2017), 471–500.
-- **[Survey]** F. Bethuel, P. Gravejat, J.-C. Saut. *Existence and properties of travelling waves for the Gross–Pitaevskii equation.* In *Stationary and Time Dependent Gross–Pitaevskii Equations*, Contemporary Mathematics 473, AMS, 2008, 55–103.
-- **[Survey]** L. Pitaevskii, S. Stringari. *Bose–Einstein Condensation and Superfluidity.* Oxford University Press, 2016.
-- **[Numerics]** W. Bao, Q. Du, Y. Zhang. *Dynamics of rotating Bose–Einstein condensates and their efficient and accurate numerical computation.* SIAM Journal on Applied Mathematics 66 (2006), 758–786.
-- **[Numerics]** J. Koplik, H. Levine. *Vortex reconnection in superfluid helium.* Physical Review Letters 71 (1993), 1375–1378.
+- **[SOTA / Recent]** F. Bethuel, R. L. Jerrard, D. Smets. *On the NLS dynamics for infinite energy vortex configurations on the plane.* Revista Matemática Iberoamericana 24 (2008), 671–702. [DOI](https://doi.org/10.4171/rmi/552)
+- **[SOTA / Recent]** S. Serfaty. *Mean field limits of the Gross–Pitaevskii and parabolic Ginzburg–Landau equations.* Journal of the American Mathematical Society 30 (2017), 713–768. [DOI](https://doi.org/10.1090/jams/872)
+- **[SOTA / Recent]** A. Contreras, R. L. Jerrard. *Nearly parallel vortex filaments in the 3D Ginzburg–Landau equations.* Geometric and Functional Analysis 27 (2017), 1161–1230. [DOI](https://doi.org/10.1007/s00039-017-0425-8)
+- **[SOTA / Recent]** M. Kurzke, J. L. Marzuola, D. Spirn. *Gross–Pitaevskii vortex motion with critically-scaled inhomogeneities.* SIAM Journal on Mathematical Analysis 49 (2017), 471–500. [DOI](https://doi.org/10.1137/15m1049014)
+- **[Survey]** F. Bethuel, P. Gravejat, J.-C. Saut. *Existence and properties of travelling waves for the Gross–Pitaevskii equation.* In *Stationary and Time Dependent Gross–Pitaevskii Equations*, Contemporary Mathematics 473, AMS, 2008, 55–103. [DOI](https://doi.org/10.1090/conm/473/09224)
+- **[Survey]** L. Pitaevskii, S. Stringari. *Bose–Einstein Condensation and Superfluidity.* Oxford University Press, 2016. [DOI](https://doi.org/10.1093/acprof:oso/9780198758884.001.0001)
+- **[Numerics]** W. Bao, Q. Du, Y. Zhang. *Dynamics of rotating Bose–Einstein condensates and their efficient and accurate numerical computation.* SIAM Journal on Applied Mathematics 66 (2006), 758–786. [DOI](https://doi.org/10.1137/050629392)
+- **[Numerics]** J. Koplik, H. Levine. *Vortex reconnection in superfluid helium.* Physical Review Letters 71 (1993), 1375–1378. [DOI](https://doi.org/10.1103/physrevlett.71.1375)
 
 ## 10. Worked Example / Concrete Special Case
 

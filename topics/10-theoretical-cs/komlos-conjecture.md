@@ -4,10 +4,11 @@ title: "Komlos Conjecture"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Komlós Conjecture
@@ -77,13 +78,15 @@ Proven: $\mathrm{disc}(A) \le C\sqrt{\log \min(n,d)}$ for unit-norm columns, plu
 
 The precise missing step: produce, for arbitrary unit vectors $v_1,\dots,v_n$, a signed sum lying in the constant-radius cube $K B_\infty^d$ — a convex body of Gaussian measure $e^{-\Theta(d)}$ — whereas every existing method (Gaussian potentials, partial coloring, subgaussian random walks) can only reach bodies of Gaussian measure $\Omega(1)$. Equivalently: eliminate the union bound over the $d$ coordinates. A single new idea suffices in either direction: a coloring distribution with $O(1)$ $\ell_\infty$-norm in expectation, or an instance family forcing $\omega(1)$ discrepancy. Even improving $O(\sqrt{\log n})$ to $O((\log n)^{1/2-\delta})$ for any $\delta > 0$ would be a major breakthrough; no such improvement is known.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Online and prefix variants.** Alweiss–Liu–Sawhney's self-balancing walk (2021) gives $O(\log(nd))$ online against oblivious adversaries; Kulkarni–Reis–Rothvoss (STOC 2024) obtained near-optimal online discrepancy bounds in the Komlós setting. These serve as testbeds for potentials that avoid coordinate union bounds. *(frontier — verify the exact polylog exponents in the latest versions.)*
 - **Matrix discrepancy.** Bansal–Jiang–Meka (STOC 2023) resolved matrix Spencer up to polylogarithmic rank; Dadush–Jiang–Reis (SODA 2022) and Hopkins–Raghavendra–Shetty (STOC 2022, quantum-communication method) supply new non-partial-coloring tools. A matrix Komlós statement (symmetric matrices $A_i$ with $\|A_i\|_{\mathrm{op}}\le 1$, $\|\sum A_i^2\|\le 1$) is actively pursued.
 - **Reis–Rothvoss school (CWI/Amsterdam, U. Washington).** Vector balancing in $\ell_p$ spaces and convex-geometric strengthenings of Banaszczyk; Rothvoss's programme of replacing partial coloring with direct convex-body arguments.
 - **Beyond-worst-case.** Extensions of smoothed and random-instance analysis toward semi-random and planted models (Bansal, Singla, Sinha, and collaborators at Michigan/CMU/Georgia Tech).
 - **Algorithmic derandomization and applications.** Gram–Schmidt walk is now standard in randomized experimental design (Harshaw–Sävje–Spielman–Zhang) and in bin-packing integrality gaps (Hoberg–Rothvoss), which keeps quantitative interest in the constant $K$ high.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bansal et al. (2025) on *An Improved Bound for the Beck-Fiala Conjecture* ([DOI](https://doi.org/10.1109/focs63196.2025.00015)); and Kulkarni et al. (2024) on *Optimal Online Discrepancy Minimization* ([DOI](https://doi.org/10.1145/3618260.3649720)).
 
 ## 8. Future Work
 
@@ -95,20 +98,22 @@ The precise missing step: produce, for arbitrary unit vectors $v_1,\dots,v_n$, a
 
 ## 9. Key References
 
-- **[Foundational]** J. Beck and T. Fiala. *"Integer-making" theorems.* Discrete Applied Mathematics, 3(1):1–8, 1981.
-- **[Foundational]** J. Spencer. *Six standard deviations suffice.* Transactions of the American Mathematical Society, 289(2):679–706, 1985.
-- **[Foundational]** I. Bárány and V. S. Grinberg. *On some combinatorial questions in finite-dimensional spaces.* Linear Algebra and its Applications, 41:1–9, 1981.
-- **[Foundational]** W. Banaszczyk. *Balancing vectors and Gaussian measures of n-dimensional convex bodies.* Random Structures & Algorithms, 12(4):351–360, 1998.
+- **[Foundational]** J. Beck and T. Fiala. *"Integer-making" theorems.* Discrete Applied Mathematics, 3(1):1–8, 1981. [DOI](https://doi.org/10.1016/0166-218x(81)90022-6)
+- **[Foundational]** J. Spencer. *Six standard deviations suffice.* Transactions of the American Mathematical Society, 289(2):679–706, 1985. [DOI](https://doi.org/10.1090/s0002-9947-1985-0784009-0)
+- **[Foundational]** I. Bárány and V. S. Grinberg. *On some combinatorial questions in finite-dimensional spaces.* Linear Algebra and its Applications, 41:1–9, 1981. [DOI](https://doi.org/10.1016/0024-3795(81)90085-9)
+- **[Foundational]** W. Banaszczyk. *Balancing vectors and Gaussian measures of n-dimensional convex bodies.* Random Structures & Algorithms, 12(4):351–360, 1998. [DOI](https://doi.org/10.1002/(sici)1098-2418(199807)12:4<351::aid-rsa3>3.0.co;2-s)
 - **[SOTA]** N. Bansal, D. Dadush, S. Garg. *An algorithm for Komlós conjecture matching Banaszczyk's bound.* SIAM Journal on Computing, 48(2):534–553, 2019 (FOCS 2016).
 - **[SOTA]** N. Bansal, D. Dadush, S. Garg, S. Lovett. *The Gram–Schmidt walk: a cure for the Banaszczyk blues.* STOC 2018, pp. 587–597.
 - **[SOTA]** A. Nikolov. *The Komlós conjecture holds for vector colorings.* arXiv:1301.4039, 2013.
-- **[SOTA]** D. Altschuler and J. Niles-Weed. *The discrepancy of random rectangular matrices.* Random Structures & Algorithms, 60(4):551–593, 2022.
+- **[SOTA]** D. Altschuler and J. Niles-Weed. *The discrepancy of random rectangular matrices.* Random Structures & Algorithms, 60(4):551–593, 2022. [DOI](https://doi.org/10.1002/rsa.21054)
 - **[SOTA]** N. Bansal, H. Jiang, R. Meka, S. Singla, M. Sinha. *Smoothed analysis of the Komlós conjecture.* ICALP 2022.
-- **[SOTA]** N. Bansal, H. Jiang, R. Meka. *Resolving matrix Spencer conjecture up to poly-logarithmic rank.* STOC 2023.
-- **[Recent]** B. Bukh. *An improvement of the Beck–Fiala theorem.* Combinatorics, Probability and Computing, 25(3):380–398, 2016.
-- **[Survey]** J. Matoušek. *Geometric Discrepancy: An Illustrated Guide.* Springer, 1999 (Chapter 4).
-- **[Survey]** B. Chazelle. *The Discrepancy Method: Randomness and Complexity.* Cambridge University Press, 2000.
+- **[SOTA]** N. Bansal, H. Jiang, R. Meka. *Resolving matrix Spencer conjecture up to poly-logarithmic rank.* STOC 2023. [DOI](https://doi.org/10.1145/3564246.3585103)
+- **[Recent]** B. Bukh. *An improvement of the Beck–Fiala theorem.* Combinatorics, Probability and Computing, 25(3):380–398, 2016. [DOI](https://doi.org/10.1017/s0963548315000140)
+- **[Survey]** J. Matoušek. *Geometric Discrepancy: An Illustrated Guide.* Springer, 1999 (Chapter 4). [DOI](https://doi.org/10.1007/978-3-642-03942-3)
+- **[Survey]** B. Chazelle. *The Discrepancy Method: Randomness and Complexity.* Cambridge University Press, 2000. [DOI](https://doi.org/10.1017/cbo9780511626371)
 - **[Survey]** J. Matoušek and A. Nikolov. *Combinatorial discrepancy for boxes via the $\gamma_2$ norm.* SoCG 2015; and W. Chen, A. Srivastava, G. Travaglini (eds.), *A Panorama of Discrepancy Theory*, Springer Lecture Notes in Mathematics 2107, 2014.
+- **[SOTA]** Nikhil Bansal, Haotian Jiang. *An Improved Bound for the Beck-Fiala Conjecture.* 2025. — [DOI](https://doi.org/10.1109/focs63196.2025.00015)
+- **[SOTA]** Janardhan Kulkarni, Victor Reis, Thomas Rothvoß. *Optimal Online Discrepancy Minimization.* 2024. — [DOI](https://doi.org/10.1145/3618260.3649720)
 
 ## 10. Worked Example / Concrete Special Case
 

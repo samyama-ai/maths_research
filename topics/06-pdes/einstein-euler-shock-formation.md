@@ -4,10 +4,11 @@ title: "Einstein-Euler Shock Formation"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Einstein-Euler Shock Formation
@@ -110,13 +111,15 @@ Everything proven splits into two disjoint camps: (i) **sharp shock analysis wit
 
 Concretely, the missing step is a **coupled acoustical–gravitational energy estimate**: construct an eikonal function $\vartheta$ for $h[g,u]$ and a gauge for $g$ such that the top-order energies $\mathbb{E}_N$ obey $\mathbb{E}_N \lesssim \mu_\star^{-c}$ with $c$ *independent* of the gravitational coupling, and such that $\mu_\star \to 0$ occurs strictly before any curvature blowup. No one has produced even a formal hierarchy with a closed $\mu$-dependence in the coupled setting.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Vanderbilt (Disconzi) / MIT (Speck) school:** relativistic Euler with vorticity and entropy, low-regularity local well-posedness at $H^{2+}$, and the geometry of the singular boundary (Abbrescia–Speck crease results). Extension of the Disconzi–Speck null-structure framework to a curved, dynamical background is the stated target. *(frontier — verify)*
 - **Monash (Oliynyk) / AEI:** relativistic liquid bodies with free boundary, Fuchsian methods for cosmological Einstein-Euler; used to control the fluid–vacuum interface that a shock would strike.
 - **Sorbonne (LeFloch):** weak-solution GR, "bounded variation spacetimes", and the Einstein-Euler Cauchy problem for low-regularity metrics; continued work on symmetric global foliations.
 - **Reintjes–Temple RT-equation program:** proving optimal metric regularity ($C^{0,1} \to C^{1,1}$) by solving an elliptic system for the coordinate transformation, in $L^p$. If completed without symmetry, it settles layer 3 of the problem. *(frontier — verify)*
 - **Princeton/NYU (Buckmaster, Shkoller, Vicol) self-similar methods:** stable point shocks and shock development for Euler; a relativistic version exists in the non-gravitational case, and the modulation approach is being probed as an alternative to eikonal geometry for coupled systems. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Disconzi (2024) on *Recent developments in mathematical aspects of relativistic fluids* ([DOI](https://doi.org/10.1007/s41114-024-00052-x)); and Luk et al. (2024) on *The stability of simple plane-symmetric shock formation for three-dimensional compressible Euler flow with vorticity and entropy* ([DOI](https://doi.org/10.2140/apde.2024.17.831)).
 
 ## 8. Future Work
 
@@ -132,7 +135,7 @@ Concretely, the missing step is a **coupled acoustical–gravitational energy es
 - **[Foundational]** D. Christodoulou, S. Miao. *Compressible Flow and Euler's Equations.* Surveys of Modern Mathematics 9, International Press, 2014.
 - **[Foundational]** D. Christodoulou. *The Shock Development Problem.* EMS Monographs in Mathematics, European Mathematical Society, 2019. [DOI](https://doi.org/10.4171/192)
 - **[Foundational]** A. D. Rendall. *The initial value problem for a class of general relativistic fluid bodies.* Journal of Mathematical Physics 33 (1992), 1047–1053. [DOI](https://doi.org/10.1063/1.529766)
-- **[Foundational]** Y. Choquet-Bruhat. *General Relativity and the Einstein Equations.* Oxford University Press, 2009.
+- **[Foundational]** Y. Choquet-Bruhat. *General Relativity and the Einstein Equations.* Oxford University Press, 2009. [DOI](https://doi.org/10.1093/acprof:oso/9780199230723.001.0001)
 - **[SOTA / Recent]** J. Luk, J. Speck. *Shock formation in solutions to the 2D compressible Euler equations in the presence of non-zero vorticity.* Inventiones Mathematicae 214 (2018), 1–169. [DOI](https://doi.org/10.1007/s00222-018-0799-8)
 - **[SOTA / Recent]** M. M. Disconzi, J. Speck. *The relativistic Euler equations: Remarkable null structures and regularity properties.* Annales Henri Poincaré 20 (2019), 2173–2270. [DOI](https://doi.org/10.1007/s00023-019-00801-7)
 - **[SOTA / Recent]** T. Buckmaster, S. Shkoller, V. Vicol. *Formation of point shocks for 3D compressible Euler.* Communications on Pure and Applied Mathematics 76 (2023), 2073–2191. [DOI](https://doi.org/10.1002/cpa.22068)
@@ -147,6 +150,8 @@ Concretely, the missing step is a **coupled acoustical–gravitational energy es
 - **[Survey]** J. Speck. *Shock Formation in Small-Data Solutions to 3D Quasilinear Wave Equations.* Mathematical Surveys and Monographs 214, American Mathematical Society, 2016. [DOI](https://doi.org/10.1090/surv/214)
 - **[Survey]** J. Smoller, B. Temple. *Global solutions of the relativistic Euler equations.* Communications in Mathematical Physics 156 (1993), 67–99. [DOI](https://doi.org/10.1007/bf02096733)
 - **[Survey]** T. A. Oliynyk. *A priori estimates for relativistic liquid bodies.* Bulletin des Sciences Mathématiques 141 (2017), 105–222. [DOI](https://doi.org/10.1016/j.bulsci.2017.02.001)
+- **[SOTA]** Marcelo Mendes Disconzi. *Recent developments in mathematical aspects of relativistic fluids.* 2024. — [DOI](https://doi.org/10.1007/s41114-024-00052-x)
+- **[SOTA]** Jonathan Luk, Jared Speck. *The stability of simple plane-symmetric shock formation for three-dimensional compressible Euler flow with vorticity and entropy.* 2024. — [DOI](https://doi.org/10.2140/apde.2024.17.831)
 
 ## 10. Worked Example / Concrete Special Case
 

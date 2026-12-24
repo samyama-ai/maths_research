@@ -4,10 +4,11 @@ title: "Schoen Conjecture"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Schoen Conjecture
@@ -91,13 +92,15 @@ Section 4 gives, for every $n$ and every quasi-isometry $\psi$ of $\mathbb{H}^n$
 
 The precise missing step for $n\ge 3$: **prove a uniform lower bound $\det du \ge c(L,C,n) > 0$ (or merely $\det du \neq 0$) for a harmonic quasi-isometry of $\mathbb{H}^n$**, without a Hopf-differential surrogate. Equivalently: show that the smallest singular value of $du$ cannot vanish. No maximum-principle quantity is known whose subharmonicity forces this in dimension $\ge 3$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Benoist–Hulin school (Paris-Saclay/ENS).** Extension of the bounded-distance theorem to quotients, to targets with unbounded curvature ratio, and to non-Riemannian settings. Their $L^\infty$–Bochner ("harmonic maps are at bounded distance") technique is now the standard tool.
 - **Marković and collaborators (Oxford).** Heat-flow methods on $\mathbb{H}^n$, and the related uniqueness/rigidity circle for harmonic maps between hyperbolic spaces.
 - **Injectivity program.** Attempts to bound $\det du$ from below via monotonicity of the Jacobian along the harmonic heat flow, or via convexity of the distance function on the target applied to nearby fibres. *(frontier — verify)* Several preprints claim partial injectivity for harmonic quasi-isometries of $\mathbb{H}^3$ with dilatation $K$ close to $1$.
 - **Metric-space generalizations.** Sidler–Wenger-type results on Gromov hyperbolic CAT(0) targets, and Korevaar–Schoen theory for singular targets, being pushed toward buildings and $\mathbb{R}$-trees.
 - **Higher rank.** The analogue fails for higher-rank symmetric spaces in its naive form; identifying the correct statement (e.g. for maps to $\mathrm{SL}(n,\mathbb{R})/\mathrm{SO}(n)$) is an active question connected to Anosov representations and Hitchin components. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dai et al. (2024) on *Bounded differentials on the unit disk and the associated geometry* ([DOI](https://doi.org/10.1090/tran/9154)); and Pan et al. (2026) on *Ray structures on Teichmüller space* ([DOI](https://doi.org/10.4310/acta.2026.v236.n1.a2)).
 
 ## 8. Future Work
 
@@ -109,7 +112,7 @@ The precise missing step for $n\ge 3$: **prove a uniform lower bound $\det du \g
 
 ## 9. Key References
 
-- **[Foundational]** J. Eells, J. H. Sampson. *Harmonic mappings of Riemannian manifolds.* American Journal of Mathematics 86 (1964), 109–160.
+- **[Foundational]** J. Eells, J. H. Sampson. *Harmonic mappings of Riemannian manifolds.* American Journal of Mathematics 86 (1964), 109–160. [DOI](https://doi.org/10.2307/2373037)
 - **[Foundational]** R. Schoen, S.-T. Yau. *On univalent harmonic maps between surfaces.* Inventiones Mathematicae 44 (1978), 265–278. [DOI](https://doi.org/10.1007/bf01403164)
 - **[Foundational]** R. Schoen. *The role of harmonic mappings in rigidity and deformation problems.* In *Complex Geometry (Osaka, 1990)*, Lecture Notes in Pure and Applied Mathematics 143, Marcel Dekker, 1993, 179–200.
 - **[Foundational]** P. Li, L.-F. Tam. *Uniqueness and regularity of proper harmonic maps.* Annals of Mathematics 137 (1993), 167–201; and *II*, Indiana University Mathematics Journal 42 (1993), 591–635. [DOI](https://doi.org/10.2307/2946622)
@@ -123,6 +126,8 @@ The precise missing step for $n\ge 3$: **prove a uniform lower bound $\det du \g
 - **[Related]** R. Hardt, M. Wolf. *Harmonic extensions of quasiconformal maps to hyperbolic space.* Indiana University Mathematics Journal 46 (1997), 155–163. [DOI](https://doi.org/10.1512/iumj.1997.46.1351)
 - **[Survey]** R. Schoen, S.-T. Yau. *Lectures on Harmonic Maps.* International Press, 1997.
 - **[Survey]** J. Eells, L. Lemaire. *Two Reports on Harmonic Maps.* World Scientific, 1995. [DOI](https://doi.org/10.1142/2088)
+- **[SOTA]** Song Dai, Qiongling Li. *Bounded differentials on the unit disk and the associated geometry.* 2024. — [DOI](https://doi.org/10.1090/tran/9154)
+- **[SOTA]** Huiping Pan, Michael Wolf. *Ray structures on Teichmüller space.* 2026. — [DOI](https://doi.org/10.4310/acta.2026.v236.n1.a2)
 
 ## 10. Worked Example / Concrete Special Case
 

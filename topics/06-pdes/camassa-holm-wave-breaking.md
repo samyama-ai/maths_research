@@ -4,10 +4,11 @@ title: "Camassa Holm Wave Breaking"
 topic: 06-pdes
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Camassa–Holm Wave Breaking
@@ -92,7 +93,7 @@ Settled: characterization, rate, existence of both semigroups, uniqueness of the
 3. **Lipschitz metrics.** Whether a metric exists making the conservative flow *globally* Lipschitz on bounded energy sets, with explicit modulus, is unresolved.
 4. **Higher-dimensional / two-component analogues.** For the two-component CH and $\mu$-CH systems, sharp necessary-and-sufficient breaking criteria of McKean type are not known.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Penn State (Bressan and collaborators)** — generic regularity, Lipschitz metrics, and structural stability of conservative solutions to CH-type and variational wave equations. *(frontier — verify)* Extensions of the generic-singularity program from the variational wave equation to CH remain the most active line.
 - **NTNU Trondheim (Holden, Raynaud and successors)** — Lagrangian coordinates, $\alpha$-dissipative interpolating semigroups, and convergent numerical schemes that reproduce conservative/dissipative behaviour through breaking.
@@ -100,6 +101,8 @@ Settled: characterization, rate, existence of both semigroups, uniqueness of the
 - **Uniqueness of dissipative solutions** has been argued via a Lagrangian-characteristics framework (Jamróz, Cieślak–Jamróz). *(frontier — verify)*
 - **Two-component and $\mu$-CH systems** — sufficient breaking criteria proliferate; sharp criteria remain open.
 - **Numerics** — multi-symplectic and Lagrangian-particle schemes for peakon–antipeakon interaction, tested against exact solutions.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhou et al. (2024) on *Globally conservative weak solutions for a class of nonlinear dispersive wave equations beyond wave breaking* ([DOI](https://doi.org/10.1016/j.jde.2024.01.011)); and Galimberti et al. (2024) on *Global existence of dissipative solutions to the Camassa–Holm equation with transport noise* ([DOI](https://doi.org/10.1016/j.jde.2023.12.021)).
 
 ## 8. Future Work
 
@@ -115,13 +118,15 @@ Settled: characterization, rate, existence of both semigroups, uniqueness of the
 - **[Foundational]** A. Constantin, J. Escher. *Wave breaking for nonlinear nonlocal shallow water equations.* Acta Mathematica 181 (1998), 229–243. [DOI](https://doi.org/10.1007/bf02392586)
 - **[Foundational]** A. Constantin, J. Escher. *On the blow-up rate and the blow-up set of breaking waves for a shallow water equation.* Mathematische Zeitschrift 233 (2000), 75–91. [DOI](https://doi.org/10.1007/pl00004793)
 - **[SOTA]** H. P. McKean. *Breakdown of the Camassa–Holm equation.* Communications on Pure and Applied Mathematics 57 (2004), 416–418. [DOI](https://doi.org/10.1002/cpa.20003)
-- **[SOTA]** A. Bressan, A. Constantin. *Global conservative solutions of the Camassa–Holm equation.* Archive for Rational Mechanics and Analysis 183 (2007), 215–239.
+- **[SOTA]** A. Bressan, A. Constantin. *Global conservative solutions of the Camassa–Holm equation.* Archive for Rational Mechanics and Analysis 183 (2007), 215–239. [DOI](https://doi.org/10.1007/s00205-006-0010-z)
 - **[SOTA]** A. Bressan, A. Constantin. *Global dissipative solutions of the Camassa–Holm equation.* Analysis and Applications 5 (2007), 1–27. [DOI](https://doi.org/10.1142/s0219530507000857)
 - **[SOTA / Recent]** A. Bressan, G. Chen, Q. Zhang. *Uniqueness of conservative solutions to the Camassa–Holm equation via characteristics.* Discrete and Continuous Dynamical Systems 35 (2015), 25–42. [DOI](https://doi.org/10.3934/dcds.2015.35.25)
 - **[SOTA]** H. Holden, X. Raynaud. *Global conservative solutions of the Camassa–Holm equation — a Lagrangian point of view.* Communications in Partial Differential Equations 32 (2007), 1511–1549. [DOI](https://doi.org/10.1080/03605300601088674)
 - **[SOTA]** Z. Xin, P. Zhang. *On the weak solutions to a shallow water equation.* Communications on Pure and Applied Mathematics 53 (2000), 1411–1433. [DOI](https://doi.org/10.1002/1097-0312(200011)53:11<1411::aid-cpa4>3.0.co;2-5)
 - **[Survey]** A. Constantin. *Nonlinear Water Waves with Applications to Wave–Current Interactions and Tsunamis.* CBMS-NSF Regional Conference Series in Applied Mathematics 81, SIAM, 2011. [DOI](https://doi.org/10.1137/1.9781611971873)
 - **[Survey]** A. Constantin, D. Lannes. *The hydrodynamical relevance of the Camassa–Holm and Degasperis–Procesi equations.* Archive for Rational Mechanics and Analysis 192 (2009), 165–186. [DOI](https://doi.org/10.1007/s00205-008-0128-2)
+- **[SOTA]** Yonghui Zhou, Shuguan Ji, Zhijun G. Qiao. *Globally conservative weak solutions for a class of nonlinear dispersive wave equations beyond wave breaking.* 2024. — [DOI](https://doi.org/10.1016/j.jde.2024.01.011)
+- **[SOTA]** Luca Galimberti, Helge Holden, et al.. *Global existence of dissipative solutions to the Camassa–Holm equation with transport noise.* 2024. — [DOI](https://doi.org/10.1016/j.jde.2023.12.021)
 
 ## 10. Worked Example / Concrete Special Case
 

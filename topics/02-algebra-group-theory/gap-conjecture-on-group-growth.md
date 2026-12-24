@@ -4,10 +4,11 @@ title: "Gap Conjecture on Group Growth"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Gap Conjecture on Group Growth
@@ -111,7 +112,7 @@ The precise missing step: **a growth lower bound $\gamma_G(n) \succcurlyeq e^{c\
 - **[Foundational]** M. Gromov. *Groups of polynomial growth and expanding maps.* Publications Mathématiques de l'IHÉS 53 (1981), 53–73.
 - **[Foundational]** R. I. Grigorchuk. *Degrees of growth of finitely generated groups and the theory of invariant means.* Izvestiya Akademii Nauk SSSR, Ser. Mat. 48 (1984), 939–985. [DOI](https://doi.org/10.1070/im1985v025n02abeh001281)
 - **[Foundational]** R. I. Grigorchuk. *On the Hilbert–Poincaré series of graded algebras associated with groups.* Matematicheskii Sbornik 180 (1989), 207–225. [DOI](https://doi.org/10.1070/sm1990v066n01abeh002083)
-- **[SOTA / Recent]** R. I. Grigorchuk. *On the gap conjecture concerning group growth.* Bulletin of Mathematical Sciences 4 (2014), 79–100.
+- **[SOTA / Recent]** R. I. Grigorchuk. *On the gap conjecture concerning group growth.* Bulletin of Mathematical Sciences 4 (2014), 79–100. [DOI](https://doi.org/10.1007/s13373-012-0029-4)
 - **[SOTA / Recent]** A. Erschler, T. Zheng. *Growth of periodic Grigorchuk groups.* Inventiones Mathematicae 219 (2020), 1069–1155. [DOI](https://doi.org/10.1007/s00222-019-00922-0)
 - **[SOTA / Recent]** L. Bartholdi, A. Erschler. *Growth of permutational extensions.* Inventiones Mathematicae 189 (2012), 431–455. [DOI](https://doi.org/10.1007/s00222-011-0368-x)
 - **[SOTA / Recent]** Y. Shalom, T. Tao. *A finitary version of Gromov's polynomial growth theorem.* Geometric and Functional Analysis 20 (2010), 1502–1547. [DOI](https://doi.org/10.1007/s00039-010-0096-1)
@@ -121,8 +122,8 @@ The precise missing step: **a growth lower bound $\gamma_G(n) \succcurlyeq e^{c\
 - **[Related]** J. S. Wilson. *Groups with every proper quotient finite.* Proceedings of the Cambridge Philosophical Society 69 (1971), 373–391. [DOI](https://doi.org/10.1017/s0305004100046818)
 - **[Related]** D. W. Morris. *Amenable groups that act on the line.* Algebraic & Geometric Topology 6 (2006), 2509–2518. [DOI](https://doi.org/10.2140/agt.2006.6.2509)
 - **[Survey]** R. I. Grigorchuk. *Milnor's problem on the growth of groups and its consequences.* In *Frontiers in Complex Dynamics*, Princeton University Press, 2014, 705–773. [DOI](https://doi.org/10.1515/9781400851317-027)
-- **[Survey]** R. Grigorchuk, I. Pak. *Groups of intermediate growth: an introduction.* L'Enseignement Mathématique 54 (2008), 251–272.
-- **[Survey]** A. Mann. *How Groups Grow.* LMS Lecture Note Series 395, Cambridge University Press, 2012.
+- **[Survey]** R. Grigorchuk, I. Pak. *Groups of intermediate growth: an introduction.* L'Enseignement Mathématique 54 (2008), 251–272. [DOI](https://doi.org/10.5169/seals-109938)
+- **[Survey]** A. Mann. *How Groups Grow.* LMS Lecture Note Series 395, Cambridge University Press, 2012. [DOI](https://doi.org/10.1017/cbo9781139095129)
 
 ## 10. Worked Example / Concrete Special Case
 

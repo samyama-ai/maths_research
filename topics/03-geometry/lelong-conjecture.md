@@ -4,10 +4,11 @@ title: "Lelong's Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Lelong's Conjecture
@@ -88,13 +89,15 @@ Proven: analyticity of $E_c(T)$ whenever $T$ admits a local psh potential in a s
 
 The precise missing step is a **potential-theoretic representation for plurisubharmonic currents of bidimension $(p,p)$, $p < n-1$**: an assignment $T \mapsto \mathcal{J}(cT)$ of a coherent ideal (or a closed positive current of the same bidimension with the same Lelong numbers) such that $E_c(T) = V(\mathcal{J}(cT))$ locally. Equivalently: given $T \ge 0$ with $dd^cT \ge 0$ and $c > 0$, produce a *closed* positive current $T'$ of bidimension $(p,p)$ near $x$ with $\nu(T',y) \ge \nu(T,y)$ for all $y$ near $x$ and $\nu(T',x) < \infty$. No construction of such a $T'$ is known, and it is not known whether one must exist.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Density currents (Dinh–Sibony school; Paris–Orsay, Sorbonne, NUS).** Tangent-current techniques replace scalar densities; the analyticity question becomes a question about the structure of the set where the density current has prescribed mass. *(frontier — verify)* Recent work extends density theory to non-Kähler compact manifolds where plurisubharmonic currents are the natural objects.
 - **Duc-Viet Vu (Cologne) and collaborators.** Quantitative bounds for Lelong numbers of currents of full mass intersection and for densities under pullback; these yield analyticity in bidimension $(n-1,n-1)$ under mass-concentration hypotheses. *(frontier — verify)*
 - **Non-Kähler geometry (Alessandrini–Bassanelli lineage; Parma, Torino).** Structure and extension theorems for $\partial\bar\partial$-closed positive currents, aiming at the $p = n-1$ case first.
 - **Pluripotential/relative-type methods (Rashkovskii, Stavanger; Guedj–Zeriahi, Toulouse).** Relative types $\sigma(u,\varphi)$ and generalized Lelong numbers give semicontinuity in wider classes; the open point is whether the level sets of relative types are analytic when the reference weight is not toric.
 - **Algebraic-geometry side (Demailly school, Grenoble; Guan–Zhou, CAS Beijing).** Strong openness and its effective versions supply the closed-case toolkit; efforts to transplant multiplier ideals to non-closed currents are ongoing and so far unsuccessful.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Darvas et al. (2025) on *Relative pluripotential theory on compact Kähler manifolds* ([DOI](https://doi.org/10.4310/pamq.250116004957)); and Darvas et al. (2024) on *Twisted Kähler–Einstein metrics in big classes* ([DOI](https://doi.org/10.1002/cpa.22206)).
 
 ## 8. Future Work
 
@@ -119,6 +122,8 @@ The precise missing step is a **potential-theoretic representation for plurisubh
 - **[SOTA / Recent]** B. Berndtsson. *The openness conjecture for plurisubharmonic functions.* arXiv:1305.5781, 2013.
 - **[Survey]** J.-P. Demailly. *Complex Analytic and Differential Geometry.* Open-content book, Université Grenoble Alpes (Chapters II–III on positive currents and Lelong numbers).
 - **[Survey]** V. Guedj, A. Zeriahi. *Degenerate Complex Monge–Ampère Equations.* EMS Tracts in Mathematics 26, European Mathematical Society, 2017. [DOI](https://doi.org/10.4171/167)
+- **[SOTA]** Tamás Darvas, Eleonora Di Nezza, Chinh H. Lu. *Relative pluripotential theory on compact Kähler manifolds.* 2025. — [DOI](https://doi.org/10.4310/pamq.250116004957)
+- **[SOTA]** Tamás Darvas, Kewei Zhang. *Twisted Kähler–Einstein metrics in big classes.* 2024. — [DOI](https://doi.org/10.1002/cpa.22206)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Erdős Discrepancy Problem"
 topic: 07-combinatorics
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Erdős Discrepancy Problem
@@ -81,13 +82,15 @@ Proved: $\min_f D_f(N)\to\infty$. Conjectured: $\min_f D_f(N)\asymp \log N$.
 
 The upper bound $\min_f D_f(N)\le \log_9 N + O(1)$ is known and explicit (via $\lambda_3$). The gap is entirely on the **lower** side: Tao's proof is a compactness/contradiction argument whose quantitative extraction, if pushed through, yields at best a bound of iterated-logarithm type in $N$, and no clean effective statement has been published. Crossing the gap requires either (a) an effective version of the logarithmically averaged Elliott conjecture with polynomial-in-parameters dependence, or (b) a genuinely combinatorial lower-bound argument for the HAP hypergraph that bypasses multiplicative number theory.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Effectivising Tao's theorem.** Work on quantitative forms of logarithmic Chowla (Tao–Teräväinen; Helfgott–Radziwiłł's "Expansion, divisibility and parity" approach to $\sum_{n\le N}\lambda(n)$ via expander graphs) is the main route to an explicit discrepancy rate. *(frontier — verify)* No published bound of the form $D(N)\gg (\log\log N)^{c}$ for all $\pm1$ sequences yet exists.
 - **Higher-order Chowla.** Tao–Teräväinen established odd-order logarithmic Chowla (Duke, 2019) and later extended the range; groups at Turku (Matomäki, Teräväinen), Oxford, and UCLA continue this programme.
 - **Extremal sequence structure.** Interest persists in whether the extremal length $L(C)$ for discrepancy $C$ satisfies $L(C)=\exp(\Theta(C))$; $L(1)=11$, $L(2)=1160$, $L(3)\ge 127{,}645$. *(frontier — verify)* Improved SAT/CDCL and local-search lower bounds for $L(3)$ and $L(4)$ appear periodically in the SAT community.
 - **Vector-valued and Banach-space analogues.** Tao's proof covers Hilbert-space-valued sequences; the analogous statement for general uniformly convex Banach spaces remains open.
 - **Related hypergraphs.** Discrepancy along $\{d, 2d, \dots\}$ restricted to $d$ in a sparse set (e.g. primes, or $d\le N^{\varepsilon}$) is an active variant where the multiplicative reduction breaks down.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Teräväinen (2024) on *On the Liouville function at polynomial arguments* ([DOI](https://doi.org/10.1353/ajm.2024.a932436)); and Klurman et al. (2026) on *On Elliott's conjecture and applications* ([DOI](https://doi.org/10.1112/plms.70205)).
 
 ## 8. Future Work
 
@@ -99,19 +102,21 @@ The upper bound $\min_f D_f(N)\le \log_9 N + O(1)$ is known and explicit (via $\
 
 ## 9. Key References
 
-- **[Foundational]** P. Erdős. *Some unsolved problems.* Michigan Mathematical Journal 4 (1957), 291–300.
+- **[Foundational]** P. Erdős. *Some unsolved problems.* Michigan Mathematical Journal 4 (1957), 291–300. [DOI](https://doi.org/10.1307/mmj/1028997963)
 - **[Foundational]** P. Erdős, R. L. Graham. *Old and New Problems and Results in Combinatorial Number Theory.* L'Enseignement Mathématique, Geneva, 1980.
-- **[Foundational]** K. F. Roth. *Remark concerning integer sequences.* Acta Arithmetica 9 (1964), 257–260.
+- **[Foundational]** K. F. Roth. *Remark concerning integer sequences.* Acta Arithmetica 9 (1964), 257–260. [DOI](https://doi.org/10.4064/aa-9-3-257-260)
 - **[SOTA]** T. Tao. *The Erdős discrepancy problem.* Discrete Analysis 2016:1, 29 pp.
-- **[SOTA]** T. Tao. *The logarithmically averaged Chowla and Elliott conjectures for two-point correlations.* Forum of Mathematics, Pi 4 (2016), e8.
-- **[SOTA]** K. Matomäki, M. Radziwiłł. *Multiplicative functions in short intervals.* Annals of Mathematics 183 (2016), 1015–1056.
-- **[SOTA]** K. Matomäki, M. Radziwiłł, T. Tao. *An averaged form of Chowla's conjecture.* Algebra & Number Theory 9 (2015), 2167–2196.
+- **[SOTA]** T. Tao. *The logarithmically averaged Chowla and Elliott conjectures for two-point correlations.* Forum of Mathematics, Pi 4 (2016), e8. [DOI](https://doi.org/10.1017/fmp.2016.6)
+- **[SOTA]** K. Matomäki, M. Radziwiłł. *Multiplicative functions in short intervals.* Annals of Mathematics 183 (2016), 1015–1056. [DOI](https://doi.org/10.4007/annals.2016.183.3.6)
+- **[SOTA]** K. Matomäki, M. Radziwiłł, T. Tao. *An averaged form of Chowla's conjecture.* Algebra & Number Theory 9 (2015), 2167–2196. [DOI](https://doi.org/10.2140/ant.2015.9.2167)
 - **[SOTA]** T. Tao, J. Teräväinen. *The structure of logarithmic correlations of multiplicative functions, with applications to the Chowla and Elliott conjectures.* Duke Mathematical Journal 168 (2019), 1977–2027.
 - **[Computational]** B. Konev, A. Lisitsa. *A SAT attack on the Erdős discrepancy conjecture.* Theory and Applications of Satisfiability Testing (SAT 2014), LNCS 8561, Springer, 219–226.
 - **[Computational]** B. Konev, A. Lisitsa. *Computer-aided proof of Erdős discrepancy properties.* Artificial Intelligence 224 (2015), 103–118.
-- **[Structural]** P. Borwein, K.-K. S. Choi, M. Coons. *Completely multiplicative functions taking values in $\{-1,1\}$.* Transactions of the American Mathematical Society 362 (2010), 6279–6291.
+- **[Structural]** P. Borwein, K.-K. S. Choi, M. Coons. *Completely multiplicative functions taking values in $\{-1,1\}$.* Transactions of the American Mathematical Society 362 (2010), 6279–6291. [DOI](https://doi.org/10.1090/s0002-9947-2010-05235-3)
 - **[Survey]** K. Soundararajan. *The Liouville function in short intervals [after Matomäki and Radziwiłł].* Séminaire Bourbaki, Astérisque 390 (2017), Exp. 1119.
 - **[Collaborative]** D. H. J. Polymath. *The Erdős discrepancy problem* (Polymath5 project wiki and discussion threads, 2010), archived at michaelnielsen.org/polymath1.
+- **[SOTA]** Joni Teräväinen. *On the Liouville function at polynomial arguments.* 2024. — [DOI](https://doi.org/10.1353/ajm.2024.a932436)
+- **[SOTA]** Oleksiy Klurman, Alexander P. Mangerel, Joni Teräväinen. *On Elliott's conjecture and applications.* 2026. — [DOI](https://doi.org/10.1112/plms.70205)
 
 ## 10. Worked Example / Concrete Special Case
 

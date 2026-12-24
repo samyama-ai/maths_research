@@ -4,10 +4,11 @@ title: "Triangulation Conjecture"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Triangulation Conjecture
@@ -81,12 +82,14 @@ The fundamental gap is the complete algebraic structure of $\Theta_H^3$. It is k
 
 Additionally, the classification of non-triangulable topological manifolds remains incomplete. Characterizing exactly which homology classes in $H^4(M; \mathbb{Z}/2\mathbb{Z})$ correspond to non-triangulable local singularities is a problem heavily dependent on the Bockstein homomorphisms derived from the non-split Galewski-Stern exact sequence.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Research motivated by the Triangulation Conjecture heavily utilizes modern variants of Floer homology to probe cobordism and knot concordance.
 - **Involutive Heegaard Floer Homology ($\iota HF$):** Developed by Hendricks and Manolescu as a computationally tractable analogue to Pin(2)-equivariant Seiberg-Witten homology, this machinery is currently the standard toolkit for bounding slice genera and studying cobordism groups. 
 - **Torsion in $\Theta_H^3$:** Groups at MIT, Columbia, and Princeton are systematically applying $\iota HF$ and its connected sum formula to families of surgeries on knots in attempts to identify torsion or prove that $\Theta_H^3$ is torsion-free. *(frontier — verify)* The conjecture that $\Theta_H^3 \cong \mathbb{Z}^\infty$ without any torsion is gaining empirical support but lacks a definitive topological proof.
 - **Equivariant Gauge Theory in Dimension 4:** Researchers are utilizing Pin(2) invariants to restrict intersection forms of smooth 4-manifolds with boundary, extending Donaldson's diagonalization theorem to manifolds with homology sphere boundaries.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hendricks et al. (2026) on *Surgery Exact Triangles in Involutive Heegaard Floer Homology* ([DOI](https://doi.org/10.1090/memo/1645)).
 
 ## 8. Future Work
 
@@ -99,9 +102,10 @@ Leading geometric topologists emphasize the following open pathways:
 
 - **[Foundational]** Moise, E. E. *Affine Structures in 3-Manifolds, V. The Triangulation Theorem and Hauptvermutung.* Annals of Mathematics, 1952. [DOI](https://doi.org/10.2307/1969769)
 - **[Foundational]** Galewski, D., and Stern, R. *Classification of simplicial triangulations of topological manifolds.* Annals of Mathematics, 1980. [DOI](https://doi.org/10.2307/1971215)
-- **[Foundational]** Matumoto, T. *Triangulation of manifolds.* Algebraic and Geometric Topology (Proc. Sympos. Pure Math., Stanford Univ., 1976), AMS, 1978.
+- **[Foundational]** Matumoto, T. *Triangulation of manifolds.* Algebraic and Geometric Topology (Proc. Sympos. Pure Math., Stanford Univ., 1976), AMS, 1978. [DOI](https://doi.org/10.1090/pspum/032.2/520517)
 - **[SOTA / Recent]** Manolescu, C. *Pin(2)-equivariant Seiberg-Witten Floer homology and the Triangulation Conjecture.* Journal of the American Mathematical Society, 2016. [DOI](https://doi.org/10.1090/jams829)
 - **[Survey]** Manolescu, C. *Homology cobordism and the triangulation conjecture.* Proceedings of the International Congress of Mathematicians (Seoul), 2014.
+- **[SOTA]** Kristen Hendricks, Jennifer Hom, et al.. *Surgery Exact Triangles in Involutive Heegaard Floer Homology.* 2026. — [DOI](https://doi.org/10.1090/memo/1645)
 
 ## 10. Worked Example / Concrete Special Case
 

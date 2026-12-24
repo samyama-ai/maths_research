@@ -4,10 +4,11 @@ title: "Hilbert Tenth Problem for Rationals"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hilbert's Tenth Problem for the Rationals
@@ -91,21 +92,21 @@ Proven: $\mathbb{Z}$ is definable in $\mathbb{Q}$ with quantifier complexity $\f
 
 ## 9. Key References
 
-- **[Foundational]** Julia Robinson. *Definability and Decision Problems in Arithmetic.* Journal of Symbolic Logic 14 (1949), 98–114.
-- **[Foundational]** Yuri Matiyasevich. *Hilbert's Tenth Problem.* MIT Press, 1993.
+- **[Foundational]** Julia Robinson. *Definability and Decision Problems in Arithmetic.* Journal of Symbolic Logic 14 (1949), 98–114. [DOI](https://doi.org/10.2307/2266510)
+- **[Foundational]** Yuri Matiyasevich. *Hilbert's Tenth Problem.* MIT Press, 1993. [DOI](https://doi.org/10.2307/2974971)
 - **[Foundational]** Martin Davis. *Hilbert's Tenth Problem is Unsolvable.* American Mathematical Monthly 80 (1973), 233–269.
-- **[SOTA]** Jochen Koenigsmann. *Defining $\mathbb{Z}$ in $\mathbb{Q}$.* Annals of Mathematics 183 (2016), 73–93.
+- **[SOTA]** Jochen Koenigsmann. *Defining $\mathbb{Z}$ in $\mathbb{Q}$.* Annals of Mathematics 183 (2016), 73–93. [DOI](https://doi.org/10.4007/annals.2016.183.1.2)
 - **[SOTA]** Bjorn Poonen. *Characterizing integers among rational numbers with a universal-existential formula.* American Journal of Mathematics 131 (2009), 675–682.
 - **[SOTA]** Bjorn Poonen. *Hilbert's Tenth Problem and Mazur's Conjecture for large subrings of $\mathbb{Q}$.* Journal of the AMS 16 (2003), 981–990.
-- **[SOTA]** Barry Mazur, Karl Rubin. *Ranks of twists of elliptic curves and Hilbert's tenth problem.* Compositio Mathematica 146 (2010), 487–517.
-- **[SOTA]** Barry Mazur, Karl Rubin. *Diophantine stability* (with an appendix by Michael Larsen). American Journal of Mathematics 140 (2018), 571–616.
+- **[SOTA]** Barry Mazur, Karl Rubin. *Ranks of twists of elliptic curves and Hilbert's tenth problem.* Compositio Mathematica 146 (2010), 487–517. [DOI](https://doi.org/10.1007/s00222-010-0252-0)
+- **[SOTA]** Barry Mazur, Karl Rubin. *Diophantine stability* (with an appendix by Michael Larsen). American Journal of Mathematics 140 (2018), 571–616. [DOI](https://doi.org/10.1353/ajm.2018.0014)
 - **[SOTA]** Nicolas Daans. *Universally defining finitely generated subrings of global fields.* Documenta Mathematica 26 (2021), 1851–1869.
 - **[SOTA]** Kirsten Eisenträger, Russell Miller, Jennifer Park, Alexandra Shlapentokh. *As easy as $\mathbb{Q}$: Hilbert's Tenth Problem for subrings of the rationals and number fields.* Transactions of the AMS 369 (2017), 8291–8315.
 - **[Survey]** Bjorn Poonen. *Undecidability in number theory.* Notices of the AMS 55 (2008), 344–350.
-- **[Survey]** Alexandra Shlapentokh. *Hilbert's Tenth Problem: Diophantine Classes and Extensions to Global Fields.* Cambridge University Press, 2007.
-- **[Survey]** Jan Denef, Leonard Lipshitz, Thanases Pheidas, Jan Van Geel (eds.). *Hilbert's Tenth Problem: Relations with Arithmetic and Algebraic Geometry.* Contemporary Mathematics 270, AMS, 2000.
-- **[Survey]** Barry Mazur. *The topology of rational points.* Experimental Mathematics 1 (1992), 35–45.
-- **[Related]** Gunther Cornelissen, Karim Zahidi. *Topology of Diophantine sets: remarks on Mazur's conjectures.* In Contemporary Mathematics 270 (2000), 253–260.
+- **[Survey]** Alexandra Shlapentokh. *Hilbert's Tenth Problem: Diophantine Classes and Extensions to Global Fields.* Cambridge University Press, 2007. [DOI](https://doi.org/10.1017/cbo9780511542954)
+- **[Survey]** Jan Denef, Leonard Lipshitz, Thanases Pheidas, Jan Van Geel (eds.). *Hilbert's Tenth Problem: Relations with Arithmetic and Algebraic Geometry.* Contemporary Mathematics 270, AMS, 2000. [DOI](https://doi.org/10.1090/conm/270)
+- **[Survey]** Barry Mazur. *The topology of rational points.* Experimental Mathematics 1 (1992), 35–45. [DOI](https://doi.org/10.1080/10586458.1992.10504244)
+- **[Related]** Gunther Cornelissen, Karim Zahidi. *Topology of Diophantine sets: remarks on Mazur's conjectures.* In Contemporary Mathematics 270 (2000), 253–260. [DOI](https://doi.org/10.1090/conm/270/04377)
 
 ## 10. Worked Example / Concrete Special Case
 

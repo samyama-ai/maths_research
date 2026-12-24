@@ -4,10 +4,11 @@ title: "Casselman-Wallach Theorem"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Casselman-Wallach Theorem
@@ -94,13 +95,15 @@ For real reductive $G$ there is no gap: Section 4 covers Section 1. The live bou
 - **Reductive $\to$ general Lie.** For a general (non-algebraic) Lie group, even the correct category of "moderate growth" representations is not agreed upon; du Cloux's proof uses the algebraic structure essentially.
 - **Archimedean $\to$ non-Archimedean.** For $p$-adic $G$, smooth admissible representations are already algebraic, so the theorem is vacuous; the meaningful analogue concerns Bernstein-center-finite families and remains an analogy, not a theorem.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Homological refinements.** Bernstein–Krötz's $\mathcal{SF}$-module formalism is used to prove Hausdorffness of $\mathfrak{n}$-homology of Schwartz spaces and comparison of algebraic vs. smooth Whittaker/Bessel functionals (Aizenbud–Gourevitch–Krötz–Liu, *Math. Z.* 2016). Continued by the Paderborn (Krötz, Schlichtkrull) and Weizmann (Aizenbud, Gourevitch) groups.
 - **Real spherical spaces.** Extending globalization and the subrepresentation theorem to $Z=G/H$ real spherical: Krötz–Schlichtkrull and collaborators; multiplicity bounds and temperedness criteria. *(frontier — verify)* uniform Casselman–Wallach statements for $\mathcal{S}(Z)$-modules.
 - **Algebraic families.** Bernstein–Higson–Subag (IMRN 2018, 2020) develop algebraic families of Harish-Chandra pairs and contractions to Cartan motion groups; a Casselman–Wallach theorem in families is an explicitly stated goal. *(frontier — verify)*
 - **Analytic globalizations and $\mathcal{D}$-modules.** Kashiwara–Schmid style comparison of $V^\omega, V^{-\omega}$ with twisted $\mathcal{D}$-modules on the flag variety continues, with applications to unitarity algorithms (Adams–van Leeuwen–Trapa–Vogan-adjacent work).
 - **Automatic continuity for period integrals.** Growth estimates transferring $(\mathfrak{g},K)$-functionals to continuous functionals on $V^\infty$ — the workhorse for Archimedean Rankin–Selberg and Gan–Gross–Prasad results (Sun, Zhu, and collaborators).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen (2025) on *The local Gross–Prasad conjecture over Archimedean local fields* ([DOI](https://doi.org/10.2140/pjm.2025.339.133)).
 
 ## 8. Future Work
 
@@ -121,9 +124,10 @@ For real reductive $G$ there is no gap: Section 4 covers Section 1. The live bou
 - **[Related globalizations]** W. Schmid. *Boundary value problems for group invariant differential equations.* Astérisque, hors série (1985), 311–321.
 - **[Related globalizations]** M. Kashiwara, W. Schmid. *Quasi-equivariant $\mathcal{D}$-modules, equivariant derived category, and representations of reductive Lie groups.* In *Lie Theory and Geometry*, Progr. Math. 123, Birkhäuser, 1994, 457–488. [DOI](https://doi.org/10.1007/978-1-4612-0261-5_16)
 - **[SOTA / Recent]** A. Aizenbud, D. Gourevitch, B. Krötz, G. Liu. *Hausdorffness for Lie algebra homology of Schwartz spaces and applications to the comparison conjecture.* Math. Z. 283 (2016), 979–992. [DOI](https://doi.org/10.1007/s00209-016-1629-6)
-- **[SOTA / Recent]** J. Bernstein, N. Higson, E. Subag. *Contractions of representations and algebraic families of Harish-Chandra modules.* Int. Math. Res. Not. IMRN (2020), 3494–3520.
+- **[SOTA / Recent]** J. Bernstein, N. Higson, E. Subag. *Contractions of representations and algebraic families of Harish-Chandra modules.* Int. Math. Res. Not. IMRN (2020), 3494–3520. [DOI](https://doi.org/10.1093/imrn/rny146)
 - **[Technique]** W. Casselman, H. Hecht, D. Miličić. *Bruhat filtrations and Whittaker vectors for real groups.* Proc. Sympos. Pure Math. 68 (2000), 151–190. [DOI](https://doi.org/10.1090/pspum/068/1767896)
 - **[Background]** F. Trèves. *Topological Vector Spaces, Distributions and Kernels.* Academic Press, 1967.
+- **[SOTA]** Cheng Chen. *The local Gross–Prasad conjecture over Archimedean local fields.* 2025. — [DOI](https://doi.org/10.2140/pjm.2025.339.133)
 
 ## 10. Worked Example / Concrete Special Case
 

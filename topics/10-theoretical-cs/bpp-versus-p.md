@@ -4,10 +4,11 @@ title: "BPP versus P"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # BPP versus P
@@ -102,19 +103,19 @@ The missing step is a single unconditional statement: **exhibit an explicit func
 
 ## 9. Key References
 
-- **[Foundational]** John Gill. *Computational Complexity of Probabilistic Turing Machines.* SIAM Journal on Computing 6(4), 1977.
-- **[Foundational]** Leonard Adleman. *Two Theorems on Random Polynomial Time.* FOCS, 1978.
-- **[Foundational]** Clemens Lautemann. *BPP and the Polynomial Hierarchy.* Information Processing Letters 17(4), 1983.
-- **[Foundational]** Noam Nisan, Avi Wigderson. *Hardness vs Randomness.* Journal of Computer and System Sciences 49(2), 1994.
+- **[Foundational]** John Gill. *Computational Complexity of Probabilistic Turing Machines.* SIAM Journal on Computing 6(4), 1977. [DOI](https://doi.org/10.1137/0206049)
+- **[Foundational]** Leonard Adleman. *Two Theorems on Random Polynomial Time.* FOCS, 1978. [DOI](https://doi.org/10.1109/sfcs.1978.37)
+- **[Foundational]** Clemens Lautemann. *BPP and the Polynomial Hierarchy.* Information Processing Letters 17(4), 1983. [DOI](https://doi.org/10.1016/0020-0190(83)90044-3)
+- **[Foundational]** Noam Nisan, Avi Wigderson. *Hardness vs Randomness.* Journal of Computer and System Sciences 49(2), 1994. [DOI](https://doi.org/10.1016/s0022-0000(05)80043-1)
 - **[Foundational]** Russell Impagliazzo, Avi Wigderson. *P = BPP if E Requires Exponential Circuits: Derandomizing the XOR Lemma.* STOC, 1997.
 - **[Foundational]** Russell Impagliazzo, Avi Wigderson. *Randomness vs Time: Derandomization under a Uniform Assumption.* Journal of Computer and System Sciences 63(4), 2001.
-- **[Foundational]** Valentine Kabanets, Russell Impagliazzo. *Derandomizing Polynomial Identity Tests Means Proving Circuit Lower Bounds.* Computational Complexity 13(1–2), 2004.
-- **[Foundational]** Alexander Razborov, Steven Rudich. *Natural Proofs.* Journal of Computer and System Sciences 55(1), 1997.
+- **[Foundational]** Valentine Kabanets, Russell Impagliazzo. *Derandomizing Polynomial Identity Tests Means Proving Circuit Lower Bounds.* Computational Complexity 13(1–2), 2004. [DOI](https://doi.org/10.1007/s00037-004-0182-6)
+- **[Foundational]** Alexander Razborov, Steven Rudich. *Natural Proofs.* Journal of Computer and System Sciences 55(1), 1997. [DOI](https://doi.org/10.1006/jcss.1997.1494)
 - **[SOTA / Recent]** Lijie Chen, Roei Tell. *Hardness vs Randomness, Revisited: Uniform, Non-Black-Box, and Instance-Wise.* FOCS, 2021.
-- **[SOTA / Recent]** Dean Doron, Dana Moshkovitz, Justin Oh, David Zuckerman. *Nearly Optimal Pseudorandomness from Hardness.* Journal of the ACM 69(6), 2022 (FOCS 2020).
-- **[SOTA / Recent]** Ryan Williams. *Nonuniform ACC Circuit Lower Bounds.* Journal of the ACM 61(1), 2014.
-- **[SOTA / Recent]** Manindra Agrawal, Neeraj Kayal, Nitin Saxena. *PRIMES is in P.* Annals of Mathematics 160(2), 2004.
-- **[SOTA / Recent]** Omer Reingold. *Undirected Connectivity in Log-Space.* Journal of the ACM 55(4), 2008.
+- **[SOTA / Recent]** Dean Doron, Dana Moshkovitz, Justin Oh, David Zuckerman. *Nearly Optimal Pseudorandomness from Hardness.* Journal of the ACM 69(6), 2022 (FOCS 2020). [DOI](https://doi.org/10.1109/focs46700.2020.00102)
+- **[SOTA / Recent]** Ryan Williams. *Nonuniform ACC Circuit Lower Bounds.* Journal of the ACM 61(1), 2014. [DOI](https://doi.org/10.1145/2559903)
+- **[SOTA / Recent]** Manindra Agrawal, Neeraj Kayal, Nitin Saxena. *PRIMES is in P.* Annals of Mathematics 160(2), 2004. [DOI](https://doi.org/10.4007/annals.2004.160.781)
+- **[SOTA / Recent]** Omer Reingold. *Undirected Connectivity in Log-Space.* Journal of the ACM 55(4), 2008. [DOI](https://doi.org/10.1145/1391289.1391291)
 - **[Survey]** Salil Vadhan. *Pseudorandomness.* Foundations and Trends in Theoretical Computer Science 7(1–3), 2012.
 - **[Survey]** Oded Goldreich. *In a World of P=BPP.* In *Studies in Complexity and Cryptography*, LNCS 6650, Springer, 2011.
 - **[Survey]** Sanjeev Arora, Boaz Barak. *Computational Complexity: A Modern Approach.* Cambridge University Press, 2009 (Chapters 7, 20).

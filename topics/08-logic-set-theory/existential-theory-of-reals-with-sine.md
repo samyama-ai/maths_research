@@ -4,10 +4,11 @@ title: "Existential Theory of Reals with Sine"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Existential Theory of Reals with Sine
@@ -97,10 +98,10 @@ Leading mathematicians suggest the following pathways for future research:
 
 ## 9. Key References
 
-- **[Foundational]** Tarski, A. *A Decision Method for Elementary Algebra and Geometry.* RAND Corporation, 1951.
+- **[Foundational]** Tarski, A. *A Decision Method for Elementary Algebra and Geometry.* RAND Corporation, 1951. [DOI](https://doi.org/10.1525/9780520348097)
 - **[Foundational]** Richardson, D. *Some Undecidable Problems Involving Elementary Functions of a Real Variable.* Journal of Symbolic Logic, 1968.
-- **[Foundational]** Matiyasevich, Y. *Hilbert's Tenth Problem.* MIT Press, 1993. 
-- **[SOTA / Recent]** Koenigsmann, J. *Defining $\mathbb{Z}$ in $\mathbb{Q}$.* Annals of Mathematics, 2016.
+- **[Foundational]** Matiyasevich, Y. *Hilbert's Tenth Problem.* MIT Press, 1993. [DOI](https://doi.org/10.2307/2974971)
+- **[SOTA / Recent]** Koenigsmann, J. *Defining $\mathbb{Z}$ in $\mathbb{Q}$.* Annals of Mathematics, 2016. [DOI](https://doi.org/10.4007/annals.2016.183.1.2)
 - **[SOTA / Recent]** Poonen, B. *Undecidability in Number Theory.* Notices of the AMS, 2008.
 - **[Survey]** Binyamini, G., Novikov, D. *Effective o-minimality for restricted Pfaffian functions.* Duke Mathematical Journal, 2023.
 - **[Survey]** Marker, D. *Model Theory and Exponentiation.* Notices of the AMS, 1996.

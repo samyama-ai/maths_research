@@ -4,10 +4,11 @@ title: "Erdős-Gallai Path Decomposition Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Erdős-Gallai Path Decomposition Conjecture
@@ -113,22 +114,22 @@ The gap is the constant $\tfrac{2}{3}\to\tfrac12$ for graphs of *intermediate* d
 
 ## 9. Key References
 
-- **[Foundational]** P. Erdős, T. Gallai. *On maximal paths and circuits of graphs.* Acta Mathematica Academiae Scientiarum Hungaricae 10 (1959), 337–356.
+- **[Foundational]** P. Erdős, T. Gallai. *On maximal paths and circuits of graphs.* Acta Mathematica Academiae Scientiarum Hungaricae 10 (1959), 337–356. [DOI](https://doi.org/10.1007/bf02024498)
 - **[Foundational]** L. Lovász. *On covering of graphs.* In: Theory of Graphs (Proc. Colloq., Tihany, 1966), Academic Press, 1968, 231–236.
 - **[Bound]** A. Donald. *An upper bound for the path number of a graph.* Journal of Graph Theory 4 (1980), 189–201.
 - **[Bound]** N. Dean, M. Kouider. *Gallai's conjecture for disconnected graphs.* Discrete Mathematics 213 (2000), 43–54.
 - **[Bound]** L. Yan. *Path decompositions of graphs.* PhD thesis, Arizona State University, 1998.
 - **[Covering]** L. Pyber. *Covering the edges of a connected graph by paths.* Journal of Combinatorial Theory Series B 66 (1996), 152–159.
-- **[Covering]** G. Fan. *Subgraph coverings and edge switchings.* Journal of Combinatorial Theory Series B 84 (2002), 54–83.
+- **[Covering]** G. Fan. *Subgraph coverings and edge switchings.* Journal of Combinatorial Theory Series B 84 (2002), 54–83. [DOI](https://doi.org/10.1006/jctb.2001.2063)
 - **[SOTA]** G. Fan. *Path decompositions and Gallai's conjecture.* Journal of Combinatorial Theory Series B 93 (2005), 117–125.
-- **[SOTA]** M. Bonamy, T. J. Perrett. *Gallai's path decomposition conjecture for graphs of small maximum degree.* Discrete Mathematics 342 (2019), 1293–1299.
-- **[SOTA]** F. Botler, M. Sambinelli, R. S. Coelho, O. Lee. *Gallai's path decomposition conjecture for graphs with treewidth at most 3.* Journal of Graph Theory 93 (2020), 328–349.
-- **[SOTA]** F. Botler, A. Jiménez, M. Sambinelli. *Gallai's path decomposition conjecture for triangle-free planar graphs.* Discrete Mathematics 342 (2019), 1403–1414.
+- **[SOTA]** M. Bonamy, T. J. Perrett. *Gallai's path decomposition conjecture for graphs of small maximum degree.* Discrete Mathematics 342 (2019), 1293–1299. [DOI](https://doi.org/10.1016/j.disc.2019.01.005)
+- **[SOTA]** F. Botler, M. Sambinelli, R. S. Coelho, O. Lee. *Gallai's path decomposition conjecture for graphs with treewidth at most 3.* Journal of Graph Theory 93 (2020), 328–349. [DOI](https://doi.org/10.1002/jgt.22489)
+- **[SOTA]** F. Botler, A. Jiménez, M. Sambinelli. *Gallai's path decomposition conjecture for triangle-free planar graphs.* Discrete Mathematics 342 (2019), 1403–1414. [DOI](https://doi.org/10.1016/j.disc.2019.01.020)
 - **[SOTA]** P. Harding, S. McGuinness. *Gallai's conjecture for graphs of girth at least four.* Journal of Graph Theory 84 (2017), 413–423.
-- **[Dense]** A. Girão, B. Granet, D. Kühn, D. Osthus. *Path and cycle decompositions of dense graphs.* Journal of the London Mathematical Society 104 (2021), 1085–1134.
+- **[Dense]** A. Girão, B. Granet, D. Kühn, D. Osthus. *Path and cycle decompositions of dense graphs.* Journal of the London Mathematical Society 104 (2021), 1085–1134. [DOI](https://doi.org/10.1112/jlms.12455)
 - **[Companion]** M. Bucić, R. Montgomery. *Towards the Erdős–Gallai cycle decomposition conjecture.* Proc. STOC 2022; Advances in Mathematics 437 (2024).
-- **[Companion]** D. Conlon, J. Fox, B. Sudakov. *Cycle packing.* Random Structures & Algorithms 45 (2014), 608–626.
-- **[Survey]** J. A. Bondy. *Beautiful conjectures in graph theory.* European Journal of Combinatorics 37 (2014), 4–23.
+- **[Companion]** D. Conlon, J. Fox, B. Sudakov. *Cycle packing.* Random Structures & Algorithms 45 (2014), 608–626. [DOI](https://doi.org/10.1002/rsa.20574)
+- **[Survey]** J. A. Bondy. *Beautiful conjectures in graph theory.* European Journal of Combinatorics 37 (2014), 4–23. [DOI](https://doi.org/10.1016/j.ejc.2013.07.006)
 
 ## 10. Worked Example / Concrete Special Case
 

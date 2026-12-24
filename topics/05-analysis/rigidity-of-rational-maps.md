@@ -4,10 +4,11 @@ title: "Rigidity of Rational Maps"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Rigidity of Rational Maps
@@ -89,7 +90,7 @@ Everything proved so far controls the **geometry at all scales along the critica
 
 Concretely, one needs a Lebesgue density argument: at a density point $z_0$ of the line field, blowing up by $Df^n$ along the orbit should produce nearly-conformal univalent maps carrying an almost-constant line field, and a compactness argument should then linearize $f$ near a torus quotient. The missing ingredient is **uniform bounded distortion of deep renormalization/blow-up limits without a priori moduli bounds**.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Renormalization with neutral combinatorics.** Dudko and Lyubich have developed uniform a priori bounds for *neutral/satellite* renormalization, aiming at MLC and rigidity for large families of infinitely renormalizable quadratics. Their announced progress covers Feigenbaum-type and molecule parameters. *(frontier — verify)*
 - **Pacman renormalization.** Dudko–Lyubich–Selinger's "pacman" renormalization operator handles Siegel and satellite parameters uniformly and is currently the most active technical engine for the remaining quadratic cases.
@@ -97,6 +98,8 @@ Concretely, one needs a Lebesgue density argument: at a density point $z_0$ of t
 - **Higher-dimensional analogues.** Bianchi, Berteloot, Dujardin and Astorg study stability and bifurcation in $\mathrm{Hol}_d(\mathbb P^k)$; rigidity of Lattès maps on $\mathbb P^k$ is proven, but the line-field statement for $k\ge2$ is wide open.
 - **Arithmetic dynamics.** DeMarco, Ghioca, Krieger, Tucker and Ye pursue unlikely-intersection and dynamical André–Oort statements, giving rigidity over number fields independent of the analytic conjecture.
 - **Groups.** Stony Brook (Lyubich's IMS), Toronto (Yampolsky), IMPA/Paris (Avila), Warwick/Amsterdam (van Strien), Toulouse/Lille (Buff, Chéritat, Dujardin, Berteloot), CAS Beijing (Yin, Qiu).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes DeMarco et al. (2024) on *Dynamics on ℙ 1: preperiodic points and pairwise stability* ([DOI](https://doi.org/10.1112/s0010437x23007546)); and Lim (2025) on *A priori bounds and degeneration of Herman rings with bounded type rotation number* ([DOI](https://doi.org/10.1007/s00222-025-01369-2)).
 
 ## 8. Future Work
 
@@ -109,7 +112,7 @@ Concretely, one needs a Lebesgue density argument: at a density point $z_0$ of t
 ## 9. Key References
 
 - **[Foundational]** D. Sullivan. *Quasiconformal homeomorphisms and dynamics I: Solution of the Fatou–Julia problem on wandering domains.* Annals of Mathematics 122 (1985), 401–418. [DOI](https://doi.org/10.2307/1971308)
-- **[Foundational]** R. Mañé, P. Sad, D. Sullivan. *On the dynamics of rational maps.* Annales scientifiques de l'ÉNS 16 (1983), 193–217.
+- **[Foundational]** R. Mañé, P. Sad, D. Sullivan. *On the dynamics of rational maps.* Annales scientifiques de l'ÉNS 16 (1983), 193–217. [DOI](https://doi.org/10.24033/asens.1446)
 - **[Foundational]** A. Douady, J. H. Hubbard. *A proof of Thurston's topological characterization of rational functions.* Acta Mathematica 171 (1993), 263–297. [DOI](https://doi.org/10.1007/bf02392534)
 - **[Foundational]** C. T. McMullen. *Complex Dynamics and Renormalization.* Annals of Mathematics Studies 135, Princeton University Press, 1994.
 - **[Foundational]** C. T. McMullen. *Renormalization and 3-Manifolds which Fiber over the Circle.* Annals of Mathematics Studies 142, Princeton University Press, 1996.
@@ -123,9 +126,11 @@ Concretely, one needs a Lebesgue density argument: at a density point $z_0$ of t
 - **[SOTA]** A. Avila, M. Lyubich. *Lebesgue measure of Feigenbaum Julia sets.* Annals of Mathematics 195 (2022), 1–88. [DOI](https://doi.org/10.4007/annals.2022.195.1.1)
 - **[Related]** A. Zdunik. *Parabolic orbifolds and the dimension of the maximal measure for rational maps.* Inventiones Mathematicae 99 (1990), 627–649. [DOI](https://doi.org/10.1007/bf01234434)
 - **[Related]** M. Baker, L. DeMarco. *Preperiodic points and unlikely intersections.* Duke Mathematical Journal 159 (2011), 1–29. [DOI](https://doi.org/10.1215/00127094-1384773)
-- **[Survey]** J. Milnor. *Dynamics in One Complex Variable*, 3rd ed. Annals of Mathematics Studies 160, Princeton University Press, 2006.
-- **[Survey]** C. T. McMullen. *Frontiers in complex dynamics.* Bulletin of the AMS 31 (1994), 155–172.
+- **[Survey]** J. Milnor. *Dynamics in One Complex Variable*, 3rd ed. Annals of Mathematics Studies 160, Princeton University Press, 2006. [DOI](https://doi.org/10.1017/s002555720018194x)
+- **[Survey]** C. T. McMullen. *Frontiers in complex dynamics.* Bulletin of the AMS 31 (1994), 155–172. [DOI](https://doi.org/10.1090/s0273-0979-1994-00519-1)
 - **[Survey]** J. Milnor. *On Lattès maps.* In *Dynamics on the Riemann Sphere*, European Mathematical Society, 2006, 9–43. [DOI](https://doi.org/10.4171/011-1/1)
+- **[SOTA]** Laura G. DeMarco, Niki Myrto Mavraki. *Dynamics on ℙ 1: preperiodic points and pairwise stability.* 2024. — [DOI](https://doi.org/10.1112/s0010437x23007546)
+- **[SOTA]** Willie Rush Lim. *A priori bounds and degeneration of Herman rings with bounded type rotation number.* 2025. — [DOI](https://doi.org/10.1007/s00222-025-01369-2)
 
 ## 10. Worked Example / Concrete Special Case
 

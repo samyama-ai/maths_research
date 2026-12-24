@@ -4,10 +4,11 @@ title: "Brauer's Height Zero Conjecture"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Brauer's Height Zero Conjecture
@@ -98,13 +99,15 @@ For BHZ itself the gap is closed. The residual gaps are:
 3. **Quantitative refinement.** BHZ says: minimal positive height exists iff $D$ nonabelian. Eaton–Moretó predicts *which* height: $\min\{h(\chi) > 0 : \chi \in \operatorname{Irr}(B)\} = \min\{h(\psi) > 0 : \psi \in \operatorname{Irr}(D)\}$. Only the "$\le$" inequality is known in special cases; no reduction theorem to simple groups exists for it.
 4. **Structural strengthening.** Whether "all heights zero" forces a Morita or derived equivalence between $B$ and its Brauer correspondent (Broué's abelian defect group conjecture) is open and strictly stronger.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Kaiserslautern / Valencia / Rutgers–Denver axis.** Malle, Navarro, Schaeffer Fry and Tiep continue with the block-theoretic consequences of the 2024 theorem: characterizing $D' $, $|D:Z(D)|$ and nilpotency of $B$ by degree divisibility in $\operatorname{Irr}(B)$.
 - **Inductive conditions.** Späth's programme on inductive AM/McKay–Navarro conditions for all simple groups; Ruhstorfer's equivariant Jordan decomposition and Bonnafé–Dat–Rouquier's Morita equivalences are the main tools. Verification for exceptional types at bad primes is the active frontier *(frontier — verify)*.
 - **Eaton–Moretó.** Partial results for $p$-solvable groups and for principal blocks; work by Moretó, Sambale, and Rizo on lower bounds for $k(B)$ and height distributions.
 - **Fusion systems and $\ell$-blocks.** Kessar–Linckelmann's work on Külshammer–Puig classes and the "block $\Rightarrow$ fusion + cohomology class" paradigm, aiming at Donovan's and Broué's conjectures.
 - **Computational verification.** Breuer's GAP block libraries and Sambale's tables continue to test the refined conjectures for $|D| \le p^5$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Malle et al. (2024) on *Minimal heights and defect groups with two character degrees* ([DOI](https://doi.org/10.1016/j.aim.2024.109555)); and Rossi (2025) on *A reduction theorem for the Character Triple Conjecture* ([DOI](https://doi.org/10.1112/plms.70090)).
 
 ## 8. Future Work
 
@@ -119,17 +122,19 @@ For BHZ itself the gap is closed. The residual gaps are:
 - **[Foundational]** R. Brauer. *Number theoretical investigations on groups of finite order.* Proceedings of the International Symposium on Algebraic Number Theory, Tokyo & Nikko 1955, Science Council of Japan, 1956, pp. 55–62.
 - **[Foundational]** R. Brauer. *Representations of finite groups.* In: Lectures on Modern Mathematics, Vol. I, Wiley, 1963, pp. 133–175.
 - **[Foundational]** T. R. Berger, R. Knörr. *On Brauer's height 0 conjecture.* Nagoya Mathematical Journal 109 (1988), 109–116.
-- **[Foundational]** D. Gluck, T. R. Wolf. *Defect groups and character heights in blocks of solvable groups, II.* Journal of Algebra 87 (1984), 222–246.
-- **[Foundational]** M. Broué, L. Puig. *A Frobenius theorem for blocks.* Inventiones Mathematicae 56 (1980), 117–128.
-- **[SOTA / Recent]** G. Malle, G. Navarro, A. A. Schaeffer Fry, P. H. Tiep. *Brauer's Height Zero Conjecture.* Annals of Mathematics 200 (2024), 557–608. arXiv:2209.04736.
-- **[SOTA / Recent]** R. Kessar, G. Malle. *Quasi-isolated blocks and Brauer's height zero conjecture.* Annals of Mathematics 178 (2013), 321–384.
-- **[SOTA / Recent]** R. Kessar, G. Malle. *Brauer's height zero conjecture for quasi-simple groups.* Journal of Algebra 475 (2017), 43–60.
+- **[Foundational]** D. Gluck, T. R. Wolf. *Defect groups and character heights in blocks of solvable groups, II.* Journal of Algebra 87 (1984), 222–246. [DOI](https://doi.org/10.1016/0021-8693(84)90168-6)
+- **[Foundational]** M. Broué, L. Puig. *A Frobenius theorem for blocks.* Inventiones Mathematicae 56 (1980), 117–128. [DOI](https://doi.org/10.1007/bf01392547)
+- **[SOTA / Recent]** G. Malle, G. Navarro, A. A. Schaeffer Fry, P. H. Tiep. *Brauer's Height Zero Conjecture.* Annals of Mathematics 200 (2024), 557–608. arXiv:2209.04736. [DOI](https://doi.org/10.4007/annals.2024.200.2.4)
+- **[SOTA / Recent]** R. Kessar, G. Malle. *Quasi-isolated blocks and Brauer's height zero conjecture.* Annals of Mathematics 178 (2013), 321–384. [DOI](https://doi.org/10.4007/annals.2013.178.1.6)
+- **[SOTA / Recent]** R. Kessar, G. Malle. *Brauer's height zero conjecture for quasi-simple groups.* Journal of Algebra 475 (2017), 43–60. [DOI](https://doi.org/10.1016/j.jalgebra.2016.05.010)
 - **[SOTA / Recent]** G. Navarro, B. Späth. *On Brauer's height zero conjecture.* Journal of the European Mathematical Society 16 (2014), 695–747.
 - **[SOTA / Recent]** G. Navarro, P. H. Tiep. *Characters of relative $p'$-degree over normal subgroups.* Annals of Mathematics 178 (2013), 1135–1171.
 - **[SOTA / Recent]** L. Ruhstorfer. *The Alperin–McKay conjecture for the prime 2.* Preprint, arXiv:2204.06373, 2022.
-- **[Survey]** B. Sambale. *Blocks of Finite Groups and Their Invariants.* Lecture Notes in Mathematics 2127, Springer, 2014.
-- **[Survey]** G. Navarro. *Character Theory and the McKay Conjecture.* Cambridge Studies in Advanced Mathematics 175, Cambridge University Press, 2018.
-- **[Survey]** C. W. Eaton, A. Moretó. *Extending Brauer's height zero conjecture to blocks with nonabelian defect groups.* International Mathematics Research Notices 2014, no. 20, 5581–5601.
+- **[Survey]** B. Sambale. *Blocks of Finite Groups and Their Invariants.* Lecture Notes in Mathematics 2127, Springer, 2014. [DOI](https://doi.org/10.1007/978-3-319-12006-5)
+- **[Survey]** G. Navarro. *Character Theory and the McKay Conjecture.* Cambridge Studies in Advanced Mathematics 175, Cambridge University Press, 2018. [DOI](https://doi.org/10.1017/9781108552790)
+- **[Survey]** C. W. Eaton, A. Moretó. *Extending Brauer's height zero conjecture to blocks with nonabelian defect groups.* International Mathematics Research Notices 2014, no. 20, 5581–5601. [DOI](https://doi.org/10.1093/imrn/rnt131)
+- **[SOTA]** Gunter Malle, Alexander Moretó, Noelia Rizo. *Minimal heights and defect groups with two character degrees.* 2024. — [DOI](https://doi.org/10.1016/j.aim.2024.109555)
+- **[SOTA]** Damiano Rossi. *A reduction theorem for the Character Triple Conjecture.* 2025. — [DOI](https://doi.org/10.1112/plms.70090)
 
 ## 10. Worked Example / Concrete Special Case
 

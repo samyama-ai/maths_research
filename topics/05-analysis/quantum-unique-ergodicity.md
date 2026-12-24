@@ -4,10 +4,11 @@ title: "Quantum Unique Ergodicity"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Quantum Unique Ergodicity
@@ -88,13 +89,15 @@ The gap has two disjoint components:
 1. **Non-arithmetic case.** Upgrade $h_{KS}\ge\frac12$ (or full support) to $h_{KS}=1$, equivalently $\mu=\mu_L$ by the variational principle for the Anosov geodesic flow. Nothing currently interpolates between "positive entropy" and "maximal entropy".
 2. **Arithmetic case, non-Hecke bases.** Even on $\mathrm{SL}_2(\mathbb Z)\backslash\mathbb H$, QUE for an arbitrary orthonormal eigenbasis is open, and would follow from simplicity (or $\lambda^{o(1)}$ multiplicity) of the Laplace spectrum — itself open.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Fractal uncertainty principle (FUP).** Dyatlov, Jin, Bourgain, Nonnenmacher: FUP gives full support and observability; extending FUP-derived lower bounds on $\mu(a)$ toward a quantitative entropy improvement is the most active analytic route. Higher-dimensional FUP remains partial. *(frontier — verify)*
 - **Effective/quantitative arithmetic QUE.** Rates of convergence in Lindenstrauss's theorem, using effective measure rigidity (Lindenstrauss–Einsiedler–Wieser style) — currently far weaker than the $t_j^{-1/2+\epsilon}$ predicted under GRH. *(frontier — verify)*
 - **QUE in the level and hybrid aspects.** Nelson, Saha, Hu, and collaborators push mass equidistribution to $\mathrm{GL}_2$ over number fields, Siegel modular forms, and $p$-adic/hybrid aspects via the relative trace formula. *(frontier — verify)*
 - **Random-wave and Berry-conjecture side.** Statistical models (Nazarov–Sodin, Ingremeau) test whether QUE is consistent with Gaussian-field heuristics for nodal sets; QUE implies equidistribution of nodal domains (Han, Jung–Zelditch).
 - **Groups.** Princeton/IAS (Sarnak school), Hebrew University (Lindenstrauss), MIT/Berkeley (Dyatlov, Jin), Bristol/Göttingen (Marklof, Rudnick's collaborators), Bonn/MPIM (Nelson).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Athreya et al. (2025) on *Semiclassical Measures for Complex Hyperbolic Quotients* ([DOI](https://doi.org/10.1007/s00039-025-00717-x)); and Sahlsten (2025) on *Fourier Transforms and Iterated Function Systems* ([DOI](https://doi.org/10.1007/978-3-031-80453-3_12)).
 
 ## 8. Future Work
 
@@ -120,7 +123,9 @@ The gap has two disjoint components:
 - **[Related]** W. Luo and P. Sarnak. *Quantum ergodicity of eigenfunctions on $\mathrm{PSL}_2(\mathbb{Z})\backslash\mathbb{H}^2$.* Publications Mathématiques de l'IHÉS 81 (1995), 207–237.
 - **[Survey]** P. Sarnak. *Recent progress on the quantum unique ergodicity conjecture.* Bulletin of the AMS 48 (2011), 211–228. [DOI](https://doi.org/10.1090/s0273-0979-2011-01323-4)
 - **[Survey]** S. Zelditch. *Recent developments in mathematical quantum chaos.* Current Developments in Mathematics 2009, International Press, 2010, 115–204. [DOI](https://doi.org/10.4310/cdm.2009.v2009.n1.a4)
-- **[Textbook]** M. Zworski. *Semiclassical Analysis.* Graduate Studies in Mathematics 138, American Mathematical Society, 2012.
+- **[Textbook]** M. Zworski. *Semiclassical Analysis.* Graduate Studies in Mathematics 138, American Mathematical Society, 2012. [DOI](https://doi.org/10.1090/gsm/138)
+- **[SOTA]** Jayadev S. Athreya, Semyon Dyatlov, Nicholas Miller. *Semiclassical Measures for Complex Hyperbolic Quotients.* 2025. — [DOI](https://doi.org/10.1007/s00039-025-00717-x)
+- **[SOTA]** Tuomas Sahlsten. *Fourier Transforms and Iterated Function Systems.* 2025. — [DOI](https://doi.org/10.1007/978-3-031-80453-3_12)
 
 ## 10. Worked Example / Concrete Special Case
 

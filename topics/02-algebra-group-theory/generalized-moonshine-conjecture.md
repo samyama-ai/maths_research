@@ -4,10 +4,11 @@ title: "Generalized Moonshine Conjecture"
 topic: 02-algebra-group-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Generalized Moonshine Conjecture
@@ -84,13 +85,15 @@ Proven: the $g=1$ row (Borcherds); the $2A$ column (Höhn); modular invariance i
 
 The residual gap is the transition from *"$Z(g,h)$ is a modular function of level $\operatorname{ord}(g)\operatorname{ord}(h)$ with a $24$-th root of unity multiplier"* to *"$Z(g,h)$ is a Hauptmodul"*. Carnahan closes it by constructing, for each $g$, a $\frac{1}{N}\mathbb{Z}$-graded generalized Kac–Moody Lie algebra whose denominator identity forces the twisted analogue of complete replicability, then invoking a Hauptmodul criterion. The remaining formal deficits are: (i) publication and full referee verification of "Generalized Moonshine IV"; (ii) confirming that the cyclic-orbifold theorems of van Ekeren–Möller–Scheithauer supply exactly the hypothesis used, uniformly in $g$; (iii) a self-contained treatment of the $H^3(\mathbb{M},\mathbb{C}^\times)$ coherence data.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **VOA orbifold theory.** Möller, Scheithauer, van Ekeren, and collaborators continue classifying holomorphic $c=24$ VOAs and non-cyclic orbifolds; this directly strengthens the foundations under Carnahan's proof.
 - **Categorical moonshine.** Reformulating generalized moonshine as data of an $\mathbb{M}$-equivariant modular tensor category with anomaly $\omega\in H^3(\mathbb{M},U(1))$ — work in the orbit of Evans–Gannon, Johnson-Freyd, and the "topological moonshine" community *(frontier — verify)*.
 - **Umbral/Mathieu generalizations.** Gaberdiel, Persson, Ronellenfitsch, Volpato's generalized Mathieu moonshine for $M_{24}$ and its twining/twisted genera provides a testbed where the $H^3$ obstruction is computable.
 - **Physics.** AdS$_3$/CFT$_2$ interpretations of the Monster CFT (Duncan–Frenkel Rademacher sums; Witten's extremal-CFT programme) predict the analytic shape of $Z(g,h)$ from black-hole/BTZ sums.
 - **Institutions.** Tsukuba (Carnahan), Kansas State (Höhn), Darmstadt/Rutgers (Scheithauer, Möller), Cambridge/ETH (Gaberdiel, Cheng), Perimeter (Johnson-Freyd).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Calegari et al. (2025) on *The unbounded denominators conjecture* ([DOI](https://doi.org/10.1090/jams/1053)); and Möller et al. (2026) on *Equivalence Relations on Vertex Operator Algebras, II: Witt Equivalence and Orbifolds* ([DOI](https://doi.org/10.1007/s00023-026-01756-2)).
 
 ## 8. Future Work
 
@@ -102,7 +105,7 @@ The residual gap is the transition from *"$Z(g,h)$ is a modular function of leve
 
 ## 9. Key References
 
-- **[Foundational]** J. H. Conway and S. P. Norton. *Monstrous Moonshine.* Bulletin of the London Mathematical Society **11** (1979), 308–339.
+- **[Foundational]** J. H. Conway and S. P. Norton. *Monstrous Moonshine.* Bulletin of the London Mathematical Society **11** (1979), 308–339. [DOI](https://doi.org/10.1112/blms/11.3.308)
 - **[Foundational]** S. P. Norton. *Generalized Moonshine.* Appendix to G. Mason, "Finite Groups and Modular Functions", Proc. Sympos. Pure Math. **47** Part 1, AMS, 1987, 208–209.
 - **[Foundational]** I. Frenkel, J. Lepowsky, A. Meurman. *Vertex Operator Algebras and the Monster.* Pure and Applied Mathematics **134**, Academic Press, 1988. [DOI](https://doi.org/10.1016/s0079-8169(08)x6136-7)
 - **[Foundational]** R. E. Borcherds. *Monstrous moonshine and monstrous Lie superalgebras.* Inventiones Mathematicae **109** (1992), 405–444. [DOI](https://doi.org/10.1007/bf01232032)
@@ -114,9 +117,11 @@ The residual gap is the transition from *"$Z(g,h)$ is a modular function of leve
 - **[SOTA]** S. Carnahan. *Generalized moonshine IV: Monstrous Lie algebras.* arXiv:1208.6254.
 - **[SOTA]** J. van Ekeren, S. Möller, N. R. Scheithauer. *Construction and classification of holomorphic vertex operator algebras.* Journal für die reine und angewandte Mathematik (Crelle) **759** (2020), 61–99.
 - **[Recent]** M. R. Gaberdiel, D. Persson, H. Ronellenfitsch, R. Volpato. *Generalized Mathieu Moonshine.* Communications in Number Theory and Physics **7** (2013), 145–223. [DOI](https://doi.org/10.4310/cntp.2013.v7.n1.a5)
-- **[Survey]** T. Gannon. *Moonshine Beyond the Monster: The Bridge Connecting Algebra, Modular Forms and Physics.* Cambridge University Press, 2006.
-- **[Survey]** J. F. R. Duncan, M. J. Griffin, K. Ono. *Moonshine.* Research in the Mathematical Sciences **2** (2015), Article 11.
+- **[Survey]** T. Gannon. *Moonshine Beyond the Monster: The Bridge Connecting Algebra, Modular Forms and Physics.* Cambridge University Press, 2006. [DOI](https://doi.org/10.1017/cbo9780511535116)
+- **[Survey]** J. F. R. Duncan, M. J. Griffin, K. Ono. *Moonshine.* Research in the Mathematical Sciences **2** (2015), Article 11. [DOI](https://doi.org/10.2307/j.ctt20q21t3.9)
 - **[Survey]** J. F. R. Duncan, I. B. Frenkel. *Rademacher sums, moonshine and gravity.* Communications in Number Theory and Physics **5** (2011), 849–976. [DOI](https://doi.org/10.4310/cntp.2011.v5.n4.a4)
+- **[SOTA]** Frank Calegari, Vesselin Dimitrov, Yunqing Tang. *The unbounded denominators conjecture.* 2025. — [DOI](https://doi.org/10.1090/jams/1053)
+- **[SOTA]** Sven Möller, Brandon C. Rayhaun. *Equivalence Relations on Vertex Operator Algebras, II: Witt Equivalence and Orbifolds.* 2026. — [DOI](https://doi.org/10.1007/s00023-026-01756-2)
 
 ## 10. Worked Example / Concrete Special Case
 

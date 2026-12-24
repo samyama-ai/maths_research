@@ -4,10 +4,11 @@ title: "Brascamp-Lieb Inequalities"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Brascamp–Lieb Inequalities
@@ -97,13 +98,15 @@ $$|\mathrm{BL}(\mathbf{B},\mathbf{p})-\mathrm{BL}(\mathbf{B}',\mathbf{p})|\le \P
 
 with $\Phi$ explicit and depending only on the finiteness margin $\delta=\min_V\bigl(\sum_jp_j\dim B_jV-\dim V\bigr)$ over non-critical $V$. Continuity is known; no such $\Phi$ is. Without it, the induction-on-scales in the nonlinear argument cannot be iterated a scale-independent number of times, which is exactly what separates the $\varepsilon$-loss multilinear restriction estimate from its endpoint form.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Birmingham / Saitama / Kiel school** (Bennett, Bez, Buschenhenke, Cowling, Flock): quantitative and global nonlinear BL, and BL with additional Fourier-analytic weights.
 - **Regularised / weighted BL:** Maldague's regularised Brascamp–Lieb inequalities (Q. J. Math., 2022) trade sharpness for stability and are being used to make decoupling constants uniform. *(frontier — verify)* Extensions to variable-coefficient decoupling are in preprint circulation.
 - **Algorithmic side** (Princeton/IAS, Berkeley, Bonn): non-commutative optimisation — Bürgisser, Franks, Garg, Oliveira, Walter, Wigderson — pushing scaling algorithms toward $\log(1/\varepsilon)$ precision and moment-polytope membership.
 - **Beyond $\mathbb{R}^n$:** BL on compact Lie groups, the Heisenberg group, and discrete/graph settings; entropic reformulations connecting to network information theory (Courtade, Liu).
 - **Restriction/Kakeya:** after the resolution of the three-dimensional Kakeya set conjecture by Wang and Zahl *(frontier — verify)*, attention has returned to whether BL-based multilinear-to-linear reductions can be made endpoint-sharp in higher dimensions.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Nakamura et al. (2025) on *A generalized Legendre duality relation and Gaussian saturation* ([DOI](https://doi.org/10.1007/s00222-025-01382-5)); and Bennett et al. (2024) on *Adjoint Brascamp–Lieb inequalities* ([DOI](https://doi.org/10.1112/plms.12633)).
 
 ## 8. Future Work
 
@@ -117,8 +120,8 @@ with $\Phi$ explicit and depending only on the finiteness margin $\delta=\min_V\
 
 - **[Foundational]** H. J. Brascamp and E. H. Lieb. *Best constants in Young's inequality, its converse, and its generalization to more than three functions.* Advances in Mathematics 20 (1976), 151–173. [DOI](https://doi.org/10.1016/0001-8708(76)90184-5)
 - **[Foundational]** E. H. Lieb. *Gaussian kernels have only Gaussian maximizers.* Inventiones Mathematicae 102 (1990), 179–208. [DOI](https://doi.org/10.1007/bf01233426)
-- **[Foundational]** W. Beckner. *Inequalities in Fourier analysis.* Annals of Mathematics 102 (1975), 159–182.
-- **[Foundational]** K. Ball. *Volumes of sections of cubes and related problems.* Geometric Aspects of Functional Analysis, Lecture Notes in Mathematics 1376, Springer, 1989, 251–260.
+- **[Foundational]** W. Beckner. *Inequalities in Fourier analysis.* Annals of Mathematics 102 (1975), 159–182. [DOI](https://doi.org/10.2307/1970980)
+- **[Foundational]** K. Ball. *Volumes of sections of cubes and related problems.* Geometric Aspects of Functional Analysis, Lecture Notes in Mathematics 1376, Springer, 1989, 251–260. [DOI](https://doi.org/10.1007/bfb0090058)
 - **[Foundational]** F. Barthe. *On a reverse form of the Brascamp–Lieb inequality.* Inventiones Mathematicae 134 (1998), 335–361. [DOI](https://doi.org/10.1007/s002220050267)
 - **[SOTA]** J. Bennett, A. Carbery, M. Christ, T. Tao. *The Brascamp–Lieb inequalities: finiteness, structure and extremals.* Geometric and Functional Analysis 17 (2008), 1343–1415. [DOI](https://doi.org/10.1007/s00039-007-0619-6)
 - **[SOTA]** J. Bennett, A. Carbery, T. Tao. *On the multilinear restriction and Kakeya conjectures.* Acta Mathematica 196 (2006), 261–302. [DOI](https://doi.org/10.1007/s11511-006-0006-4)
@@ -130,6 +133,8 @@ with $\Phi$ explicit and depending only on the finiteness margin $\delta=\min_V\
 - **[Recent]** S. I. Valdimarsson. *Optimisers for the Brascamp–Lieb inequality.* Israel Journal of Mathematics 168 (2008), 253–274. [DOI](https://doi.org/10.1007/s11856-008-1067-1)
 - **[Survey]** J. Bennett. *Aspects of multilinear harmonic analysis related to transversality.* Contemporary Mathematics 612, American Mathematical Society, 2014, 1–28. [DOI](https://doi.org/10.1090/conm/612/12221)
 - **[Survey]** E. Carlen, E. H. Lieb, M. Loss. *A sharp analog of Young's inequality on $S^N$ and related entropy inequalities.* Journal of Geometric Analysis 14 (2004), 487–520. [DOI](https://doi.org/10.1007/bf02922101)
+- **[SOTA]** Shohei Nakamura, Hiroshi Tsuji. *A generalized Legendre duality relation and Gaussian saturation.* 2025. — [DOI](https://doi.org/10.1007/s00222-025-01382-5)
+- **[SOTA]** Jonathan M. Bennett, Terence C. Tao. *Adjoint Brascamp–Lieb inequalities.* 2024. — [DOI](https://doi.org/10.1112/plms.12633)
 
 ## 10. Worked Example / Concrete Special Case
 

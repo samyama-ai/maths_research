@@ -4,10 +4,11 @@ title: "Nazarov-Treil-Volberg Bellman Function Sharpness"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Nazarov-Treil-Volberg Bellman Function Sharpness
@@ -93,13 +94,15 @@ The precise missing step: construct, or prove non-existence of, a locally concav
 $$\Omega_Q=\{(u,v,f,g):\ 1\le uv\le Q\}$$
 that majorizes the martingale-transform obstacle and whose value at the diagonal equals $C\,Q$ with the smallest admissible $C$. Equivalently — classify the foliations of $\Omega_Q$ by extremal segments. Every known bound uses an *ad hoc* concave majorant which is provably not minimal, so the gap is exactly the distance between a working supersolution and the true least supersolution.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **St. Petersburg (POMI) school** — Vasyunin, Stolyarov, Zatitskiy: extending the complete BMO theory to weighted and multi-parameter domains; the "evolution of foliations" machinery is the main tool.
 - **Michigan State / Volberg's group**: Bellman functions on the Hamming cube and for Gaussian/discrete isoperimetry, where the domain is again non-convex.
 - **Ivanisvili and collaborators (UC Irvine)**: enhanced Bellman techniques for Poincaré-type and $\Phi$-entropy inequalities; sharp $L^1$-$L^\infty$ interpolation of BMO. *(frontier — verify recent preprints)*
 - **Sparse domination community** (Lerner, Lacey, Conde-Alonso, Rey): pursuing sharp *constants* rather than sharp powers, which would give an independent benchmark against which any candidate Bellman function can be tested.
 - **Probabilistic route** (Bañuelos, Osękowski): stochastic-integral and orthogonal-martingale constructions giving improved constants for the Beurling–Ahlfors operator; Osękowski's Burkholder-function calculus is the closest competitor to Bellman.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Domelevo et al. (2026) on *The matrix \mathbf{A}_{2} conjecture fails* ([DOI](https://doi.org/10.1007/s00222-026-01466-w)); and Kakaroumpas et al. (2026) on *Matrix-weighted estimates beyond Calderón–Zygmund theory* ([DOI](https://doi.org/10.1007/s00208-026-03310-1)).
 
 ## 8. Future Work
 
@@ -111,21 +114,23 @@ that majorizes the martingale-transform obstacle and whose value at the diagonal
 
 ## 9. Key References
 
-- **[Foundational]** D. L. Burkholder. *Boundary value problems and sharp inequalities for martingale transforms.* Annals of Probability 12(3), 1984, 647–702.
+- **[Foundational]** D. L. Burkholder. *Boundary value problems and sharp inequalities for martingale transforms.* Annals of Probability 12(3), 1984, 647–702. [DOI](https://doi.org/10.1214/aop/1176993220)
 - **[Foundational]** F. Nazarov, S. Treil. *The hunt for a Bellman function: applications to estimates for singular integral operators and to other classical problems of harmonic analysis.* Algebra i Analiz 8(5), 1996; St. Petersburg Mathematical Journal 8, 1997, 721–824.
-- **[Foundational]** F. Nazarov, S. Treil, A. Volberg. *The Bellman functions and two-weight inequalities for Haar multipliers.* Journal of the American Mathematical Society 12(4), 1999, 909–928.
-- **[Foundational]** F. Nazarov, S. Treil, A. Volberg. *Bellman function in stochastic control and harmonic analysis.* In: Systems, Approximation, Singular Integral Operators, and Related Topics, Operator Theory: Advances and Applications 129, Birkhäuser, 2001, 393–423.
-- **[SOTA]** J. Wittwer. *A sharp estimate on the norm of the martingale transform.* Mathematical Research Letters 7(1), 2000, 1–12.
-- **[SOTA]** S. Petermichl, A. Volberg. *Heating of the Ahlfors–Beurling operator: weakly quasiregular maps on the plane are quasiregular.* Duke Mathematical Journal 112(2), 2002, 281–305.
-- **[SOTA]** S. Petermichl. *The sharp bound for the Hilbert transform on weighted Lebesgue spaces in terms of the classical $A_p$ characteristic.* American Journal of Mathematics 129(5), 2007, 1355–1375.
-- **[SOTA]** T. P. Hytönen. *The sharp weighted bound for general Calderón–Zygmund operators.* Annals of Mathematics 175(3), 2012, 1473–1506.
-- **[SOTA]** V. Vasyunin, A. Volberg. *Sharp constants in the classical weak form of the John–Nirenberg inequality.* Proceedings of the London Mathematical Society 108(6), 2014, 1417–1434.
+- **[Foundational]** F. Nazarov, S. Treil, A. Volberg. *The Bellman functions and two-weight inequalities for Haar multipliers.* Journal of the American Mathematical Society 12(4), 1999, 909–928. [DOI](https://doi.org/10.1090/s0894-0347-99-00310-0)
+- **[Foundational]** F. Nazarov, S. Treil, A. Volberg. *Bellman function in stochastic control and harmonic analysis.* In: Systems, Approximation, Singular Integral Operators, and Related Topics, Operator Theory: Advances and Applications 129, Birkhäuser, 2001, 393–423. [DOI](https://doi.org/10.1007/978-3-0348-8362-7_16)
+- **[SOTA]** J. Wittwer. *A sharp estimate on the norm of the martingale transform.* Mathematical Research Letters 7(1), 2000, 1–12. [DOI](https://doi.org/10.4310/mrl.2000.v7.n1.a1)
+- **[SOTA]** S. Petermichl, A. Volberg. *Heating of the Ahlfors–Beurling operator: weakly quasiregular maps on the plane are quasiregular.* Duke Mathematical Journal 112(2), 2002, 281–305. [DOI](https://doi.org/10.1215/s0012-9074-02-11223-x)
+- **[SOTA]** S. Petermichl. *The sharp bound for the Hilbert transform on weighted Lebesgue spaces in terms of the classical $A_p$ characteristic.* American Journal of Mathematics 129(5), 2007, 1355–1375. [DOI](https://doi.org/10.1353/ajm.2007.0036)
+- **[SOTA]** T. P. Hytönen. *The sharp weighted bound for general Calderón–Zygmund operators.* Annals of Mathematics 175(3), 2012, 1473–1506. [DOI](https://doi.org/10.4007/annals.2012.175.3.9)
+- **[SOTA]** V. Vasyunin, A. Volberg. *Sharp constants in the classical weak form of the John–Nirenberg inequality.* Proceedings of the London Mathematical Society 108(6), 2014, 1417–1434. [DOI](https://doi.org/10.1112/plms/pdt063)
 - **[SOTA]** P. Ivanisvili, D. M. Stolyarov, V. I. Vasyunin, P. B. Zatitskiy. *Bellman function for extremal problems in BMO.* Transactions of the American Mathematical Society 368, 2016, 3415–3468; and *Bellman function for extremal problems in BMO II: evolution*, Memoirs of the American Mathematical Society 255(1220), 2018.
 - **[SOTA]** V. Vasyunin. *The sharp constant in the reverse Hölder inequality for Muckenhoupt weights.* Algebra i Analiz 15(1), 2003; St. Petersburg Mathematical Journal 15, 2004, 49–79.
-- **[SOTA]** A. D. Melas. *The Bellman functions of dyadic-like maximal operators and related inequalities.* Advances in Mathematics 192(2), 2005, 310–340.
-- **[Survey / Book]** V. Vasyunin, A. Volberg. *The Bellman Function Technique in Harmonic Analysis.* Cambridge Studies in Advanced Mathematics 186, Cambridge University Press, 2020.
-- **[Survey]** L. Slavin, V. Vasyunin. *Sharp results in the integral-form John–Nirenberg inequality.* Transactions of the American Mathematical Society 363(8), 2011, 4135–4169.
-- **[Survey]** A. Osękowski. *Sharp Martingale and Semimartingale Inequalities.* Monografie Matematyczne 72, Birkhäuser, 2012.
+- **[SOTA]** A. D. Melas. *The Bellman functions of dyadic-like maximal operators and related inequalities.* Advances in Mathematics 192(2), 2005, 310–340. [DOI](https://doi.org/10.1016/j.aim.2004.04.013)
+- **[Survey / Book]** V. Vasyunin, A. Volberg. *The Bellman Function Technique in Harmonic Analysis.* Cambridge Studies in Advanced Mathematics 186, Cambridge University Press, 2020. [DOI](https://doi.org/10.1017/9781108764469)
+- **[Survey]** L. Slavin, V. Vasyunin. *Sharp results in the integral-form John–Nirenberg inequality.* Transactions of the American Mathematical Society 363(8), 2011, 4135–4169. [DOI](https://doi.org/10.1090/s0002-9947-2011-05112-3)
+- **[Survey]** A. Osękowski. *Sharp Martingale and Semimartingale Inequalities.* Monografie Matematyczne 72, Birkhäuser, 2012. [DOI](https://doi.org/10.1007/978-3-0348-0370-0)
+- **[SOTA]** Komla Domelevo, Stefanie Petermichl, et al.. *The matrix \mathbf{A}_{2} conjecture fails.* 2026. — [DOI](https://doi.org/10.1007/s00222-026-01466-w)
+- **[SOTA]** Spyridon Kakaroumpas, Thu Hien Nguyen, Dimitris Vardakis. *Matrix-weighted estimates beyond Calderón–Zygmund theory.* 2026. — [DOI](https://doi.org/10.1007/s00208-026-03310-1)
 
 ## 10. Worked Example / Concrete Special Case
 

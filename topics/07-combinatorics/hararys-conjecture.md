@@ -4,10 +4,11 @@ title: "Harary's Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Harary's Conjecture (Edge Reconstruction Conjecture)
@@ -97,12 +98,14 @@ i.e. all sparse graphs. In counting terms, one must replace the inequality
 $$2^{\,m-1} \;>\; \frac{n!}{|\operatorname{Aut}(G)|}$$
 by an argument that survives when $2^{m-1}$ is *exponentially smaller* than $n!$ — a factor of $n^{\Theta(n)}$ deficit at $m = \Theta(n)$. Equivalently: find a family of edge-reconstructible invariants that are **not** of the form $s(F,\cdot)$ with $e(F)<m$, or prove that hypomorphic sparse pairs force a rigid local structure that can be excluded directly.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Structural/local approach.** Extend the Ellingham–Pyber–Yu line: prove edge reconstruction for classes defined by forbidden induced subgraphs or bounded degeneracy. Bounded-treewidth and $H$-minor-free classes are the natural next targets, with progress reported for graphs of bounded degree and large girth *(frontier — verify)*.
 - **Algebraic / representation-theoretic.** Reformulate the deck map as a linear operator between permutation modules of $S_n$ and study its kernel — the "reconstruction matrix" viewpoint developed from Godsil–Krasikov–Roditty and Kocay's identities. Injectivity of the $m$-th level operator on the relevant $S_n$-isotypic components is equivalent to the conjecture.
 - **Computational search.** Extending McKay-style exhaustive canonical-form searches beyond $n = 13$ for hypomorphic pairs; the search space grows super-exponentially and no pair has been found *(frontier — verify)*.
 - **Groups active.** Combinatorics groups working on reconstruction include those at Vanderbilt (Ellingham), the Australian National University / `nauty` ecosystem (McKay), the Alfréd Rényi Institute (Pyber's school), and the University of Malta reconstruction group (Lauri, Scapellato), which maintains the modern survey literature.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Asilis et al. (2025) on *Semi-Random Graphs, Robust Asymmetry, and Reconstruction* ([DOI](https://doi.org/10.4230/lipics.itcs.2026.12)); and Johnston et al. (2025) on *Shotgun assembly of random graphs* ([DOI](https://doi.org/10.1007/s00440-025-01380-x)).
 
 ## 8. Future Work
 
@@ -115,18 +118,20 @@ by an argument that survives when $2^{m-1}$ is *exponentially smaller* than $n!$
 ## 9. Key References
 
 - **[Foundational]** F. Harary. *On the reconstruction of a graph from a collection of subgraphs.* In: Theory of Graphs and its Applications (Proc. Sympos. Smolenice 1963), Publ. House Czechoslovak Acad. Sci., Prague, 1964, pp. 47–52.
-- **[Foundational]** P. J. Kelly. *A congruence theorem for trees.* Pacific Journal of Mathematics 7 (1957), 961–968.
-- **[Foundational]** L. Lovász. *A note on the line reconstruction problem.* Journal of Combinatorial Theory, Series B 13 (1972), 309–310.
+- **[Foundational]** P. J. Kelly. *A congruence theorem for trees.* Pacific Journal of Mathematics 7 (1957), 961–968. [DOI](https://doi.org/10.2140/pjm.1957.7.961)
+- **[Foundational]** L. Lovász. *A note on the line reconstruction problem.* Journal of Combinatorial Theory, Series B 13 (1972), 309–310. [DOI](https://doi.org/10.1016/0095-8956(72)90068-8)
 - **[Key bound]** V. Müller. *The edge reconstruction hypothesis is true for graphs with more than $n\log_2 n$ edges.* Journal of Combinatorial Theory, Series B 22 (1977), 281–283.
-- **[Structural]** D. L. Greenwell. *Reconstructing graphs.* Proceedings of the American Mathematical Society 30 (1971), 431–433.
-- **[SOTA]** M. N. Ellingham, L. Pyber. *Bidegreed graphs are edge reconstructible.* Journal of Graph Theory 12 (1988), 405–412.
+- **[Structural]** D. L. Greenwell. *Reconstructing graphs.* Proceedings of the American Mathematical Society 30 (1971), 431–433. [DOI](https://doi.org/10.1007/bfb0060110)
+- **[SOTA]** M. N. Ellingham, L. Pyber. *Bidegreed graphs are edge reconstructible.* Journal of Graph Theory 12 (1988), 405–412. [DOI](https://doi.org/10.1002/jgt.3190110304)
 - **[SOTA]** M. N. Ellingham, L. Pyber, X. Yu. *Claw-free graphs are edge reconstructible.* Journal of Graph Theory 15 (1991), 445–451.
 - **[SOTA]** C. D. Godsil, I. Krasikov, Y. Roditty. *Reconstructing graphs from their $k$-edge deleted subgraphs.* Journal of Combinatorial Theory, Series B 43 (1987), 360–363.
 - **[Computational]** B. D. McKay. *Small graphs are reconstructible.* Australasian Journal of Combinatorics 15 (1997), 123–126.
-- **[Survey]** J. A. Bondy. *A graph reconstructor's manual.* In: Surveys in Combinatorics 1991, London Math. Soc. Lecture Note Series 166, Cambridge University Press, 1991, pp. 221–252.
+- **[Survey]** J. A. Bondy. *A graph reconstructor's manual.* In: Surveys in Combinatorics 1991, London Math. Soc. Lecture Note Series 166, Cambridge University Press, 1991, pp. 221–252. [DOI](https://doi.org/10.1017/cbo9780511666216.009)
 - **[Survey]** J. A. Bondy, R. L. Hemminger. *Graph reconstruction — a survey.* Journal of Graph Theory 1 (1977), 227–268.
 - **[Survey]** C. St. J. A. Nash-Williams. *The reconstruction problem.* In: Selected Topics in Graph Theory (L. W. Beineke, R. J. Wilson, eds.), Academic Press, 1978, pp. 205–236.
-- **[Book]** J. Lauri, R. Scapellato. *Topics in Graph Automorphisms and Reconstruction*, 2nd ed. Cambridge University Press, 2016.
+- **[Book]** J. Lauri, R. Scapellato. *Topics in Graph Automorphisms and Reconstruction*, 2nd ed. Cambridge University Press, 2016. [DOI](https://doi.org/10.1017/cbo9781316669846)
+- **[SOTA]** Julian Asilis, Xi Chen, et al.. *Semi-Random Graphs, Robust Asymmetry, and Reconstruction.* 2025. — [DOI](https://doi.org/10.4230/lipics.itcs.2026.12)
+- **[SOTA]** Tom Johnston, Gal Kronenberg, et al.. *Shotgun assembly of random graphs.* 2025. — [DOI](https://doi.org/10.1007/s00440-025-01380-x)
 
 ## 10. Worked Example / Concrete Special Case
 

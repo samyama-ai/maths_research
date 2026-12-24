@@ -4,10 +4,11 @@ title: "Kaplansky's Idempotent Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kaplansky's Idempotent Conjecture
@@ -96,13 +97,15 @@ Two disjoint gaps.
 1. **Characteristic zero.** Everything reduces to the trace conjecture $\operatorname{tr}(e) \in \{0,1\}$, which is implied by the Bass conjecture, which is implied by Farrell–Jones. So the gap is exactly: *prove the (K-theoretic) Farrell–Jones or Baum–Connes conjecture for all torsion-free groups* — or find a trace argument independent of assembly maps. Current proofs of FJC need a geometric input (a hyperbolic/$\mathrm{CAT}(0)$/flow-space action with controlled dynamics) that no one knows how to supply for a general finitely presented group.
 2. **Positive characteristic.** No reduction to a trace conjecture exists. The gap here is the absence of *any* invariant playing the role of $\tau$. The frontier case is concrete and small: does $\mathbb{F}_2[P]$ have a nontrivial idempotent, where $P = \langle a, b \mid a^{-1}b^2a = b^{-2},\ b^{-1}a^2b = a^{-2}\rangle$?
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Farrell–Jones expansion.** Bartels, Lück, Reich, Bestvina and collaborators (Münster, Bonn, Utah) continue extending FJC — mapping class groups (Bartels–Bestvina 2019), $\mathrm{GL}_n(\mathbb{Z})$, normally poly-free groups. Each extension mechanically adds a class to Section 4 in characteristic $0$.
 - **Computer-assisted search over $\mathbb{F}_p$.** Following Gardam's method, groups of the Promislow type are being searched by SAT and Gröbner-basis methods for idempotents and zero divisors; the search space is much larger than for units because $e$ need not be invertible. *(frontier — verify)*
 - **Murray's extension.** Murray (2021) produced nontrivial units in $\mathbb{F}_p[P]$ for odd primes, confirming (U) fails in all characteristics for $P$ and refocusing attention on whether (Z) can be attacked in $P$ by similar means.
 - **$L^2$-invariants and the Atiyah conjecture.** Jaikin-Zapirain, Linnell, López-Álvarez and Kielak use Hughes-free division rings, $\ast$-regular closures and fibring to prove (Z) for classes such as locally indicable and residually-(torsion-free nilpotent) groups over general fields — the most promising characteristic-free technology.
 - **Sofic/hyperlinear approximations.** Elek–Szabó's direct-finiteness method is periodically revisited for whether soficity can force idempotent triviality; no proof is known, and there is no known non-sofic group.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Fisher et al. (2024) on *Division rings for group algebras of virtually compact special groups and 3-manifold groups* ([DOI](https://doi.org/10.4171/jca/89)); and Avramidi et al. (2024) on *Homology Growth, Hyperbolization, and Fibering* ([DOI](https://doi.org/10.1007/s00039-024-00667-w)).
 
 ## 8. Future Work
 
@@ -114,12 +117,12 @@ Two disjoint gaps.
 
 ## 9. Key References
 
-- **[Foundational]** G. Higman. *The units of group-rings.* Proc. London Math. Soc. (2) **46** (1940), 231–248.
+- **[Foundational]** G. Higman. *The units of group-rings.* Proc. London Math. Soc. (2) **46** (1940), 231–248. [DOI](https://doi.org/10.1112/plms/s2-46.1.231)
 - **[Foundational]** I. Kaplansky. *Fields and Rings.* University of Chicago Press, 1969.
 - **[Foundational]** I. Kaplansky. *"Problems in the theory of rings" revisited.* Amer. Math. Monthly **77** (1970), 445–454. [DOI](https://doi.org/10.2307/2317376)
 - **[Foundational]** A. E. Zalesskii. *On a problem of Kaplansky.* Soviet Math. Doklady **13** (1972), 449–452. [DOI](https://doi.org/10.1070/im1973v007n03abeh001952)
 - **[Foundational]** D. R. Farkas, R. L. Snider. *$K_0$ and Noetherian group rings.* J. Algebra **42** (1976), 192–198.
-- **[Foundational]** K. A. Brown. *On zero divisors in group rings.* Bull. London Math. Soc. **8** (1976), 251–256.
+- **[Foundational]** K. A. Brown. *On zero divisors in group rings.* Bull. London Math. Soc. **8** (1976), 251–256. [DOI](https://doi.org/10.1112/blms/8.3.251)
 - **[Foundational]** P. H. Kropholler, P. A. Linnell, J. A. Moody. *Applications of a new $K$-theoretic theorem to soluble group rings.* Proc. Amer. Math. Soc. **104** (1988), 675–684. [DOI](https://doi.org/10.2307/2046771)
 - **[Foundational]** S. D. Promislow. *A simple example of a torsion-free, non-unique product group.* Bull. London Math. Soc. **20** (1988), 302–304. [DOI](https://doi.org/10.1112/blms/20.4.302)
 - **[SOTA]** P. A. Linnell. *Division rings and group von Neumann algebras.* Forum Math. **5** (1993), 561–576. [DOI](https://doi.org/10.1515/form.1993.5.561)
@@ -128,10 +131,12 @@ Two disjoint gaps.
 - **[SOTA]** A. Bartels, W. Lück. *The Borel conjecture for hyperbolic and $\mathrm{CAT}(0)$-groups.* Ann. of Math. **175** (2012), 631–689. [DOI](https://doi.org/10.4007/annals.2012.175.2.5)
 - **[SOTA]** A. Bartels, M. Bestvina. *The Farrell–Jones conjecture for mapping class groups.* Invent. Math. **215** (2019), 651–712. [DOI](https://doi.org/10.1007/s00222-018-0834-9)
 - **[SOTA]** G. Gardam. *A counterexample to the unit conjecture for group rings.* Ann. of Math. **194** (2021), 967–979. [DOI](https://doi.org/10.4007/annals.2021.194.3.9)
-- **[SOTA]** A. G. Murray. *More counterexamples to the unit conjecture for group rings.* Preprint, 2021.
-- **[Survey]** D. S. Passman. *The Algebraic Structure of Group Rings.* Wiley-Interscience, 1977.
+- **[SOTA]** A. G. Murray. *More counterexamples to the unit conjecture for group rings.* Preprint, 2021. [arXiv:2106.02147](https://arxiv.org/abs/2106.02147)
+- **[Survey]** D. S. Passman. *The Algebraic Structure of Group Rings.* Wiley-Interscience, 1977. [DOI](https://doi.org/10.71655/uvcibv.crqva-h1p50)
 - **[Survey]** W. Lück. *$L^2$-Invariants: Theory and Applications to Geometry and $K$-Theory.* Ergebnisse der Mathematik 44, Springer, 2002.
 - **[Survey]** G. Gardam. *Kaplansky's conjectures.* Proceedings of the 8th European Congress of Mathematics, EMS Press, 2023.
+- **[SOTA]** Sam P. Fisher, Pablo Sánchez-Peralta. *Division rings for group algebras of virtually compact special groups and 3-manifold groups.* 2024. — [DOI](https://doi.org/10.4171/jca/89)
+- **[SOTA]** Grigori Avramidi, Boris Okun, Kevin Schreve. *Homology Growth, Hyperbolization, and Fibering.* 2024. — [DOI](https://doi.org/10.1007/s00039-024-00667-w)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Crossing Probabilities in 3D Percolation"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Crossing Probabilities in 3D Percolation
@@ -101,11 +102,11 @@ Leading probabilists suggest several strategic pathways forward:
 
 ## 9. Key References
 
-- **[Foundational]** Broadbent, S. R., & Hammersley, J. M. *Percolation processes: I. Crystals and mazes.* Mathematical Proceedings of the Cambridge Philosophical Society, Vol. 53, No. 3. Cambridge University Press, 1957. 
-- **[Foundational]** Grimmett, G. *Percolation.* (2nd ed.). Grundlehren der mathematischen Wissenschaften, Springer, 1999.
+- **[Foundational]** Broadbent, S. R., & Hammersley, J. M. *Percolation processes: I. Crystals and mazes.* Mathematical Proceedings of the Cambridge Philosophical Society, Vol. 53, No. 3. Cambridge University Press, 1957.
+- **[Foundational]** Grimmett, G. *Percolation.* (2nd ed.). Grundlehren der mathematischen Wissenschaften, Springer, 1999. [DOI](https://doi.org/10.1007/978-3-662-03981-6)
 - **[SOTA / Recent]** Fitzner, R., & van der Hofstad, R. *Mean-field behavior for nearest-neighbor percolation in $d \ge 11$.* Electronic Journal of Probability, 22(43), 1-65, 2017.
-- **[SOTA / Recent]** El-Showk, S., Paulos, M. F., Poland, D., Rychkov, S., Simmons-Duffin, D., & Vichi, A. *Solving the 3D Ising model with the conformal bootstrap.* Physical Review D, 86(2), 2012.
-- **[Survey]** Duminil-Copin, H. *Sixty years of percolation.* arXiv preprint arXiv:1712.00898 (Bonn Mathematical Society lecture), 2017.
+- **[SOTA / Recent]** El-Showk, S., Paulos, M. F., Poland, D., Rychkov, S., Simmons-Duffin, D., & Vichi, A. *Solving the 3D Ising model with the conformal bootstrap.* Physical Review D, 86(2), 2012. [DOI](https://doi.org/10.1103/physrevd.86.025022)
+- **[Survey]** Duminil-Copin, H. *Sixty years of percolation.* Proc. Int. Cong. Math. (ICM 2018), [arXiv:1712.04651](https://arxiv.org/abs/1712.04651) — [DOI](https://doi.org/10.1142/9789813272880_0162).
 
 ## 10. Worked Example / Concrete Special Case
 

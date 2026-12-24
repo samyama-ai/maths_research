@@ -4,10 +4,11 @@ title: "Borisov-Alexeev-Borisov Conjecture"
 topic: 03-geometry
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Borisov-Alexeev-Borisov Conjecture
@@ -101,13 +102,15 @@ For characteristic $0$ there is no gap: BAB is a theorem. The residual gaps are:
 2. **Positive and mixed characteristic.** BAB is known for $d\le 3$ over algebraically closed fields of characteristic $p > 5$ *(frontier — verify)*; $d\ge 4$ is open. The step that fails is the MMP with scaling plus vanishing used to lift sections of $-nK_X$.
 3. **BAB for generalised pairs and fibrations.** Boundedness of $\varepsilon$-lc Fano *fibrations* $X \to Z$ with bounded base, needed for the full classification programme, is only partially available.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Effective boundedness.** Chen Jiang (Fudan), Jihao Liu, Yanning Xu and collaborators pursue explicit bounds for $\varepsilon$-lc Fano threefolds and fourfolds, and effective complement numbers $n(d)$. Explicit $n(2)$ is known; $n(3)$ remains conjectural *(frontier — verify)*.
 - **K-moduli.** Xu, Zhuang, Liu, Blum, Alper: BAB is the finiteness input making the moduli space of K-semistable Fano varieties of fixed dimension and volume a proper good moduli space. Xu's survey and book set out the architecture.
 - **Boundedness beyond Fano.** Birkar's *Boundedness of Fano type fibrations* and work on generalised pairs extend BAB to Calabi–Yau fibrations; Filipazzi, Moraga and Svaldi work on boundedness of elliptic and Calabi–Yau fibrations.
 - **Positive characteristic.** Birkar–Waldron, Witaszek, Bernasconi and Tanaka: 3-fold MMP and boundedness in char $p$.
 - **Minimal log discrepancy.** The ACC and boundedness conjectures for $\operatorname{mld}$ (Shokurov) remain the main open singularity-theoretic problem in this circle; Han–Liu–Luo and Nakamura have recent progress.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Moraga (2024) on *Coregularity of Fano varieties* ([DOI](https://doi.org/10.1007/s10711-023-00882-z)); and Birkar et al. (2024) on *Boundedness of elliptic Calabi–Yau varieties with a rational section* ([DOI](https://doi.org/10.4310/jdg/1727712887)).
 
 ## 8. Future Work
 
@@ -128,9 +131,11 @@ For characteristic $0$ there is no gap: BAB is a theorem. The residual gaps are:
 - **[SOTA]** C. Jiang. *Boundedness of anticanonical volumes of singular log Fano threefolds.* Communications in Analysis and Geometry 29 (2021), 1–36.
 - **[Related]** J. Kollár, Y. Miyaoka, S. Mori, H. Takagi. *Boundedness of canonical $\mathbb{Q}$-Fano 3-folds.* Proceedings of the Japan Academy, Ser. A 76 (2000), 73–77.
 - **[Related]** Yu. Prokhorov, V. V. Shokurov. *Towards the second main theorem on complements.* Journal of Algebraic Geometry 18 (2009), 151–199. [DOI](https://doi.org/10.1090/s1056-3911-08-00498-0)
-- **[Survey]** J. Kollár. *Singularities of the Minimal Model Program.* Cambridge Tracts in Mathematics 200, Cambridge University Press, 2013.
+- **[Survey]** J. Kollár. *Singularities of the Minimal Model Program.* Cambridge Tracts in Mathematics 200, Cambridge University Press, 2013. [DOI](https://doi.org/10.1017/cbo9781139547895)
 - **[Survey]** C. Xu. *K-stability of Fano varieties: an algebro-geometric approach.* EMS Surveys in Mathematical Sciences 8 (2021), 265–354. [DOI](https://doi.org/10.4171/emss/51)
-- **[Survey]** C. Birkar. *Birational geometry of algebraic varieties.* Proceedings of the ICM 2018, Vol. I, World Scientific, 2018, 563–588.
+- **[Survey]** C. Birkar. *Birational geometry of algebraic varieties.* Proceedings of the ICM 2018, Vol. I, World Scientific, 2018, 563–588. [DOI](https://doi.org/10.1142/9789813272880_0068)
+- **[SOTA]** Joaquín Moraga. *Coregularity of Fano varieties.* 2024. — [DOI](https://doi.org/10.1007/s10711-023-00882-z)
+- **[SOTA]** Caucher Birkar, Gabriele Di Cerbo, Roberto Svaldi. *Boundedness of elliptic Calabi–Yau varieties with a rational section.* 2024. — [DOI](https://doi.org/10.4310/jdg/1727712887)
 
 ## 10. Worked Example / Concrete Special Case
 

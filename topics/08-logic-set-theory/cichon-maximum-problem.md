@@ -4,10 +4,11 @@ title: "Cichoń's Maximum Problem"
 topic: 08-logic-set-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cichoń's Maximum Problem
@@ -97,12 +98,14 @@ The gap that was crossed in 2019–2022 was precisely: *how to make the four rig
 
 The gap that **remains**: the constructions realise particular constellations. It is not known whether *every* assignment of ten distinct alephs consistent with the diagram's partial order (and with the Miller–Truss identities and known cofinality restrictions such as $\mathrm{cf}(\mathrm{add}(\mathcal N))\ge\aleph_1$, $\mathrm{cf}(\mathfrak b)=\mathfrak b$) is forceable, nor whether the minimal continuum $\mathfrak c=\aleph_{10}$ is achievable for all of them.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Vienna (TU Wien: Goldstern, Kellner) and Shizuoka (Mejía), with Shelah (HUJI).** Systematic mapping of which "constellations" of Cichoń's diagram are forceable, using filter-linkedness and Tukey-order arguments (Brendle–Cardona–Mejía, *Filter-linkedness and its effect on preservation of cardinal characteristics*, APAL 2022).
 - **Beyond the ten entries.** Cardona and Mejía have added the evasion number and uniformity/covering numbers of the strong-measure-zero and Yorioka ideals to a maximal-separation model, pushing to 11–13 simultaneously distinct values *(frontier — verify exact counts)*.
 - **Higher analogues.** "Cichoń's maximum at $\kappa$" for $\kappa$ inaccessible or measurable — the generalised Baire space $\kappa^\kappa$ version, where even the diagram's ZFC inequalities differ *(frontier — verify)*.
 - **Non-ccc and no-new-reals routes.** GKMS, *Controlling cardinal characteristics without adding reals* (J. Math. Logic 21, 2021), separates characteristics by forcings adding no reals, opening a line towards constellations with singular $\mathfrak c$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Mejía (2025) on *Forcing techniques for Cichon’s Maximum: Lecture notes for the mini-course at the University of Vienna* ([DOI](https://doi.org/10.15446/bol.mat.v31n1.121155)); and Brendle et al. (2025) on *Separating cardinal characteristics of the strong measure zero ideal* ([DOI](https://doi.org/10.1142/s0219061325500126)).
 
 ## 8. Future Work
 
@@ -115,16 +118,18 @@ The gap that **remains**: the constructions realise particular constellations. I
 ## 9. Key References
 
 - **[Foundational]** T. Bartoszyński and H. Judah. *Set Theory: On the Structure of the Real Line.* A K Peters, 1995.
-- **[Foundational]** A. Blass. *Combinatorial Cardinal Characteristics of the Continuum.* In: Handbook of Set Theory (Foreman & Kanamori, eds.), Springer, 2010, pp. 395–489.
+- **[Foundational]** A. Blass. *Combinatorial Cardinal Characteristics of the Continuum.* In: Handbook of Set Theory (Foreman & Kanamori, eds.), Springer, 2010, pp. 395–489. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_7)
 - **[Foundational]** J. Brendle. *Larger cardinals in Cichoń's diagram.* Journal of Symbolic Logic 56 (1991), 795–810.
 - **[Prior SOTA]** D. A. Mejía. *Matrix iterations and Cichoń's diagram.* Archive for Mathematical Logic 52 (2013), 261–278.
 - **[Prior SOTA]** M. Goldstern, D. A. Mejía, S. Shelah. *The left side of Cichoń's diagram.* Proceedings of the AMS 144 (2016), 4025–4042.
 - **[SOTA]** M. Goldstern, J. Kellner, S. Shelah. *Cichoń's maximum.* Annals of Mathematics 190 (2019), no. 1, 113–143.
 - **[SOTA]** J. Kellner, S. Shelah, A. Tănasie. *Another ordering of the ten cardinal characteristics in Cichoń's diagram.* Archive for Mathematical Logic 58 (2019), 763–780.
 - **[SOTA / Recent]** M. Goldstern, J. Kellner, D. A. Mejía, S. Shelah. *Cichoń's maximum without large cardinals.* Journal of the European Mathematical Society 24 (2022), 3951–3967.
-- **[Recent]** M. Goldstern, J. Kellner, D. A. Mejía, S. Shelah. *Controlling cardinal characteristics without adding reals.* Journal of Mathematical Logic 21 (2021), no. 3, 2150018.
-- **[Recent]** J. Brendle, M. A. Cardona, D. A. Mejía. *Filter-linkedness and its effect on preservation of cardinal characteristics.* Annals of Pure and Applied Logic 173 (2022), 103links — 103100.
-- **[Survey]** M. Goldstern, J. Kellner, D. A. Mejía, S. Shelah. *Controlling classical cardinal characteristics while collapsing cardinals.* Colloquium Mathematicum 170 (2022), 115–144.
+- **[Recent]** M. Goldstern, J. Kellner, D. A. Mejía, S. Shelah. *Controlling cardinal characteristics without adding reals.* Journal of Mathematical Logic 21 (2021), no. 3, 2150018. [DOI](https://doi.org/10.1142/s0219061321500185)
+- **[Recent]** J. Brendle, M. A. Cardona, D. A. Mejía. *Filter-linkedness and its effect on preservation of cardinal characteristics.* Annals of Pure and Applied Logic 173 (2022), 103links — 103100 — [DOI](https://doi.org/10.1016/j.apal.2020.102856)
+- **[Survey]** M. Goldstern, J. Kellner, D. A. Mejía, S. Shelah. *Controlling classical cardinal characteristics while collapsing cardinals.* Colloquium Mathematicum 170 (2022), 115–144. [DOI](https://doi.org/10.4064/cm8420-2-2022)
+- **[SOTA]** Diego Alejandro Mejía. *Forcing techniques for Cichon’s Maximum: Lecture notes for the mini-course at the University of Vienna.* 2025. — [DOI](https://doi.org/10.15446/bol.mat.v31n1.121155)
+- **[SOTA]** Jörg Brendle, Miguel Antonio Cardona, Diego Alejandro Mejía. *Separating cardinal characteristics of the strong measure zero ideal.* 2025. — [DOI](https://doi.org/10.1142/s0219061325500126)
 
 ## 10. Worked Example / Concrete Special Case
 

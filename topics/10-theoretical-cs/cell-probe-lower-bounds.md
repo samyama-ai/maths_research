@@ -4,10 +4,11 @@ title: "Cell-Probe Lower Bounds"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cell-Probe Lower Bounds
@@ -91,13 +92,15 @@ Proved: $\Omega(\log n)$ for static problems in near-linear space; $\Omega((\log
 
 The precise step to cross: produce a lower-bound technique whose *cost measure is not a communication transcript*. Formally, every known argument certifies hardness by exhibiting an encoding of $\Omega(m)$ input bits into $O(t \cdot w \cdot k)$ probe-derived bits, where $k$ is the number of scales/epochs. Since $k \le \log n$ and $w = \Theta(\log n)$, the ceiling $t = O(\log^2 n)$ is structural. Crossing it requires either (i) an information measure that grows superlogarithmically in the number of extracted "levels", or (ii) an entirely non-information-theoretic invariant of memory layouts — none is currently known, and the rigidity and function-inversion barriers say the obvious algebraic candidates are as hard as open circuit lower bounds.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Barrier-mapping.** Following Dvir–Golovnev–Weinstein, groups at Columbia (Weinstein), Princeton (Yu), Harvard, and NYU continue charting which static lower bounds imply rigidity or circuit lower bounds, and which are "safe" targets. *(frontier — verify)*
 - **Non-adaptive and low-probe regimes.** Exact characterizations for $t = 2, 3$ probes and for non-adaptive structures, where combinatorial designs and expander arguments still apply.
 - **Dynamic Boolean problems.** Extending the Larsen–Weinstein–Yu $\log^{1.5}$ technique (a communication model with a "shared-randomness-free" simulation) toward $\log^2 n$ for decision problems. *(frontier — verify)*
 - **Conditional lower bounds.** OMv, 3SUM, SETH, and APSP-based hardness give $n^{\Omega(1)}$ dynamic bounds that unconditional cell-probe methods cannot approach; the research question is whether any of these can be made unconditional at even polylogarithmic strength.
 - **Succinct and locally decodable structures.** Connections between cell-probe complexity in the $S = (1+\epsilon)\mathrm{OPT}$ regime and locally decodable codes, where superconstant and sometimes near-optimal bounds are achievable.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Larsen et al. (2025) on *Super-Logarithmic Lower Bounds for Dynamic Graph Problems* ([DOI](https://doi.org/10.1137/24m1638215)); and Ramkumar et al. (2024) on *Access-Redundancy Tradeoffs in Quantized Linear Computations* ([DOI](https://doi.org/10.1109/tit.2024.3425808)).
 
 ## 8. Future Work
 
@@ -109,22 +112,24 @@ The precise step to cross: produce a lower-bound technique whose *cost measure i
 
 ## 9. Key References
 
-- **[Foundational]** A. C. Yao. *Should Tables Be Sorted?* Journal of the ACM 28(3), 615–628, 1981.
-- **[Foundational]** M. L. Fredman, M. E. Saks. *The Cell Probe Complexity of Dynamic Data Structures.* STOC 1989, 345–354.
-- **[Foundational]** P. B. Miltersen, N. Nisan, S. Safra, A. Wigderson. *On Data Structures and Asymmetric Communication Complexity.* Journal of Computer and System Sciences 57(1), 37–49, 1998.
-- **[Foundational]** A. Siegel. *On Universal Classes of Extremely Random Constant-Time Hash Functions.* SIAM Journal on Computing 33(3), 505–543, 2004.
-- **[SOTA]** M. Pătraşcu, E. D. Demaine. *Logarithmic Lower Bounds in the Cell-Probe Model.* SIAM Journal on Computing 35(4), 932–963, 2006.
-- **[SOTA]** M. Pătraşcu, M. Thorup. *Time-Space Trade-Offs for Predecessor Search.* STOC 2006, 232–240.
-- **[SOTA]** P. Beame, F. E. Fich. *Optimal Bounds for the Predecessor Problem and Related Problems.* Journal of Computer and System Sciences 65(1), 38–72, 2002.
-- **[SOTA]** R. Panigrahy, K. Talwar, U. Wieder. *Lower Bounds on Near Neighbor Search via Metric Expansion.* FOCS 2010, 805–814.
-- **[SOTA]** K. G. Larsen. *The Cell Probe Complexity of Dynamic Range Counting.* STOC 2012, 85–94.
-- **[SOTA]** K. G. Larsen. *Higher Cell Probe Lower Bounds for Evaluating Polynomials.* FOCS 2012, 293–301.
-- **[SOTA]** K. G. Larsen, O. Weinstein, H. Yu. *Crossing the Logarithmic Barrier for Dynamic Boolean Data Structure Lower Bounds.* STOC 2018, 978–989.
-- **[SOTA / Barrier]** Z. Dvir, A. Golovnev, O. Weinstein. *Static Data Structure Lower Bounds Imply Rigidity.* STOC 2019, 967–978.
-- **[Barrier]** H. Corrigan-Gibbs, D. Kogan. *The Function-Inversion Problem: Barriers and Opportunities.* TCC 2019, 393–421.
-- **[Survey]** M. Pătraşcu. *Unifying the Landscape of Cell-Probe Lower Bounds.* SIAM Journal on Computing 40(3), 827–847, 2011.
+- **[Foundational]** A. C. Yao. *Should Tables Be Sorted?* Journal of the ACM 28(3), 615–628, 1981. [DOI](https://doi.org/10.1145/322261.322274)
+- **[Foundational]** M. L. Fredman, M. E. Saks. *The Cell Probe Complexity of Dynamic Data Structures.* STOC 1989, 345–354. [DOI](https://doi.org/10.1145/73007.73040)
+- **[Foundational]** P. B. Miltersen, N. Nisan, S. Safra, A. Wigderson. *On Data Structures and Asymmetric Communication Complexity.* Journal of Computer and System Sciences 57(1), 37–49, 1998. [DOI](https://doi.org/10.1006/jcss.1998.1577)
+- **[Foundational]** A. Siegel. *On Universal Classes of Extremely Random Constant-Time Hash Functions.* SIAM Journal on Computing 33(3), 505–543, 2004. [DOI](https://doi.org/10.1137/s0097539701386216)
+- **[SOTA]** M. Pătraşcu, E. D. Demaine. *Logarithmic Lower Bounds in the Cell-Probe Model.* SIAM Journal on Computing 35(4), 932–963, 2006. [DOI](https://doi.org/10.1137/s0097539705447256)
+- **[SOTA]** M. Pătraşcu, M. Thorup. *Time-Space Trade-Offs for Predecessor Search.* STOC 2006, 232–240. [DOI](https://doi.org/10.1145/1132516.1132551)
+- **[SOTA]** P. Beame, F. E. Fich. *Optimal Bounds for the Predecessor Problem and Related Problems.* Journal of Computer and System Sciences 65(1), 38–72, 2002. [DOI](https://doi.org/10.1006/jcss.2002.1822)
+- **[SOTA]** R. Panigrahy, K. Talwar, U. Wieder. *Lower Bounds on Near Neighbor Search via Metric Expansion.* FOCS 2010, 805–814. [DOI](https://doi.org/10.1109/focs.2010.82)
+- **[SOTA]** K. G. Larsen. *The Cell Probe Complexity of Dynamic Range Counting.* STOC 2012, 85–94. [DOI](https://doi.org/10.1145/2213977.2213987)
+- **[SOTA]** K. G. Larsen. *Higher Cell Probe Lower Bounds for Evaluating Polynomials.* FOCS 2012, 293–301. [DOI](https://doi.org/10.1109/focs.2012.21)
+- **[SOTA]** K. G. Larsen, O. Weinstein, H. Yu. *Crossing the Logarithmic Barrier for Dynamic Boolean Data Structure Lower Bounds.* STOC 2018, 978–989. [DOI](https://doi.org/10.1145/3188745.3188790)
+- **[SOTA / Barrier]** Z. Dvir, A. Golovnev, O. Weinstein. *Static Data Structure Lower Bounds Imply Rigidity.* STOC 2019, 967–978. [DOI](https://doi.org/10.1145/3313276.3316348)
+- **[Barrier]** H. Corrigan-Gibbs, D. Kogan. *The Function-Inversion Problem: Barriers and Opportunities.* TCC 2019, 393–421. [DOI](https://doi.org/10.1007/978-3-030-36030-6_16)
+- **[Survey]** M. Pătraşcu. *Unifying the Landscape of Cell-Probe Lower Bounds.* SIAM Journal on Computing 40(3), 827–847, 2011. [DOI](https://doi.org/10.1137/09075336x)
 - **[Survey]** P. B. Miltersen. *Cell Probe Complexity — A Survey.* Invited paper, FSTTCS/Workshop on Advances in Data Structures, 1999.
 - **[Survey]** K. G. Larsen. *Models and Techniques for Proving Data Structure Lower Bounds.* PhD dissertation, Aarhus University, 2013.
+- **[SOTA]** Kasper Green Larsen, Huacheng Yu. *Super-Logarithmic Lower Bounds for Dynamic Graph Problems.* 2025. — [DOI](https://doi.org/10.1137/24m1638215)
+- **[SOTA]** Vinayak Ramkumar, Netanel Raviv, Itzhak Tamo. *Access-Redundancy Tradeoffs in Quantized Linear Computations.* 2024. — [DOI](https://doi.org/10.1109/tit.2024.3425808)
 
 ## 10. Worked Example / Concrete Special Case
 

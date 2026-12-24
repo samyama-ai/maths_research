@@ -4,10 +4,11 @@ title: "Continuity of the Local Time of the Stochastic Heat Equation"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Continuity of the Local Time of the Stochastic Heat Equation
@@ -90,12 +91,14 @@ The exact missing step is the uniform-in-$n$ joint density bound $(\star)$ for t
 $$\det \mathrm{Cov}\Big(u(z)\ \Big|\ u(z^1),\dots,u(z^n)\Big)\ \gtrsim\ \min_k \Delta(z,z^k)^{2d}\quad\text{a.s., with constants free of }n .$$
 Every other ingredient (Berman's criterion, Kolmogorov's theorem, the anisotropic Hausdorff bookkeeping) is already in place.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Malliavin-calculus school (Dalang, Khoshnevisan, Nualart, Chen, Song).** Pushing two-sided Gaussian density bounds from $d=1$ to systems, aiming to convert them into $(\star)$. Le Chen and collaborators' moment formulas for the parabolic Anderson model are the main new input. *(frontier — verify)*
 - **Anisotropic Gaussian-field school (Xiao, Wu, Lee).** Refining LND with gauge functions to attack the critical case $d=Q^\ast$ for additive noise, as a rehearsal for $d=6$. *(frontier — verify)*
 - **Regularity-structures / paracontrolled approaches (Hairer school, Berlin–Bonn–Warwick).** Local times of singular SPDEs (KPZ-type, $\Phi^4_3$) via reconstruction; so far continuity results for occupation densities of the KPZ height function are announced rather than published. *(frontier — verify)*
 - **Rough-noise SHE.** Local times of SHE driven by fractional noise with $H<1/2$, continuing the Hu–Nualart programme; the noise roughness changes $Q^\ast$ and gives a one-parameter family of test cases.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dalang et al. (2026) on *Stochastic Partial Differential Equations, Space-Time White Noise and Random Fields* ([DOI](https://doi.org/10.1007/978-3-032-01650-8)); and Lee et al. (2026) on *Local times of anisotropic Gaussian random fields and stochastic heat equation* ([DOI](https://doi.org/10.1214/25-aihp1564)).
 
 ## 8. Future Work
 
@@ -108,19 +111,21 @@ Every other ingredient (Berman's criterion, Kolmogorov's theorem, the anisotropi
 ## 9. Key References
 
 - **[Foundational]** J. B. Walsh. *An Introduction to Stochastic Partial Differential Equations.* École d'Été de Probabilités de Saint-Flour XIV, Lecture Notes in Mathematics 1180, Springer, 1986.
-- **[Foundational]** S. M. Berman. *Local times and sample function properties of stationary Gaussian processes.* Transactions of the American Mathematical Society 137 (1969), 277–299.
-- **[Survey]** D. Geman, J. Horowitz. *Occupation densities.* The Annals of Probability 8 (1980), 1–67.
+- **[Foundational]** S. M. Berman. *Local times and sample function properties of stationary Gaussian processes.* Transactions of the American Mathematical Society 137 (1969), 277–299. [DOI](https://doi.org/10.1090/s0002-9947-1969-0239652-5)
+- **[Survey]** D. Geman, J. Horowitz. *Occupation densities.* The Annals of Probability 8 (1980), 1–67. [DOI](https://doi.org/10.1214/aop/1176994824)
 - **[Foundational]** L. D. Pitt. *Local times for Gaussian vector fields.* Indiana University Mathematics Journal 27 (1978), 309–330.
 - **[Foundational]** C. Mueller, R. Tribe. *Hitting properties of a random string.* Electronic Journal of Probability 7 (2002), paper no. 10.
-- **[SOTA]** R. C. Dalang, D. Khoshnevisan, E. Nualart. *Hitting probabilities for systems of non-linear stochastic heat equations with additive noise.* ALEA, Latin American Journal of Probability and Mathematical Statistics 3 (2007), 231–271.
-- **[SOTA]** R. C. Dalang, D. Khoshnevisan, E. Nualart. *Hitting probabilities for systems of non-linear stochastic heat equations with multiplicative noise.* Probability Theory and Related Fields 144 (2009), 371–427.
-- **[SOTA]** R. C. Dalang, C. Mueller, Y. Xiao. *Polarity of points for Gaussian random fields.* The Annals of Probability 45 (2017), 4700–4751.
-- **[Foundational]** V. Bally, E. Pardoux. *Malliavin calculus for white noise driven parabolic SPDEs.* Potential Analysis 9 (1998), 27–64.
-- **[SOTA]** L. Chen, Y. Hu, D. Nualart. *Regularity and Strict Positivity of Densities for the Nonlinear Stochastic Heat Equation.* Memoirs of the American Mathematical Society, 2021.
-- **[Related]** Y. Hu, D. Nualart. *Stochastic heat equation driven by fractional noise and local time.* Probability Theory and Related Fields 143 (2009), 285–328.
-- **[Survey]** M. B. Marcus, J. Rosen. *Markov Processes, Gaussian Processes, and Local Times.* Cambridge Studies in Advanced Mathematics 100, Cambridge University Press, 2006.
-- **[Survey]** Y. Xiao. *Sample path properties of anisotropic Gaussian random fields.* In: A Minicourse on Stochastic Partial Differential Equations, Lecture Notes in Mathematics 1962, Springer, 2009, 145–212.
-- **[Survey]** D. Khoshnevisan. *Analysis of Stochastic Partial Differential Equations.* CBMS Regional Conference Series in Mathematics 119, American Mathematical Society, 2014.
+- **[SOTA]** R. C. Dalang, D. Khoshnevisan, E. Nualart. *Hitting probabilities for systems of non-linear stochastic heat equations with additive noise.* ALEA, Latin American Journal of Probability and Mathematical Statistics 3 (2007), 231–271. [arXiv:math/0702710](https://arxiv.org/abs/math/0702710)
+- **[SOTA]** R. C. Dalang, D. Khoshnevisan, E. Nualart. *Hitting probabilities for systems of non-linear stochastic heat equations with multiplicative noise.* Probability Theory and Related Fields 144 (2009), 371–427. [DOI](https://doi.org/10.1007/s00440-008-0150-1)
+- **[SOTA]** R. C. Dalang, C. Mueller, Y. Xiao. *Polarity of points for Gaussian random fields.* The Annals of Probability 45 (2017), 4700–4751. [DOI](https://doi.org/10.1214/17-aop1176)
+- **[Foundational]** V. Bally, E. Pardoux. *Malliavin calculus for white noise driven parabolic SPDEs.* Potential Analysis 9 (1998), 27–64. [DOI](https://doi.org/10.1023/a:1008686922032)
+- **[SOTA]** L. Chen, Y. Hu, D. Nualart. *Regularity and Strict Positivity of Densities for the Nonlinear Stochastic Heat Equation.* Memoirs of the American Mathematical Society, 2021. [DOI](https://doi.org/10.1090/memo/1340)
+- **[Related]** Y. Hu, D. Nualart. *Stochastic heat equation driven by fractional noise and local time.* Probability Theory and Related Fields 143 (2009), 285–328. [DOI](https://doi.org/10.1007/s00440-007-0127-5)
+- **[Survey]** M. B. Marcus, J. Rosen. *Markov Processes, Gaussian Processes, and Local Times.* Cambridge Studies in Advanced Mathematics 100, Cambridge University Press, 2006. [DOI](https://doi.org/10.1017/cbo9780511617997)
+- **[Survey]** Y. Xiao. *Sample path properties of anisotropic Gaussian random fields.* In: A Minicourse on Stochastic Partial Differential Equations, Lecture Notes in Mathematics 1962, Springer, 2009, 145–212. [DOI](https://doi.org/10.1007/978-3-540-85994-9_5)
+- **[Survey]** D. Khoshnevisan. *Analysis of Stochastic Partial Differential Equations.* CBMS Regional Conference Series in Mathematics 119, American Mathematical Society, 2014. [DOI](https://doi.org/10.1090/cbms/119)
+- **[SOTA]** Robert C. Dalang, Marta Sanz–Solé. *Stochastic Partial Differential Equations, Space-Time White Noise and Random Fields.* 2026. — [DOI](https://doi.org/10.1007/978-3-032-01650-8)
+- **[SOTA]** Cheuk Yin Lee, Yimin Xiao. *Local times of anisotropic Gaussian random fields and stochastic heat equation.* 2026. — [DOI](https://doi.org/10.1214/25-aihp1564)
 
 ## 10. Worked Example / Concrete Special Case
 

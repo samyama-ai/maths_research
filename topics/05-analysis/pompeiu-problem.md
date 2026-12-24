@@ -4,10 +4,11 @@ title: "Pompeiu Problem"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Pompeiu Problem
@@ -81,13 +82,15 @@ Everything proven either (a) rules out failure by a *boundary regularity* defect
 
 The missing step is a rigidity mechanism for sign-changing solutions of $\Delta u + \alpha^2 u = 0$ under the doubly overdetermined boundary data — a substitute for the maximum principle. Equivalently: prove that the entire function $\widehat{\chi_\Omega}$ cannot vanish on a whole quadric $\Sigma_\alpha$ unless $\widehat{\chi_\Omega}$ is radial.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Overdetermined-problem school** (Italy/Spain/France: Sicbaldi, Ros, Ruiz, Magnanini, Cavallina and collaborators). Bifurcation and perturbation constructions for overdetermined elliptic problems, mapping out exactly which ambient geometries admit non-spherical solutions, and hence isolating what Euclidean space forbids.
 - **Quadrature domains / Schwarz function** (Ebenfelt, Khavinson, Lundberg and successors). Free-boundary and analytic-continuation methods; strongest leverage in $n=2$.
 - **Convolution-equation and harmonic-analysis approach** (Volchkov school). Local Pompeiu problems, minimal-radius theorems, and extensions to symmetric spaces and the Heisenberg group; sharp two-radius results.
 - **Spectral-geometry angle.** Nodal-set and eigenfunction-concentration methods applied to the constant-on-boundary condition; still exploratory.
 - *(frontier — verify)* A. G. Ramm has posted successive preprints claiming a full proof of the Pompeiu/Schiffer conjecture over the past two decades. These have not been accepted by the community and contain steps repeatedly disputed by referees; treat as unresolved.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Enciso et al. (2025) on *A Schiffer-type problem for annuli with applications to stationary planar Euler flows* ([DOI](https://doi.org/10.1215/00127094-2024-0054)); and Fall et al. (2025) on *The Schiffer problem on the cylinder and on the 2-sphere* ([DOI](https://doi.org/10.4171/jems/1612)).
 
 ## 8. Future Work
 
@@ -113,8 +116,10 @@ The missing step is a rigidity mechanism for sign-changing solutions of $\Delta 
 - **[SOTA / Recent]** P. Sicbaldi. *New extremal domains for the first eigenvalue of the Laplacian in flat tori.* Calculus of Variations and PDE **37** (2010), 329–344. [DOI](https://doi.org/10.1007/s00526-009-0264-z)
 - **[Related]** J. Serrin. *A symmetry problem in potential theory.* Archive for Rational Mechanics and Analysis **43** (1971), 304–318. [DOI](https://doi.org/10.1007/bf00250468)
 - **[Survey]** L. Zalcman. *A bibliographic survey of the Pompeiu problem.* In *Approximation by Solutions of Partial Differential Equations*, NATO ASI Series C **365**, Kluwer, 1992, 185–194; and *Supplementary bibliography to "A bibliographic survey of the Pompeiu problem"*, Contemporary Mathematics **278** (2001), 69–74. [DOI](https://doi.org/10.1007/978-94-011-2436-2_17)
-- **[Survey]** L. Zalcman. *Offbeat integral geometry.* American Mathematical Monthly **87** (1980), 161–175.
+- **[Survey]** L. Zalcman. *Offbeat integral geometry.* American Mathematical Monthly **87** (1980), 161–175. [DOI](https://doi.org/10.1080/00029890.1980.11994985)
 - **[Monograph]** V. V. Volchkov. *Integral Geometry and Convolution Equations.* Kluwer Academic Publishers, 2003. [DOI](https://doi.org/10.1007/978-94-010-0023-9)
+- **[SOTA]** Alberto Enciso, Antonio J. Fernández, et al.. *A Schiffer-type problem for annuli with applications to stationary planar Euler flows.* 2025. — [DOI](https://doi.org/10.1215/00127094-2024-0054)
+- **[SOTA]** Mouhamed Moustapha Fall, Ignace Aristide Minlend, Tobias Weth. *The Schiffer problem on the cylinder and on the 2-sphere.* 2025. — [DOI](https://doi.org/10.4171/jems/1612)
 
 ## 10. Worked Example / Concrete Special Case
 

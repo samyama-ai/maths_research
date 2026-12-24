@@ -4,10 +4,11 @@ title: "Navier Stokes Partial Regularity"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Navier–Stokes Partial Regularity
@@ -89,13 +90,15 @@ Wanted: $\mathcal S=\emptyset$, or an example with $\mathcal S\neq\emptyset$.
 
 The exact step: upgrade the *a.e.-scale* smallness that energy dissipation forces (for each $z_0$, $r^{-1}\int_{Q_r}|\nabla u|^2$ is small for *most* $r$) into smallness at *every* small $r$. Equivalently, close a supercritical-to-critical gap: derive from $u\in L^\infty_tL^2\cap L^2_tH^1$ any control of a scale-invariant norm along a sequence $r_j\to0$ at a *fixed* point. Type II blow-up — where $\|u(t)\|_{L^3}\to\infty$ only along sparse scales, permitted by Tao's triple-log bound — is the precise scenario neither ruled out nor realized.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Quantitative regularity.** Tao's scheme (Carleman-based, epochs of regularity) and Barker–Prange's concentration estimates aim at quantitative lower bounds on blow-up rates in critical norms; the target is to replace triple-log by a power, which would rule out Type II blow-up. Groups at UCLA, Bordeaux/CY Cergy, Oxford/Bath. *(frontier — verify)*
 - **Convex integration for suitable solutions.** Whether the local energy inequality obstructs Mikado/intermittent flows is actively contested; work of Buckmaster, Vicol, De Lellis, Colombo, Giri–Kwon–Novack on sharp integrability thresholds. *(frontier — verify)*
 - **Sharpness constructions.** Ożański's programme, extending Scheffer, to build genuine forced Navier–Stokes solutions with prescribed singular-set dimension. *(frontier — verify)*
 - **Axisymmetric refinements.** Removing the Type I hypothesis for swirl flows via Liouville theorems for ancient solutions (Seregin, Šverák, Koch, Nadirashvili, Tsai school).
 - **Computational search.** Numerical hunts for self-similar or discretely self-similar blow-up in axisymmetric geometries (following Hou-type Euler results); no accepted Navier–Stokes candidate. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Li et al. (2024) on *Sharp non-uniqueness for the 3D hyperdissipative Navier-Stokes equations: Beyond the Lions exponent* ([DOI](https://doi.org/10.1016/j.matpur.2024.103602)); and Córdoba et al. (2026) on *Finite Time Blow-Up for the Hypodissipative Navier Stokes Equations with a Force in L^1_t C_x^{1,\epsilon }\cap L^{\infty }_{t} L^{2}_{x}* ([DOI](https://doi.org/10.1007/s00205-026-02198-0)).
 
 ## 8. Future Work
 
@@ -108,21 +111,23 @@ The exact step: upgrade the *a.e.-scale* smallness that energy dissipation force
 ## 9. Key References
 
 - **[Foundational]** Leray, J. *Sur le mouvement d'un liquide visqueux emplissant l'espace.* Acta Mathematica 63 (1934), 193–248.
-- **[Foundational]** Scheffer, V. *Partial regularity of solutions to the Navier–Stokes equations.* Pacific Journal of Mathematics 66 (1976), 535–552.
-- **[Foundational]** Caffarelli, L., Kohn, R., Nirenberg, L. *Partial regularity of suitable weak solutions of the Navier–Stokes equations.* Communications on Pure and Applied Mathematics 35 (1982), 771–831.
-- **[Foundational]** Scheffer, V. *A solution to the Navier–Stokes inequality with an internal singularity.* Communications in Mathematical Physics 101 (1985), 47–85.
-- **[SOTA]** Lin, F.-H. *A new proof of the Caffarelli–Kohn–Nirenberg theorem.* CPAM 51 (1998), 241–257.
-- **[SOTA]** Ladyzhenskaya, O., Seregin, G. *On partial regularity of suitable weak solutions to the three-dimensional Navier–Stokes equations.* Journal of Mathematical Fluid Mechanics 1 (1999), 356–387.
+- **[Foundational]** Scheffer, V. *Partial regularity of solutions to the Navier–Stokes equations.* Pacific Journal of Mathematics 66 (1976), 535–552. [DOI](https://doi.org/10.2140/pjm.1976.66.535)
+- **[Foundational]** Caffarelli, L., Kohn, R., Nirenberg, L. *Partial regularity of suitable weak solutions of the Navier–Stokes equations.* Communications on Pure and Applied Mathematics 35 (1982), 771–831. [DOI](https://doi.org/10.1002/cpa.3160350604)
+- **[Foundational]** Scheffer, V. *A solution to the Navier–Stokes inequality with an internal singularity.* Communications in Mathematical Physics 101 (1985), 47–85. [DOI](https://doi.org/10.1007/bf01212356)
+- **[SOTA]** Lin, F.-H. *A new proof of the Caffarelli–Kohn–Nirenberg theorem.* CPAM 51 (1998), 241–257. [DOI](https://doi.org/10.1002/(sici)1097-0312(199803)51:3<241::aid-cpa2>3.0.co;2-a)
+- **[SOTA]** Ladyzhenskaya, O., Seregin, G. *On partial regularity of suitable weak solutions to the three-dimensional Navier–Stokes equations.* Journal of Mathematical Fluid Mechanics 1 (1999), 356–387. [DOI](https://doi.org/10.1007/s000210050015)
 - **[SOTA]** Escauriaza, L., Seregin, G., Šverák, V. *$L_{3,\infty}$-solutions of Navier–Stokes equations and backward uniqueness.* Russian Mathematical Surveys 58 (2003), 211–250.
-- **[SOTA]** Vasseur, A. *A new proof of partial regularity of solutions to Navier–Stokes equations.* NoDEA 14 (2007), 753–785.
-- **[SOTA]** Robinson, J. C., Sadowski, W. *Decay of weak solutions and the singular set of the three-dimensional Navier–Stokes equations.* Nonlinearity 20 (2007), 1185–1191.
-- **[SOTA]** Kukavica, I. *The fractal dimension of the singular set for solutions of the Navier–Stokes system.* Nonlinearity 22 (2009), 2889–2900.
-- **[SOTA]** Katz, N., Pavlović, N. *A cheap Caffarelli–Kohn–Nirenberg inequality for the Navier–Stokes equation with hyper-dissipation.* GAFA 12 (2002), 355–379.
-- **[SOTA]** Buckmaster, T., Vicol, V. *Nonuniqueness of weak solutions to the Navier–Stokes equation.* Annals of Mathematics 189 (2019), 101–144.
-- **[SOTA]** Albritton, D., Brué, E., Colombo, M. *Non-uniqueness of Leray solutions of the forced Navier–Stokes equations.* Annals of Mathematics 196 (2022), 415–455.
-- **[Survey]** Ożański, W. S. *The Partial Regularity Theory of Caffarelli, Kohn, and Nirenberg and its Sharpness.* Lecture Notes in Mathematical Fluid Mechanics, Birkhäuser, 2019.
-- **[Survey]** Robinson, J. C., Rodrigo, J. L., Sadowski, W. *The Three-Dimensional Navier–Stokes Equations: Classical Theory.* Cambridge Studies in Advanced Mathematics 157, CUP, 2016.
+- **[SOTA]** Vasseur, A. *A new proof of partial regularity of solutions to Navier–Stokes equations.* NoDEA 14 (2007), 753–785. [DOI](https://doi.org/10.1007/s00030-007-6001-4)
+- **[SOTA]** Robinson, J. C., Sadowski, W. *Decay of weak solutions and the singular set of the three-dimensional Navier–Stokes equations.* Nonlinearity 20 (2007), 1185–1191. [DOI](https://doi.org/10.1088/0951-7715/20/5/007)
+- **[SOTA]** Kukavica, I. *The fractal dimension of the singular set for solutions of the Navier–Stokes system.* Nonlinearity 22 (2009), 2889–2900. [DOI](https://doi.org/10.1088/0951-7715/22/12/005)
+- **[SOTA]** Katz, N., Pavlović, N. *A cheap Caffarelli–Kohn–Nirenberg inequality for the Navier–Stokes equation with hyper-dissipation.* GAFA 12 (2002), 355–379. [DOI](https://doi.org/10.1007/s00039-002-8250-z)
+- **[SOTA]** Buckmaster, T., Vicol, V. *Nonuniqueness of weak solutions to the Navier–Stokes equation.* Annals of Mathematics 189 (2019), 101–144. [DOI](https://doi.org/10.4007/annals.2019.189.1.3)
+- **[SOTA]** Albritton, D., Brué, E., Colombo, M. *Non-uniqueness of Leray solutions of the forced Navier–Stokes equations.* Annals of Mathematics 196 (2022), 415–455. [DOI](https://doi.org/10.4007/annals.2022.196.1.3)
+- **[Survey]** Ożański, W. S. *The Partial Regularity Theory of Caffarelli, Kohn, and Nirenberg and its Sharpness.* Lecture Notes in Mathematical Fluid Mechanics, Birkhäuser, 2019. [DOI](https://doi.org/10.1007/978-3-030-26661-5)
+- **[Survey]** Robinson, J. C., Rodrigo, J. L., Sadowski, W. *The Three-Dimensional Navier–Stokes Equations: Classical Theory.* Cambridge Studies in Advanced Mathematics 157, CUP, 2016. [DOI](https://doi.org/10.1017/cbo9781139095143)
 - **[Survey]** Fefferman, C. *Existence and Smoothness of the Navier–Stokes Equation.* Clay Mathematics Institute Millennium Problem description, 2000.
+- **[SOTA]** Yachun Li, Peng Qu, et al.. *Sharp non-uniqueness for the 3D hyperdissipative Navier-Stokes equations: Beyond the Lions exponent.* 2024. — [DOI](https://doi.org/10.1016/j.matpur.2024.103602)
+- **[SOTA]** Diego Córdoba, Luis Martínez-Zoroa, Fan Zheng. *Finite Time Blow-Up for the Hypodissipative Navier Stokes Equations with a Force in L^1_t C_x^{1,\epsilon }\cap L^{\infty }_{t} L^{2}_{x}.* 2026. — [DOI](https://doi.org/10.1007/s00205-026-02198-0)
 
 ## 10. Worked Example / Concrete Special Case
 

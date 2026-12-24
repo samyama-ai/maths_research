@@ -4,10 +4,11 @@ title: "Connectivity of the Random Telegraph Noise"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Connectivity of the Random Telegraph Noise
@@ -82,13 +83,15 @@ The precise missing step in $d \ge 3$ is a two-sided estimate
 $$\mathbb{P}\big(0 \leftrightarrow \partial B_R \text{ at times } 0 \text{ and } t\big) \;\asymp\; \alpha_1(R)^2 \cdot \Psi_d(t)$$
 with $\Psi_d(t) = t^{-\gamma_d + o(1)}$ for an explicit $\gamma_d$, together with the matching statement $\gamma_d > 0$ iff exceptional times exist. Producing $\Psi_d$ requires (i) a pivotal-density estimate replacing $R^d\alpha_4^{(d)}(R)$, and (ii) a quasi-multiplicativity property for $d$-dimensional arm events, neither of which is available. In the mean-field regime the gap is the sharper question of whether $\theta(p_c + \varepsilon)/\varepsilon$ carries a logarithmic correction, which decides the HPS integral test outright.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Sharp high-dimensional two-time estimates.** Groups working with the lace expansion (van der Hofstad and collaborators, Eindhoven; Slade, UBC) are pushing towards two-time connection probabilities for spread-out models in $d > 6$, where the triangle condition holds. *(frontier — verify)*
 - **Noise sensitivity beyond planarity.** Extending the GPS spectral machinery to models with a Markov-type spatial decomposition — FK-percolation, Voronoi, Poisson–Boolean — is active (Geneva/Paris school around Duminil-Copin, Tassion; Ahlberg in Stockholm).
 - **Natural measures and scaling limits of $\mathcal{E}$.** Following Hammond–Pete–Schramm, work on convergence of the local-time measure on $\mathcal{E}_0$ and on the dynamical scaling limit as a Markov process on continuum percolation configurations. *(frontier — verify)*
 - **Random graph analogues.** Dynamical Erdős–Rényi at criticality, dynamical configuration models, and dynamical percolation on expanders/hyperbolic graphs (where $p_c < p_u$ makes uniqueness itself dynamical).
 - **Algorithmic bounds.** Refinements of the Schramm–Steif randomised-algorithm bound and of OSSS-type inequalities as a dimension-free route to noise sensitivity.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ganguly et al. (2024) on *Stability and chaos in dynamical last passage percolation* ([DOI](https://doi.org/10.1090/cams/35)).
 
 ## 8. Future Work
 
@@ -100,19 +103,20 @@ with $\Psi_d(t) = t^{-\gamma_d + o(1)}$ for an explicit $\gamma_d$, together wit
 
 ## 9. Key References
 
-- **[Foundational]** O. Häggström, Y. Peres, J. E. Steif. *Dynamical percolation.* Annales de l'IHP Probabilités et Statistiques 33 (1997), 497–528.
-- **[Foundational]** I. Benjamini, G. Kalai, O. Schramm. *Noise sensitivity of Boolean functions and applications to percolation.* Publications Mathématiques de l'IHÉS 90 (1999), 5–43.
-- **[Foundational]** Y. Peres, J. E. Steif. *The number of infinite clusters in dynamical percolation.* Probability Theory and Related Fields 111 (1998), 141–165.
-- **[SOTA]** O. Schramm, J. E. Steif. *Quantitative noise sensitivity and exceptional times for percolation.* Annals of Mathematics 171 (2010), 619–672.
-- **[SOTA]** C. Garban, G. Pete, O. Schramm. *The Fourier spectrum of critical percolation.* Acta Mathematica 205 (2010), 19–104.
-- **[SOTA]** A. Hammond, G. Pete, O. Schramm. *Local time on the exceptional set of dynamical percolation and the incipient infinite cluster.* Annals of Probability 43 (2015), 2949–3005.
+- **[Foundational]** O. Häggström, Y. Peres, J. E. Steif. *Dynamical percolation.* Annales de l'IHP Probabilités et Statistiques 33 (1997), 497–528. [DOI](https://doi.org/10.1016/s0246-0203(97)80103-3)
+- **[Foundational]** I. Benjamini, G. Kalai, O. Schramm. *Noise sensitivity of Boolean functions and applications to percolation.* Publications Mathématiques de l'IHÉS 90 (1999), 5–43. [DOI](https://doi.org/10.1007/bf02698830)
+- **[Foundational]** Y. Peres, J. E. Steif. *The number of infinite clusters in dynamical percolation.* Probability Theory and Related Fields 111 (1998), 141–165. [DOI](https://doi.org/10.1007/s004400050165)
+- **[SOTA]** O. Schramm, J. E. Steif. *Quantitative noise sensitivity and exceptional times for percolation.* Annals of Mathematics 171 (2010), 619–672. [DOI](https://doi.org/10.4007/annals.2010.171.619)
+- **[SOTA]** C. Garban, G. Pete, O. Schramm. *The Fourier spectrum of critical percolation.* Acta Mathematica 205 (2010), 19–104. [DOI](https://doi.org/10.1007/s11511-010-0051-x)
+- **[SOTA]** A. Hammond, G. Pete, O. Schramm. *Local time on the exceptional set of dynamical percolation and the incipient infinite cluster.* Annals of Probability 43 (2015), 2949–3005. [DOI](https://doi.org/10.1214/14-aop950)
 - **[Recent]** M. Roberts, B. Şengül. *Exceptional times of the critical dynamical Erdős–Rényi graph.* Annals of Applied Probability 28 (2018), 2275–2308.
-- **[Recent]** D. Ahlberg, E. Broman, S. Griffiths, R. Morris. *Noise sensitivity in continuum percolation.* Israel Journal of Mathematics 201 (2014), 847–899.
+- **[Recent]** D. Ahlberg, E. Broman, S. Griffiths, R. Morris. *Noise sensitivity in continuum percolation.* Israel Journal of Mathematics 201 (2014), 847–899. [DOI](https://doi.org/10.1007/s11856-014-1038-y)
 - **[Related]** E. Broman, J. E. Steif. *Dynamical stability of percolation for some interacting particle systems and $\varepsilon$-movability.* Annals of Probability 34 (2006), 539–576.
-- **[Survey]** C. Garban, J. E. Steif. *Noise Sensitivity of Boolean Functions and Percolation.* Cambridge University Press, 2014.
-- **[Survey]** J. E. Steif. *A survey of dynamical percolation.* In *Fractal Geometry and Stochastics IV*, Progress in Probability 61, Birkhäuser, 2009, 145–174.
-- **[Background]** S. Smirnov, W. Werner. *Critical exponents for two-dimensional percolation.* Mathematical Research Letters 8 (2001), 729–744.
-- **[Background]** T. Hara, G. Slade. *Mean-field critical behaviour for percolation in high dimensions.* Communications in Mathematical Physics 128 (1990), 333–391.
+- **[Survey]** C. Garban, J. E. Steif. *Noise Sensitivity of Boolean Functions and Percolation.* Cambridge University Press, 2014. [DOI](https://doi.org/10.1017/cbo9781139924160)
+- **[Survey]** J. E. Steif. *A survey of dynamical percolation.* In *Fractal Geometry and Stochastics IV*, Progress in Probability 61, Birkhäuser, 2009, 145–174. [DOI](https://doi.org/10.1007/978-3-0346-0030-9_5)
+- **[Background]** S. Smirnov, W. Werner. *Critical exponents for two-dimensional percolation.* Mathematical Research Letters 8 (2001), 729–744. [DOI](https://doi.org/10.4310/mrl.2001.v8.n6.a4)
+- **[Background]** T. Hara, G. Slade. *Mean-field critical behaviour for percolation in high dimensions.* Communications in Mathematical Physics 128 (1990), 333–391. [DOI](https://doi.org/10.1007/bf02108785)
+- **[SOTA]** Shirshendu Ganguly, Alan Hammond. *Stability and chaos in dynamical last passage percolation.* 2024. — [DOI](https://doi.org/10.1090/cams/35)
 
 ## 10. Worked Example / Concrete Special Case
 

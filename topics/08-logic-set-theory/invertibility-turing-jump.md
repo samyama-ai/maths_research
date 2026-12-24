@@ -4,10 +4,11 @@ title: "Invertibility of the Turing Jump Operator"
 topic: 08-logic-set-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Invertibility of the Turing Jump Operator
@@ -107,21 +108,21 @@ Wanted (Section 1, item 3): a dichotomy for *arbitrary* degree-invariant $f$. Th
 
 ## 9. Key References
 
-- **[Foundational]** R. M. Friedberg. *A criterion for completeness of degrees of unsolvability.* Journal of Symbolic Logic, 22(2):159–160, 1957.
-- **[Foundational]** J. R. Shoenfield. *On degrees of unsolvability.* Annals of Mathematics, 69(3):644–653, 1959.
-- **[Foundational]** G. E. Sacks. *Recursive enumerability and the jump operator.* Transactions of the AMS, 108:223–239, 1963.
-- **[Foundational]** G. E. Sacks. *Degrees of Unsolvability.* Annals of Mathematics Studies 55, Princeton University Press, 1963 (2nd ed. 1966).
-- **[Structural]** J. R. Steel. *A classification of jump operators.* Journal of Symbolic Logic, 47(2):347–358, 1982.
+- **[Foundational]** R. M. Friedberg. *A criterion for completeness of degrees of unsolvability.* Journal of Symbolic Logic, 22(2):159–160, 1957. [DOI](https://doi.org/10.2307/2964177)
+- **[Foundational]** J. R. Shoenfield. *On degrees of unsolvability.* Annals of Mathematics, 69(3):644–653, 1959. [DOI](https://doi.org/10.2307/1970028)
+- **[Foundational]** G. E. Sacks. *Recursive enumerability and the jump operator.* Transactions of the AMS, 108:223–239, 1963. [DOI](https://doi.org/10.1090/s0002-9947-1963-0155747-3)
+- **[Foundational]** G. E. Sacks. *Degrees of Unsolvability.* Annals of Mathematics Studies 55, Princeton University Press, 1963 (2nd ed. 1966). [DOI](https://doi.org/10.2307/2314466)
+- **[Structural]** J. R. Steel. *A classification of jump operators.* Journal of Symbolic Logic, 47(2):347–358, 1982. [DOI](https://doi.org/10.2307/2273146)
 - **[Structural]** T. A. Slaman and J. R. Steel. *Definable functions on degrees.* In: Cabal Seminar 81–85, Lecture Notes in Mathematics 1333, Springer, 37–55, 1988.
-- **[Structural]** R. Downey and R. A. Shore. *There is no degree invariant half-jump.* Proceedings of the AMS, 125(10):3033–3037, 1997.
-- **[Definability]** R. A. Shore and T. A. Slaman. *Defining the Turing jump.* Mathematical Research Letters, 6:711–722, 1999.
-- **[SOTA / Recent]** P. Lutz and B. Siskind. *Part 1 of Martin's Conjecture for order-preserving and measure-preserving functions.* arXiv:2111.02024, 2021.
-- **[SOTA / Recent]** A. Marks, T. A. Slaman and J. R. Steel. *Martin's conjecture, arithmetic equivalence, and countable Borel equivalence relations.* In: Ordinal Definability and Recursion Theory (Cabal Seminar Vol. III), Cambridge University Press, 2016.
+- **[Structural]** R. Downey and R. A. Shore. *There is no degree invariant half-jump.* Proceedings of the AMS, 125(10):3033–3037, 1997. [DOI](https://doi.org/10.1090/s0002-9939-97-03915-4)
+- **[Definability]** R. A. Shore and T. A. Slaman. *Defining the Turing jump.* Mathematical Research Letters, 6:711–722, 1999. [DOI](https://doi.org/10.4310/mrl.1999.v6.n6.a10)
+- **[SOTA / Recent]** P. Lutz and B. Siskind. *Part 1 of Martin's Conjecture for order-preserving and measure-preserving functions.* J. Amer. Math. Soc. 37, 2024 ([arXiv:2305.19646](https://arxiv.org/abs/2305.19646)) — [DOI](https://doi.org/10.1090/jams/1046).
+- **[SOTA / Recent]** A. Marks, T. A. Slaman and J. R. Steel. *Martin's conjecture, arithmetic equivalence, and countable Borel equivalence relations.* In: Ordinal Definability and Recursion Theory (Cabal Seminar Vol. III), Cambridge University Press, 2016. [DOI](https://doi.org/10.1017/cbo9781139519694.017)
 - **[Related]** C. G. Jockusch and R. A. Shore. *Pseudo-jump operators I: The r.e. case.* Transactions of the AMS, 275:599–609, 1983.
-- **[Related]** I. N. Soskov. *A jump inversion theorem for the enumeration jump.* Archive for Mathematical Logic, 39:417–437, 2000.
+- **[Related]** I. N. Soskov. *A jump inversion theorem for the enumeration jump.* Archive for Mathematical Logic, 39:417–437, 2000. [DOI](https://doi.org/10.1007/s001530050156)
 - **[Related]** V. Brattka, G. Gherardi and A. Marcone. *The Bolzano–Weierstrass theorem is the jump of weak Kőnig's lemma.* Annals of Pure and Applied Logic, 163(6):623–655, 2012.
 - **[Survey]** R. I. Soare. *Turing Computability: Theory and Applications.* Springer, 2016.
-- **[Survey]** R. I. Soare. *Recursively Enumerable Sets and Degrees.* Perspectives in Mathematical Logic, Springer, 1987.
+- **[Survey]** R. I. Soare. *Recursively Enumerable Sets and Degrees.* Perspectives in Mathematical Logic, Springer, 1987. [DOI](https://doi.org/10.1007/978-3-662-02460-7)
 
 ## 10. Worked Example / Concrete Special Case
 

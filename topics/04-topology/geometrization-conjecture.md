@@ -4,10 +4,11 @@ title: "Geometrization Conjecture"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Geometrization Conjecture
@@ -90,13 +91,15 @@ Perelman proved that $\mathcal{W}$ is strictly monotonic along the Ricci flow. T
 
 With cigars ruled out, Perelman showed that all finite-time singularities are $\kappa$-solutions (generalized neckpinches or spherical space forms). He then defined a precise "surgery" algorithm: stop the flow just before a singularity, cut out the infinitely curved neck $S^2 \times \mathbb{R}$, cap the boundaries with standard topological disks, and restart the flow. Crucially, Perelman proved this surgery process only occurs a finite number of times in any finite time interval (averting Zeno’s paradox) and accurately identifies the pieces of the JSJ and prime decompositions.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 With Geometrization fully solved, current topology and geometric analysis research has shifted to the consequences of the theorem and the generalization of its analytic tools.
 
 - **Quantitative Geometry:** Researchers, notably Richard Bamler *(frontier — verify)*, have recently developed a comprehensive structure theory for non-collapsed limits of Ricci flows in higher dimensions. Bamler's work on generalized Ricci flow builds directly on Perelman’s $\mathcal{W}$-entropy to study singular limits, winning the 2023 New Horizons Prize.
 - **The Virtual Haken Conjecture:** A major post-Geometrization milestone was Ian Agol's 2012 proof of the Virtual Haken Conjecture, which states that every closed hyperbolic 3-manifold has a finite-sheeted cover that is Haken. This relied on Daniel Wise's program for cubulating groups, providing a vast algebraic counterpart to Thurston's geometric vision.
 - **Kähler-Ricci Flow:** The analytic techniques developed by Perelman are actively being generalized to complex manifolds, particularly to understand the moduli spaces of Fano manifolds and the Analytic Minimal Model Program in algebraic geometry.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Муха (2026) on *A Structural and Operator‑Geometric Interpretation of Perelman's Proof of the Poincaré Conjecture within the ZEBTS Framework* ([DOI](https://doi.org/10.5281/zenodo.18833034)); and Li et al. (2026) on *On Kähler Ricci shrinker surfaces* ([DOI](https://doi.org/10.4310/acta.2026.v236.n1.a1)).
 
 ## 8. Future Work
 
@@ -113,8 +116,10 @@ Leading mathematicians have outlined several open pathways extending from Geomet
 - **[Foundational]** Hamilton, R. S. *Three-manifolds with positive Ricci curvature.* Journal of Differential Geometry, 1982. [DOI](https://doi.org/10.4310/jdg/1214436922)
 - **[SOTA / Recent]** Perelman, G. *The entropy formula for the Ricci flow and its geometric applications.* arXiv:math.DG/0211159, 2002.
 - **[SOTA / Recent]** Bamler, R. H. *Structure theory of non-collapsed limits of Ricci flows.* arXiv:2009.03243, 2020.
-- **[Survey]** Kleiner, B., & Lott, J. *Notes on Perelman's papers.* Geometry & Topology, 2008. (Stable link: [arXiv:math/0605667](https://arxiv.org/abs/math/0605667))
+- **[Survey]** Kleiner, B., & Lott, J. *Notes on Perelman's papers.* Geometry & Topology, 2008. (Stable link: [arXiv:math/0605667](https://arxiv.org/abs/math/0605667)). [DOI](https://doi.org/10.2140/gt.2008.12.2587)
 - **[Survey]** Morgan, J., & Tian, G. *Ricci Flow and the Poincaré Conjecture.* Clay Mathematics Monographs, 2007. [DOI](https://doi.org/10.1007/bf02986174)
+- **[SOTA]** Анатолий Григорьевич Муха. *A Structural and Operator‑Geometric Interpretation of Perelman's Proof of the Poincaré Conjecture within the ZEBTS Framework.* 2026. — [DOI](https://doi.org/10.5281/zenodo.18833034)
+- **[SOTA]** Yu Li, Bing Wang. *On Kähler Ricci shrinker surfaces.* 2026. — [DOI](https://doi.org/10.4310/acta.2026.v236.n1.a1)
 
 ## 10. Worked Example / Concrete Special Case
 

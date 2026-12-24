@@ -4,10 +4,11 @@ title: "Hamilton-Tian Conjecture"
 topic: 03-geometry
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hamilton-Tian Conjecture
@@ -108,13 +109,15 @@ The remaining gap, in June 2026, is quantitative and canonical:
 - **Rate.** Every proof is subsequential and qualitative. There is no general rate $d_{GH}\big((M,\omega(t)), (M_\infty,\omega_\infty)\big) \le C t^{-\alpha}$ or $Ce^{-\delta t}$ when the limit is singular.
 - **Independence from $\omega_0$ and higher regularity of $\mathcal{S}$.** The limit variety is known to be independent of $\omega_0$ (Han–Li, Blum–Liu–Xu–Zhuang), but $\mathcal{S}$ is only known to have codimension $\ge 4$ — not that it is a complex-analytic subvariety with a stratification of standard type in all cases.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Algebraic uniqueness / optimal degenerations.** Dervan–Székelyhidi (*JDG* 2020) predicted the limit as the "optimal destabilizer"; Han–Li (*Geom. Topol.* 27, 2023) proved algebraic uniqueness of the flow limit; Blum–Liu–Xu–Zhuang (*Forum Math. Pi* 11, 2023) proved existence of the Kähler–Ricci soliton degeneration for any $\mathbb{Q}$-Fano variety, via finite generation of the associated valuation. This is now the dominant framework: the KRF limit equals a *two-step degeneration* $X \rightsquigarrow X_0 \rightsquigarrow X_\infty$ determined by minimizing the $\mathbf{H}$-invariant. Groups: Princeton/Rutgers (Xu, Zhuang), Rutgers (Li), Utah (Blum).
 - **Bamler's metric-flow program.** Continued development of $\mathbb{F}$-convergence, tangent flows, and stratification of singular sets in Ricci flow (Berkeley); extensions to the Kähler case give sharper structure of $\mathcal{S}$. *(frontier — verify)* Ongoing work aims at showing tangent flows are unique at generic singular points.
 - **Bergman-kernel routes.** Following W. Jiang (*Crelle* 717, 2016) and Liu–Székelyhidi (*GAFA* 32, 2022), partial $C^0$-estimates under weaker hypotheses; Wang–Zhu's Peking group continues on soliton versions.
 - **Non-Fano and conical extensions.** KRF on log Fano pairs and on Fano varieties with klt singularities; solitons with conical/edge singularities. *(frontier — verify)*
 - **Convergence rates.** Łojasiewicz inequalities for the $\mathbf{H}$/$\mu$-functional near singular solitons, seeking polynomial or exponential rates. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Li et al. (2026) on *On Kähler Ricci shrinker surfaces* ([DOI](https://doi.org/10.4310/acta.2026.v236.n1.a1)).
 
 ## 8. Future Work
 
@@ -146,6 +149,7 @@ The remaining gap, in June 2026, is quantitative and canonical:
 - **[Related]** J. Cheeger, A. Naber. *Regularity of Einstein manifolds and the codimension 4 conjecture.* Annals of Mathematics 182 (2015), 1093–1165. [DOI](https://doi.org/10.4007/annals.2015.182.3.5)
 - **[Survey]** G. Székelyhidi. *An Introduction to Extremal Kähler Metrics.* Graduate Studies in Mathematics 152, AMS, 2014.
 - **[Survey]** C. Xu. *K-stability of Fano varieties: an algebro-geometric approach.* EMS Surveys in Mathematical Sciences 8 (2021), 265–354. [DOI](https://doi.org/10.4171/emss/51)
+- **[SOTA]** Yu Li, Bing Wang. *On Kähler Ricci shrinker surfaces.* 2026. — [DOI](https://doi.org/10.4310/acta.2026.v236.n1.a1)
 
 ## 10. Worked Example / Concrete Special Case
 

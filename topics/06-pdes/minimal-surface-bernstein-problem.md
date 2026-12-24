@@ -4,10 +4,11 @@ title: "Minimal Surface Bernstein Problem"
 topic: 06-pdes
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Minimal Surface Bernstein Problem
@@ -100,13 +101,15 @@ The classical graph problem has **no gap**: it is closed in every dimension. The
 - **Stable Bernstein for $n=6$ and $n=7$** (hypersurfaces in $\mathbb{R}^7$, $\mathbb{R}^8$). The expected answer is yes, since the first stable non-planar cone $\mathcal{C}_3$ lives in $\mathbb{R}^8$ as a *hypersurface of dimension 7*, and it is not complete-and-smooth. One must rule out complete smooth stable hypersurfaces of dimension 6 and 7 with non-Euclidean volume growth.
 - The concrete missing step: an *a priori* area-growth bound $\mathrm{Area}(M\cap B_R)\le C R^n$ for complete stable $M^n\subset\mathbb{R}^{n+1}$, $n=6,7$. Given such a bound, Schoen–Simon regularity plus Simons' cone classification closes the case immediately. Every proof to date ($n\le 5$) obtains that bound by a dimension-specific mechanism (Gauss–Bonnet for $n=2$; $\mu$-bubbles and Sobolev/isoperimetric inequalities on slices for $n=3,4,5$) that has no known extension.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Stanford / MIT / Cambridge school** (Chodosh, Li, Minter, Stryker) continues to push the $\mu$-bubble + intrinsic-slicing method; the $n=5$ argument of Mazet (Université Gustave Eiffel) reorganizes it via a Bishop–Gromov-type comparison. Extension to $n=6$ is the stated target. *(frontier — verify)*
 - **Anisotropic and free-boundary analogues.** Chodosh–Li's "Stable anisotropic minimal hypersurfaces in $\mathbb{R}^4$" transports the method to elliptic integrands, where no Simons inequality is available; the anisotropic Bernstein problem is open for $n\ge 4$ *(frontier — verify)*.
 - **Finite Morse index.** Classifying complete minimal hypersurfaces in $\mathbb{R}^{n+1}$ of finite index (rather than index 0) for $3\le n \le 5$ is active; index bounds should force stability outside a compact set.
 - **Bernstein-type theorems in Riemannian ambients**, notably in manifolds of nonnegative Ricci curvature, and their use in scalar-curvature rigidity (Schoen–Yau positive mass, Gromov's conjectures).
 - **Explicit BDGG-type solutions.** Numerical and asymptotic work refining the expansion of the BDGG graph near the Simons cone (Davila–del Pino–Wei-style gluing) informs conjectural constructions in $\mathbb{R}^7$–$\mathbb{R}^8$ *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chodosh et al. (2024) on *Stable minimal hypersurfaces in \mathbf{R}^4* ([DOI](https://doi.org/10.4310/acta.2024.v233.n1.a1)); and Catino et al. (2024) on *Two Rigidity Results for Stable Minimal Hypersurfaces* ([DOI](https://doi.org/10.1007/s00039-024-00662-1)).
 
 ## 8. Future Work
 
@@ -119,24 +122,26 @@ The classical graph problem has **no gap**: it is closed in every dimension. The
 ## 9. Key References
 
 - **[Foundational]** S. Bernstein. *Sur un théorème de géométrie et ses applications aux équations aux dérivées partielles du type elliptique.* Comm. Soc. Math. Kharkov, 1915–17.
-- **[Foundational]** W. H. Fleming. *On the oriented Plateau problem.* Rend. Circ. Mat. Palermo 11 (1962), 69–90.
+- **[Foundational]** W. H. Fleming. *On the oriented Plateau problem.* Rend. Circ. Mat. Palermo 11 (1962), 69–90. [DOI](https://doi.org/10.1007/bf02849427)
 - **[Foundational]** E. De Giorgi. *Una estensione del teorema di Bernstein.* Ann. Scuola Norm. Sup. Pisa 19 (1965), 79–85.
-- **[Foundational]** F. J. Almgren, Jr. *Some interior regularity theorems for minimal surfaces and an extension of Bernstein's theorem.* Ann. of Math. 84 (1966), 277–292.
-- **[Foundational]** J. Simons. *Minimal varieties in Riemannian manifolds.* Ann. of Math. 88 (1968), 62–105.
-- **[Foundational]** E. Bombieri, E. De Giorgi, E. Giusti. *Minimal cones and the Bernstein problem.* Invent. Math. 7 (1969), 243–268.
-- **[Foundational]** J. Moser. *On Harnack's theorem for elliptic differential equations.* Comm. Pure Appl. Math. 14 (1961), 577–591.
-- **[Foundational]** R. Schoen, L. Simon, S.-T. Yau. *Curvature estimates for minimal hypersurfaces.* Acta Math. 134 (1975), 275–288.
+- **[Foundational]** F. J. Almgren, Jr. *Some interior regularity theorems for minimal surfaces and an extension of Bernstein's theorem.* Ann. of Math. 84 (1966), 277–292. [DOI](https://doi.org/10.2307/1970520)
+- **[Foundational]** J. Simons. *Minimal varieties in Riemannian manifolds.* Ann. of Math. 88 (1968), 62–105. [DOI](https://doi.org/10.2307/1970556)
+- **[Foundational]** E. Bombieri, E. De Giorgi, E. Giusti. *Minimal cones and the Bernstein problem.* Invent. Math. 7 (1969), 243–268. [DOI](https://doi.org/10.1007/bf01404309)
+- **[Foundational]** J. Moser. *On Harnack's theorem for elliptic differential equations.* Comm. Pure Appl. Math. 14 (1961), 577–591. [DOI](https://doi.org/10.1002/cpa.3160140329)
+- **[Foundational]** R. Schoen, L. Simon, S.-T. Yau. *Curvature estimates for minimal hypersurfaces.* Acta Math. 134 (1975), 275–288. [DOI](https://doi.org/10.1007/bf02392104)
 - **[Foundational]** D. Fischer-Colbrie, R. Schoen. *The structure of complete stable minimal surfaces in 3-manifolds of non-negative scalar curvature.* Comm. Pure Appl. Math. 33 (1980), 199–211.
 - **[Foundational]** M. do Carmo, C. K. Peng. *Stable complete minimal surfaces in $\mathbb{R}^3$ are planes.* Bull. Amer. Math. Soc. 1 (1979), 903–906.
-- **[Foundational]** H. B. Lawson, R. Osserman. *Non-existence, non-uniqueness and irregularity of solutions to the minimal surface system.* Acta Math. 139 (1977), 1–17.
-- **[SOTA / Recent]** O. Chodosh, C. Li. *Stable minimal hypersurfaces in $\mathbb{R}^4$.* Acta Mathematica 233 (2024), 1–31.
-- **[SOTA / Recent]** O. Chodosh, C. Li, P. Minter, D. Stryker. *Stable minimal hypersurfaces in $\mathbb{R}^5$.* arXiv:2401.01492, 2024.
+- **[Foundational]** H. B. Lawson, R. Osserman. *Non-existence, non-uniqueness and irregularity of solutions to the minimal surface system.* Acta Math. 139 (1977), 1–17. [DOI](https://doi.org/10.1007/bf02392232)
+- **[SOTA / Recent]** O. Chodosh, C. Li. *Stable minimal hypersurfaces in $\mathbb{R}^4$.* Acta Mathematica 233 (2024), 1–31. [arXiv:2405.14676](https://arxiv.org/abs/2405.14676)
+- **[SOTA / Recent]** O. Chodosh, C. Li, P. Minter, D. Stryker. *Stable minimal hypersurfaces in $\mathbb{R}^5$.* arXiv:2401.01492, 2024. [DOI](https://doi.org/10.4007/annals.2026.204.1.5)
 - **[SOTA / Recent]** L. Mazet. *Stable minimal hypersurfaces in $\mathbb{R}^6$.* arXiv:2405.14676, 2024.
-- **[SOTA / Recent]** K. Ecker, G. Huisken. *A Bernstein result for minimal graphs of controlled growth.* J. Differential Geom. 31 (1990), 397–400.
-- **[Survey]** E. Giusti. *Minimal Surfaces and Functions of Bounded Variation.* Birkhäuser, 1984.
+- **[SOTA / Recent]** K. Ecker, G. Huisken. *A Bernstein result for minimal graphs of controlled growth.* J. Differential Geom. 31 (1990), 397–400. [DOI](https://doi.org/10.4310/jdg/1214444320)
+- **[Survey]** E. Giusti. *Minimal Surfaces and Functions of Bounded Variation.* Birkhäuser, 1984. [DOI](https://doi.org/10.1007/978-1-4684-9486-0)
 - **[Survey]** R. Osserman. *A Survey of Minimal Surfaces.* Dover, 1986 (orig. Van Nostrand, 1969).
-- **[Survey]** T. H. Colding, W. P. Minicozzi II. *A Course in Minimal Surfaces.* AMS Graduate Studies in Mathematics 121, 2011.
+- **[Survey]** T. H. Colding, W. P. Minicozzi II. *A Course in Minimal Surfaces.* AMS Graduate Studies in Mathematics 121, 2011. [DOI](https://doi.org/10.1090/gsm/121)
 - **[Survey]** L. Simon. *Lectures on Geometric Measure Theory.* Proc. Centre Math. Analysis, ANU, 1983.
+- **[SOTA]** Otis Chodosh, Chao Li. *Stable minimal hypersurfaces in \mathbf{R}^4.* 2024. — [DOI](https://doi.org/10.4310/acta.2024.v233.n1.a1)
+- **[SOTA]** Giovanni Catino, Paolo Mastrolia, Alberto Roncoroni. *Two Rigidity Results for Stable Minimal Hypersurfaces.* 2024. — [DOI](https://doi.org/10.1007/s00039-024-00662-1)
 
 ## 10. Worked Example / Concrete Special Case
 

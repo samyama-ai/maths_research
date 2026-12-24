@@ -4,10 +4,11 @@ title: "Milnor's Degree of Mappings Conjecture"
 topic: 04-topology
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Milnor's Degree of Mappings Conjecture
@@ -108,7 +109,7 @@ For $N \in \mathcal{Z}$ nothing forces $D(N)$ to be $\{0,\pm 1\}$ or infinite, a
 ## 9. Key References
 
 - **[Foundational]** J. Milnor and W. Thurston. *Characteristic numbers of 3-manifolds.* L'Enseignement Mathématique 23 (1977), 249–254.
-- **[Foundational]** M. Gromov. *Volume and bounded cohomology.* Publications Mathématiques de l'IHÉS 56 (1982), 5–99.
+- **[Foundational]** M. Gromov. *Volume and bounded cohomology.* Publications Mathématiques de l'IHÉS 56 (1982), 5–99. [DOI](https://doi.org/10.5802/pmihes.3)
 - **[Foundational]** W. Thurston. *The Geometry and Topology of Three-Manifolds.* Princeton University lecture notes, 1979 (Chapter 6).
 - **[Foundational]** R. Benedetti and C. Petronio. *Lectures on Hyperbolic Geometry.* Springer, 1992. [DOI](https://doi.org/10.1007/978-3-642-58158-8)
 - **[SOTA / Recent]** H. Duan and S. Wang. *The degrees of maps between manifolds.* Mathematische Zeitschrift 244 (2003), 67–89. [DOI](https://doi.org/10.1007/s00209-002-0475-x)

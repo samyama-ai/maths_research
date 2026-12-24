@@ -4,10 +4,11 @@ title: "Mullineux Conjecture"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Mullineux Conjecture
@@ -82,13 +83,15 @@ For the classical statement, there is no gap: $M_p=\mathsf{K}_p$ is proved. The 
 2. **Explicit closed forms.** No formula computes $M_p(\lambda)$ from $\lambda$ without the iterative $p$-rim (or crystal) recursion; a "one-shot" description would likely yield new information on decomposition numbers.
 3. **Fixed-point bijections.** A canonical, statistic-preserving bijection between self-conjugate partitions and $M_p$-fixed $p$-regular partitions of $n$, explaining the Andrews–Olsson identity representation-theoretically, is not fully settled.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Graded/KLR reformulations.** The Mullineux map is the shadow of the sign automorphism of the cyclotomic KLR algebra $R^{\Lambda_0}_n$; work at Oregon (Kleshchev's school), Queen Mary (Fayers), and Sydney (Mathas) studies how it interacts with graded decomposition numbers and homogeneous cellular bases. *(frontier — verify)*
 - **Fayers' systematic account.** Fayers' "regularisation and the Mullineux map" programme relates $M_p$ to Jantzen–Schaper filtrations and to the $\ell$-restricted/regular dictionary, giving new proofs of Mullineux-symbol identities. *(frontier — verify)*
 - **Super and spin.** Kleshchev–Livesey and collaborators continue the study of RoCK blocks of double covers, where the analogue of the sign twist and Mullineux-type combinatorics is being pinned down. *(frontier — verify)*
 - **Higher-level crystals.** Jacon–Lecouvey's crystal-isomorphism approach continues to be extended to Ariki–Koike and to affine type via canonical bases.
 - **Combinatorics of fixed points.** Bijective proofs of the Andrews–Olsson identity and explicit maps between self-conjugate and self-Mullineux partitions remain an active small-scale topic. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Evseev et al. (2024) on *Content systems and deformations of cyclotomic KLR algebras of type A and C* ([DOI](https://doi.org/10.5802/art.8)); and Zhao (2024) on *Schur–Sergeev duality for Ariki–Koike algebras* ([DOI](https://doi.org/10.4064/cm9307-7-2024)).
 
 ## 8. Future Work
 
@@ -101,7 +104,7 @@ For the classical statement, there is no gap: $M_p=\mathsf{K}_p$ is proved. The 
 
 - **[Foundational]** G. Mullineux. *Bijections of $p$-regular partitions and $p$-modular irreducibles of the symmetric groups.* J. London Math. Soc. (2) **20** (1979), 60–66. [DOI](https://doi.org/10.1112/jlms/s2-20.1.60)
 - **[Foundational]** G. Mullineux. *On the $p$-cores of $p$-regular diagrams.* J. London Math. Soc. (2) **20** (1979), 222–226. [DOI](https://doi.org/10.1112/jlms/s2-20.2.222)
-- **[Foundational]** G. James. *The Representation Theory of the Symmetric Groups.* Lecture Notes in Mathematics 682, Springer, 1978.
+- **[Foundational]** G. James. *The Representation Theory of the Symmetric Groups.* Lecture Notes in Mathematics 682, Springer, 1978. [DOI](https://doi.org/10.1007/bfb0067708)
 - **[Solution]** B. Ford, A. S. Kleshchev. *A proof of the Mullineux conjecture.* Mathematische Zeitschrift **226** (1997), 267–308. [DOI](https://doi.org/10.1007/pl00004340)
 - **[Key step]** A. S. Kleshchev. *Branching rules for modular representations of symmetric groups III: some corollaries and a problem of Mullineux.* J. London Math. Soc. (2) **54** (1996), 25–38. [DOI](https://doi.org/10.1112/jlms/54.1.25)
 - **[Alternative proof]** C. Bessenrodt, J. B. Olsson. *On residue symbols and the Mullineux conjecture.* J. Algebraic Combinatorics **7** (1998), 227–251. [DOI](https://doi.org/10.1023/a:1008618621557)
@@ -110,7 +113,9 @@ For the classical statement, there is no gap: $M_p=\mathsf{K}_p$ is proved. The 
 - **[Related]** C. Bessenrodt, J. B. Olsson, M. Xu. *On properties of the Mullineux map with an application to Schur modules.* Math. Proc. Cambridge Philos. Soc. **126** (1999), 443–459. [DOI](https://doi.org/10.1017/s0305004199003424)
 - **[Combinatorics]** G. E. Andrews, J. B. Olsson. *Partition identities with an application to group representation theory.* J. reine angew. Math. **413** (1991), 198–212. [DOI](https://doi.org/10.1515/crll.1991.413.198)
 - **[Higher level]** N. Jacon, C. Lecouvey. *On the Mullineux involution for Ariki–Koike algebras.* Journal of Algebra **321** (2009), 2156–2170. [DOI](https://doi.org/10.1016/j.jalgebra.2008.09.033)
-- **[Survey / textbook]** A. S. Kleshchev. *Linear and Projective Representations of Symmetric Groups.* Cambridge Tracts in Mathematics 163, Cambridge University Press, 2005.
+- **[Survey / textbook]** A. S. Kleshchev. *Linear and Projective Representations of Symmetric Groups.* Cambridge Tracts in Mathematics 163, Cambridge University Press, 2005. [DOI](https://doi.org/10.1017/cbo9780511542800)
+- **[SOTA]** Anton Evseev, Andrew Mathas. *Content systems and deformations of cyclotomic KLR algebras of type A and C.* 2024. — [DOI](https://doi.org/10.5802/art.8)
+- **[SOTA]** Deke Zhao. *Schur–Sergeev duality for Ariki–Koike algebras.* 2024. — [DOI](https://doi.org/10.4064/cm9307-7-2024)
 
 ## 10. Worked Example / Concrete Special Case
 

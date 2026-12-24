@@ -4,10 +4,11 @@ title: "Skolem Problem"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Skolem Problem
@@ -85,12 +86,14 @@ Everything hinges on one missing ingredient: an **effective archimedean bound** 
 $$u_n = c\lambda^n + \big(a\rho^n e^{in\theta_1} + \bar a \rho^n e^{-in\theta_1}\big) + \big(b\rho^n e^{in\theta_2} + \bar b \rho^n e^{-in\theta_2}\big).$$
 Deciding $u_n=0$ here needs effective lower bounds on $\|n\theta_1/2\pi - \alpha\|$ and $\|n\theta_2/2\pi - \beta\|$ simultaneously, with $\alpha,\beta$ determined by the phases — precisely the inhomogeneous simultaneous approximation problem for which no effective theory exists. Bridging the gap means either (i) proving the Skolem Conjecture (or enough of it) to certify zero-freeness by congruences, or (ii) an effective inhomogeneous multidimensional Baker-type theorem.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Max Planck Institute for Software Systems (Saarbrücken) — Ouaknine's group**, with Worrell (Oxford), Luca (Wits/Ostrava), Purser, Nieuwveld. Two active threads: conditional decidability under the Skolem and $p$-adic Schanuel conjectures, and the **Skolem tool**, an implementation combining the Skolem–Mahler–Lech decomposition, modular sieving for certificates of zero-freeness, and Baker-based bounds where applicable *(frontier — verify current version and benchmark scope)*.
 - **Universal Skolem sets.** Extending sets of positive density on which zeros are computable toward density $1$; the Bateman–Horn-based constructions of Luca–Maynard–Noubissie use analytic prime-tuple heuristics *(frontier — verify)*.
 - **Number-theoretic side.** Work on the exponential local–global principle (Bartolome–Bilu–Luca) targets the Skolem Conjecture for restricted classes of algebraic units.
 - **Verification side.** Reductions of program-termination, probabilistic-model-checking and weighted-automata equivalence questions to Skolem/Positivity, motivating the tool work; Positivity remains the harder of the pair, open at order $\ge 6$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Vahanwala (2024) on *Skolem and positivity completeness of ergodic Markov chains* ([DOI](https://doi.org/10.1016/j.ipl.2024.106481)); and Piribauer et al. (2024) on *Positivity-hardness results on Markov decision processes* ([DOI](https://doi.org/10.46298/theoretics.24.9)).
 
 ## 8. Future Work
 
@@ -104,23 +107,25 @@ Deciding $u_n=0$ here needs effective lower bounds on $\|n\theta_1/2\pi - \alpha
 
 - **[Foundational]** Th. Skolem. *Ein Verfahren zur Behandlung gewisser exponentialer Gleichungen und diophantischer Gleichungen.* 8. Skandinaviske Matematikerkongress, Stockholm, 1934, 163–188.
 - **[Foundational]** K. Mahler. *Eine arithmetische Eigenschaft der Taylor-Koeffizienten rationaler Funktionen.* Proc. Akad. Wetensch. Amsterdam 38 (1935), 50–60.
-- **[Foundational]** C. Lech. *A note on recurring series.* Arkiv för Matematik 2 (1953), 417–421.
+- **[Foundational]** C. Lech. *A note on recurring series.* Arkiv för Matematik 2 (1953), 417–421. [DOI](https://doi.org/10.1007/bf02590997)
 - **[Foundational]** J. Berstel, M. Mignotte. *Deux propriétés décidables des suites récurrentes linéaires.* Bulletin de la Société Mathématique de France 104 (1976), 175–184.
-- **[Partial result]** M. Mignotte, T. N. Shorey, R. Tijdeman. *The distance between terms of an algebraic recurrence sequence.* Journal für die reine und angewandte Mathematik 349 (1984), 63–76.
+- **[Partial result]** M. Mignotte, T. N. Shorey, R. Tijdeman. *The distance between terms of an algebraic recurrence sequence.* Journal für die reine und angewandte Mathematik 349 (1984), 63–76. [DOI](https://doi.org/10.1515/crll.1984.349.63)
 - **[Partial result]** N. K. Vereshchagin. *Occurrence of zero in a linear recursive sequence.* Matematicheskie Zametki 38 (1985), 609–615.
 - **[Hardness]** V. D. Blondel, N. Portier. *The presence of a zero in an integer linear recurrent sequence is NP-hard to decide.* Linear Algebra and its Applications 351–352 (2002), 91–98.
-- **[Positive characteristic]** H. Derksen. *A Skolem–Mahler–Lech theorem in positive characteristic and finite automata.* Inventiones Mathematicae 168 (2007), 175–224.
-- **[Positive characteristic]** H. Derksen, D. Masser. *Linear equations over multiplicative groups, recurrences, and mixing I.* Proceedings of the London Mathematical Society 104 (2012), 1045–1083.
-- **[SOTA / Recent]** J. Ouaknine, J. Worrell. *Positivity problems for low-order linear recurrence sequences.* SODA 2014, 366–379.
-- **[SOTA / Recent]** J. Ouaknine, J. Worrell. *Ultimate positivity is decidable for simple linear recurrence sequences.* ICALP 2014, LNCS 8573, 330–341.
-- **[SOTA / Recent]** F. Luca, J. Ouaknine, J. Worrell. *Universal Skolem sets.* LICS 2021.
+- **[Positive characteristic]** H. Derksen. *A Skolem–Mahler–Lech theorem in positive characteristic and finite automata.* Inventiones Mathematicae 168 (2007), 175–224. [DOI](https://doi.org/10.1007/s00222-006-0031-0)
+- **[Positive characteristic]** H. Derksen, D. Masser. *Linear equations over multiplicative groups, recurrences, and mixing I.* Proceedings of the London Mathematical Society 104 (2012), 1045–1083. [DOI](https://doi.org/10.1112/plms/pdr040)
+- **[SOTA / Recent]** J. Ouaknine, J. Worrell. *Positivity problems for low-order linear recurrence sequences.* SODA 2014, 366–379. [DOI](https://doi.org/10.1137/1.9781611973402.27)
+- **[SOTA / Recent]** J. Ouaknine, J. Worrell. *Ultimate positivity is decidable for simple linear recurrence sequences.* ICALP 2014, LNCS 8573, 330–341. [DOI](https://doi.org/10.1007/978-3-662-43951-7_28)
+- **[SOTA / Recent]** F. Luca, J. Ouaknine, J. Worrell. *Universal Skolem sets.* LICS 2021. [DOI](https://doi.org/10.1109/lics52264.2021.9470513)
 - **[SOTA / Recent]** F. Luca, J. Maynard, A. Noubissie, J. Ouaknine, J. Worrell. *A universal Skolem set of positive lower density.* MFCS 2022, LIPIcs 241.
-- **[SOTA / Recent]** Y. Bilu, F. Luca, J. Nieuwveld, J. Ouaknine, D. Purser, J. Worrell. *Skolem meets Schanuel.* MFCS 2022, LIPIcs 241.
-- **[SOTA / Recent]** R. Lipton, F. Luca, J. Nieuwveld, J. Ouaknine, D. Purser, J. Worrell. *On the Skolem problem and the Skolem conjecture.* LICS 2022.
-- **[Related]** M. Bartolome, Y. Bilu, F. Luca. *On the exponential local–global principle.* Acta Arithmetica 159 (2013), 101–111.
-- **[Survey]** J. Ouaknine, J. Worrell. *Decision problems for linear recurrence sequences.* Reachability Problems (RP) 2012, LNCS 7550, 21–28.
-- **[Survey / Book]** G. Everest, A. van der Poorten, I. Shparlinski, T. Ward. *Recurrence Sequences.* Mathematical Surveys and Monographs 104, American Mathematical Society, 2003.
+- **[SOTA / Recent]** Y. Bilu, F. Luca, J. Nieuwveld, J. Ouaknine, D. Purser, J. Worrell. *Skolem meets Schanuel.* MFCS 2022, LIPIcs 241. [DOI](https://doi.org/10.4230/lipics.mfcs.2022.20)
+- **[SOTA / Recent]** R. Lipton, F. Luca, J. Nieuwveld, J. Ouaknine, D. Purser, J. Worrell. *On the Skolem problem and the Skolem conjecture.* LICS 2022. [DOI](https://doi.org/10.1145/3531130.3533328)
+- **[Related]** M. Bartolome, Y. Bilu, F. Luca. *On the exponential local–global principle.* Acta Arithmetica 159 (2013), 101–111. [DOI](https://doi.org/10.4064/aa159-2-1)
+- **[Survey]** J. Ouaknine, J. Worrell. *Decision problems for linear recurrence sequences.* Reachability Problems (RP) 2012, LNCS 7550, 21–28. [DOI](https://doi.org/10.1007/978-3-642-33512-9_3)
+- **[Survey / Book]** G. Everest, A. van der Poorten, I. Shparlinski, T. Ward. *Recurrence Sequences.* Mathematical Surveys and Monographs 104, American Mathematical Society, 2003. [DOI](https://doi.org/10.1090/surv/104)
 - **[Survey / Book]** T. Tao. *Structure and Randomness: Pages from Year One of a Mathematical Blog.* American Mathematical Society, 2008 (§ on the effective Skolem–Mahler–Lech problem).
+- **[SOTA]** Mihir Vahanwala. *Skolem and positivity completeness of ergodic Markov chains.* 2024. — [DOI](https://doi.org/10.1016/j.ipl.2024.106481)
+- **[SOTA]** Jakob Piribauer, Christel Baier. *Positivity-hardness results on Markov decision processes.* 2024. — [DOI](https://doi.org/10.46298/theoretics.24.9)
 
 ## 10. Worked Example / Concrete Special Case
 

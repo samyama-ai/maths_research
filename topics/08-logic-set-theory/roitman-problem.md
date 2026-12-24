@@ -4,10 +4,11 @@ title: "Roitman's Problem"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Roitman's Problem
@@ -102,19 +103,19 @@ Nobody has produced either half; the gap is exactly between "almost disjoint fam
 
 ## 9. Key References
 
-- **[Foundational]** J. Roitman. *Height and width of superatomic Boolean algebras.* Proceedings of the American Mathematical Society **94** (1985), 9–14.
+- **[Foundational]** J. Roitman. *Height and width of superatomic Boolean algebras.* Proceedings of the American Mathematical Society **94** (1985), 9–14. [DOI](https://doi.org/10.1090/s0002-9939-1985-0781045-0)
 - **[Foundational]** J. Roitman. *Superatomic Boolean algebras.* In: J. D. Monk, R. Bonnet (eds.), *Handbook of Boolean Algebras*, Vol. 3, North-Holland, 1989.
-- **[Foundational]** I. Juhász, W. Weiss. *On thin-tall scattered spaces.* Colloquium Mathematicum **40** (1978), 63–68.
-- **[Foundational]** M. Rajagopalan. *A chain compact space which is not strongly scattered.* Israel Journal of Mathematics **23** (1976), 117–125.
-- **[SOTA]** J. E. Baumgartner, S. Shelah. *Remarks on superatomic Boolean algebras.* Annals of Pure and Applied Logic **33** (1987), 109–129.
-- **[SOTA]** W. Just. *Two consistency results concerning thin-tall Boolean algebras.* Algebra Universalis **20** (1985), 135–142.
-- **[SOTA]** D. Velleman. *Simplified morasses with linear limits.* Journal of Symbolic Logic **49** (1984), 1001–1021.
+- **[Foundational]** I. Juhász, W. Weiss. *On thin-tall scattered spaces.* Colloquium Mathematicum **40** (1978), 63–68. [DOI](https://doi.org/10.4064/cm-40-1-63-68)
+- **[Foundational]** M. Rajagopalan. *A chain compact space which is not strongly scattered.* Israel Journal of Mathematics **23** (1976), 117–125. [DOI](https://doi.org/10.1007/bf02756790)
+- **[SOTA]** J. E. Baumgartner, S. Shelah. *Remarks on superatomic Boolean algebras.* Annals of Pure and Applied Logic **33** (1987), 109–129. [DOI](https://doi.org/10.1016/0168-0072(87)90077-7)
+- **[SOTA]** W. Just. *Two consistency results concerning thin-tall Boolean algebras.* Algebra Universalis **20** (1985), 135–142. [DOI](https://doi.org/10.1007/bf01278592)
+- **[SOTA]** D. Velleman. *Simplified morasses with linear limits.* Journal of Symbolic Logic **49** (1984), 1001–1021. [DOI](https://doi.org/10.2307/2274257)
 - **[SOTA]** M. Rabus. *An $\omega_2$-minimal Boolean algebra.* Transactions of the American Mathematical Society **348** (1996), 3235–3244.
-- **[SOTA]** J. C. Martínez. *A consistency result on thin-very tall Boolean algebras.* Israel Journal of Mathematics **123** (2001), 41–49.
-- **[SOTA]** I. Juhász, L. Soukup, Z. Szentmiklóssy. *Cardinal sequences and Cohen real extensions.* Fundamenta Mathematicae **181** (2004), 75–88.
-- **[SOTA]** P. Koszmider. *On strong chains of uncountable functions.* Israel Journal of Mathematics **118** (2000), 289–315.
-- **[Survey]** J. Bagaria. *Thin-tall spaces and cardinal sequences.* In: E. Pearl (ed.), *Open Problems in Topology II*, Elsevier, 2007.
-- **[Survey]** A. Blass. *Combinatorial cardinal characteristics of the continuum.* In: M. Foreman, A. Kanamori (eds.), *Handbook of Set Theory*, Springer, 2010.
+- **[SOTA]** J. C. Martínez. *A consistency result on thin-very tall Boolean algebras.* Israel Journal of Mathematics **123** (2001), 41–49. [DOI](https://doi.org/10.1007/bf02784131)
+- **[SOTA]** I. Juhász, L. Soukup, Z. Szentmiklóssy. *Cardinal sequences and Cohen real extensions.* Fundamenta Mathematicae **181** (2004), 75–88. [DOI](https://doi.org/10.4064/fm181-1-3)
+- **[SOTA]** P. Koszmider. *On strong chains of uncountable functions.* Israel Journal of Mathematics **118** (2000), 289–315. [DOI](https://doi.org/10.1007/bf02803525)
+- **[Survey]** J. Bagaria. *Thin-tall spaces and cardinal sequences.* In: E. Pearl (ed.), *Open Problems in Topology II*, Elsevier, 2007. [DOI](https://doi.org/10.1016/b978-044452208-5/50011-9)
+- **[Survey]** A. Blass. *Combinatorial cardinal characteristics of the continuum.* In: M. Foreman, A. Kanamori (eds.), *Handbook of Set Theory*, Springer, 2010. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_7)
 
 ## 10. Worked Example / Concrete Special Case
 

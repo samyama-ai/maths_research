@@ -4,10 +4,11 @@ title: "Cutoff for the Bernoulli-Laplace and Card Shuffling Generalizations"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cutoff for the Bernoulli-Laplace and Card Shuffling Generalizations
@@ -107,22 +108,22 @@ including whether $\Phi_\theta$ is the same for the urn model, complete-graph ex
 ## 9. Key References
 
 - **[Foundational]** P. Diaconis, M. Shahshahani. *Generating a random permutation with random transpositions.* Z. Wahrscheinlichkeitstheorie verw. Gebiete 57 (1981), 159–179.
-- **[Foundational]** P. Diaconis, M. Shahshahani. *Time to reach stationarity in the Bernoulli–Laplace diffusion model.* SIAM Journal on Mathematical Analysis 18 (1987), 208–218.
-- **[Foundational]** P. Diaconis. *Group Representations in Probability and Statistics.* IMS Lecture Notes–Monograph Series 11, 1988.
-- **[Foundational]** D. Bayer, P. Diaconis. *Trailing the dovetail shuffle to its lair.* Annals of Applied Probability 2 (1992), 294–313.
-- **[Partial]** P. Donnelly, P. Lloyd, A. Sudbury. *Approach to stationarity of the Bernoulli–Laplace diffusion model.* Advances in Applied Probability 26 (1994), 715–727.
-- **[Survey]** P. Diaconis. *The cutoff phenomenon in finite Markov chains.* Proceedings of the National Academy of Sciences USA 93 (1996), 1659–1664.
-- **[Survey]** D. A. Levin, Y. Peres, E. L. Wilmer. *Markov Chains and Mixing Times*, 2nd ed. American Mathematical Society, 2017.
-- **[Survey]** T. Ceccherini-Silberstein, F. Scarabotti, F. Tolli. *Harmonic Analysis on Finite Groups: Representation Theory, Gelfand Pairs and Markov Chains.* Cambridge University Press, 2008.
+- **[Foundational]** P. Diaconis, M. Shahshahani. *Time to reach stationarity in the Bernoulli–Laplace diffusion model.* SIAM Journal on Mathematical Analysis 18 (1987), 208–218. [DOI](https://doi.org/10.1137/0518016)
+- **[Foundational]** P. Diaconis. *Group Representations in Probability and Statistics.* IMS Lecture Notes–Monograph Series 11, 1988. [DOI](https://doi.org/10.1214/lnms/1215467407)
+- **[Foundational]** D. Bayer, P. Diaconis. *Trailing the dovetail shuffle to its lair.* Annals of Applied Probability 2 (1992), 294–313. [DOI](https://doi.org/10.1214/aoap/1177005705)
+- **[Partial]** P. Donnelly, P. Lloyd, A. Sudbury. *Approach to stationarity of the Bernoulli–Laplace diffusion model.* Advances in Applied Probability 26 (1994), 715–727. [DOI](https://doi.org/10.2307/1427817)
+- **[Survey]** P. Diaconis. *The cutoff phenomenon in finite Markov chains.* Proceedings of the National Academy of Sciences USA 93 (1996), 1659–1664. [DOI](https://doi.org/10.1073/pnas.93.4.1659)
+- **[Survey]** D. A. Levin, Y. Peres, E. L. Wilmer. *Markov Chains and Mixing Times*, 2nd ed. American Mathematical Society, 2017. [DOI](https://doi.org/10.1090/mbk/107)
+- **[Survey]** T. Ceccherini-Silberstein, F. Scarabotti, F. Tolli. *Harmonic Analysis on Finite Groups: Representation Theory, Gelfand Pairs and Markov Chains.* Cambridge University Press, 2008. [DOI](https://doi.org/10.1017/cbo9780511619823)
 - **[SOTA]** N. Berestycki, O. Schramm, O. Zeitouni. *Mixing times for random k-cycles and coalescence-fragmentation chains.* Annals of Probability 39 (2011), 1815–1843.
 - **[SOTA]** H. Lacoin, R. Leblond. *Cutoff phenomenon for the simple exclusion process on the complete graph.* ALEA, Latin American Journal of Probability and Mathematical Statistics 13 (2016), 1–15.
 - **[SOTA]** R. Hough. *The random k cycle walk on the symmetric group.* Probability Theory and Related Fields 165 (2016), 447–482.
 - **[SOTA]** N. Berestycki, B. Şengül. *Cutoff for conjugacy-invariant random walks on the symmetric group.* Probability Theory and Related Fields 173 (2019), 1197–1241.
-- **[SOTA]** E. Nestoridi, G. White. *Shuffling large decks of cards and the Bernoulli–Laplace urn model.* Journal of Theoretical Probability 32 (2019), 417–446.
+- **[SOTA]** E. Nestoridi, G. White. *Shuffling large decks of cards and the Bernoulli–Laplace urn model.* Journal of Theoretical Probability 32 (2019), 417–446. [DOI](https://doi.org/10.1007/s10959-018-0807-3)
 - **[SOTA]** A. Eskenazis, E. Nestoridi. *Cutoff for the Bernoulli–Laplace urn model with $o(n)$ swaps.* Annales de l'Institut Henri Poincaré, Probabilités et Statistiques 56 (2020), 2621–2639.
-- **[SOTA]** L. Teyssier. *Limit profile for random transpositions.* Annals of Probability 48 (2020), 2323–2343.
-- **[SOTA]** E. Nestoridi, S. Olesker-Taylor. *Limit profiles for reversible Markov chains.* Probability Theory and Related Fields 182 (2022), 157–188.
-- **[SOTA]** J. Salez. *Cutoff for non-negatively curved Markov chains.* Journal of the European Mathematical Society 26 (2024), 4375–4392.
+- **[SOTA]** L. Teyssier. *Limit profile for random transpositions.* Annals of Probability 48 (2020), 2323–2343. [DOI](https://doi.org/10.1214/20-aop1424)
+- **[SOTA]** E. Nestoridi, S. Olesker-Taylor. *Limit profiles for reversible Markov chains.* Probability Theory and Related Fields 182 (2022), 157–188. [DOI](https://doi.org/10.1007/s00440-021-01061-5)
+- **[SOTA]** J. Salez. *Cutoff for non-negatively curved Markov chains.* Journal of the European Mathematical Society 26 (2024), 4375–4392. [DOI](https://doi.org/10.4171/jems/1348)
 
 ## 10. Worked Example / Concrete Special Case
 

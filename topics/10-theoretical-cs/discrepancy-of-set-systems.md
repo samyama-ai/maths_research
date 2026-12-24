@@ -4,10 +4,11 @@ title: "Discrepancy of Set Systems"
 topic: 10-theoretical-cs
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Discrepancy of Set Systems
@@ -86,7 +87,7 @@ Conjectured: $O(\sqrt t)$. The gap is a multiplicative $\sqrt{\log n}$ in the re
 
 The precise missing step: a balancing argument whose error does **not** accumulate over $\Theta(\log n)$ partial-colouring rounds — either a one-shot rounding of a fractional colouring with additive error independent of $n$, or a strengthening of Banaszczyk's theorem in which the admissible body is a slab of *constant* width for incidence matrices of bounded degree.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Gram–Schmidt walk and its refinements.** Bansal, Dadush, Garg, Lovett; used both algorithmically and as an analytic tool (subgaussian control of $\sum\chi_j v_j$). Extensions to online and prefix settings are active. *(frontier — verify)*
 - **Online and stochastic discrepancy.** Bansal–Jiang–Singla and co-authors on vectors arriving online from a distribution, with $\mathrm{polylog}$ bounds; the offline Komlós barrier reappears here in cleaner form.
@@ -94,6 +95,8 @@ The precise missing step: a balancing argument whose error does **not** accumula
 - **Random and semi-random instances.** Altschuler–Niles-Weed, Franks–Saks, Potukuchi, Turner–Meka–Rigollet: sharp thresholds for when a random $m\times n$ matrix has discrepancy $O(1)$; second-moment / lattice-counting methods.
 - **Hereditary discrepancy and factorisation norms.** Nikolov's school (Rutgers) on $\gamma_2$-approximations, applications to differential privacy (the matrix mechanism error is $\Theta(\gamma_2)$ up to logs).
 - **Groups:** CWI Amsterdam / Eindhoven (Bansal, Dadush), Warwick (Meka), Washington (Rothvoss), Rutgers (Nikolov, Saks), Weizmann/Tel Aviv (Lovett, Ezra).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bansal et al. (2026) on *Decoupling via Affine Spectral-Independence: Beck-Fiala and Komlós Bounds beyond Banaszczyk* ([DOI](https://doi.org/10.1145/3798129.3800762)); and Jambulapati et al. (2024) on *Linear-Sized Sparsifiers via Near-Linear Time Discrepancy Theory* ([DOI](https://doi.org/10.1137/1.9781611977912.186)).
 
 ## 8. Future Work
 
@@ -106,21 +109,23 @@ The precise missing step: a balancing argument whose error does **not** accumula
 
 ## 9. Key References
 
-- **[Foundational]** J. Beck, T. Fiala. *"Integer-making" theorems.* Discrete Applied Mathematics 3 (1981), 1–8.
-- **[Foundational]** J. Spencer. *Six standard deviations suffice.* Transactions of the American Mathematical Society 289 (1985), 679–706.
-- **[Foundational]** L. Lovász, J. Spencer, K. Vesztergombi. *Discrepancy of set-systems and matrices.* European Journal of Combinatorics 7 (1986), 151–160.
-- **[Foundational]** W. Banaszczyk. *Balancing vectors and Gaussian measures of n-dimensional convex bodies.* Random Structures & Algorithms 12 (1998), 351–360.
-- **[SOTA / Recent]** N. Bansal. *Constructive algorithms for discrepancy minimization.* FOCS 2010, 3–10.
-- **[SOTA / Recent]** S. Lovett, R. Meka. *Constructive discrepancy minimization by walking on the edges.* SIAM Journal on Computing 44 (2015), 1573–1582.
-- **[SOTA / Recent]** T. Rothvoss. *Constructive discrepancy minimization for convex sets.* SIAM Journal on Computing 46 (2017), 224–234.
+- **[Foundational]** J. Beck, T. Fiala. *"Integer-making" theorems.* Discrete Applied Mathematics 3 (1981), 1–8. [DOI](https://doi.org/10.1016/0166-218x(81)90022-6)
+- **[Foundational]** J. Spencer. *Six standard deviations suffice.* Transactions of the American Mathematical Society 289 (1985), 679–706. [DOI](https://doi.org/10.1090/s0002-9947-1985-0784009-0)
+- **[Foundational]** L. Lovász, J. Spencer, K. Vesztergombi. *Discrepancy of set-systems and matrices.* European Journal of Combinatorics 7 (1986), 151–160. [DOI](https://doi.org/10.1016/s0195-6698(86)80041-5)
+- **[Foundational]** W. Banaszczyk. *Balancing vectors and Gaussian measures of n-dimensional convex bodies.* Random Structures & Algorithms 12 (1998), 351–360. [DOI](https://doi.org/10.1002/(sici)1098-2418(199807)12:4<351::aid-rsa3>3.0.co;2-s)
+- **[SOTA / Recent]** N. Bansal. *Constructive algorithms for discrepancy minimization.* FOCS 2010, 3–10. [DOI](https://doi.org/10.1109/focs.2010.7)
+- **[SOTA / Recent]** S. Lovett, R. Meka. *Constructive discrepancy minimization by walking on the edges.* SIAM Journal on Computing 44 (2015), 1573–1582. [DOI](https://doi.org/10.1137/130929400)
+- **[SOTA / Recent]** T. Rothvoss. *Constructive discrepancy minimization for convex sets.* SIAM Journal on Computing 46 (2017), 224–234. [DOI](https://doi.org/10.1137/141000282)
 - **[SOTA / Recent]** N. Bansal, D. Dadush, S. Garg, S. Lovett. *The Gram–Schmidt walk: a cure for the Banaszczyk blues.* STOC 2018, 587–597; Theory of Computing 15 (2019).
-- **[SOTA / Recent]** N. Bansal, H. Jiang, R. Meka. *Resolving matrix Spencer conjecture up to poly-logarithmic rank.* STOC 2023.
-- **[SOTA / Recent]** B. Bukh. *An improvement of the Beck–Fiala theorem.* Combinatorics, Probability and Computing 25 (2016), 380–398.
-- **[SOTA / Recent]** N. Bansal, R. Meka. *On the discrepancy of random low degree set systems.* SODA 2019.
-- **[SOTA / Recent]** J. Matoušek, A. Nikolov, K. Talwar. *Factorization norms and hereditary discrepancy.* International Mathematics Research Notices 2020, 751–780.
+- **[SOTA / Recent]** N. Bansal, H. Jiang, R. Meka. *Resolving matrix Spencer conjecture up to poly-logarithmic rank.* STOC 2023. [DOI](https://doi.org/10.1145/3564246.3585103)
+- **[SOTA / Recent]** B. Bukh. *An improvement of the Beck–Fiala theorem.* Combinatorics, Probability and Computing 25 (2016), 380–398. [DOI](https://doi.org/10.1017/s0963548315000140)
+- **[SOTA / Recent]** N. Bansal, R. Meka. *On the discrepancy of random low degree set systems.* SODA 2019. [DOI](https://doi.org/10.1002/rsa.20935)
+- **[SOTA / Recent]** J. Matoušek, A. Nikolov, K. Talwar. *Factorization norms and hereditary discrepancy.* International Mathematics Research Notices 2020, 751–780. [DOI](https://doi.org/10.1093/imrn/rny033)
 - **[Survey]** J. Matoušek. *Geometric Discrepancy: An Illustrated Guide.* Springer, 1999 (2nd printing 2010).
-- **[Survey]** B. Chazelle. *The Discrepancy Method: Randomness and Complexity.* Cambridge University Press, 2000.
+- **[Survey]** B. Chazelle. *The Discrepancy Method: Randomness and Complexity.* Cambridge University Press, 2000. [DOI](https://doi.org/10.1017/cbo9780511626371)
 - **[Survey]** N. Alon, J. Spencer. *The Probabilistic Method*, 4th ed., Wiley, 2016 (Chapter 13, "Discrepancy").
+- **[SOTA]** Nikhil Bansal, Haotian Jiang. *Decoupling via Affine Spectral-Independence: Beck-Fiala and Komlós Bounds beyond Banaszczyk.* 2026. — [DOI](https://doi.org/10.1145/3798129.3800762)
+- **[SOTA]** Arun Jambulapati, Victor Reis, Kevin Tian. *Linear-Sized Sparsifiers via Near-Linear Time Discrepancy Theory.* 2024. — [DOI](https://doi.org/10.1137/1.9781611977912.186)
 
 ## 10. Worked Example / Concrete Special Case
 

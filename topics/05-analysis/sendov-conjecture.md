@@ -4,10 +4,11 @@ title: "Sendov Conjecture"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Sendov Conjecture
@@ -93,13 +94,15 @@ The proven region is $\{n \le 8\} \cup \{n \ge n_0\}$; the conjecture is the who
 1. **Make $n_0$ effective.** Replace the compactness step in Tao's argument by a quantitative stability estimate: if $\mu_p$ is $\varepsilon$-close (in a suitable Wasserstein or potential metric) to the extremal limiting measure, then $\operatorname{dist}(a, Z(p')) \le 1 + C\varepsilon^{\alpha}$ with explicit $C, \alpha$. Tao's paper explicitly leaves this open.
 2. **Cover the middle range $9 \le n < n_0$.** Even with an effective $n_0$, a numerically verified $n_0$ of, say, $10^6$ is far beyond any resultant-based verification. The gap closes only if $n_0$ is brought into computational reach (tens, not thousands) or if a uniform-in-$n$ argument replaces the asymptotic one.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Effectivisation of Tao's theorem.** The main active thread: extracting explicit constants from the limiting-measure rigidity argument. *(frontier — verify)* No published effective $n_0$ is known to the author of this entry.
 - **Quantitative near-extremal analysis** in the regime $|a|$ near $1$, extending Vâjâitu–Zaharescu's corona width $\varepsilon$ toward an absolute constant like $\varepsilon = 0.1$; combining a wide corona with Tao's interior argument would shrink the remaining parameter space.
 - **Interval-arithmetic / SDP certificates** for $n = 9, 10$: reformulating the extremal problem as a constrained polynomial optimisation and seeking a sum-of-squares certificate. *(frontier — verify)*
 - **Generalisations** studied in parallel: Sendov's own conjecture for higher derivatives $p^{(k)}$ with radius $1$, Schmeisser's conjecture on the Hausdorff distance $h(Z(p), Z(p'))$, and Smale's mean value conjecture, which shares the logarithmic-derivative machinery.
 - Groups: Bulgarian Academy of Sciences (Sendov school, Hausdorff geometry of polynomials), UCLA (Tao and collaborators), and analytic-polynomial groups in Canada (Montréal, Rahman school legacy).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Krishna (2026) on *C∗-algebraic Gauss-Lucas Theorem and C∗-algebraic Sendov’s Conjecture* ([DOI](https://doi.org/10.26117/2079-6641-2026-54-1-56-63)).
 
 ## 8. Future Work
 
@@ -121,10 +124,11 @@ The proven region is $\{n \le 8\} \cup \{n \ge n_0\}$; the conjecture is the who
 - **[SOTA]** J. E. Brown, G. Xiang. *Proof of the Sendov conjecture for polynomials of degree at most eight.* Journal of Mathematical Analysis and Applications **232** (1999), 272–292. [DOI](https://doi.org/10.1006/jmaa.1999.6267)
 - J. Dégot. *Sendov conjecture for high degree polynomials.* Proceedings of the American Mathematical Society **142** (2014), 1337–1349. [DOI](https://doi.org/10.1090/s0002-9939-2014-11888-0)
 - **[SOTA / Recent]** T. Tao. *Sendov's conjecture for sufficiently high degree polynomials.* Acta Mathematica **229** (2022), 347–392. [DOI](https://doi.org/10.4310/acta.2022.v229.n2.a3)
-- **[Survey]** Q. I. Rahman, G. Schmeisser. *Analytic Theory of Polynomials.* London Mathematical Society Monographs, New Series 26, Oxford University Press, 2002. (Chapter 7 surveys Sendov's conjecture.)
+- **[Survey]** Q. I. Rahman, G. Schmeisser. *Analytic Theory of Polynomials.* London Mathematical Society Monographs, New Series 26, Oxford University Press, 2002. (Chapter 7 surveys Sendov's conjecture.). [DOI](https://doi.org/10.1093/oso/9780198534938.001.0001)
 - **[Survey]** Bl. Sendov. *Hausdorff geometry of polynomials.* East Journal on Approximation **7** (2001), 123–178.
 - **[Reference]** M. Marden. *Geometry of Polynomials.* 2nd ed., Mathematical Surveys 3, American Mathematical Society, 1966.
 - G. L. Phelps, R. S. Rodriguez. *Some properties of extremal polynomials for the Ilieff conjecture.* Kōdai Mathematical Seminar Reports **24** (1972), 172–175. [DOI](https://doi.org/10.2996/kmj/1138846519)
+- **[SOTA]** K.M. Krishna. *C∗-algebraic Gauss-Lucas Theorem and C∗-algebraic Sendov’s Conjecture.* 2026. — [DOI](https://doi.org/10.26117/2079-6641-2026-54-1-56-63)
 
 ## 10. Worked Example / Concrete Special Case
 

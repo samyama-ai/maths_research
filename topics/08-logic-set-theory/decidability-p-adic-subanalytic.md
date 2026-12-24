@@ -4,10 +4,11 @@ title: "Decidability of the Theory of p-adic Subanalytic Sets"
 topic: 08-logic-set-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Decidability of the Theory of p-adic Subanalytic Sets
@@ -79,7 +80,7 @@ Leading researchers point to several formidable open pathways:
 
 ## 9. Key References
 
-- **[Foundational]** Denef, J., & van den Dries, L. *p-adic and real subanalytic sets.* Annals of Mathematics, 128(1), 1988.
+- **[Foundational]** Denef, J., & van den Dries, L. *p-adic and real subanalytic sets.* Annals of Mathematics, 128(1), 1988. [DOI](https://doi.org/10.2307/1971463)
 - **[Foundational]** Macintyre, A. *On definable subsets of p-adic fields.* Journal of Symbolic Logic, 41(3), 1976.
 - **[Foundational]** Pas, J. *Uniform p-adic cell decomposition and local zeta functions.* Journal für die reine und angewandte Mathematik, 399, 1989.
 - **[SOTA / Recent]** Cluckers, R., Halupczok, I., & Rideau-Kikuchi, S. *Hensel minimality.* Journal of the European Mathematical Society, 2022.

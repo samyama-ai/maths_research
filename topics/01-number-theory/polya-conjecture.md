@@ -4,10 +4,11 @@ title: "Polya Conjecture"
 topic: 01-number-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Pólya Conjecture
@@ -67,7 +68,7 @@ Because the main Pólya Conjecture was disproved, "the gap" today refers to our 
 
 While Rubinstein and Sarnak established the framework for Chebyshev's bias in prime counting, calculating the exact probability measure for Liouville summatory function sign changes relies on the Grand Simplicity Hypothesis (the assumption that the imaginary parts of the zeros of $\zeta(s)$ are linearly independent over $\mathbb{Q}$), which remains completely out of reach of current analytic techniques.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Current research directions focus on:
 1. **The Logarithmic Density of Counterexamples:** Estimating the exact logarithmic density of the sets of integers for which the conjecture fails. 
@@ -75,6 +76,8 @@ Current research directions focus on:
 3. **Mertens-Pólya Analogues:** Studying summatory functions of strictly multiplicative functions on polynomials over finite fields $\mathbb{F}_q[x]$.
 
 *Research flag: *(frontier — verify)* Active computations are currently seeking to definitively establish whether the set of integers where $L(n)>0$ admits an asymptotic or natural density, or strictly only a logarithmic density.*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Martin et al. (2025) on *An annotated bibliography for comparative prime number theory* ([DOI](https://doi.org/10.1016/j.exmath.2024.125644)); and Islam (2026) on *A Formal Proof of the Riemann Hypothesis from a One-Bit Premise, Least Erasure: The Hypothesis Derived with an Empty Axiom Cone; Least Erasure Proved Equivalent to It on No Axiom; Every Classical Input Cited as a Hypothesis; 415 Theorems in Core Lean 4, No Axiom Declared, the Root Proved with No Premise* ([DOI](https://doi.org/10.5281/zenodo.23034065)).
 
 ## 8. Future Work
 
@@ -90,7 +93,9 @@ Leading mathematicians working in prime bias suggest the following open pathways
 - **[Foundational]** Lehman, R. S. *On Liouville's function.* Mathematics of Computation, 1960.
 - **[SOTA / Recent]** Tanaka, M. *A Numerical Investigation on Cumulative Sum of the Liouville Function.* Tokyo Journal of Mathematics, 1980. [DOI](https://doi.org/10.3836/tjm/1270216093)
 - **[SOTA / Recent]** Borwein, P., Ferguson, R., & Mossinghoff, M. *Sign changes in sums of the Liouville function.* Mathematics of Computation, 2008. [DOI](https://doi.org/10.1090/s0025-5718-08-02036-x)
-- **[Survey]** Rubinstein, M., & Sarnak, P. *Chebyshev's bias.* Experimental Mathematics, 1994.
+- **[Survey]** Rubinstein, M., & Sarnak, P. *Chebyshev's bias.* Experimental Mathematics, 1994. [DOI](https://doi.org/10.1080/10586458.1994.10504289)
+- **[SOTA]** Greg Martin, Pu Justin Scarfy Yang, et al.. *An annotated bibliography for comparative prime number theory.* 2025. — [DOI](https://doi.org/10.1016/j.exmath.2024.125644)
+- **[SOTA]** Mohammad F Islam. *A Formal Proof of the Riemann Hypothesis from a One-Bit Premise, Least Erasure: The Hypothesis Derived with an Empty Axiom Cone; Least Erasure Proved Equivalent to It on No Axiom; Every Classical Input Cited as a Hypothesis; 415 Theorems in Core Lean 4, No Axiom Declared, the Root Proved with No Premise.* 2026. — [DOI](https://doi.org/10.5281/zenodo.23034065)
 
 ## 10. Worked Example / Concrete Special Case
 

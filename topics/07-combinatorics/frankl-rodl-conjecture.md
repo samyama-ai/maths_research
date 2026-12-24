@@ -4,10 +4,11 @@ title: "Frankl-Rödl Conjecture"
 topic: 07-combinatorics
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Frankl–Rödl Conjecture (Forbidden Intersections and Forbidden Distances)
@@ -87,13 +88,15 @@ What is proven is *qualitative*: for each fixed $(q,\gamma)$ or proportional $(k
 3. **Exact extremal families.** Replace $(1-\delta)^n\binom nk$ with the conjectured exact optimum and its uniqueness/stability for the entire admissible range, currently known only for $k<cn$.
 4. **Effective independence numbers.** Compute $\alpha(G_{n,\gamma})$ up to sub-exponential factors — the missing input for tight SOS/LP integrality-gap statements.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Junta method school** (Keller, Lifshitz, Ellis, Long, and collaborators, Bar-Ilan / Oxford / HUJI): structure-vs-randomness dichotomies for hypergraph families; the goal is a single framework proving exact forbidden-intersection theorems across all $k=\Theta(n)$ regimes.
 - **Spread approximations** (Kupavskii, Zakharov, and the Moscow/Lausanne circle): approximating an arbitrary family by a bounded list of spread families, then applying Frankl-type shifting. This has produced the cleanest known proofs of Frankl–Rödl bounds in sparse ranges. *(frontier — verify: claims of near-optimal constants for $\ell$ close to $k$.)*
 - **Analytic/hypercontractive approaches** on the symmetric group and on $[q]^n$, aiming to recover Keevash–Long with explicit constants.
 - **Theoretical CS side** (Weizmann, CMU, NYU): Frankl–Rödl graphs as candidate hard instances for sum-of-squares; sharper $\alpha(G_{n,\gamma})$ bounds translate immediately into stronger lower bounds against convex relaxations of Vertex Cover.
 - **Computational**: exact independence numbers of $G_{n,\gamma}$ for $n\le 20$ via symmetry-reduced semidefinite (Terwilliger algebra) hierarchies. *(frontier — verify particular record values.)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ellis et al. (2024) on *Stability for the complete intersection theorem, and the forbidden intersection problem of Erdős and Sós* ([DOI](https://doi.org/10.4171/jems/1441)); and Raigorodskii et al. (2025) on *Johnson graphs, their random subgraphs, and some of their extremal characteristics* ([DOI](https://doi.org/10.4213/rm10233e)).
 
 ## 8. Future Work
 
@@ -105,17 +108,19 @@ What is proven is *qualitative*: for each fixed $(q,\gamma)$ or proportional $(k
 
 ## 9. Key References
 
-- **[Foundational]** P. Frankl, V. Rödl. *Forbidden intersections.* Transactions of the American Mathematical Society, **300** (1987), 259–286.
-- **[Foundational]** P. Frankl, R. M. Wilson. *Intersection theorems with geometric consequences.* Combinatorica, **1** (1981), 357–368.
-- **[Foundational]** P. Frankl, V. Rödl. *Near perfect coverings in graphs and hypergraphs.* European Journal of Combinatorics, **6** (1985), 317–326.
-- **[Foundational]** P. Frankl, Z. Füredi. *Forbidding just one intersection.* Journal of Combinatorial Theory, Series A, **39** (1985), 160–176.
+- **[Foundational]** P. Frankl, V. Rödl. *Forbidden intersections.* Transactions of the American Mathematical Society, **300** (1987), 259–286. [DOI](https://doi.org/10.1090/s0002-9947-1987-0871675-6)
+- **[Foundational]** P. Frankl, R. M. Wilson. *Intersection theorems with geometric consequences.* Combinatorica, **1** (1981), 357–368. [DOI](https://doi.org/10.1007/bf02579457)
+- **[Foundational]** P. Frankl, V. Rödl. *Near perfect coverings in graphs and hypergraphs.* European Journal of Combinatorics, **6** (1985), 317–326. [DOI](https://doi.org/10.1016/s0195-6698(85)80045-7)
+- **[Foundational]** P. Frankl, Z. Füredi. *Forbidding just one intersection.* Journal of Combinatorial Theory, Series A, **39** (1985), 160–176. [DOI](https://doi.org/10.1016/0097-3165(85)90035-4)
 - **[SOTA / Recent]** P. Keevash, E. Long. *Frankl–Rödl type theorems for codes and permutations.* Transactions of the American Mathematical Society, **369** (2017), 1147–1162.
 - **[SOTA / Recent]** N. Keller, N. Lifshitz. *The junta method for hypergraphs and the Erdős–Chvátal simplex conjecture.* Advances in Mathematics, **392** (2021), 107991.
 - **[SOTA / Recent]** D. Ellis, N. Keller, N. Lifshitz. *Stability for the Complete Intersection Theorem, and the forbidden intersection problem of Erdős and Sós.* Journal of the European Mathematical Society, 2024.
-- **[SOTA / Recent]** A. Kupavskii, D. Zakharov. *Spread approximations for forbidden intersection problems.* Advances in Mathematics, 2024.
+- **[SOTA / Recent]** A. Kupavskii, D. Zakharov. *Spread approximations for forbidden intersection problems.* Advances in Mathematics, 2024. [DOI](https://doi.org/10.1016/j.aim.2024.109653)
 - **[Application]** J. Kahn, G. Kalai. *A counterexample to Borsuk's conjecture.* Bulletin of the AMS, **29** (1993), 60–62.
 - **[Application]** M. Kauers, R. O'Donnell, L.-Y. Tan, Y. Zhou. *Hypercontractive inequalities via SOS, and the Frankl–Rödl graph.* Proc. SODA 2014.
-- **[Survey]** P. Frankl, N. Tokushige. *Invitation to intersection problems for finite sets.* Journal of Combinatorial Theory, Series A, **144** (2016), 157–211.
+- **[Survey]** P. Frankl, N. Tokushige. *Invitation to intersection problems for finite sets.* Journal of Combinatorial Theory, Series A, **144** (2016), 157–211. [DOI](https://doi.org/10.1016/j.jcta.2016.06.017)
+- **[SOTA]** David Ellis, Nathan Keller, Noam Lifshitz. *Stability for the complete intersection theorem, and the forbidden intersection problem of Erdős and Sós.* 2024. — [DOI](https://doi.org/10.4171/jems/1441)
+- **[SOTA]** Andrei Mikhailovich Raigorodskii, Petr Sergeevich Sinelnikov-Murylev. *Johnson graphs, their random subgraphs, and some of their extremal characteristics.* 2025. — [DOI](https://doi.org/10.4213/rm10233e)
 
 ## 10. Worked Example / Concrete Special Case
 

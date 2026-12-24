@@ -4,10 +4,11 @@ title: "Daykin's Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Daykin's Conjecture
@@ -85,8 +86,8 @@ Leading mathematicians have outlined several open pathways to attack the conject
 
 ## 9. Key References
 
-- **[Foundational]** B. Bollobás, P. Erdős. *Alternating Hamiltonian cycles.* Israel Journal of Mathematics, 1976.
-- **[Foundational]** C.C. Chen, D.E. Daykin. *Graphs with Hamiltonian cycles having adjacent lines different colors.* Journal of Combinatorial Theory, Series B, 1976.
+- **[Foundational]** B. Bollobás, P. Erdős. *Alternating Hamiltonian cycles.* Israel Journal of Mathematics, 1976. [DOI](https://doi.org/10.1007/bf02756791)
+- **[Foundational]** C.C. Chen, D.E. Daykin. *Graphs with Hamiltonian cycles having adjacent lines different colors.* Journal of Combinatorial Theory, Series B, 1976. [DOI](https://doi.org/10.1016/0095-8956(76)90053-8)
 - **[SOTA / Recent]** A. Lo. *Properly colored Hamiltonian cycles in edge-colored complete graphs.* Combinatorica, 2016.
 - **[SOTA / Recent]** A. Dudek, A. Frieze, A. Ruciński. *Rainbow and properly colored copies of graphs and hypergraphs.* Journal of Graph Theory, 2017.
 - **[Survey]** J. Bang-Jensen, G. Gutin. *Alternating cycles and paths in edge-colored multigraphs: A survey.* Discrete Mathematics, 1997.

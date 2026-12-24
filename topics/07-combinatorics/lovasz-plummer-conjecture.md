@@ -4,10 +4,11 @@ title: "Lovász-Plummer Conjecture"
 topic: 07-combinatorics
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Lovász–Plummer Conjecture (Exponentially Many Perfect Matchings in Cubic Bridgeless Graphs)
@@ -111,18 +112,18 @@ The conjecture as stated is **closed**. The residual gap is quantitative and str
 
 ## 9. Key References
 
-- **[Foundational]** L. Lovász, M. D. Plummer. *Matching Theory.* Annals of Discrete Mathematics 29, North-Holland, 1986 (reprinted AMS Chelsea, 2009).
+- **[Foundational]** L. Lovász, M. D. Plummer. *Matching Theory.* Annals of Discrete Mathematics 29, North-Holland, 1986 (reprinted AMS Chelsea, 2009). [DOI](https://doi.org/10.1090/chel/367)
 - **[Foundational]** J. Petersen. *Die Theorie der regulären graphs.* Acta Mathematica 15 (1891), 193–220.
-- **[Foundational]** J. Edmonds, L. Lovász, W. R. Pulleyblank. *Brick decompositions and the matching rank of graphs.* Combinatorica 2 (1982), 247–274.
+- **[Foundational]** J. Edmonds, L. Lovász, W. R. Pulleyblank. *Brick decompositions and the matching rank of graphs.* Combinatorica 2 (1982), 247–274. [DOI](https://doi.org/10.1007/bf02579233)
 - **[Foundational]** M. Voorhoeve. *A lower bound for the permanents of certain (0,1)-matrices.* Indagationes Mathematicae 41 (1979), 83–86.
 - **[Foundational]** A. Schrijver. *Counting 1-factors in regular bipartite graphs.* Journal of Combinatorial Theory Series B 72 (1998), 122–135.
-- **[SOTA]** L. Esperet, F. Kardoš, A. King, D. Král', S. Norine. *Exponentially many perfect matchings in cubic graphs.* Advances in Mathematics 227 (2011), 1646–1664.
-- **[SOTA]** M. Chudnovsky, P. Seymour. *Perfect matchings in planar cubic graphs.* Combinatorica 32 (2012), 403–424.
-- **[Partial]** D. Král', J.-S. Sereni, M. Stiebitz. *A new lower bound on the number of perfect matchings in cubic graphs.* SIAM Journal on Discrete Mathematics 23 (2009), 1465–1471.
-- **[Partial]** L. Esperet, F. Kardoš, D. Král'. *A superlinear bound on the number of perfect matchings in cubic bridgeless graphs.* European Journal of Combinatorics 33 (2012).
-- **[Partial]** F. Kardoš, D. Král', J. Miškuf, J.-S. Sereni. *Fullerene graphs have exponentially many perfect matchings.* Journal of Mathematical Chemistry 46 (2009), 443–447.
-- **[Partial]** S. Oum. *Perfect matchings in claw-free cubic graphs.* Electronic Journal of Combinatorics 18 (2011), #P62.
-- **[Structure]** L. Lovász. *Matching structure and the matching lattice.* Journal of Combinatorial Theory Series B 43 (1987), 187–222.
+- **[SOTA]** L. Esperet, F. Kardoš, A. King, D. Král', S. Norine. *Exponentially many perfect matchings in cubic graphs.* Advances in Mathematics 227 (2011), 1646–1664. [DOI](https://doi.org/10.1016/j.aim.2011.03.015)
+- **[SOTA]** M. Chudnovsky, P. Seymour. *Perfect matchings in planar cubic graphs.* Combinatorica 32 (2012), 403–424. [DOI](https://doi.org/10.1007/s00493-012-2660-9)
+- **[Partial]** D. Král', J.-S. Sereni, M. Stiebitz. *A new lower bound on the number of perfect matchings in cubic graphs.* SIAM Journal on Discrete Mathematics 23 (2009), 1465–1471. [DOI](https://doi.org/10.1137/080723843)
+- **[Partial]** L. Esperet, F. Kardoš, D. Král'. *A superlinear bound on the number of perfect matchings in cubic bridgeless graphs.* European Journal of Combinatorics 33 (2012). [DOI](https://doi.org/10.1016/j.ejc.2011.09.027)
+- **[Partial]** F. Kardoš, D. Král', J. Miškuf, J.-S. Sereni. *Fullerene graphs have exponentially many perfect matchings.* Journal of Mathematical Chemistry 46 (2009), 443–447. [DOI](https://doi.org/10.1007/s10910-008-9471-7)
+- **[Partial]** S. Oum. *Perfect matchings in claw-free cubic graphs.* Electronic Journal of Combinatorics 18 (2011), #P62. [DOI](https://doi.org/10.37236/549)
+- **[Structure]** L. Lovász. *Matching structure and the matching lattice.* Journal of Combinatorial Theory Series B 43 (1987), 187–222. [DOI](https://doi.org/10.1016/0095-8956(87)90021-9)
 - **[Structure]** M. H. de Carvalho, C. L. Lucchesi, U. S. R. Murty. *On a conjecture of Lovász concerning bricks, I & II.* Journal of Combinatorial Theory Series B 85 (2002), 94–136 and 137–180.
 - **[Survey]** M. D. Plummer. *Matching theory — a sampler: from Dénes König to the present.* Discrete Mathematics 100 (1992), 177–219.
 

@@ -4,10 +4,11 @@ title: "Slope Conjecture"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Slope Conjecture
@@ -110,11 +111,11 @@ Unproven: any statement covering a general hyperbolic knot with no adequate diag
 - **[Foundational]** S. Garoufalidis. *The degree of a $q$-holonomic sequence is a quadratic quasi-polynomial.* Electronic Journal of Combinatorics 18(2) (2011), #P4. [DOI](https://doi.org/10.37236/2000)
 - **[Foundational]** S. Garoufalidis. *The Jones slopes of a knot.* Quantum Topology 2 (2011), 43–69. [DOI](https://doi.org/10.4171/qt/13)
 - **[SOTA]** D. Futer, E. Kalfagianni, J. Purcell. *Slopes and colored Jones polynomials of adequate knots.* Proceedings of the AMS 139 (2011), 1889–1896. [DOI](https://doi.org/10.1090/s0002-9939-2010-10617-2)
-- **[SOTA]** E. Kalfagianni, A. T. Tran. *Knot cabling and the degree of the colored Jones polynomial.* New York Journal of Mathematics 21 (2015), 905–941.
-- **[SOTA]** S. Garoufalidis, R. van der Veen. *Quadratic integer programming and the slope conjecture.* New York Journal of Mathematics 22 (2016), 907–932.
-- **[SOTA]** C. Lee, R. van der Veen. *Slopes for pretzel knots.* Algebraic & Geometric Topology 16 (2016), 3617–3654.
+- **[SOTA]** E. Kalfagianni, A. T. Tran. *Knot cabling and the degree of the colored Jones polynomial.* New York Journal of Mathematics 21 (2015), 905–941. [arXiv:1501.01574](https://arxiv.org/abs/1501.01574)
+- **[SOTA]** S. Garoufalidis, R. van der Veen. *Quadratic integer programming and the slope conjecture.* New York Journal of Mathematics 22 (2016), 907–932. [arXiv:1405.5088](https://arxiv.org/abs/1405.5088)
+- **[SOTA]** C. Lee, R. van der Veen. *Slopes for pretzel knots.* Algebraic & Geometric Topology 16 (2016), 3617–3654. [arXiv:1602.04546](https://arxiv.org/abs/1602.04546)
 - **[SOTA]** K. Motegi, T. Takata. *The slope conjecture for graph knots.* Mathematical Proceedings of the Cambridge Philosophical Society 162 (2017), 383–392. [DOI](https://doi.org/10.1017/s0305004116000566)
-- **[SOTA]** S. Garoufalidis, C. Lee, R. van der Veen. *The slope conjecture for Montesinos knots.* arXiv:1807.00957 (2018).
+- **[SOTA]** S. Garoufalidis, C. Lee, R. van der Veen. *The slope conjecture for Montesinos knots.* arXiv:1807.00957 (2018). [DOI](https://doi.org/10.1142/s0129167x20500561)
 - **[SOTA]** K. Baker, K. Motegi, T. Takata. *The strong slope conjecture for twisted generalized Whitehead doubles.* Quantum Topology 11 (2020), 545–608. [DOI](https://doi.org/10.4171/qt/242)
 - **[Survey]** E. Kalfagianni. *A Jones slopes characterization of adequate knots.* Indiana University Mathematics Journal 67 (2018), 205–219. [DOI](https://doi.org/10.1512/iumj.2018.67.6285)
 - **[Survey]** D. Futer, E. Kalfagianni, J. Purcell. *Guts of Surfaces and the Colored Jones Polynomial.* Lecture Notes in Mathematics 2069, Springer, 2013. [DOI](https://doi.org/10.1007/978-3-642-33302-6)

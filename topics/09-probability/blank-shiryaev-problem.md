@@ -4,10 +4,11 @@ title: "Blank-Shiryaev Problem"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Blank-Shiryaev Problem
@@ -125,16 +126,16 @@ The exact barrier is the passage from *existence + uniqueness of an implicit cha
 ## 9. Key References
 
 - **[Foundational]** A. N. Shiryaev. *The problem of the most rapid detection of a disturbance in a stationary process.* Soviet Mathematics — Doklady, 2 (1961), 795–799.
-- **[Foundational]** A. N. Shiryaev. *On optimum methods in quickest detection problems.* Theory of Probability and Its Applications, 8(1) (1963), 22–46.
+- **[Foundational]** A. N. Shiryaev. *On optimum methods in quickest detection problems.* Theory of Probability and Its Applications, 8(1) (1963), 22–46. [DOI](https://doi.org/10.1137/1108002)
 - **[Foundational]** A. N. Shiryaev. *Optimal Stopping Rules.* Springer, 1978 (reprinted, Stochastic Modelling and Applied Probability 8, 2008).
-- **[Foundational]** G. Peskir and A. N. Shiryaev. *Optimal Stopping and Free-Boundary Problems.* Lectures in Mathematics ETH Zürich, Birkhäuser, 2006.
-- **[SOTA / Recent]** P. V. Gapeev and G. Peskir. *The Wiener disorder problem with finite horizon.* Stochastic Processes and their Applications, 116(12) (2006), 1770–1791.
-- **[SOTA / Recent]** G. Peskir and A. N. Shiryaev. *Solving the Poisson disorder problem.* In: Advances in Finance and Stochastics, Springer, 2002, 295–312.
-- **[SOTA / Recent]** E. Bayraktar, S. Dayanik and I. Karatzas. *The standard Poisson disorder problem revisited.* Stochastic Processes and their Applications, 116(9) (2006), 1437–1450.
-- **[SOTA / Recent]** M. V. Zhitlukhin and A. N. Shiryaev. *Bayesian disorder problems on filtered probability spaces.* Theory of Probability and Its Applications, 57(3) (2013), 497–511.
+- **[Foundational]** G. Peskir and A. N. Shiryaev. *Optimal Stopping and Free-Boundary Problems.* Lectures in Mathematics ETH Zürich, Birkhäuser, 2006. [DOI](https://doi.org/10.1007/978-3-7643-7390-0)
+- **[SOTA / Recent]** P. V. Gapeev and G. Peskir. *The Wiener disorder problem with finite horizon.* Stochastic Processes and their Applications, 116(12) (2006), 1770–1791. [DOI](https://doi.org/10.1016/j.spa.2006.04.005)
+- **[SOTA / Recent]** G. Peskir and A. N. Shiryaev. *Solving the Poisson disorder problem.* In: Advances in Finance and Stochastics, Springer, 2002, 295–312. [DOI](https://doi.org/10.1007/978-3-662-04790-3_16)
+- **[SOTA / Recent]** E. Bayraktar, S. Dayanik and I. Karatzas. *The standard Poisson disorder problem revisited.* Stochastic Processes and their Applications, 116(9) (2006), 1437–1450. [DOI](https://doi.org/10.1016/j.spa.2005.04.011)
+- **[SOTA / Recent]** M. V. Zhitlukhin and A. N. Shiryaev. *Bayesian disorder problems on filtered probability spaces.* Theory of Probability and Its Applications, 57(3) (2013), 497–511. [DOI](https://doi.org/10.1137/s0040585x97986072)
 - **[SOTA / Recent]** E. Ekström and J. Vaicenavicius. *Bayesian sequential testing of the drift of a Brownian motion.* ESAIM: Probability and Statistics, 19 (2015), 626–648.
-- **[Survey]** A. N. Shiryaev. *Quickest detection problems: fifty years later.* Sequential Analysis, 29(4) (2010), 345–385.
-- **[Survey]** G. V. Moustakides. *Optimal stopping times for detecting changes in distributions.* Annals of Statistics, 14(4) (1986), 1379–1387.
+- **[Survey]** A. N. Shiryaev. *Quickest detection problems: fifty years later.* Sequential Analysis, 29(4) (2010), 345–385. [DOI](https://doi.org/10.1080/07474946.2010.520580)
+- **[Survey]** G. V. Moustakides. *Optimal stopping times for detecting changes in distributions.* Annals of Statistics, 14(4) (1986), 1379–1387. [DOI](https://doi.org/10.1214/aos/1176350164)
 - **[Survey]** G. Lorden. *Procedures for reacting to a change in distribution.* Annals of Mathematical Statistics, 42(6) (1971), 1897–1908.
 
 ## 10. Worked Example / Concrete Special Case

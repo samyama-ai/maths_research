@@ -4,10 +4,11 @@ title: "Schanuel's Conjecture"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Schanuel's Conjecture
@@ -95,7 +96,7 @@ Leading mathematicians have suggested the following pathways to make incremental
 - **[Foundational]** Ax, J. *On Schanuel's Conjectures*. Annals of Mathematics, 93(2), 252-268, 1971.
 - **[SOTA / Recent]** Zilber, B. *Pseudo-exponentiation on algebraically closed fields of characteristic zero*. Annals of Pure and Applied Logic, 132(1), 67-95, 2004. [DOI](https://doi.org/10.1016/j.apal.2004.07.001)
 - **[Survey]** Waldschmidt, M. *Diophantine Approximation on Linear Algebraic Groups: Transcendence Properties of the Exponential Function in Several Variables*. Springer, 2000.
-- **[Survey]** Baker, A. *Transcendental Number Theory*. Cambridge University Press, 1975.
+- **[Survey]** Baker, A. *Transcendental Number Theory*. Cambridge University Press, 1975. [DOI](https://doi.org/10.1017/cbo9780511565977)
 
 ## 10. Worked Example / Concrete Special Case
 

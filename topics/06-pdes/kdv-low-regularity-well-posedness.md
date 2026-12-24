@@ -4,10 +4,11 @@ title: "KdV Low Regularity Well Posedness"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # KdV Low Regularity Well-Posedness
@@ -87,13 +88,15 @@ Two gaps, of different character.
 1. **$-3/2 \le s < -1$.** Molinet rules out any *continuous* $H^s$ solution map here, so the question is not "is it well posed" but "what survives": Do limits of smooth solutions exist (perhaps non-uniquely)? Is there a weaker topology, a non-Sobolev scale, or a probability measure on $H^{s}$ for which a flow exists? The one-parameter soliton family (Section 10) is bounded in $\dot H^{-3/2}$ with speeds diverging — the concrete mechanism obstructing any uniformly continuous flow there. Nothing rules out an $L^p$-based or Fourier–Lebesgue theory down to scaling.
 2. **Integrability dependence.** Every result at $s<-3/4$ on $\mathbb R$ uses the Lax pair. For $\partial_t u+\partial_x^3u+6uu_x = N(u)$ with a non-integrable perturbation, or variable-coefficient dispersion, the best known thresholds remain at the Picard barrier $-3/4$. Crossing from $-3/4$ to $-1$ by robust (non-integrable) means is the sharpest open technical step.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Method of commuting flows** (Killip, Vişan, Bringmann, Harrop-Griffiths, and collaborators at UCLA/Bonn) is the dominant technique: applied to mKdV, cubic NLS, fifth-order KdV, and derivative NLS. Extensions to $H^{-1}$-level theory for the full KdV hierarchy and for KdV with steplike/non-decaying data are active. *(frontier — verify)*
 - **Non-Sobolev scales.** Chapouto, Forlano, Oh, and Grünrock-school work on Fourier–Lebesgue and modulation spaces aims at the range beyond $H^{-3/4}$ with analytic dependence; sharpness in the $(s,r)$-plane is not settled. *(frontier — verify)*
 - **Probabilistic well-posedness.** Invariance of white noise (Quastel–Valkó, Oh, Killip–Murphy–Vişan) and Gibbs-type measures gives almost-sure flows on data rougher than any deterministic threshold; the open question is whether a.s. theory can be pushed to measures supported near $H^{-3/2}$. *(frontier — verify)*
 - **Unconditional uniqueness.** Normal-form / infinite-iteration methods (Kwon–Oh–Yoon) give uniqueness in $C_tH^s$ without auxiliary spaces for restricted $s$; unconditional uniqueness at the endpoint $s=-1$ is not established. *(frontier — verify)*
 - **Robust low-regularity theory for perturbed KdV** via modified energies and paradifferential normal forms (Molinet, Vento, Pilod, Ifrim–Tataru).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Correia et al. (2024) on *Sharp Local Well-Posedness and Nonlinear Smoothing for Dispersive Equations through Frequency-Restricted Estimates* ([DOI](https://doi.org/10.1137/23m156923x)); and Glatt-Holtz et al. (2025) on *On the long-time statistical behavior of smooth solutions of the weakly damped, stochastically-driven KdV equation* ([DOI](https://doi.org/10.1090/tran/9398)).
 
 ## 8. Future Work
 
@@ -105,22 +108,24 @@ Two gaps, of different character.
 
 ## 9. Key References
 
-- **[Foundational]** J. Bourgain. *Fourier transform restriction phenomena for certain lattice subsets and applications to nonlinear evolution equations, II: The KdV equation.* Geometric and Functional Analysis 3 (1993), 209–262.
-- **[Foundational]** C. Kenig, G. Ponce, L. Vega. *A bilinear estimate with applications to the KdV equation.* Journal of the American Mathematical Society 9 (1996), 573–603.
-- **[Foundational]** J. Bona, R. Smith. *The initial-value problem for the Korteweg–de Vries equation.* Philosophical Transactions of the Royal Society A 278 (1975), 555–601.
-- **[SOTA]** R. Killip, M. Vişan. *KdV is well-posed in $H^{-1}$.* Annals of Mathematics 190 (2019), 249–305.
-- **[SOTA]** R. Killip, M. Vişan, X. Zhang. *Low regularity conservation laws for integrable PDE.* Geometric and Functional Analysis 28 (2018), 1062–1090.
+- **[Foundational]** J. Bourgain. *Fourier transform restriction phenomena for certain lattice subsets and applications to nonlinear evolution equations, II: The KdV equation.* Geometric and Functional Analysis 3 (1993), 209–262. [DOI](https://doi.org/10.1007/bf01895688)
+- **[Foundational]** C. Kenig, G. Ponce, L. Vega. *A bilinear estimate with applications to the KdV equation.* Journal of the American Mathematical Society 9 (1996), 573–603. [DOI](https://doi.org/10.1090/s0894-0347-96-00200-7)
+- **[Foundational]** J. Bona, R. Smith. *The initial-value problem for the Korteweg–de Vries equation.* Philosophical Transactions of the Royal Society A 278 (1975), 555–601. [DOI](https://doi.org/10.1098/rsta.1975.0035)
+- **[SOTA]** R. Killip, M. Vişan. *KdV is well-posed in $H^{-1}$.* Annals of Mathematics 190 (2019), 249–305. [DOI](https://doi.org/10.4007/annals.2019.190.1.4)
+- **[SOTA]** R. Killip, M. Vişan, X. Zhang. *Low regularity conservation laws for integrable PDE.* Geometric and Functional Analysis 28 (2018), 1062–1090. [DOI](https://doi.org/10.1007/s00039-018-0444-0)
 - **[SOTA]** J. Colliander, M. Keel, G. Staffilani, H. Takaoka, T. Tao. *Sharp global well-posedness for KdV and modified KdV on $\mathbb R$ and $\mathbb T$.* Journal of the American Mathematical Society 16 (2003), 705–749.
 - **[SOTA]** T. Kappeler, P. Topalov. *Global wellposedness of KdV in $H^{-1}(\mathbb T,\mathbb R)$.* Duke Mathematical Journal 135 (2006), 327–360.
 - **[Sharpness]** L. Molinet. *Sharp ill-posedness results for the KdV and mKdV equations on the torus.* Advances in Mathematics 230 (2012), 1895–1930.
-- **[Sharpness]** L. Molinet. *A note on ill-posedness for the KdV equation.* Differential and Integral Equations 24 (2011), 759–765.
-- **[Sharpness]** M. Christ, J. Colliander, T. Tao. *Asymptotics, frequency modulation, and low regularity ill-posedness for canonical defocusing equations.* American Journal of Mathematics 125 (2003), 1235–1293.
+- **[Sharpness]** L. Molinet. *A note on ill-posedness for the KdV equation.* Differential and Integral Equations 24 (2011), 759–765. [DOI](https://doi.org/10.57262/die/1356628831)
+- **[Sharpness]** M. Christ, J. Colliander, T. Tao. *Asymptotics, frequency modulation, and low regularity ill-posedness for canonical defocusing equations.* American Journal of Mathematics 125 (2003), 1235–1293. [DOI](https://doi.org/10.1353/ajm.2003.0040)
 - **[Endpoint]** Z. Guo. *Global well-posedness of Korteweg–de Vries equation in $H^{-3/4}(\mathbb R)$.* Journal de Mathématiques Pures et Appliquées 91 (2009), 583–597.
-- **[Endpoint]** N. Kishimoto. *Well-posedness of the Cauchy problem for the Korteweg–de Vries equation at the critical regularity.* Differential and Integral Equations 22 (2009), 447–464.
+- **[Endpoint]** N. Kishimoto. *Well-posedness of the Cauchy problem for the Korteweg–de Vries equation at the critical regularity.* Differential and Integral Equations 22 (2009), 447–464. [DOI](https://doi.org/10.57262/die/1356019601)
 - **[Related]** T. Buckmaster, H. Koch. *The Korteweg–de Vries equation at $H^{-1}$ regularity.* Annales de l'Institut Henri Poincaré C, Analyse Non Linéaire 32 (2015), 1071–1098.
-- **[Related]** R. Killip, J. Murphy, M. Vişan. *Invariance of white noise for KdV on the line.* Inventiones Mathematicae 222 (2020), 203–282.
-- **[Related]** B. Harrop-Griffiths, R. Killip, M. Vişan. *Sharp well-posedness for the cubic NLS and mKdV in $H^s(\mathbb R)$.* arXiv:2003.05011, 2020.
+- **[Related]** R. Killip, J. Murphy, M. Vişan. *Invariance of white noise for KdV on the line.* Inventiones Mathematicae 222 (2020), 203–282. [DOI](https://doi.org/10.1007/s00222-020-00964-9)
+- **[Related]** B. Harrop-Griffiths, R. Killip, M. Vişan. *Sharp well-posedness for the cubic NLS and mKdV in $H^s(\mathbb R)$.* arXiv:2003.05011, 2020. [DOI](https://doi.org/10.1017/fmp.2024.4)
 - **[Survey]** T. Tao. *Nonlinear Dispersive Equations: Local and Global Analysis.* CBMS Regional Conference Series in Mathematics 106, American Mathematical Society, 2006.
+- **[SOTA]** Simão Correia, Filipe Oliveira, Jorge Drumond Silva. *Sharp Local Well-Posedness and Nonlinear Smoothing for Dispersive Equations through Frequency-Restricted Estimates.* 2024. — [DOI](https://doi.org/10.1137/23m156923x)
+- **[SOTA]** Nathan Glatt-Holtz, Vincent R. Martinez, Geordie Richards. *On the long-time statistical behavior of smooth solutions of the weakly damped, stochastically-driven KdV equation.* 2025. — [DOI](https://doi.org/10.1090/tran/9398)
 
 ## 10. Worked Example / Concrete Special Case
 

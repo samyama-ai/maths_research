@@ -4,10 +4,11 @@ title: "Halperin Conjecture"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Halperin Conjecture
@@ -89,13 +90,15 @@ Open: the same vanishing for an *arbitrary* evenly graded Artinian complete inte
 
 Every known proof supplies this only when the degree pattern is rigid enough to force the syzygy module into a range where duality kills it.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Commutative-algebra reformulation.** Interest in phrasing the conjecture as a statement about the module of syzygies of the Jacobian ideal / the Koszul homology of $(P_1,\dots,P_n)$, connecting to Lefschetz properties (weak and strong Lefschetz for Artinian complete intersections). Groups in Sweden (Stockholm/KTH), Japan (Hokkaido, Kyoto), and Belgium (UCLouvain, Félix's school) pursue this. *(frontier — verify)*
 - **Computer verification for $n=4,5$.** Systematic Gröbner-basis sweeps over generator-degree patterns with bounded socle degree, using Macaulay2/Singular, aiming either at a counterexample or at a proof template for $n=4$. *(frontier — verify)*
 - **Geometric consequences.** The conjecture is used as a hypothesis in positive-curvature and symmetry-rank arguments (Amann, Kapovitch, and collaborators): collapse for $F_0$ fibres yields Euler-characteristic and formality statements for total spaces of homogeneous fibrations.
 - **$B\mathrm{aut}_1$ and mapping spaces.** Work on rational homotopy of self-equivalence spaces (Smith, Yamaguchi, Gatsinzi) tests the conjecture by computing $\pi_*(B\mathrm{aut}_1 F)\otimes\mathbb{Q}$ for structured families.
 - **Extensions.** Variants for fibres with $\chi=0$, for non-simply-connected bases, and characteristic-$p$ analogues (where the statement is known to fail) delimit how much of the hypothesis is essential.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2026) on *On nonexistence of negative weight derivations on moduli algebras: Yau's conjecture* ([DOI](https://doi.org/10.4213/sm10201e)); and Prigge (2026) on *Tautological rings of fibrations* ([DOI](https://doi.org/10.2140/agt.2026.26.1565)).
 
 ## 8. Future Work
 
@@ -117,8 +120,10 @@ Every known proof supplies this only when the degree pattern is rigid enough to 
 - **[SOTA]** M. Markl. *Towards one conjecture on collapsing of the Serre spectral sequence.* Rendiconti del Circolo Matematico di Palermo, Serie II, Supplemento **22** (1990), 151–159.
 - **[Recent]** M. Amann, V. Kapovitch. *On fibrations with formal elliptic fibers.* Advances in Mathematics **231** (2012), 2048–2068. [DOI](https://doi.org/10.1016/j.aim.2012.07.022)
 - **[Survey]** G. Lupton. *Variations on a conjecture of Halperin.* In *Homotopy and Geometry*, Banach Center Publications **45**, Polish Academy of Sciences, 1998, 115–135. [DOI](https://doi.org/10.4064/-45-1-115-135)
-- **[Textbook]** Y. Félix, S. Halperin, J.-C. Thomas. *Rational Homotopy Theory.* Graduate Texts in Mathematics **205**, Springer, 2001 (Sections 32, 38–39).
-- **[Textbook]** Y. Félix, J. Oprea, D. Tanré. *Algebraic Models in Geometry.* Oxford Graduate Texts in Mathematics **17**, Oxford University Press, 2008.
+- **[Textbook]** Y. Félix, S. Halperin, J.-C. Thomas. *Rational Homotopy Theory.* Graduate Texts in Mathematics **205**, Springer, 2001 (Sections 32, 38–39). [DOI](https://doi.org/10.11606/d.45.2025.tde-23062025-163248)
+- **[Textbook]** Y. Félix, J. Oprea, D. Tanré. *Algebraic Models in Geometry.* Oxford Graduate Texts in Mathematics **17**, Oxford University Press, 2008. [DOI](https://doi.org/10.1093/oso/9780199206513.001.0001)
+- **[SOTA]** Bingyi Chen, Stephen Shing-Toung Yau. *On nonexistence of negative weight derivations on moduli algebras: Yau's conjecture.* 2026. — [DOI](https://doi.org/10.4213/sm10201e)
+- **[SOTA]** Nils Prigge. *Tautological rings of fibrations.* 2026. — [DOI](https://doi.org/10.2140/agt.2026.26.1565)
 
 ## 10. Worked Example / Concrete Special Case
 

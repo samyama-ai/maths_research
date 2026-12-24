@@ -4,10 +4,11 @@ title: "Approachability Ideal and the Approachable Free Subset Property"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Approachability Ideal and the Approachable Free Subset Property
@@ -79,12 +80,14 @@ For (A): ZFC gives *a* stationary approachable subset of $S^{\aleph_{\omega+1}}_
 
 For (B): the gap is quantitative. The upper bound is a measurable of large Mitchell order; the published lower bound is far weaker (inner models with many measurables). Closing it requires either a cheaper forcing for AFSP or a core-model induction that reads Mitchell order out of the failure of *every* capture sequence. Independently open: whether $\mathrm{AFSP}_{\vec\lambda}$ for one $\vec\lambda$ implies it for all.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Jerusalem (Ben-Neria and collaborators):** singular stationarity, tight stationarity, and extender-based methods; AFSP as a test principle for "how non-approachable can $\aleph_\omega$ be". Ongoing work on AFSP variants at $\aleph_{\omega_1}$ and at inaccessible limits. *(frontier — verify)*
 - **Inner-model side (Adolf, Schindler-school core-model induction):** raising the AFSP lower bound past $o(\kappa)=\kappa^{++}$ toward $\kappa^{+\omega}$. *(frontier — verify)*
 - **Reflection programme:** consequences of stationary reflection and of strong compactness at $\aleph_{\omega+1}$ for $I[\aleph_{\omega+1}]$, continuing Sharon–Viale.
 - **PCF-structural:** classifying which scales in $\prod_n\aleph_n$ are compatible with AFSP; the conjecture that AFSP implies the failure of "very good scale at $\aleph_\omega$" everywhere. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Matet (2024) on *Good points for scales (and more)* ([DOI](https://doi.org/10.1002/malq.202300034)).
 
 ## 8. Future Work
 
@@ -96,16 +99,17 @@ For (B): the gap is quantitative. The upper bound is a measurable of large Mitch
 
 ## 9. Key References
 
-- **[Foundational]** Saharon Shelah. *Cardinal Arithmetic.* Oxford Logic Guides 29, Oxford University Press, 1994.
-- **[Foundational]** Saharon Shelah. *On successors of singular cardinals.* In: Logic Colloquium '78, North-Holland, 1979, pp. 357–380.
+- **[Foundational]** Saharon Shelah. *Cardinal Arithmetic.* Oxford Logic Guides 29, Oxford University Press, 1994. [DOI](https://doi.org/10.1093/oso/9780198537854.001.0001)
+- **[Foundational]** Saharon Shelah. *On successors of singular cardinals.* In: Logic Colloquium '78, North-Holland, 1979, pp. 357–380. [DOI](https://doi.org/10.1016/s0049-237x(08)71635-5)
 - **[Foundational]** Peter Koepke. *The consistency strength of the free-subset property for $\omega_\omega$.* Journal of Symbolic Logic 49 (1984), 1198–1204.
-- **[Foundational]** Matthew Foreman, Menachem Magidor. *A very weak square principle.* Journal of Symbolic Logic 62 (1997), 175–196.
-- **[Structural]** James Cummings, Matthew Foreman, Menachem Magidor. *Canonical structure in the universe of set theory I.* Annals of Pure and Applied Logic 129 (2004), 211–243.
-- **[Survey]** Todd Eisworth. *Successors of singular cardinals.* In: Handbook of Set Theory (M. Foreman, A. Kanamori, eds.), Springer, 2010, pp. 1229–1350.
+- **[Foundational]** Matthew Foreman, Menachem Magidor. *A very weak square principle.* Journal of Symbolic Logic 62 (1997), 175–196. [DOI](https://doi.org/10.2307/2275738)
+- **[Structural]** James Cummings, Matthew Foreman, Menachem Magidor. *Canonical structure in the universe of set theory I.* Annals of Pure and Applied Logic 129 (2004), 211–243. [DOI](https://doi.org/10.1016/j.apal.2004.04.002)
+- **[Survey]** Todd Eisworth. *Successors of singular cardinals.* In: Handbook of Set Theory (M. Foreman, A. Kanamori, eds.), Springer, 2010, pp. 1229–1350. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_16)
 - **[SOTA]** William J. Mitchell. *$I[\omega_2]$ can be the nonstationary ideal on $\mathrm{Cof}(\omega_1)$.* Transactions of the American Mathematical Society 361 (2009), 561–601.
-- **[SOTA]** Assaf Sharon, Matteo Viale. *Some consequences of reflection on the approachability ideal.* Transactions of the American Mathematical Society 362 (2010), 4201–4212.
-- **[SOTA]** John Krueger. *Internal approachability and reflection.* Journal of Mathematical Logic 8 (2008), 23–39.
+- **[SOTA]** Assaf Sharon, Matteo Viale. *Some consequences of reflection on the approachability ideal.* Transactions of the American Mathematical Society 362 (2010), 4201–4212. [DOI](https://doi.org/10.1090/s0002-9947-10-04976-7)
+- **[SOTA]** John Krueger. *Internal approachability and reflection.* Journal of Mathematical Logic 8 (2008), 23–39. [DOI](https://doi.org/10.1142/s0219061308000701)
 - **[SOTA / Recent]** Dominik Adolf, Omer Ben-Neria. *The approachable free subset property at $\aleph_\omega$.* Preprint / journal version, 2021–2023. *(frontier — verify venue and exact bounds)*
+- **[SOTA]** Pierre Matet. *Good points for scales (and more).* 2024. — [DOI](https://doi.org/10.1002/malq.202300034)
 
 ## 10. Worked Example / Concrete Special Case
 

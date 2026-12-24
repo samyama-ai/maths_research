@@ -4,10 +4,11 @@ title: "Onsager Conjecture"
 topic: 06-pdes
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Onsager Conjecture
@@ -89,13 +90,15 @@ The unresolved boundary sits precisely at $\alpha = 1/3$:
 2. **Flexibility endpoint.** Is there a dissipative weak solution with $u \in C^{1/3}$ (or in $L^3_tB^{1/3}_{3,\infty}$)? Convex integration reaches $1/3-\varepsilon$ for every $\varepsilon>0$ but the parameter budget degenerates as $\varepsilon\to0$.
 3. **Physical Onsager.** Do Leray–Hopf solutions $u^\nu$ of Navier–Stokes with fixed smooth data satisfy $\limsup_{\nu\to0}\nu\int_0^T\|\nabla u^\nu\|_{L^2}^2 > 0$? Entirely open; the Euler-side flexibility results do **not** settle it.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Endpoint rigidity.** Work on refined Besov/Orlicz and Lorentz-type spaces, and on whether the local energy inequality plus $B^{1/3}_{3,\infty}$ forces $D(u)\ge 0$ rather than $D(u)=0$. Groups: Cheskidov and collaborators (UIC/Westlake), Shvydkoy (UIC), Drivas (Stony Brook).
 - **Anomalous dissipation for passive scalars.** Bruè–De Lellis (2023) and Armstrong–Vicol (2023, *Anomalous diffusion by fractal homogenization*) build velocity fields with genuine anomalous dissipation for advection–diffusion; these are the closest rigorous analogues of the physical conjecture. Extensions to the Navier–Stokes velocity itself are being pursued. *(frontier — verify)*
 - **Sharp intermittent thresholds.** Post-Novack–Vicol work aims at $L^p$-based Onsager exponents $1/p + 2/3$-type criteria and at removing the $L^1_t$ (rather than $C^0_t$) time regularity. Vicol (NYU/Yale), Novack (Purdue), Giri, Radu (Princeton/IAS lineage).
 - **Boundaries and physical domains.** Onsager-type criteria near walls, where the boundary layer contributes an extra dissipation term (Bardos–Titi–Wiedemann; Drivas–Nguyen).
 - **Other systems.** Onsager thresholds for SQG (Isett–Vicol), compressible and relativistic Euler, MHD (magnetic helicity has exponent $0$, not $1/3$), and hypodissipative Navier–Stokes.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Eyink (2024) on *Onsager's ‘ideal turbulence’ theory* ([DOI](https://doi.org/10.1017/jfm.2024.415)); and Giri et al. (2026) on *The L^3-based strong Onsager theorem* ([DOI](https://doi.org/10.4007/annals.2026.204.1.4)).
 
 ## 8. Future Work
 
@@ -107,19 +110,21 @@ The unresolved boundary sits precisely at $\alpha = 1/3$:
 
 ## 9. Key References
 
-- **[Foundational]** L. Onsager. *Statistical hydrodynamics.* Il Nuovo Cimento, Supplemento 6, 279–287, 1949.
-- **[Foundational]** P. Constantin, W. E, E. S. Titi. *Onsager's conjecture on the energy conservation for solutions of Euler's equation.* Communications in Mathematical Physics 165, 207–209, 1994.
+- **[Foundational]** L. Onsager. *Statistical hydrodynamics.* Il Nuovo Cimento, Supplemento 6, 279–287, 1949. [DOI](https://doi.org/10.1007/bf02780991)
+- **[Foundational]** P. Constantin, W. E, E. S. Titi. *Onsager's conjecture on the energy conservation for solutions of Euler's equation.* Communications in Mathematical Physics 165, 207–209, 1994. [DOI](https://doi.org/10.1007/bf02099744)
 - **[Foundational]** G. L. Eyink. *Energy dissipation without viscosity in ideal hydrodynamics I. Fourier analysis and local energy transfer.* Physica D 78, 222–240, 1994.
-- **[Foundational]** J. Duchon, R. Robert. *Inertial energy dissipation for weak solutions of incompressible Euler and Navier–Stokes equations.* Nonlinearity 13, 249–255, 2000.
-- **[SOTA]** A. Cheskidov, P. Constantin, S. Friedlander, R. Shvydkoy. *Energy conservation and Onsager's conjecture for the Euler equations.* Nonlinearity 21, 1233–1252, 2008.
+- **[Foundational]** J. Duchon, R. Robert. *Inertial energy dissipation for weak solutions of incompressible Euler and Navier–Stokes equations.* Nonlinearity 13, 249–255, 2000. [DOI](https://doi.org/10.1088/0951-7715/13/1/312)
+- **[SOTA]** A. Cheskidov, P. Constantin, S. Friedlander, R. Shvydkoy. *Energy conservation and Onsager's conjecture for the Euler equations.* Nonlinearity 21, 1233–1252, 2008. [DOI](https://doi.org/10.1088/0951-7715/21/6/005)
 - **[SOTA]** P. Isett. *A proof of Onsager's conjecture.* Annals of Mathematics 188(3), 871–963, 2018.
-- **[SOTA]** T. Buckmaster, C. De Lellis, L. Székelyhidi Jr., V. Vicol. *Onsager's conjecture for admissible weak solutions.* Communications on Pure and Applied Mathematics 72(2), 229–274, 2019.
-- **[SOTA]** M. Novack, V. Vicol. *An intermittent Onsager theorem.* Inventiones Mathematicae 233, 223–323, 2023.
+- **[SOTA]** T. Buckmaster, C. De Lellis, L. Székelyhidi Jr., V. Vicol. *Onsager's conjecture for admissible weak solutions.* Communications on Pure and Applied Mathematics 72(2), 229–274, 2019. [DOI](https://doi.org/10.1002/cpa.21781)
+- **[SOTA]** M. Novack, V. Vicol. *An intermittent Onsager theorem.* Inventiones Mathematicae 233, 223–323, 2023. [DOI](https://doi.org/10.1007/s00222-023-01185-6)
 - **[SOTA / Recent]** V. Giri, R.-O. Radu. *The 2D Onsager conjecture: a Newton–Nash iteration.* Inventiones Mathematicae 238, 691–768, 2024.
 - **[Earlier milestone]** T. Buckmaster, C. De Lellis, P. Isett, L. Székelyhidi Jr. *Anomalous dissipation for 1/5-Hölder Euler flows.* Annals of Mathematics 182(1), 127–172, 2015.
-- **[Survey]** C. De Lellis, L. Székelyhidi Jr. *On turbulence and geometry: from Nash to Onsager.* Notices of the AMS 66(5), 677–685, 2019.
-- **[Survey]** G. L. Eyink, K. R. Sreenivasan. *Onsager and the theory of hydrodynamic turbulence.* Reviews of Modern Physics 78, 87–135, 2006.
-- **[Book]** T. Buckmaster, V. Vicol. *Convex integration and phenomenologies in turbulence.* EMS Surveys in Mathematical Sciences 6, 173–263, 2019.
+- **[Survey]** C. De Lellis, L. Székelyhidi Jr. *On turbulence and geometry: from Nash to Onsager.* Notices of the AMS 66(5), 677–685, 2019. [DOI](https://doi.org/10.1090/noti1868)
+- **[Survey]** G. L. Eyink, K. R. Sreenivasan. *Onsager and the theory of hydrodynamic turbulence.* Reviews of Modern Physics 78, 87–135, 2006. [DOI](https://doi.org/10.1103/revmodphys.78.87)
+- **[Book]** T. Buckmaster, V. Vicol. *Convex integration and phenomenologies in turbulence.* EMS Surveys in Mathematical Sciences 6, 173–263, 2019. [DOI](https://doi.org/10.4171/emss/34)
+- **[SOTA]** Gregory L. Eyink. *Onsager's ‘ideal turbulence’ theory.* 2024. — [DOI](https://doi.org/10.1017/jfm.2024.415)
+- **[SOTA]** Vikram Giri, HyunjuVE Kwon, Matthew Novack. *The L^3-based strong Onsager theorem.* 2026. — [DOI](https://doi.org/10.4007/annals.2026.204.1.4)
 
 ## 10. Worked Example / Concrete Special Case
 

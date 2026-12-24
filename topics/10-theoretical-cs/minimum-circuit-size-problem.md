@@ -4,10 +4,11 @@ title: "Minimum Circuit Size Problem"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Minimum Circuit Size Problem
@@ -98,13 +99,15 @@ Proved: hardness for *multi-output*, *partial*, and *restricted-class* versions;
 
 Missing: a reduction $f$ from an $\mathsf{NP}$-complete language $L$ such that $x\in L \Rightarrow \mathrm{CC}(f(x)) \le s$ and $x\notin L \Rightarrow \mathrm{CC}(f(x)) > s$, where the *soundness* direction is a genuine circuit lower bound on an explicitly constructed truth table, and $f$ is *not* local (to evade Murray–Williams). The single crossing step is: **produce, in polynomial time from an $\mathsf{NP}$ instance, a total Boolean function whose circuit complexity is provably large in the "no" case.** Every current technique that certifies large $\mathrm{CC}$ does so either by counting (non-explicit) or by restriction/approximation methods that stall at $\mathsf{AC}^0[p]$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Meta-complexity school** (Hirahara, NII/Tokyo; Santhanam, Oxford; Oliveira, Warwick; Ilango, MIT/IAS; Ren, Berkeley). Central programme: derive $\mathsf{NP}$-hardness of gap versions and convert it into average-case hardness of $\mathsf{NP}$ and into cryptographic characterisations.
 - **Cryptography from meta-complexity.** Liu–Pass (FOCS 2020) show one-way functions exist iff time-bounded Kolmogorov complexity $K^t$ is mildly hard on average; Hirahara's "Capturing one-way functions via NP-hardness of meta-complexity" (STOC 2023) pushes this toward MCSP-style measures. Active work seeks an unconditional equivalence between OWF existence and average-case MCSP hardness. *(frontier — verify)*
 - **Learning connections.** Carmosino–Impagliazzo–Kabanets–Kolokolova give PAC learning from natural properties; MCSP algorithms would yield learners, and conversely hardness of learning is being used to constrain MCSP.
 - **Closing the total/partial gap.** Attempts to derandomize Hirahara's randomized reduction and to eliminate $\ast$ entries, e.g. via "robust" or error-tolerant circuit complexity measures. *(frontier — verify)*
 - **Oracle and proof-complexity barriers.** Systematic mapping of which relativizing or black-box techniques are ruled out (Hirahara–Watanabe).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hirahara et al. (2024) on *Beating Brute Force for Compression Problems* ([DOI](https://doi.org/10.1145/3618260.3649778)); and Hirahara et al. (2024) on *One-Way Functions and Zero Knowledge* ([DOI](https://doi.org/10.1145/3618260.3649701)).
 
 ## 8. Future Work
 
@@ -116,21 +119,23 @@ Missing: a reduction $f$ from an $\mathsf{NP}$-complete language $L$ such that $
 
 ## 9. Key References
 
-- **[Foundational]** B. A. Trakhtenbrot. *A Survey of Russian Approaches to Perebor (Brute-Force Searches) Algorithms.* Annals of the History of Computing, 6(4):384–400, 1984.
-- **[Foundational]** V. Kabanets, J.-Y. Cai. *Circuit Minimization Problem.* Proc. 32nd ACM Symposium on Theory of Computing (STOC), 2000.
-- **[Foundational]** A. Razborov, S. Rudich. *Natural Proofs.* Journal of Computer and System Sciences, 55(1):24–35, 1997.
-- **[Foundational]** E. Allender, H. Buhrman, M. Koucký, D. van Melkebeek, D. Ronneburger. *Power from Random Strings.* SIAM Journal on Computing, 35(6):1467–1493, 2006.
+- **[Foundational]** B. A. Trakhtenbrot. *A Survey of Russian Approaches to Perebor (Brute-Force Searches) Algorithms.* Annals of the History of Computing, 6(4):384–400, 1984. [DOI](https://doi.org/10.1109/mahc.1984.10036)
+- **[Foundational]** V. Kabanets, J.-Y. Cai. *Circuit Minimization Problem.* Proc. 32nd ACM Symposium on Theory of Computing (STOC), 2000. [DOI](https://doi.org/10.1145/335305.335314)
+- **[Foundational]** A. Razborov, S. Rudich. *Natural Proofs.* Journal of Computer and System Sciences, 55(1):24–35, 1997. [DOI](https://doi.org/10.1006/jcss.1997.1494)
+- **[Foundational]** E. Allender, H. Buhrman, M. Koucký, D. van Melkebeek, D. Ronneburger. *Power from Random Strings.* SIAM Journal on Computing, 35(6):1467–1493, 2006. [DOI](https://doi.org/10.1137/050628994)
 - **[Foundational]** C. Umans. *The Minimum Equivalent DNF Problem and Shortest Implicants.* Proc. 39th IEEE Symposium on Foundations of Computer Science (FOCS), 1998.
-- **[SOTA / Recent]** C. Murray, R. R. Williams. *On the (Non) NP-Hardness of Computing Circuit Complexity.* Theory of Computing, 13(4):1–22, 2017.
-- **[SOTA / Recent]** S. Hirahara. *Non-Black-Box Worst-Case to Average-Case Reductions within NP.* Proc. 59th IEEE Symposium on Foundations of Computer Science (FOCS), 2018.
-- **[SOTA / Recent]** R. Ilango, B. Loff, I. C. Oliveira. *NP-Hardness of Circuit Minimization for Multi-Output Functions.* Proc. 35th Computational Complexity Conference (CCC), 2020.
-- **[SOTA / Recent]** R. Ilango. *Constant Depth Formula and Partial Function Versions of MCSP are Hard.* Proc. 61st IEEE Symposium on Foundations of Computer Science (FOCS), 2020.
-- **[SOTA / Recent]** S. Hirahara. *NP-Hardness of Learning Programs and Partial MCSP.* Proc. 63rd IEEE Symposium on Foundations of Computer Science (FOCS), 2022.
-- **[SOTA / Recent]** Y. Liu, R. Pass. *On One-Way Functions and Kolmogorov Complexity.* Proc. 61st IEEE Symposium on Foundations of Computer Science (FOCS), 2020.
-- **[SOTA / Recent]** M. Cheraghchi, V. Kabanets, Z. Lu, D. Myrisiotis. *Circuit Lower Bounds for MCSP from Local Pseudorandom Generators.* Proc. 46th International Colloquium on Automata, Languages, and Programming (ICALP), 2019.
-- **[SOTA / Recent]** M. Saks, R. Santhanam. *Circuit Lower Bounds from NP-Hardness of MCSP under Turing Reductions.* Proc. 35th Computational Complexity Conference (CCC), 2020.
-- **[Survey]** E. Allender. *The New Complexity Landscape Around Circuit Minimization.* Proc. 14th International Conference on Language and Automata Theory and Applications (LATA), Springer LNCS, 2020.
-- **[Survey]** E. Allender, S. Hirahara. *New Insights on the (Non-)Hardness of Circuit Minimization and Related Problems.* ACM Transactions on Computation Theory, 11(4), 2019.
+- **[SOTA / Recent]** C. Murray, R. R. Williams. *On the (Non) NP-Hardness of Computing Circuit Complexity.* Theory of Computing, 13(4):1–22, 2017. [DOI](https://doi.org/10.4230/lipics.ccc.2015.365)
+- **[SOTA / Recent]** S. Hirahara. *Non-Black-Box Worst-Case to Average-Case Reductions within NP.* Proc. 59th IEEE Symposium on Foundations of Computer Science (FOCS), 2018. [DOI](https://doi.org/10.1109/focs.2018.00032)
+- **[SOTA / Recent]** R. Ilango, B. Loff, I. C. Oliveira. *NP-Hardness of Circuit Minimization for Multi-Output Functions.* Proc. 35th Computational Complexity Conference (CCC), 2020. [DOI](https://doi.org/10.4230/lipics.ccc.2020.22)
+- **[SOTA / Recent]** R. Ilango. *Constant Depth Formula and Partial Function Versions of MCSP are Hard.* Proc. 61st IEEE Symposium on Foundations of Computer Science (FOCS), 2020. [DOI](https://doi.org/10.1109/focs46700.2020.00047)
+- **[SOTA / Recent]** S. Hirahara. *NP-Hardness of Learning Programs and Partial MCSP.* Proc. 63rd IEEE Symposium on Foundations of Computer Science (FOCS), 2022. [DOI](https://doi.org/10.1109/focs54457.2022.00095)
+- **[SOTA / Recent]** Y. Liu, R. Pass. *On One-Way Functions and Kolmogorov Complexity.* Proc. 61st IEEE Symposium on Foundations of Computer Science (FOCS), 2020. [DOI](https://doi.org/10.1109/focs46700.2020.00118)
+- **[SOTA / Recent]** M. Cheraghchi, V. Kabanets, Z. Lu, D. Myrisiotis. *Circuit Lower Bounds for MCSP from Local Pseudorandom Generators.* Proc. 46th International Colloquium on Automata, Languages, and Programming (ICALP), 2019. [DOI](https://doi.org/10.1145/3404860)
+- **[SOTA / Recent]** M. Saks, R. Santhanam. *Circuit Lower Bounds from NP-Hardness of MCSP under Turing Reductions.* Proc. 35th Computational Complexity Conference (CCC), 2020. [DOI](https://doi.org/10.4230/lipics.ccc.2020.26)
+- **[Survey]** E. Allender. *The New Complexity Landscape Around Circuit Minimization.* Proc. 14th International Conference on Language and Automata Theory and Applications (LATA), Springer LNCS, 2020. [DOI](https://doi.org/10.1007/978-3-030-40608-0_1)
+- **[Survey]** E. Allender, S. Hirahara. *New Insights on the (Non-)Hardness of Circuit Minimization and Related Problems.* ACM Transactions on Computation Theory, 11(4), 2019. [DOI](https://doi.org/10.1145/3349616)
+- **[SOTA]** Shuichi Hirahara, Rahul Ilango, Ryan Williams. *Beating Brute Force for Compression Problems.* 2024. — [DOI](https://doi.org/10.1145/3618260.3649778)
+- **[SOTA]** Shuichi Hirahara, Mikito Nanashima. *One-Way Functions and Zero Knowledge.* 2024. — [DOI](https://doi.org/10.1145/3618260.3649701)
 
 ## 10. Worked Example / Concrete Special Case
 

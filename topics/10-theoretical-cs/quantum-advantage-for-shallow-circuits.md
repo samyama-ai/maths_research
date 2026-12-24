@@ -4,10 +4,11 @@ title: "Quantum Advantage for Shallow Circuits"
 topic: 10-theoretical-cs
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Quantum Advantage for Shallow Circuits
@@ -95,12 +96,14 @@ Wanted: the same with $\mathsf{AC}^0$ replaced by $\mathsf{AC}^0[p]$, $\mathsf{T
 
 The precise step: find a $\mathsf{QNC}^0$-computable relation whose valid-output set has *low-degree rigidity* — every $\mathbb{F}_p$-polynomial of degree $\mathrm{polylog}$ agrees with a valid output on at most $2^{-n^{\Omega(1)}}$ fraction of inputs — so that Razborov–Smolensky applies to relations. For $\mathsf{TC}^0$ no candidate technique exists; the gap there is co-extensive with the general circuit lower bound barrier (natural proofs, algebrization).
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **IBM Research / Waterloo (Bravyi, Gosset).** Noise-robust separations and matching classical simulation algorithms, mapping the exact depth/noise boundary.
 - **RWTH Aachen / Amsterdam (König, Coiteux-Roy, Caha).** 3D-local noisy shallow circuits versus unbounded fan-in classical circuits; pushing towards a 2D analogue. *(frontier — verify)*
 - **Simons Institute / MIT–Berkeley (Bene Watts, Parham, Grier, Schaeffer).** Sampling-task separations and relation-versus-$\mathsf{AC}^0[p]$ rigidity; the stated target is an unconditional $\mathsf{QNC}^0$ vs $\mathsf{AC}^0[2]$ separation. *(frontier — verify)*
 - **Experimental.** Small-instance 2D HLF and magic-square demonstrations on superconducting and trapped-ion devices; the open engineering question is reaching the $7/8$ threshold at $n$ large enough that no shallow classical circuit could match it. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Huang et al. (2024) on *Learning Shallow Quantum Circuits* ([DOI](https://doi.org/10.1145/3618260.3649722)); and Mele et al. (2026) on *Noise-induced shallow circuits and the absence of barren plateaus* ([DOI](https://doi.org/10.1038/s41567-026-03245-z)).
 
 ## 8. Future Work
 
@@ -112,19 +115,21 @@ The precise step: find a $\mathsf{QNC}^0$-computable relation whose valid-output
 
 ## 9. Key References
 
-- **[Foundational]** S. Bravyi, D. Gosset, R. König. *Quantum advantage with shallow circuits.* Science **362**(6412):308–311, 2018.
-- **[Foundational]** N. D. Mermin. *Simple unified form for the major no-hidden-variables theorems.* Physical Review Letters **65**:3373–3376, 1990.
-- **[Foundational]** A. Peres. *Incompatible results of quantum measurements.* Physics Letters A **151**:107–108, 1990.
-- **[Foundational]** B. Terhal, D. DiVincenzo. *Adaptive quantum computation, constant-depth quantum circuits and Arthur–Merlin games.* Quantum Information and Computation **4**(2):134–145, 2004.
-- **[SOTA / Recent]** A. Bene Watts, R. Kothari, L. Schaeffer, A. Tal. *Exponential separation between shallow quantum circuits and unbounded fan-in shallow classical circuits.* STOC 2019, pp. 515–526.
-- **[SOTA / Recent]** S. Bravyi, D. Gosset, R. König, M. Tomamichel. *Quantum advantage with noisy shallow circuits.* Nature Physics **16**:1040–1045, 2020.
+- **[Foundational]** S. Bravyi, D. Gosset, R. König. *Quantum advantage with shallow circuits.* Science **362**(6412):308–311, 2018. [DOI](https://doi.org/10.1126/science.aar3106)
+- **[Foundational]** N. D. Mermin. *Simple unified form for the major no-hidden-variables theorems.* Physical Review Letters **65**:3373–3376, 1990. [DOI](https://doi.org/10.1103/physrevlett.65.3373)
+- **[Foundational]** A. Peres. *Incompatible results of quantum measurements.* Physics Letters A **151**:107–108, 1990. [DOI](https://doi.org/10.1016/0375-9601(90)90172-k)
+- **[Foundational]** B. Terhal, D. DiVincenzo. *Adaptive quantum computation, constant-depth quantum circuits and Arthur–Merlin games.* Quantum Information and Computation **4**(2):134–145, 2004. [DOI](https://doi.org/10.26421/qic4.2-5)
+- **[SOTA / Recent]** A. Bene Watts, R. Kothari, L. Schaeffer, A. Tal. *Exponential separation between shallow quantum circuits and unbounded fan-in shallow classical circuits.* STOC 2019, pp. 515–526. [DOI](https://doi.org/10.1145/3313276.3316404)
+- **[SOTA / Recent]** S. Bravyi, D. Gosset, R. König, M. Tomamichel. *Quantum advantage with noisy shallow circuits.* Nature Physics **16**:1040–1045, 2020. [DOI](https://doi.org/10.1038/s41567-020-0948-z)
 - **[SOTA / Recent]** D. Grier, L. Schaeffer. *Interactive shallow Clifford circuits: quantum advantage against NC¹ and beyond.* STOC 2020.
-- **[SOTA / Recent]** F. Le Gall. *Average-case quantum advantage with shallow circuits.* CCC 2019, LIPIcs vol. 137.
-- **[SOTA / Recent]** M. Coudron, J. Stark, T. Vidick. *Trading locality for time: certifiable randomness from low-depth circuits.* Communications in Mathematical Physics **382**:49–86, 2021.
-- **[SOTA / Recent]** A. Bene Watts, N. Parham. *Unconditional quantum advantage for sampling with shallow circuits.* arXiv:2301.00995, 2023.
-- **[SOTA / Recent]** L. Caha, X. Coiteux-Roy, R. König. *A colossal advantage: 3D-local noisy shallow quantum circuits defeat unbounded fan-in classical circuits.* arXiv:2312.09209, 2023.
-- **[Survey]** A. Harrow, A. Montanaro. *Quantum computational supremacy.* Nature **549**:203–209, 2017.
+- **[SOTA / Recent]** F. Le Gall. *Average-case quantum advantage with shallow circuits.* CCC 2019, LIPIcs vol. 137. [DOI](https://doi.org/10.4230/lipics.ccc.2019.21)
+- **[SOTA / Recent]** M. Coudron, J. Stark, T. Vidick. *Trading locality for time: certifiable randomness from low-depth circuits.* Communications in Mathematical Physics **382**:49–86, 2021. [DOI](https://doi.org/10.1007/s00220-021-03963-w)
+- **[SOTA / Recent]** A. Bene Watts, N. Parham. *Unconditional quantum advantage for sampling with shallow circuits.* arXiv:2301.00995, 2023. [DOI](https://doi.org/10.22331/q-2026-08-12-2188)
+- **[SOTA / Recent]** L. Caha, X. Coiteux-Roy, R. König. *A colossal advantage: 3D-local noisy shallow quantum circuits defeat unbounded fan-in classical circuits.* arXiv:2312.09209, 2023. [DOI](https://doi.org/10.1038/s41467-026-76560-x)
+- **[Survey]** A. Harrow, A. Montanaro. *Quantum computational supremacy.* Nature **549**:203–209, 2017. [DOI](https://doi.org/10.1038/nature23458)
 - **[Survey]** J. Håstad. *Computational Limitations of Small-Depth Circuits.* MIT Press, 1987.
+- **[SOTA]** Hsin-Yuan Huang, Yunchao Liu, et al.. *Learning Shallow Quantum Circuits.* 2024. — [DOI](https://doi.org/10.1145/3618260.3649722)
+- **[SOTA]** Antonio Anna Mele, Armando Angrisani, et al.. *Noise-induced shallow circuits and the absence of barren plateaus.* 2026. — [DOI](https://doi.org/10.1038/s41567-026-03245-z)
 
 ## 10. Worked Example / Concrete Special Case
 

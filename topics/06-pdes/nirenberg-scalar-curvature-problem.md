@@ -4,10 +4,11 @@ title: "Nirenberg Prescribed Scalar Curvature Problem"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Nirenberg Prescribed Scalar Curvature Problem
@@ -91,13 +92,15 @@ Section 4 supplies **sufficient** conditions of the form "positive $K$, nondegen
 2. **The vanishing-degree case.** When the index count *equals* the excluded value, the degree is zero and both existence and nonexistence occur among such $K$. Distinguishing them requires an invariant finer than degree — none is known.
 3. **Necessity.** Nobody has produced a nonexistence mechanism beyond Kazdan–Warner and its refinements. Whether Kazdan–Warner-type identities plus a topological condition are *jointly* necessary and sufficient is entirely open, even for $n = 2$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Fractional and higher-order analogues.** Prescribing $Q$-curvature (the Paneitz operator, $n \ge 4$) and fractional scalar curvature for $(-\Delta)^s$ on $S^n$; blow-up analysis mirrors the classical case but positivity of Green's functions is the new obstacle. Active at Princeton, Rutgers, SISSA, and Chinese Academy of Sciences groups.
 - **Sharp blow-up analysis at critical flatness.** Attempts to push Y.Y. Li's degree theory to $\beta = n-2$ and $\beta \ge n$ using refined Pohozaev identities and non-radial expansions of bubbles. *(frontier — verify)*
 - **Multi-bubble gluing.** Lyapunov–Schmidt constructions producing solutions with prescribed numbers of concentration points at prescribed critical points of $K$; these give existence results *not* covered by any single degree formula.
 - **Compactness of the full solution set.** Whether the set of solutions for fixed generic $K$ is compact in $C^2$ — related to the (now known to fail in high dimension) compactness of the Yamabe problem solution set after Brendle and Brendle–Marques. *(frontier — verify)*
 - **Sign-changing and boundary versions.** Prescribed scalar curvature on manifolds with boundary (with prescribed mean curvature), and on non-compact and singular spaces.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Li et al. (2024) on *On the σκ -Nirenberg problem* ([DOI](https://doi.org/10.1353/ajm.2024.a917542)).
 
 ## 8. Future Work
 
@@ -109,21 +112,22 @@ Section 4 supplies **sufficient** conditions of the form "positive $K$, nondegen
 
 ## 9. Key References
 
-- **[Foundational]** J. L. Kazdan and F. W. Warner. *Curvature functions for compact 2-manifolds.* Annals of Mathematics, 99 (1974), 14–47.
-- **[Foundational]** J. L. Kazdan and F. W. Warner. *Scalar curvature and conformal deformation of Riemannian structure.* Journal of Differential Geometry, 10 (1975), 113–134.
+- **[Foundational]** J. L. Kazdan and F. W. Warner. *Curvature functions for compact 2-manifolds.* Annals of Mathematics, 99 (1974), 14–47. [DOI](https://doi.org/10.2307/1971012)
+- **[Foundational]** J. L. Kazdan and F. W. Warner. *Scalar curvature and conformal deformation of Riemannian structure.* Journal of Differential Geometry, 10 (1975), 113–134. [DOI](https://doi.org/10.4310/jdg/1214432678)
 - **[Foundational]** J. Moser. *On a nonlinear problem in differential geometry.* In *Dynamical Systems* (M. Peixoto, ed.), Academic Press, 1973, 273–280.
-- **[Foundational]** J. F. Escobar and R. M. Schoen. *Conformal metrics with prescribed scalar curvature.* Inventiones Mathematicae, 86 (1986), 243–254.
-- **[Foundational]** J.-P. Bourguignon and J.-P. Ezin. *Scalar curvature functions in a conformal class of metrics and conformal transformations.* Transactions of the American Mathematical Society, 301 (1987), 723–736.
+- **[Foundational]** J. F. Escobar and R. M. Schoen. *Conformal metrics with prescribed scalar curvature.* Inventiones Mathematicae, 86 (1986), 243–254. [DOI](https://doi.org/10.1007/bf01389071)
+- **[Foundational]** J.-P. Bourguignon and J.-P. Ezin. *Scalar curvature functions in a conformal class of metrics and conformal transformations.* Transactions of the American Mathematical Society, 301 (1987), 723–736. [DOI](https://doi.org/10.1090/s0002-9947-1987-0882712-7)
 - **[SOTA]** S.-Y. A. Chang and P. C. Yang. *Prescribing Gaussian curvature on $S^2$.* Acta Mathematica, 159 (1987), 215–259.
-- **[SOTA]** S.-Y. A. Chang and P. C. Yang. *Conformal deformation of metrics on $S^2$.* Journal of Differential Geometry, 27 (1988), 259–296.
-- **[SOTA]** A. Bahri and J.-M. Coron. *The scalar-curvature problem on the standard three-dimensional sphere.* Journal of Functional Analysis, 95 (1991), 106–172.
-- **[SOTA]** S.-Y. A. Chang, M. J. Gursky and P. C. Yang. *The scalar curvature equation on 2- and 3-spheres.* Calculus of Variations and PDE, 1 (1993), 205–229.
+- **[SOTA]** S.-Y. A. Chang and P. C. Yang. *Conformal deformation of metrics on $S^2$.* Journal of Differential Geometry, 27 (1988), 259–296. [DOI](https://doi.org/10.4310/jdg/1214441783)
+- **[SOTA]** A. Bahri and J.-M. Coron. *The scalar-curvature problem on the standard three-dimensional sphere.* Journal of Functional Analysis, 95 (1991), 106–172. [DOI](https://doi.org/10.1016/0022-1236(91)90026-2)
+- **[SOTA]** S.-Y. A. Chang, M. J. Gursky and P. C. Yang. *The scalar curvature equation on 2- and 3-spheres.* Calculus of Variations and PDE, 1 (1993), 205–229. [DOI](https://doi.org/10.1007/bf01191617)
 - **[SOTA]** Y. Y. Li. *Prescribing scalar curvature on $S^n$ and related problems, Part I.* Journal of Differential Equations, 120 (1995), 319–410.
 - **[SOTA]** Y. Y. Li. *Prescribing scalar curvature on $S^n$ and related problems, Part II: existence and compactness.* Communications on Pure and Applied Mathematics, 49 (1996), 541–597.
 - **[SOTA]** R. Schoen and D. Zhang. *Prescribed scalar curvature on the $n$-sphere.* Calculus of Variations and PDE, 4 (1996), 1–25.
-- **[Survey]** T. Aubin. *Some Nonlinear Problems in Riemannian Geometry.* Springer Monographs in Mathematics, Springer, 1998.
+- **[Survey]** T. Aubin. *Some Nonlinear Problems in Riemannian Geometry.* Springer Monographs in Mathematics, Springer, 1998. [DOI](https://doi.org/10.1007/978-3-662-13006-3)
 - **[Survey]** A. Ambrosetti and A. Malchiodi. *Perturbation Methods and Semilinear Elliptic Problems on $\mathbb{R}^n$.* Progress in Mathematics 240, Birkhäuser, 2006.
-- **[Survey]** S.-Y. A. Chang. *Non-linear Elliptic Equations in Conformal Geometry.* Zurich Lectures in Advanced Mathematics, European Mathematical Society, 2004.
+- **[Survey]** S.-Y. A. Chang. *Non-linear Elliptic Equations in Conformal Geometry.* Zurich Lectures in Advanced Mathematics, European Mathematical Society, 2004. [DOI](https://doi.org/10.4171/006)
+- **[SOTA]** YanYan Li, Luc Nguyen, Bo Wang. *On the σκ -Nirenberg problem.* 2024. — [DOI](https://doi.org/10.1353/ajm.2024.a917542)
 
 ## 10. Worked Example / Concrete Special Case
 

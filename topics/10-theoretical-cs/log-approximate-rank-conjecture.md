@@ -4,10 +4,11 @@ title: "Log-Approximate-Rank Conjecture"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Log-Approximate-Rank Conjecture
@@ -79,12 +80,14 @@ What is proven: $\log\mathrm{rank}_{1/3}(M_f)\le O(R(f))\le \tilde O(\sqrt{\math
 
 The gap is therefore **quantitative, not qualitative**: is $R(f)=\tilde O(\mathrm{rank}_{1/3}(M_f)^{1/4})$ the truth, or can $R(f)=\Theta(\sqrt{\mathrm{rank}_{1/3}})$ be forced? Closing it requires either (i) a communication protocol of cost $\mathrm{rank}_\varepsilon^{1/4+o(1)}$ for all total $f$, or (ii) a family with $R(f)\ge \mathrm{rank}_\varepsilon^{1/2-o(1)}$. Separately, the exact log-rank conjecture is untouched by CMS: $\mathrm{SINK}_m$ has Fourier sparsity $m\cdot 2^{m-1}=2^{\Theta(\sqrt n)}$, so $\log\mathrm{rank}(M_F)=\Theta(\sqrt n)=\Theta(R(F))$ — perfectly consistent with log-rank.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Optimal approximate-rank-vs-randomized separations.** Groups at Tata Institute (Chattopadhyay), CWI/QuSoft (de Wolf), and Toronto/Simons (Pitassi, Göös at EPFL) are pushing composed-function constructions past the $\mathrm{rank}^{1/4}$ barrier. *(frontier — verify)*
 - **Lifting theorems as the replacement paradigm.** Query-to-communication lifting (Raz–McKenzie, Göös–Pitassi–Watson, Chattopadhyay–Koucký–Loff–Mukhopadhyay) is now the default route to lower bounds that rank cannot certify; current work seeks lifting with *constant-size* gadgets, which would sharpen all separations by log factors. *(frontier — verify)*
 - **Restricted LARC.** Whether a polynomial relation holds for XOR functions of *low approximate degree*, or for functions with bounded $\mathbb{F}_2$-degree, remains actively studied; the $\mathrm{SINK}$ example has approximate degree $\Theta(\sqrt n)$, so it does not rule these out.
 - **Quantum side.** After Anshu–Boddu–Touchette, attention has moved to whether $Q^*(f)$ and $\log\mathrm{rank}_{1/3}$ are polynomially related for *communication-friendly* classes, and to information-cost characterizations of $Q^*$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hatami et al. (2024) on *Guest Column: Structure in Communication Complexity and Constant-Cost Complexity Classes* ([DOI](https://doi.org/10.1145/3654780.3654788)).
 
 ## 8. Future Work
 
@@ -97,17 +100,18 @@ The gap is therefore **quantitative, not qualitative**: is $R(f)=\tilde O(\mathr
 ## 9. Key References
 
 - **[Foundational]** L. Lovász, M. Saks. *Lattices, Möbius functions and communication complexity.* FOCS, 1988.
-- **[Foundational]** H. Buhrman, R. de Wolf. *Communication complexity lower bounds by polynomials.* IEEE Conference on Computational Complexity (CCC), 2001.
-- **[Foundational / Survey]** T. Lee, A. Shraibman. *Lower Bounds in Communication Complexity.* Foundations and Trends in Theoretical Computer Science, vol. 3, no. 4, 2009. (Statement of the log-approximate-rank conjecture.)
-- **[SOTA]** A. Chattopadhyay, N. S. Mande, S. Sherif. *The Log-Approximate-Rank Conjecture is False.* STOC 2019; Journal of the ACM, vol. 67, no. 4, 2020.
-- **[SOTA]** M. Sinha, R. de Wolf. *Exponential Separation between Quantum Communication and Logarithm of Approximate Rank.* FOCS, 2019.
-- **[SOTA]** A. Anshu, N. G. Boddu, D. Touchette. *Quantum Log-Approximate-Rank Conjecture is Also False.* FOCS, 2019.
-- **[SOTA]** S. Lovett. *Communication is bounded by root of rank.* Journal of the ACM, vol. 63, no. 1, 2016.
-- **[SOTA]** A. Gál, R. Syed. *Upper bounds on communication in terms of approximate rank.* Theory of Computing Systems, 2022.
-- **[Related]** M. Göös, T. Pitassi, T. Watson. *Deterministic Communication vs. Partition Number.* FOCS 2015; SIAM Journal on Computing, vol. 47, no. 6, 2018.
-- **[Related]** V. Grolmusz. *On the power of circuits with gates of low L1 norms.* Theoretical Computer Science, vol. 188, 1997.
-- **[Survey]** S. Lovett. *Recent advances on the log-rank conjecture in communication complexity.* Bulletin of the EATCS, no. 112, 2014.
-- **[Textbook]** A. Rao, A. Yehudayoff. *Communication Complexity and Applications.* Cambridge University Press, 2020.
+- **[Foundational]** H. Buhrman, R. de Wolf. *Communication complexity lower bounds by polynomials.* IEEE Conference on Computational Complexity (CCC), 2001. [DOI](https://doi.org/10.1109/ccc.2001.933879)
+- **[Foundational / Survey]** T. Lee, A. Shraibman. *Lower Bounds in Communication Complexity.* Foundations and Trends in Theoretical Computer Science, vol. 3, no. 4, 2009. (Statement of the log-approximate-rank conjecture.). [DOI](https://doi.org/10.1561/0400000040)
+- **[SOTA]** A. Chattopadhyay, N. S. Mande, S. Sherif. *The Log-Approximate-Rank Conjecture is False.* STOC 2019; Journal of the ACM, vol. 67, no. 4, 2020. [DOI](https://doi.org/10.1145/3396695)
+- **[SOTA]** M. Sinha, R. de Wolf. *Exponential Separation between Quantum Communication and Logarithm of Approximate Rank.* FOCS, 2019. [DOI](https://doi.org/10.1109/focs.2019.00062)
+- **[SOTA]** A. Anshu, N. G. Boddu, D. Touchette. *Quantum Log-Approximate-Rank Conjecture is Also False.* FOCS, 2019. [DOI](https://doi.org/10.1109/focs.2019.00063)
+- **[SOTA]** S. Lovett. *Communication is bounded by root of rank.* Journal of the ACM, vol. 63, no. 1, 2016. [DOI](https://doi.org/10.1145/2724704)
+- **[SOTA]** A. Gál, R. Syed. *Upper bounds on communication in terms of approximate rank.* Theory of Computing Systems, 2022. [DOI](https://doi.org/10.1007/978-3-030-79416-3_7)
+- **[Related]** M. Göös, T. Pitassi, T. Watson. *Deterministic Communication vs. Partition Number.* FOCS 2015; SIAM Journal on Computing, vol. 47, no. 6, 2018. [DOI](https://doi.org/10.1137/16m1059369)
+- **[Related]** V. Grolmusz. *On the power of circuits with gates of low L1 norms.* Theoretical Computer Science, vol. 188, 1997. [DOI](https://doi.org/10.1016/s0304-3975(96)00290-3)
+- **[Survey]** S. Lovett. *Recent advances on the log-rank conjecture in communication complexity.* Bulletin of the EATCS, no. 112, 2014. [arXiv:1403.8106](https://arxiv.org/abs/1403.8106)
+- **[Textbook]** A. Rao, A. Yehudayoff. *Communication Complexity and Applications.* Cambridge University Press, 2020. [DOI](https://doi.org/10.1017/9781108671644)
+- **[SOTA]** Hamed Hatami, Pooya Hatami. *Guest Column: Structure in Communication Complexity and Constant-Cost Complexity Classes.* 2024. — [DOI](https://doi.org/10.1145/3654780.3654788)
 
 ## 10. Worked Example / Concrete Special Case
 

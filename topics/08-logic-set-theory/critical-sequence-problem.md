@@ -4,10 +4,11 @@ title: "Critical Sequence Problem"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Critical Sequence Problem
@@ -100,17 +101,17 @@ The precise missing step is a **finitary surrogate for elementarity**. Laver's a
 
 ## 9. Key References
 
-- **[Foundational]** Richard Laver. *The left distributive law and the freeness of an algebra of elementary embeddings.* Advances in Mathematics 91 (1992), 209–231.
+- **[Foundational]** Richard Laver. *The left distributive law and the freeness of an algebra of elementary embeddings.* Advances in Mathematics 91 (1992), 209–231. [DOI](https://doi.org/10.1016/0001-8708(92)90016-e)
 - **[Foundational]** Richard Laver. *On the algebra of elementary embeddings of a rank into itself.* Advances in Mathematics 110 (1995), 334–346.
-- **[Foundational]** Richard Laver. *Braid group actions on left distributive structures, and well orderings in the braid groups.* Journal of Pure and Applied Algebra 108 (1996), 81–98.
-- **[SOTA]** Randall Dougherty. *Critical points in an algebra of elementary embeddings.* Annals of Pure and Applied Logic 65 (1993), 211–241.
-- **[SOTA]** Randall Dougherty and Thomas Jech. *Finite left-distributive algebras and embedding algebras.* Advances in Mathematics 130 (1997), 201–241.
-- **[SOTA]** Patrick Dehornoy. *Braid groups and left distributive operations.* Transactions of the American Mathematical Society 345 (1994), 115–150.
-- **[Survey]** Patrick Dehornoy. *Braids and Self-Distributivity.* Progress in Mathematics 192, Birkhäuser, 2000.
-- **[Survey]** Patrick Dehornoy. *Elementary embeddings and algebra.* In: M. Foreman, A. Kanamori (eds.), Handbook of Set Theory, Springer, 2010, pp. 737–774.
+- **[Foundational]** Richard Laver. *Braid group actions on left distributive structures, and well orderings in the braid groups.* Journal of Pure and Applied Algebra 108 (1996), 81–98. [DOI](https://doi.org/10.1016/0022-4049(95)00147-6)
+- **[SOTA]** Randall Dougherty. *Critical points in an algebra of elementary embeddings.* Annals of Pure and Applied Logic 65 (1993), 211–241. [DOI](https://doi.org/10.1016/0168-0072(93)90012-3)
+- **[SOTA]** Randall Dougherty and Thomas Jech. *Finite left-distributive algebras and embedding algebras.* Advances in Mathematics 130 (1997), 201–241. [DOI](https://doi.org/10.1006/aima.1997.1655)
+- **[SOTA]** Patrick Dehornoy. *Braid groups and left distributive operations.* Transactions of the American Mathematical Society 345 (1994), 115–150. [DOI](https://doi.org/10.1090/s0002-9947-1994-1214782-4)
+- **[Survey]** Patrick Dehornoy. *Braids and Self-Distributivity.* Progress in Mathematics 192, Birkhäuser, 2000. [DOI](https://doi.org/10.1007/978-3-0348-8442-6)
+- **[Survey]** Patrick Dehornoy. *Elementary embeddings and algebra.* In: M. Foreman, A. Kanamori (eds.), Handbook of Set Theory, Springer, 2010, pp. 737–774. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_12)
 - **[Survey]** Akihiro Kanamori. *The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings.* 2nd ed., Springer, 2003.
-- **[Related]** Aleš Drápal. *Persistence of cyclic left distributive algebras.* Journal of Pure and Applied Algebra 105 (1995), 137–165.
-- **[Related]** Aleš Drápal. *Finite left distributive algebras with one generator.* Journal of Pure and Applied Algebra 121 (1997), 233–251.
+- **[Related]** Aleš Drápal. *Persistence of cyclic left distributive algebras.* Journal of Pure and Applied Algebra 105 (1995), 137–165. [DOI](https://doi.org/10.1016/0022-4049(94)00142-1)
+- **[Related]** Aleš Drápal. *Finite left distributive algebras with one generator.* Journal of Pure and Applied Algebra 121 (1997), 233–251. [DOI](https://doi.org/10.1016/s0022-4049(96)00071-0)
 
 ## 10. Worked Example / Concrete Special Case
 

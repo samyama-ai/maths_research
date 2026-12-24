@@ -4,10 +4,11 @@ title: "Stochastic Six-Vertex and Colored Interacting Particle System Symmetry"
 topic: 09-probability
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Stochastic Six-Vertex and Colored Interacting Particle System Symmetry
@@ -98,7 +99,7 @@ Proven: shift- and flip-invariance for *stochastic* colored vertex models built 
 
 Crossing the gap means producing an invariance principle at the level of the limiting object, not the lattice model.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **MIT / Columbia (Borodin, Corwin, Aggarwal).** Colored fermionic vertex models and their symmetric-function counterparts (LLT, nonsymmetric Macdonald) as the algebraic home of the identities.
 - **UCLA / Michigan (Galashin, Pylyavskyy).** Combinatorial extensions to higher-spin and to affine-crystal-based vertex models; cyclic symmetries of the colored height function.
@@ -106,6 +107,8 @@ Crossing the gap means producing an invariance principle at the level of the lim
 - **Stanford / Ohio State (He).** Half-space integrable models, Pfaffian analogues of shift-invariance and their Schur-process interpretation.
 - **Bonn / Wisconsin (Bufetov, Korotkikh, Seppäläinen).** Local relations for observables of colored models; shift-invariance for the Beta random walk in random environment and stationary polymers. *(frontier — verify)*
 - Reported but unconfirmed: an extension of flip-invariance to the elliptic (dynamic) stochastic six-vertex model. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhang (2024) on *Cutoff profile of the Metropolis biased card shuffling* ([DOI](https://doi.org/10.1214/23-aop1668)); and Aggarwal et al. (2026) on *Scaling limit of the colored ASEP and stochastic six-vertex models* ([DOI](https://doi.org/10.5802/pmihes.33)).
 
 ## 8. Future Work
 
@@ -117,19 +120,21 @@ Crossing the gap means producing an invariance principle at the level of the lim
 
 ## 9. Key References
 
-- **[Foundational]** L.-H. Gwa, H. Spohn. *Six-vertex model, roughened surfaces, and an asymmetric spin Hamiltonian.* Physical Review Letters 68 (1992), 725–728.
-- **[Foundational]** A. Borodin, I. Corwin, V. Gorin. *Stochastic six-vertex model.* Duke Mathematical Journal 165 (2016), 563–624.
-- **[Foundational]** G. Amir, O. Angel, B. Valkó. *The TASEP speed process.* Annals of Probability 39 (2011), 1205–1242.
-- **[SOTA]** A. Borodin, V. Gorin, M. Wheeler. *Shift-invariance for vertex models and polymers.* Proceedings of the London Mathematical Society 124 (2022), 182–299.
-- **[SOTA]** P. Galashin. *Symmetries of stochastic colored vertex models.* Annals of Probability 49 (2021), 2175–2219.
-- **[SOTA]** D. Dauvergne. *Hidden invariance of last passage percolation and directed polymers.* Annals of Probability 50 (2022), 18–60.
-- **[SOTA]** A. Borodin, A. Bufetov. *Color-position symmetry in interacting particle systems.* Annals of Probability 49 (2021), 1607–1632.
+- **[Foundational]** L.-H. Gwa, H. Spohn. *Six-vertex model, roughened surfaces, and an asymmetric spin Hamiltonian.* Physical Review Letters 68 (1992), 725–728. [DOI](https://doi.org/10.1103/physrevlett.68.725)
+- **[Foundational]** A. Borodin, I. Corwin, V. Gorin. *Stochastic six-vertex model.* Duke Mathematical Journal 165 (2016), 563–624. [DOI](https://doi.org/10.1215/00127094-3166843)
+- **[Foundational]** G. Amir, O. Angel, B. Valkó. *The TASEP speed process.* Annals of Probability 39 (2011), 1205–1242. [DOI](https://doi.org/10.1214/10-aop561)
+- **[SOTA]** A. Borodin, V. Gorin, M. Wheeler. *Shift-invariance for vertex models and polymers.* Proceedings of the London Mathematical Society 124 (2022), 182–299. [DOI](https://doi.org/10.1112/plms.12427)
+- **[SOTA]** P. Galashin. *Symmetries of stochastic colored vertex models.* Annals of Probability 49 (2021), 2175–2219. [DOI](https://doi.org/10.1214/20-aop1502)
+- **[SOTA]** D. Dauvergne. *Hidden invariance of last passage percolation and directed polymers.* Annals of Probability 50 (2022), 18–60. [DOI](https://doi.org/10.1214/21-aop1527)
+- **[SOTA]** A. Borodin, A. Bufetov. *Color-position symmetry in interacting particle systems.* Annals of Probability 49 (2021), 1607–1632. [DOI](https://doi.org/10.1214/20-aop1463)
 - **[SOTA]** A. Bufetov, S. Korotkikh. *Observables of stochastic colored vertex models and local relation.* Communications in Mathematical Physics 386 (2021), 1881–1936.
-- **[SOTA]** A. Bufetov, V. Gorin, D. Romik. *Absorbing time asymptotics in the oriented swap process.* Annals of Applied Probability 32 (2022), 753–763.
-- **[Recent]** L. Zhang. *Shift-invariance of the colored TASEP and finishing times of the oriented swap process.* arXiv:2107.03874, 2021.
-- **[Recent]** J. He. *Shift invariance of half space integrable models.* arXiv:2205.13029, 2022.
+- **[SOTA]** A. Bufetov, V. Gorin, D. Romik. *Absorbing time asymptotics in the oriented swap process.* Annals of Applied Probability 32 (2022), 753–763. [DOI](https://doi.org/10.1214/21-aap1695)
+- **[Recent]** L. Zhang. *Shift-invariance of the colored TASEP and finishing times of the oriented swap process.* Adv. Math. 415, 2023 ([arXiv:2107.06350](https://arxiv.org/abs/2107.06350)) — [DOI](https://doi.org/10.1016/j.aim.2023.108884).
+- **[Recent]** J. He. *Shift invariance of half space integrable models.* arXiv:2205.13029, 2022. [DOI](https://doi.org/10.1007/s00440-025-01358-9)
 - **[Survey]** A. Borodin, M. Wheeler. *Colored stochastic vertex models and their spectral theory.* Astérisque 437, Société Mathématique de France, 2022.
-- **[Survey]** I. Corwin. *The Kardar–Parisi–Zhang equation and universality class.* Random Matrices: Theory and Applications 1 (2012), 1130001.
+- **[Survey]** I. Corwin. *The Kardar–Parisi–Zhang equation and universality class.* Random Matrices: Theory and Applications 1 (2012), 1130001. [DOI](https://doi.org/10.1142/9789814449243_0007)
+- **[SOTA]** Lingfu Zhang. *Cutoff profile of the Metropolis biased card shuffling.* 2024. — [DOI](https://doi.org/10.1214/23-aop1668)
+- **[SOTA]** Amol Aggarwal, Ivan Corwin, Milind Hegde. *Scaling limit of the colored ASEP and stochastic six-vertex models.* 2026. — [DOI](https://doi.org/10.5802/pmihes.33)
 
 ## 10. Worked Example / Concrete Special Case
 

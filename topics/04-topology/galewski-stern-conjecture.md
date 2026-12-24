@@ -4,10 +4,11 @@ title: "Galewski-Stern Conjecture"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Galewski-Stern Conjecture
@@ -81,13 +82,15 @@ The exact mathematical barrier that Manolescu crossed was the construction of a 
 
 By successfully defining $\mathit{SWF}(Y)$ (a stable equivariant homotopy type) and applying $\text{Pin}(2)$-equivariant $K$-theory, Manolescu extracted $\beta(Y)$. If a Galewski-Stern candidate $Y$ existed, property (2) dictates that $\beta(Y \\# Y) = \beta(Y) + \beta(Y) = 2\beta(Y)$. If $2[Y] = 0$ in $\Theta^3_H$, then $Y \\# Y \sim S^3$, so $\beta(Y \\# Y) = 0$, implying $\beta(Y) = 0$. But property (3) requires $\beta(Y) \equiv 1 \pmod 2$, yielding an immediate contradiction ($0 \equiv 1 \pmod 2$).
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 With the Triangulation Conjecture disproved, research has pivoted toward the structural mysteries of the homology cobordism group $\Theta^3_H$ and applications of $\text{Pin}(2)$-equivariant homology.
 - **Torsion in $\Theta^3_H$:** It remains a major open question whether $\Theta^3_H$ contains *any* torsion elements whatsoever. Manolescu’s result specifically rules out 2-torsion with $\mu=1$, but the existence of $p$-torsion (for any prime $p$) or 2-torsion with $\mu=0$ is strictly unknown. `*(frontier — verify)*`
 - **Subgroups and Filtrations:** Researchers (e.g., Dai, Hom, Stoffregen, Truong) are extensively studying the structure of $\Theta^3_H$ using involutive Heegaard Floer homology (a completely algebraic analogue of $\text{Pin}(2)$ Floer homology), discovering infinite-rank direct summands and defining new filtrations.
 - **Topological vs. Smooth:** Investigating the precise difference between the smooth homology cobordism group $\Theta^3_H$ and the topological homology cobordism group $\Theta^3_{H, \text{top}}$. 
 - **Higher Dimensions:** Classifying the exact set of non-triangulable manifolds. Since the obstruction relies on the Kirby-Siebenmann class mapping to a specific element in the non-split sequence, characterizing manifolds where $\kappa(M) \neq 0$ and how they definitively fail to triangulate is an active area.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hendricks et al. (2026) on *Surgery Exact Triangles in Involutive Heegaard Floer Homology* ([DOI](https://doi.org/10.1090/memo/1645)).
 
 ## 8. Future Work
 
@@ -99,10 +102,11 @@ Leading mathematicians suggest several pathways following the resolution of the 
 ## 9. Key References
 
 - **[Foundational]** Galewski, D., & Stern, R. *Classification of simplicial triangulations of topological manifolds*. Annals of Mathematics, 111(1), 1-34, 1980. [DOI](https://doi.org/10.2307/1971215)
-- **[Foundational]** Matumoto, T. *Triangulation of manifolds*. Algebraic and Geometric Topology (Proc. Sympos. Pure Math., Stanford Univ., Stanford, Calif., 1976), Part 2, pp. 3–6, Proc. Sympos. Pure Math., XXXII, Amer. Math. Soc., Providence, R.I., 1978.
+- **[Foundational]** Matumoto, T. *Triangulation of manifolds*. Algebraic and Geometric Topology (Proc. Sympos. Pure Math., Stanford Univ., Stanford, Calif., 1976), Part 2, pp. 3–6, Proc. Sympos. Pure Math., XXXII, Amer. Math. Soc., Providence, R.I., 1978. [DOI](https://doi.org/10.1090/pspum/032.2/520517)
 - **[SOTA / Recent]** Manolescu, C. *Pin(2)-equivariant Seiberg–Witten Floer homology and the Triangulation Conjecture*. Journal of the American Mathematical Society, 29(1), 147-176, 2016. [DOI](https://doi.org/10.1090/jams829)
 - **[SOTA / Recent]** Hendricks, K., & Manolescu, C. *Involutive Heegaard Floer homology*. Duke Mathematical Journal, 166(7), 1211-1299, 2017. [DOI](https://doi.org/10.1215/00127094-3793141)
-- **[Survey]** Manolescu, C. *Triangulation of manifolds*. Notices of the American Mathematical Society, 61(11), 1339-1341, 2014.
+- **[Survey]** Manolescu, C. *Triangulation of manifolds*. Notices of the American Mathematical Society, 61(11), 1339-1341, 2014. [arXiv:1310.7644](https://arxiv.org/abs/1310.7644)
+- **[SOTA]** Kristen Hendricks, Jennifer Hom, et al.. *Surgery Exact Triangles in Involutive Heegaard Floer Homology.* 2026. — [DOI](https://doi.org/10.1090/memo/1645)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Cahn Hilliard Droplet Formation"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cahn–Hilliard Droplet Formation
@@ -125,7 +126,7 @@ The precise missing step is a **quantitative rigidity/structure theorem**: show 
 
 - **[Foundational]** J. W. Cahn and J. E. Hilliard. *Free Energy of a Nonuniform System. I. Interfacial Free Energy.* Journal of Chemical Physics **28**, 258–267, 1958. [DOI](https://doi.org/10.1063/1.1744102)
 - **[Foundational]** I. M. Lifshitz and V. V. Slyozov. *The kinetics of precipitation from supersaturated solid solutions.* Journal of Physics and Chemistry of Solids **19**, 35–50, 1961. [DOI](https://doi.org/10.1016/0022-3697(61)90054-3)
-- **[Foundational]** C. M. Elliott and Zheng Songmu. *On the Cahn–Hilliard equation.* Archive for Rational Mechanics and Analysis **96**, 339–357, 1986.
+- **[Foundational]** C. M. Elliott and Zheng Songmu. *On the Cahn–Hilliard equation.* Archive for Rational Mechanics and Analysis **96**, 339–357, 1986. [DOI](https://doi.org/10.1007/bf00251803)
 - **[Foundational]** R. L. Pego. *Front migration in the nonlinear Cahn–Hilliard equation.* Proceedings of the Royal Society of London A **422**, 261–278, 1989. [DOI](https://doi.org/10.1098/rspa.1989.0027)
 - **[Foundational]** L. Modica. *The gradient theory of phase transitions and the minimal interface criterion.* Archive for Rational Mechanics and Analysis **98**, 123–142, 1987. [DOI](https://doi.org/10.1007/bf00251230)
 - **[SOTA]** N. D. Alikakos, P. W. Bates and X. Chen. *Convergence of the Cahn–Hilliard equation to the Hele-Shaw model.* Archive for Rational Mechanics and Analysis **128**, 165–205, 1994. [DOI](https://doi.org/10.1007/bf00375025)
@@ -139,7 +140,7 @@ The precise missing step is a **quantitative rigidity/structure theorem**: show 
 - **[SOTA]** S. Maier-Paape and T. Wanner. *Spinodal decomposition for the Cahn–Hilliard equation in higher dimensions.* Archive for Rational Mechanics and Analysis **151**, 187–219, 2000. [DOI](https://doi.org/10.1007/s002050050196)
 - **[SOTA]** J. Fischer, S. Hensel, T. Laux and T. M. Simon. *The local structure of the energy landscape in multiphase mean curvature flow: weak–strong uniqueness and stability of evolutions.* (relative-entropy method; see also Fischer–Hensel, ARMA 2020.)
 - **[Survey]** A. Novick-Cohen. *The Cahn–Hilliard equation.* In *Handbook of Differential Equations: Evolutionary Equations*, Vol. 4, Elsevier, 2008.
-- **[Survey]** A. Miranville. *The Cahn–Hilliard Equation: Recent Advances and Applications.* CBMS-NSF Regional Conference Series in Applied Mathematics **95**, SIAM, 2019.
+- **[Survey]** A. Miranville. *The Cahn–Hilliard Equation: Recent Advances and Applications.* CBMS-NSF Regional Conference Series in Applied Mathematics **95**, SIAM, 2019. [DOI](https://doi.org/10.1137/1.9781611975925)
 
 ## 10. Worked Example / Concrete Special Case
 

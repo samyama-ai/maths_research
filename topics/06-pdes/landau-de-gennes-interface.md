@@ -4,10 +4,11 @@ title: "Landau-de Gennes Isotropic-Nematic Interface"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Landau-de Gennes Isotropic-Nematic Interface
@@ -108,21 +109,21 @@ The precise missing step is a **global reduction lemma**: show that any minimize
 
 ## 9. Key References
 
-- **[Foundational]** P. G. de Gennes and J. Prost. *The Physics of Liquid Crystals*, 2nd ed. Oxford University Press, 1993.
-- **[Foundational]** J. L. Ericksen. *Liquid crystals with variable degree of orientation.* Archive for Rational Mechanics and Analysis 113 (1991), 97–120.
-- **[Foundational]** E. G. Virga. *Variational Theories for Liquid Crystals.* Chapman & Hall, 1994.
-- **[Physics]** P. Sheng. *Boundary-layer phase transition in nematic liquid crystals.* Physical Review A 26 (1982), 1610–1617.
+- **[Foundational]** P. G. de Gennes and J. Prost. *The Physics of Liquid Crystals*, 2nd ed. Oxford University Press, 1993. [DOI](https://doi.org/10.1093/oso/9780198520245.001.0001)
+- **[Foundational]** J. L. Ericksen. *Liquid crystals with variable degree of orientation.* Archive for Rational Mechanics and Analysis 113 (1991), 97–120. [DOI](https://doi.org/10.1007/bf00380413)
+- **[Foundational]** E. G. Virga. *Variational Theories for Liquid Crystals.* Chapman & Hall, 1994. [DOI](https://doi.org/10.1007/978-1-4899-2867-2)
+- **[Physics]** P. Sheng. *Boundary-layer phase transition in nematic liquid crystals.* Physical Review A 26 (1982), 1610–1617. [DOI](https://doi.org/10.1103/physreva.26.1610)
 - **[Experiment]** S. Faetti and V. Palleschi. *Nematic-isotropic interface of some members of the homologous series of 4-cyano-4'-(n-alkyl)biphenyl liquid crystals.* Physical Review A 30 (1984), 3241–3251.
-- **[Physics]** V. Popa-Nita, T. J. Sluckin and A. A. Wheeler. *Statics and kinetics at the nematic-isotropic interface: effects of biaxiality.* Journal de Physique II (France) 7 (1997), 1225–1243.
-- **[Foundational]** A. Majumdar and A. Zarnescu. *Landau–De Gennes theory of nematic liquid crystals: the Oseen–Frank limit and beyond.* Archive for Rational Mechanics and Analysis 196 (2010), 227–280.
+- **[Physics]** V. Popa-Nita, T. J. Sluckin and A. A. Wheeler. *Statics and kinetics at the nematic-isotropic interface: effects of biaxiality.* Journal de Physique II (France) 7 (1997), 1225–1243. [DOI](https://doi.org/10.1051/jp2:1997183)
+- **[Foundational]** A. Majumdar and A. Zarnescu. *Landau–De Gennes theory of nematic liquid crystals: the Oseen–Frank limit and beyond.* Archive for Rational Mechanics and Analysis 196 (2010), 227–280. [DOI](https://doi.org/10.1007/s00205-009-0249-2)
 - **[Foundational]** J. M. Ball and A. Majumdar. *Nematic liquid crystals: from Maier-Saupe to a continuum theory.* Molecular Crystals and Liquid Crystals 525 (2010), 1–11.
-- **[SOTA]** X. Lamy. *Uniaxial symmetry in nematic liquid crystals.* Annales de l'Institut Henri Poincaré C, Analyse Non Linéaire 32 (2015), 1125–1144.
-- **[SOTA]** J. Park, W. Wang, P. Zhang and Z. Zhang. *On minimizers for the isotropic–nematic interface problem.* Calculus of Variations and Partial Differential Equations 56 (2017), article 41.
+- **[SOTA]** X. Lamy. *Uniaxial symmetry in nematic liquid crystals.* Annales de l'Institut Henri Poincaré C, Analyse Non Linéaire 32 (2015), 1125–1144. [DOI](https://doi.org/10.1016/j.anihpc.2014.05.006)
+- **[SOTA]** J. Park, W. Wang, P. Zhang and Z. Zhang. *On minimizers for the isotropic–nematic interface problem.* Calculus of Variations and Partial Differential Equations 56 (2017), article 41. [DOI](https://doi.org/10.1007/s00526-017-1131-y)
 - **[SOTA]** M. Fei, W. Wang, P. Zhang and Z. Zhang. *Dynamics of the nematic-isotropic sharp interface for the liquid crystal flow.* SIAM Journal on Applied Mathematics 75 (2015), 1700–1724.
 - **[SOTA]** D. Golovaty, M. Novack, P. Sternberg and R. Venkatraman. *A model problem for nematic-isotropic transitions with highly disparate elastic constants.* Archive for Rational Mechanics and Analysis 236 (2020), 1739–1805.
 - **[Related]** D. Golovaty and A. Montero. *On minimizers of a Landau–de Gennes energy functional on planar domains.* Archive for Rational Mechanics and Analysis 213 (2014), 447–490.
-- **[Classical]** L. Modica. *The gradient theory of phase transitions and the minimal interface criterion.* Archive for Rational Mechanics and Analysis 98 (1987), 123–142.
-- **[Survey]** W. Wang, P. Zhang and Z. Zhang. *Modelling and computation of liquid crystals.* Acta Numerica 30 (2021), 765–851.
+- **[Classical]** L. Modica. *The gradient theory of phase transitions and the minimal interface criterion.* Archive for Rational Mechanics and Analysis 98 (1987), 123–142. [DOI](https://doi.org/10.1007/bf00251230)
+- **[Survey]** W. Wang, P. Zhang and Z. Zhang. *Modelling and computation of liquid crystals.* Acta Numerica 30 (2021), 765–851. [DOI](https://doi.org/10.1017/s0962492921000088)
 
 ## 10. Worked Example / Concrete Special Case
 

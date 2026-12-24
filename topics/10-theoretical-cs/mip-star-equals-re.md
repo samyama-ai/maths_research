@@ -4,10 +4,11 @@ title: "MIP Star equals RE"
 topic: 10-theoretical-cs
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # MIP* = RE
@@ -89,13 +90,15 @@ The gap is no longer between "some cases" and "the theorem", but between the the
 3. **Beyond tensor products.** $\mathrm{MIP}^{co} = \mathrm{coRE}$ is the mirror statement; its full verification is recent and not yet independently confirmed *(frontier — verify)*.
 4. **Verification.** The 200-page JNVWY argument is not machine-checked; the low-individual-degree test's quantum soundness required a separate erratum-and-repair cycle.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Simplification programs.** Groups at Caltech/Weizmann (Vidick), Columbia (Yuen), MIT (Natarajan) and Copenhagen (QMATH) are working on modular re-proofs replacing the low-individual-degree test with tensor-code or PCP-of-proximity machinery (Fu–Natarajan–Wright line).
 - **Operator-algebraic consequences.** Waterloo (Slofstra, Paddock) and Copenhagen study group-theoretic encodings — linear constraint system games, hyperlinear groups, and the question of whether a non-hyperlinear group can be exhibited from the reduction *(frontier — verify)*.
 - **Commuting-operator complexity.** Lin's $\mathrm{MIP}^{co} = \mathrm{coRE}$ and refinements placing $\Pi_2$-complete problems in nonlocal games (following Mousavi–Nezhadi–Yuen) *(frontier — verify)*.
 - **Quantitative rigidity.** Improved stability theorems for approximate representations of groups (Gowers–Hatami, Vidick's almost-synchronous rounding) aiming at polynomial-rather-than-root error dependence.
 - **Applications.** Delegated quantum computation, device-independent cryptography, and the classification of which physical-theory axioms (e.g. bounded dimension) restore decidability.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Mastel et al. (2024) on *Two Prover Perfect Zero Knowledge for MIP\** ([DOI](https://doi.org/10.1145/3618260.3649702)); and Culf et al. (2025) on *RE-completeness of entangled constraint satisfaction problems* ([DOI](https://doi.org/10.1109/focs63196.2025.00116)).
 
 ## 8. Future Work
 
@@ -108,20 +111,22 @@ The gap is no longer between "some cases" and "the theorem", but between the the
 ## 9. Key References
 
 - **[Foundational]** A. Connes. *Classification of injective factors: Cases $\mathrm{II}_1$, $\mathrm{II}_\infty$, $\mathrm{III}_\lambda$, $\lambda \ne 1$.* Annals of Mathematics 104(1), 1976.
-- **[Foundational]** L. Babai, L. Fortnow, C. Lund. *Non-deterministic exponential time has two-prover interactive protocols.* Computational Complexity 1, 1991.
-- **[Foundational]** R. Cleve, P. Høyer, B. Toner, J. Watrous. *Consequences and limits of nonlocal strategies.* IEEE Conference on Computational Complexity, 2004.
+- **[Foundational]** L. Babai, L. Fortnow, C. Lund. *Non-deterministic exponential time has two-prover interactive protocols.* Computational Complexity 1, 1991. [DOI](https://doi.org/10.1007/bf01200056)
+- **[Foundational]** R. Cleve, P. Høyer, B. Toner, J. Watrous. *Consequences and limits of nonlocal strategies.* IEEE Conference on Computational Complexity, 2004. [DOI](https://doi.org/10.1109/ccc.2004.1313847)
 - **[Foundational]** E. Kirchberg. *On non-semisplit extensions, tensor products and exactness of group C\*-algebras.* Inventiones Mathematicae 112, 1993.
 - **[SOTA]** Z. Ji, A. Natarajan, T. Vidick, J. Wright, H. Yuen. *MIP\* = RE.* arXiv:2001.04383, 2020; Communications of the ACM 64(11), 2021.
-- **[SOTA]** W. Slofstra. *The set of quantum correlations is not closed.* Forum of Mathematics, Pi 7, e1, 2019.
+- **[SOTA]** W. Slofstra. *The set of quantum correlations is not closed.* Forum of Mathematics, Pi 7, e1, 2019. [DOI](https://doi.org/10.1017/fmp.2018.3)
 - **[SOTA]** A. Natarajan, J. Wright. *NEEXP $\subseteq$ MIP\*.* IEEE FOCS, 2019.
-- **[SOTA]** T. Ito, T. Vidick. *A multi-prover interactive proof for NEXP sound against entangled provers.* IEEE FOCS, 2012.
-- **[SOTA]** T. Vidick. *Almost synchronous quantum correlations.* Journal of Mathematical Physics 63(2), 022201, 2022.
+- **[SOTA]** T. Ito, T. Vidick. *A multi-prover interactive proof for NEXP sound against entangled provers.* IEEE FOCS, 2012. [DOI](https://doi.org/10.1109/focs.2012.11)
+- **[SOTA]** T. Vidick. *Almost synchronous quantum correlations.* Journal of Mathematical Physics 63(2), 022201, 2022. [DOI](https://doi.org/10.1063/5.0056512)
 - **[SOTA]** H. Fu, A. Natarajan, J. Wright. *Quantum soundness of testing tensor codes.* arXiv:2111.08131, 2021.
-- **[SOTA]** H. Mousavi, S. S. Nezhadi, H. Yuen. *Nonlocal games, compression theorems, and the arithmetical hierarchy.* ACM STOC, 2022.
-- **[Survey]** N. Ozawa. *About the Connes embedding conjecture: algebraic approaches.* Japanese Journal of Mathematics 8, 2013.
-- **[Survey]** C. Palazuelos, T. Vidick. *Survey on nonlocal games and operator space theory.* Journal of Mathematical Physics 57(1), 015220, 2016.
-- **[Survey]** M. Junge, M. Navascués, C. Palazuelos, D. Pérez-García, V. B. Scholz, R. F. Werner. *Connes' embedding problem and Tsirelson's problem.* Journal of Mathematical Physics 52(1), 012102, 2011.
+- **[SOTA]** H. Mousavi, S. S. Nezhadi, H. Yuen. *Nonlocal games, compression theorems, and the arithmetical hierarchy.* ACM STOC, 2022. [DOI](https://doi.org/10.1145/3519935.3519949)
+- **[Survey]** N. Ozawa. *About the Connes embedding conjecture: algebraic approaches.* Japanese Journal of Mathematics 8, 2013. [DOI](https://doi.org/10.1007/s11537-013-1280-5)
+- **[Survey]** C. Palazuelos, T. Vidick. *Survey on nonlocal games and operator space theory.* Journal of Mathematical Physics 57(1), 015220, 2016. [DOI](https://doi.org/10.1063/1.4938052)
+- **[Survey]** M. Junge, M. Navascués, C. Palazuelos, D. Pérez-García, V. B. Scholz, R. F. Werner. *Connes' embedding problem and Tsirelson's problem.* Journal of Mathematical Physics 52(1), 012102, 2011. [DOI](https://doi.org/10.1063/1.3514538)
 - **[Survey]** T. Fritz. *Tsirelson's problem and Kirchberg's conjecture.* Reviews in Mathematical Physics 24(5), 2012.
+- **[SOTA]** Kieran Mastel, William Slofstra. *Two Prover Perfect Zero Knowledge for MIP\*.* 2024. — [DOI](https://doi.org/10.1145/3618260.3649702)
+- **[SOTA]** Eric Culf, Kieran Mastel. *RE-completeness of entangled constraint satisfaction problems.* 2025. — [DOI](https://doi.org/10.1109/focs63196.2025.00116)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Beurling-Nyman Criterion"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Beurling-Nyman Criterion
@@ -94,13 +95,15 @@ The precise missing step is a **uniform-in-shift second-moment estimate**: an as
 $$\sum_{h,k \le N} a_h \overline{a_k} \int_{-\infty}^{\infty} \big|\zeta(\tfrac12+i\tau)\big|^2 \Big(\frac{h}{k}\Big)^{i\tau} \frac{d\tau}{\tfrac14+\tau^2}$$
 valid for arbitrary coefficient vectors of length $N$, with $N$ unrestricted relative to the effective "conductor" of the weight. Every route to $d_N\to0$ passes through this quadratic form; every current technique for it inserts either RH or a zero-density input.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Mollifier optimization.** Continuations of Bettin–Conrey–Farmer's programme (AIM; Genoa; Bristol) to find coefficient vectors whose error is controlled by *unconditional* twisted moments over restricted ranges, then to widen the range. Progress is incremental and range-limited. *(frontier — verify)*
 - **Cotangent-sum analysis.** Bettin–Conrey reciprocity for $c_0(h/k)$ and the Maier–Rassias moment estimates are used to bound Gram off-diagonals; recent work targets the joint distribution of $c_0$ over Farey fractions. *(frontier — verify)*
 - **Generalizations.** de Roton-style extensions to the Selberg class and to Dirichlet $L$-functions serve as testbeds: the same obstacle appears with $\zeta$ replaced by objects where stronger moment results exist.
 - **Numerical.** Higher-precision computation of $d_N$ into the range $N \sim 10^3$ with regularized least squares, aimed at separating the conjectured $0.0462/\log N$ main term from $\log\log N/\log^2 N$-scale corrections. *(frontier — verify)*
 - **Operator-theoretic.** Revivals of the Alcántara-Bode integral-operator and Bercovici–Foias invariant-subspace framings, seeking spectral criteria for injectivity that bypass moment estimates.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ghosh et al. (2024) on *Zero-free half-planes of the ζ-function via spaces of analytic functions* ([DOI](https://doi.org/10.1016/j.aim.2024.109872)); and Munawer (2026) on *Unconditional Arithmetic Reductions, Exact Cotangent Reciprocity, and Lean 4 Formal Verification for the Classical and Nyman-Beurling Theory of the Riemann Zeta Function* ([DOI](https://doi.org/10.5281/zenodo.24341497)).
 
 ## 8. Future Work
 
@@ -115,17 +118,19 @@ valid for arbitrary coefficient vectors of length $N$, with $N$ unrestricted rel
 - **[Foundational]** B. Nyman. *On the One-Dimensional Translation Group and Semi-Group in Certain Function Spaces.* Ph.D. thesis, University of Uppsala, 1950.
 - **[Foundational]** A. Beurling. *A closure problem related to the Riemann zeta-function.* Proceedings of the National Academy of Sciences USA, 41 (1955), 312–314. [DOI](https://doi.org/10.1073/pnas.41.5.312)
 - **[Foundational]** H. Bercovici, C. Foias. *A real variable restatement of Riemann's hypothesis.* Israel Journal of Mathematics, 48 (1984), 57–68. [DOI](https://doi.org/10.1007/bf02760524)
-- **[Structural]** N. Nikolski. *Distance formulae and invariant subspaces, with an application to localization of zeros of the Riemann $\zeta$-function.* Annales de l'Institut Fourier, 45 (1995), 533–577.
+- **[Structural]** N. Nikolski. *Distance formulae and invariant subspaces, with an application to localization of zeros of the Riemann $\zeta$-function.* Annales de l'Institut Fourier, 45 (1995), 533–577. [DOI](https://doi.org/10.5802/aif.1451)
 - **[Structural]** V. I. Vasyunin. *On a biorthogonal system associated with the Riemann hypothesis.* Algebra i Analiz, 7 (1995), 118–135.
 - **[SOTA]** L. Báez-Duarte, M. Balazard, B. Landreau, E. Saias. *Notes sur la fonction $\zeta$ de Riemann, 3.* Advances in Mathematics, 149 (2000), 130–144.
 - **[SOTA]** J.-F. Burnol. *A lower bound in an approximation problem involving the zeros of the Riemann zeta function.* Advances in Mathematics, 170 (2002), 56–70. [DOI](https://doi.org/10.1006/aima.2001.2066)
-- **[SOTA]** L. Báez-Duarte. *A strengthening of the Nyman–Beurling criterion for the Riemann hypothesis.* Atti della Accademia Nazionale dei Lincei, Rendiconti Lincei Matematica e Applicazioni, 14 (2003), 5–11.
+- **[SOTA]** L. Báez-Duarte. *A strengthening of the Nyman–Beurling criterion for the Riemann hypothesis.* Atti della Accademia Nazionale dei Lincei, Rendiconti Lincei Matematica e Applicazioni, 14 (2003), 5–11. [arXiv:math/0202141](https://arxiv.org/abs/math/0202141)
 - **[SOTA]** S. Bettin, J. B. Conrey, D. W. Farmer. *An optimal choice of Dirichlet polynomials for the Nyman–Beurling criterion.* Proceedings of the Steklov Institute of Mathematics, 280 (2013), 30–36. [DOI](https://doi.org/10.1134/s0081543813030036)
 - **[Computational]** B. Landreau, F. Richard. *Le critère de Beurling et Nyman pour l'hypothèse de Riemann: aspects numériques.* Experimental Mathematics, 11 (2002), 349–360. [DOI](https://doi.org/10.1080/10586458.2002.10504480)
 - **[Survey]** M. Balazard, E. Saias. *The Nyman–Beurling equivalent form for the Riemann hypothesis.* Expositiones Mathematicae, 18 (2000), 131–138.
 - **[Survey]** B. Bagchi. *On Nyman, Beurling and Baez-Duarte's Hilbert space reformulation of the Riemann hypothesis.* Proceedings of the Indian Academy of Sciences (Mathematical Sciences), 116 (2006), 137–146. [DOI](https://doi.org/10.1007/bf02829783)
 - **[Related]** J. Alcántara-Bode. *An integral equation formulation of the Riemann hypothesis.* Integral Equations and Operator Theory, 17 (1993), 151–168. [DOI](https://doi.org/10.1007/bf01200216)
 - **[Related]** A. de Roton. *Généralisation du critère de Beurling–Nyman pour l'hypothèse de Riemann.* Transactions of the American Mathematical Society, 357 (2005), 4425–4443. [DOI](https://doi.org/10.1016/j.crma.2004.11.023)
+- **[SOTA]** Aditya Ghosh, Kobi Kremnizer, et al.. *Zero-free half-planes of the ζ-function via spaces of analytic functions.* 2024. — [DOI](https://doi.org/10.1016/j.aim.2024.109872)
+- **[SOTA]** Qamar Munawer. *Unconditional Arithmetic Reductions, Exact Cotangent Reciprocity, and Lean 4 Formal Verification for the Classical and Nyman-Beurling Theory of the Riemann Zeta Function.* 2026. — [DOI](https://doi.org/10.5281/zenodo.24341497)
 
 ## 10. Worked Example / Concrete Special Case
 

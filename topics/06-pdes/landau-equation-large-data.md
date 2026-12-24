@@ -4,10 +4,11 @@ title: "Landau Equation Large Data"
 topic: 06-pdes
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Landau Equation Large Data
@@ -89,13 +90,15 @@ remain bounded above (and $\rho$ bounded below) uniformly on the time interval.
 
 The general statement requires exactly this: **propagating pointwise-in-$x$ bounds on $\rho, E, H$ from finite total mass/energy/entropy**, or an alternative coercive quantity that survives free transport. Equivalently: find a Lyapunov functional $\mathcal{F}[f]$ with (i) $\frac{d}{dt}\mathcal{F}\le 0$ along the full kinetic flow, and (ii) $\mathcal{F}$ subcritical, i.e. controlling $\|f\|_{L^\infty}$ or a critical Lebesgue norm. The homogeneous answer is $\mathcal{F}=I(f)$; no inhomogeneous candidate is known. That single step is the gap.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Kinetic Fisher information.** Attempts to build a transport-compatible modification of $I(f)$ — e.g. hypocoercive twists $\int \frac{|\nabla_v f + \alpha t \nabla_x f|^2}{f}$ — are the most direct heir to Guillen–Silvestre. No global monotonicity has been established. *(frontier — verify)*
 - **Conditional-to-unconditional programme** (Silvestre, Snelson, Imbert, Mouhot, and collaborators at Chicago, UCF, Cambridge, ENS/Polytechnique): pushing conditional regularity from $\gamma\in[-2,0)$ down to $\gamma=-3$, and attacking lower mass bounds via kinetic Harnack.
 - **Partial regularity.** Extending the Golse–Gualdani–Imbert–Vasseur dimension-$1/2$ singular-set bound to the inhomogeneous setting, a Caffarelli–Kohn–Nirenberg analogue for kinetic equations. *(frontier — verify)*
 - **Blow-up search.** Numerical and analytic construction of self-similar or approximately self-similar concentrating profiles for the isotropic Landau model and for the true Coulomb operator; Bedrossian–Gualdani–Snelson-type non-existence results narrow but do not close the space of candidates.
 - **Coupled Vlasov–Poisson–Landau.** Large-data theory including the self-consistent field is strictly harder; only near-equilibrium results exist.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Golse et al. (2024) on *Local regularity for the space-homogenous Landau equation with very soft potentials* ([DOI](https://doi.org/10.1007/s00028-024-01009-x)); and Golding et al. (2025) on *Global Smooth Solutions to the Landau–Coulomb Equation in L^{3/2}* ([DOI](https://doi.org/10.1007/s00205-025-02107-x)).
 
 ## 8. Future Work
 
@@ -108,19 +111,21 @@ The general statement requires exactly this: **propagating pointwise-in-$x$ boun
 ## 9. Key References
 
 - **[Foundational]** L. D. Landau. *Die kinetische Gleichung für den Fall Coulombscher Wechselwirkung.* Phys. Z. Sowjet. **10**, 154 (1936).
-- **[Foundational]** C. Villani. *On a new class of weak solutions to the spatially homogeneous Boltzmann and Landau equations.* Archive for Rational Mechanics and Analysis **143** (1998), 273–307.
+- **[Foundational]** C. Villani. *On a new class of weak solutions to the spatially homogeneous Boltzmann and Landau equations.* Archive for Rational Mechanics and Analysis **143** (1998), 273–307. [DOI](https://doi.org/10.1007/s002050050106)
 - **[Foundational]** L. Desvillettes, C. Villani. *On the spatially homogeneous Landau equation for hard potentials, Parts I & II.* Communications in PDE **25** (2000).
 - **[Foundational]** Y. Guo. *The Landau equation in a periodic box.* Communications in Mathematical Physics **231** (2002), 391–434.
-- **[SOTA]** N. Guillen, L. Silvestre. *The Landau equation does not blow up.* arXiv:2311.09420 (2023).
-- **[SOTA]** L. Silvestre. *Upper bounds for parabolic equations and the Landau equation.* Journal of Differential Equations **262** (2017), 3034–3055.
+- **[SOTA]** N. Guillen, L. Silvestre. *The Landau equation does not blow up.* arXiv:2311.09420 (2023). [DOI](https://doi.org/10.4310/acta.2025.v234.n2.a2)
+- **[SOTA]** L. Silvestre. *Upper bounds for parabolic equations and the Landau equation.* Journal of Differential Equations **262** (2017), 3034–3055. [DOI](https://doi.org/10.1016/j.jde.2016.11.010)
 - **[SOTA]** S. Cameron, L. Silvestre, S. Snelson. *Global a priori estimates for the inhomogeneous Landau equation with moderately soft potentials.* Annales de l'IHP – Analyse Non Linéaire **35** (2018), 625–642.
-- **[SOTA]** F. Golse, C. Imbert, C. Mouhot, A. Vasseur. *Harnack inequality for kinetic Fokker–Planck equations with rough coefficients and application to the Landau equation.* Annali della Scuola Normale Superiore di Pisa **19** (2019), 253–295.
-- **[SOTA]** F. Golse, M. P. Gualdani, C. Imbert, A. Vasseur. *Partial regularity in time for the space-homogeneous Landau equation with Coulomb potential.* Annales de l'IHP – Analyse Non Linéaire **39** (2022), 1575–1611.
+- **[SOTA]** F. Golse, C. Imbert, C. Mouhot, A. Vasseur. *Harnack inequality for kinetic Fokker–Planck equations with rough coefficients and application to the Landau equation.* Annali della Scuola Normale Superiore di Pisa **19** (2019), 253–295. [DOI](https://doi.org/10.2422/2036-2145.201702_001)
+- **[SOTA]** F. Golse, M. P. Gualdani, C. Imbert, A. Vasseur. *Partial regularity in time for the space-homogeneous Landau equation with Coulomb potential.* Annales de l'IHP – Analyse Non Linéaire **39** (2022), 1575–1611. [DOI](https://doi.org/10.24033/asens.2524)
 - **[SOTA]** M. P. Gualdani, N. Guillen. *Estimates for radial solutions of the homogeneous Landau equation with Coulomb potential.* Analysis & PDE **9** (2016), 1772–1809.
-- **[SOTA]** J. Bedrossian, M. P. Gualdani, S. Snelson. *Non-existence of some approximately self-similar singularities for the Landau, Vlasov–Poisson–Landau, and Boltzmann equations.* Transactions of the AMS **375** (2022), 2187–2216.
-- **[SOTA]** R. Duan, S. Liu, S. Sakamoto, R. M. Strain. *Global mild solutions of the Landau and non-cutoff Boltzmann equations.* Communications on Pure and Applied Mathematics **74** (2021), 932–1020.
-- **[Survey]** C. Villani. *A review of mathematical topics in collisional kinetic theory.* Handbook of Mathematical Fluid Dynamics, Vol. I, North-Holland, 2002, 71–305.
-- **[Survey]** L. Desvillettes. *Entropy dissipation estimates for the Landau equation in the Coulomb case and applications.* Journal of Functional Analysis **269** (2015), 1359–1403.
+- **[SOTA]** J. Bedrossian, M. P. Gualdani, S. Snelson. *Non-existence of some approximately self-similar singularities for the Landau, Vlasov–Poisson–Landau, and Boltzmann equations.* Transactions of the AMS **375** (2022), 2187–2216. [DOI](https://doi.org/10.1090/tran/8568)
+- **[SOTA]** R. Duan, S. Liu, S. Sakamoto, R. M. Strain. *Global mild solutions of the Landau and non-cutoff Boltzmann equations.* Communications on Pure and Applied Mathematics **74** (2021), 932–1020. [DOI](https://doi.org/10.1002/cpa.21920)
+- **[Survey]** C. Villani. *A review of mathematical topics in collisional kinetic theory.* Handbook of Mathematical Fluid Dynamics, Vol. I, North-Holland, 2002, 71–305. [DOI](https://doi.org/10.1016/s1874-5792(02)80004-0)
+- **[Survey]** L. Desvillettes. *Entropy dissipation estimates for the Landau equation in the Coulomb case and applications.* Journal of Functional Analysis **269** (2015), 1359–1403. [DOI](https://doi.org/10.1016/j.jfa.2015.05.009)
+- **[SOTA]** François Golse, Cyril Imbert, et al.. *Local regularity for the space-homogenous Landau equation with very soft potentials.* 2024. — [DOI](https://doi.org/10.1007/s00028-024-01009-x)
+- **[SOTA]** William Golding, Maria Pia Gualdani, Amélie Loher. *Global Smooth Solutions to the Landau–Coulomb Equation in L^{3/2}.* 2025. — [DOI](https://doi.org/10.1007/s00205-025-02107-x)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "BCOV Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # BCOV Conjecture
@@ -95,13 +96,15 @@ Proven: BCOV-1 for hypersurfaces and complete intersections in projective space;
 
 The precise missing step is a **construction of $\mathcal F_g$ intrinsic to the variation of Hodge structure**, together with a degeneration formula computing its asymptotics at an arbitrary boundary point of $\overline{\mathcal M}$, strong enough to pin down $f_g$ without physical input. Equivalently: extend the Duke/Forum-Pi package (BCOV invariants + Hodge-theoretic degeneration) from genus one to all genera.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Hodge-theoretic torsion school** (Eriksson, Freixas i Montplet, Mourougane; Yoshikawa, Tokyo): extend BCOV invariants to singular and open Calabi–Yaus, and to the arithmetic setting via Arakelov theory. Program to interpret $\tau_{\mathrm{BCOV}}$ as a Quillen metric on a Deligne pairing over $\overline{\mathcal M}$.
 - **NMSP / MSP school** (Chang, HKUST; Guo, Peking; Jun Li, Shanghai; Janda, Ruan, Michigan/IASM): push the quintic techniques to complete intersections and to $h^{1,1}>1$ targets. *(frontier — verify)* Preprints extending finite generation to CY complete intersections in weighted projective spaces.
 - **Quantum BCOV / BV field theory** (Costello, Perimeter; Si Li, Tsinghua): renormalized Kodaira–Spencer theory; proofs of higher-genus mirror symmetry for elliptic curves and elliptic orbifolds; the CY3 case remains an existence problem for the quantization.
 - **Birational invariance** (Y. Zhang, Fu; Shanghai/Paris): $\tau_{\mathrm{BCOV}}$ invariance under $K$-equivalence and extension to orbifolds and Calabi–Yau pairs.
 - **Integrality/BPS** (Klemm, Bonn; Huang, USTC; Schimannek): high-genus numerical solutions for one- and two-parameter models, torsion refined GV invariants.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chang et al. (2026) on *BCOV Feynman rule of the quintic threefold* ([DOI](https://doi.org/10.1215/00127094-2025-0038)); and Gu et al. (2024) on *Non-perturbative topological string theory on compact Calabi-Yau 3-folds* ([DOI](https://doi.org/10.21468/scipostphys.16.3.079)).
 
 ## 8. Future Work
 
@@ -127,6 +130,8 @@ The precise missing step is a **construction of $\mathcal F_g$ intrinsic to the 
 - **[Computational]** M.-X. Huang, A. Klemm, S. Quackenbush. *Topological string theory on compact Calabi–Yau: modularity and boundary conditions.* Lecture Notes in Physics 757 (2009), 45–102. [DOI](https://doi.org/10.1007/978-3-540-68030-7_3)
 - **[Survey]** K. Hori et al. *Mirror Symmetry.* Clay Mathematics Monographs 1, AMS, 2003 (Chapters 30–36).
 - **[Survey]** K.-I. Yoshikawa. *Analytic torsion and automorphic forms on the moduli space.* In *Algebraic and Arithmetic Structures of Moduli Spaces*, Adv. Stud. Pure Math. 58 (2010).
+- **[SOTA]** Huai-Liang Chang, Shuai Guo, Jun Li. *BCOV Feynman rule of the quintic threefold.* 2026. — [DOI](https://doi.org/10.1215/00127094-2025-0038)
+- **[SOTA]** Jie Gu, Amir-Kian Kashani-Poor, et al.. *Non-perturbative topological string theory on compact Calabi-Yau 3-folds.* 2024. — [DOI](https://doi.org/10.21468/scipostphys.16.3.079)
 
 ## 10. Worked Example / Concrete Special Case
 

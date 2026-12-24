@@ -4,10 +4,11 @@ title: "Kac-Weisfeiler Conjecture"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kac-Weisfeiler Conjecture
@@ -81,13 +82,15 @@ Everything proved is asymptotic or type-restricted. The precise residual stateme
 
 The barrier is the transition from *"for $p \gg 0$"* to *"for all good $p$"*. Concretely: one needs either (i) an explicit $\mathbb{Z}[1/N]$-form of the W-algebra with a controlled $N$, so that Losev's complex-analytic construction of $1$-dimensional modules reduces mod $p$; or (ii) a purely characteristic-$p$ construction of a Whittaker-type module of dimension $p^{d(\chi)}$ that never passes through $\mathbb{C}$. Neither exists in general. KW1 has no analogous gap for good $p$; its own gap is bad characteristic.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Effective bounds for W-algebras.** Groups at Manchester (Premet, Goodwin's Birmingham collaborators), MIT/Yale (Losev's circle) pursue integral forms of $U(\mathfrak g,e)$ with computable denominators. *(frontier — verify)* Type-by-type explicit bounds for classical $\mathfrak g$ have been circulated but are not uniformly published.
 - **Modular Whittaker theory.** Direct construction of $p^{d(\chi)}$-dimensional modules via generalised Gelfand–Graev representations of the finite group $G(\mathbb{F}_q)$ — an approach that bypasses characteristic zero.
 - **Bad characteristic.** Systematic study of $\mathcal N_p(\mathfrak g)$ and centralisers when $p$ is bad (work in the Ruhr-Universität Bochum and Birmingham schools), aiming at a corrected KW1 with a modified exponent.
 - **Super and quantum analogues.** KW-type divisibility for Lie superalgebras (Shu, Yao, Wang and collaborators in Shanghai/Xiamen) and for restricted quantum groups at roots of unity.
 - **Cartan type.** Determining the correct replacement exponent for $W_n$, $S_n$, $H_n$, $K_n$, where the naive KW1 fails.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ren et al. (2026) on *Modular Representations of Strange Classical Lie Superalgebras and the First Super Kac–Weisfeiler Conjecture* ([DOI](https://doi.org/10.1007/s10114-026-5362-8)); and Chen et al. (2024) on *Whittaker Categories of Quasi-reductive Lie Superalgebras and Principal Finite W-superalgebras* ([DOI](https://doi.org/10.1007/s00031-024-09887-8)).
 
 ## 8. Future Work
 
@@ -100,7 +103,7 @@ The barrier is the transition from *"for $p \gg 0$"* to *"for all good $p$"*. Co
 
 - **[Foundational]** B. Ju. Weisfeiler, V. G. Kac. *Irreducible representations of Lie $p$-algebras.* Funktsional. Anal. i Prilozhen. **5** (1971), no. 2, 28–36.
 - **[Foundational]** H.-J. Chang. *Über Wittsche Lie-Ringe.* Abh. Math. Sem. Univ. Hamburg **14** (1941), 151–184. [DOI](https://doi.org/10.1007/bf02940743)
-- **[Foundational]** E. M. Friedlander, B. J. Parshall. *Modular representation theory of Lie algebras.* Amer. J. Math. **110** (1988), 1055–1093.
+- **[Foundational]** E. M. Friedlander, B. J. Parshall. *Modular representation theory of Lie algebras.* Amer. J. Math. **110** (1988), 1055–1093. [DOI](https://doi.org/10.2307/2374686)
 - **[Key theorem]** A. Premet. *Irreducible representations of Lie algebras of reductive groups and the Kac–Weisfeiler conjecture.* Invent. Math. **121** (1995), 79–117. [DOI](https://doi.org/10.1007/bf01884291)
 - **[Key theorem]** A. Premet. *Special transverse slices and their enveloping algebras.* Adv. Math. **170** (2002), 1–55. [DOI](https://doi.org/10.1006/aima.2001.2063)
 - **[SOTA]** A. Premet. *Commutative quotients of finite $W$-algebras.* Adv. Math. **225** (2010), 269–306. [DOI](https://doi.org/10.1016/j.aim.2010.02.020)
@@ -108,8 +111,10 @@ The barrier is the transition from *"for $p \gg 0$"* to *"for all good $p$"*. Co
 - **[SOTA]** S. M. Goodwin, G. Röhrle, G. Ubly. *On 1-dimensional representations of finite $W$-algebras associated to simple Lie algebras of exceptional type.* LMS J. Comput. Math. **13** (2010), 357–369. [DOI](https://doi.org/10.1112/s1461157009000205)
 - **[SOTA]** R. Bezrukavnikov, I. Mirković, D. Rumynin. *Localization of modules for a semisimple Lie algebra in prime characteristic.* Ann. of Math. **167** (2008), 945–991.
 - **[Survey]** J. C. Jantzen. *Representations of Lie algebras in prime characteristic.* In *Representation Theories and Algebraic Geometry*, NATO ASI Ser. C **514**, Kluwer, 1998, 185–235. [DOI](https://doi.org/10.1007/978-94-015-9131-7_5)
-- **[Survey]** J. E. Humphreys. *Modular representations of simple Lie algebras.* Bull. Amer. Math. Soc. **35** (1998), 105–122.
+- **[Survey]** J. E. Humphreys. *Modular representations of simple Lie algebras.* Bull. Amer. Math. Soc. **35** (1998), 105–122. [DOI](https://doi.org/10.1090/s0273-0979-98-00749-6)
 - **[Extension]** W. Wang, L. Zhao. *Representations of Lie superalgebras in prime characteristic I.* Proc. London Math. Soc. (3) **99** (2009), 145–167. [DOI](https://doi.org/10.1112/plms/pdn057)
+- **[SOTA]** Ye Ren, Bin Shu, et al.. *Modular Representations of Strange Classical Lie Superalgebras and the First Super Kac–Weisfeiler Conjecture.* 2026. — [DOI](https://doi.org/10.1007/s10114-026-5362-8)
+- **[SOTA]** Chih‐Whi Chen, Shun‐Jen Cheng. *Whittaker Categories of Quasi-reductive Lie Superalgebras and Principal Finite W-superalgebras.* 2024. — [DOI](https://doi.org/10.1007/s00031-024-09887-8)
 
 ## 10. Worked Example / Concrete Special Case
 

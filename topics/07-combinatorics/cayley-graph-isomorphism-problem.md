@@ -4,10 +4,11 @@ title: "Cayley Graph Isomorphism Problem"
 topic: 07-combinatorics
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cayley Graph Isomorphism Problem
@@ -104,7 +105,7 @@ Prominent mathematicians in algebraic graph theory advocate for the following ta
 ## 9. Key References
 
 - **[Foundational]** Babai, L. *Isomorphism problem for a class of point-symmetric structures.* Acta Mathematica Academiae Scientiarum Hungaricae, 1977.
-- **[Foundational]** Muzychuk, M. *Ádám's conjecture is true in the square-free case.* Journal of Combinatorial Theory, Series A, 1995.
+- **[Foundational]** Muzychuk, M. *Ádám's conjecture is true in the square-free case.* Journal of Combinatorial Theory, Series A, 1995. [DOI](https://doi.org/10.1016/0097-3165(95)90031-4)
 - **[SOTA / Recent]** Somlai, G. *Elementary abelian $p$-groups of rank $2p+3$ are not CI-groups.* Journal of Algebra, 2011.
 - **[SOTA / Recent]** Evdokimov, S., Ponomarenko, I. *Recognizing and isomorphism testing of circulant graphs in polynomial time.* St. Petersburg Mathematical Journal, 2004.
 - **[Survey]** Li, C. H. *On isomorphisms of finite Cayley graphs—a survey.* Discrete Mathematics, 2002.

@@ -4,10 +4,11 @@ title: "Quantum Church-Turing Thesis"
 topic: 10-theoretical-cs
 status: empirically-supported
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Quantum Church-Turing Thesis
@@ -90,13 +91,15 @@ Section 4 establishes: *finite-dimensional, bounded-norm, geometrically local (o
 2. **From fixed background to dynamical geometry.** A $\mathsf{BQP}$ simulation theorem for any candidate quantum-gravity dynamics. Currently no formulation is complete enough to state the theorem.
 3. **From "consistent theory" to "our world."** Excluding nonlinear QM, CTCs, and hypercomputational spacetimes is an empirical program. Aharonov–Vazirani frame the converse: if QCTT holds, then quantum mechanics for large systems is not efficiently *falsifiable* by a classical experimenter, unless one uses interactive proofs — motivating the $\mathsf{MIP}^*=\mathsf{RE}$ line and single-prover verification protocols (Mahadev 2018).
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Quantum simulation of gauge theories.** Groups at Maryland/JQI (Zohar, Gorshkov), Innsbruck (Zoller, Blatt), Fermilab/IQuS Seattle (Savage), and MIT (Preskill collaborators at Caltech IQIM) push rigorous resource bounds for $SU(2)$/$SU(3)$ with controlled truncation error. Several 2025–26 preprints claim uniform-in-cutoff error bounds for $1{+}1$D QCD *(frontier — verify)*.
 - **Complexity of holography.** Bouland–Fefferman–Vazirani and Susskind-school work on whether the AdS/CFT dictionary is efficiently computable; "python's lunch" and pseudorandomness-based obstructions.
 - **Verification of quantum advantage.** Mahadev-style classical verification of $\mathsf{BQP}$ under LWE; efficient certified randomness protocols (JPMorgan/Quantinuum 2025 demonstration).
 - **Analog-to-digital reduction.** Formal statements that analog quantum simulators (cold atoms, Rydberg arrays) with realistic noise are contained in $\mathsf{BQP}$ — needed because analog devices are the most common candidate "extra-$\mathsf{BQP}$" machines.
 - **Classical spoofing.** Tensor-network and Pauli-path simulators repeatedly narrowing claimed advantage, relevant to the empirical support base.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Meglio et al. (2024) on *Quantum Computing for High-Energy Physics: State of the Art and Challenges* ([DOI](https://doi.org/10.1103/prxquantum.5.037001)); and Chen et al. (2025) on *Efficient quantum thermal simulation* ([DOI](https://doi.org/10.1038/s41586-025-09583-x)).
 
 ## 8. Future Work
 
@@ -108,23 +111,25 @@ Section 4 establishes: *finite-dimensional, bounded-norm, geometrically local (o
 
 ## 9. Key References
 
-- **[Foundational]** R. P. Feynman. *Simulating Physics with Computers.* International Journal of Theoretical Physics **21**(6/7), 467–488, 1982.
-- **[Foundational]** D. Deutsch. *Quantum theory, the Church–Turing principle and the universal quantum computer.* Proceedings of the Royal Society of London A **400**, 97–117, 1985.
-- **[Foundational]** E. Bernstein, U. Vazirani. *Quantum Complexity Theory.* SIAM Journal on Computing **26**(5), 1411–1473, 1997 (STOC 1993).
+- **[Foundational]** R. P. Feynman. *Simulating Physics with Computers.* International Journal of Theoretical Physics **21**(6/7), 467–488, 1982. [DOI](https://doi.org/10.1007/bf02650179)
+- **[Foundational]** D. Deutsch. *Quantum theory, the Church–Turing principle and the universal quantum computer.* Proceedings of the Royal Society of London A **400**, 97–117, 1985. [DOI](https://doi.org/10.1098/rspa.1985.0070)
+- **[Foundational]** E. Bernstein, U. Vazirani. *Quantum Complexity Theory.* SIAM Journal on Computing **26**(5), 1411–1473, 1997 (STOC 1993). [DOI](https://doi.org/10.1145/167088.167097)
 - **[Foundational]** A. C.-C. Yao. *Quantum Circuit Complexity.* Proceedings of the 34th FOCS, 352–361, 1993.
-- **[Foundational]** S. Lloyd. *Universal Quantum Simulators.* Science **273**, 1073–1078, 1996.
-- **[SOTA]** J. Haah, M. Hastings, R. Kothari, G. H. Low. *Quantum Algorithm for Simulating Real Time Evolution of Lattice Hamiltonians.* SIAM Journal on Computing **52**(6), FOCS 2018 special issue, 2021.
-- **[SOTA]** G. H. Low, I. L. Chuang. *Hamiltonian Simulation by Qubitization.* Quantum **3**, 163, 2019.
-- **[SOTA]** S. P. Jordan, K. S. M. Lee, J. Preskill. *Quantum Algorithms for Quantum Field Theories.* Science **336**, 1130–1133, 2012.
-- **[SOTA]** M. Freedman, A. Kitaev, Z. Wang. *Simulation of Topological Field Theories by Quantum Computers.* Communications in Mathematical Physics **227**, 587–603, 2002.
-- **[SOTA]** D. Aharonov, W. van Dam, J. Kempe, Z. Landau, S. Lloyd, O. Regev. *Adiabatic Quantum Computation is Equivalent to Standard Quantum Computation.* SIAM Journal on Computing **37**(1), 166–194, 2007.
-- **[SOTA]** U. Mahadev. *Classical Verification of Quantum Computations.* Proceedings of the 59th FOCS, 259–267, 2018.
+- **[Foundational]** S. Lloyd. *Universal Quantum Simulators.* Science **273**, 1073–1078, 1996. [DOI](https://doi.org/10.1126/science.273.5278.1073)
+- **[SOTA]** J. Haah, M. Hastings, R. Kothari, G. H. Low. *Quantum Algorithm for Simulating Real Time Evolution of Lattice Hamiltonians.* SIAM Journal on Computing **52**(6), FOCS 2018 special issue, 2021. [DOI](https://doi.org/10.1137/18m1231511)
+- **[SOTA]** G. H. Low, I. L. Chuang. *Hamiltonian Simulation by Qubitization.* Quantum **3**, 163, 2019. [DOI](https://doi.org/10.22331/q-2019-07-12-163)
+- **[SOTA]** S. P. Jordan, K. S. M. Lee, J. Preskill. *Quantum Algorithms for Quantum Field Theories.* Science **336**, 1130–1133, 2012. [DOI](https://doi.org/10.1126/science.1217069)
+- **[SOTA]** M. Freedman, A. Kitaev, Z. Wang. *Simulation of Topological Field Theories by Quantum Computers.* Communications in Mathematical Physics **227**, 587–603, 2002. [DOI](https://doi.org/10.1007/s002200200635)
+- **[SOTA]** D. Aharonov, W. van Dam, J. Kempe, Z. Landau, S. Lloyd, O. Regev. *Adiabatic Quantum Computation is Equivalent to Standard Quantum Computation.* SIAM Journal on Computing **37**(1), 166–194, 2007. [DOI](https://doi.org/10.1137/s0097539705447323)
+- **[SOTA]** U. Mahadev. *Classical Verification of Quantum Computations.* Proceedings of the 59th FOCS, 259–267, 2018. [DOI](https://doi.org/10.1109/focs.2018.00033)
 - **[Counterexample analysis]** D. S. Abrams, S. Lloyd. *Nonlinear Quantum Mechanics Implies Polynomial-Time Solution for NP-Complete and \\#P Problems.* Physical Review Letters **81**, 3992, 1998.
-- **[Counterexample analysis]** G. Etesi, I. Németi. *Non-Turing Computations via Malament–Hogarth Space-Times.* International Journal of Theoretical Physics **41**, 341–370, 2002.
+- **[Counterexample analysis]** G. Etesi, I. Németi. *Non-Turing Computations via Malament–Hogarth Space-Times.* International Journal of Theoretical Physics **41**, 341–370, 2002. [DOI](https://doi.org/10.1023/a:1014019225365)
 - **[Survey]** S. Aaronson. *NP-complete Problems and Physical Reality.* ACM SIGACT News **36**(1), 30–52, 2005.
 - **[Survey]** D. Aharonov, U. Vazirani. *Is Quantum Mechanics Falsifiable? A Computational Perspective on the Foundations of Quantum Mechanics.* In *Computability: Turing, Gödel, Church, and Beyond* (Copeland, Posy, Shagrir, eds.), MIT Press, 2013.
-- **[Survey]** A. W. Harrow, A. Montanaro. *Quantum Computational Supremacy.* Nature **549**, 203–209, 2017.
-- **[Related]** T. Cubitt, D. Pérez-García, M. M. Wolf. *Undecidability of the Spectral Gap.* Nature **528**, 207–211, 2015.
+- **[Survey]** A. W. Harrow, A. Montanaro. *Quantum Computational Supremacy.* Nature **549**, 203–209, 2017. [DOI](https://doi.org/10.1038/nature23458)
+- **[Related]** T. Cubitt, D. Pérez-García, M. M. Wolf. *Undecidability of the Spectral Gap.* Nature **528**, 207–211, 2015. [DOI](https://doi.org/10.1038/nature16059)
+- **[SOTA]** Alberto Di Meglio, Karl L. R. Jansen, et al.. *Quantum Computing for High-Energy Physics: State of the Art and Challenges.* 2024. — [DOI](https://doi.org/10.1103/prxquantum.5.037001)
+- **[SOTA]** Chi-Fang Chen, Michael J. Kastoryano, et al.. *Efficient quantum thermal simulation.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-09583-x)
 
 ## 10. Worked Example / Concrete Special Case
 

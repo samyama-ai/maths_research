@@ -4,10 +4,11 @@ title: "Gap One Morass Existence"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Gap One Morass Existence
@@ -84,13 +85,15 @@ $$\text{Con}(\text{no } (\kappa,1)\text{-morass}) \ \Longrightarrow\ \text{Con}(
 
 with **no known upper bound** of the form "$\text{Con}(\text{large cardinal }\Phi)\Rightarrow\text{Con}(\text{no }(\kappa,1)\text{-morass})$" that is tight. The single step to be crossed: a forcing (or inner-model) construction that destroys all gap-1 morasses at a chosen $\kappa$ from a specified hypothesis $\Phi$, with $\Phi$ at the level Donder's argument requires. The parallel step for question (2) is either a $\mathrm{CH}$-only amalgamation lemma or a CH-preserving morass-killing forcing at $\omega_1$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Fine structure in extender models.** Continuation of Zeman-style $L[E]$ analysis to build morasses (and higher-gap morasses) above Woodin-cardinal-level extenders, where condensation is weaker. *(frontier — verify)*
 - **Morass-guided iterated forcing.** Irrgang's programme — using simplified morasses as the index structure for finite-support iterations to obtain $\aleph_2$-cc constructions — continues to generate applications (higher-dimensional $\Delta$-systems, $\aleph_2$-Souslin objects) and thereby sharper equivalent forms of the existence statement.
 - **Simplified vs. Jensen morasses.** Ongoing work on the exact equivalence of the two formulations at $\kappa>\omega_1$ and at singular-successor cardinals; the translation is delicate in the direction simplified $\Rightarrow$ Jensen. *(frontier — verify)*
 - **Higher gaps and $\omega$-gap morasses.** Morgan-style condensation analyses for gap $\ge 2$, and reported gap-$\omega$ frameworks. *(frontier — verify)*
 - Groups: Bonn/Münster (inner model theory and morass-forcing), Bristol/London (Morgan), and the Israeli PCF-adjacent school for the singular case.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chapital et al. (2025) on *Construction schemes: Transferring structures from ω to ω1* ([DOI](https://doi.org/10.1016/j.apal.2025.103679)).
 
 ## 8. Future Work
 
@@ -102,18 +105,19 @@ with **no known upper bound** of the form "$\text{Con}(\text{large cardinal }\Ph
 
 ## 9. Key References
 
-- **[Foundational]** R. B. Jensen. *The fine structure of the constructible hierarchy.* Annals of Mathematical Logic **4** (1972), 229–308.
-- **[Foundational]** K. J. Devlin. *Constructibility.* Perspectives in Mathematical Logic, Springer-Verlag, 1984. (Chapter on gap-1 morasses in $L$.)
+- **[Foundational]** R. B. Jensen. *The fine structure of the constructible hierarchy.* Annals of Mathematical Logic **4** (1972), 229–308. [DOI](https://doi.org/10.1016/0003-4843(72)90008-3)
+- **[Foundational]** K. J. Devlin. *Constructibility.* Perspectives in Mathematical Logic, Springer-Verlag, 1984. (Chapter on gap-1 morasses in $L$.). [DOI](https://doi.org/10.1007/978-3-662-21723-8)
 - **[Foundational]** L. J. Stanley. *A short course on gap-one morasses with a review of the fine structure of $L$.* In: A. R. D. Mathias (ed.), *Surveys in Set Theory*, LMS Lecture Note Series 87, Cambridge University Press, 1983.
-- **[Foundational]** D. Velleman. *Simplified morasses.* Journal of Symbolic Logic **49** (1984), 257–271.
-- **[Foundational]** D. Velleman. *Morasses, diamond, and forcing.* Annals of Mathematical Logic **23** (1982), 199–281.
+- **[Foundational]** D. Velleman. *Simplified morasses.* Journal of Symbolic Logic **49** (1984), 257–271. [DOI](https://doi.org/10.2307/2274108)
+- **[Foundational]** D. Velleman. *Morasses, diamond, and forcing.* Annals of Mathematical Logic **23** (1982), 199–281. [DOI](https://doi.org/10.1016/0003-4843(82)90005-5)
 - **[SOTA]** H.-D. Donder. *Another look at gap-1 morasses.* In: *Recursion Theory*, Proceedings of Symposia in Pure Mathematics **42**, American Mathematical Society, 1985.
 - **[SOTA]** D. Velleman. *Simplified gap-2 morasses.* Annals of Pure and Applied Logic **34** (1987), 171–208.
 - **[SOTA]** C. J. B. Morgan. *Higher gap morasses, I: gap-two morasses and condensation.* Journal of Symbolic Logic **63** (1998), 753–787.
-- **[SOTA]** B. Irrgang. *Morasses and finite support iterations.* Proceedings of the American Mathematical Society **137** (2009), 1103–1113.
+- **[SOTA]** B. Irrgang. *Morasses and finite support iterations.* Proceedings of the American Mathematical Society **137** (2009), 1103–1113. [DOI](https://doi.org/10.1090/s0002-9939-08-09525-7)
 - **[SOTA]** S. Shelah and L. Stanley. *S-forcing, I: a "black-box" theorem for morasses, with applications to super-Souslin trees.* Israel Journal of Mathematics **43** (1982), 185–224.
-- **[Survey]** A. Kanamori. *Morasses in combinatorial set theory.* In: *Surveys in Set Theory*, LMS Lecture Note Series 87, Cambridge University Press, 1983.
-- **[Survey / background]** M. Zeman. *Inner Models and Large Cardinals.* de Gruyter Series in Logic and its Applications 5, 2002.
+- **[Survey]** A. Kanamori. *Morasses in combinatorial set theory.* In: *Surveys in Set Theory*, LMS Lecture Note Series 87, Cambridge University Press, 1983. [DOI](https://doi.org/10.1017/cbo9780511758867.007)
+- **[Survey / background]** M. Zeman. *Inner Models and Large Cardinals.* de Gruyter Series in Logic and its Applications 5, 2002. [DOI](https://doi.org/10.1515/9783110857818)
+- **[SOTA]** Jorge Antonio Cruz Chapital, Osvaldo Guzmán González, Stevo B. Todorčević. *Construction schemes: Transferring structures from ω to ω1.* 2025. — [DOI](https://doi.org/10.1016/j.apal.2025.103679)
 
 ## 10. Worked Example / Concrete Special Case
 

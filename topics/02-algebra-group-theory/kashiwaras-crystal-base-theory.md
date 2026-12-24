@@ -4,10 +4,11 @@ title: "Kashiwara's Crystal Base Theory"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kashiwara's Crystal Base Theory
@@ -96,13 +97,15 @@ The general statement (Sec. 1) additionally requires:
 
 The crossing point for (1) is the construction of an integral form of $U_q^-(\mathfrak g)$ for non-symmetrizable $A$ with a bar-invariant, $q\to0$-stable lattice.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **KLR / quiver Hecke program** (Kashiwara and collaborators, RIMS Kyoto; Kang, Kim, Oh, Park in Seoul/KIAS): monoidal categorification of cluster algebras via quantum affine categories $\mathscr{C}_{\mathfrak g}^0$, where crystal combinatorics controls the cluster seeds.
 - **Positivity beyond symmetric type** via KLR algebras with unequal parameters and via Hall algebras of $\imath$quivers / modulated graphs (Lu–Wang's $\imath$quantum groups and their canonical bases). *(frontier — verify)*
 - **Non-symmetrizable Kac–Moody**: sporadic attempts using Borcherds-style generalizations and 2-representation theory; no positive result. Consensus is that a genuinely new invariant is needed.
 - **Crystals for quantum supergroups and $\imath$quantum groups**: Bao–Wang's canonical bases for quantum symmetric pairs; crystal analogues only partially constructed.
 - **Geometric Satake and crystals**: Mirković–Vilonen cycles give a second model of $B(\lambda)$; matching MV-cycle and Lusztig-data crystal structures explicitly remains combinatorially delicate.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Jang et al. (2026) on *Braid group action on quantum virtual Grothendieck ring through constructing presentations* ([DOI](https://doi.org/10.1016/j.aim.2026.111439)); and Fujita et al. (2025) on *Newton–Okounkov polytopes of Schubert varieties arising from cluster structures* ([DOI](https://doi.org/10.1090/btran/231)).
 
 ## 8. Future Work
 
@@ -126,6 +129,8 @@ The crossing point for (1) is the construction of an integral form of $U_q^-(\ma
 - **[SOTA / Recent]** S.-J. Kang, M. Kashiwara, M. Kim, S.-j. Oh. *Monoidal categorification of cluster algebras.* Journal of the AMS **31** (2018), 349–426. [DOI](https://doi.org/10.1090/jams/895)
 - **[Survey]** J. Hong, S.-J. Kang. *Introduction to Quantum Groups and Crystal Bases.* Graduate Studies in Mathematics **42**, AMS, 2002. [DOI](https://doi.org/10.1090/gsm/042)
 - **[Survey]** D. Bump, A. Schilling. *Crystal Bases: Representations and Combinatorics.* World Scientific, 2017.
+- **[SOTA]** Il-Seung Jang, Kyu‐Hwan Lee, Se‐jin Oh. *Braid group action on quantum virtual Grothendieck ring through constructing presentations.* 2026. — [DOI](https://doi.org/10.1016/j.aim.2026.111439)
+- **[SOTA]** Naoki Fujita, Hironori Oya. *Newton–Okounkov polytopes of Schubert varieties arising from cluster structures.* 2025. — [DOI](https://doi.org/10.1090/btran/231)
 
 ## 10. Worked Example / Concrete Special Case
 

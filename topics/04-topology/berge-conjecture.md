@@ -4,10 +4,11 @@ title: "Berge Conjecture"
 topic: 04-topology
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Berge Conjecture
@@ -82,13 +83,15 @@ Proven: *the set of lens spaces obtained by surgery on knots in $S^3$ equals the
 
 The precise missing step is a **knot-detection statement**: show that if $K$ is hyperbolic, $S^3_p(K)\cong L(p,q)$, and $\widehat{HFK}(K)\cong\widehat{HFK}(B)$ for the Berge knot $B$ with $S^3_p(B)\cong L(p,q)$, then $K = B$. Dually (Baker–Grigsby–Hedden): show every knot $K^*\subset L(p,q)$ with $\operatorname{rk}\widehat{HFK}(L(p,q),K^*)=p$ and null-homologous lift-free geometry is isotopic to the simple knot in its homology class. All present tools see only the invariants, not the isotopy class.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Simple-knot detection in lens spaces.** The Baker–Grigsby–Hedden program (grid diagrams for lens spaces, combinatorial $\widehat{HFK}$) remains the main line; progress is case-by-case in bridge number and genus.
 - **Census and braid-positivity studies.** Baker–Kegel's analysis of L-space knots in the SnapPy census (AGT, 2024) shows all but one census L-space knot are braid positive, and identifies an L-space knot of tunnel number greater than one — evidence that L-space knots are strictly wilder than Berge knots, while Berge's list survives untouched *(frontier — verify)*.
 - **Lattice/changemaker refinements.** Greene-style changemaker arguments have been extended to surgeries yielding connected sums of lens spaces and to the cabling conjecture; groups at Boston College, Georgia Tech and UT Austin continue this program.
 - **Instanton-theoretic alternatives.** $SU(2)$ representation-variety methods (Kronheimer–Mrowka; Baldwin–Sivek) give independent constraints on cyclic surgeries and are being tested as a route to rigidity beyond Floer numerics *(frontier — verify)*.
 - **Machine search.** Large-scale enumeration of hyperbolic knots via SnapPy/Regina with L-space-knot filters continues to return only Berge knots.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Baldwin et al. (2025) on *Floer homology and non-fibered knot detection* ([DOI](https://doi.org/10.1017/fmp.2024.28)); and Baldwin et al. (2024) on *Characterizing slopes for 525_2* ([DOI](https://doi.org/10.1112/jlms.12951)).
 
 ## 8. Future Work
 
@@ -102,7 +105,7 @@ The precise missing step is a **knot-detection statement**: show that if $K$ is 
 
 - **[Foundational]** J. Berge. *Some knots with surgeries yielding lens spaces.* Unpublished manuscript, c. 1990; arXiv:1802.09722, 2018.
 - **[Foundational]** L. Moser. *Elementary surgery along a torus knot.* Pacific Journal of Mathematics 38 (1971), 737–745. [DOI](https://doi.org/10.2140/pjm.1971.38.737)
-- **[Foundational]** M. Culler, C. McA. Gordon, J. Luecke, P. B. Shalen. *Dehn surgery on knots.* Annals of Mathematics 125 (1987), 237–300.
+- **[Foundational]** M. Culler, C. McA. Gordon, J. Luecke, P. B. Shalen. *Dehn surgery on knots.* Annals of Mathematics 125 (1987), 237–300. [DOI](https://doi.org/10.2307/1971311)
 - **[Foundational]** R. Fintushel, R. Stern. *Constructing lens spaces by surgery on knots.* Mathematische Zeitschrift 175 (1980), 33–51. [DOI](https://doi.org/10.1007/bf01161380)
 - **[SOTA]** J. Greene. *The lens space realization problem.* Annals of Mathematics 177 (2013), 449–511. [DOI](https://doi.org/10.4007/annals.2013.177.2.3)
 - **[SOTA]** P. Kronheimer, T. Mrowka, P. Ozsváth, Z. Szabó. *Monopoles and lens space surgeries.* Annals of Mathematics 165 (2007), 457–546. [DOI](https://doi.org/10.4007/annals.2007.165.457)
@@ -114,8 +117,10 @@ The precise missing step is a **knot-detection statement**: show that if $K$ is 
 - **[SOTA]** S. Bleiler, R. Litherland. *Lens spaces and Dehn surgery.* Proceedings of the AMS 107 (1989), 1127–1131. [DOI](https://doi.org/10.1090/s0002-9939-1989-0984783-3)
 - **[SOTA]** Y. Ni. *Knot Floer homology detects fibred knots.* Inventiones Mathematicae 170 (2007), 577–608. [DOI](https://doi.org/10.1007/s00222-007-0075-9)
 - **[Recent]** K. L. Baker, M. Kegel. *Census L-space knots are braid positive, except one that is not.* Algebraic & Geometric Topology 24 (2024). [DOI](https://doi.org/10.2140/agt.2024.24.569)
-- **[Survey]** J. Greene. *Heegaard Floer homology.* Notices of the AMS 68 (2021), 19–33.
+- **[Survey]** J. Greene. *Heegaard Floer homology.* Notices of the AMS 68 (2021), 19–33. [DOI](https://doi.org/10.1090/noti2194)
 - **[Survey]** C. McA. Gordon. *Dehn surgery and 3-manifolds.* In *Low Dimensional Topology*, IAS/Park City Mathematics Series 15, AMS, 2009.
+- **[SOTA]** John A. Baldwin, Steven Sivek. *Floer homology and non-fibered knot detection.* 2025. — [DOI](https://doi.org/10.1017/fmp.2024.28)
+- **[SOTA]** John A. Baldwin, Steven Sivek. *Characterizing slopes for 525_2.* 2024. — [DOI](https://doi.org/10.1112/jlms.12951)
 
 ## 10. Worked Example / Concrete Special Case
 

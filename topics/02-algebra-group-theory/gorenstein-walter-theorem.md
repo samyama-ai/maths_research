@@ -4,10 +4,11 @@ title: "Gorenstein-Walter Theorem"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Gorenstein-Walter Theorem
@@ -83,12 +84,14 @@ Proven: everything in §4, plus the full theorem as stated in §1. The gap is me
 $$|G| \;=\; \frac{q(q^2-1)}{2} \quad\text{or}\quad 2520$$
 from that data without Brauer's block theory. Currently this order formula is obtained by summing exceptional-character degrees in the principal $2$-block; no argument using only $p$-local subgroups, transfer, and generation is known. Crossing this gap would (a) give a character-free proof of the first CFSG-style classification theorem, and (b) supply the missing exhaustiveness step for a CFSG-independent classification of fusion systems on dihedral $2$-groups.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Second-generation CFSG (Gorenstein–Lyons–Solomon volumes, AMS).** The dihedral case is absorbed into the treatment of groups of special odd type; the aim is uniform exposition, not elimination of character theory. Solomon and Lyons remain the drivers.
 - **Fusion-system program (Aschbacher, Oliver, Craven, Semeraro, Grazian).** Goal: reprove small-Sylow classifications entirely inside $\mathcal{F}$, then transfer to groups. Dihedral and semidihedral $2$-groups are the test cases. *(frontier — verify)* Ongoing work aims at a CFSG-free proof that a reduced saturated fusion system over $D_{2^n}$ is $\mathcal{F}_S(\mathrm{PSL}_2(q))$ or $\mathcal{F}_S(A_7)$.
 - **Amalgam and $BN$-pair methods (Parker, Stroth, and collaborators, Birmingham/Magdeburg).** Rank-$1$ amalgam recognition of $\mathrm{PSL}_2(q)$ from a pushing-up configuration; this route is character-free where it applies but has not covered all dihedral branches.
 - **Formalization.** *(frontier — verify)* Lean/mathlib efforts on Sylow theory, transfer, and the Feit–Thompson prerequisites are far from the dihedral theorem; Brauer block theory is essentially unformalized, which makes the revision problem also a prerequisite for any machine-checked CFSG.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Grazian et al. (2025) on *Saturated Fusion Systems on 𝑝-Groups of Maximal Class* ([DOI](https://doi.org/10.1090/memo/1549)).
 
 ## 8. Future Work
 
@@ -107,13 +110,14 @@ from that data without Brauer's block theory. Currently this order formula is ob
 - **[Foundational]** G. Glauberman. *Central elements in core-free groups.* Journal of Algebra **4** (1966), 403–420. [DOI](https://doi.org/10.1016/0021-8693(66)90030-5)
 - **[SOTA / Recent]** H. Bender. *Finite groups with dihedral Sylow 2-subgroups.* Journal of Algebra **70** (1981), 216–228. [DOI](https://doi.org/10.1016/0021-8693(81)90254-4)
 - **[SOTA / Recent]** J. L. Alperin, R. Brauer, D. Gorenstein. *Finite groups with quasi-dihedral and wreathed Sylow 2-subgroups.* Transactions of the American Mathematical Society **151** (1970), 1–261. [DOI](https://doi.org/10.2307/1995627)
-- **[SOTA / Recent]** D. M. Goldschmidt. *2-fusion in finite groups.* Annals of Mathematics (2) **99** (1974), 70–117.
+- **[SOTA / Recent]** D. M. Goldschmidt. *2-fusion in finite groups.* Annals of Mathematics (2) **99** (1974), 70–117. [DOI](https://doi.org/10.2307/1971014)
 - **[SOTA / Recent]** B. Oliver. *Reduced fusion systems over 2-groups of small order.* Journal of Algebra **489** (2017), 345–392. [DOI](https://doi.org/10.1016/j.jalgebra.2017.06.016)
-- **[Survey]** D. Gorenstein, R. Lyons, R. Solomon. *The Classification of the Finite Simple Groups, Number 2.* Mathematical Surveys and Monographs 40.2, American Mathematical Society, 1996.
-- **[Survey]** M. Aschbacher and B. Oliver. *Fusion systems.* Bulletin of the American Mathematical Society **52** (2015), 555–615.
-- **[Survey]** D. A. Craven. *The Theory of Fusion Systems: An Algebraic Approach.* Cambridge University Press, 2011.
+- **[Survey]** D. Gorenstein, R. Lyons, R. Solomon. *The Classification of the Finite Simple Groups, Number 2.* Mathematical Surveys and Monographs 40.2, American Mathematical Society, 1996. [DOI](https://doi.org/10.1090/surv/040.3)
+- **[Survey]** M. Aschbacher and B. Oliver. *Fusion systems.* Bulletin of the American Mathematical Society **52** (2015), 555–615. [DOI](https://doi.org/10.1090/bull/1538)
+- **[Survey]** D. A. Craven. *The Theory of Fusion Systems: An Algebraic Approach.* Cambridge University Press, 2011. [DOI](https://doi.org/10.1017/cbo9780511794506)
 - **[Survey]** D. Gorenstein. *Finite Groups.* Harper & Row, 1968 (2nd ed., Chelsea, 1980).
-- **[Background]** H. Bender and G. Glauberman. *Local Analysis for the Odd Order Theorem.* LMS Lecture Note Series 188, Cambridge University Press, 1994.
+- **[Background]** H. Bender and G. Glauberman. *Local Analysis for the Odd Order Theorem.* LMS Lecture Note Series 188, Cambridge University Press, 1994. [DOI](https://doi.org/10.1017/cbo9780511665592)
+- **[SOTA]** Valentina Grazian, Christopher W. Parker. *Saturated Fusion Systems on 𝑝-Groups of Maximal Class.* 2025. — [DOI](https://doi.org/10.1090/memo/1549)
 
 ## 10. Worked Example / Concrete Special Case
 

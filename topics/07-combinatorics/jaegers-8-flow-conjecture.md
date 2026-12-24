@@ -4,10 +4,11 @@ title: "Jaeger's 8-Flow Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Jaeger's 8-Flow Conjecture
@@ -108,20 +109,20 @@ Equivalently $G$ carries a nowhere-zero $\mathbb{Z}_{2p+1}$-flow with all values
 
 ## 9. Key References
 
-- **[Foundational]** W. T. Tutte. *A contribution to the theory of chromatic polynomials.* Canadian Journal of Mathematics 6 (1954), 80–91.
-- **[Foundational]** F. Jaeger. *Flows and generalized coloring theorems in graphs.* Journal of Combinatorial Theory, Series B 26 (1979), 205–216.
+- **[Foundational]** W. T. Tutte. *A contribution to the theory of chromatic polynomials.* Canadian Journal of Mathematics 6 (1954), 80–91. [DOI](https://doi.org/10.4153/cjm-1954-010-9)
+- **[Foundational]** F. Jaeger. *Flows and generalized coloring theorems in graphs.* Journal of Combinatorial Theory, Series B 26 (1979), 205–216. [DOI](https://doi.org/10.1016/0095-8956(79)90057-1)
 - **[Foundational]** F. Kilpatrick. *Tutte's first colour-cycle conjecture.* PhD thesis, University of Cape Town, 1975.
 - **[Foundational]** P. D. Seymour. *Nowhere-zero 6-flows.* Journal of Combinatorial Theory, Series B 30 (1981), 130–135.
 - **[Foundational]** F. Jaeger. *Nowhere-zero flow problems.* In L. W. Beineke, R. J. Wilson (eds.), Selected Topics in Graph Theory 3, Academic Press, 1988, 71–95.
 - **[Foundational]** F. Jaeger, N. Linial, C. Payan, M. Tarsi. *Group connectivity of graphs — a nonhomogeneous analogue of nowhere-zero flow properties.* JCTB 56 (1992), 165–182.
 - **[SOTA / Recent]** C. Thomassen. *The weak 3-flow conjecture and the weak circular flow conjecture.* JCTB 102 (2012), 521–529.
 - **[SOTA / Recent]** L. M. Lovász, C. Thomassen, Y. Wu, C.-Q. Zhang. *Nowhere-zero 3-flows and modulo k-orientations.* JCTB 103 (2013), 587–598.
-- **[SOTA / Recent]** M. Han, J. Li, Y. Wu, C.-Q. Zhang. *Counterexamples to Jaeger's circular flow conjecture.* JCTB 131 (2018), 1–11.
-- **[SOTA / Recent]** N. Robertson, P. D. Seymour, R. Thomas. *Excluded minors in cubic graphs.* JCTB 138 (2019), 219–285.
+- **[SOTA / Recent]** M. Han, J. Li, Y. Wu, C.-Q. Zhang. *Counterexamples to Jaeger's circular flow conjecture.* JCTB 131 (2018), 1–11. [DOI](https://doi.org/10.1016/j.jctb.2018.01.002)
+- **[SOTA / Recent]** N. Robertson, P. D. Seymour, R. Thomas. *Excluded minors in cubic graphs.* JCTB 138 (2019), 219–285. [DOI](https://doi.org/10.1016/j.jctb.2019.02.002)
 - **[Survey]** C.-Q. Zhang. *Integer Flows and Cycle Covers of Graphs.* Marcel Dekker, 1997.
-- **[Survey]** C.-Q. Zhang. *Circuit Double Cover of Graphs.* Cambridge University Press, LMS Lecture Note Series 399, 2012.
-- **[Survey]** L. A. Goddyn, M. Tarsi, C.-Q. Zhang. *On $(k,d)$-colorings and fractional nowhere-zero flows.* Journal of Graph Theory 28 (1998), 155–161.
-- **[Survey]** R. Diestel. *Graph Theory,* 5th ed., Springer GTM 173, 2017, Chapter 6 ("Flows").
+- **[Survey]** C.-Q. Zhang. *Circuit Double Cover of Graphs.* Cambridge University Press, LMS Lecture Note Series 399, 2012. [DOI](https://doi.org/10.1017/cbo9780511863158)
+- **[Survey]** L. A. Goddyn, M. Tarsi, C.-Q. Zhang. *On $(k,d)$-colorings and fractional nowhere-zero flows.* Journal of Graph Theory 28 (1998), 155–161. [DOI](https://doi.org/10.1002/(sici)1097-0118(199807)28:3<155::aid-jgt5>3.0.co;2-j)
+- **[Survey]** R. Diestel. *Graph Theory,* 5th ed., Springer GTM 173, 2017, Chapter 6 ("Flows"). [DOI](https://doi.org/10.1007/978-3-662-53622-3)
 
 ## 10. Worked Example / Concrete Special Case
 

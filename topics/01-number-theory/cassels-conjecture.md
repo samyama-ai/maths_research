@@ -4,10 +4,11 @@ title: "Cassels' Conjecture"
 topic: 01-number-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cassels' Conjecture
@@ -69,9 +70,9 @@ Leading mathematicians suggest that future breakthroughs will require a synthesi
 
 ## 9. Key References
 
-- **[Foundational]** Cassels, J.W.S. *On Kummer sums.* Proceedings of the London Mathematical Society, 1970.
+- **[Foundational]** Cassels, J.W.S. *On Kummer sums.* Proceedings of the London Mathematical Society, 1970. [DOI](https://doi.org/10.1112/plms/s3-21.1.19)
 - **[Foundational]** Matthews, C.R. *The proof of Cassels' conjecture on Kummer sums.* Inventiones Mathematicae, 1979.
-- **[Survey]** Berndt, B.C., and Evans, R.J. *The determination of Gauss sums.* Bulletin of the American Mathematical Society, 1981.
+- **[Survey]** Berndt, B.C., and Evans, R.J. *The determination of Gauss sums.* Bulletin of the American Mathematical Society, 1981. [DOI](https://doi.org/10.1090/s0273-0979-1981-14930-2)
 - **[SOTA / Recent]** Fresán, J., & Jossen, P. *Exponential Motives.* Annals of Mathematics Studies, Princeton University Press, 2020.
 
 ## 10. Worked Example / Concrete Special Case

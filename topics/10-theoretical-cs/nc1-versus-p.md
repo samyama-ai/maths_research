@@ -4,10 +4,11 @@ title: "NC1 versus P"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # NC1 versus P
@@ -116,20 +117,20 @@ holds for all $f$ and for $g$ chosen as a hard function on $O(\log n)$ bits, the
 
 ## 9. Key References
 
-- **[Foundational]** Richard E. Ladner. *The circuit value problem is log space complete for P.* ACM SIGACT News 7(1), 1975.
-- **[Foundational]** Allan Borodin. *On relating time and space to size and depth.* SIAM Journal on Computing 6(4), 1977.
+- **[Foundational]** Richard E. Ladner. *The circuit value problem is log space complete for P.* ACM SIGACT News 7(1), 1975. [DOI](https://doi.org/10.1145/990518.990519)
+- **[Foundational]** Allan Borodin. *On relating time and space to size and depth.* SIAM Journal on Computing 6(4), 1977. [DOI](https://doi.org/10.1137/0206054)
 - **[Foundational]** David A. Mix Barrington. *Bounded-width polynomial-size branching programs recognize exactly those languages in $NC^1$.* Journal of Computer and System Sciences 38(1), 1989.
-- **[Foundational]** Mauricio Karchmer, Avi Wigderson. *Monotone circuits for connectivity require super-logarithmic depth.* SIAM Journal on Discrete Mathematics 3(2), 1990.
-- **[Foundational]** Mauricio Karchmer, Ran Raz, Avi Wigderson. *Super-logarithmic depth lower bounds via the direct sum in communication complexity.* Computational Complexity 5, 1995.
-- **[SOTA]** Johan Håstad. *The shrinkage exponent of de Morgan formulas is 2.* SIAM Journal on Computing 27(1), 1998.
+- **[Foundational]** Mauricio Karchmer, Avi Wigderson. *Monotone circuits for connectivity require super-logarithmic depth.* SIAM Journal on Discrete Mathematics 3(2), 1990. [DOI](https://doi.org/10.1137/0403021)
+- **[Foundational]** Mauricio Karchmer, Ran Raz, Avi Wigderson. *Super-logarithmic depth lower bounds via the direct sum in communication complexity.* Computational Complexity 5, 1995. [DOI](https://doi.org/10.1007/bf01206317)
+- **[SOTA]** Johan Håstad. *The shrinkage exponent of de Morgan formulas is 2.* SIAM Journal on Computing 27(1), 1998. [DOI](https://doi.org/10.1137/s0097539794261556)
 - **[SOTA]** Avishay Tal. *Shrinkage of De Morgan formulae by spectral sensitivity.* Proc. 55th IEEE FOCS, 2014.
-- **[SOTA]** Ran Raz, Pierre McKenzie. *Separation of the monotone NC hierarchy.* Combinatorica 19(3), 1999.
-- **[SOTA / Recent]** Irit Dinur, Or Meir. *Toward the KRW composition conjecture: cubic formula lower bounds via communication complexity.* Computational Complexity 27, 2018.
+- **[SOTA]** Ran Raz, Pierre McKenzie. *Separation of the monotone NC hierarchy.* Combinatorica 19(3), 1999. [DOI](https://doi.org/10.1007/s004930050062)
+- **[SOTA / Recent]** Irit Dinur, Or Meir. *Toward the KRW composition conjecture: cubic formula lower bounds via communication complexity.* Computational Complexity 27, 2018. [DOI](https://doi.org/10.1007/s00037-017-0159-x)
 - **[SOTA / Recent]** Or Meir. *Toward better depth lower bounds: strong composition of XOR and a random function.* Proc. 38th Computational Complexity Conference (CCC), 2023.
-- **[Barrier]** Alexander A. Razborov, Steven Rudich. *Natural proofs.* Journal of Computer and System Sciences 55(1), 1997.
+- **[Barrier]** Alexander A. Razborov, Steven Rudich. *Natural proofs.* Journal of Computer and System Sciences 55(1), 1997. [DOI](https://doi.org/10.1006/jcss.1997.1494)
 - **[Survey]** Raymond Greenlaw, H. James Hoover, Walter L. Ruzzo. *Limits to Parallel Computation: P-Completeness Theory.* Oxford University Press, 1995.
-- **[Survey]** Stephen A. Cook. *A taxonomy of problems with fast parallel algorithms.* Information and Control 64(1–3), 1985.
-- **[Textbook]** Stasys Jukna. *Boolean Function Complexity: Advances and Frontiers.* Springer, 2012.
+- **[Survey]** Stephen A. Cook. *A taxonomy of problems with fast parallel algorithms.* Information and Control 64(1–3), 1985. [DOI](https://doi.org/10.1016/s0019-9958(85)80041-3)
+- **[Textbook]** Stasys Jukna. *Boolean Function Complexity: Advances and Frontiers.* Springer, 2012. [DOI](https://doi.org/10.1007/978-3-642-24508-4)
 
 ## 10. Worked Example / Concrete Special Case
 

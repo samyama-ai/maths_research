@@ -4,10 +4,11 @@ title: "Continuum Hypothesis"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Continuum Hypothesis
@@ -125,20 +126,20 @@ The precise barrier: **$\mathcal{P}(\omega_1)$ has no canonical structure theory
 
 ## 9. Key References
 
-- **[Foundational]** Georg Cantor. *Ein Beitrag zur Mannigfaltigkeitslehre.* Journal für die reine und angewandte Mathematik 84, 1878.
+- **[Foundational]** Georg Cantor. *Ein Beitrag zur Mannigfaltigkeitslehre.* Journal für die reine und angewandte Mathematik 84, 1878. [DOI](https://doi.org/10.1515/crelle-1878-18788413)
 - **[Foundational]** Kurt Gödel. *The Consistency of the Axiom of Choice and of the Generalized Continuum-Hypothesis with the Axioms of Set Theory.* Annals of Mathematics Studies 3, Princeton University Press, 1940.
-- **[Foundational]** Paul J. Cohen. *The Independence of the Continuum Hypothesis.* Proceedings of the National Academy of Sciences 50(6), 1143–1148, 1963; Part II, 51(1), 105–110, 1964.
-- **[Foundational]** William B. Easton. *Powers of regular cardinals.* Annals of Mathematical Logic 1, 139–178, 1970.
+- **[Foundational]** Paul J. Cohen. *The Independence of the Continuum Hypothesis.* Proceedings of the National Academy of Sciences 50(6), 1143–1148, 1963; Part II, 51(1), 105–110, 1964. [DOI](https://doi.org/10.1073/pnas.50.6.1143)
+- **[Foundational]** William B. Easton. *Powers of regular cardinals.* Annals of Mathematical Logic 1, 139–178, 1970. [DOI](https://doi.org/10.1016/0003-4843(70)90012-4)
 - **[Foundational]** Kurt Gödel. *What is Cantor's Continuum Problem?* American Mathematical Monthly 54, 515–525, 1947 (revised 1964).
-- **[SOTA / Recent]** David Asperó and Ralf Schindler. *Martin's Maximum$^{++}$ implies Woodin's Axiom $(*)$.* Annals of Mathematics 193(3), 793–835, 2021.
-- **[SOTA / Recent]** Maryanthe Malliaris and Saharon Shelah. *Cofinality spectrum theorems in model theory, set theory, and general topology.* Journal of the AMS 29, 237–297, 2016.
-- **[SOTA / Recent]** W. Hugh Woodin. *In search of Ultimate-L: The 19th Midrasha Mathematicae Lectures.* Bulletin of Symbolic Logic 23(1), 1–109, 2017.
-- **[SOTA / Recent]** Saharon Shelah. *Cardinal Arithmetic.* Oxford Logic Guides 29, Oxford University Press, 1994.
-- **[SOTA / Recent]** M. Foreman, M. Magidor, S. Shelah. *Martin's Maximum, saturated ideals, and non-regular ultrafilters. Part I.* Annals of Mathematics 127(1), 1–47, 1988.
+- **[SOTA / Recent]** David Asperó and Ralf Schindler. *Martin's Maximum$^{++}$ implies Woodin's Axiom $(*)$.* Annals of Mathematics 193(3), 793–835, 2021. [DOI](https://doi.org/10.4007/annals.2021.193.3.3)
+- **[SOTA / Recent]** Maryanthe Malliaris and Saharon Shelah. *Cofinality spectrum theorems in model theory, set theory, and general topology.* Journal of the AMS 29, 237–297, 2016. [DOI](https://doi.org/10.1090/jams830)
+- **[SOTA / Recent]** W. Hugh Woodin. *In search of Ultimate-L: The 19th Midrasha Mathematicae Lectures.* Bulletin of Symbolic Logic 23(1), 1–109, 2017. [DOI](https://doi.org/10.1017/bsl.2016.34)
+- **[SOTA / Recent]** Saharon Shelah. *Cardinal Arithmetic.* Oxford Logic Guides 29, Oxford University Press, 1994. [DOI](https://doi.org/10.1093/oso/9780198537854.001.0001)
+- **[SOTA / Recent]** M. Foreman, M. Magidor, S. Shelah. *Martin's Maximum, saturated ideals, and non-regular ultrafilters. Part I.* Annals of Mathematics 127(1), 1–47, 1988. [DOI](https://doi.org/10.2307/1971415)
 - **[Survey]** W. Hugh Woodin. *The Continuum Hypothesis, Part I & Part II.* Notices of the AMS 48(6), 567–576 and 48(7), 681–690, 2001.
 - **[Survey]** Thomas Jech. *Set Theory, 3rd Millennium Edition.* Springer Monographs in Mathematics, 2003.
 - **[Survey]** Akihiro Kanamori. *The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings.* 2nd ed., Springer, 2003.
-- **[Survey]** Joel David Hamkins. *The set-theoretic multiverse.* Review of Symbolic Logic 5(3), 416–449, 2012.
+- **[Survey]** Joel David Hamkins. *The set-theoretic multiverse.* Review of Symbolic Logic 5(3), 416–449, 2012. [DOI](https://doi.org/10.1017/s1755020311000359)
 - **[Survey]** Andrés Eduardo Caicedo, James Cummings, Peter Koellner, Paul B. Larson (eds.). *Foundations of Mathematics: Logic at Harvard — Essays in Honor of W. Hugh Woodin.* Contemporary Mathematics 690, AMS, 2017.
 
 ## 10. Worked Example / Concrete Special Case

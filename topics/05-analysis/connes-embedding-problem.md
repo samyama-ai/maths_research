@@ -4,10 +4,11 @@ title: "Connes Embedding Problem"
 topic: 05-analysis
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Connes Embedding Problem
@@ -85,13 +86,15 @@ Before 2020 the gap was §4 ($\mathcal{R}^\omega$-embeddability for all known cl
 2. **Quantitative gap.** How large can $\omega^{qc}(G)-\omega^*(G)$ be as a function of game size? The known separation is $\ge$ any computable function of $|G|$ in the worst case, but no explicit game with a proven numerical gap is known. *(frontier — verify)*
 3. **Localized versions.** Does CEP fail for factors with property (T)? For $L(\Gamma)$ with $\Gamma$ finitely presented? Is every sofic group a limit of amenable ones?
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Explicit counterexamples.** Groups from linear-system and low-degree games (Slofstra's solution groups, Paddock–Slofstra) are the main candidate source of an explicit non-hyperlinear group. No candidate has been certified. *(frontier — verify)*
 - **Simplifying $\mathrm{MIP}^*=\mathrm{RE}$.** Vidick's almost-synchronous rounding theorem (*J. Math. Phys.* 2022) and de la Salle's stability/spectral-gap arguments replace parts of the original PCP machinery with representation-stability statements; a fully "operator-algebraic" proof of the refutation, avoiding compression, is a stated goal. *(frontier — verify)*
 - **Model theory of tracial algebras.** Goldbring, Hart and Farah use continuous logic: the failure of CEP means $\mathcal{R}$ is not existentially closed and the universal theory of $\mathcal{R}$ is not the minimum. Work on enforceable factors, and on the number of universal theories of $\mathrm{II}_1$ factors (now known to be $2^{\aleph_0}$), is active.
 - **Complexity refinements.** Mousavi–Nezhadi–Yuen locate the commuting-operator value in the arithmetical hierarchy ($\Pi_2$-completeness of the exact commuting value), sharpening how far $C_{qc}$ sits from $C_{qa}$.
 - **Groups.** Institutions: IQC Waterloo, Caltech, UCSD, Copenhagen, ENS Lyon, Paris-Saclay, Illinois–Chicago, Vanderbilt.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Harris (2024) on *Universality of Graph Homomorphism Games and the Quantum Coloring Problem* ([DOI](https://doi.org/10.1007/s00023-024-01422-5)); and Todorov et al. (2024) on *Quantum No-signalling Correlations and Non-local Games* ([DOI](https://doi.org/10.1007/s00220-024-05001-x)).
 
 ## 8. Future Work
 
@@ -109,11 +112,13 @@ Before 2020 the gap was §4 ($\mathcal{R}^\omega$-embeddability for all known cl
 - **[SOTA / Recent]** W. Slofstra. *The set of quantum correlations is not closed.* Forum of Mathematics, Pi 7, e1, 2019. [DOI](https://doi.org/10.1017/fmp.2018.3)
 - **[SOTA / Recent]** T. Vidick. *Almost synchronous quantum correlations.* Journal of Mathematical Physics 63, 022201, 2022. [DOI](https://doi.org/10.1063/5.0056512)
 - **[Survey]** I. Goldbring, B. Hart. *The Connes Embedding Problem: A Guided Tour.* Bulletin of the American Mathematical Society 59, 503–560, 2022. [DOI](https://doi.org/10.1090/bull/1768)
-- **[Survey]** N. Ozawa. *About the Connes embedding conjecture: algebraic approaches.* Japanese Journal of Mathematics 8, 147–183, 2013.
+- **[Survey]** N. Ozawa. *About the Connes embedding conjecture: algebraic approaches.* Japanese Journal of Mathematics 8, 147–183, 2013. [DOI](https://doi.org/10.1007/s11537-013-1280-5)
 - **[Survey]** N. P. Brown, N. Ozawa. *C\*-Algebras and Finite-Dimensional Approximations.* Graduate Studies in Mathematics 88, AMS, 2008. [DOI](https://doi.org/10.1090/gsm/088)
 - **[Foundational]** M. Junge, M. Navascués, C. Palazuelos, D. Pérez-García, V. B. Scholz, R. F. Werner. *Connes' embedding problem and Tsirelson's problem.* Journal of Mathematical Physics 52, 012102, 2011. [DOI](https://doi.org/10.1063/1.3514538)
 - **[Foundational]** T. Fritz. *Tsirelson's problem and Kirchberg's conjecture.* Reviews in Mathematical Physics 24, 1250012, 2012.
 - **[Related]** U. Haagerup, S. Thorbjørnsen. *A new application of random matrices: $\mathrm{Ext}(C^*_{\mathrm{red}}(F_2))$ is not a group.* Annals of Mathematics 162, 711–775, 2005.
+- **[SOTA]** Samuel J. Harris. *Universality of Graph Homomorphism Games and the Quantum Coloring Problem.* 2024. — [DOI](https://doi.org/10.1007/s00023-024-01422-5)
+- **[SOTA]** Ivan G. Todorov, Lyudmila B. Turowska. *Quantum No-signalling Correlations and Non-local Games.* 2024. — [DOI](https://doi.org/10.1007/s00220-024-05001-x)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Hopf Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hopf Conjecture
@@ -100,7 +101,7 @@ For Conjecture B the gap is starker: **zero** unconditional obstruction is known
 
 - **[Foundational]** H. Hopf. *Über die Curvatura integra geschlossener Hyperflächen.* Mathematische Annalen **95** (1926), 340–367. [DOI](https://doi.org/10.1007/bf01206615)
 - **[Foundational]** S.-S. Chern. *On curvature and characteristic classes of a Riemannian manifold.* Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg **20** (1955), 117–126.
-- **[Foundational]** T. Frankel. *Manifolds with positive curvature.* Pacific Journal of Mathematics **11** (1961), 165–174.
+- **[Foundational]** T. Frankel. *Manifolds with positive curvature.* Pacific Journal of Mathematics **11** (1961), 165–174. [DOI](https://doi.org/10.2140/pjm.1961.11.165)
 - **[Foundational]** A. Weinstein. *On the homotopy type of positively-pinched manifolds.* Archiv der Mathematik **18** (1967), 523–524. [DOI](https://doi.org/10.1007/bf01899493)
 - **[Counterexample]** R. Geroch. *Positive sectional curvatures does not imply positive Gauss–Bonnet integrand.* Proceedings of the American Mathematical Society **54** (1976), 267–270. [DOI](https://doi.org/10.1090/s0002-9939-1976-0390961-8)
 - **[Counterexample]** P. F. Klembeck. *On Geroch's counterexample to the algebraic Hopf conjecture.* Proceedings of the American Mathematical Society **59** (1976), 334–336. [DOI](https://doi.org/10.2307/2041496)

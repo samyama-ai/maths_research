@@ -4,10 +4,11 @@ title: "Chvátal-Sankoff Constants"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Chvátal-Sankoff Constants
@@ -81,12 +82,14 @@ The exact mathematical gap lies between the computational bounding limits establ
 
 To cross this boundary and fully resolve the conjecture, mathematicians must discover a completely novel analytical framework that bypasses the exponential state-space explosion of the DP grid. The required breakthrough must transform the structural properties of string matching into a solvable macroscopic probabilistic model—much like how the Baik-Deift-Johansson theorem connected the Longest Increasing Subsequence to the Tracy-Widom distribution in random matrix theory. Without discovering an underlying algebraic symmetry or invariant distribution, the exact value of $\gamma_k$ cannot be proven.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Active research on the Chvátal-Sankoff constants currently operates across two distinct mathematical methodologies:
 
 - **Algorithmic and Computational Refinement:** Schools of thought heavily rooted in computer science continue to push the boundaries of parallel processing, dynamic memory management, and advanced greedy matching algorithms. By analyzing highly pruned subsets of the automata state space, groups aim to incrementally tighten the lower and upper bounds of $\gamma_2$ and generalized constants $\gamma_{k, d}$ (as seen in the 2024 work by Heineman et al.).
 - **Random Matrix Theory and Interacting Particle Systems:** Theoretical mathematicians are attempting to map the LCS problem onto grid-based particle models. * (frontier — verify)* Active preprints suggest growing traction in modeling the LCS DP grid as an asymmetric simple exclusion process (ASEP) or utilizing directed percolation models in statistical mechanics. These approaches attempt to identify limit shape theorems that could finally yield a closed-form expression for $\gamma_k$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bilardi et al. (2026) on *Computable Bounds and Monte Carlo Estimates of the Expected Edit Distance* ([DOI](https://doi.org/10.3390/info17070685)); and Li et al. (2026) on *EXPECTED LENGTH OF THE LONGEST COMMON SUBSEQUENCE OF MULTIPLE STRINGS* ([DOI](https://doi.org/10.1017/s000497272610104x)).
 
 ## 8. Future Work
 
@@ -98,11 +101,13 @@ Leading mathematicians and theoretical computer scientists articulate several op
 
 ## 9. Key References
 
-- **[Foundational]** Chvátal, V., & Sankoff, D. *Longest common subsequences of two random sequences.* Journal of Applied Probability, 12(2), 306-315, 1975.
+- **[Foundational]** Chvátal, V., & Sankoff, D. *Longest common subsequences of two random sequences.* Journal of Applied Probability, 12(2), 306-315, 1975. [DOI](https://doi.org/10.2307/3212444)
 - **[Foundational]** Dančík, V., & Paterson, M. *Upper bounds for the expected length of a longest common subsequence of two binary sequences.* Random Structures & Algorithms, 6(4), 449-458, 1995.
-- **[SOTA / Recent]** Lueker, G. S. *Improved bounds on the average length of longest common subsequences.* Journal of the ACM, 56(3), 1-38, 2009.
-- **[SOTA / Recent]** Heineman, G. T., Miller, C., Reichman, D., Salls, A., Sárközy, G., & Soiffer, D. *Improved Lower Bounds on the Expected Length of Longest Common Subsequences.* arXiv preprint arXiv:2407.10925, 2024.
-- **[Survey]** Kiwi, M., Loebl, M., & Matoušek, J. *Expected length of the longest common subsequence for large alphabets.* Advances in Mathematics, 197(2), 480-498, 2005.
+- **[SOTA / Recent]** Lueker, G. S. *Improved bounds on the average length of longest common subsequences.* Journal of the ACM, 56(3), 1-38, 2009. [DOI](https://doi.org/10.1145/1516512.1516519)
+- **[SOTA / Recent]** Heineman, G. T., Miller, C., Reichman, D., Salls, A., Sárközy, G., & Soiffer, D. *Improved Lower Bounds on the Expected Length of Longest Common Subsequences.* arXiv preprint arXiv:2407.10925, 2024. [DOI](https://doi.org/10.1109/isit63088.2025.11195592)
+- **[Survey]** Kiwi, M., Loebl, M., & Matoušek, J. *Expected length of the longest common subsequence for large alphabets.* Advances in Mathematics, 197(2), 480-498, 2005. [DOI](https://doi.org/10.1016/j.aim.2004.10.012)
+- **[SOTA]** Gianfranco Bilardi, Michele Schimd. *Computable Bounds and Monte Carlo Estimates of the Expected Edit Distance.* 2026. — [DOI](https://doi.org/10.3390/info17070685)
+- **[SOTA]** Ray Li, WILLIAM REN, YIRAN WEN. *EXPECTED LENGTH OF THE LONGEST COMMON SUBSEQUENCE OF MULTIPLE STRINGS.* 2026. — [DOI](https://doi.org/10.1017/s000497272610104x)
 
 ## 10. Worked Example / Concrete Special Case
 

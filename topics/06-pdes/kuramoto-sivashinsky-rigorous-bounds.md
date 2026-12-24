@@ -4,10 +4,11 @@ title: "Kuramoto Sivashinsky Rigorous Bounds"
 topic: 06-pdes
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Rigorous Amplitude Bounds for the Kuramoto–Sivashinsky Equation
@@ -93,13 +94,15 @@ Proven: $o(L^{3/2})$ in $L^2$, and $O(\ln^{2/3}L)$ per unit length in $L^1$-aver
 
 The gap is a full power of $L$ in the strong norm, and technically it is the passage from **weak/averaged control** to **pointwise-in-time $L^2$ control**. The Goldman–Josien–Otto argument controls $u$ where it is typical; the missing step is excluding rare large excursions — bounding $\int u^2$ requires ruling out intermittent bursts on small spatial sets, which an $L^1$ average cannot see. Equivalently: prove that the KS attractor's energy density has uniformly bounded moments of order $2$, not just order $1$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Convex-optimisation / auxiliary-function bounds.** The Goluskin–Fantuzzi programme (Imperial College London, UC San Diego) constructs Lyapunov-type auxiliary functionals by sum-of-squares programming; current effort is on non-polynomial and spatially localised ansätze intended to break the saturation of the classical background method. *(frontier — verify)* Reports of SDP-certified bounds pushing past $L\approx 100$ with amplitude ratio still flat.
 - **Optimal-transport / Burgers-forcing methods.** Otto's school (MPI MiS Leipzig) continues the inhomogeneous-Burgers route; the target is upgrading $L^1$-average control to $L^2$ via entropy-type estimates.
 - **Rigorous computation.** Interval-arithmetic and Chebyshev-series validated numerics (Kraków, Rutgers, VU Amsterdam) now certify periodic orbits and connecting orbits at moderate $L$; extending certificates to invariant-measure statistics is active. *(frontier — verify)*
 - **2D KS.** Global existence with anisotropic or advective stabilisation (Mazzucato, Larios, Yamazaki, Coti Zelati) remains the most active adjacent frontier.
 - **Data-driven Lyapunov functions.** Neural-network-parameterised auxiliary functions with a posteriori SDP verification, applied to KS as the benchmark chaotic PDE. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Enlow et al. (2024) on *Algebraic calming for the 2D Kuramoto-Sivashinsky equations* ([DOI](https://doi.org/10.1088/1361-6544/ad792e)).
 
 ## 8. Future Work
 
@@ -111,22 +114,23 @@ The gap is a full power of $L$ in the strong norm, and technically it is the pas
 
 ## 9. Key References
 
-- **[Foundational]** Y. Kuramoto and T. Tsuzuki. *Persistent Propagation of Concentration Waves in Dissipative Media Far from Thermal Equilibrium.* Progress of Theoretical Physics, 55(2):356–369, 1976.
+- **[Foundational]** Y. Kuramoto and T. Tsuzuki. *Persistent Propagation of Concentration Waves in Dissipative Media Far from Thermal Equilibrium.* Progress of Theoretical Physics, 55(2):356–369, 1976. [DOI](https://doi.org/10.1143/ptp.55.356)
 - **[Foundational]** G. I. Sivashinsky. *Nonlinear analysis of hydrodynamic instability in laminar flames — I. Derivation of basic equations.* Acta Astronautica, 4:1177–1206, 1977.
-- **[Foundational]** B. Nicolaenko, B. Scheurer, R. Temam. *Some global dynamical properties of the Kuramoto–Sivashinsky equations: nonlinear stability and attractors.* Physica D, 16(2):155–183, 1985.
-- **[Foundational]** E. Tadmor. *The well-posedness of the Kuramoto–Sivashinsky equation.* SIAM Journal on Mathematical Analysis, 17(4):884–893, 1986.
-- **[Foundational]** D. Michelson. *Steady solutions of the Kuramoto–Sivashinsky equation.* Physica D, 19(1):89–111, 1986.
-- **[Bounds]** P. Collet, J.-P. Eckmann, H. Epstein, J. Stubbe. *A global attracting set for the Kuramoto–Sivashinsky equation.* Communications in Mathematical Physics, 152(1):203–214, 1993.
-- **[Bounds]** J. Goodman. *Stability of the Kuramoto–Sivashinsky and related systems.* Communications on Pure and Applied Mathematics, 47(3):293–306, 1994.
-- **[Bounds]** L. Giacomelli and F. Otto. *New bounds for the Kuramoto–Sivashinsky equation.* Communications on Pure and Applied Mathematics, 58(3):297–318, 2005.
+- **[Foundational]** B. Nicolaenko, B. Scheurer, R. Temam. *Some global dynamical properties of the Kuramoto–Sivashinsky equations: nonlinear stability and attractors.* Physica D, 16(2):155–183, 1985. [DOI](https://doi.org/10.1016/0167-2789(85)90056-9)
+- **[Foundational]** E. Tadmor. *The well-posedness of the Kuramoto–Sivashinsky equation.* SIAM Journal on Mathematical Analysis, 17(4):884–893, 1986. [DOI](https://doi.org/10.1137/0517063)
+- **[Foundational]** D. Michelson. *Steady solutions of the Kuramoto–Sivashinsky equation.* Physica D, 19(1):89–111, 1986. [DOI](https://doi.org/10.1016/0167-2789(86)90055-2)
+- **[Bounds]** P. Collet, J.-P. Eckmann, H. Epstein, J. Stubbe. *A global attracting set for the Kuramoto–Sivashinsky equation.* Communications in Mathematical Physics, 152(1):203–214, 1993. [DOI](https://doi.org/10.1007/bf02097064)
+- **[Bounds]** J. Goodman. *Stability of the Kuramoto–Sivashinsky and related systems.* Communications on Pure and Applied Mathematics, 47(3):293–306, 1994. [DOI](https://doi.org/10.1002/cpa.3160470304)
+- **[Bounds]** L. Giacomelli and F. Otto. *New bounds for the Kuramoto–Sivashinsky equation.* Communications on Pure and Applied Mathematics, 58(3):297–318, 2005. [DOI](https://doi.org/10.1002/cpa.20031)
 - **[Bounds]** J. C. Bronski and T. N. Gambill. *Uncertainty estimates and $L_2$ bounds for the Kuramoto–Sivashinsky equation.* Nonlinearity, 19(9):2023–2039, 2006.
-- **[SOTA]** F. Otto. *Optimal bounds on the Kuramoto–Sivashinsky equation.* Journal of Functional Analysis, 257(7):2188–2245, 2009.
+- **[SOTA]** F. Otto. *Optimal bounds on the Kuramoto–Sivashinsky equation.* Journal of Functional Analysis, 257(7):2188–2245, 2009. [DOI](https://doi.org/10.1016/j.jfa.2009.01.034)
 - **[SOTA]** M. Goldman, M. Josien, F. Otto. *New bounds for the inhomogeneous Burgers and the Kuramoto–Sivashinsky equations.* Communications in Partial Differential Equations, 40(12):2237–2265, 2015.
-- **[SOTA / Computational]** D. Goluskin and G. Fantuzzi. *Bounds on mean energy in the Kuramoto–Sivashinsky equation computed using semidefinite programming.* Nonlinearity, 32(5):1705–1730, 2019.
-- **[Computational]** R. W. Wittenberg and P. Holmes. *Scale and space localization in the Kuramoto–Sivashinsky equation.* Chaos, 9(2):452–465, 1999.
-- **[Computational]** P. Zgliczyński and K. Mischaikow. *Rigorous numerics for partial differential equations: the Kuramoto–Sivashinsky equation.* Foundations of Computational Mathematics, 1(3):255–288, 2001.
+- **[SOTA / Computational]** D. Goluskin and G. Fantuzzi. *Bounds on mean energy in the Kuramoto–Sivashinsky equation computed using semidefinite programming.* Nonlinearity, 32(5):1705–1730, 2019. [DOI](https://doi.org/10.1088/1361-6544/ab018b)
+- **[Computational]** R. W. Wittenberg and P. Holmes. *Scale and space localization in the Kuramoto–Sivashinsky equation.* Chaos, 9(2):452–465, 1999. [DOI](https://doi.org/10.1063/1.166419)
+- **[Computational]** P. Zgliczyński and K. Mischaikow. *Rigorous numerics for partial differential equations: the Kuramoto–Sivashinsky equation.* Foundations of Computational Mathematics, 1(3):255–288, 2001. [DOI](https://doi.org/10.1007/s002080010010)
 - **[Survey / Dynamics]** P. Cvitanović, R. L. Davidchack, E. Siminos. *On the state space geometry of the Kuramoto–Sivashinsky flow in a periodic domain.* SIAM Journal on Applied Dynamical Systems, 9(1):1–33, 2010.
-- **[2D]** D. M. Ambrose and A. L. Mazzucato. *Global existence and analyticity for the 2D Kuramoto–Sivashinsky equation.* Journal of Dynamics and Differential Equations, 31:1525–1547, 2019.
+- **[2D]** D. M. Ambrose and A. L. Mazzucato. *Global existence and analyticity for the 2D Kuramoto–Sivashinsky equation.* Journal of Dynamics and Differential Equations, 31:1525–1547, 2019. [DOI](https://doi.org/10.1007/s10884-018-9656-0)
+- **[SOTA]** Matthew Enlow, Adam Larios, Jiahong Wu. *Algebraic calming for the 2D Kuramoto-Sivashinsky equations.* 2024. — [DOI](https://doi.org/10.1088/1361-6544/ad792e)
 
 ## 10. Worked Example / Concrete Special Case
 

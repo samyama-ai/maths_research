@@ -4,10 +4,11 @@ title: "Blow-up for the Supercritical Complex Ginzburg-Landau Equation"
 topic: 06-pdes
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Blow-up for the Supercritical Complex Ginzburg-Landau Equation
@@ -117,19 +118,19 @@ that are bounded on $\mathbb{R}^n$ and nonconstant in the supercritical range �
 ## 9. Key References
 
 - **[Foundational]** J. Ginibre, G. Velo. *The Cauchy problem in local spaces for the complex Ginzburg–Landau equation, I. Compactness methods.* Physica D **95** (1996), 191–228; *II. Contraction methods.* Comm. Math. Phys. **187** (1997), 45–79.
-- **[Foundational]** H. Zaag. *Blow-up results for vector-valued nonlinear heat equations with no gradient structure.* Ann. Inst. H. Poincaré Anal. Non Linéaire **15** (1998), 581–622.
+- **[Foundational]** H. Zaag. *Blow-up results for vector-valued nonlinear heat equations with no gradient structure.* Ann. Inst. H. Poincaré Anal. Non Linéaire **15** (1998), 581–622. [DOI](https://doi.org/10.1016/s0294-1449(98)80002-4)
 - **[Foundational]** F. Merle, H. Zaag. *Stability of the blow-up profile for equations of the type $u_t=\Delta u+|u|^{p-1}u$.* Duke Math. J. **86** (1997), 143–195.
-- **[SOTA]** N. Masmoudi, H. Zaag. *Blow-up profile for the complex Ginzburg–Landau equation.* J. Funct. Anal. **255** (2008), 1613–1666.
+- **[SOTA]** N. Masmoudi, H. Zaag. *Blow-up profile for the complex Ginzburg–Landau equation.* J. Funct. Anal. **255** (2008), 1613–1666. [DOI](https://doi.org/10.1016/j.jfa.2008.03.008)
 - **[SOTA]** N. Nouaili, H. Zaag. *Construction of a blow-up solution for the complex Ginzburg–Landau equation in a critical case.* Arch. Ration. Mech. Anal. **228** (2018), 995–1058.
-- **[SOTA]** G. K. Duong, N. Nouaili, H. Zaag. *Construction of blowup solutions for the complex Ginzburg–Landau equation with critical parameters.* Memoirs of the American Mathematical Society (2022).
+- **[SOTA]** G. K. Duong, N. Nouaili, H. Zaag. *Construction of blowup solutions for the complex Ginzburg–Landau equation with critical parameters.* Memoirs of the American Mathematical Society (2022). [DOI](https://doi.org/10.1090/memo/1411)
 - **[SOTA]** T. Cazenave, F. Dickstein, F. B. Weissler. *Finite-time blowup for a complex Ginzburg–Landau equation.* SIAM J. Math. Anal. **45** (2013), 244–266.
 - **[SOTA]** T. Cazenave, J. P. Dias, M. Figueira. *Finite-time blowup for a complex Ginzburg–Landau equation with linear driving.* J. Evol. Equ. **14** (2014), 403–415.
-- **[Structural]** P. Plecháč, V. Šverák. *On self-similar singular solutions of the complex Ginzburg–Landau equation.* Comm. Pure Appl. Math. **54** (2001), 1215–1242.
+- **[Structural]** P. Plecháč, V. Šverák. *On self-similar singular solutions of the complex Ginzburg–Landau equation.* Comm. Pure Appl. Math. **54** (2001), 1215–1242. [DOI](https://doi.org/10.1002/cpa.3006)
 - **[Comparison]** M. A. Herrero, J. J. L. Velázquez. *Explosion de solutions d'équations paraboliques semilinéaires supercritiques.* C. R. Acad. Sci. Paris Sér. I **319** (1994), 141–145.
 - **[Comparison]** H. Matano, F. Merle. *On nonexistence of type II blowup for a supercritical nonlinear heat equation.* Comm. Pure Appl. Math. **57** (2004), 1494–1541.
 - **[Comparison]** F. Merle, P. Raphaël, I. Rodnianski, J. Szeftel. *On blow up for the energy super critical defocusing nonlinear Schrödinger equations.* Invent. Math. **227** (2022), 247–413.
-- **[Survey]** I. S. Aranson, L. Kramer. *The world of the complex Ginzburg–Landau equation.* Rev. Mod. Phys. **74** (2002), 99–143.
-- **[Survey/Book]** P. Quittner, P. Souplet. *Superlinear Parabolic Problems: Blow-up, Global Existence and Steady States.* 2nd ed., Birkhäuser, 2019.
+- **[Survey]** I. S. Aranson, L. Kramer. *The world of the complex Ginzburg–Landau equation.* Rev. Mod. Phys. **74** (2002), 99–143. [DOI](https://doi.org/10.1103/revmodphys.74.99)
+- **[Survey/Book]** P. Quittner, P. Souplet. *Superlinear Parabolic Problems: Blow-up, Global Existence and Steady States.* 2nd ed., Birkhäuser, 2019. [DOI](https://doi.org/10.1007/978-3-030-18222-9)
 
 ## 10. Worked Example / Concrete Special Case
 

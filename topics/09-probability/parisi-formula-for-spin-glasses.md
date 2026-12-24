@@ -4,10 +4,11 @@ title: "Parisi Formula for Spin Glasses"
 topic: 09-probability
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Parisi Formula for Spin Glasses
@@ -99,13 +100,15 @@ For scalar Ising and spherical mixed $p$-spin models there is **no gap**: §4 co
 2. **Explicit Parisi measures.** The minimizer $\zeta_\star$ is unique and characterized by a first-order condition, but is not known in closed form for any $\beta>1$; even whether $\zeta_\star$ has full support on an interval (full RSB) for SK at all $\beta>1$, $h=0$, is not fully settled rigorously.
 3. **Short range.** Whether $\mathbb{Z}^d$ spin glasses exhibit RSB or the two-state droplet picture (Fisher–Huse) remains the central physical dichotomy, untouched by mean-field technology.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Hamilton–Jacobi programme.** Mourrat and collaborators recast $F_N$ as an approximate solution of an HJ equation on the space of measures; the Parisi formula becomes a Hopf–Lax representation. This yields free-energy upper bounds for non-convex vector models (Chen–Mourrat) and a variational formula that is *not* obviously equal to Parisi's when convexity fails — the discrepancy is itself an active object of study. *(frontier — verify)*
 - **Algorithmic Parisi.** Montanari's approximate-message-passing algorithm achieves energy $\mathrm{ALG}=\int_0^1\sqrt{\xi''(t)}\,dt$-type values, provably optimal among "overlap-gap-free" classes; Huang–Sellke prove branching-OGP obstructions matching the Parisi threshold. Groups: Stanford, MIT, Berkeley, NYU.
 - **Multi-species and deep networks.** Bates–Sohn, Subag, and others push spherical multi-species results toward Ising; motivation includes deep Boltzmann machines and layered inference models.
 - **Fluctuations.** CLTs for $\log Z_N$ inside the RSB phase remain largely open; partial results exist at $1$-RSB and for spherical models (Baik–Lee for the spherical SK). *(frontier — verify)*
 - **Institutions.** Northwestern (Auffinger), Chicago (W.-K. Chen at Minnesota; Panchenko at Toronto), Courant, ENS/Paris (Mourrat, Bolthausen school in Zurich).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dominguez et al. (2024) on *Statistical Mechanics of Mean-Field Disordered Systems: A Hamilton–Jacobi Approach* ([DOI](https://doi.org/10.4171/zlam/32)); and Chen et al. (2025) on *On the free energy of vector spin glasses with nonconvex interactions* ([DOI](https://doi.org/10.2140/pmp.2025.6.1)).
 
 ## 8. Future Work
 
@@ -118,27 +121,29 @@ For scalar Ising and spherical mixed $p$-spin models there is **no gap**: §4 co
 ## 9. Key References
 
 - **[Foundational]** D. Sherrington, S. Kirkpatrick. *Solvable Model of a Spin-Glass.* Physical Review Letters 35, 1792–1796, 1975.
-- **[Foundational]** G. Parisi. *Infinite Number of Order Parameters for Spin-Glasses.* Physical Review Letters 43, 1754–1756, 1979.
+- **[Foundational]** G. Parisi. *Infinite Number of Order Parameters for Spin-Glasses.* Physical Review Letters 43, 1754–1756, 1979. [DOI](https://doi.org/10.1103/physrevlett.43.1754)
 - **[Foundational]** G. Parisi. *A sequence of approximated solutions to the S-K model for spin glasses.* Journal of Physics A 13, L115, 1980.
-- **[Foundational]** M. Mézard, G. Parisi, M. A. Virasoro. *Spin Glass Theory and Beyond.* World Scientific, 1987.
-- **[Key]** F. Guerra, F. L. Toninelli. *The thermodynamic limit in mean field spin glass models.* Communications in Mathematical Physics 230, 71–79, 2002.
-- **[Key]** F. Guerra. *Broken replica symmetry bounds in the mean field spin glass model.* Communications in Mathematical Physics 233, 1–12, 2003.
-- **[Key]** M. Aizenman, R. Sims, S. L. Starr. *Extended variational principle for the Sherrington–Kirkpatrick spin-glass model.* Physical Review B 68, 214403, 2003.
-- **[Key]** M. Talagrand. *The Parisi formula.* Annals of Mathematics 163, 221–263, 2006.
-- **[Key]** M. Talagrand. *Free energy of the spherical mean field model.* Probability Theory and Related Fields 134, 339–382, 2006.
-- **[Key]** D. Panchenko. *The Parisi ultrametricity conjecture.* Annals of Mathematics 177, 383–393, 2013.
+- **[Foundational]** M. Mézard, G. Parisi, M. A. Virasoro. *Spin Glass Theory and Beyond.* World Scientific, 1987. [DOI](https://doi.org/10.1063/1.2811676)
+- **[Key]** F. Guerra, F. L. Toninelli. *The thermodynamic limit in mean field spin glass models.* Communications in Mathematical Physics 230, 71–79, 2002. [DOI](https://doi.org/10.1007/s00220-002-0699-y)
+- **[Key]** F. Guerra. *Broken replica symmetry bounds in the mean field spin glass model.* Communications in Mathematical Physics 233, 1–12, 2003. [DOI](https://doi.org/10.1007/s00220-002-0773-5)
+- **[Key]** M. Aizenman, R. Sims, S. L. Starr. *Extended variational principle for the Sherrington–Kirkpatrick spin-glass model.* Physical Review B 68, 214403, 2003. [DOI](https://doi.org/10.1103/physrevb.68.214403)
+- **[Key]** M. Talagrand. *The Parisi formula.* Annals of Mathematics 163, 221–263, 2006. [DOI](https://doi.org/10.4007/annals.2006.163.221)
+- **[Key]** M. Talagrand. *Free energy of the spherical mean field model.* Probability Theory and Related Fields 134, 339–382, 2006. [DOI](https://doi.org/10.1007/s00440-005-0433-8)
+- **[Key]** D. Panchenko. *The Parisi ultrametricity conjecture.* Annals of Mathematics 177, 383–393, 2013. [DOI](https://doi.org/10.4007/annals.2013.177.1.8)
 - **[Key]** D. Panchenko. *The Parisi formula for mixed $p$-spin models.* Annals of Probability 42, 946–958, 2014.
 - **[SOTA]** A. Auffinger, W.-K. Chen. *The Parisi formula has a unique minimizer.* Communications in Mathematical Physics 335, 1429–1444, 2015.
 - **[SOTA]** A. Auffinger, W.-K. Chen. *Parisi formula for the ground state energy in the mixed $p$-spin model.* Annals of Probability 45, 4617–4631, 2017.
 - **[SOTA]** W.-K. Chen. *The Aizenman–Sims–Starr scheme and Parisi formula for mixed $p$-spin spherical models.* Electronic Journal of Probability 18, no. 94, 2013.
 - **[SOTA]** D. Panchenko. *The free energy in a multi-species Sherrington–Kirkpatrick model.* Annals of Probability 43, 3494–3513, 2015.
-- **[SOTA]** D. Panchenko. *Free energy in the Potts spin glass.* Annals of Probability 46, 829–864, 2018.
-- **[SOTA]** E. Bates, Y. Sohn. *Crisanti–Sommers formula and simultaneous symmetry breaking in multi-species spherical spin glasses.* Communications in Mathematical Physics 394, 1101–1152, 2022.
-- **[SOTA]** A. Jagannath, I. Tobasco. *A dynamic programming approach to the Parisi functional.* Proceedings of the American Mathematical Society 143, 3135–3145, 2015.
-- **[SOTA]** J.-C. Mourrat. *Hamilton–Jacobi equations for mean-field disordered systems.* Annales Henri Lebesgue 4, 453–484, 2021.
-- **[Survey]** D. Panchenko. *The Sherrington–Kirkpatrick Model.* Springer Monographs in Mathematics, 2013.
+- **[SOTA]** D. Panchenko. *Free energy in the Potts spin glass.* Annals of Probability 46, 829–864, 2018. [DOI](https://doi.org/10.1214/17-aop1193)
+- **[SOTA]** E. Bates, Y. Sohn. *Crisanti–Sommers formula and simultaneous symmetry breaking in multi-species spherical spin glasses.* Communications in Mathematical Physics 394, 1101–1152, 2022. [DOI](https://doi.org/10.1007/s00220-022-04421-x)
+- **[SOTA]** A. Jagannath, I. Tobasco. *A dynamic programming approach to the Parisi functional.* Proceedings of the American Mathematical Society 143, 3135–3145, 2015. [DOI](https://doi.org/10.1090/proc/12968)
+- **[SOTA]** J.-C. Mourrat. *Hamilton–Jacobi equations for mean-field disordered systems.* Annales Henri Lebesgue 4, 453–484, 2021. [DOI](https://doi.org/10.5802/ahl.77)
+- **[Survey]** D. Panchenko. *The Sherrington–Kirkpatrick Model.* Springer Monographs in Mathematics, 2013. [DOI](https://doi.org/10.1007/978-1-4614-6289-7)
 - **[Survey]** M. Talagrand. *Mean Field Models for Spin Glasses, Volumes I & II.* Springer, 2011.
-- **[Context]** M. Aizenman, J. L. Lebowitz, D. Ruelle. *Some rigorous results on the Sherrington–Kirkpatrick spin glass model.* Communications in Mathematical Physics 112, 3–20, 1987.
+- **[Context]** M. Aizenman, J. L. Lebowitz, D. Ruelle. *Some rigorous results on the Sherrington–Kirkpatrick spin glass model.* Communications in Mathematical Physics 112, 3–20, 1987. [DOI](https://doi.org/10.1007/bf01217677)
+- **[SOTA]** Tomas Dominguez, Jean-Christophe Mourrat. *Statistical Mechanics of Mean-Field Disordered Systems: A Hamilton–Jacobi Approach.* 2024. — [DOI](https://doi.org/10.4171/zlam/32)
+- **[SOTA]** Hongbin Chen, Jean-Christophe Mourrat. *On the free energy of vector spin glasses with nonconvex interactions.* 2025. — [DOI](https://doi.org/10.2140/pmp.2025.6.1)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Kontsevich Formality Theorem"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kontsevich Formality Theorem
@@ -89,13 +90,15 @@ Proven: existence of $\mathcal{U}$ over $\mathbb{R}$ (and $\mathbb{Q}$-algebras 
 3. **Cyclic gap.** A globally defined cyclic/unimodular formality on an arbitrary Poisson manifold with volume form, compatible with the divergence operator.
 4. **Beyond smooth/char 0.** Any formality statement for singular or positive-characteristic targets.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Graph complexes and $\mathfrak{grt}$.** Willwacher (Zurich/ETH), Turchin, Fresse and collaborators continue the program linking $GC_2$, $\mathfrak{grt}_1$, and embedding-space homotopy; the Deligne–Drinfeld freeness conjecture remains the bottleneck.
 - **Period computations.** Panzer, Pym and coauthors extend the algorithmic evaluation of Kontsevich weights and study which MZVs are unavoidable *(frontier — verify)*.
 - **Shifted/derived formality.** Calaque, Pantev, Toën, Vezzosi, Vaquié's shifted Poisson geometry gives derived-stack analogues; formality statements there are proved case by case.
 - **Quantization of Courant algebroids and higher structures.** Formality for $L_\infty$-algebroids and for the Deligne conjecture in higher operadic degrees.
 - **Kashiwara–Vergne.** Following Alekseev–Torossian (Ann. of Math. 2012) and Alekseev–Enriquez–Torossian, links between formality, KV solutions, and associators are further tightened.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Barmeier et al. (2026) on *Deformations of path algebras of quivers with relations* ([DOI](https://doi.org/10.24033/ast.1271)); and Sharapov et al. (2024) on *Strong homotopy algebras for chiral higher spin gravity via Stokes theorem* ([DOI](https://doi.org/10.1007/jhep06(2024)186)).
 
 ## 8. Future Work
 
@@ -120,6 +123,8 @@ Proven: existence of $\mathcal{U}$ over $\mathbb{R}$ (and $\mathbb{Q}$-algebras 
 - **[SOTA]** A. Alekseev, C. Torossian. *The Kashiwara–Vergne conjecture and Drinfeld's associators.* Annals of Mathematics **175** (2012), 415–463. [DOI](https://doi.org/10.4007/annals.2012.175.2.1)
 - **[Survey]** S. Gutt. *Deformation quantisation of Poisson manifolds.* Geometry & Topology Monographs **17** (2011), 171–220.
 - **[Survey]** A. Cattaneo, D. Indelicato. *Formality and star products.* In *Poisson Geometry, Deformation Quantisation and Group Representations*, LMS Lecture Note Series 323, CUP, 2005. [DOI](https://doi.org/10.1017/cbo9780511734878.008)
+- **[SOTA]** Severin Barmeier, Zhengfang Wang. *Deformations of path algebras of quivers with relations.* 2026. — [DOI](https://doi.org/10.24033/ast.1271)
+- **[SOTA]** Alexey A. Sharapov, Evgeny D. Skvortsov, Richard Van Dongen. *Strong homotopy algebras for chiral higher spin gravity via Stokes theorem.* 2024. — [DOI](https://doi.org/10.1007/jhep06(2024)186)
 
 ## 10. Worked Example / Concrete Special Case
 

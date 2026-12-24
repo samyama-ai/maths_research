@@ -4,10 +4,11 @@ title: "Chabauty-Kim Program for Rational Points"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Chabauty–Kim Program for Rational Points
@@ -100,13 +101,15 @@ Proven: finiteness and computability of $X(\mathbb{Q}_p)_n$ under the *numerical
 
 The single missing step in (1) is a bound of the shape $\dim H^1_f(G_{\mathbb{Q},S}, \mathrm{gr}^n U) = 0$ for the "irrelevant" Galois representations appearing in the graded pieces — equivalent to non-vanishing of certain $L$-values, i.e. Bloch–Kato in the specific weights arising from $\pi_1$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Boston University / Groningen / Warwick / Oxford axis** (Balakrishnan, Müller, Dogra, Vonk, Tuitman): algorithmic quadratic Chabauty in `Magma`/`SageMath`, extension to non-hyperelliptic and higher-genus modular curves; "geometric quadratic Chabauty" of Edixhoven–Lido replaces Selmer varieties with explicit torsors under $\mathbb{G}_m^{\rho-1}$-bundles, making the method scheme-theoretic and easier to certify.
 - **Refined Selmer schemes** (Betts, Dogra): imposing local conditions at bad primes shrinks $X(\mathbb{Q}_p)_n$ and gives effective bounds on $\\#X(\mathbb{Q}_p)_n$ in terms of reduction data. Betts' work on "the motivic anabelian geometry of local heights" gives uniform bounds on the number of points in $X(\mathbb{Q}_p)_2$. *(frontier — verify)*
 - **Depth $\ge 3$ / polylogarithmic quotients** (Corwin, Dan-Cohen): explicit equations for $X(\mathbb{Q}_p)_n$ for $\mathbb{P}^1\setminus\{0,1,\infty\}$ using motivic multiple zeta values; the bottleneck is deciding when the Goncharov-type coordinates suffice.
 - **Lawrence–Venkatesh descendants**: applications to $S$-unit and Shafarevich-type problems, and to uniform Mordell–Lang; effectivity remains out of reach.
 - **Sieve-free termination**: work relating Kim's conjecture to Grothendieck's section conjecture (Betts–Kumpitsch–Lüdtke) shows locally geometric sections are controlled by the same Selmer tower. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Besser et al. (2025) on *𝑝-adic adelic metrics and quadratic Chabauty I* ([DOI](https://doi.org/10.1515/crelle-2025-0063)); and Bianchi et al. (2024) on *Rational points on rank 2 genus 2 bielliptic curves in the LMFDB* ([DOI](https://doi.org/10.1090/conm/796/16003)).
 
 ## 8. Future Work
 
@@ -120,21 +123,23 @@ The single missing step in (1) is a bound of the shape $\dim H^1_f(G_{\mathbb{Q}
 
 - **[Foundational]** G. Faltings. *Endlichkeitssätze für abelsche Varietäten über Zahlkörpern.* Invent. Math. 73 (1983), 349–366.
 - **[Foundational]** C. Chabauty. *Sur les points rationnels des courbes algébriques de genre supérieur à l'unité.* C. R. Acad. Sci. Paris 212 (1941), 882–885.
-- **[Foundational]** R. Coleman. *Effective Chabauty.* Duke Math. J. 52 (1985), 765–770.
+- **[Foundational]** R. Coleman. *Effective Chabauty.* Duke Math. J. 52 (1985), 765–770. [DOI](https://doi.org/10.1215/s0012-7094-85-05240-8)
 - **[Foundational]** M. Kim. *The motivic fundamental group of $\mathbb{P}^1\setminus\{0,1,\infty\}$ and the theorem of Siegel.* Invent. Math. 161 (2005), 629–656.
-- **[Foundational]** M. Kim. *The unipotent Albanese map and Selmer varieties for curves.* Publ. RIMS 45 (2009), 89–133.
+- **[Foundational]** M. Kim. *The unipotent Albanese map and Selmer varieties for curves.* Publ. RIMS 45 (2009), 89–133. [DOI](https://doi.org/10.2977/prims/1234361156)
 - **[SOTA]** J. Balakrishnan, N. Dogra. *Quadratic Chabauty and rational points I: p-adic heights.* Duke Math. J. 167 (2018), 1981–2038.
-- **[SOTA]** J. Balakrishnan, N. Dogra, J. S. Müller, J. Tuitman, J. Vonk. *Explicit Chabauty–Kim for the split Cartan modular curve of level 13.* Ann. of Math. 189 (2019), 885–944.
-- **[SOTA]** J. Balakrishnan, N. Dogra, J. S. Müller, J. Tuitman, J. Vonk. *Quadratic Chabauty for modular curves: algorithms and examples.* Compositio Math. 159 (2023), 1111–1152.
-- **[SOTA]** B. Lawrence, A. Venkatesh. *Diophantine problems and p-adic period mappings.* Invent. Math. 221 (2020), 893–999.
-- **[SOTA]** V. Dimitrov, Z. Gao, P. Habegger. *Uniformity in Mordell–Lang for curves.* Ann. of Math. 194 (2021), 237–298.
-- **[SOTA]** E. Katz, J. Rabinoff, D. Zureick-Brown. *Uniform bounds for the number of rational points on curves of small Mordell–Weil rank.* Duke Math. J. 165 (2016), 3189–3240.
-- **[SOTA]** B. Edixhoven, G. Lido. *Geometric quadratic Chabauty.* J. Inst. Math. Jussieu 22 (2023), 279–333.
-- **[Related]** J. Coates, M. Kim. *Selmer varieties for curves with CM Jacobians.* Kyoto J. Math. 50 (2010), 827–852.
-- **[Related]** Yu. Bilu, P. Parent. *Serre's uniformity problem in the split Cartan case.* Ann. of Math. 173 (2011), 569–584.
+- **[SOTA]** J. Balakrishnan, N. Dogra, J. S. Müller, J. Tuitman, J. Vonk. *Explicit Chabauty–Kim for the split Cartan modular curve of level 13.* Ann. of Math. 189 (2019), 885–944. [DOI](https://doi.org/10.4007/annals.2019.189.3.6)
+- **[SOTA]** J. Balakrishnan, N. Dogra, J. S. Müller, J. Tuitman, J. Vonk. *Quadratic Chabauty for modular curves: algorithms and examples.* Compositio Math. 159 (2023), 1111–1152. [DOI](https://doi.org/10.1112/s0010437x23007170)
+- **[SOTA]** B. Lawrence, A. Venkatesh. *Diophantine problems and p-adic period mappings.* Invent. Math. 221 (2020), 893–999. [DOI](https://doi.org/10.1007/s00222-020-00966-7)
+- **[SOTA]** V. Dimitrov, Z. Gao, P. Habegger. *Uniformity in Mordell–Lang for curves.* Ann. of Math. 194 (2021), 237–298. [DOI](https://doi.org/10.4007/annals.2021.194.1.4)
+- **[SOTA]** E. Katz, J. Rabinoff, D. Zureick-Brown. *Uniform bounds for the number of rational points on curves of small Mordell–Weil rank.* Duke Math. J. 165 (2016), 3189–3240. [DOI](https://doi.org/10.1215/00127094-3673558)
+- **[SOTA]** B. Edixhoven, G. Lido. *Geometric quadratic Chabauty.* J. Inst. Math. Jussieu 22 (2023), 279–333. [DOI](https://doi.org/10.1017/s1474748021000244)
+- **[Related]** J. Coates, M. Kim. *Selmer varieties for curves with CM Jacobians.* Kyoto J. Math. 50 (2010), 827–852. [DOI](https://doi.org/10.1215/0023608x-2010-015)
+- **[Related]** Yu. Bilu, P. Parent. *Serre's uniformity problem in the split Cartan case.* Ann. of Math. 173 (2011), 569–584. [DOI](https://doi.org/10.4007/annals.2011.173.1.13)
 - **[Survey]** W. McCallum, B. Poonen. *The method of Chabauty and Coleman.* In *Explicit Methods in Number Theory*, Panor. Synthèses 36, SMF, 2012, 99–117.
 - **[Survey]** J. Balakrishnan, A. Best, F. Bianchi, B. Lawrence, J. S. Müller, N. Triantafillou, J. Vonk. *Two recent p-adic approaches towards the (effective) Mordell conjecture.* In *Arithmetic L-Functions and Differential Geometric Methods*, Progr. Math. 338, Birkhäuser, 2021.
 - **[Survey]** N. D. Elkies. *ABC implies Mordell.* Int. Math. Res. Not. 1991, no. 7, 99–109.
+- **[SOTA]** Amnon Besser, J. Steffen Müller, Padmavathi Srinivasan. *𝑝-adic adelic metrics and quadratic Chabauty I.* 2025. — [DOI](https://doi.org/10.1515/crelle-2025-0063)
+- **[SOTA]** Francesca Bianchi, Oana Padurariu. *Rational points on rank 2 genus 2 bielliptic curves in the LMFDB.* 2024. — [DOI](https://doi.org/10.1090/conm/796/16003)
 
 ## 10. Worked Example / Concrete Special Case
 

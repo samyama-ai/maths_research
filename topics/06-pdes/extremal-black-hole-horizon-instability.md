@@ -4,10 +4,11 @@ title: "Sharp Decay Rates for Nonlinear Wave Equations on Extremal Black Hole Ba
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Sharp Decay Rates for Nonlinear Wave Equations on Extremal Black Hole Backgrounds
@@ -85,13 +86,15 @@ Proven: sharp two-sided asymptotics for $\Box_g\psi = 0$ on a *fixed* extremal R
 
 Required: the same for $N \not\equiv 0$. The precise missing step is a **stable, sharp analysis of the horizon transport equation coupled to exterior decay**: one needs $\psi|_{\mathcal H^+}(v) = 2H_\infty v^{-1}(1+o(1))$ with $H_\infty = H_0 + \int_0^\infty (rN)\,dv$ shown to converge, together with a matching argument controlling $N$ in terms of the very asymptotics being derived. Because the source sits exactly at the $v^{-2}$ integrability threshold, the bootstrap is critical: no current method converts the linear $v^{-1}$ rate into a self-improving nonlinear estimate without an extra logarithmic loss, and no method rules out that the loss is real.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Princeton / Cambridge / Imperial school** (Aretakis, Dafermos, Gajic, Angelopoulos, Apetroaie): pushing sharp asymptotics from linear to semilinear models, and to nonaxisymmetric extremal Kerr. *(frontier — verify)* Extensions of the $H_0$-machinery to quasilinear scalar models are circulating in preprint form.
 - **Extremal formation.** Kehle–Unger's construction of exactly extremal black holes from regular collapse (and their "extremal black hole formation as a critical phenomenon", 2024) makes the extremal dynamics a genuine endpoint problem rather than a measure-zero curiosity. Current work asks whether the Aretakis hair is *created* by the collapse.
 - **Interior/strong cosmic censorship.** Van de Moortel, Gajic–Luk: charged scalar fields and near-extremal interiors; the extremal Cauchy horizon's improved regularity is a candidate counterexample regime for $C^2$-formulations of strong cosmic censorship.
 - **Numerics.** Spectral and characteristic codes (Reall's group; Casals and collaborators) probing whether the linear-in-$v$ growth of $\partial_r^2\psi$ becomes superlinear or blows up under self-gravitation. *(frontier — verify)*
 - **Holography.** Extremal near-horizon $AdS_2$ throats and the connection of $H_\ell$ to conserved charges of the $AdS_2$ conformal symmetry.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Angelopoulos et al. (2026) on *Nonlinear stability of extremal Reissner–Nordström black holes in spherical symmetry* ([DOI](https://doi.org/10.1017/fmp.2025.10017)); and Dafermos (2025) on *The stability problem for extremal black holes* ([DOI](https://doi.org/10.1007/s10714-025-03394-1)).
 
 ## 8. Future Work
 
@@ -105,18 +108,20 @@ Required: the same for $N \not\equiv 0$. The precise missing step is a **stable,
 
 - **[Foundational]** S. Aretakis. *Stability and Instability of Extreme Reissner–Nordström Black Hole Spacetimes for Linear Scalar Perturbations I.* Communications in Mathematical Physics 307 (2011), 17–63.
 - **[Foundational]** S. Aretakis. *Stability and Instability of Extreme Reissner–Nordström Black Hole Spacetimes for Linear Scalar Perturbations II.* Annales Henri Poincaré 12 (2011), 1491–1538.
-- **[Foundational]** S. Aretakis. *Horizon Instability of Extremal Black Holes.* Advances in Theoretical and Mathematical Physics 19 (2015), 507–530.
+- **[Foundational]** S. Aretakis. *Horizon Instability of Extremal Black Holes.* Advances in Theoretical and Mathematical Physics 19 (2015), 507–530. [DOI](https://doi.org/10.4310/atmp.2015.v19.n3.a1)
 - **[Foundational]** M. Dafermos, I. Rodnianski. *Lectures on Black Holes and Linear Waves.* Clay Mathematics Proceedings, vol. 17, AMS, 2013.
 - **[SOTA / Recent]** Y. Angelopoulos, S. Aretakis, D. Gajic. *Late-time asymptotics for the wave equation on extremal Reissner–Nordström backgrounds.* Advances in Mathematics 375 (2020), 107363.
-- **[SOTA / Recent]** Y. Angelopoulos, S. Aretakis, D. Gajic. *Horizon hair of extremal black holes and measurements at null infinity.* Physical Review Letters 121 (2018), 131102.
+- **[SOTA / Recent]** Y. Angelopoulos, S. Aretakis, D. Gajic. *Horizon hair of extremal black holes and measurements at null infinity.* Physical Review Letters 121 (2018), 131102. [DOI](https://doi.org/10.1103/physrevlett.121.131102)
 - **[SOTA / Recent]** M. A. Apetroaie. *Instability of gravitational and electromagnetic perturbations of extremal Reissner–Nordström spacetime.* Annals of PDE 10 (2024), article 6.
-- **[SOTA / Recent]** C. Kehle, R. Unger. *Gravitational collapse to extremal black holes and the third law of black hole thermodynamics.* Journal of the European Mathematical Society, 2024 (arXiv:2211.15742).
+- **[SOTA / Recent]** C. Kehle, R. Unger. *Gravitational collapse to extremal black holes and the third law of black hole thermodynamics.* Journal of the European Mathematical Society, 2024 (arXiv:2211.15742). [DOI](https://doi.org/10.4171/jems/1591)
 - **[SOTA / Recent]** D. Gajic, J. Luk. *The interior of extremal black holes with initially regular Cauchy data.* Analysis & PDE 12 (2019), 1445–1497.
-- **[Related]** J. Lucietti, H. S. Reall. *Gravitational instability of an extreme Kerr black hole.* Physical Review D 86 (2012), 104030.
+- **[Related]** J. Lucietti, H. S. Reall. *Gravitational instability of an extreme Kerr black hole.* Physical Review D 86 (2012), 104030. [DOI](https://doi.org/10.1103/physrevd.86.104030)
 - **[Related]** K. Murata, H. S. Reall, N. Tanahashi. *What happens at the horizon(s) of an extreme black hole?* Classical and Quantum Gravity 30 (2013), 235007.
 - **[Related]** P. Bizoń, H. Friedrich. *A remark about wave equations on the extreme Reissner–Nordström black hole.* Classical and Quantum Gravity 30 (2013), 065001.
 - **[Related]** M. Casals, S. E. Gralla, P. Zimmerman. *Horizon instability of extremal Kerr.* Physical Review D 94 (2016), 064003.
-- **[Survey]** S. Aretakis. *Dynamics of Extremal Black Holes.* SpringerBriefs in Mathematical Physics, vol. 33, Springer, 2018.
+- **[Survey]** S. Aretakis. *Dynamics of Extremal Black Holes.* SpringerBriefs in Mathematical Physics, vol. 33, Springer, 2018. [DOI](https://doi.org/10.1007/978-3-319-95183-6)
+- **[SOTA]** Yannis Angelopoulos, Christoph Kehle, Ryan Unger. *Nonlinear stability of extremal Reissner–Nordström black holes in spherical symmetry.* 2026. — [DOI](https://doi.org/10.1017/fmp.2025.10017)
+- **[SOTA]** Mihalis Dafermos. *The stability problem for extremal black holes.* 2025. — [DOI](https://doi.org/10.1007/s10714-025-03394-1)
 
 ## 10. Worked Example / Concrete Special Case
 

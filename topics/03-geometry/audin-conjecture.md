@@ -4,10 +4,11 @@ title: "Audin Conjecture on Maslov Class of Lagrangian Tori"
 topic: 03-geometry
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Audin Conjecture on Maslov Class of Lagrangian Tori
@@ -105,19 +106,19 @@ For $L = T^n \subset \mathbb{R}^{2n}$ there is now no gap: the statement is a th
 ## 9. Key References
 
 - **[Foundational]** M. Audin. *Fibrés normaux d'immersions en dimension double, points doubles d'immersions lagrangiennes et plongements totalement réels.* Commentarii Mathematici Helvetici **63** (1988), 593–623.
-- **[Foundational]** M. Gromov. *Pseudo holomorphic curves in symplectic manifolds.* Inventiones Mathematicae **82** (1985), 307–347.
-- **[Foundational]** C. Viterbo. *A new obstruction to embedding Lagrangian tori.* Inventiones Mathematicae **100** (1990), 301–320.
-- **[Foundational]** L. Polterovich. *The Maslov class of the Lagrange surfaces and Gromov's pseudo-holomorphic curves.* Transactions of the AMS **325** (1991), 241–248.
+- **[Foundational]** M. Gromov. *Pseudo holomorphic curves in symplectic manifolds.* Inventiones Mathematicae **82** (1985), 307–347. [DOI](https://doi.org/10.1007/bf01388806)
+- **[Foundational]** C. Viterbo. *A new obstruction to embedding Lagrangian tori.* Inventiones Mathematicae **100** (1990), 301–320. [DOI](https://doi.org/10.1007/bf01231188)
+- **[Foundational]** L. Polterovich. *The Maslov class of the Lagrange surfaces and Gromov's pseudo-holomorphic curves.* Transactions of the AMS **325** (1991), 241–248. [DOI](https://doi.org/10.1090/s0002-9947-1991-0992608-9)
 - **[Structural]** Y.-G. Oh. *Floer cohomology, spectral sequences, and the Maslov class of Lagrangian embeddings.* International Mathematics Research Notices **1996**, no. 7, 305–346.
 - **[Partial result]** K. Fukaya. *Application of Floer homology of Lagrangian submanifolds to symplectic topology.* In *Morse Theoretic Methods in Nonlinear Analysis and in Symplectic Topology*, NATO Science Series II vol. 217, Springer, 2006, 231–276.
-- **[Partial result]** L. Buhovsky. *The Maslov class of Lagrangian tori and quantum products in Floer cohomology.* Journal of Topology and Analysis **2** (2010), 57–75.
-- **[Partial result]** M. Damian. *Floer homology on the universal cover, Audin's conjecture and other constraints on Lagrangian submanifolds.* Commentarii Mathematici Helvetici **87** (2012), 433–462.
-- **[SOTA / Recent]** K. Cieliebak, K. Mohnke. *Punctured holomorphic curves and Lagrangian embeddings.* Inventiones Mathematicae **212** (2018), 213–295.
-- **[Related]** P. Biran, O. Cornea. *Rigidity and uniruling for Lagrangian submanifolds.* Geometry & Topology **13** (2009), 2881–2989.
+- **[Partial result]** L. Buhovsky. *The Maslov class of Lagrangian tori and quantum products in Floer cohomology.* Journal of Topology and Analysis **2** (2010), 57–75. [DOI](https://doi.org/10.1142/s1793525310000240)
+- **[Partial result]** M. Damian. *Floer homology on the universal cover, Audin's conjecture and other constraints on Lagrangian submanifolds.* Commentarii Mathematici Helvetici **87** (2012), 433–462. [DOI](https://doi.org/10.4171/cmh/259)
+- **[SOTA / Recent]** K. Cieliebak, K. Mohnke. *Punctured holomorphic curves and Lagrangian embeddings.* Inventiones Mathematicae **212** (2018), 213–295. [DOI](https://doi.org/10.1007/s00222-017-0767-8)
+- **[Related]** P. Biran, O. Cornea. *Rigidity and uniruling for Lagrangian submanifolds.* Geometry & Topology **13** (2009), 2881–2989. [DOI](https://doi.org/10.2140/gt.2009.13.2881)
 - **[Examples]** Yu. Chekanov. *Lagrangian tori in a symplectic vector space and global symplectomorphisms.* Mathematische Zeitschrift **223** (1996), 547–559.
-- **[Examples]** D. Auroux. *Infinitely many monotone Lagrangian tori in $\mathbb{R}^6$.* Inventiones Mathematicae **201** (2015), 909–924.
+- **[Examples]** D. Auroux. *Infinitely many monotone Lagrangian tori in $\mathbb{R}^6$.* Inventiones Mathematicae **201** (2015), 909–924. [DOI](https://doi.org/10.1007/s00222-014-0561-9)
 - **[Examples]** R. Vianna. *On exotic Lagrangian tori in $\mathbb{CP}^2$.* Geometry & Topology **18** (2014), 2419–2476.
-- **[Survey]** M. Audin, F. Lalonde, L. Polterovich. *Symplectic rigidity: Lagrangian submanifolds.* In *Holomorphic Curves in Symplectic Geometry*, Progress in Mathematics 117, Birkhäuser, 1994, 271–321.
+- **[Survey]** M. Audin, F. Lalonde, L. Polterovich. *Symplectic rigidity: Lagrangian submanifolds.* In *Holomorphic Curves in Symplectic Geometry*, Progress in Mathematics 117, Birkhäuser, 1994, 271–321. [DOI](https://doi.org/10.1007/978-3-0348-8508-9_11)
 
 ## 10. Worked Example / Concrete Special Case
 

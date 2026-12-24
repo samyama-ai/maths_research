@@ -4,10 +4,11 @@ title: "Linearization Problem"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # The Linearization Problem for Algebraic Group Actions on Affine Space
@@ -93,13 +94,15 @@ The gap is the **abelian reductive case in dimension $\ge 4$** (and the finite c
 1. A replacement for the slice-theorem-to-global-coordinates passage that does not assume $\dim \mathbb{A}^n/\!\!/G \le 1$. Present proofs build the linearizing automorphism fibre by fibre over a curve; over a base of dimension $\ge 2$ the gluing obstruction lives in a non-abelian cohomology set with no computed vanishing theorem.
 2. A criterion deciding when $\mathbb{A}^n/\!\!/G$ and the closed-orbit strata of a hypothetical exotic action force $\mathbb{A}^n \cong V$. In dimension $3$ this was supplied by the Makar-Limanov invariant; in dimension $4$ no such invariant is known to distinguish $\mathbb{A}^4$ from candidate exotic quotients.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Basel / Grenoble / Bourgogne school** (Kraft, van Santen, Regeta, Moser-Jauslin, Poloni): reconstructing $\mathbb{A}^n$ and representations from automorphism-group data. Kraft–Regeta–van Santen, *Is the affine space determined by its automorphism group?* (IMRN, 2021), shows abstract isomorphisms $\operatorname{Aut}(\mathbb{A}^n)\cong \operatorname{Aut}(X)$ force $X \cong \mathbb{A}^n$ for many $X$ — a route to rigidity statements implying linearization for reductive subgroups. *(frontier — verify: extensions to $\mathbb{A}^4$ with torus actions.)*
 - **Affine algebraic geometry / Makar-Limanov–Kaliman circle:** additive-group invariants (ML, Derksen invariant) applied to $k^\times$-quotients in dimension $4$; classification of Koras–Russell-type fourfolds.
 - **Equivariant birational geometry (Kontsevich–Pestun–Tschinkel, Reichstein, Kresch–Tschinkel):** equivariant Burnside groups give new obstructions to conjugating finite group actions on rational varieties into linear ones. These give sharp results for actions on projective space and are being adapted to the affine setting. *(frontier — verify: no affine linearization consequence is yet established.)*
 - **Positive characteristic and cancellation:** Gupta's counterexamples to Zariski cancellation in char $p$ sharpen the picture that char $0$ is the essential hypothesis.
 - **Analytic side:** Kutzschebauch, Lárusson, Schwarz on Oka principles and holomorphic linearization of reductive actions on Stein manifolds — the counterexample source in the analytic category and a guide to what algebraic obstructions would have to look like.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kraft et al. (2025) on *Automorphism groups of affine varieties and their Lie algebras* ([DOI](https://doi.org/10.1090/conm/830/16564)); and Brion et al. (2025) on *Luna’s Slice Theorem and applications* ([DOI](https://doi.org/10.1090/bull/1872)).
 
 ## 8. Future Work
 
@@ -124,8 +127,10 @@ The gap is the **abelian reductive case in dimension $\ge 4$** (and the finite c
 - **[SOTA]** T. Asanuma. *Non-linearizable algebraic $k^*$-actions on affine spaces.* Inventiones Mathematicae **138** (1999), 281–306.
 - **[SOTA]** H. Derksen, F. Kutzschebauch. *Nonlinearizable holomorphic group actions.* Mathematische Annalen **311** (1998), 41–53. [DOI](https://doi.org/10.1007/s002080050175)
 - **[Survey]** H. Kraft. *Challenging problems on affine $n$-space.* Séminaire Bourbaki, Vol. 1994/95, Exp. 802, Astérisque **237** (1996), 295–317.
-- **[Survey]** G. Freudenburg. *Algebraic Theory of Locally Nilpotent Derivations.* 2nd ed., Encyclopaedia of Mathematical Sciences 136, Springer, 2017.
-- **[Frontier]** H. Kraft, A. Regeta, I. van Santen. *Is the affine space determined by its automorphism group?* International Mathematics Research Notices **2021**(6), 4280–4300.
+- **[Survey]** G. Freudenburg. *Algebraic Theory of Locally Nilpotent Derivations.* 2nd ed., Encyclopaedia of Mathematical Sciences 136, Springer, 2017. [DOI](https://doi.org/10.1007/978-3-662-55350-3)
+- **[Frontier]** H. Kraft, A. Regeta, I. van Santen. *Is the affine space determined by its automorphism group?* International Mathematics Research Notices **2021**(6), 4280–4300. [DOI](https://doi.org/10.1093/imrn/rny281)
+- **[SOTA]** Hanspeter Kraft, Mikhail Grigor'evich Zaidenberg. *Automorphism groups of affine varieties and their Lie algebras.* 2025. — [DOI](https://doi.org/10.1090/conm/830/16564)
+- **[SOTA]** Michel Brion, Hanspeter Kraft, Gerald W. Schwarz. *Luna’s Slice Theorem and applications.* 2025. — [DOI](https://doi.org/10.1090/bull/1872)
 
 ## 10. Worked Example / Concrete Special Case
 

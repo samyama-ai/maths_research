@@ -4,10 +4,11 @@ title: "Asymptotic Shape of IDLA in Random Environments"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Asymptotic Shape of IDLA in Random Environments
@@ -91,13 +92,15 @@ Two distinct gaps.
 1. **Class gap.** Proven: percolation and uniformly elliptic i.i.d. weights, with isotropic $\Sigma$ by symmetry. Conjectured: every stationary ergodic environment satisfying a QIP, with the limit shape the $\Sigma$-ellipsoid. The missing step is a shape theorem *derived from a QIP as a black box* — currently every proof also needs quenched Green-function and heat-kernel bounds, which fail for degenerate/heavy-tailed weights.
 2. **Precision gap.** Proven: $o(r)$. Conjectured: $\mathrm{polylog}(r)$. Closing this requires transporting a quantitative homogenization rate — e.g. $\|\chi\|_{L^\infty(B_r)} \lesssim r^{\epsilon}$ or $\log r$ — into the LBG martingale argument, and then showing that the frozen environmental fluctuation of the effective conductivity over a ball of radius $r$, of relative size $r^{-d/2}$, displaces the boundary by only $r^{1-d/2}$. Heuristically this is $O(1)$ in $d=2$ and vanishing in $d \ge 3$, so log fluctuations should persist; nobody has made this rigorous *(heuristic — not a theorem)*.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Quantitative stochastic homogenization applied to growth models.** The Armstrong–Kuusi–Mourrat renormalization framework gives algebraic corrector rates for uniformly elliptic i.i.d. coefficients; several groups are attempting to plug these into the LBG/JLS scheme to upgrade $o(r)$ to $r^{\epsilon}$ in RCM IDLA *(frontier — verify)*.
 - **Degenerate conductances.** Andres–Deuschel–Slowik-type moment conditions ($\mathbb{E}[\omega^p]+\mathbb{E}[\omega^{-q}]<\infty$, $1/p+1/q<2/d$) are the natural hypothesis under which a shape theorem is expected; establishing it there is an active target *(frontier — verify)*.
 - **Non-reversible RWRE.** IDLA driven by ballistic RWRE in $d\ge 3$ (Sznitman-type conditions), where the limit shape should be a translated ellipsoid; no shape theorem is known.
 - **Fluctuation field.** Extending the JLS "IDLA and the Gaussian free field" identification to random media: whether the scaling limit of the boundary fluctuation is still an (augmented) GFF, or acquires an independent environmental component.
 - **Related media models.** Random-environment versions of rotor-router aggregation and the divisible sandpile, which are more rigid and may yield the ellipsoid statement first.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Levine et al. (2024) on *Exact sampling and fast mixing of activated random walk* ([DOI](https://doi.org/10.1214/24-ejp1220)); and Dario (2024) on *Upper bounds on the fluctuations for a class of degenerate ∇φ-interface models* ([DOI](https://doi.org/10.30757/alea.v21-17)).
 
 ## 8. Future Work
 
@@ -110,24 +113,26 @@ Two distinct gaps.
 ## 9. Key References
 
 - **[Foundational]** P. Diaconis, W. Fulton. *A growth model, a game, an algebra of Lagrange inversion, and characteristic classes.* Rend. Sem. Mat. Univ. Politec. Torino, 49 (1991), 95–119.
-- **[Foundational]** G. Lawler, M. Bramson, D. Griffeath. *Internal diffusion limited aggregation.* Annals of Probability 20 (1992), 2117–2140.
-- **[Foundational]** G. Lawler. *Subdiffusive fluctuations for internal diffusion limited aggregation.* Annals of Probability 23 (1995), 71–86.
-- **[SOTA]** E. Shellef. *IDLA on the supercritical percolation cluster.* Electronic Journal of Probability 15 (2010), 723–740.
-- **[SOTA]** H. Duminil-Copin, C. Lucas, A. Yadin, A. Yehudayoff. *Containing internal diffusion limited aggregation.* Electronic Communications in Probability 18 (2013), paper 50.
-- **[SOTA]** D. Jerison, L. Levine, S. Sheffield. *Logarithmic fluctuations for internal DLA.* Journal of the AMS 25 (2012), 271–301.
-- **[SOTA]** D. Jerison, L. Levine, S. Sheffield. *Internal DLA in higher dimensions.* Electronic Journal of Probability 18 (2013), paper 98.
-- **[SOTA]** D. Jerison, L. Levine, S. Sheffield. *Internal DLA and the Gaussian free field.* Duke Mathematical Journal 163 (2014), 267–308.
-- **[SOTA]** A. Asselah, A. Gaudillière. *From logarithmic to subdiffusive polynomial fluctuations for internal DLA and related growth models.* Annals of Probability 41 (2013), 1115–1159.
-- **[SOTA]** A. Asselah, A. Gaudillière. *Sublogarithmic fluctuations for internal DLA.* Annals of Probability 41 (2013), 1160–1179.
-- **[Structure]** S. Blachère, S. Brofferio. *Internal diffusion limited aggregation on discrete groups having exponential growth.* Probability Theory and Related Fields 137 (2007), 323–343.
+- **[Foundational]** G. Lawler, M. Bramson, D. Griffeath. *Internal diffusion limited aggregation.* Annals of Probability 20 (1992), 2117–2140. [DOI](https://doi.org/10.1214/aop/1176989542)
+- **[Foundational]** G. Lawler. *Subdiffusive fluctuations for internal diffusion limited aggregation.* Annals of Probability 23 (1995), 71–86. [DOI](https://doi.org/10.1214/aop/1176988377)
+- **[SOTA]** E. Shellef. *IDLA on the supercritical percolation cluster.* Electronic Journal of Probability 15 (2010), 723–740. [DOI](https://doi.org/10.1214/ejp.v15-775)
+- **[SOTA]** H. Duminil-Copin, C. Lucas, A. Yadin, A. Yehudayoff. *Containing internal diffusion limited aggregation.* Electronic Communications in Probability 18 (2013), paper 50. [DOI](https://doi.org/10.1214/ecp.v18-2862)
+- **[SOTA]** D. Jerison, L. Levine, S. Sheffield. *Logarithmic fluctuations for internal DLA.* Journal of the AMS 25 (2012), 271–301. [DOI](https://doi.org/10.1090/s0894-0347-2011-00716-9)
+- **[SOTA]** D. Jerison, L. Levine, S. Sheffield. *Internal DLA in higher dimensions.* Electronic Journal of Probability 18 (2013), paper 98. [DOI](https://doi.org/10.1214/ejp.v18-3137)
+- **[SOTA]** D. Jerison, L. Levine, S. Sheffield. *Internal DLA and the Gaussian free field.* Duke Mathematical Journal 163 (2014), 267–308. [DOI](https://doi.org/10.1215/00127094-2430259)
+- **[SOTA]** A. Asselah, A. Gaudillière. *From logarithmic to subdiffusive polynomial fluctuations for internal DLA and related growth models.* Annals of Probability 41 (2013), 1115–1159. [DOI](https://doi.org/10.1214/12-aop762)
+- **[SOTA]** A. Asselah, A. Gaudillière. *Sublogarithmic fluctuations for internal DLA.* Annals of Probability 41 (2013), 1160–1179. [DOI](https://doi.org/10.1214/11-aop735)
+- **[Structure]** S. Blachère, S. Brofferio. *Internal diffusion limited aggregation on discrete groups having exponential growth.* Probability Theory and Related Fields 137 (2007), 323–343. [DOI](https://doi.org/10.1007/s00440-006-0009-2)
 - **[Structure]** C. Lucas. *The limiting shape for drifted internal diffusion limited aggregation is a true heat ball.* Probability Theory and Related Fields, 2014.
-- **[Structure]** W. Huss, E. Sava. *Internal aggregation models on comb lattices.* Electronic Journal of Probability 16 (2011), 1188–1216.
-- **[Tools]** M. Barlow. *Random walks on supercritical percolation clusters.* Annals of Probability 32 (2004), 3024–3084.
-- **[Tools]** V. Sidoravicius, A.-S. Sznitman. *Quenched invariance principles for walks on clusters of percolation or among random conductances.* PTRF 129 (2004), 219–244.
-- **[Tools]** N. Berger, M. Biskup. *Quenched invariance principle for simple random walk on percolation clusters.* PTRF 137 (2007), 83–120.
-- **[Tools]** S. Andres, M. Barlow, J.-D. Deuschel, B. Hambly. *Invariance principle for the random conductance model.* PTRF 156 (2013), 535–580.
-- **[Tools]** M. Barlow, J.-D. Deuschel. *Invariance principle for the random conductance model with unbounded conductances.* Annals of Probability 38 (2010), 234–276.
-- **[Survey]** L. Levine, Y. Peres. *Laplacian growth, sandpiles, and scaling limits.* Bulletin of the AMS 54 (2017), 355–382.
+- **[Structure]** W. Huss, E. Sava. *Internal aggregation models on comb lattices.* Electronic Journal of Probability 16 (2011), 1188–1216. [DOI](https://doi.org/10.1214/ejp.v17-1940)
+- **[Tools]** M. Barlow. *Random walks on supercritical percolation clusters.* Annals of Probability 32 (2004), 3024–3084. [DOI](https://doi.org/10.1214/009117904000000748)
+- **[Tools]** V. Sidoravicius, A.-S. Sznitman. *Quenched invariance principles for walks on clusters of percolation or among random conductances.* PTRF 129 (2004), 219–244. [DOI](https://doi.org/10.1007/s00440-004-0336-0)
+- **[Tools]** N. Berger, M. Biskup. *Quenched invariance principle for simple random walk on percolation clusters.* PTRF 137 (2007), 83–120. [DOI](https://doi.org/10.1007/s00440-006-0498-z)
+- **[Tools]** S. Andres, M. Barlow, J.-D. Deuschel, B. Hambly. *Invariance principle for the random conductance model.* PTRF 156 (2013), 535–580. [DOI](https://doi.org/10.1007/s00440-012-0435-2)
+- **[Tools]** M. Barlow, J.-D. Deuschel. *Invariance principle for the random conductance model with unbounded conductances.* Annals of Probability 38 (2010), 234–276. [DOI](https://doi.org/10.1214/09-aop481)
+- **[Survey]** L. Levine, Y. Peres. *Laplacian growth, sandpiles, and scaling limits.* Bulletin of the AMS 54 (2017), 355–382. [DOI](https://doi.org/10.1090/bull/1573)
+- **[SOTA]** Lionel Levine, Feng Liang. *Exact sampling and fast mixing of activated random walk.* 2024. — [DOI](https://doi.org/10.1214/24-ejp1220)
+- **[SOTA]** Paul Dario. *Upper bounds on the fluctuations for a class of degenerate ∇φ-interface models.* 2024. — [DOI](https://doi.org/10.30757/alea.v21-17)
 
 ## 10. Worked Example / Concrete Special Case
 

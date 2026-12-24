@@ -4,10 +4,11 @@ title: "Kolyvagin's Conjecture"
 topic: 01-number-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kolyvagin's Conjecture
@@ -81,12 +82,14 @@ The precise boundary defining the current gap is the transition from "ordinary p
 
 To cross this barrier, researchers must either discover a completely new, purely algebraic construction to guarantee Euler system non-vanishing (bypassing modular congruences entirely), or successfully generalize the anticyclotomic Iwasawa Main Conjecture to universally bypass the need for a Taylor-Wiles prime and accommodate non-surjective representations. 
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Bipartite Euler Systems:** Research groups are utilizing pairs of Euler systems—such as coupling Heegner points with Beilinson-Flach elements—to unconditionally bound Selmer groups without relying on a single ramification prime.
 - **Iwasawa-Theoretic Inversion:** Instead of using Kolyvagin's conjecture to prove the anticyclotomic Iwasawa Main Conjecture (IMC), current strategies attempt to prove the IMC first via Eisenstein congruences on unitary groups, and then deduce Kolyvagin's conjecture as a corollary.
 - **Perfectoid Spaces & Patching:** *(frontier — verify)* Recent preprints explore applying perfectoid geometry and continuous patching over the eigencurve to construct generalized Kolyvagin systems, aiming to circumvent the classical representation-theoretic constraints of the Taylor-Wiles method.
 - **Tamagawa Number Refinements:** Ongoing efforts seek exact formulas for $M_\infty$ that perfectly match the $p$-adic valuation of the Tamagawa numbers and the Shafarevich-Tate group, aligning precisely with the refined BSD conjecture.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Monroe (2026) on *Explicit Kolyvagin classes and the anticyclotomic Selmer module of the rank-two curve 389a1 at p = 5* ([DOI](https://doi.org/10.5281/zenodo.24576589)); and Kim (2026) on *The structure of Selmer groups and the Iwasawa main conjecture for elliptic curves* ([DOI](https://doi.org/10.1353/ajm.2026.a980769)).
 
 ## 8. Future Work
 
@@ -101,7 +104,9 @@ Leading mathematicians in arithmetic geometry have identified several essential 
 - **[SOTA / Recent]** Zhang, W. *Selmer groups and the indivisibility of Heegner points.* Cambridge Journal of Mathematics, 2014. [DOI](https://doi.org/10.4310/cjm.2014.v2.n2.a2)
 - **[SOTA / Recent]** Skinner, C. *A converse to a theorem of Gross, Zagier and Kolyvagin.* Annals of Mathematics, 2014.
 - **[Survey]** Howard, B. *The Heegner point Kolyvagin system.* Compositio Mathematica, 2004. [DOI](https://doi.org/10.1112/s0010437x04000569)
-- **[Survey]** Gross, B. H. *Kolyvagin's work on modular elliptic curves.* L-functions and Arithmetic (Durham, 1989), London Mathematical Society Lecture Note Series, 1991.
+- **[Survey]** Gross, B. H. *Kolyvagin's work on modular elliptic curves.* L-functions and Arithmetic (Durham, 1989), London Mathematical Society Lecture Note Series, 1991. [DOI](https://doi.org/10.1017/cbo9780511526053.009)
+- **[SOTA]** Scott Monroe. *Explicit Kolyvagin classes and the anticyclotomic Selmer module of the rank-two curve 389a1 at p = 5.* 2026. — [DOI](https://doi.org/10.5281/zenodo.24576589)
+- **[SOTA]** Chan-Ho Kim. *The structure of Selmer groups and the Iwasawa main conjecture for elliptic curves.* 2026. — [DOI](https://doi.org/10.1353/ajm.2026.a980769)
 
 ## 10. Worked Example / Concrete Special Case
 

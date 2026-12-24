@@ -4,10 +4,11 @@ title: "Ankeny-Artin-Chowla Conjecture"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Ankeny-Artin-Chowla Conjecture
@@ -81,7 +82,7 @@ Leading number theorists suggest the following pathways:
 
 ## 9. Key References
 
-- **[Foundational]** Ankeny, N. C., Artin, E., & Chowla, S. *The class-number of real quadratic number fields.* Annals of Mathematics, 56(3), 479-493, 1952.
+- **[Foundational]** Ankeny, N. C., Artin, E., & Chowla, S. *The class-number of real quadratic number fields.* Annals of Mathematics, 56(3), 479-493, 1952. [DOI](https://doi.org/10.2307/1969656)
 - **[Foundational]** Mordell, L. J. *On a Pellian equation conjecture.* Acta Arithmetica, 6, 137-144, 1960. [DOI](https://doi.org/10.4064/aa-6-2-137-144)
 - **[SOTA / Recent]** van der Linden, F. J. *Class numbers of real quadratic fields.* Mathematics of Computation, 39(160), 693-707, 1982.
 - **[Survey]** Cohen, H. *A Course in Computational Algebraic Number Theory*. Springer-Verlag, 1993. [DOI](https://doi.org/10.1007/978-3-662-02945-9)

@@ -4,10 +4,11 @@ title: "Hauptvermutung"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hauptvermutung
@@ -95,12 +96,14 @@ The classical conjecture is closed. The precise remaining boundary:
 2. **Effective control of $\ker \mu \subset \Theta_3^H$.** Manolescu's $\beta$ shows $\mu$ does not split, but the structure of $\Theta_3^H$ (e.g. whether it contains $\mathbb{Z}/n$ torsion at all) is unknown, so the Galewski–Stern obstruction $\delta(ks(M))$ is not computable in general.
 3. **Isotopy vs. homotopy.** Sullivan/Casson give homotopy through PL homeomorphisms; upgrading to isotopy involves $\pi_0 \mathrm{TOP}(M)/\pi_0 \mathrm{PL}(M)$, which is only partially known for non-simply-connected $M$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Homology cobordism.** Involutive Heegaard Floer homology (Hendricks–Manolescu) and the $\Theta_3^H$ program (Dai–Hom–Stoffregen–Truong: $\Theta_3^H$ contains a $\mathbb{Z}^\infty$ summand) sharpen what is known about $\ker\mu$. Groups at Princeton, Stanford, Georgia Tech, UT Austin.
 - **Dimension-4 triangulation.** Attempts to obstruct or construct non-combinatorial triangulations of the $E_8$-manifold using Seiberg–Witten and $\mathrm{Pin}(2)$ techniques remain the only credible route *(frontier — verify)*.
 - **Quantitative / computational PL topology.** Bounds on the number of subdivisions needed to realise a PL homeomorphism, and complexity of deciding PL homeomorphism (undecidable for $\dim \ge 5$ by Markov-type arguments) — active in computational topology groups (TU Berlin, IST Austria).
 - **Homotopy-theoretic reformulation.** $\mathrm{TOP}/\mathrm{PL} \simeq K(\mathbb{Z}/2,3)$ is being revisited through $\infty$-categorical surgery and Poincaré-duality-space methods (Lurie-style; the Hermitian $K$-theory program of Calmès–Dotto–Harpaz–Land–Nardin–Nikolaus–Steimle) *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hendricks et al. (2026) on *Surgery Exact Triangles in Involutive Heegaard Floer Homology* ([DOI](https://doi.org/10.1090/memo/1645)).
 
 ## 8. Future Work
 
@@ -115,18 +118,19 @@ The classical conjecture is closed. The precise remaining boundary:
 - **[Foundational]** E. Steinitz. *Beiträge zur Analysis situs.* Sitzungsberichte der Berliner Mathematischen Gesellschaft **7** (1908), 29–49.
 - **[Foundational]** T. Radó. *Über den Begriff der Riemannschen Fläche.* Acta Litterarum ac Scientiarum Szeged **2** (1925), 101–121.
 - **[Foundational]** E. E. Moise. *Affine structures in 3-manifolds V: The triangulation theorem and Hauptvermutung.* Annals of Mathematics **56** (1952), 96–114. [DOI](https://doi.org/10.2307/1969769)
-- **[Foundational]** J. H. C. Whitehead. *Simple homotopy types.* American Journal of Mathematics **72** (1950), 1–57.
+- **[Foundational]** J. H. C. Whitehead. *Simple homotopy types.* American Journal of Mathematics **72** (1950), 1–57. [DOI](https://doi.org/10.2307/2372133)
 - **[Counterexample]** J. Milnor. *Two complexes which are homeomorphic but combinatorially distinct.* Annals of Mathematics **74** (1961), 575–590. [DOI](https://doi.org/10.2307/1970299)
 - **[Counterexample]** D. Sullivan. *On the Hauptvermutung for manifolds.* Bulletin of the AMS **73** (1967), 598–600. [DOI](https://doi.org/10.1090/s0002-9904-1967-11764-6)
 - **[Counterexample]** R. C. Kirby, L. C. Siebenmann. *On the triangulation of manifolds and the Hauptvermutung.* Bulletin of the AMS **75** (1969), 742–749. [DOI](https://doi.org/10.1090/s0002-9904-1969-12271-8)
-- **[Foundational]** R. C. Kirby, L. C. Siebenmann. *Foundational Essays on Topological Manifolds, Smoothings, and Triangulations.* Annals of Mathematics Studies 88, Princeton University Press, 1977.
+- **[Foundational]** R. C. Kirby, L. C. Siebenmann. *Foundational Essays on Topological Manifolds, Smoothings, and Triangulations.* Annals of Mathematics Studies 88, Princeton University Press, 1977. [DOI](https://doi.org/10.1112/blms/10.3.346)
 - **[Structural]** D. E. Galewski, R. J. Stern. *Classification of simplicial triangulations of topological manifolds.* Annals of Mathematics **111** (1980), 1–34. [DOI](https://doi.org/10.2307/1971215)
 - **[SOTA]** C. Manolescu. *Pin(2)-equivariant Seiberg–Witten Floer homology and the triangulation conjecture.* Journal of the AMS **29** (2016), 147–176. [DOI](https://doi.org/10.1090/jams829)
-- **[SOTA]** I. Dai, J. Hom, M. Stoffregen, L. Truong. *An infinite-rank summand of the homology cobordism group.* Duke Mathematical Journal **170** (2021), 3255–3340.
+- **[SOTA]** I. Dai, J. Hom, M. Stoffregen, L. Truong. *An infinite-rank summand of the homology cobordism group.* Duke Mathematical Journal **170** (2021), 3255–3340. [DOI](https://doi.org/10.1215/00127094-2022-0082)
 - **[Survey]** A. A. Ranicki (ed.). *The Hauptvermutung Book.* K-Monographs in Mathematics 1, Kluwer, 1996.
-- **[Survey]** C. Manolescu. *Lectures on the triangulation conjecture.* Proceedings of the Gökova Geometry–Topology Conference 2015, 1–38.
+- **[Survey]** C. Manolescu. *Lectures on the triangulation conjecture.* Proceedings of the Gökova Geometry–Topology Conference 2015, 1–38. [arXiv:1607.08163](https://arxiv.org/abs/1607.08163)
 - **[Textbook]** M. M. Cohen. *A Course in Simple-Homotopy Theory.* Graduate Texts in Mathematics 10, Springer, 1973. [DOI](https://doi.org/10.1007/978-1-4684-9372-6)
 - **[Textbook]** S. Donaldson. *Irrationality and the h-cobordism conjecture.* Journal of Differential Geometry **26** (1987), 141–168. [DOI](https://doi.org/10.4310/jdg/1214441179)
+- **[SOTA]** Kristen Hendricks, Jennifer Hom, et al.. *Surgery Exact Triangles in Involutive Heegaard Floer Homology.* 2026. — [DOI](https://doi.org/10.1090/memo/1645)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Minimal Model Program"
 topic: 03-geometry
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Minimal Model Program
@@ -101,7 +102,7 @@ The precise remaining steps are:
 2. **Termination.** Rule out an infinite flip sequence $X_0 \dashrightarrow X_1 \dashrightarrow \cdots$ in dimension $\ge 4$ for non-big boundaries. Known reduction: ACC for minimal log discrepancies plus lower-semicontinuity of mlds implies termination in all dimensions (Shokurov). ACC for log canonical thresholds is a theorem (Hacon–McKernan–Xu 2014); ACC for mlds is not.
 3. **Abundance.** Upgrade $K_X+\Delta$ nef to semiample. Equivalent formulation: $\kappa(K_X+\Delta) = \nu(K_X+\Delta)$ for nef $K_X+\Delta$ on klt pairs.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Termination via mlds and complements.** Work at Utah (Hacon, Xu's school at Princeton/MIT, Moraga at UCLA) targets termination for pseudo-effective $4$-folds and ACC for minimal log discrepancies in fixed dimension. *(frontier — verify)* Recent preprints claim termination for large classes of $4$-fold pseudo-effective flips.
 - **Kähler MMP in dimension $\ge 4$.** Das–Hacon and Höring–Peternell extend contraction and flip existence to compact Kähler klt spaces; dimension $4$ remains partial. *(frontier — verify)*
@@ -109,6 +110,8 @@ The precise remaining steps are:
 - **Generalized pairs and boundedness.** Birkar's generalized pairs framework underpins the BAB theorem and now drives boundedness of log Calabi–Yau fibrations and of minimal models with bounded invariants.
 - **Analytic approaches.** Siu's analytic proof of finite generation and Demailly–Păun-style transcendental Morse inequalities remain an independent route to abundance.
 - **Foliated MMP.** Cascini–Spicer establish the MMP for rank-$1$ and rank-$2$ foliations on $3$-folds, with abundance-type statements; extension to higher rank is active.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Han et al. (2025) on *ACC for minimal log discrepancies of terminal threefolds* ([DOI](https://doi.org/10.1016/j.aim.2025.110457)); and Filipazzi et al. (2024) on *Boundedness of elliptic Calabi–Yau threefolds* ([DOI](https://doi.org/10.4171/jems/1467)).
 
 ## 8. Future Work
 
@@ -121,7 +124,7 @@ The precise remaining steps are:
 ## 9. Key References
 
 - **[Foundational]** S. Mori. *Flip theorem and the existence of minimal models for 3-folds.* Journal of the AMS 1 (1988), 117–253. [DOI](https://doi.org/10.2307/1990969)
-- **[Foundational]** Y. Kawamata, K. Matsuda, K. Matsuki. *Introduction to the minimal model problem.* Advanced Studies in Pure Mathematics 10 (1987), 283–360.
+- **[Foundational]** Y. Kawamata, K. Matsuda, K. Matsuki. *Introduction to the minimal model problem.* Advanced Studies in Pure Mathematics 10 (1987), 283–360. [DOI](https://doi.org/10.2969/aspm/01010283)
 - **[Foundational]** V. V. Shokurov. *3-fold log flips.* Izvestiya RAN, Ser. Mat. 56 (1992), 105–203. [DOI](https://doi.org/10.1070/im1993v040n01abeh001862)
 - **[Foundational]** V. V. Shokurov. *Prelimiting flips.* Proceedings of the Steklov Institute of Mathematics 240 (2003), 75–213.
 - **[SOTA]** C. Birkar, P. Cascini, C. D. Hacon, J. McKernan. *Existence of minimal models for varieties of log general type.* Journal of the AMS 23 (2010), 405–468. [DOI](https://doi.org/10.1090/s0894-0347-09-00649-3)
@@ -129,16 +132,18 @@ The precise remaining steps are:
 - **[SOTA]** C. D. Hacon, C. Xu. *Existence of log canonical closures.* Inventiones mathematicae 192 (2013), 161–195. [DOI](https://doi.org/10.1007/s00222-012-0409-0)
 - **[SOTA]** C. D. Hacon, J. McKernan, C. Xu. *ACC for log canonical thresholds.* Annals of Mathematics 180 (2014), 523–571. [DOI](https://doi.org/10.4007/annals.2014.180.2.3)
 - **[SOTA]** C. D. Hacon, C. Xu. *On the three dimensional minimal model program in positive characteristic.* Journal of the AMS 28 (2015), 711–744. [DOI](https://doi.org/10.1090/s0894-0347-2014-00809-2)
-- **[SOTA]** B. Bhatt, L. Ma, Zs. Patakfalvi, K. Schwede, K. Tucker, J. Waldron, J. Witaszek. *Globally +-regular varieties and the minimal model program for threefolds in mixed characteristic.* Publications mathématiques de l'IHÉS 138 (2023), 69–227.
+- **[SOTA]** B. Bhatt, L. Ma, Zs. Patakfalvi, K. Schwede, K. Tucker, J. Waldron, J. Witaszek. *Globally +-regular varieties and the minimal model program for threefolds in mixed characteristic.* Publications mathématiques de l'IHÉS 138 (2023), 69–227. [DOI](https://doi.org/10.1007/s10240-023-00140-8)
 - **[SOTA]** A. Höring, T. Peternell. *Minimal models for Kähler threefolds.* Inventiones mathematicae 203 (2016), 217–264. [DOI](https://doi.org/10.1007/s00222-015-0592-x)
 - **[SOTA]** C. Birkar. *Singularities of linear systems and boundedness of Fano varieties.* Annals of Mathematics 193 (2021), 347–405. [DOI](https://doi.org/10.4007/annals.2021.193.2.1)
 - **[Abundance]** Y. Kawamata. *Abundance theorem for minimal threefolds.* Inventiones mathematicae 108 (1992), 229–246. [DOI](https://doi.org/10.1007/bf02100604)
 - **[Abundance]** S. Keel, K. Matsuki, J. McKernan. *Log abundance theorem for threefolds.* Duke Mathematical Journal 75 (1994), 99–119. [DOI](https://doi.org/10.1215/s0012-7094-94-07504-2)
 - **[Termination]** V. Alexeev, C. D. Hacon, Y. Kawamata. *Termination of (many) 4-dimensional log flips.* Inventiones mathematicae 168 (2007), 433–448. [DOI](https://doi.org/10.1007/s00222-007-0038-1)
 - **[Termination]** C. Birkar. *Ascending chain condition for log canonical thresholds and termination of log flips.* Duke Mathematical Journal 136 (2007), 173–180. [DOI](https://doi.org/10.1215/s0012-7094-07-13615-9)
-- **[Survey / Book]** J. Kollár, S. Mori. *Birational Geometry of Algebraic Varieties.* Cambridge University Press, 1998.
+- **[Survey / Book]** J. Kollár, S. Mori. *Birational Geometry of Algebraic Varieties.* Cambridge University Press, 1998. [DOI](https://doi.org/10.1017/cbo9780511662560)
 - **[Survey / Book]** A. Corti (ed.). *Flips for 3-folds and 4-folds.* Oxford University Press, 2007. [DOI](https://doi.org/10.1093/acprof:oso/9780198570615.001.0001)
 - **[Survey / Book]** O. Fujino. *Foundations of the Minimal Model Program.* MSJ Memoirs 35, Mathematical Society of Japan, 2017. [DOI](https://doi.org/10.2969/msjmemoirs/035010000)
+- **[SOTA]** Jingjun Han, Jihao Liu, Yujie Luo. *ACC for minimal log discrepancies of terminal threefolds.* 2025. — [DOI](https://doi.org/10.1016/j.aim.2025.110457)
+- **[SOTA]** Stefano Filipazzi, Christopher D. Hacon, Roberto Svaldi. *Boundedness of elliptic Calabi–Yau threefolds.* 2024. — [DOI](https://doi.org/10.4171/jems/1467)
 
 ## 10. Worked Example / Concrete Special Case
 

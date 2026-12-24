@@ -4,10 +4,11 @@ title: "Fluctuation of the KPZ Equation in Higher Dimensions"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Fluctuation of the KPZ Equation in Higher Dimensions
@@ -84,13 +85,15 @@ identifies $u_\varepsilon$ with a continuum directed-polymer partition function,
 
 Everything proven above $d=1$ concerns a **vanishing coupling** tuned to the scale: $\beta_\varepsilon\to0$ in $d\ge3$ scaled by $\varepsilon^{(d-2)/2}$, or $\beta_\varepsilon\sim(\log\frac1\varepsilon)^{-1/2}$ in $d=2$. In those windows the limit is either Gaussian (EW) or, at $\hat\beta_c=1$ in $d=2$, the stochastic heat flow. The conjecture concerns **fixed** $\lambda,\beta$ at large $t$ — the strong-coupling fixed point, which lies at infinite distance from every window controlled so far. The precise step needed: an a-priori estimate showing that $\mathrm{Var}\,h(t,0)\asymp t^{2\chi/z}$ with $\chi>0$ for fixed coupling in $d=2$ or $d=3$, i.e. a **lower bound beating the EW/logarithmic prediction** — currently unavailable even up to constants. Equivalently, on the polymer side: prove that the free energy $\frac1n\log W_n$ has fluctuations of order $n^{\chi/z}$ with $\chi/z>0$ in the strong-disorder phase for $d\ge2$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Critical 2d SHF program.** Caravenna (Milano-Bicocca), Sun (NUS) and Zygouras (Warwick), with Tsai (Utah), study the properties of the critical stochastic heat flow: singularity of its law with respect to any Gaussian multiplicative chaos, its moment growth $\mathbb{E}[Z^k] \sim \exp(Ck^2\log k)$-type bounds, and its role as a candidate $d=2$ KPZ fixed point. *(frontier — verify: claims that the SHF's logarithm gives the $d=2$ strong-coupling KPZ field remain conjectural.)*
 - **Beyond the $L^2$ threshold in $d\ge3$.** Junk (Kyushu), Cosco, Nakajima, Nakashima study the martingale limit $W_\infty$ and local limit theorems in the whole weak-disorder phase $\beta<\beta_c$, establishing that EW behavior persists past $\beta_{L^2}$ — a genuinely new region.
 - **Nonlinear-fluctuation / mode-coupling rigor.** Gu (Maryland), Dunlap (Duke), Ryzhik (Stanford) push moderate-deviation and higher-order expansions for the weakly coupled equation.
 - **Chatterjee's local-KPZ framework** (Stanford) aims to identify KPZ-type behavior in all $d$ without solvability, currently at the level of local structure rather than exponents.
 - **High-precision GPU simulation** (Ódor, Kelling, Budapest) refines $\chi(d)$ up to $d=5$; the $d_c=4$ question remains numerically contested. *(frontier — verify.)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zygouras (2024) on *Directed polymers in a random environment: A review of the phase transitions* ([DOI](https://doi.org/10.1016/j.spa.2024.104431)).
 
 ## 8. Future Work
 
@@ -102,24 +105,25 @@ Everything proven above $d=1$ concerns a **vanishing coupling** tuned to the sca
 
 ## 9. Key References
 
-- **[Foundational]** M. Kardar, G. Parisi, Y.-C. Zhang. *Dynamic Scaling of Growing Interfaces.* Physical Review Letters **56**, 889–892, 1986.
+- **[Foundational]** M. Kardar, G. Parisi, Y.-C. Zhang. *Dynamic Scaling of Growing Interfaces.* Physical Review Letters **56**, 889–892, 1986. [DOI](https://doi.org/10.1103/physrevlett.56.889)
 - **[Foundational]** L. Bertini, N. Cancrini. *The two-dimensional stochastic heat equation: renormalizing a multiplicative noise.* Journal of Physics A **31**, 615–622, 1998.
-- **[Foundational]** M. Hairer. *A theory of regularity structures.* Inventiones Mathematicae **198**, 269–504, 2014.
-- **[SOTA]** F. Caravenna, R. Sun, N. Zygouras. *The critical 2d Stochastic Heat Flow.* Inventiones Mathematicae **233**, 325–460, 2023.
-- **[SOTA]** F. Caravenna, R. Sun, N. Zygouras. *The two-dimensional KPZ equation in the entire subcritical regime.* Annals of Probability **48**(3), 1086–1127, 2020.
-- **[SOTA]** F. Caravenna, R. Sun, N. Zygouras. *Universality in marginally relevant disordered systems.* Annals of Applied Probability **27**(5), 3050–3112, 2017.
+- **[Foundational]** M. Hairer. *A theory of regularity structures.* Inventiones Mathematicae **198**, 269–504, 2014. [DOI](https://doi.org/10.1007/s00222-014-0505-4)
+- **[SOTA]** F. Caravenna, R. Sun, N. Zygouras. *The critical 2d Stochastic Heat Flow.* Inventiones Mathematicae **233**, 325–460, 2023. [DOI](https://doi.org/10.1007/s00222-023-01184-7)
+- **[SOTA]** F. Caravenna, R. Sun, N. Zygouras. *The two-dimensional KPZ equation in the entire subcritical regime.* Annals of Probability **48**(3), 1086–1127, 2020. [DOI](https://doi.org/10.1214/19-aop1383)
+- **[SOTA]** F. Caravenna, R. Sun, N. Zygouras. *Universality in marginally relevant disordered systems.* Annals of Applied Probability **27**(5), 3050–3112, 2017. [DOI](https://doi.org/10.1214/17-aap1276)
 - **[SOTA]** S. Chatterjee, A. Dunlap. *Constructing a solution of the $(2+1)$-dimensional KPZ equation.* Annals of Probability **48**(2), 1014–1055, 2020.
-- **[SOTA]** A. Dunlap, Y. Gu, L. Ryzhik, O. Zeitouni. *Fluctuations of the solutions to the KPZ equation in dimensions three and higher.* Probability Theory and Related Fields **176**, 1217–1258, 2020.
-- **[SOTA]** Y. Gu, L. Ryzhik, O. Zeitouni. *The Edwards–Wilkinson limit of the random heat equation in dimensions three and higher.* Communications in Mathematical Physics **363**, 351–388, 2018.
+- **[SOTA]** A. Dunlap, Y. Gu, L. Ryzhik, O. Zeitouni. *Fluctuations of the solutions to the KPZ equation in dimensions three and higher.* Probability Theory and Related Fields **176**, 1217–1258, 2020. [DOI](https://doi.org/10.1007/s00440-019-00938-w)
+- **[SOTA]** Y. Gu, L. Ryzhik, O. Zeitouni. *The Edwards–Wilkinson limit of the random heat equation in dimensions three and higher.* Communications in Mathematical Physics **363**, 351–388, 2018. [DOI](https://doi.org/10.1007/s00220-018-3202-0)
 - **[SOTA]** J. Magnen, J. Unterberger. *The scaling limit of the KPZ equation in space dimension 3 and higher.* Journal of Statistical Physics **171**, 543–598, 2018.
-- **[SOTA]** C. Mukherjee, A. Shamov, O. Zeitouni. *Weak and strong disorder for the stochastic heat equation and continuous directed polymers in $d\ge3$.* Electronic Communications in Probability **21**, paper 61, 2016.
-- **[SOTA]** Q. Berger, H. Lacoin. *The high-temperature behavior for the directed polymer in dimension $1+2$.* Annales de l'IHP Probabilités et Statistiques **53**(1), 430–450, 2017.
-- **[SOTA]** L.-C. Tsai. *Stochastic heat flow by moments.* arXiv preprint, 2024.
-- **[SOTA]** S. Chatterjee. *Local KPZ behavior under arbitrary scaling limits.* Communications in Mathematical Physics **396**, 1277–1304, 2022.
-- **[Numerics]** E. Marinari, A. Pagnani, G. Parisi. *Critical exponents of the KPZ equation via multi-surface coding numerical simulations.* Journal of Physics A **33**, 8181–8192, 2000.
-- **[Survey]** I. Corwin. *The Kardar–Parisi–Zhang equation and universality class.* Random Matrices: Theory and Applications **1**(1), 1130001, 2012.
-- **[Survey / Book]** F. Comets. *Directed Polymers in Random Environments.* Lecture Notes in Mathematics 2175, Springer, 2017.
+- **[SOTA]** C. Mukherjee, A. Shamov, O. Zeitouni. *Weak and strong disorder for the stochastic heat equation and continuous directed polymers in $d\ge3$.* Electronic Communications in Probability **21**, paper 61, 2016. [DOI](https://doi.org/10.1214/16-ecp18)
+- **[SOTA]** Q. Berger, H. Lacoin. *The high-temperature behavior for the directed polymer in dimension $1+2$.* Annales de l'IHP Probabilités et Statistiques **53**(1), 430–450, 2017. [DOI](https://doi.org/10.1214/15-aihp721)
+- **[SOTA]** L.-C. Tsai. *Stochastic heat flow by moments.* arXiv preprint, 2024. [DOI](https://doi.org/10.1090/jams/1099)
+- **[SOTA]** S. Chatterjee. *Local KPZ behavior under arbitrary scaling limits.* Communications in Mathematical Physics **396**, 1277–1304, 2022. [DOI](https://doi.org/10.1007/s00220-022-04492-w)
+- **[Numerics]** E. Marinari, A. Pagnani, G. Parisi. *Critical exponents of the KPZ equation via multi-surface coding numerical simulations.* Journal of Physics A **33**, 8181–8192, 2000. [DOI](https://doi.org/10.1088/0305-4470/33/46/303)
+- **[Survey]** I. Corwin. *The Kardar–Parisi–Zhang equation and universality class.* Random Matrices: Theory and Applications **1**(1), 1130001, 2012. [DOI](https://doi.org/10.1142/9789814449243_0007)
+- **[Survey / Book]** F. Comets. *Directed Polymers in Random Environments.* Lecture Notes in Mathematics 2175, Springer, 2017. [DOI](https://doi.org/10.1007/978-3-319-50487-2)
 - **[Survey]** T. Halpin-Healy, Y.-C. Zhang. *Kinetic roughening phenomena, stochastic growth, directed polymers and all that.* Physics Reports **254**, 215–414, 1995.
+- **[SOTA]** Nikos Zygouras. *Directed polymers in a random environment: A review of the phase transitions.* 2024. — [DOI](https://doi.org/10.1016/j.spa.2024.104431)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Phase Transition of the Random k-SAT Problem"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Phase Transition of the Random k-SAT Problem
@@ -106,17 +107,17 @@ The precise missing step is a **non-asymptotic control of the condensation regim
 
 - **[Foundational]** V. Chvátal, B. Reed. *Mick gets some (the odds are on his side).* Proc. 33rd IEEE FOCS, 1992, 620–627.
 - **[Foundational]** E. Friedgut (appendix by J. Bourgain). *Sharp thresholds of graph properties, and the $k$-SAT problem.* Journal of the AMS 12(4), 1999, 1017–1054.
-- **[Foundational]** M. Mézard, G. Parisi, R. Zecchina. *Analytic and algorithmic solution of random satisfiability problems.* Science 297, 2002, 812–815.
-- **[SOTA]** J. Ding, A. Sly, N. Sun. *Proof of the satisfiability conjecture for large $k$.* Annals of Mathematics 196(1), 2022, 1–388. (Extended abstract: STOC 2015.)
+- **[Foundational]** M. Mézard, G. Parisi, R. Zecchina. *Analytic and algorithmic solution of random satisfiability problems.* Science 297, 2002, 812–815. [DOI](https://doi.org/10.1126/science.1073287)
+- **[SOTA]** J. Ding, A. Sly, N. Sun. *Proof of the satisfiability conjecture for large $k$.* Annals of Mathematics 196(1), 2022, 1–388. (Extended abstract: STOC 2015.). [DOI](https://doi.org/10.1145/2746539.2746619)
 - **[SOTA]** A. Coja-Oghlan, K. Panagiotou. *The asymptotic $k$-SAT threshold.* Advances in Mathematics 288, 2016, 985–1068.
 - **[SOTA]** D. Achlioptas, Y. Peres. *The threshold for random $k$-SAT is $2^k\log 2 - O(k)$.* Journal of the AMS 17(4), 2004, 947–973.
 - **[SOTA]** G. Bresler, B. Huang. *The algorithmic phase transition of random $k$-SAT for low degree polynomials.* Proc. 62nd IEEE FOCS, 2021, 298–309.
-- **[Bounds]** J. Díaz, L. Kirousis, D. Mitsche, X. Pérez-Giménez. *On the satisfiability threshold of formulas with three literals per clause.* Theoretical Computer Science 410(30–32), 2009, 2920–2934.
+- **[Bounds]** J. Díaz, L. Kirousis, D. Mitsche, X. Pérez-Giménez. *On the satisfiability threshold of formulas with three literals per clause.* Theoretical Computer Science 410(30–32), 2009, 2920–2934. [DOI](https://doi.org/10.1016/j.tcs.2009.02.020)
 - **[Bounds]** A. Kaporis, L. Kirousis, E. Lalas. *The probabilistic analysis of a greedy satisfiability algorithm.* Random Structures & Algorithms 28(4), 2006, 444–480.
-- **[Structure]** D. Achlioptas, A. Coja-Oghlan. *Algorithmic barriers from phase transitions.* Proc. 49th IEEE FOCS, 2008, 793–802.
+- **[Structure]** D. Achlioptas, A. Coja-Oghlan. *Algorithmic barriers from phase transitions.* Proc. 49th IEEE FOCS, 2008, 793–802. [DOI](https://doi.org/10.1109/focs.2008.11)
 - **[Structure]** B. Bollobás, C. Borgs, J. T. Chayes, J. H. Kim, D. B. Wilson. *The scaling window of the 2-SAT transition.* Random Structures & Algorithms 18(3), 2001, 201–256.
-- **[Survey]** M. Mézard, A. Montanari. *Information, Physics, and Computation.* Oxford University Press, 2009.
-- **[Survey]** A. Coja-Oghlan. *Phase transitions in discrete structures.* Proceedings of the European Congress of Mathematics, 2016.
+- **[Survey]** M. Mézard, A. Montanari. *Information, Physics, and Computation.* Oxford University Press, 2009. [DOI](https://doi.org/10.1093/acprof:oso/9780198570837.001.0001)
+- **[Survey]** A. Coja-Oghlan. *Phase transitions in discrete structures.* Proceedings of the European Congress of Mathematics, 2016. [DOI](https://doi.org/10.1007/978-3-319-19339-7_3)
 - **[Survey]** D. Gamarnik. *The overlap gap property: a topological barrier to optimizing over random structures.* PNAS 118(41), 2021.
 
 ## 10. Worked Example / Concrete Special Case

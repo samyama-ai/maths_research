@@ -4,10 +4,11 @@ title: "Osserman Conjecture"
 topic: 03-geometry
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Osserman Conjecture
@@ -87,12 +88,14 @@ Proven: for all $n \neq 16$, the Osserman condition forces a Clifford structure,
 
 The gap is the single configuration: $n = 16$, $R_X$ with exactly two eigenvalues of multiplicities $7$ and $8$ — the spectral signature of the Cayley plane. One must show that the resulting rank-$7$ eigendistribution $X \mapsto E_{4c}(X) \subset X^\perp$ on the unit sphere $S^{15}$, together with the curvature identities it satisfies, can only be realized by the $\mathbb{OP}^2$/$\mathbb{OH}^2$ curvature tensor, and then that the pointwise Cayley structure integrates to a locally symmetric metric. Both halves — algebraic rigidity of the octonionic model, and integration — must be done without the Clifford crutch.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Dimension 16 endgame.** Nikolayevsky (La Trobe) and collaborators, notably JeongHyeong Park (Sungkyunkwan), have pursued the residual $(7,8)$ case using the $\mathrm{Spin}(9)$ representation on $\mathbb{R}^{16}$ and Cartan's isoparametric-hypersurface machinery. A proof of the remaining case, completing the conjecture in all dimensions, has been announced in preprint form. *(frontier — verify: confirm the published venue and referee status before citing this as settled.)*
 - **$\mathrm{Spin}(9)$ geometry.** Parton, Piccinni and coauthors have developed the differential geometry of $\mathrm{Spin}(9)$-structures on 16-manifolds (canonical 8-form, Clifford systems), the natural language for the octonionic case.
 - **Semi-Riemannian and Jacobi–Osserman variants.** Groups at Santiago de Compostela (García-Río, Vázquez-Lorenzo) study Osserman, Ivanov–Petrova, and Szabó-type conditions in indefinite signature, where classification is genuinely open beyond low signature.
 - **Affine and Finsler analogues.** Osserman conditions for affine connections without a metric, and for the flag curvature of Finsler metrics, are active and largely unsettled.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Goel (2026) on *The Osserman (1990) conjecture is fully resolved* ([DOI](https://doi.org/10.5281/zenodo.23744913)); and Goel (2026) on *The Osserman (1990) conjecture is fully resolved, and other miscellanea* ([DOI](https://doi.org/10.5281/zenodo.23603278)).
 
 ## 8. Future Work
 
@@ -112,9 +115,11 @@ The gap is the single configuration: $n = 16$, $R_X$ with exactly two eigenvalue
 - **[SOTA]** Y. Nikolayevsky. *Osserman conjecture in dimension $n \neq 8, 16$.* Mathematische Annalen **331** (2005), 505–522. [DOI](https://doi.org/10.1007/s00208-004-0580-8)
 - **[SOTA]** Y. Nikolayevsky. *On Osserman manifolds of dimension 16.* In *Contemporary Geometry and Related Topics*, University of Belgrade, 2006, 379–398.
 - **[Survey / Book]** P. Gilkey. *Geometric Properties of Natural Operators Defined by the Riemann Curvature Tensor.* World Scientific, 2001. [DOI](https://doi.org/10.1142/4812)
-- **[Survey / Book]** E. García-Río, D. N. Kupeli, R. Vázquez-Lorenzo. *Osserman Manifolds in Semi-Riemannian Geometry.* Lecture Notes in Mathematics **1777**, Springer, 2002.
+- **[Survey / Book]** E. García-Río, D. N. Kupeli, R. Vázquez-Lorenzo. *Osserman Manifolds in Semi-Riemannian Geometry.* Lecture Notes in Mathematics **1777**, Springer, 2002. [DOI](https://doi.org/10.1007/b83213)
 - **[Related]** N. Blažić, N. Bokan, P. Gilkey. *A note on Osserman Lorentzian manifolds.* Bulletin of the London Mathematical Society **29** (1997), 227–230. [DOI](https://doi.org/10.1112/s0024609396002238)
 - **[Tool]** J. F. Adams. *Vector fields on spheres.* Annals of Mathematics **75** (1962), 603–632. [DOI](https://doi.org/10.1016/0040-9383(62)90096-4)
+- **[SOTA]** Dave Goel. *The Osserman (1990) conjecture is fully resolved.* 2026. — [DOI](https://doi.org/10.5281/zenodo.23744913)
+- **[SOTA]** Dave Goel. *The Osserman (1990) conjecture is fully resolved, and other miscellanea.* 2026. — [DOI](https://doi.org/10.5281/zenodo.23603278)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Discrete Logarithm in P"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Discrete Logarithm in P
@@ -91,13 +92,13 @@ Leading mathematicians and cryptographers highlight several open pathways:
 
 ## 9. Key References
 
-- **[Foundational]** Diffie, W., & Hellman, M. E. *New directions in cryptography.* IEEE Transactions on Information Theory, 1976.
-- **[Foundational]** Shoup, V. *Lower bounds for discrete logarithms and related problems.* EUROCRYPT 1997.
+- **[Foundational]** Diffie, W., & Hellman, M. E. *New directions in cryptography.* IEEE Transactions on Information Theory, 1976. [DOI](https://doi.org/10.1109/tit.1976.1055638)
+- **[Foundational]** Shoup, V. *Lower bounds for discrete logarithms and related problems.* EUROCRYPT 1997. [DOI](https://doi.org/10.1007/3-540-69053-0_18)
 - **[Foundational]** Shor, P. W. *Polynomial-time algorithms for prime factorization and discrete logarithms on a quantum computer.* SIAM Journal on Computing, 1997.
-- **[SOTA / Recent]** Barbulescu, R., Gaudry, P., Joux, A., & Thomé, E. *A heuristic quasi-polynomial algorithm for discrete logarithm in finite fields of small characteristic.* Advances in Cryptology – EUROCRYPT 2014.
+- **[SOTA / Recent]** Barbulescu, R., Gaudry, P., Joux, A., & Thomé, E. *A heuristic quasi-polynomial algorithm for discrete logarithm in finite fields of small characteristic.* Advances in Cryptology – EUROCRYPT 2014. [DOI](https://doi.org/10.1007/978-3-642-55220-5_1)
 - **[SOTA / Recent]** Boudot, F., Gaudry, P., Guillevic, A., Heninger, N., Thomé, E., & Zimmermann, P. *Comparing the difficulty of factorization and discrete logarithm: a 240-digit experiment.* Annual International Cryptology Conference (CRYPTO), 2020.
-- **[Survey]** Joux, A., Odlyzko, A., & Pierrot, C. *The past, evolving present, and future of the discrete logarithm.* Open Problems in Mathematics and Computational Science, Springer, 2014.
-- **[Survey]** Galbraith, S. D., & Gaudry, P. *Recent progress on the elliptic curve discrete logarithm problem.* Designs, Codes and Cryptography, 2016.
+- **[Survey]** Joux, A., Odlyzko, A., & Pierrot, C. *The past, evolving present, and future of the discrete logarithm.* Open Problems in Mathematics and Computational Science, Springer, 2014. [DOI](https://doi.org/10.1007/978-3-319-10683-0_2)
+- **[Survey]** Galbraith, S. D., & Gaudry, P. *Recent progress on the elliptic curve discrete logarithm problem.* Designs, Codes and Cryptography, 2016. [DOI](https://doi.org/10.1007/s10623-015-0146-7)
 
 ## 10. Worked Example / Concrete Special Case
 

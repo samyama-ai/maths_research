@@ -4,10 +4,11 @@ title: "Alperin's Weight Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Alperin's Weight Conjecture
@@ -69,12 +70,14 @@ Furthermore, Späth’s reduction to the inductive Alperin weight condition (iAW
 
 The exact boundary separating the partially solved cases from a complete resolution of the conjecture is verifying the inductive Alperin weight condition (iAWC) for the remaining exceptional groups of Lie type in cross characteristic (such as the Chevalley groups $F_4, E_6, E_7, E_8$, and their twisted analogues). Crossing this boundary requires either a breakthrough in the invariant theory of Lusztig representations to globally establish the automorphism-equivariant bijections required by Späth's theorem, or a completely new categorical approach that establishes a derived equivalence implying the bijections functorially.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Current research is bifurcated into two dominant methodologies:
 1. **The CFSG Reduction Program:** Led by researchers such as B. Späth, G. Navarro, P. H. Tiep, and C. Vallejo. This program painstakingly analyzes the character sheaves and Deligne-Lusztig theory of the remaining exceptional groups to build the required equivariant maps. 
 2. **Categorification and Derived Equivalences:** Following Broué's Abelian Defect Group Conjecture, some algebraic geometers and topologists look for derived equivalences between the principal block of $G$ and the principal block of its normalizer. 
 *(frontier — verify)*: Recent preprints attempt to embed the category of $kG$-modules into stable module $\infty$-categories, conjecturing that AWC is simply the decategorified Euler characteristic of a local-global equivalence of specific exact functors.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Rossi (2025) on *A reduction theorem for the Character Triple Conjecture* ([DOI](https://doi.org/10.1112/plms.70090)); and An et al. (2024) on *The Inductive Blockwise Alperin Weight Condition for the Chevalley Groups 𝐹₄(𝑞)* ([DOI](https://doi.org/10.1090/memo/1530)).
 
 ## 8. Future Work
 
@@ -89,7 +92,9 @@ Leading modular representation theorists suggest the following pathways:
 - **[Foundational]** Knörr, R., and Robinson, G. R. *Some remarks on a conjecture of Alperin.* Journal of the London Mathematical Society, 39(1), 1989. [DOI](https://doi.org/10.1112/jlms/s2-39.1.48)
 - **[SOTA / Recent]** Navarro, G., and Tiep, P. H. *A reduction theorem for the Alperin weight conjecture.* Inventiones mathematicae, 184(3), 2011. [DOI](https://doi.org/10.1007/s00222-010-0295-2)
 - **[SOTA / Recent]** Späth, B. *A reduction theorem for the Alperin weight conjecture.* Inventiones mathematicae, 192(3), 2013. [DOI](https://doi.org/10.1515/jgt-2012-0032)
-- **[Survey]** Linckelmann, M. *The Block Theory of Finite Group Algebras.* Cambridge University Press, 2018.
+- **[Survey]** Linckelmann, M. *The Block Theory of Finite Group Algebras.* Cambridge University Press, 2018. [DOI](https://doi.org/10.1017/9781108349307)
+- **[SOTA]** Damiano Rossi. *A reduction theorem for the Character Triple Conjecture.* 2025. — [DOI](https://doi.org/10.1112/plms.70090)
+- **[SOTA]** Jianbei An, Gerhard Hiß, Frank Lübeck. *The Inductive Blockwise Alperin Weight Condition for the Chevalley Groups 𝐹₄(𝑞).* 2024. — [DOI](https://doi.org/10.1090/memo/1530)
 
 ## 10. Worked Example / Concrete Special Case
 

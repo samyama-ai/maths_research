@@ -4,10 +4,11 @@ title: "Logarithmic Schrodinger Equation Dispersive Estimates"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Logarithmic Schrödinger Equation Dispersive Estimates
@@ -113,7 +114,7 @@ The missing step is a **uniform-in-time higher-regularity bound for the rescaled
 
 ## 9. Key References
 
-- **[Foundational]** I. Bialynicki-Birula, J. Mycielski. *Nonlinear wave mechanics.* Annals of Physics **100** (1976), 62–93.
+- **[Foundational]** I. Bialynicki-Birula, J. Mycielski. *Nonlinear wave mechanics.* Annals of Physics **100** (1976), 62–93. [DOI](https://doi.org/10.1016/0003-4916(76)90057-9)
 - **[Foundational]** T. Cazenave, A. Haraux. *Équations d'évolution avec non linéarité logarithmique.* Annales de la Faculté des Sciences de Toulouse Math. (5) **2** (1980), 21–51.
 - **[Foundational]** T. Cazenave. *Stable solutions of the logarithmic Schrödinger equation.* Nonlinear Analysis TMA **7** (1983), 1127–1140.
 - **[Foundational]** P. Blanchard, J. Stubbe, L. Vázquez. *On the stability of solitary waves for classical scalar fields.* Annales de l'IHP, Physique Théorique **47** (1987), 309–336.

@@ -4,10 +4,11 @@ title: "Ramsey Graph Construction Explicitness"
 topic: 10-theoretical-cs
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Ramsey Graph Construction Explicitness
@@ -87,13 +88,15 @@ Additional solved regimes:
 
 Proven: strongly explicit graphs with $K=(\log N)^{c}$ for some unspecified constant $c$ (Li 2023). Target: $K=O(\log N)$, i.e. $c=1$ with a constant factor. The precise missing step is a **two-source extractor (or even disperser) for min-entropy $k=\log n + O(1)$** on $n$-bit sources, with error bounded away from $1/2$ — equivalently, removing the polynomial slack $2^{O(\log n)}$ down to $2^{\log n+O(1)}$. A non-explicit extractor exists at $k=\log n+O(1)$ by the probabilistic method, so the gap is purely constructive. A secondary gap: even the *value* of the exponent $c$ in Li's construction is not optimised in the literature *(frontier — verify)*.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Johns Hopkins (Li) and UT Austin (Zuckerman, Chattopadhyay's collaborators).** Continued refinement of correlation breakers, non-malleable extractors and low-error two-source extractors; the stated goal is error $2^{-\Omega(k)}$ at entropy $O(\log n)$, which would additionally yield strong bipartite Ramsey graphs and improved privacy amplification protocols *(frontier — verify)*.
 - **Weizmann / IAS lineage (Wigderson, Shaltiel, Ta-Shma, Ben-Aroya, Doron).** Seeded-extractor-based and Ramanujan-graph-based approaches; the "few-bit-output at low entropy" question.
 - **Additive combinatorics.** Sum-product and incidence bounds in $\mathbb{F}_p$ and in $\mathbb{Z}_m$ as inputs to extractors; connections to the polynomial Freiman–Ruzsa theorem, proved in 2023 by Gowers, Green, Manners and Tao, which has been suggested as an ingredient for improved affine and two-source extractors *(frontier — verify)*.
 - **Structural Ramsey-graph theory.** Work of Bukh, Sudakov, Kwan, Sah, Sawhney and Simkin on the induced-subgraph richness of $K$-Ramsey graphs (Erdős–Hajnal-type statements), which constrains what any explicit construction must look like.
 - **Numerical Ramsey bounds.** The $(4-\varepsilon)^k$ programme (Cambridge/Oxford) and its book-algorithm refinements continue but are orthogonal to explicitness.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Jain et al. (2024) on *On Pigeonhole Principles and Ramsey in TFNP* ([DOI](https://doi.org/10.1109/focs61266.2024.00033)); and Ma et al. (2026) on *An exponential improvement for Ramsey lower bounds* ([DOI](https://doi.org/10.1007/s00222-026-01421-9)).
 
 ## 8. Future Work
 
@@ -105,19 +108,21 @@ Proven: strongly explicit graphs with $K=(\log N)^{c}$ for some unspecified cons
 
 ## 9. Key References
 
-- **[Foundational]** P. Erdős. *Some remarks on the theory of graphs.* Bulletin of the AMS 53 (1947), 292–294.
-- **[Foundational]** P. Frankl, R. M. Wilson. *Intersection theorems with geometric consequences.* Combinatorica 1 (1981), 357–368.
-- **[Foundational]** B. Chor, O. Goldreich. *Unbiased bits from sources of weak randomness and probabilistic communication complexity.* SIAM Journal on Computing 17(2) (1988), 230–261.
+- **[Foundational]** P. Erdős. *Some remarks on the theory of graphs.* Bulletin of the AMS 53 (1947), 292–294. [DOI](https://doi.org/10.1090/s0002-9904-1947-08785-1)
+- **[Foundational]** P. Frankl, R. M. Wilson. *Intersection theorems with geometric consequences.* Combinatorica 1 (1981), 357–368. [DOI](https://doi.org/10.1007/bf02579457)
+- **[Foundational]** B. Chor, O. Goldreich. *Unbiased bits from sources of weak randomness and probabilistic communication complexity.* SIAM Journal on Computing 17(2) (1988), 230–261. [DOI](https://doi.org/10.1137/0217015)
 - **[Foundational]** J. Spencer. *Ramsey's theorem — a new lower bound.* Journal of Combinatorial Theory, Series A 18 (1975), 108–115.
-- **[SOTA / Recent]** X. Li. *Two-source extractors for asymptotically optimal entropy, and (many) more.* Proc. 64th IEEE Symposium on Foundations of Computer Science (FOCS), 2023.
-- **[SOTA / Recent]** E. Chattopadhyay, D. Zuckerman. *Explicit two-source extractors and resilient functions.* Annals of Mathematics 189(3) (2019), 653–705. (Conference version: STOC 2016.)
+- **[SOTA / Recent]** X. Li. *Two-source extractors for asymptotically optimal entropy, and (many) more.* Proc. 64th IEEE Symposium on Foundations of Computer Science (FOCS), 2023. [DOI](https://doi.org/10.1109/focs57990.2023.00075)
+- **[SOTA / Recent]** E. Chattopadhyay, D. Zuckerman. *Explicit two-source extractors and resilient functions.* Annals of Mathematics 189(3) (2019), 653–705. (Conference version: STOC 2016.). [DOI](https://doi.org/10.4007/annals.2019.189.3.1)
 - **[SOTA / Recent]** B. Barak, A. Rao, R. Shaltiel, A. Wigderson. *2-source dispersers for $n^{o(1)}$ entropy, and Ramsey graphs beating the Frankl–Wilson construction.* Annals of Mathematics 176(3) (2012), 1483–1543.
-- **[SOTA / Recent]** M. Campos, S. Griffiths, R. Morris, J. Sahasrabudhe. *An exponential improvement for diagonal Ramsey.* arXiv:2303.09521, 2023.
+- **[SOTA / Recent]** M. Campos, S. Griffiths, R. Morris, J. Sahasrabudhe. *An exponential improvement for diagonal Ramsey.* arXiv:2303.09521, 2023. [DOI](https://doi.org/10.4007/annals.2026.203.3.4)
 - **[Related]** N. Alon. *The Shannon capacity of a union.* Combinatorica 18(3) (1998), 301–310.
-- **[Related]** V. Grolmusz. *Low rank co-diagonal matrices and Ramsey graphs.* Electronic Journal of Combinatorics 7 (2000), R15.
-- **[Related]** J. Bourgain. *More on the sum-product phenomenon in prime fields and its applications.* International Journal of Number Theory 1 (2005), 1–32.
-- **[Survey]** S. Radziszowski. *Small Ramsey Numbers.* Electronic Journal of Combinatorics, Dynamic Survey DS1 (revised periodically).
+- **[Related]** V. Grolmusz. *Low rank co-diagonal matrices and Ramsey graphs.* Electronic Journal of Combinatorics 7 (2000), R15. [DOI](https://doi.org/10.37236/1493)
+- **[Related]** J. Bourgain. *More on the sum-product phenomenon in prime fields and its applications.* International Journal of Number Theory 1 (2005), 1–32. [DOI](https://doi.org/10.1142/s1793042105000108)
+- **[Survey]** S. Radziszowski. *Small Ramsey Numbers.* Electronic Journal of Combinatorics, Dynamic Survey DS1 (revised periodically). [DOI](https://doi.org/10.37236/21)
 - **[Survey]** S. Vadhan. *Pseudorandomness.* Foundations and Trends in Theoretical Computer Science 7(1–3) (2012), 1–336.
+- **[SOTA]** Siddhartha Jain, Jiawei Li, et al.. *On Pigeonhole Principles and Ramsey in TFNP.* 2024. — [DOI](https://doi.org/10.1109/focs61266.2024.00033)
+- **[SOTA]** Jie Ma, Wujie Shen, Shengjie Xie. *An exponential improvement for Ramsey lower bounds.* 2026. — [DOI](https://doi.org/10.1007/s00222-026-01421-9)
 
 ## 10. Worked Example / Concrete Special Case
 

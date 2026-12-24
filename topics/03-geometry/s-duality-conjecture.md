@@ -4,10 +4,11 @@ title: "S-Duality Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # S-Duality Conjecture (Vafa–Witten Modularity of Instanton Partition Functions)
@@ -77,13 +78,15 @@ Proven: rank 1 for all $X$; ranks 2–3 for restricted classes (minimal general 
 
 The precise barrier: one must produce a structural reason — not a case-by-case computation — for why $\sum_{c_2} \mathsf{VW}_{r,c_1,c_2} q^{c_2 - \cdots}$ lies in a finite-dimensional space of (mock) modular forms of weight $-\chi(X)/2$. Equivalently: find a geometric or categorical symmetry of the moduli problem realizing $S: \tau \mapsto -1/\tau$ and exchanging rank with degree data, and control the semistable/wall-crossing corrections uniformly in $r$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Tanaka–Thomas / Thomas school (Imperial College London).** Extending virtual VW invariants beyond the stable case; Thomas's $K$-theoretic refinement and its conjectural Jacobi-form structure.
 - **Göttsche–Kool–Laarakker (ICTP, Utrecht).** Universal formulas for refined and $K$-theoretic invariants in ranks 2–5 via Segre and Verlinde series; the *Segre–Verlinde correspondence* is a modular-flavoured duality now proven in several cases. *(frontier — verify)*
 - **Feyzbakhsh–Thomas.** Bridgeland-stability wall-crossing relating rank-$r$ sheaf counts to Pandharipande–Thomas / Gopakumar–Vafa invariants — the first technique that moves *between* ranks, and the most promising route to an inductive proof of modularity. *(frontier — verify)*
 - **Mock modularity school (Manschot, Dabholkar, Pioline, Alexandrov).** Indefinite theta functions and holomorphic anomaly equations governing the non-modular completion for $b_2^+ = 1$; higher-depth mock modularity for $r \ge 3$.
 - **Geometric Langlands side (Ben-Zvi, Gaitsgory, Nadler, Donagi–Pantev).** With the categorical geometric Langlands equivalence announced for de Rham setting, attention shifts to whether the 4-dimensional S-duality statement can be recovered from a categorified 2-dimensional one. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Manschot et al. (2024) on *Topological correlators of SU(2), \mathcal{N}=2^\* SYM on four-manifolds* ([DOI](https://doi.org/10.4310/atmp.240914021307)); and Banerjee et al. (2025) on *Exponential BPS Graphs and D-Brane Counting on Toric Calabi–Yau Threefolds: Part II* ([DOI](https://doi.org/10.1007/s00220-025-05333-2)).
 
 ## 8. Future Work
 
@@ -109,6 +112,8 @@ The precise barrier: one must produce a structural reason — not a case-by-case
 - **[Mock modularity]** A. Dabholkar, P. Putrov, E. Witten. *Duality and Mock Modularity.* SciPost Physics 9, 072, 2020. [DOI](https://doi.org/10.21468/scipostphys.9.5.072)
 - **[Survey]** R. P. Thomas. *Equivariant K-theory and Refined Vafa–Witten Invariants.* Communications in Mathematical Physics 378, 1451–1500, 2020. [DOI](https://doi.org/10.1007/s00220-020-03821-1)
 - **[Survey]** K. Yoshioka. *The Betti Numbers of the Moduli Space of Stable Sheaves of Rank 2 on a Ruled Surface.* Mathematische Annalen 302, 519–540, 1995. [DOI](https://doi.org/10.1007/bf01444506)
+- **[SOTA]** Jan Manschot, Gregory W. Moore. *Topological correlators of SU(2), \mathcal{N}=2^\* SYM on four-manifolds.* 2024. — [DOI](https://doi.org/10.4310/atmp.240914021307)
+- **[SOTA]** Sibasish Banerjee, Pietro Longhi, Mauricio Romo. *Exponential BPS Graphs and D-Brane Counting on Toric Calabi–Yau Threefolds: Part II.* 2025. — [DOI](https://doi.org/10.1007/s00220-025-05333-2)
 
 ## 10. Worked Example / Concrete Special Case
 

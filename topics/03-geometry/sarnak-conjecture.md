@@ -4,10 +4,11 @@ title: "Sarnak Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Sarnak Conjecture
@@ -94,13 +95,15 @@ Two gaps, precisely stated.
 
 Crossing either gap requires a new source of cancellation beyond the Matomäki–Radziwiłł short-interval theorem — the current arguments are provably lossy at the $\log$ scale.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Ergodic-theoretic school (Lemańczyk, Kułaga-Przymus, de la Rue, Abdalaoui — Toruń/Rouen).** Strong MOMO as the "right" formulation; a system satisfies strong MOMO iff all its uniquely ergodic models are Möbius disjoint. Ongoing programme: verify strong MOMO for larger classes of rank-one and Toeplitz systems.
 - **Analytic/smooth dynamics (Kanigowski, Radziwiłł, Lemańczyk — Maryland/Caltech/Toruń).** Extending the analytic Anzai skew product PNT to (i) larger Diophantine classes of $\alpha$, (ii) higher-dimensional nilpotent skew products, (iii) time-changes of horocycle flows. *(frontier — verify)* Extensions to smooth flows on higher-genus surfaces with non-degenerate saddles are announced but not fully published.
 - **Analytic number theory (Matomäki, Radziwiłł, Tao, Teräväinen).** Push short-interval multiplicative estimates below the $[x, x(\log x)^{-\varepsilon}]$ range; attack the four-point logarithmic Chowla case. Progress on "Chowla for almost all shifts" with quantitative bounds. *(frontier — verify)*
 - **Structure theory (Frantzikinakis, Host, Kra).** Removing the countable-ergodic-decomposition hypothesis by using measure-theoretic structure of the Furstenberg system of $\mu$ directly. Frantzikinakis' programme on the possible Furstenberg systems of the Liouville function is the most direct route.
 - **Complexity-theoretic side (Huang, Wang, Ye, Downarowicz, Serafin).** Determining the exact complexity threshold for automatic Möbius disjointness, given that positive-entropy Möbius-disjoint systems exist.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Frantzikinakis et al. (2025) on *Furstenberg systems of pretentious and MRT multiplicative functions* ([DOI](https://doi.org/10.1017/etds.2024.140)); and Walsh (2025) on *Stability under scaling in the local phases of multiplicative functions* ([DOI](https://doi.org/10.1007/s00222-025-01343-y)).
 
 ## 8. Future Work
 
@@ -126,8 +129,10 @@ Crossing either gap requires a new source of cancellation beyond the Matomäki�
 - **[SOTA / Recent]** A. Kanigowski, M. Lemańczyk, M. Radziwiłł. *Rigidity in dynamics and Möbius disjointness.* Fundamenta Mathematicae 255 (2021), 309–336.
 - **[SOTA / Recent]** A. Kanigowski, M. Lemańczyk, M. Radziwiłł. *Prime number theorem for analytic skew products.* Annals of Mathematics 199 (2024), 591–705. [DOI](https://doi.org/10.4007/annals.2024.199.2.2)
 - **[SOTA / Recent]** T. Downarowicz, J. Serafin. *Almost full entropy subshifts uncorrelated to the Möbius function.* International Mathematics Research Notices 2019, 3459–3472.
-- **[Survey]** S. Ferenczi, J. Kułaga-Przymus, M. Lemańczyk. *Sarnak's conjecture: what's new.* In: Ergodic Theory and Dynamical Systems in their Interactions with Arithmetics and Combinatorics, Lecture Notes in Mathematics 2213, Springer, 2018, 163–235.
+- **[Survey]** S. Ferenczi, J. Kułaga-Przymus, M. Lemańczyk. *Sarnak's conjecture: what's new.* In: Ergodic Theory and Dynamical Systems in their Interactions with Arithmetics and Combinatorics, Lecture Notes in Mathematics 2213, Springer, 2018, 163–235. [DOI](https://doi.org/10.1007/978-3-319-74908-2_11)
 - **[Survey]** A. Kanigowski, M. Lemańczyk, M. Radziwiłł. *Ergodic theory and the Sarnak conjecture.* European Congress of Mathematics survey, EMS Press, 2023.
+- **[SOTA]** Nikos Frantzikinakis, Mariusz Lemańczyk, Thierry de la Rue. *Furstenberg systems of pretentious and MRT multiplicative functions.* 2025. — [DOI](https://doi.org/10.1017/etds.2024.140)
+- **[SOTA]** Miguel N. Walsh. *Stability under scaling in the local phases of multiplicative functions.* 2025. — [DOI](https://doi.org/10.1007/s00222-025-01343-y)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Gukov-Peacock-Putrov Conjecture"
 topic: 04-topology
 status: empirically-supported
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Gukov-Peacock-Putrov Conjecture
@@ -85,13 +86,15 @@ The exact barrier is a *definition*, not an estimate. One needs a construction o
 $$\hat{Z}(M_{-p}(K)) \;\doteq\; \mathcal{L}^{(p)}_{b}\big[(x^{1/2}-x^{-1/2})\,F_K(x,q)\big],$$
 which would reduce every $\mathbb{Z}$HS$^3$ to a knot-complement statement — but requires proving $F_K$ exists for *all* knots and that the Laplace-type transform $\mathcal{L}^{(p)}$ converges — and non-semisimple TQFT, which produces invariants at roots of unity but not yet a $q$-series in the disc.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Caltech / Gukov's group and collaborators:** higher-rank $\hat{Z}$ for $\mathfrak{sl}_N$ and $\mathfrak{gl}(1|1)$, and $\hat Z$ for non-$\mathbb{Q}$HS via $b_1>0$ regularization.
 - **Quantum modularity school (Cologne — Bringmann; Vienna; Milas):** false/partial theta asymptotics, higher-depth quantum modular forms and the depth–plumbing-genus dictionary.
 - **Non-semisimple TQFT (Grenoble/Trieste — Costantino, Gukov, Putrov; Blanchet–Costantino–Geer–Patureau-Mirand school):** identification of $\hat Z$ with $\mathcal{N}=2$-type CGP invariants and extension past negative definiteness *(frontier — verify)*.
 - **Number-theoretic proofs (Tohoku/Tokyo — Y. Murakami; Fuji–Iwaki–Terashima):** extending the Seifert-case proof to general negative definite plumbings via $L$-function regularization.
 - **$F_K$ program (Park, Ekholm–Gruen–Gukov–Kucharski–Ramadevi–Sulkowski):** $F_K$ from HOMFLY/skein and from Ekholm–Ng-type augmentation varieties; the hyperbolic case (figure-eight $F_K$ beyond formal series) remains partly conjectural *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cheng et al. (2024) on *Quantum Modular \widehat Z{}^G-Invariants* ([DOI](https://doi.org/10.3842/sigma.2024.018)); and Matsusaka et al. (2024) on *Modular Transformations of Homological Blocks for Seifert Fibered Homology 3-Spheres* ([DOI](https://doi.org/10.1007/s00220-024-04939-2)).
 
 ## 8. Future Work
 
@@ -112,9 +115,11 @@ which would reduce every $\mathbb{Z}$HS$^3$ to a knot-complement statement — b
 - **[SOTA / Recent]** Y. Murakami. *A proof of a conjecture of Gukov–Pei–Putrov–Vafa.* arXiv:2302.13526, 2023. [DOI](https://doi.org/10.1007/s00220-024-05136-x)
 - **[SOTA / Recent]** F. Costantino, S. Gukov, P. Putrov. *Non-semisimple TQFT's and BPS $q$-series.* SIGMA 19:010, 2023. [DOI](https://doi.org/10.3842/sigma.2023.010)
 - **[SOTA / Recent]** S. Park. *Higher rank $\hat{Z}$ and $F_K$.* SIGMA 16:044, 2020.
-- **[Survey]** M. C. N. Cheng, S. Chun, F. Ferrari, S. Gukov, S. M. Harrison. *3d Modularity.* Journal of High Energy Physics 2019(10):010, 2019.
+- **[Survey]** M. C. N. Cheng, S. Chun, F. Ferrari, S. Gukov, S. M. Harrison. *3d Modularity.* Journal of High Energy Physics 2019(10):010, 2019. [DOI](https://doi.org/10.1007/jhep10(2019)010)
 - **[Survey]** K. Bringmann, K. Mahlburg, A. Milas. *Quantum modular forms and plumbing graphs of 3-manifolds.* Journal of Combinatorial Theory Series A 170:105145, 2020. [DOI](https://doi.org/10.1016/j.jcta.2019.105145)
 - **[Background]** T. Ohtsuki. *Quantum Invariants: A Study of Knots, 3-Manifolds, and Their Sets.* World Scientific, 2002.
+- **[SOTA]** Miranda C. N. Cheng, Ioana Coman, et al.. *Quantum Modular \widehat Z{}^G-Invariants.* 2024. — [DOI](https://doi.org/10.3842/sigma.2024.018)
+- **[SOTA]** Toshiki Matsusaka, Yuji Terashima. *Modular Transformations of Homological Blocks for Seifert Fibered Homology 3-Spheres.* 2024. — [DOI](https://doi.org/10.1007/s00220-024-04939-2)
 
 ## 10. Worked Example / Concrete Special Case
 

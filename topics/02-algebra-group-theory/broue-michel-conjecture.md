@@ -4,10 +4,11 @@ title: "Broue-Michel Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Broué–Michel Conjecture
@@ -80,13 +81,15 @@ Proven: the *existence* of the braid group action (Digne–Michel) and the full 
 
 The precise missing step: **for a $d$-regular $\mathbf{w}$ with $d\neq 1,h$, show that each braid generator $\sigma_j \in B(W(\zeta_d))$ acts on $R\Gamma_c(\mathbf{X}(\mathbf{w}),\Lambda)$ with $\prod_{k}(\sigma_j - \zeta^k q^{m_k}) = 0$**, i.e. that its eigenvalues on $H^*_c$ take exactly $e_j$ values. Equivalently, one must compute the $F^{\delta}$-eigenvalues on $H^*_c(\mathbf{X}(\mathbf{w}))$ — no general algorithm exists. Everything else (BM3 included, given Bonnafé–Dat–Rouquier's reduction) would follow by known machinery.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Paris (Michel, Digne, Dudas, Broué)**: parabolic Deligne–Lusztig varieties and the "spetsial" framework; extending the $B(W(\zeta_d))$-action to non-regular roots of $\boldsymbol{\pi}$.
 - **Bonn / MPIM and Kaiserslautern (Malle, Dudas–Malle)**: decomposition matrices for unipotent blocks used as a consistency test for conjectural cohomology tables.
 - **UCLA / Bath (Rouquier, Craven)**: perverse equivalences as a combinatorial model that *predicts* the cohomology degrees; Craven's algorithm produces conjectural $H^*_c$ for rank $\le 4$ groups. *(frontier — verify)*
 - **Integral $\ell$-adic methods**: Dudas' work on generic and unitriangular decomposition matrices, and torsion-freeness of $H^*_c$ for minimal-length elements. *(frontier — verify)*
 - **Spetses**: Broué–Malle–Michel's *Split spetses for primitive reflection groups* (Astérisque 359, 2014) supplies the expected cyclotomic Hecke parameters for every $(W,d)$, so (BM1) has a fully explicit conjectural target.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cabanes et al. (2026) on *The McKay Conjecture on character degrees* ([DOI](https://doi.org/10.4007/annals.2026.203.3.5)); and Galashin et al. (2024) on *Rational noncrossing Coxeter–Catalan combinatorics* ([DOI](https://doi.org/10.1112/plms.12643)).
 
 ## 8. Future Work
 
@@ -111,9 +114,11 @@ The precise missing step: **for a $d$-regular $\mathbf{w}$ with $d\neq 1,h$, sho
 - **[SOTA]** O. Dudas. *Coxeter orbits and Brauer trees.* Adv. Math. **229** (2012), 3398–3435. [DOI](https://doi.org/10.1016/j.aim.2012.02.011)
 - **[SOTA]** D. Craven, R. Rouquier. *Perverse equivalences and Broué's conjecture.* Adv. Math. **248** (2013), 1–58. [DOI](https://doi.org/10.1016/j.aim.2013.07.010)
 - **[SOTA]** D. Bessis. *Finite complex reflection arrangements are $K(\pi,1)$.* Ann. of Math. (2) **181** (2015), 809–904. [DOI](https://doi.org/10.4007/annals.2015.181.3.1)
-- **[Survey]** M. Cabanes, M. Enguehard. *Representation Theory of Finite Reductive Groups.* Cambridge Univ. Press, New Math. Monographs 1, 2004.
-- **[Survey]** F. Digne, J. Michel. *Representations of Finite Groups of Lie Type.* 2nd ed., LMS Student Texts 95, Cambridge Univ. Press, 2020.
+- **[Survey]** M. Cabanes, M. Enguehard. *Representation Theory of Finite Reductive Groups.* Cambridge Univ. Press, New Math. Monographs 1, 2004. [DOI](https://doi.org/10.1017/cbo9780511542763)
+- **[Survey]** F. Digne, J. Michel. *Representations of Finite Groups of Lie Type.* 2nd ed., LMS Student Texts 95, Cambridge Univ. Press, 2020. [DOI](https://doi.org/10.1017/9781108673655)
 - **[Survey]** M. Broué, G. Malle, J. Michel. *Split spetses for primitive reflection groups.* Astérisque **359** (2014).
+- **[SOTA]** Marc Cabanes, Britta Späth. *The McKay Conjecture on character degrees.* 2026. — [DOI](https://doi.org/10.4007/annals.2026.203.3.5)
+- **[SOTA]** Pavel Galashin, Thomas Lam, et al.. *Rational noncrossing Coxeter–Catalan combinatorics.* 2024. — [DOI](https://doi.org/10.1112/plms.12643)
 
 ## 10. Worked Example: $\mathbf{G}=\mathrm{SL}_2$, $d=2$
 

@@ -4,10 +4,11 @@ title: "Oka-Grauert Principle"
 topic: 03-geometry
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Oka-Grauert Principle
@@ -85,13 +86,15 @@ Proven: $\text{elliptic} \Rightarrow \text{subelliptic} \Rightarrow \text{CAP} \
 
 Concretely, one must upgrade an approximation statement — every holomorphic map from a neighbourhood of a convex compact $K \subset \mathbb{C}^n$ into $Y$ is approximable by entire maps — into a single holomorphic submersion $E \to Y$ from a vector bundle. The two ends differ in quantifier structure (families of germs vs one global object) and in regularity (approximation vs infinitesimal surjectivity). Kusakabe's elliptic characterization narrows this to a condition on **local dominating sprays over Stein neighbourhoods**; assembling them globally is the remaining step.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Kusakabe's localization program** (Osaka/Kyoto): the Oka property is local on the target in a precise sense, yielding that complements of compact holomorphically convex sets in Oka Stein manifolds are Oka. Extensions to complements of unbounded closed sets are being pursued *(frontier — verify)*.
 - **Forstnerič (Ljubljana) and Lárusson (Adelaide)**: parametric Oka principle in the model-category setting; Oka theory for manifolds with boundary, for minimal surfaces and directed holomorphic curves.
 - **Kutzschebauch, Schott, Ivarsson (Bern/Uppsala)**: algebraic Oka theory, Gromov–Vaserstein factorizations, algebraic ellipticity of flexible varieties and of complements in homogeneous spaces.
 - **Arzhantsev–Flenner–Kaliman–Zaidenberg school**: flexibility of affine varieties as the algebraic shadow of ellipticity; new flexible families among Fano and horospherical varieties.
 - **Classification of compact Oka surfaces** and the status of $K3$ and Enriques surfaces remain a specific target of current preprints *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Forstnerič (2026) on *From Stein Manifolds to Oka Manifolds: The h-Principle in Complex Analysis* ([DOI](https://doi.org/10.1137/25m1802808)); and Kusakabe (2024) on *Oka properties of complements of holomorphically convex sets* ([DOI](https://doi.org/10.4007/annals.2024.199.2.7)).
 
 ## 8. Future Work
 
@@ -112,10 +115,12 @@ Concretely, one must upgrade an approximation statement — every holomorphic ma
 - **[SOTA]** F. Forstnerič. *The Oka principle for sections of subelliptic submersions.* Mathematische Zeitschrift 241 (2002), 527–551. [DOI](https://doi.org/10.1007/s00209-002-0429-3)
 - **[SOTA]** B. Ivarsson, F. Kutzschebauch. *Holomorphic factorization of mappings into $SL_n(\mathbb{C})$.* Annals of Mathematics 175 (2012), 45–69. [DOI](https://doi.org/10.4007/annals.2012.175.1.3)
 - **[SOTA / Recent]** Y. Kusakabe. *Elliptic characterization and localization of Oka manifolds.* Indiana University Mathematics Journal 70 (2021), 1039–1054. [DOI](https://doi.org/10.1512/iumj.2021.70.8454)
-- **[SOTA / Recent]** Y. Kusakabe. *Oka complements of countable sets and nonelliptic Oka manifolds.* Proceedings of the American Mathematical Society 149 (2021), 1233–1238.
-- **[Survey]** F. Forstnerič, F. Lárusson. *Survey of Oka theory.* New York Journal of Mathematics 17a (2011), 11–38.
+- **[SOTA / Recent]** Y. Kusakabe. *Oka complements of countable sets and nonelliptic Oka manifolds.* Proceedings of the American Mathematical Society 149 (2021), 1233–1238. [DOI](https://doi.org/10.1090/proc/14832)
+- **[Survey]** F. Forstnerič, F. Lárusson. *Survey of Oka theory.* New York Journal of Mathematics 17a (2011), 11–38. [arXiv:1009.1934](https://arxiv.org/abs/1009.1934)
 - **[Book]** F. Forstnerič. *Stein Manifolds and Holomorphic Mappings: The Homotopy Principle in Complex Analysis.* Springer, Ergebnisse der Mathematik, 2nd edition, 2017.
 - **[Book]** L. Hörmander. *An Introduction to Complex Analysis in Several Variables.* North-Holland, 3rd edition, 1990.
+- **[SOTA]** Franc Forstnerič. *From Stein Manifolds to Oka Manifolds: The h-Principle in Complex Analysis.* 2026. — [DOI](https://doi.org/10.1137/25m1802808)
+- **[SOTA]** Yuta Kusakabe. *Oka properties of complements of holomorphically convex sets.* 2024. — [DOI](https://doi.org/10.4007/annals.2024.199.2.7)
 
 ## 10. Worked Example / Concrete Special Case
 

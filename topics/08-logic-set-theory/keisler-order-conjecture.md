@@ -4,10 +4,11 @@ title: "Keisler Order Conjecture"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Keisler Order Conjecture
@@ -87,12 +88,14 @@ The proven picture is: a determined bottom ($\mathcal{K}_1 \lhd \mathcal{K}_2 \l
 - Is $\trianglelefteq$ well-founded? Is the number of classes exactly $2^{\aleph_0}$, or $2^{2^{\aleph_0}}$?
 - Is non-linearity a ZFC theorem, or is linearity consistent?
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Chicago / Jerusalem axis.** Malliaris (U. Chicago) and Shelah (HUJI/Rutgers) continue the ultrafilter-construction program: separating simple theories by explicit hypergraph sequences and by Boolean-algebra-theoretic invariants of the constructing algebra. Recent work reframes $\trianglelefteq$ on simple theories as a question about "which sequences of $k$-uniform hypergraph patterns can be realized" *(frontier — verify)*.
 - **Boolean ultrapowers and absoluteness.** Ulrich's reformulation of $\trianglelefteq$ via Boolean ultrapowers aims to remove regular ultrafilters entirely, yielding a version potentially absolute between models of ZFC; proving equivalence with the classical order for all $T$ is an active target *(frontier — verify)*.
 - **Interaction with $\mathrm{NSOP}_1$/Kim-independence.** The rapid post-2017 development of $\mathrm{NSOP}_1$ theories (Kaplan–Ramsey and collaborators) supplies new candidate dividing lines just above simplicity that had no name when the order was first studied; whether $\mathrm{NSOP}_1$ is a $\trianglelefteq$-relevant line is open.
 - **Cardinal-characteristic side.** Continued exploitation of cofinality spectrum problems, which produced $\mathfrak{p} = \mathfrak{t}$, to bound saturation of $\mathrm{NSOP}_2$ theories.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bondt et al. (2026) on *Saturation of reduced products* ([DOI](https://doi.org/10.1142/s0219061326500029)); and Bartošová et al. (2024) on *Big Ramsey degrees in ultraproducts of finite structures* ([DOI](https://doi.org/10.1016/j.apal.2024.103439)).
 
 ## 8. Future Work
 
@@ -104,19 +107,21 @@ The proven picture is: a determined bottom ($\mathcal{K}_1 \lhd \mathcal{K}_2 \l
 
 ## 9. Key References
 
-- **[Foundational]** H. J. Keisler. *Ultraproducts which are not saturated.* Journal of Symbolic Logic **32** (1967), 23–46.
-- **[Foundational]** H. J. Keisler. *Good ideals in fields of sets.* Annals of Mathematics **79** (1964), 338–359.
-- **[Foundational]** S. Shelah. *Classification Theory and the Number of Non-Isomorphic Models.* North-Holland, 1978 (rev. ed. 1990), Chapter VI.
-- **[Foundational]** K. Kunen. *Ultrafilters and independent sets.* Transactions of the AMS **172** (1972), 299–306.
-- **[Key]** S. Shelah. *Toward classifying unstable theories.* Annals of Pure and Applied Logic **80** (1996), 229–255.
+- **[Foundational]** H. J. Keisler. *Ultraproducts which are not saturated.* Journal of Symbolic Logic **32** (1967), 23–46. [DOI](https://doi.org/10.2307/2271240)
+- **[Foundational]** H. J. Keisler. *Good ideals in fields of sets.* Annals of Mathematics **79** (1964), 338–359. [DOI](https://doi.org/10.2307/1970549)
+- **[Foundational]** S. Shelah. *Classification Theory and the Number of Non-Isomorphic Models.* North-Holland, 1978 (rev. ed. 1990), Chapter VI. [DOI](https://doi.org/10.1016/0022-4049(91)90078-g)
+- **[Foundational]** K. Kunen. *Ultrafilters and independent sets.* Transactions of the AMS **172** (1972), 299–306. [DOI](https://doi.org/10.1090/s0002-9947-1972-0314619-7)
+- **[Key]** S. Shelah. *Toward classifying unstable theories.* Annals of Pure and Applied Logic **80** (1996), 229–255. [DOI](https://doi.org/10.1016/0168-0072(95)00066-6)
 - **[Key]** M. Malliaris. *Hypergraph sequences as a tool for saturation of ultrapowers.* Journal of Symbolic Logic **77** (2012), 195–223.
-- **[SOTA]** M. Malliaris, S. Shelah. *Cofinality spectrum theorems in model theory, set theory, and general topology.* Journal of the AMS **29** (2016), 237–297.
-- **[SOTA]** M. Malliaris, S. Shelah. *Existence of optimal ultrafilters and the fundamental complexity of simple theories.* Advances in Mathematics **290** (2016), 614–681.
-- **[SOTA]** M. Malliaris, S. Shelah. *Keisler's order has infinitely many classes.* Israel Journal of Mathematics **224** (2018), 189–230.
+- **[SOTA]** M. Malliaris, S. Shelah. *Cofinality spectrum theorems in model theory, set theory, and general topology.* Journal of the AMS **29** (2016), 237–297. [DOI](https://doi.org/10.1090/jams830)
+- **[SOTA]** M. Malliaris, S. Shelah. *Existence of optimal ultrafilters and the fundamental complexity of simple theories.* Advances in Mathematics **290** (2016), 614–681. [DOI](https://doi.org/10.1016/j.aim.2015.12.009)
+- **[SOTA]** M. Malliaris, S. Shelah. *Keisler's order has infinitely many classes.* Israel Journal of Mathematics **224** (2018), 189–230. [DOI](https://doi.org/10.1007/s11856-018-1647-7)
 - **[SOTA]** D. Ulrich. *Keisler's order is not linear, assuming a supercompact.* Journal of Symbolic Logic **83** (2018), 634–641.
-- **[SOTA]** M. Malliaris, S. Shelah. *Keisler's order is not simple (and simple theories may not be either).* Advances in Mathematics **392** (2021), 108036.
-- **[Survey]** M. Malliaris. *Model theory and ultraproducts.* Proceedings of the ICM 2018, Vol. 2, World Scientific, 2018.
+- **[SOTA]** M. Malliaris, S. Shelah. *Keisler's order is not simple (and simple theories may not be either).* Advances in Mathematics **392** (2021), 108036. [DOI](https://doi.org/10.1016/j.aim.2021.108036)
+- **[Survey]** M. Malliaris. *Model theory and ultraproducts.* Proceedings of the ICM 2018, Vol. 2, World Scientific, 2018. [DOI](https://doi.org/10.1142/9789813272880_0046)
 - **[Textbook]** C. C. Chang, H. J. Keisler. *Model Theory*, 3rd ed. North-Holland, 1990.
+- **[SOTA]** Ben de Bondt, Ilijas Farah, Alessandro Vignati. *Saturation of reduced products.* 2026. — [DOI](https://doi.org/10.1142/s0219061326500029)
+- **[SOTA]** Dana Bartošová, Mirna Džamonja, et al.. *Big Ramsey degrees in ultraproducts of finite structures.* 2024. — [DOI](https://doi.org/10.1016/j.apal.2024.103439)
 
 ## 10. Worked Example / Concrete Special Case
 

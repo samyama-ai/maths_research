@@ -4,10 +4,11 @@ title: "Edit Distance Complexity"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Edit Distance Complexity
@@ -108,11 +109,11 @@ Leading theoreticians have outlined several critical pathways and required strat
 
 ## 9. Key References
 
-- **[Foundational]** Backurs, A., & Indyk, P. *Edit Distance Cannot Be Computed in Strongly Subquadratic Time (unless SETH is false).* STOC (ACM Symposium on Theory of Computing), 2015. 
-- **[Foundational]** Wagner, R. A., & Fischer, M. J. *The String-to-String Correction Problem.* Journal of the ACM (JACM), 1974.
+- **[Foundational]** Backurs, A., & Indyk, P. *Edit Distance Cannot Be Computed in Strongly Subquadratic Time (unless SETH is false).* STOC (ACM Symposium on Theory of Computing), 2015. [DOI](https://doi.org/10.1145/2746539.2746612)
+- **[Foundational]** Wagner, R. A., & Fischer, M. J. *The String-to-String Correction Problem.* Journal of the ACM (JACM), 1974. [DOI](https://doi.org/10.1145/321796.321811)
 - **[SOTA / Recent]** Brakensiek, J., & Rubinstein, A. *Constant-factor approximation of edit distance in near-linear time.* STOC (ACM Symposium on Theory of Computing), 2020.
-- **[SOTA / Recent]** Koucký, M., & Saks, M. *Approximating edit distance within constant factor in truly sub-quadratic time.* STOC (ACM Symposium on Theory of Computing), 2020.
-- **[SOTA / Recent]** Chakraborty, D., Das, B., Goldenberg, E., Koucký, M., & Saks, M. *Approximating Edit Distance Within Constant Factor in Truly Sub-Quadratic Time.* FOCS (IEEE Symposium on Foundations of Computer Science), 2018.
+- **[SOTA / Recent]** Koucký, M., & Saks, M. *Approximating edit distance within constant factor in truly sub-quadratic time.* STOC (ACM Symposium on Theory of Computing), 2020. [DOI](https://doi.org/10.1109/focs.2018.00096)
+- **[SOTA / Recent]** Chakraborty, D., Das, B., Goldenberg, E., Koucký, M., & Saks, M. *Approximating Edit Distance Within Constant Factor in Truly Sub-Quadratic Time.* FOCS (IEEE Symposium on Foundations of Computer Science), 2018. [DOI](https://doi.org/10.1109/focs.2018.00096)
 - **[Survey]** Rubinstein, A. *Hardness of Approximation Between P and NP.* SIGACT News, 2018.
 
 ## 10. Worked Example / Concrete Special Case

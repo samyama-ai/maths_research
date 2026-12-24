@@ -4,10 +4,11 @@ title: "Global Solutions of the Two-Fluid Euler–Maxwell System"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Global Solutions of the Two-Fluid Euler–Maxwell System
@@ -112,12 +113,14 @@ The precise gaps are:
 - **(G2) Large data.** Even the 1D compressible Euler system forms shocks from arbitrarily smooth data; whether the Lorentz force can prevent, or instead accelerate, that mechanism at large amplitude is unknown. There is no continuation criterion for Euler–Maxwell comparable to Beale–Kato–Majda for incompressible Euler.
 - **(G3) Vorticity.** Removing the irrotationality-type restriction demands controlling a transported, non-decaying quantity coupled to the dispersive part over infinite time.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Princeton / Brown / Courant school (Ionescu, Pausader, Deng, Germain, Masmoudi, Guo).** The $Z$-norm method matured through this program and was then exported to the Einstein–Klein–Gordon problem (Ionescu–Pausader, Annals of Math. Studies 213, 2022). Present effort is on wave–Klein–Gordon systems with slowly decaying massless branches, precisely the (G1) obstruction. *(frontier — verify)*
 - **Vector-field/hyperboloidal methods** (LeFloch–Ma-type hyperboloidal foliations, Wang, Katayama) provide an alternative route to coupled wave–Klein–Gordon systems and are being tested on plasma models; their weakness is compact-support hypotheses on data. *(frontier — verify)*
 - **Relaxation and quasi-neutral limits.** Rigorous convergence of two-fluid Euler–Maxwell to Euler–Poisson ($c \to \infty$) and to MHD or the incompressible limit ($\lambda_D \to 0$) is an active analytic thread, with uniform-in-parameter global existence still incomplete.
 - **Non-constant backgrounds.** Stability of magnetized equilibria $B \equiv B_0 \ne 0$, where the linear operator loses isotropy and Landau/cyclotron resonances appear, is largely open.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Jurja et al. (2026) on *Long-Time Stability of a Stably Stratified Rest State in the Inviscid 2D Boussinesq Equation* ([DOI](https://doi.org/10.1007/s00205-026-02166-8)); and Léger et al. (2026) on *Internal Modes and Radiation Damping for Quadratic Klein-Gordon in 3d* ([DOI](https://doi.org/10.1090/memo/1615)).
 
 ## 8. Future Work
 
@@ -129,22 +132,24 @@ The precise gaps are:
 
 ## 9. Key References
 
-- **[Foundational]** S. Klainerman. *Global existence of small amplitude solutions to nonlinear Klein–Gordon equations in four space-time dimensions.* Communications on Pure and Applied Mathematics 38 (1985), 631–641.
-- **[Foundational]** J. Shatah. *Normal forms and quadratic nonlinear Klein–Gordon equations.* Communications on Pure and Applied Mathematics 38 (1985), 685–696.
+- **[Foundational]** S. Klainerman. *Global existence of small amplitude solutions to nonlinear Klein–Gordon equations in four space-time dimensions.* Communications on Pure and Applied Mathematics 38 (1985), 631–641. [DOI](https://doi.org/10.1002/cpa.3160380512)
+- **[Foundational]** J. Shatah. *Normal forms and quadratic nonlinear Klein–Gordon equations.* Communications on Pure and Applied Mathematics 38 (1985), 685–696. [DOI](https://doi.org/10.1002/cpa.3160380516)
 - **[Foundational]** Y. Guo. *Smooth irrotational flows in the large to the Euler–Poisson system in $\mathbb{R}^{3+1}$.* Communications in Mathematical Physics 195 (1998), 249–265.
 - **[Foundational]** P. Germain, N. Masmoudi, J. Shatah. *Global solutions for 3D quadratic Schrödinger equations.* International Mathematics Research Notices 2009, no. 3, 414–432. (introduces space-time resonances)
 - **[Foundational]** J. W. Jerome. *The Cauchy problem for compressible hydrodynamic-Maxwell systems: a local theory for smooth solutions.* Differential and Integral Equations 16 (2003), 1345–1368.
-- **[SOTA]** Y. Guo, A. D. Ionescu, B. Pausader. *Global solutions of the Euler–Maxwell two-fluid system in 3D.* Annals of Mathematics 183 (2016), no. 2, 377–498.
-- **[SOTA]** P. Germain, N. Masmoudi. *Global existence for the Euler–Maxwell system.* Annales Scientifiques de l'École Normale Supérieure 47 (2014), 469–503.
-- **[SOTA]** Y. Deng, A. D. Ionescu, B. Pausader. *The Euler–Maxwell system for electrons: global solutions in 2D.* Archive for Rational Mechanics and Analysis 225 (2017), 771–871.
-- **[Related]** A. D. Ionescu, B. Pausader. *The Euler–Poisson system in 2D: global stability of the constant equilibrium solution.* International Mathematics Research Notices 2013, no. 4, 761–826.
-- **[Related]** J. Jang, D. Li, X. Zhang. *Smooth global solutions for the two-dimensional Euler–Poisson system.* Forum Mathematicum 26 (2014), 645–701.
-- **[Related]** Y. Guo, B. Pausader. *Global smooth ion dynamics in the Euler–Poisson system.* Communications in Mathematical Physics 303 (2011), 89–125.
-- **[Related]** P. Germain, N. Masmoudi, B. Pausader. *Nonneutral global solutions for the electron Euler–Poisson system in three dimensions.* SIAM Journal on Mathematical Analysis 45 (2013), 267–278.
+- **[SOTA]** Y. Guo, A. D. Ionescu, B. Pausader. *Global solutions of the Euler–Maxwell two-fluid system in 3D.* Annals of Mathematics 183 (2016), no. 2, 377–498. [DOI](https://doi.org/10.4007/annals.2016.183.2.1)
+- **[SOTA]** P. Germain, N. Masmoudi. *Global existence for the Euler–Maxwell system.* Annales Scientifiques de l'École Normale Supérieure 47 (2014), 469–503. [DOI](https://doi.org/10.24033/asens.2219)
+- **[SOTA]** Y. Deng, A. D. Ionescu, B. Pausader. *The Euler–Maxwell system for electrons: global solutions in 2D.* Archive for Rational Mechanics and Analysis 225 (2017), 771–871. [DOI](https://doi.org/10.1007/s00205-017-1114-3)
+- **[Related]** A. D. Ionescu, B. Pausader. *The Euler–Poisson system in 2D: global stability of the constant equilibrium solution.* International Mathematics Research Notices 2013, no. 4, 761–826. [DOI](https://doi.org/10.1093/imrn/rnr272)
+- **[Related]** J. Jang, D. Li, X. Zhang. *Smooth global solutions for the two-dimensional Euler–Poisson system.* Forum Mathematicum 26 (2014), 645–701. [DOI](https://doi.org/10.1515/forum-2011-0153)
+- **[Related]** Y. Guo, B. Pausader. *Global smooth ion dynamics in the Euler–Poisson system.* Communications in Mathematical Physics 303 (2011), 89–125. [DOI](https://doi.org/10.1007/s00220-011-1193-1)
+- **[Related]** P. Germain, N. Masmoudi, B. Pausader. *Nonneutral global solutions for the electron Euler–Poisson system in three dimensions.* SIAM Journal on Mathematical Analysis 45 (2013), 267–278. [DOI](https://doi.org/10.1137/12087270x)
 - **[Relaxation case]** R.-J. Duan. *Global smooth flows for the compressible Euler–Maxwell system: relaxation case.* Journal of Hyperbolic Differential Equations 8 (2011), 375–413.
-- **[Relaxation case]** Y.-J. Peng. *Global existence and long-time behavior of smooth solutions of two-fluid Euler–Maxwell equations.* Annales de l'Institut Henri Poincaré, Analyse Non Linéaire 29 (2012), 737–759.
-- **[Modeling]** G.-Q. Chen, J. W. Jerome, D. Wang. *Compressible Euler–Maxwell equations.* Transport Theory and Statistical Physics 29 (2000), 311–331.
-- **[Survey / Method]** A. D. Ionescu, B. Pausader. *The Einstein–Klein–Gordon Coupled System: Global Stability of the Minkowski Solution.* Annals of Mathematics Studies 213, Princeton University Press, 2022.
+- **[Relaxation case]** Y.-J. Peng. *Global existence and long-time behavior of smooth solutions of two-fluid Euler–Maxwell equations.* Annales de l'Institut Henri Poincaré, Analyse Non Linéaire 29 (2012), 737–759. [DOI](https://doi.org/10.1016/j.anihpc.2012.04.002)
+- **[Modeling]** G.-Q. Chen, J. W. Jerome, D. Wang. *Compressible Euler–Maxwell equations.* Transport Theory and Statistical Physics 29 (2000), 311–331. [DOI](https://doi.org/10.1080/00411450008205877)
+- **[Survey / Method]** A. D. Ionescu, B. Pausader. *The Einstein–Klein–Gordon Coupled System: Global Stability of the Minkowski Solution.* Annals of Mathematics Studies 213, Princeton University Press, 2022. [DOI](https://doi.org/10.23943/princeton/9780691233055.001.0001)
+- **[SOTA]** Catalina Jurja, Klaus Widmayer. *Long-Time Stability of a Stably Stratified Rest State in the Inviscid 2D Boussinesq Equation.* 2026. — [DOI](https://doi.org/10.1007/s00205-026-02166-8)
+- **[SOTA]** Tristan Léger, Fabio Pusateri. *Internal Modes and Radiation Damping for Quadratic Klein-Gordon in 3d.* 2026. — [DOI](https://doi.org/10.1090/memo/1615)
 
 ## 10. Worked Example / Concrete Special Case
 

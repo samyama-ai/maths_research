@@ -4,10 +4,11 @@ title: "Dickson's Conjecture"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Dickson's Conjecture
@@ -62,13 +63,15 @@ The gap lies precisely between proving that "at least $m$ out of $k$ admissible 
 
 To cross this mathematical barrier, the field requires a fundamentally new analytic or combinatorial tool that bypasses the parity problem of sieve theory for small tuples. We need a mechanism to detect prime values directly in dense subsets of the integers without being spoofed by products of two primes, potentially through unprecedented advances in higher-order Fourier analysis, automorphic forms, or algebraic geometry over finite fields.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Active research directions and schools of thought include:
 - **Multidimensional Sieve Refinements:** Efforts to refine the multidimensional Selberg sieve weights (pioneered by Maynard) to aggressively reduce the required size of $k$ for a given $m$ in the Maynard-Tao theorem, pushing closer to $k=m$.
 - **Higher-Order Fourier Analysis:** Building on the Gowers norms and the work of Green, Tao, and Ziegler, researchers are investigating the distribution of primes in more complex polynomial orbits.
 - **Analytic Number Theory & Error Bounds:** Investigating the zeros of Dirichlet L-functions to improve error bounds in the distribution of primes in arithmetic progressions, which directly feeds the efficiency of sieve weights.
 - *(frontier — verify)* Recent preprints explore non-abelian trace formulas and higher-dimensional expander graphs to bypass the parity barrier, though none have successfully demonstrated simultaneous primality for fixed $k \ge 2$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kra et al. (2025) on *Problems on infinite sumset configurations in the integers and beyond* ([DOI](https://doi.org/10.1090/bull/1868)).
 
 ## 8. Future Work
 
@@ -85,6 +88,7 @@ Leading mathematicians suggest the following open pathways:
 - **[SOTA / Recent]** Green, B., and Tao, T. *The primes contain arbitrarily long arithmetic progressions.* Annals of Mathematics, 2008. [DOI](https://doi.org/10.4007/annals.2008.167.481)
 - **[Survey]** Granville, A. *Primes in intervals of bounded length.* Bulletin of the American Mathematical Society, 2015. [DOI](https://doi.org/10.1090/s0273-0979-2015-01480-1)
 - **[Survey]** Soundararajan, K. *Small gaps between prime numbers: The work of Goldston-Pintz-Yıldırım.* Bulletin of the American Mathematical Society, 2007.
+- **[SOTA]** Bryna Kra, Joel Moreira, et al.. *Problems on infinite sumset configurations in the integers and beyond.* 2025. — [DOI](https://doi.org/10.1090/bull/1868)
 
 ## 10. Worked Example / Concrete Special Case
 

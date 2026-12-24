@@ -4,10 +4,11 @@ title: "L versus NL"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # L versus NL
@@ -112,20 +113,20 @@ Even improving Savitch to $O(\log^{2-\epsilon} n)$ for directed reachability is 
 
 ## 9. Key References
 
-- **[Foundational]** Walter J. Savitch. *Relationships between nondeterministic and deterministic tape complexities.* Journal of Computer and System Sciences, 4(2):177–192, 1970.
-- **[Foundational]** Neil Immerman. *Nondeterministic space is closed under complementation.* SIAM Journal on Computing, 17(5):935–938, 1988.
-- **[Foundational]** Róbert Szelepcsényi. *The method of forced enumeration for nondeterministic automata.* Acta Informatica, 26(3):279–284, 1988.
-- **[Foundational]** Neil D. Jones. *Space-bounded reducibility among combinatorial problems.* Journal of Computer and System Sciences, 11(1):68–85, 1975.
-- **[SOTA]** Omer Reingold. *Undirected connectivity in log-space.* Journal of the ACM, 55(4):Article 17, 2008.
-- **[SOTA]** Aaron Potechin. *Bounds on monotone switching networks for directed connectivity.* Journal of the ACM, 64(1):Article 4, 2017 (FOCS 2010).
+- **[Foundational]** Walter J. Savitch. *Relationships between nondeterministic and deterministic tape complexities.* Journal of Computer and System Sciences, 4(2):177–192, 1970. [DOI](https://doi.org/10.1016/s0022-0000(70)80006-x)
+- **[Foundational]** Neil Immerman. *Nondeterministic space is closed under complementation.* SIAM Journal on Computing, 17(5):935–938, 1988. [DOI](https://doi.org/10.1137/0217058)
+- **[Foundational]** Róbert Szelepcsényi. *The method of forced enumeration for nondeterministic automata.* Acta Informatica, 26(3):279–284, 1988. [DOI](https://doi.org/10.1007/bf00299636)
+- **[Foundational]** Neil D. Jones. *Space-bounded reducibility among combinatorial problems.* Journal of Computer and System Sciences, 11(1):68–85, 1975. [DOI](https://doi.org/10.1016/s0022-0000(75)80050-x)
+- **[SOTA]** Omer Reingold. *Undirected connectivity in log-space.* Journal of the ACM, 55(4):Article 17, 2008. [DOI](https://doi.org/10.1145/1391289.1391291)
+- **[SOTA]** Aaron Potechin. *Bounds on monotone switching networks for directed connectivity.* Journal of the ACM, 64(1):Article 4, 2017 (FOCS 2010). [DOI](https://doi.org/10.1145/3080520)
 - **[SOTA]** James Cook and Ian Mertz. *Tree evaluation is in space $O(\log n \cdot \log\log n)$.* Proceedings of STOC 2024.
-- **[SOTA]** R. Ryan Williams. *Simulating time with square-root space.* Proceedings of STOC 2025.
-- **[SOTA]** Klaus Reinhardt and Eric Allender. *Making nondeterminism unambiguous.* SIAM Journal on Computing, 29(4):1118–1131, 2000.
+- **[SOTA]** R. Ryan Williams. *Simulating time with square-root space.* Proceedings of STOC 2025. [DOI](https://doi.org/10.1145/3798104)
+- **[SOTA]** Klaus Reinhardt and Eric Allender. *Making nondeterminism unambiguous.* SIAM Journal on Computing, 29(4):1118–1131, 2000. [DOI](https://doi.org/10.1137/s0097539798339041)
 - **[SOTA]** Michael Saks and Shiyu Zhou. *$\mathsf{BP}_H\mathsf{SPACE}(S) \subseteq \mathsf{DSPACE}(S^{3/2})$.* Journal of Computer and System Sciences, 58(2):376–403, 1999.
-- **[SOTA]** Michael Elberfeld, Andreas Jakoby, Till Tantau. *Logspace versions of the theorems of Bodlaender and Courcelle.* FOCS 2010.
-- **[Survey]** Avi Wigderson. *The complexity of graph connectivity.* Mathematical Foundations of Computer Science (MFCS) 1992, LNCS 629, 112–132.
+- **[SOTA]** Michael Elberfeld, Andreas Jakoby, Till Tantau. *Logspace versions of the theorems of Bodlaender and Courcelle.* FOCS 2010. [DOI](https://doi.org/10.1109/focs.2010.21)
+- **[Survey]** Avi Wigderson. *The complexity of graph connectivity.* Mathematical Foundations of Computer Science (MFCS) 1992, LNCS 629, 112–132. [DOI](https://doi.org/10.1007/3-540-55808-x_10)
 - **[Survey]** William Hoza. *Recent progress on derandomizing space-bounded computation.* Bulletin of the EATCS, No. 138, 2022.
-- **[Survey]** Neil Immerman. *Descriptive Complexity.* Springer, 1999.
+- **[Survey]** Neil Immerman. *Descriptive Complexity.* Springer, 1999. [DOI](https://doi.org/10.1007/978-1-4612-0539-5)
 - **[Textbook]** Sanjeev Arora and Boaz Barak. *Computational Complexity: A Modern Approach.* Cambridge University Press, 2009 (Chapter 4).
 
 ## 10. Worked Example / Concrete Special Case

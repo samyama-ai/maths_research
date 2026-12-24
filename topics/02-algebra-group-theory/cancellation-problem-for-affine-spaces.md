@@ -4,10 +4,11 @@ title: "Cancellation Problem for Affine Spaces"
 topic: 02-algebra-group-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cancellation Problem for Affine Spaces
@@ -81,13 +82,15 @@ Proven: $n \le 2$ everywhere; disproven: $n \ge 3$ in char $p$. The gap is exact
 
 Sharply: one must either (a) construct a stable, computable invariant $I$ with $I(A) = I(A^{[1]})$ and $I(k^{[n]})$ characterizing polynomial rings — a "cancellation-stable" refinement of the Makar-Limanov invariant; or (b) exhibit a characteristic-$0$ $\mathbb{A}^3$-like threefold $X$ with $X \times \mathbb{A}^1 \cong \mathbb{A}^4$. For (b) the only serious candidates are the Koras–Russell threefolds, and the missing step is deciding whether $X \times \mathbb{A}^1 \cong \mathbb{A}^4$ for $X = \{x + x^2y + z^2 + t^3 = 0\}$. Everything known about $X$ is consistent with both answers.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Gupta's school (ISI Kolkata).** Continued analysis of the family $x^m y = F(x,z,t)$, criteria for such threefolds to be $\mathbb{A}^3$, and the "epimorphism"/"embedding" problems that share the same machinery. Gupta's ICM 2022 sectional lecture is the current reference point.
 - **Dubouloz, Fasel, Poloni (Dijon/Grenoble/Basel).** $\mathbb{A}^1$-homotopy of affine threefolds, deformation families of Koras–Russell varieties, and the search for stable obstructions. Consensus in this school: $X \times \mathbb{A}^1 \cong \mathbb{A}^4$ for Koras–Russell $X$ is plausible. *(frontier — verify)*
 - **Freudenburg, Daigle, Kaliman (Western Michigan / Ottawa / Miami).** LND theory: rigidity, triangulability, and structure of $\mathbb{G}_a$-actions on $\mathbb{A}^4$, aiming to classify quotients.
 - **Motivic obstruction theory.** Attempts to use Chow–Witt groups / $\mathbb{A}^1$-homotopy sheaves as stable invariants have so far confirmed indistinguishability rather than produced obstructions.
 - **Positive-characteristic follow-up.** Extension of Gupta-type counterexamples to non-perfect base fields and to $\mathbb{A}^2$-fibrations over higher-dimensional bases. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Huang et al. (2024) on *A survey on Zariski cancellation problems for noncommutative and Poisson algebras* ([DOI](https://doi.org/10.1090/conm/801/16085)); and Huang et al. (2026) on *Relative cancellation* ([DOI](https://doi.org/10.1090/proc/17583)).
 
 ## 8. Future Work
 
@@ -101,7 +104,7 @@ Sharply: one must either (a) construct a stable, computable invariant $I$ with $
 
 - **[Foundational]** S. S. Abhyankar, P. Eakin, W. Heinzer. *On the uniqueness of the coefficient ring in a polynomial ring.* Journal of Algebra 23 (1972), 310–342. [DOI](https://doi.org/10.1016/0021-8693(72)90134-2)
 - **[Foundational]** M. Hochster. *Nonuniqueness of coefficient rings in a polynomial ring.* Proceedings of the AMS 34 (1972), 81–82. [DOI](https://doi.org/10.1090/s0002-9939-1972-0294325-3)
-- **[Foundational]** T. Fujita. *On Zariski problem.* Proceedings of the Japan Academy, Ser. A 55 (1979), 106–110.
+- **[Foundational]** T. Fujita. *On Zariski problem.* Proceedings of the Japan Academy, Ser. A 55 (1979), 106–110. [DOI](https://doi.org/10.3792/pjaa.55.106)
 - **[Foundational]** M. Miyanishi, T. Sugie. *Affine surfaces containing cylinderlike open sets.* Journal of Mathematics of Kyoto University 20 (1980), 11–42. [DOI](https://doi.org/10.1215/kjm/1250522319)
 - **[Foundational]** P. Russell. *On affine-ruled rational surfaces.* Mathematische Annalen 255 (1981), 287–302. [DOI](https://doi.org/10.1007/bf01450704)
 - **[Foundational]** T. Asanuma. *Polynomial fibre rings of algebras over Noetherian rings.* Inventiones Mathematicae 87 (1987), 101–127. [DOI](https://doi.org/10.1007/bf01389155)
@@ -114,8 +117,10 @@ Sharply: one must either (a) construct a stable, computable invariant $I$ with $
 - **[SOTA]** M. Hoyois, A. Krishna, P. A. Østvær. *$\mathbb{A}^1$-contractibility of Koras–Russell threefolds.* Algebraic Geometry 3 (2016), 407–423.
 - **[Survey]** N. Gupta. *The Zariski Cancellation Problem and related problems in affine algebraic geometry.* Proceedings of the ICM 2022, Vol. 3, EMS Press, 1578–1598. [DOI](https://doi.org/10.4171/icm2022/151)
 - **[Survey]** H. Kraft. *Challenging problems on affine $n$-space.* Séminaire Bourbaki, Exp. 802, Astérisque 237 (1996), 295–317.
-- **[Book]** G. Freudenburg. *Algebraic Theory of Locally Nilpotent Derivations,* 2nd ed. Encyclopaedia of Mathematical Sciences 136, Springer, 2017.
+- **[Book]** G. Freudenburg. *Algebraic Theory of Locally Nilpotent Derivations,* 2nd ed. Encyclopaedia of Mathematical Sciences 136, Springer, 2017. [DOI](https://doi.org/10.1007/978-3-662-55350-3)
 - **[Technical]** A. Sathaye. *Polynomial ring in two variables over a DVR: a criterion.* Inventiones Mathematicae 74 (1983), 159–168.
+- **[SOTA]** Hongdi Huang, Xin Tang, Xingting Wang. *A survey on Zariski cancellation problems for noncommutative and Poisson algebras.* 2024. — [DOI](https://doi.org/10.1090/conm/801/16085)
+- **[SOTA]** Hongdi Huang, Zahra Nazemian, et al.. *Relative cancellation.* 2026. — [DOI](https://doi.org/10.1090/proc/17583)
 
 ## 10. Worked Example / Concrete Special Case
 

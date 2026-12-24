@@ -4,10 +4,11 @@ title: "Wolff's Conjecture on Cone Multipliers"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Wolff's Conjecture on Cone Multipliers
@@ -91,13 +92,15 @@ The exact missing step is the **sharp cone square function estimate in dimension
 $$\|f\|_{L^{p}(\mathbb{R}^n)} \;\lesssim_\varepsilon\; \epsilon^{-\varepsilon}\Big\|\Big(\sum_\theta|f_\theta|^2\Big)^{1/2}\Big\|_{L^{p}(\mathbb{R}^n)},\qquad p=\tfrac{2(n-1)}{n-2},$$
 for $\hat f$ in the $\epsilon$-slab. For $n=3$ this is exactly the $L^4$ inequality proved by GWZ. Everything else — interpolation with $L^2$ and with the decoupling range, and the passage from slab bound to multiplier bound — is routine. Equivalently: prove the local smoothing conjecture for the wave equation in $\ge 3$ space dimensions.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Higher-dimensional square functions.** Gao, Liu, Miao and Xi have pushed square-function and local smoothing estimates for Fourier integral operators past the decoupling exponent in several regimes; the critical exponent in $n\ge4$ is still out of reach. *(frontier — verify)*
 - **Variable-coefficient theory.** Beltran–Hickman–Sogge established Wolff-type inequalities for wave equations on manifolds, showing the constant-coefficient cone results are not artifacts of flatness — and, conversely, that Bourgain-type counterexamples limit what can hold in the variable setting.
 - **Small cap decoupling.** Demeter–Guth–Wang's small cap decoupling interpolates between $\ell^2$ decoupling and the square function; adapting it to the cone in $\mathbb{R}^n$ is an active line. *(frontier — verify)*
 - **Nested polynomial partitioning / Hörmander dichotomies.** Guo–Wang–Zhang's dichotomy for Hörmander-type oscillatory integral operators is being tested as the higher-dimensional replacement for the GWZ planebrush. *(frontier — verify)*
 - **Groups.** MIT (Guth and collaborators), Wisconsin (Seeger), Johns Hopkins (Sogge), Bonn/Birmingham (Hickman, Beltran), Chinese Academy of Sciences and Zhejiang (Miao, Xi), KIAS/Seoul (S. Lee).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Liu et al. (2024) on *L^p bounds for Stein’s spherical maximal operators* ([DOI](https://doi.org/10.1007/s00208-024-02884-y)); and Beltran et al. (2025) on *A fractal local smoothing problem for the wave equation* ([DOI](https://doi.org/10.1112/blms.70214)).
 
 ## 8. Future Work
 
@@ -111,18 +114,20 @@ for $\hat f$ in the $\epsilon$-slab. For $n=3$ this is exactly the $L^4$ inequal
 
 - **[Foundational]** T. Wolff. *Local smoothing type estimates on $L^p$ for large $p$.* Geom. Funct. Anal. **10** (2000), 1237–1288.
 - **[Foundational]** G. Mockenhaupt, A. Seeger, C. D. Sogge. *Local smoothing of Fourier integral operators and Carleson–Sjölin estimates.* J. Amer. Math. Soc. **6** (1993), 65–130.
-- **[Foundational]** C. D. Sogge. *Propagation of singularities and maximal functions in the plane.* Invent. Math. **104** (1991), 349–376.
-- **[Foundational]** J. Bourgain. *Estimates for cone multipliers.* Operator Theory: Advances and Applications **77** (1995), 41–60.
-- **[SOTA]** L. Guth, H. Wang, R. Zhang. *A sharp square function estimate for the cone in $\mathbb{R}^3$.* Ann. of Math. (2) **192** (2020), 551–581.
+- **[Foundational]** C. D. Sogge. *Propagation of singularities and maximal functions in the plane.* Invent. Math. **104** (1991), 349–376. [DOI](https://doi.org/10.1007/bf01245080)
+- **[Foundational]** J. Bourgain. *Estimates for cone multipliers.* Operator Theory: Advances and Applications **77** (1995), 41–60. [DOI](https://doi.org/10.1007/978-3-0348-9090-8_5)
+- **[SOTA]** L. Guth, H. Wang, R. Zhang. *A sharp square function estimate for the cone in $\mathbb{R}^3$.* Ann. of Math. (2) **192** (2020), 551–581. [DOI](https://doi.org/10.4007/annals.2020.192.2.6)
 - **[SOTA]** J. Bourgain, C. Demeter. *The proof of the $\ell^2$ decoupling conjecture.* Ann. of Math. (2) **182** (2015), 351–389.
-- **[SOTA]** Y. Heo, F. Nazarov, A. Seeger. *Radial Fourier multipliers in high dimensions.* Acta Math. **206** (2011), 55–92.
-- **[SOTA]** I. Łaba, T. Wolff. *A local smoothing estimate in higher dimensions.* J. Anal. Math. **88** (2002), 149–171.
-- **[SOTA]** D. Beltran, J. Hickman, C. D. Sogge. *Variable coefficient Wolff-type inequalities and sharp local smoothing estimates for wave equations on manifolds.* Anal. PDE **13** (2020), 403–433.
+- **[SOTA]** Y. Heo, F. Nazarov, A. Seeger. *Radial Fourier multipliers in high dimensions.* Acta Math. **206** (2011), 55–92. [DOI](https://doi.org/10.1007/s11511-011-0059-x)
+- **[SOTA]** I. Łaba, T. Wolff. *A local smoothing estimate in higher dimensions.* J. Anal. Math. **88** (2002), 149–171. [DOI](https://doi.org/10.1007/bf02786576)
+- **[SOTA]** D. Beltran, J. Hickman, C. D. Sogge. *Variable coefficient Wolff-type inequalities and sharp local smoothing estimates for wave equations on manifolds.* Anal. PDE **13** (2020), 403–433. [DOI](https://doi.org/10.2140/apde.2020.13.403)
 - **[Related]** S. Lee, A. Vargas. *On the cone multiplier in $\mathbb{R}^3$.* J. Funct. Anal. **263** (2012), 925–940.
-- **[Related]** G. Garrigós, A. Seeger. *On plate decompositions of cone multipliers.* Proc. Edinburgh Math. Soc. **52** (2009), 631–651.
-- **[Related]** C. Demeter, L. Guth, H. Wang. *Small cap decouplings.* Geom. Funct. Anal. **30** (2020), 989–1062.
+- **[Related]** G. Garrigós, A. Seeger. *On plate decompositions of cone multipliers.* Proc. Edinburgh Math. Soc. **52** (2009), 631–651. [DOI](https://doi.org/10.1017/s001309150700048x)
+- **[Related]** C. Demeter, L. Guth, H. Wang. *Small cap decouplings.* Geom. Funct. Anal. **30** (2020), 989–1062. [DOI](https://doi.org/10.1007/s00039-020-00541-5)
 - **[Survey / Book]** C. D. Sogge. *Fourier Integral Operators in Classical Analysis.* Cambridge University Press, 1993 (2nd ed. 2017).
 - **[Survey / Book]** E. M. Stein. *Harmonic Analysis: Real-Variable Methods, Orthogonality, and Oscillatory Integrals.* Princeton University Press, 1993.
+- **[SOTA]** Naijia Liu, Minxing Shen, et al.. *L^p bounds for Stein’s spherical maximal operators.* 2024. — [DOI](https://doi.org/10.1007/s00208-024-02884-y)
+- **[SOTA]** David Beltran, Joris Roos, et al.. *A fractal local smoothing problem for the wave equation.* 2025. — [DOI](https://doi.org/10.1112/blms.70214)
 
 ## 10. Worked Example / Concrete Special Case
 

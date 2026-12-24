@@ -4,10 +4,11 @@ title: "Aaronson-Ambainis Conjecture"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Aaronson-Ambainis Conjecture
@@ -101,17 +102,17 @@ The second, structural gap: extend the Bansal–Sinha–de Wolf argument from *c
 
 ## 9. Key References
 
-- **[Foundational]** Scott Aaronson, Andris Ambainis. *The Need for Structure in Quantum Speedups.* Theory of Computing, vol. 10, article 6, pp. 133–166, 2014 (earlier: Innovations in Computer Science, 2011).
-- **[Foundational]** Irit Dinur, Ehud Friedgut, Guy Kindler, Ryan O'Donnell. *On the Fourier tails of bounded functions over the discrete cube.* Israel Journal of Mathematics, vol. 160, pp. 389–412, 2007 (earlier: STOC 2006).
+- **[Foundational]** Scott Aaronson, Andris Ambainis. *The Need for Structure in Quantum Speedups.* Theory of Computing, vol. 10, article 6, pp. 133–166, 2014 (earlier: Innovations in Computer Science, 2011). [arXiv:0911.0996](https://arxiv.org/abs/0911.0996)
+- **[Foundational]** Irit Dinur, Ehud Friedgut, Guy Kindler, Ryan O'Donnell. *On the Fourier tails of bounded functions over the discrete cube.* Israel Journal of Mathematics, vol. 160, pp. 389–412, 2007 (earlier: STOC 2006). [DOI](https://doi.org/10.1007/s11856-007-0068-9)
 - **[Foundational]** Ryan O'Donnell, Michael Saks, Oded Schramm, Rocco A. Servedio. *Every decision tree has an influential variable.* Proc. 46th IEEE Symposium on Foundations of Computer Science (FOCS), pp. 31–39, 2005.
-- **[Foundational]** Robert Beals, Harry Buhrman, Richard Cleve, Michele Mosca, Ronald de Wolf. *Quantum lower bounds by polynomials.* Journal of the ACM, vol. 48(4), pp. 778–797, 2001.
-- **[SOTA / Recent]** Nikhil Bansal, Makrand Sinha, Ronald de Wolf. *Influence in Completely Bounded Block-Multilinear Forms and Classical Simulation of Quantum Algorithms.* Proc. 37th Computational Complexity Conference (CCC), 2022.
-- **[SOTA / Recent]** Srinivasan Arunachalam, Jop Briët, Carlos Palazuelos. *Quantum query algorithms are completely bounded forms.* SIAM Journal on Computing, vol. 48(3), pp. 903–925, 2019 (earlier: ITCS 2018).
-- **[SOTA / Recent]** Scott Aaronson, Andris Ambainis, Jānis Iraids, Martins Kokainis, Juris Smotrovs. *Polynomials, Quantum Query Complexity, and Grothendieck's Inequality.* Proc. 31st Computational Complexity Conference (CCC), 2016.
+- **[Foundational]** Robert Beals, Harry Buhrman, Richard Cleve, Michele Mosca, Ronald de Wolf. *Quantum lower bounds by polynomials.* Journal of the ACM, vol. 48(4), pp. 778–797, 2001. [DOI](https://doi.org/10.1145/502090.502097)
+- **[SOTA / Recent]** Nikhil Bansal, Makrand Sinha, Ronald de Wolf. *Influence in Completely Bounded Block-Multilinear Forms and Classical Simulation of Quantum Algorithms.* Proc. 37th Computational Complexity Conference (CCC), 2022. [DOI](https://doi.org/10.4230/lipics.ccc.2022.28)
+- **[SOTA / Recent]** Srinivasan Arunachalam, Jop Briët, Carlos Palazuelos. *Quantum query algorithms are completely bounded forms.* SIAM Journal on Computing, vol. 48(3), pp. 903–925, 2019 (earlier: ITCS 2018). [DOI](https://doi.org/10.1137/18m117563x)
+- **[SOTA / Recent]** Scott Aaronson, Andris Ambainis, Jānis Iraids, Martins Kokainis, Juris Smotrovs. *Polynomials, Quantum Query Complexity, and Grothendieck's Inequality.* Proc. 31st Computational Complexity Conference (CCC), 2016. [DOI](https://doi.org/10.4230/lipics.ccc.2016.25)
 - **[SOTA / Recent]** Arturs Backurs, Mohammad Bavarian. *On the sum of $L_1$ influences.* Proc. 29th IEEE Conference on Computational Complexity (CCC), pp. 132–143, 2014.
 - **[Related]** Gatis Midrijānis. *Exact quantum query complexity for total Boolean functions.* arXiv:quant-ph/0403168, 2004. (Gives $D(f) = O(\deg(f)^3)$.)
-- **[Survey]** Ryan O'Donnell. *Analysis of Boolean Functions.* Cambridge University Press, 2014.
-- **[Survey]** Scott Aaronson. *Open Problems Related to Quantum Query Complexity.* ACM Transactions on Quantum Computing, vol. 2(4), 2021.
+- **[Survey]** Ryan O'Donnell. *Analysis of Boolean Functions.* Cambridge University Press, 2014. [DOI](https://doi.org/10.1017/cbo9781139814782)
+- **[Survey]** Scott Aaronson. *Open Problems Related to Quantum Query Complexity.* ACM Transactions on Quantum Computing, vol. 2(4), 2021. [DOI](https://doi.org/10.1145/3488559)
 
 ## 10. Worked Example / Concrete Special Case
 

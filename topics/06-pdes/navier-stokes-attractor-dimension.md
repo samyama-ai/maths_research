@@ -4,10 +4,11 @@ title: "Navier Stokes Attractor Dimension"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Navier–Stokes Attractor Dimension
@@ -108,17 +109,17 @@ Also verified: for $G$ below the first bifurcation threshold, $\mathcal{A}$ is a
 ## 9. Key References
 
 - **[Foundational]** C. Foias, G. Prodi. *Sur le comportement global des solutions non-stationnaires des équations de Navier–Stokes en dimension 2.* Rend. Sem. Mat. Univ. Padova 39, 1967.
-- **[Foundational]** P. Constantin, C. Foias. *Global Lyapunov exponents, Kaplan–Yorke formulas and the dimension of the attractors for 2D Navier–Stokes equations.* Comm. Pure Appl. Math. 38, 1985.
-- **[Foundational]** P. Constantin, C. Foias, R. Temam. *Attractors representing turbulent flows.* Memoirs of the American Mathematical Society 314, 1985.
-- **[Foundational]** P. Constantin, C. Foias, R. Temam. *On the dimension of the attractors in two-dimensional turbulence.* Physica D 30, 1988.
-- **[SOTA]** V. X. Liu. *A sharp lower bound for the Hausdorff dimension of the global attractors of the 2D Navier–Stokes equations.* Comm. Math. Phys. 158, 1993.
-- **[SOTA]** M. Ziane. *Optimal bounds on the dimension of the attractor of the Navier–Stokes equations.* Physica D 105, 1997.
+- **[Foundational]** P. Constantin, C. Foias. *Global Lyapunov exponents, Kaplan–Yorke formulas and the dimension of the attractors for 2D Navier–Stokes equations.* Comm. Pure Appl. Math. 38, 1985. [DOI](https://doi.org/10.1002/cpa.3160380102)
+- **[Foundational]** P. Constantin, C. Foias, R. Temam. *Attractors representing turbulent flows.* Memoirs of the American Mathematical Society 314, 1985. [DOI](https://doi.org/10.1090/memo/0314)
+- **[Foundational]** P. Constantin, C. Foias, R. Temam. *On the dimension of the attractors in two-dimensional turbulence.* Physica D 30, 1988. [DOI](https://doi.org/10.1016/0167-2789(88)90022-x)
+- **[SOTA]** V. X. Liu. *A sharp lower bound for the Hausdorff dimension of the global attractors of the 2D Navier–Stokes equations.* Comm. Math. Phys. 158, 1993. [DOI](https://doi.org/10.1007/bf02108078)
+- **[SOTA]** M. Ziane. *Optimal bounds on the dimension of the attractor of the Navier–Stokes equations.* Physica D 105, 1997. [DOI](https://doi.org/10.1016/s0167-2789(96)00246-1)
 - **[SOTA]** D. A. Jones, E. S. Titi. *Upper bounds on the number of determining modes, nodes, and volume elements for the Navier–Stokes equations.* Indiana Univ. Math. J. 42, 1993.
-- **[SOTA / Recent]** A. Ilyin, A. Kostianko, S. Zelik. *Sharp upper and lower bounds of the attractor dimension for 3D damped Euler–Bardina equations.* Physica D 432, 2022.
-- **[Survey]** R. Temam. *Infinite-Dimensional Dynamical Systems in Mechanics and Physics.* 2nd ed., Springer Applied Mathematical Sciences 68, 1997.
-- **[Survey]** C. Foias, O. Manley, R. Rosa, R. Temam. *Navier–Stokes Equations and Turbulence.* Cambridge University Press, 2001.
-- **[Survey]** V. V. Chepyzhov, M. I. Vishik. *Attractors for Equations of Mathematical Physics.* AMS Colloquium Publications 49, 2002.
-- **[Survey]** C. R. Doering, J. D. Gibbon. *Applied Analysis of the Navier–Stokes Equations.* Cambridge University Press, 1995.
+- **[SOTA / Recent]** A. Ilyin, A. Kostianko, S. Zelik. *Sharp upper and lower bounds of the attractor dimension for 3D damped Euler–Bardina equations.* Physica D 432, 2022. [DOI](https://doi.org/10.1016/j.physd.2022.133156)
+- **[Survey]** R. Temam. *Infinite-Dimensional Dynamical Systems in Mechanics and Physics.* 2nd ed., Springer Applied Mathematical Sciences 68, 1997. [DOI](https://doi.org/10.1007/978-1-4612-0645-3)
+- **[Survey]** C. Foias, O. Manley, R. Rosa, R. Temam. *Navier–Stokes Equations and Turbulence.* Cambridge University Press, 2001. [DOI](https://doi.org/10.1017/cbo9780511546754)
+- **[Survey]** V. V. Chepyzhov, M. I. Vishik. *Attractors for Equations of Mathematical Physics.* AMS Colloquium Publications 49, 2002. [DOI](https://doi.org/10.1090/coll/049)
+- **[Survey]** C. R. Doering, J. D. Gibbon. *Applied Analysis of the Navier–Stokes Equations.* Cambridge University Press, 1995. [DOI](https://doi.org/10.1017/cbo9780511608803)
 
 ## 10. Worked Example / Concrete Special Case
 

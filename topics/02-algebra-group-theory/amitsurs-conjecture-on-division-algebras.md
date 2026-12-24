@@ -4,10 +4,11 @@ title: "Amitsur's Conjecture on Rational Identities of Division Rings"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Amitsur's Conjecture on Rational Identities of Division Rings
@@ -80,12 +81,14 @@ The single step to be crossed is a **substitution principle over finite fields**
 
 For (B), the gap is the absence of any candidate statement: no invariant of $D$ is currently known to be equivalent to "satisfies a nontrivial generalized rational identity".
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Free real algebraic geometry / free analysis** (Klep, Volčič, Pascoe, Helton): domains of noncommutative rational functions, free loci, and realization theory. Volčič's minimal-realization results give canonical linear representations, and Pascoe's inverse function theorems constrain how a rational function can vanish on a matrix domain — the most promising modern source of substitution principles. *(frontier — verify: claims that free-locus techniques settle the finite-center case are not established.)*
 - **Invariant-theoretic complexity** (Derksen, Makam, Ivanyos, Qiao, Subrahmanyam): degree bounds for matrix semi-invariants and the null-cone problem; the char-$p$ RIT question is the headline open problem in this line.
 - **Generalized identities in skew fields** (Chiba and coauthors, and the Vietnamese school around Bien and Hai on subnormal subgroups of division rings): rational and generalized rational identities imposed on multiplicative subgroups, with the recurring theme that a nontrivial identity on a large subgroup forces finite dimensionality.
 - **PI and central simple algebra structure** (Saltman, Rowen, Reichstein): degree-$n$ generic division algebras and their identity theory, connected to the separate, also-open Amitsur rationality question for $Z(UD(n))$, $n\ge 5$ (known rational for $n\le 4$, Formanek; stably rational for $n=5,7$, Bessenrodt–Le Bruyn).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Arvind et al. (2026) on *Black-Box Identity Testing of Noncommutative Rational Formulas in Deterministic Quasipolynomial Time* ([DOI](https://doi.org/10.1137/24m1689508)); and Hirai et al. (2024) on *Algebraic combinatorial optimization on the degree of determinants of noncommutative symbolic matrices* ([DOI](https://doi.org/10.1007/s10107-024-02158-0)).
 
 ## 8. Future Work
 
@@ -97,18 +100,20 @@ For (B), the gap is the absence of any candidate statement: no invariant of $D$ 
 
 ## 9. Key References
 
-- **[Foundational]** S. A. Amitsur. *Rational identities and applications to algebra and geometry.* Journal of Algebra **3** (1966), 304–359.
-- **[Foundational]** S. A. Amitsur. *Generalized polynomial identities and pivotal monomials.* Transactions of the American Mathematical Society **114** (1965), 210–226.
+- **[Foundational]** S. A. Amitsur. *Rational identities and applications to algebra and geometry.* Journal of Algebra **3** (1966), 304–359. [DOI](https://doi.org/10.1016/0021-8693(66)90004-4)
+- **[Foundational]** S. A. Amitsur. *Generalized polynomial identities and pivotal monomials.* Transactions of the American Mathematical Society **114** (1965), 210–226. [DOI](https://doi.org/10.1090/s0002-9947-1965-0172902-9)
 - **[Foundational]** G. M. Bergman. *Rational relations and rational identities in division rings, I and II.* Journal of Algebra **43** (1976), 252–266 and 267–297.
-- **[Survey / Book]** P. M. Cohn. *Skew Fields: Theory of General Division Rings.* Encyclopedia of Mathematics and its Applications 57, Cambridge University Press, 1995.
+- **[Survey / Book]** P. M. Cohn. *Skew Fields: Theory of General Division Rings.* Encyclopedia of Mathematics and its Applications 57, Cambridge University Press, 1995. [DOI](https://doi.org/10.1017/cbo9781139087193)
 - **[Survey / Book]** P. M. Cohn. *Free Rings and their Relations*, 2nd ed. Academic Press, 1985.
-- **[Survey / Book]** L. H. Rowen. *Polynomial Identities in Ring Theory.* Academic Press, 1980.
-- **[SOTA / Recent]** P. Hrubeš, A. Wigderson. *Non-commutative arithmetic circuits with division.* Theory of Computing **11** (2015), 357–393.
-- **[SOTA / Recent]** A. Garg, L. Gurvits, R. Oliveira, A. Wigderson. *A deterministic polynomial time algorithm for non-commutative rational identity testing.* Proc. IEEE FOCS 2016, 109–117.
-- **[SOTA / Recent]** G. Ivanyos, Y. Qiao, K. V. Subrahmanyam. *Constructive non-commutative rank computation is in deterministic polynomial time.* Computational Complexity **27** (2018), 561–593.
-- **[SOTA / Recent]** H. Derksen, V. Makam. *Polynomial degree bounds for matrix semi-invariants.* Advances in Mathematics **310** (2017), 44–63.
-- **[SOTA / Recent]** I. Klep, J. Volčič. *Free loci of matrix pencils and domains of noncommutative rational functions.* Commentarii Mathematici Helvetici **92** (2017), 105–130.
+- **[Survey / Book]** L. H. Rowen. *Polynomial Identities in Ring Theory.* Academic Press, 1980. [DOI](https://doi.org/10.1016/s0079-8169(08)x6032-5)
+- **[SOTA / Recent]** P. Hrubeš, A. Wigderson. *Non-commutative arithmetic circuits with division.* Theory of Computing **11** (2015), 357–393. [DOI](https://doi.org/10.4086/toc.2015.v011a014)
+- **[SOTA / Recent]** A. Garg, L. Gurvits, R. Oliveira, A. Wigderson. *A deterministic polynomial time algorithm for non-commutative rational identity testing.* Proc. IEEE FOCS 2016, 109–117. [DOI](https://doi.org/10.1109/focs.2016.95)
+- **[SOTA / Recent]** G. Ivanyos, Y. Qiao, K. V. Subrahmanyam. *Constructive non-commutative rank computation is in deterministic polynomial time.* Computational Complexity **27** (2018), 561–593. [DOI](https://doi.org/10.1007/s00037-018-0165-7)
+- **[SOTA / Recent]** H. Derksen, V. Makam. *Polynomial degree bounds for matrix semi-invariants.* Advances in Mathematics **310** (2017), 44–63. [DOI](https://doi.org/10.1016/j.aim.2017.01.018)
+- **[SOTA / Recent]** I. Klep, J. Volčič. *Free loci of matrix pencils and domains of noncommutative rational functions.* Commentarii Mathematici Helvetici **92** (2017), 105–130. [DOI](https://doi.org/10.4171/cmh/408)
 - **[Context]** E. Formanek. *The center of the ring of $3\times3$ generic matrices.* Linear and Multilinear Algebra **7** (1979), 203–212.
+- **[SOTA]** V. Arvind, Abhranil Chatterjee, Partha Mukhopadhyay. *Black-Box Identity Testing of Noncommutative Rational Formulas in Deterministic Quasipolynomial Time.* 2026. — [DOI](https://doi.org/10.1137/24m1689508)
+- **[SOTA]** Hiroshi Hirai, Yuni Iwamasa, et al.. *Algebraic combinatorial optimization on the degree of determinants of noncommutative symbolic matrices.* 2024. — [DOI](https://doi.org/10.1007/s10107-024-02158-0)
 
 ## 10. Worked Example / Concrete Special Case
 

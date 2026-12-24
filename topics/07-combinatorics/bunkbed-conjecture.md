@@ -4,10 +4,11 @@ title: "Bunkbed Conjecture"
 topic: 07-combinatorics
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bunkbed Conjecture
@@ -85,12 +86,14 @@ The original gap — between symmetric/small verified classes and general graphs
 2. **Uniform parameters.** The counterexample uses a non-uniform assignment (including edges of probability essentially $1$ used to simulate contractions). Whether the conjecture fails when all $p_e=p$ for a fixed $p$, and in particular at $p=1/2$, is open — continuity gives failure on some open parameter set, but not with all coordinates equal. *(frontier — verify)*
 3. **Minimum counterexample size.** The gap between $9$ vertices (verified true) and $7222$ (false) is more than three orders of magnitude.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Planar bunkbed.** The most active line, pursued at Caltech (Hutchcroft's probability group) and UCLA (Pak's combinatorics group), asks whether planarity plus the Jordan curve theorem forces the parity heuristic to be correct. Partial progress exists for planar graphs with all transversals on the outer face — a direct extension of Linusson's outerplanar theorem. *(frontier — verify)*
 - **Minimising counterexamples.** Computer-assisted searches aim to shrink the $7222$-vertex example by replacing Hollom's gadget with smaller hypergraph counterexamples and by tightening the hypergraph-to-graph translation. *(frontier — verify)*
 - **Quantitative bounds.** Determining $\min_{G,T,u,v,p}\Delta_{u,v}$ as a function of $|V|$: is the deficit necessarily exponentially small, i.e. is the conjecture "true up to $e^{-cn}$"?
 - **Related inequalities.** Renewed attention to the van den Berg–Kahn conjectures on connection-event correlations, several of which were believed to follow the same intuition and are now viewed with suspicion.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Pak (2024) on *What is a combinatorial interpretation?* ([DOI](https://doi.org/10.1090/pspum/110/02007)).
 
 ## 8. Future Work
 
@@ -102,18 +105,19 @@ The original gap — between symmetric/small verified classes and general graphs
 
 ## 9. Key References
 
-- **[Foundational]** J. van den Berg and J. Kahn. *A correlation inequality for connection events in percolation.* Annals of Probability, 29(1):123–126, 2001.
+- **[Foundational]** J. van den Berg and J. Kahn. *A correlation inequality for connection events in percolation.* Annals of Probability, 29(1):123–126, 2001. [DOI](https://doi.org/10.1214/aop/1008956324)
 - **[Foundational]** O. Häggström. *Probability on bunkbed graphs.* Proceedings of FPSAC 2003 (Formal Power Series and Algebraic Combinatorics), Linköping, 2003.
-- **[Partial]** S. Linusson. *On percolation and the bunkbed conjecture.* Combinatorics, Probability and Computing, 20(1):103–117, 2011.
+- **[Partial]** S. Linusson. *On percolation and the bunkbed conjecture.* Combinatorics, Probability and Computing, 20(1):103–117, 2011. [DOI](https://doi.org/10.1017/s0963548309990666)
 - **[Partial]** P. de Buyer. *A proof of the bunkbed conjecture for the complete graph at $p=1/2$.* Preprint, 2016.
-- **[Partial]** P. van Hintum and P. Lammers. *The bunkbed conjecture on the complete graph.* European Journal of Combinatorics, 76:175–177, 2019.
+- **[Partial]** P. van Hintum and P. Lammers. *The bunkbed conjecture on the complete graph.* European Journal of Combinatorics, 76:175–177, 2019. [DOI](https://doi.org/10.1016/j.ejc.2018.10.002)
 - **[Partial]** N. Rudzinski and C. Smyth. *Equivalent formulations of the bunk bed conjecture.* The North Carolina Journal of Mathematics and Statistics, 2:23–28, 2016.
-- **[Partial]** T. Richthammer. *Bunkbed conjecture for complete bipartite graphs and related classes of graphs.* Preprint, 2022.
+- **[Partial]** T. Richthammer. *Bunkbed conjecture for complete bipartite graphs and related classes of graphs.* Preprint, 2022. [arXiv:2204.12931](https://arxiv.org/abs/2204.12931)
 - **[SOTA]** T. Hutchcroft, A. Kent and P. Nizić-Nikolac. *The bunkbed conjecture holds in the $p\uparrow1$ limit.* Combinatorics, Probability and Computing, 32(3):363–369, 2023.
 - **[SOTA]** N. Gladkov. *A strong bunkbed conjecture is false.* Preprint, 2023.
-- **[SOTA]** L. Hollom. *The bunkbed conjecture is not robust to generalisation.* Preprint, 2024.
-- **[SOTA / Resolution]** N. Gladkov, I. Pak and A. Zimin. *The bunkbed conjecture is false.* arXiv:2410.02545, 2024.
-- **[Survey]** G. Grimmett. *Percolation.* 2nd edition, Grundlehren der mathematischen Wissenschaften 321, Springer, 1999. (Background on FKG, BK, and connection events.)
+- **[SOTA]** L. Hollom. *The bunkbed conjecture is not robust to generalisation.* Preprint, 2024. [DOI](https://doi.org/10.1016/j.ejc.2025.104188)
+- **[SOTA / Resolution]** N. Gladkov, I. Pak and A. Zimin. *The bunkbed conjecture is false.* arXiv:2410.02545, 2024. [DOI](https://doi.org/10.1073/pnas.2420725122)
+- **[Survey]** G. Grimmett. *Percolation.* 2nd edition, Grundlehren der mathematischen Wissenschaften 321, Springer, 1999. (Background on FKG, BK, and connection events.). [DOI](https://doi.org/10.1007/978-3-662-03981-6)
+- **[SOTA]** Igor Pak. *What is a combinatorial interpretation?.* 2024. — [DOI](https://doi.org/10.1090/pspum/110/02007)
 
 ## 10. Worked Example / Concrete Special Case
 

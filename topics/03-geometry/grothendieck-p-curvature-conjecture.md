@@ -4,10 +4,11 @@ title: "Grothendieck P-Curvature Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Grothendieck p-Curvature Conjecture
@@ -83,13 +84,15 @@ Proved (Sect. 4) covers connections that are *geometric* (Gauss–Manin), *low r
 
 The exact missing step: given $(\mathcal E,\nabla)$ on a general $X/K$ with $\psi_{\mathfrak p}=0$ for almost all $\mathfrak p$, produce **either** a Hodge/motivic structure (so Katz 1972 applies), **or** an effective bound on the degree of a trivializing cover, **or** a global $\mathbb{Z}$- or $\hat{\mathbb Z}$-structure on the local system. Concretely, the smallest genuinely open test case is a rank-2 irreducible connection on $\mathbb{P}^1 \setminus \{0,1,\infty\}$ with irregular singularities, or a rank-3 connection on a curve of genus $\geq 2$, not known to be of geometric origin.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Esnault–Groechenig program.** Integrality and $F$-isocrystal structures for cohomologically rigid local systems; their theorem that rigid integral local systems on projective $X$ are (after twist) unitary/crystalline feeds directly into $p$-curvature questions. Continued work relates the conjecture to the companions conjecture of Deligne. *(frontier — verify current scope of the rank hypotheses)*
 - **Arakelov and Bost-style methods.** Bost's algebraicity criteria for formal subschemes, extended by Bost–Chambert-Loir and by Chen, are being pushed to handle non-solvable differential Galois groups. *(frontier — verify)*
 - **Nonabelian Hodge in characteristic $p$.** Ogus–Vologodsky's correspondence interprets $p$-curvature as a Higgs field; work of Lan–Sheng–Zuo and Langer on Higgs–de Rham flows gives new mechanisms for producing periodic (hence finite-monodromy) objects, and is an active route to the conjecture for higher rank.
 - **Computational verification.** Algorithms for $p$-curvature of $D$-finite operators (Bostan, Caruso, Schost, and successors) allow scanning large families of operators; used to certify absence of counterexamples and to guess algebraicity in creative-telescoping output.
 - Groups at IHÉS, Berlin (FU/HU), Orsay, Chicago, MIT, and Bonn are the visible centers.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bostan et al. (2024) on *Algebraic solutions of linear differential equations: An arithmetic approach* ([DOI](https://doi.org/10.1090/bull/1835)); and Litt (2024) on *Motives, mapping class groups, and monodromy* ([DOI](https://doi.org/10.4310/cdm.250429173419)).
 
 ## 8. Future Work
 
@@ -107,11 +110,13 @@ The exact missing step: given $(\mathcal E,\nabla)$ on a general $X/K$ with $\ps
 - **[SOTA]** B. Farb, M. Kisin. *Rigid local systems and the multiplicative eigenvalue problem / Rigid local systems and the Grothendieck–Katz $p$-curvature conjecture.* American Journal of Mathematics, 131(5):1425–1450, 2009.
 - **[SOTA]** J.-B. Bost. *Algebraic leaves of algebraic foliations over number fields.* Publications Mathématiques de l'IHÉS, 93:161–221, 2001. [DOI](https://doi.org/10.1007/s10240-001-8191-3)
 - **[SOTA]** Y. André. *Sur la conjecture des $p$-courbures de Grothendieck–Katz et un problème de Dwork.* In *Geometric Aspects of Dwork Theory*, de Gruyter, 2004. [DOI](https://doi.org/10.1515/9783110198133.1.55)
-- **[SOTA]** A. Ogus, V. Vologodsky. *Nonabelian Hodge theory in characteristic $p$.* Publications Mathématiques de l'IHÉS, 106:1–138, 2007.
+- **[SOTA]** A. Ogus, V. Vologodsky. *Nonabelian Hodge theory in characteristic $p$.* Publications Mathématiques de l'IHÉS, 106:1–138, 2007. [DOI](https://doi.org/10.1007/s10240-007-0010-z)
 - **[SOTA]** H. Esnault, M. Groechenig. *Cohomologically rigid local systems and integrality.* Selecta Mathematica, 24(5):4279–4292, 2018. [DOI](https://doi.org/10.1007/s00029-018-0409-z)
-- **[Survey]** D. V. Chudnovsky, G. V. Chudnovsky. *Applications of Padé approximations to the Grothendieck conjecture on linear differential equations.* In *Number Theory (New York 1983–84)*, Lecture Notes in Mathematics 1135, Springer, 1985.
-- **[Survey]** M. van der Put, M. F. Singer. *Galois Theory of Linear Differential Equations.* Grundlehren der mathematischen Wissenschaften 328, Springer, 2003.
+- **[Survey]** D. V. Chudnovsky, G. V. Chudnovsky. *Applications of Padé approximations to the Grothendieck conjecture on linear differential equations.* In *Number Theory (New York 1983–84)*, Lecture Notes in Mathematics 1135, Springer, 1985. [DOI](https://doi.org/10.1007/bfb0074601)
+- **[Survey]** M. van der Put, M. F. Singer. *Galois Theory of Linear Differential Equations.* Grundlehren der mathematischen Wissenschaften 328, Springer, 2003. [DOI](https://doi.org/10.1007/978-3-642-55750-7)
 - **[Computational]** A. Bostan, X. Caruso, É. Schost. *A fast algorithm for computing the $p$-curvature.* Proceedings of ISSAC 2015, ACM, 2015. [DOI](https://doi.org/10.1145/2755996.2756674)
+- **[SOTA]** Alin Bostan, Xavier Caruso, Julien Roques. *Algebraic solutions of linear differential equations: An arithmetic approach.* 2024. — [DOI](https://doi.org/10.1090/bull/1835)
+- **[SOTA]** Daniel Litt. *Motives, mapping class groups, and monodromy.* 2024. — [DOI](https://doi.org/10.4310/cdm.250429173419)
 
 ## 10. Worked Example / Concrete Special Case
 

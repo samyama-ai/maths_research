@@ -4,10 +4,11 @@ title: "Prandtl Separation Point"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Prandtl Separation Point
@@ -110,13 +111,15 @@ Missing: everything connecting that model to Navier–Stokes at the separation t
 
 Crossing (3) is the precise mathematical step.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **NYU / NYU Abu Dhabi (Masmoudi, Ghoul) and Sorbonne (Dalibard, Gérard-Varet).** Self-similar analysis of the Prandtl separation profile with modulation/spectral methods imported from wave-collapse theory; the transverse-viscosity Burgers model is the proving ground. *(frontier — verify: extension of the codimension-0 stability from the model to the full Prandtl system.)*
 - **USC / Wisconsin (Kukavica, Vicol, Wang, Ionescu).** Lagrangian and analyticity-radius methods; quantitative lifespan lower bounds $T\gtrsim \varepsilon^{-1}$ for small data, and blow-up criteria phrased in terms of $\partial_x u$.
 - **Peking / Chinese Academy of Sciences (Z. Zhang, C. Wang, Y. Wang, W. Shen).** Steady separation structure, the Triple Deck, and rigorous justification of interactive boundary-layer models. *(frontier — verify: claimed local well-posedness results for triple-deck systems.)*
 - **ENS Lyon / Grenier–Nguyen school.** Sharp instability and the sub-layer (Tollmien–Schlichting) route to failure of the expansion; recent work on the $\nu^{1/8}$ threshold for validity of Prandtl asymptotics.
 - **Computational.** High-resolution Lagrangian and spectral schemes verifying the van Dommelen rate $\partial_\xi X\sim(t_s-t)$ and the $|\ln(t_s-t)|$ corrections.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Iyer et al. (2026) on *Global inviscid limit of 2D, stationary Navier-Stokes and stability of Prandtl expansions* ([DOI](https://doi.org/10.1017/fmp.2026.10027)); and Iyer et al. (2024) on *Boundary Layer Expansions for the Stationary Navier-Stokes Equations* ([DOI](https://doi.org/10.15781/64dc-7z92)).
 
 ## 8. Future Work
 
@@ -130,22 +133,24 @@ Crossing (3) is the precise mathematical step.
 
 - **[Foundational]** L. Prandtl. *Über Flüssigkeitsbewegung bei sehr kleiner Reibung.* Verh. III. Int. Math.-Kongr., Heidelberg, 1904, pp. 484–491.
 - **[Foundational]** S. Goldstein. *On laminar boundary-layer flow near a position of separation.* Quarterly Journal of Mechanics and Applied Mathematics 1 (1948), 43–69.
-- **[Foundational]** O. A. Oleinik, V. N. Samokhin. *Mathematical Models in Boundary Layer Theory.* Chapman & Hall/CRC, 1999.
+- **[Foundational]** O. A. Oleinik, V. N. Samokhin. *Mathematical Models in Boundary Layer Theory.* Chapman & Hall/CRC, 1999. [DOI](https://doi.org/10.1201/9780203749364)
 - **[Foundational]** L. L. van Dommelen, S. F. Shen. *The spontaneous generation of the singularity in a separating laminar boundary layer.* Journal of Computational Physics 38 (1980), 125–140.
-- **[Foundational]** W. E, B. Engquist. *Blowup of solutions of the unsteady Prandtl's equation.* Communications on Pure and Applied Mathematics 50 (1997), 1287–1293.
+- **[Foundational]** W. E, B. Engquist. *Blowup of solutions of the unsteady Prandtl's equation.* Communications on Pure and Applied Mathematics 50 (1997), 1287–1293. [DOI](https://doi.org/10.1002/(sici)1097-0312(199712)50:12<1287::aid-cpa4>3.0.co;2-4)
 - **[Foundational]** M. Sammartino, R. E. Caflisch. *Zero viscosity limit for analytic solutions of the Navier–Stokes equation on a half-space, I & II.* Communications in Mathematical Physics 192 (1998), 433–461 and 463–491.
-- **[SOTA]** A.-L. Dalibard, N. Masmoudi. *Separation for the stationary Prandtl equation.* Publications mathématiques de l'IHÉS 130 (2019), 187–297.
-- **[SOTA]** I. Kukavica, V. Vicol, F. Wang. *The van Dommelen and Shen singularity in the Prandtl equations.* Advances in Mathematics 307 (2017), 288–311.
-- **[SOTA]** C. Collot, T.-E. Ghoul, N. Masmoudi. *Singularity formation for Burgers equation with transverse viscosity.* Annales Scientifiques de l'École Normale Supérieure 55 (2022), 1047–1133.
-- **[SOTA]** C. Collot, T.-E. Ghoul, N. Masmoudi. *On singularity formation for the two-dimensional unsteady Prandtl system.* arXiv:1808.05967.
-- **[SOTA]** W. Shen, Y. Wang, Z. Zhang. *Boundary layer separation and local behavior for the steady Prandtl equation.* Advances in Mathematics 389 (2021), 107896.
-- **[SOTA]** D. Gérard-Varet, E. Dormy. *On the ill-posedness of the Prandtl equation.* Journal of the American Mathematical Society 23 (2010), 591–609.
-- **[SOTA]** D. Gérard-Varet, N. Masmoudi. *Well-posedness for the Prandtl system without analyticity or monotonicity.* Annales Scientifiques de l'ENS 48 (2015), 1273–1325.
-- **[SOTA]** H. Dietert, D. Gérard-Varet. *Well-posedness of the Prandtl equations without any structural assumption.* Annals of PDE 5 (2019), art. 8.
-- **[SOTA]** Y. Maekawa. *On the inviscid limit problem of the vorticity equations for viscous incompressible flows in the half-plane.* Communications on Pure and Applied Mathematics 67 (2014), 1045–1128.
-- **[Survey]** E. Grenier. *On the nonlinear instability of Euler and Prandtl equations.* Communications on Pure and Applied Mathematics 53 (2000), 1067–1091.
+- **[SOTA]** A.-L. Dalibard, N. Masmoudi. *Separation for the stationary Prandtl equation.* Publications mathématiques de l'IHÉS 130 (2019), 187–297. [DOI](https://doi.org/10.1007/s10240-019-00110-z)
+- **[SOTA]** I. Kukavica, V. Vicol, F. Wang. *The van Dommelen and Shen singularity in the Prandtl equations.* Advances in Mathematics 307 (2017), 288–311. [DOI](https://doi.org/10.1016/j.aim.2016.11.013)
+- **[SOTA]** C. Collot, T.-E. Ghoul, N. Masmoudi. *Singularity formation for Burgers equation with transverse viscosity.* Annales Scientifiques de l'École Normale Supérieure 55 (2022), 1047–1133. [DOI](https://doi.org/10.24033/asens.2513)
+- **[SOTA]** C. Collot, T.-E. Ghoul, N. Masmoudi. *On singularity formation for the two-dimensional unsteady Prandtl system.* arXiv:1808.05967. [DOI](https://doi.org/10.4171/jems/1240)
+- **[SOTA]** W. Shen, Y. Wang, Z. Zhang. *Boundary layer separation and local behavior for the steady Prandtl equation.* Advances in Mathematics 389 (2021), 107896. [DOI](https://doi.org/10.1016/j.aim.2021.107896)
+- **[SOTA]** D. Gérard-Varet, E. Dormy. *On the ill-posedness of the Prandtl equation.* Journal of the American Mathematical Society 23 (2010), 591–609. [DOI](https://doi.org/10.1090/s0894-0347-09-00652-3)
+- **[SOTA]** D. Gérard-Varet, N. Masmoudi. *Well-posedness for the Prandtl system without analyticity or monotonicity.* Annales Scientifiques de l'ENS 48 (2015), 1273–1325. [DOI](https://doi.org/10.24033/asens.2270)
+- **[SOTA]** H. Dietert, D. Gérard-Varet. *Well-posedness of the Prandtl equations without any structural assumption.* Annals of PDE 5 (2019), art. 8. [DOI](https://doi.org/10.1007/s40818-019-0063-6)
+- **[SOTA]** Y. Maekawa. *On the inviscid limit problem of the vorticity equations for viscous incompressible flows in the half-plane.* Communications on Pure and Applied Mathematics 67 (2014), 1045–1128. [DOI](https://doi.org/10.1002/cpa.21516)
+- **[Survey]** E. Grenier. *On the nonlinear instability of Euler and Prandtl equations.* Communications on Pure and Applied Mathematics 53 (2000), 1067–1091. [DOI](https://doi.org/10.1002/1097-0312(200009)53:9<1067::aid-cpa1>3.0.co;2-q)
 - **[Survey]** H. Schlichting, K. Gersten. *Boundary-Layer Theory.* 9th ed., Springer, 2017.
-- **[Survey]** T. D. Drivas, H. Q. Nguyen. *Remarks on the emergence of weak Euler solutions in the vanishing viscosity limit.* Journal of Nonlinear Science 29 (2019), 709–721.
+- **[Survey]** T. D. Drivas, H. Q. Nguyen. *Remarks on the emergence of weak Euler solutions in the vanishing viscosity limit.* Journal of Nonlinear Science 29 (2019), 709–721. [DOI](https://doi.org/10.1007/s00332-018-9500-z)
+- **[SOTA]** Sameer Iyer, Nader Masmoudi. *Global inviscid limit of 2D, stationary Navier-Stokes and stability of Prandtl expansions.* 2026. — [DOI](https://doi.org/10.1017/fmp.2026.10027)
+- **[SOTA]** Sameer Iyer, Nader Masmoudi. *Boundary Layer Expansions for the Stationary Navier-Stokes Equations.* 2024. — [DOI](https://doi.org/10.15781/64dc-7z92)
 
 ## 10. Worked Example / Concrete Special Case
 

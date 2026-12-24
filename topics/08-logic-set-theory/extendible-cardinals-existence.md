@@ -4,10 +4,11 @@ title: "Extendible Cardinals Existence"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Existence of Extendible Cardinals
@@ -80,13 +81,15 @@ To cross this boundary and fully resolve the extendible cardinal existence probl
 1. **The Ultimate $L$ Resolution:** Prove Woodin's conjecture that there exists a model $N$ (Ultimate $L$) satisfying $V=Ultimate~L$ which can seamlessly incorporate the $V_\alpha \to V_\beta$ embeddings characteristic of extendible cardinals, entirely bypassing the need for traditional iteration trees.
 2. **A New Fine Structure Theory:** Discover a fundamentally new combinatorial mechanism for the Comparison Lemma that can tolerate the massive overlap of supercompact and extendible extenders, thereby extending the traditional Core Model Program.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Active research on extendible cardinals is heavily concentrated at the intersections of inner model theory, forcing, and category theory. Key institutions driving this include the logic groups at UC Berkeley, Harvard University, the University of Münster, and the University of Vienna.
 
 - **The Ultimate $L$ Program:** This remains the dominant paradigm. Researchers are actively attempting to prove the "Ultimate $L$ Conjecture," which states that if there is an extendible cardinal, then there is a proper class of Woodin cardinals and every $\Sigma_2$ sentence that holds in $V$ holds in the Ultimate $L$ model.
 - **Set-Theoretic Geology:** Following Usuba's 2017 breakthrough, researchers are using extendible cardinals to probe the fundamental rigidity of the universe. *(frontier — verify)* Recent preprints are investigating whether the existence of an extendible cardinal strictly limits the types of forcing axioms (like PFA and MM) that can globally hold, suggesting extendibility forces $V$ to be remarkably close to its Mantle.
 - **Category-Theoretic Formulations:** Because extendible cardinals originate from reflection principles, researchers are mapping them onto locally presentable categories. Current work explores whether the existence of extendible cardinals can be independently derived as a necessity for certain topological or algebraic categories to possess well-behaved limit-colimit structures.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Goldberg (2024) on *Usuba’s theorem is optimal* ([DOI](https://doi.org/10.1142/s0219061324500259)).
 
 ## 8. Future Work
 
@@ -97,12 +100,13 @@ Leading set theorists highlight the following strategic pathways for future rese
 
 ## 9. Key References
 
-- **[Foundational]** Solovay, R. M., Reinhardt, W. N., & Kanamori, A. *Strong axioms of infinity and elementary embeddings.* Annals of Mathematical Logic, 13(1), 1978.
-- **[Foundational]** Reinhardt, W. N. *Remarks on reflection principles, large cardinals, and elementary embeddings.* Axiomatic Set Theory (Proc. Sympos. Pure Math., Vol. XIII, Part II), 1974.
-- **[SOTA / Recent]** Woodin, W. H. *In search of Ultimate-L: The 19th Midrasha Mathematicae Lectures.* Bulletin of Symbolic Logic, 23(1), 2017.
-- **[SOTA / Recent]** Usuba, T. *The downward directed grounds hypothesis and very large cardinals.* Journal of Mathematical Logic, 17(02), 2017.
+- **[Foundational]** Solovay, R. M., Reinhardt, W. N., & Kanamori, A. *Strong axioms of infinity and elementary embeddings.* Annals of Mathematical Logic, 13(1), 1978. [DOI](https://doi.org/10.1016/0003-4843(78)90031-1)
+- **[Foundational]** Reinhardt, W. N. *Remarks on reflection principles, large cardinals, and elementary embeddings.* Axiomatic Set Theory (Proc. Sympos. Pure Math., Vol. XIII, Part II), 1974. [DOI](https://doi.org/10.1090/pspum/013.2/0401475)
+- **[SOTA / Recent]** Woodin, W. H. *In search of Ultimate-L: The 19th Midrasha Mathematicae Lectures.* Bulletin of Symbolic Logic, 23(1), 2017. [DOI](https://doi.org/10.1017/bsl.2016.34)
+- **[SOTA / Recent]** Usuba, T. *The downward directed grounds hypothesis and very large cardinals.* Journal of Mathematical Logic, 17(02), 2017. [DOI](https://doi.org/10.1142/s021906131750009x)
 - **[Survey]** Kanamori, A. *The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings.* Springer-Verlag, 2nd Edition, 2003.
 - **[Survey]** Bagaria, J. *C(n)-Cardinals.* Archive for Mathematical Logic, 51(3-4), 2012.
+- **[SOTA]** Gabriel Goldberg. *Usuba’s theorem is optimal.* 2024. — [DOI](https://doi.org/10.1142/s0219061324500259)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Finiteness of Tate-Shafarevich Groups"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Finiteness of Tate-Shafarevich Groups
@@ -89,8 +90,8 @@ Leading mathematicians suggest the following pathways:
 - **[Foundational]** V. A. Kolyvagin. *Euler systems for elliptic curves.* The Grothendieck Festschrift, 1990.
 - **[SOTA / Recent]** A. Bhargava, A. Shankar. *Binary quartic forms having bounded invariants, and the boundedness of the average rank of elliptic curves.* Annals of Mathematics, 2015. [DOI](https://doi.org/10.4007/annals.2015.181.1.3)
 - **[SOTA / Recent]** A. Smith. *$2^\infty$-Selmer groups, $2^\infty$-class groups, and Goldfeld's conjecture.* arXiv:1702.02325 (published in Inventiones Mathematicae), 2017/2024.
-- **[SOTA / Recent]** K. Rubin. *Tate-Shafarevich groups and L-functions of elliptic curves with complex multiplication.* Inventiones mathematicae, 1987.
-- **[Survey]** J. H. Silverman. *The Arithmetic of Elliptic Curves.* Springer, 2009.
+- **[SOTA / Recent]** K. Rubin. *Tate-Shafarevich groups and L-functions of elliptic curves with complex multiplication.* Inventiones mathematicae, 1987. [DOI](https://doi.org/10.1007/bf01388984)
+- **[Survey]** J. H. Silverman. *The Arithmetic of Elliptic Curves.* Springer, 2009. [DOI](https://doi.org/10.1007/978-0-387-09494-6)
 
 ## 10. Worked Example / Concrete Special Case
 

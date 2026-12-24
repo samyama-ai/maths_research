@@ -4,10 +4,11 @@ title: "Large Deviations for the Asymmetric Simple Exclusion Process"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Large Deviations for the Asymmetric Simple Exclusion Process
@@ -108,7 +109,7 @@ Proven: for every closed set of trajectories, $\limsup \frac1N\log\mathbb{P}\le 
 
 The precise barrier is a **change-of-measure with matching entropy cost**. One needs a family of perturbed dynamics $\mathbb{P}^N_{\rho^\ast}$ (or a coupling/blocking construction) such that (i) $\pi^N\to\rho^\ast$ in $\mathbb{P}^N_{\rho^\ast}$-probability, and (ii) $H(\mathbb{P}^N_{\rho^\ast}\mid\mathbb{P}^N)=N\,I(\rho^\ast)+o(N)$. Vilensky's single-shock case achieves this by explicitly blocking the bond at the shock location for a time of order $1$, paying $\frac{\gamma}{6}|\Delta\rho|^3$ per unit shock length. Extending this to (a) shocks with curved trajectories, (b) countably many interacting shocks, and (c) rate-function-continuous approximation of a general finite-cost weak solution by such configurations is the open step. Sub-problem: prove that finite-$I$ weak solutions admit BV-type structure so that the entropy production is concentrated on a countably rectifiable shock set.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **NYU / Courant lineage** (Varadhan's students and collaborators): pushing the lower bound past single shocks using second-class-particle couplings and blocking constructions.
 - **Integrable-probability groups** (Columbia, Michigan, MIT, KTH): Corwin, Ghosal, Tsai, Baik, Liu — exact tail asymptotics for KPZ and ASEP; transfer of Fredholm-determinant asymptotics to trajectory-level statements.
@@ -116,6 +117,8 @@ The precise barrier is a **change-of-measure with matching entropy cost**. One n
 - **Hydrodynamic-limit-meets-PDE work:** using DiPerna–Lions and BV structure theory of scalar conservation laws to give the rate function a rectifiable-shock representation. *(frontier — verify)*
 - **Open-boundary ASEP:** exact phase diagram of current large deviations via matrix product ansatz (Lazarescu–Mallick line of work); dynamical transitions in the open geometry are being matched to MFT predictions. *(frontier — verify)*
 - **KPZ fixed point route:** after Quastel–Sarkar's convergence theorem, one asks whether deviations of the ASEP height function at speed $N$ can be read off from a large deviation principle for the KPZ fixed point / directed landscape. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Quastel et al. (2024) on *Hydrodynamic large deviations of TASEP* ([DOI](https://doi.org/10.1002/cpa.22233)); and Wu (2026) on *The KPZ equation and the directed landscape* ([DOI](https://doi.org/10.1214/25-aop1788)).
 
 ## 8. Future Work
 
@@ -128,21 +131,23 @@ The precise barrier is a **change-of-measure with matching entropy cost**. One n
 
 ## 9. Key References
 
-- **[Foundational]** C. Kipnis, S. Olla, S. R. S. Varadhan. *Hydrodynamics and large deviation for simple exclusion processes.* Communications on Pure and Applied Mathematics 42 (1989), 115–137.
+- **[Foundational]** C. Kipnis, S. Olla, S. R. S. Varadhan. *Hydrodynamics and large deviation for simple exclusion processes.* Communications on Pure and Applied Mathematics 42 (1989), 115–137. [DOI](https://doi.org/10.1002/cpa.3160420202)
 - **[Foundational]** F. Rezakhanlou. *Hydrodynamic limit for attractive particle systems on $\mathbb{Z}^d$.* Communications in Mathematical Physics 140 (1991), 417–448.
-- **[Foundational]** B. Derrida, J. L. Lebowitz. *Exact large deviation function in the asymmetric exclusion process.* Physical Review Letters 80 (1998), 209–213.
+- **[Foundational]** B. Derrida, J. L. Lebowitz. *Exact large deviation function in the asymmetric exclusion process.* Physical Review Letters 80 (1998), 209–213. [DOI](https://doi.org/10.1103/physrevlett.80.209)
 - **[Foundational]** S. R. S. Varadhan. *Large deviations for the asymmetric simple exclusion process.* In *Stochastic Analysis on Large Scale Interacting Systems*, Advanced Studies in Pure Mathematics 39, Mathematical Society of Japan, 2004, 1–27.
 - **[Foundational]** L. Jensen. *Large deviations of the asymmetric simple exclusion process in one dimension.* Ph.D. thesis, Courant Institute, New York University, 2000.
-- **[SOTA / Recent]** S. Olla, L.-C. Tsai. *Exceedingly large deviations of the totally asymmetric exclusion process.* Electronic Journal of Probability 24 (2019), paper 12.
-- **[SOTA / Recent]** C. A. Tracy, H. Widom. *Asymptotics in ASEP with step initial condition.* Communications in Mathematical Physics 290 (2009), 129–154.
-- **[SOTA / Recent]** G. Amir, I. Corwin, J. Quastel. *Probability distribution of the free energy of the continuum directed random polymer in 1+1 dimensions.* Communications on Pure and Applied Mathematics 64 (2011), 466–537.
+- **[SOTA / Recent]** S. Olla, L.-C. Tsai. *Exceedingly large deviations of the totally asymmetric exclusion process.* Electronic Journal of Probability 24 (2019), paper 12. [DOI](https://doi.org/10.1214/19-ejp278)
+- **[SOTA / Recent]** C. A. Tracy, H. Widom. *Asymptotics in ASEP with step initial condition.* Communications in Mathematical Physics 290 (2009), 129–154. [DOI](https://doi.org/10.1007/s00220-009-0761-0)
+- **[SOTA / Recent]** G. Amir, I. Corwin, J. Quastel. *Probability distribution of the free energy of the continuum directed random polymer in 1+1 dimensions.* Communications on Pure and Applied Mathematics 64 (2011), 466–537. [DOI](https://doi.org/10.1002/cpa.20347)
 - **[SOTA / Recent]** L.-C. Tsai. *Exact lower-tail large deviations of the KPZ equation.* Duke Mathematical Journal 171 (2022), 1879–1922.
-- **[SOTA / Recent]** I. Corwin, P. Ghosal. *Lower tail of the KPZ equation.* Duke Mathematical Journal 169 (2020), 1329–1395.
-- **[SOTA / Recent]** J. Quastel, S. Sarkar. *Convergence of exclusion processes and the KPZ equation to the KPZ fixed point.* Journal of the American Mathematical Society 36 (2023), 251–289.
-- **[Survey]** L. Bertini, A. De Sole, D. Gabrielli, G. Jona-Lasinio, C. Landim. *Macroscopic fluctuation theory.* Reviews of Modern Physics 87 (2015), 593–636.
-- **[Survey]** C. Kipnis, C. Landim. *Scaling Limits of Interacting Particle Systems.* Springer, Grundlehren 320, 1999.
-- **[Survey]** T. M. Liggett. *Stochastic Interacting Systems: Contact, Voter and Exclusion Processes.* Springer, 1999.
-- **[Survey]** I. Corwin. *The Kardar–Parisi–Zhang equation and universality class.* Random Matrices: Theory and Applications 1 (2012), 1130001.
+- **[SOTA / Recent]** I. Corwin, P. Ghosal. *Lower tail of the KPZ equation.* Duke Mathematical Journal 169 (2020), 1329–1395. [DOI](https://doi.org/10.1215/00127094-2019-0079)
+- **[SOTA / Recent]** J. Quastel, S. Sarkar. *Convergence of exclusion processes and the KPZ equation to the KPZ fixed point.* Journal of the American Mathematical Society 36 (2023), 251–289. [DOI](https://doi.org/10.1090/jams/999)
+- **[Survey]** L. Bertini, A. De Sole, D. Gabrielli, G. Jona-Lasinio, C. Landim. *Macroscopic fluctuation theory.* Reviews of Modern Physics 87 (2015), 593–636. [DOI](https://doi.org/10.1103/revmodphys.87.593)
+- **[Survey]** C. Kipnis, C. Landim. *Scaling Limits of Interacting Particle Systems.* Springer, Grundlehren 320, 1999. [DOI](https://doi.org/10.1007/978-3-662-03752-2)
+- **[Survey]** T. M. Liggett. *Stochastic Interacting Systems: Contact, Voter and Exclusion Processes.* Springer, 1999. [DOI](https://doi.org/10.1007/978-3-662-03990-8)
+- **[Survey]** I. Corwin. *The Kardar–Parisi–Zhang equation and universality class.* Random Matrices: Theory and Applications 1 (2012), 1130001. [DOI](https://doi.org/10.1142/9789814449243_0007)
+- **[SOTA]** Jeremy Quastel, Li‐Cheng Tsai. *Hydrodynamic large deviations of TASEP.* 2024. — [DOI](https://doi.org/10.1002/cpa.22233)
+- **[SOTA]** Xuan Wu. *The KPZ equation and the directed landscape.* 2026. — [DOI](https://doi.org/10.1214/25-aop1788)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Restriction Conjecture"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Restriction Conjecture
@@ -109,13 +110,15 @@ a gap of $0.2308$ in the exponent — and the endpoint-adjacent regime is exactl
 
 Concretely, the missing step is a bound of the form: for $R^{-1/2}$-separated wave packets $\{T\}$ with $\\#\{T\ni x\}$ large on a set $Y$, either $Y$ is $\varepsilon$-close to a plane-like or $SL_2$-like configuration (which must then be shown to obey a *better* estimate via lower-dimensional decoupling), or the multilinear estimate applies with no loss. Present arguments prove one horn or the other but not a partition of cases that closes at $p=\frac{2d}{d-1}$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Post-Kakeya reassessment.** Wang–Zahl's 2025 proof of the three-dimensional Kakeya set conjecture, together with their earlier sticky-Kakeya and $SL_2$ structure theorems, is being mined for quantitative $L^p$ consequences. The consensus is that a *maximal-function* strengthening (Kakeya maximal conjecture in $\mathbb{R}^3$ with $R^\varepsilon$ loss) is the realistic next milestone before restriction moves. *(frontier — verify)*
 - **Two-ends Furstenberg inequalities.** Wang–Wu's programme replaces broom counting by Furstenberg-set estimates, reportedly pushing the $\mathbb{R}^3$ exponent below $3+\frac{3}{13}$. *(frontier — verify)*
 - **Decoupling-based approaches.** Bourgain–Demeter $\ell^2$ decoupling gives sharp results for exponential sums and Bochner–Riesz-type problems but is $L^2$-based and cannot alone reach the restriction range; hybrid decoupling/partitioning schemes are the active line.
 - **Higher-dimensional exponents.** Continued refinement of Guth II and Hickman–Rogers via nested polynomial partitioning and transverse equidistribution, chiefly in the MIT, IAS, NYU/Courant, Edinburgh, Bonn and Wisconsin harmonic-analysis groups.
 - **Adjacent settings.** Restriction over finite fields, for fractal measures, for the cone and for degenerate surfaces continue to serve as testbeds where the full conjecture is provable.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Guo et al. (2024) on *The Bochner–Riesz Problem: An Old Approach Revisited* ([DOI](https://doi.org/10.1007/s42543-023-00082-4)); and Basu et al. (2024) on *A stationary set method for estimating oscillatory integrals* ([DOI](https://doi.org/10.4171/jems/1506)).
 
 ## 8. Future Work
 
@@ -143,8 +146,10 @@ Concretely, the missing step is a bound of the form: for $R^{-1/2}$-separated wa
 - **[SOTA]** H. Wang. *A restriction estimate in $\mathbb{R}^3$ using brooms.* Duke Mathematical Journal 171 (2022), 1749–1822.
 - **[SOTA]** H. Wang, J. Zahl. *Volume estimates for unions of convex sets, and the Kakeya set conjecture in three dimensions.* arXiv:2502.17655, 2025.
 - **[Survey]** T. Tao. *Some recent progress on the restriction conjecture.* In *Fourier Analysis and Convexity*, Birkhäuser, 2004, 217–243. [DOI](https://doi.org/10.1007/978-0-8176-8172-2_10)
-- **[Survey]** C. Demeter. *Fourier Restriction, Decoupling, and Applications.* Cambridge Studies in Advanced Mathematics 184, Cambridge University Press, 2020.
+- **[Survey]** C. Demeter. *Fourier Restriction, Decoupling, and Applications.* Cambridge Studies in Advanced Mathematics 184, Cambridge University Press, 2020. [DOI](https://doi.org/10.1017/9781108584401)
 - **[Survey]** B. Stovall. *Waves, spheres, and tubes: a selection of Fourier restriction problems, methods, and applications.* Notices of the AMS 66 (2019), 1013–1022.
+- **[SOTA]** Shaoming Guo, Changkeun Oh, et al.. *The Bochner–Riesz Problem: An Old Approach Revisited.* 2024. — [DOI](https://doi.org/10.1007/s42543-023-00082-4)
+- **[SOTA]** Saugata Basu, Shaoming Guo, et al.. *A stationary set method for estimating oscillatory integrals.* 2024. — [DOI](https://doi.org/10.4171/jems/1506)
 
 ## 10. Worked Example / Concrete Special Case
 

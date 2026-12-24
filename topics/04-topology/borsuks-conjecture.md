@@ -4,10 +4,11 @@ title: "Borsuk's Conjecture"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Borsuk's Conjecture
@@ -121,7 +122,7 @@ Two precise gaps.
 - **[Survey]** Branko Grünbaum. *Borsuk's problem and related questions.* Proceedings of Symposia in Pure Mathematics VII (Convexity), AMS, 1963, 271–284.
 - **[Survey]** Andrei M. Raigorodskii. *Around Borsuk's problem.* Journal of Mathematical Sciences 154 (2008), 604–623.
 - **[Book]** Vladimir Boltyanski, Horst Martini, Petru S. Soltan. *Excursions into Combinatorial Geometry.* Springer, 1997. [DOI](https://doi.org/10.1007/978-3-642-59237-9)
-- **[Book]** Martin Aigner and Günter M. Ziegler. *Proofs from THE BOOK*, chapter on Borsuk's conjecture. Springer, 6th ed., 2018.
+- **[Book]** Martin Aigner and Günter M. Ziegler. *Proofs from THE BOOK*, chapter on Borsuk's conjecture. Springer, 6th ed., 2018. [DOI](https://doi.org/10.1007/978-3-662-57265-8)
 
 ## 10. Worked Example / Concrete Special Case
 

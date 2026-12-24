@@ -4,10 +4,11 @@ title: "Boltzmann Equation Large Data"
 topic: 06-pdes
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Boltzmann Equation Large Data
@@ -92,13 +93,15 @@ The precise missing step: **derive the hydrodynamic bounds**
 $$0 < \rho_0 \le \rho(t,x), \qquad \rho(t,x)\le \rho_1, \qquad T(t,x)\le T_1$$
 *from the conserved quantities alone*, for at least one class of large data. Imbert–Silvestre have shown these bounds are sufficient for full regularity; nobody knows how to produce them. Equivalently, rule out (or exhibit) finite-time concentration of mass or collapse of temperature. This is the exact analogue of the Navier–Stokes gap between Leray solutions and the Ladyzhenskaya–Prodi–Serrin criterion.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Conditional-regularity program** (Imbert, Silvestre, Mouhot, Guillen; Paris–Chicago–Cambridge). Extending the De Giorgi/Schauder theory to the full range $\gamma+2s<0$ (very soft potentials) and to boundary-value problems. Recent work on kinetic Schauder estimates and on the local well-posedness theory of the non-cutoff equation in $L^\infty$-based weighted spaces. *(frontier — verify)* Attempts to close the loop by proving a lower bound on $T$ from entropy dissipation remain unpublished.
 - **Convex-integration non-uniqueness.** Following its success for Euler and Navier–Stokes, several groups are probing whether renormalized Boltzmann solutions admit non-uniqueness constructions; the obstruction is that $f\ge0$ and $H$-decay are rigid constraints. *(frontier — verify)*
 - **Large-data close to hydrodynamics.** Constructing solutions near a local Maxwellian whose fluid fields solve compressible Euler/Navier–Stokes (Guo–Jang–Jiang; Guo–Xiao), transferring the fluid problem's difficulty into kinetic theory.
 - **Boundary effects.** Regularity and decay in non-convex domains, where singularities propagate along grazing characteristics (Guo, Kim, Tonon, Trescases).
 - **Quantitative derivation.** Extending Lanford's short-time validity (Bodineau–Gallagher–Saint-Raymond–Simonella) toward long-time and fluctuation results — relevant because a large-data blow-up would contradict the particle picture.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Henderson et al. (2025) on *Classical solutions of the Boltzmann equation with irregular initial data* ([DOI](https://doi.org/10.24033/asens.2603)); and Villani (2025) on *Fisher Information in Kinetic Theory* ([DOI](https://doi.org/10.1007/978-3-032-11396-2_7)).
 
 ## 8. Future Work
 
@@ -124,6 +127,8 @@ $$0 < \rho_0 \le \rho(t,x), \qquad \rho(t,x)\le \rho_1, \qquad T(t,x)\le T_1$$
 - **[Survey]** C. Villani. *A review of mathematical topics in collisional kinetic theory.* Handbook of Mathematical Fluid Dynamics, Vol. I, North-Holland, 2002, 71–305. [DOI](https://doi.org/10.1016/s1874-5792(02)80004-0)
 - **[Survey]** C. Imbert, L. Silvestre. *Regularity for the Boltzmann equation conditional to macroscopic bounds.* EMS Surveys in Mathematical Sciences 7 (2020), 117–172. [DOI](https://doi.org/10.4171/emss/37)
 - **[Survey]** C. Mouhot. *De Giorgi–Nash–Moser and Hörmander theories: new interplays.* Proceedings of the ICM 2018, Vol. III, 2467–2493. [DOI](https://doi.org/10.1142/9789813272880_0146)
+- **[SOTA]** Christopher Henderson, Stanley Snelson, Andrei Tarfulea. *Classical solutions of the Boltzmann equation with irregular initial data.* 2025. — [DOI](https://doi.org/10.24033/asens.2603)
+- **[SOTA]** Cédric Villani. *Fisher Information in Kinetic Theory.* 2025. — [DOI](https://doi.org/10.1007/978-3-032-11396-2_7)
 
 ## 10. Worked Example / Concrete Special Case
 

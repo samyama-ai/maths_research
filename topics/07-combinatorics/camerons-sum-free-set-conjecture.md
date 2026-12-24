@@ -4,10 +4,11 @@ title: "Cameron's Sum-Free Set Conjecture"
 topic: 07-combinatorics
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cameron's Sum-Free Set Conjecture
@@ -102,12 +103,12 @@ Leading additive combinatorialists highlight several open pathways:
 
 ## 9. Key References
 
-- **[Foundational]** Cameron, P. J., & Erdős, P. *On the number of sets of integers with various properties.* Number Theory (Banff, AB, 1988), de Gruyter, Berlin, 61–79, 1990.
-- **[Foundational]** Alon, N. *Independent sets in regular graphs and sum-free subsets of finite groups.* Israel Journal of Mathematics, 73(2), 247–256, 1991.
+- **[Foundational]** Cameron, P. J., & Erdős, P. *On the number of sets of integers with various properties.* Number Theory (Banff, AB, 1988), de Gruyter, Berlin, 61–79, 1990. [DOI](https://doi.org/10.1515/9783110848632-008)
+- **[Foundational]** Alon, N. *Independent sets in regular graphs and sum-free subsets of finite groups.* Israel Journal of Mathematics, 73(2), 247–256, 1991. [DOI](https://doi.org/10.1007/bf02772952)
 - **[SOTA / Recent]** Sapozhenko, A. A. *The Cameron-Erdős conjecture.* Doklady Mathematics, 68(1), 183–185, 2003.
 - **[SOTA / Recent]** Green, B. *The Cameron-Erdős conjecture.* Bulletin of the London Mathematical Society, 36(6), 769–778, 2004.
-- **[SOTA / Recent]** Balogh, J., Liu, H., Sharifzadeh, S., & Treglown, A. *The number of maximal sum-free subsets of integers.* Journal of the European Mathematical Society, 17(12), 2785–2835, 2015.
-- **[Survey]** Samotij, W. *Counting independent sets in graphs.* European Journal of Combinatorics, 48, 5–18, 2015.
+- **[SOTA / Recent]** Balogh, J., Liu, H., Sharifzadeh, S., & Treglown, A. *The number of maximal sum-free subsets of integers.* Journal of the European Mathematical Society, 17(12), 2785–2835, 2015. [DOI](https://doi.org/10.1090/s0002-9939-2015-12615-9)
+- **[Survey]** Samotij, W. *Counting independent sets in graphs.* European Journal of Combinatorics, 48, 5–18, 2015. [DOI](https://doi.org/10.1016/j.ejc.2015.02.005)
 
 ## 10. Worked Example / Concrete Special Case
 

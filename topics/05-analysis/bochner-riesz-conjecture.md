@@ -4,10 +4,11 @@ title: "Bochner-Riesz Conjecture"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bochner-Riesz Conjecture
@@ -88,13 +89,15 @@ where $p_{\text{known}}(n)$ is the current SOTA threshold ($p_{\text{known}}(3)\
 $$\Bigl\| \sum_{\theta} f_\theta \Bigr\|_{L^p(\mathbb{R}^n)} \lesssim_\varepsilon R^{\varepsilon}\Bigl(\sum_\theta \|f_\theta\|_{L^p}^p\Bigr)^{1/p}, \qquad p>\tfrac{2n}{n-1},$$
 for wave packets $f_\theta$ adapted to $R^{-1/2}$-caps $\theta\subset S^{n-1}$ — i.e. show that $R^{1/2}$-scale tubes pointing in $R^{(n-1)/2}$ distinct directions cannot concentrate more than the Kakeya bound permits, and do so with $L^p$ (not $L^2$) summation across dyadic annuli. The last step, dyadic summation without $\log R$ loss, is precisely Stein's square-function conjecture.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Polynomial method / decoupling school** (Guth, Hickman, Iliopoulou, Zahl, Wang, R. Zhang, S. Wu, Oh, Guo — MIT, NYU, UBC, Wisconsin, Berkeley/IAS). Broom arguments and refined transversality continue to nibble at $\mathbb{R}^3$.
 - **Kakeya in $\mathbb{R}^3$.** Wang–Zahl's proof of the three-dimensional Kakeya set conjecture (2025) removes the Kakeya obstruction in $n=3$ and is being tested as input to sticky/structural arguments for BR. It does **not** immediately yield BR, since BR needs the quantitative maximal-function and multi-scale forms. *(frontier — verify)*
 - **Square-function revival.** The Guo–Oh–Wang–Wu–Zhang programme argues that Stein's 1970s square-function route, combined with modern decoupling, is a more efficient converter of geometric input into BR bounds than the restriction route.
 - **Variable-coefficient and manifold analogues.** Bochner–Riesz for the Laplace–Beltrami operator on compact manifolds (Sogge, Seeger); known counterexamples of Bourgain and of Minicozzi–Sogge show the flat conjecture's range can fail in the variable-coefficient setting, sharpening what is special about $S^{n-1}$.
 - **Maximal and a.e.-convergence forms.** The maximal Bochner–Riesz conjecture (a.e. convergence of $S_R^\delta f$) remains open even in $\mathbb{R}^2$ for $p<2$ below Tao's range.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2025) on *Oscillatory Integral Operators and Variable Schrödinger Propagators: Beyond the Universal Estimates* ([DOI](https://doi.org/10.1007/s00039-025-00724-y)); and Wang et al. (2025) on *Sticky Kakeya sets and the sticky Kakeya conjecture* ([DOI](https://doi.org/10.1090/jams/1067)).
 
 ## 8. Future Work
 
@@ -121,9 +124,11 @@ for wave packets $f_\theta$ adapted to $R^{-1/2}$-caps $\theta\subset S^{n-1}$ �
 - **[SOTA / Recent]** L. Guth, J. Hickman, M. Iliopoulou. *Sharp estimates for oscillatory integral operators via polynomial partitioning.* Acta Mathematica, 223 (2019), 251–376. [DOI](https://doi.org/10.4310/acta.2019.v223.n2.a2)
 - **[SOTA / Recent]** L. Guth, H. Wang, R. Zhang. *A sharp square function estimate for the cone in $\mathbb{R}^3$.* Annals of Mathematics, 192 (2020), 551–581. [DOI](https://doi.org/10.4007/annals.2020.192.2.6)
 - **[SOTA / Recent]** H. Wang. *A restriction estimate in $\mathbb{R}^3$ using brooms.* Duke Mathematical Journal, 171 (2022), 1749–1822.
-- **[SOTA / Recent]** S. Guo, C. Oh, H. Wang, S. Wu, R. Zhang. *The Bochner–Riesz problem: an old approach revisited.* Peking Mathematical Journal, 2022.
+- **[SOTA / Recent]** S. Guo, C. Oh, H. Wang, S. Wu, R. Zhang. *The Bochner–Riesz problem: an old approach revisited.* Peking Mathematical Journal, 2022. [DOI](https://doi.org/10.1007/s42543-023-00082-4)
 - **[Survey]** T. Tao. *Recent progress on the restriction conjecture.* In *Fourier Analysis and Convexity*, Birkhäuser, 2004. [DOI](https://doi.org/10.1007/978-0-8176-8172-2_10)
-- **[Survey]** C. D. Sogge. *Fourier Integrals in Classical Analysis.* 2nd ed., Cambridge University Press, 2017.
+- **[Survey]** C. D. Sogge. *Fourier Integrals in Classical Analysis.* 2nd ed., Cambridge University Press, 2017. [DOI](https://doi.org/10.1017/9781316341186)
+- **[SOTA]** Mingfeng Chen, Shengwen Gan, et al.. *Oscillatory Integral Operators and Variable Schrödinger Propagators: Beyond the Universal Estimates.* 2025. — [DOI](https://doi.org/10.1007/s00039-025-00724-y)
+- **[SOTA]** Hong Wang, Joshua Zahl. *Sticky Kakeya sets and the sticky Kakeya conjecture.* 2025. — [DOI](https://doi.org/10.1090/jams/1067)
 
 ## 10. Worked Example / Concrete Special Case
 

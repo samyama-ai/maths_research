@@ -4,10 +4,11 @@ title: "Berkeley Cardinals Consistency"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Berkeley Cardinals Consistency
@@ -90,7 +91,7 @@ Unproven: any statement connecting (c) to (a)/(b) at the level of Reinhardt or a
 
 Nobody has an approach that plausibly spans this gap. The interval $[V_{\lambda+2}\text{-embeddings}, \ \text{Reinhardt}]$ is entirely untouched.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Goldberg (Berkeley / UC Berkeley).** The programme of extracting Kunen-style contradictions from weak choice fragments and parity/definability phenomena; *Even ordinals and the Kunen inconsistency* (Journal of Mathematical Logic, 2023) shows the Kunen argument admits $\mathrm{ZF}$-side leverage via the "even ordinals" hypothesis. Continued work on $\mathrm{ZF}$ ultrafilter theory (the Ultrapower Axiom recast without choice) *(frontier — verify)*.
 - **Schlutzenberg (Münster/Bristol).** Extenders and rank-to-rank embeddings under $\mathrm{ZF}$; non-definability of Reinhardt embeddings; iterates of $V$. The Goldberg–Schlutzenberg work on periodicity in the cumulative hierarchy explains why $V_{\lambda+n}$ embeddings behave differently for even and odd $n$ — a structural reason the $\mathrm{ZFC}$/$\mathrm{ZF}$ boundary sits where it does *(frontier — verify)*.
@@ -98,6 +99,8 @@ Nobody has an approach that plausibly spans this gap. The interval $[V_{\lambda+
 - **Usuba (Waseda).** Ground-model and Löwenheim–Skolem-type theorems in $\mathrm{ZF}$ with choiceless cardinals, constraining how a Berkeley cardinal can arise in a forcing extension.
 - **Cutolo (Napoli).** $L(V_{\delta+1})$ structure theory under Berkeley $\delta$: determinacy-like consequences and the search for an analogue of $\mathrm{AD}^{L(\mathbb{R})}$.
 - **Woodin's Ultimate-$L$ programme** supplies the philosophical stakes: if the Ultimate-$L$ conjecture holds, choiceless cardinals cannot exist in $V$; a consistency proof for Berkeley cardinals would falsify the programme's maximality picture.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Schlutzenberg (2024) on *Extenders under ZF and constructibility of rank-to-rank embeddings* ([DOI](https://doi.org/10.4064/fm5-4-2024)); and Jeon et al. (2024) on *VERY LARGE SET AXIOMS OVER CONSTRUCTIVE SET THEORIES* ([DOI](https://doi.org/10.1017/bsl.2024.8)).
 
 ## 8. Future Work
 
@@ -109,16 +112,18 @@ Nobody has an approach that plausibly spans this gap. The interval $[V_{\lambda+
 
 ## 9. Key References
 
-- **[Foundational]** Kenneth Kunen. *Elementary embeddings and infinitary combinatorics.* Journal of Symbolic Logic 36(3), 407–413, 1971.
-- **[Foundational]** William N. Reinhardt. *Remarks on reflection principles, large cardinals, and elementary embeddings.* In Axiomatic Set Theory, Proceedings of Symposia in Pure Mathematics 13, Part 2, American Mathematical Society, 189–205, 1974.
-- **[SOTA]** Joan Bagaria, Peter Koellner, W. Hugh Woodin. *Large cardinals beyond choice.* Bulletin of Symbolic Logic 25(3), 283–318, 2019.
+- **[Foundational]** Kenneth Kunen. *Elementary embeddings and infinitary combinatorics.* Journal of Symbolic Logic 36(3), 407–413, 1971. [DOI](https://doi.org/10.2307/2269948)
+- **[Foundational]** William N. Reinhardt. *Remarks on reflection principles, large cardinals, and elementary embeddings.* In Axiomatic Set Theory, Proceedings of Symposia in Pure Mathematics 13, Part 2, American Mathematical Society, 189–205, 1974. [DOI](https://doi.org/10.1090/pspum/013.2/0401475)
+- **[SOTA]** Joan Bagaria, Peter Koellner, W. Hugh Woodin. *Large cardinals beyond choice.* Bulletin of Symbolic Logic 25(3), 283–318, 2019. [DOI](https://doi.org/10.1017/bsl.2019.28)
 - **[Foundational]** Akira Suzuki. *No elementary embedding from $V$ into $V$ is definable from parameters.* Journal of Symbolic Logic 64(4), 1591–1594, 1999.
 - **[SOTA / Recent]** Farmer Schlutzenberg. *On the consistency of ZF with an elementary embedding from $V_{\lambda+2}$ into $V_{\lambda+2}$.* Preprint / Journal of Mathematical Logic, 2020–2024.
 - **[SOTA / Recent]** Gabriel Goldberg. *Even ordinals and the Kunen inconsistency.* Journal of Mathematical Logic, 2023.
 - **[Recent]** Raffaella Cutolo. *Berkeley cardinals and the structure of $L(V_{\delta+1})$.* Journal of Symbolic Logic 83(4), 1457–1476, 2018.
-- **[Recent]** Joel David Hamkins, Greg Kirmayer, Norman Lewis Perlmutter. *Generalizations of the Kunen inconsistency.* Annals of Pure and Applied Logic 163(12), 1872–1890, 2012.
-- **[Context]** W. Hugh Woodin. *Suitable extender models I.* Journal of Mathematical Logic 10(1–2), 101–339, 2010.
+- **[Recent]** Joel David Hamkins, Greg Kirmayer, Norman Lewis Perlmutter. *Generalizations of the Kunen inconsistency.* Annals of Pure and Applied Logic 163(12), 1872–1890, 2012. [DOI](https://doi.org/10.1016/j.apal.2012.06.001)
+- **[Context]** W. Hugh Woodin. *Suitable extender models I.* Journal of Mathematical Logic 10(1–2), 101–339, 2010. [DOI](https://doi.org/10.1142/s021906131000095x)
 - **[Survey]** Akihiro Kanamori. *The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings.* 2nd edition, Springer, 2003.
+- **[SOTA]** Farmer Schlutzenberg. *Extenders under ZF and constructibility of rank-to-rank embeddings.* 2024. — [DOI](https://doi.org/10.4064/fm5-4-2024)
+- **[SOTA]** Hanul Jeon, Richard Matthews. *VERY LARGE SET AXIOMS OVER CONSTRUCTIVE SET THEORIES.* 2024. — [DOI](https://doi.org/10.1017/bsl.2024.8)
 
 ## 10. Worked Example / Concrete Special Case
 

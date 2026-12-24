@@ -4,10 +4,11 @@ title: "Fractional Laplacian Regularity"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Fractional Laplacian Regularity
@@ -105,7 +106,7 @@ Specifically:
 - The parabolic theory is considerably less complete than the elliptic theory. Time-dependent fractional operators $(\partial_t + (-\Delta)^s)u = 0$ in bounded domains pose severe technical gaps regarding the initial-boundary compatibility conditions for higher-order regularity.
 - Moving from $C^{1,1}$ domains to Lipschitz domains limits the application of distance-function quotients. The precise trace spaces and boundary trace behavior for $s$-harmonic functions on Lipschitz boundaries are not fully characterized for all $s \in (0,1)$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Active research in the mid-2020s has bifurcated into a few prominent directions:
 
@@ -113,6 +114,8 @@ Active research in the mid-2020s has bifurcated into a few prominent directions:
 - **Variable Order Operators:** Equations where the order of the fractional derivative depends on spatial position, $(-\Delta)^{s(x)}$, are actively studied for applications in anomalous diffusion where the medium's porosity changes.
 - **Fractional Free Boundaries:** The complete generic regularity of the free boundary in the obstacle problem for all $s \in (0,1)$ in high dimensions ($n \ge 4$) remains intensely studied by the schools surrounding Figalli, Ros-Oton, and Serra.
 - **Connections to Fluid Dynamics:** Fractional operators appear prominently in the Surface Quasi-Geostrophic (SQG) equation. Regularity of solutions for the critically dissipative SQG is known, but the boundary behavior for SQG in bounded domains remains an active point of attack.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Fernández‐Real et al. (2024) on *Integro-Differential Elliptic Equations* ([DOI](https://doi.org/10.1007/978-3-031-54242-8)).
 
 ## 8. Future Work
 
@@ -126,7 +129,8 @@ Another identified pathway is integrating fractional regularity with geometric m
 - **[Foundational]** Caffarelli, L., & Silvestre, L. *Regularity theory for fully nonlinear integro-differential equations.* Communications on Pure and Applied Mathematics, 62(5), 2009. [DOI](https://doi.org/10.1002/cpa.20274)
 - **[SOTA / Recent]** Ros-Oton, X., & Serra, J. *The Dirichlet problem for the fractional Laplacian: regularity up to the boundary.* Journal de Mathématiques Pures et Appliquées, 101(3), 2014. [DOI](https://doi.org/10.1016/j.matpur.2013.06.003)
 - **[SOTA / Recent]** Figalli, A., Ros-Oton, X., & Serra, J. *Generic regularity of free boundaries for the obstacle problem.* Publications Mathématiques de l'IHÉS, 132, 2020. [DOI](https://doi.org/10.1007/s10240-020-00119-9)
-- **[Survey]** Bucur, C., & Valdinoci, E. *Nonlocal Diffusion and Applications.* Lecture Notes of the Unione Matematica Italiana, Springer, 2016.
+- **[Survey]** Bucur, C., & Valdinoci, E. *Nonlocal Diffusion and Applications.* Lecture Notes of the Unione Matematica Italiana, Springer, 2016. [DOI](https://doi.org/10.1007/978-3-319-28739-3)
+- **[SOTA]** Xavier Fernández‐Real, Xavier Ros‐Oton. *Integro-Differential Elliptic Equations.* 2024. — [DOI](https://doi.org/10.1007/978-3-031-54242-8)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Chebyshev's Bias and Prime Race Densities"
 topic: 01-number-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Chebyshev's Bias and Prime Race Densities
@@ -92,13 +93,15 @@ Proven: everything, *given* GRH$_q$ + LI (Section 4). Unproven: any of it withou
 
 A disproof would need a demonstrated linear relation among zero ordinates, or an off-line zero — neither is expected.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Bias for general $L$-functions and Galois extensions.** Devin's framework (2020) axiomatizes Chebyshev bias for analytic $L$-functions; Fiorilli–Jouve extend to Frobenius distributions in families of Galois extensions, where the bias constant is governed by the second moment of characters of the Galois group. Active at Orsay, Montréal (UdeM/UBC), and York.
 - **Weakening LI.** Ongoing work replaces LI by "self-sufficient zeros" or by measure-theoretic genericity in families, aiming at density statements valid for almost all $q$. *(frontier — verify)*
 - **Function-field models.** Unconditional computation of bias for families of hyperelliptic curves over $\mathbb{F}_q$, using Katz–Sarnak equidistribution to replace LI by a monodromy statement — the most promising route to *unconditional* prime-race theorems in any setting. *(frontier — verify)*
 - **Biases beyond primes.** Analogues for sums of two squares, for ranks of elliptic curves in families (Sarnak's letter to Mazur on $\tau(p)$ and rank bias), and for Sato–Tate-type statistics.
 - **Numerics.** High-precision evaluation of $\delta(q;a_1,\dots,a_r)$ for $r\ge4$ and large $q$, testing the Fiorilli–Martin asymptotic in the transition range $r\asymp\log q$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Martin et al. (2025) on *An annotated bibliography for comparative prime number theory* ([DOI](https://doi.org/10.1016/j.exmath.2024.125644)); and Leung (2026) on *Joint distribution of primes in multiple short intervals* ([DOI](https://doi.org/10.1016/j.aim.2026.110847)).
 
 ## 8. Future Work
 
@@ -113,19 +116,21 @@ A disproof would need a demonstrated linear relation among zero ordinates, or an
 - **[Foundational]** P. L. Chebyshev. *Lettre de M. le professeur Tchébychev à M. Fuss.* Bull. Classe Phys. Acad. Imp. Sci. St. Pétersbourg 11 (1853), 208.
 - **[Foundational]** J. E. Littlewood. *Sur la distribution des nombres premiers.* C. R. Acad. Sci. Paris 158 (1914), 1869–1872.
 - **[Foundational]** E. Landau. *Über einige ältere Vermutungen und Behauptungen in der Primzahltheorie.* Math. Z. 1 (1918), 1–24 and 213–219.
-- **[Foundational]** S. Knapowski, P. Turán. *Comparative prime-number theory I.* Acta Math. Acad. Sci. Hungar. 13 (1962), 299–314.
-- **[SOTA]** M. Rubinstein, P. Sarnak. *Chebyshev's bias.* Experimental Mathematics 3 (1994), 173–197.
+- **[Foundational]** S. Knapowski, P. Turán. *Comparative prime-number theory I.* Acta Math. Acad. Sci. Hungar. 13 (1962), 299–314. [DOI](https://doi.org/10.1007/bf02020796)
+- **[SOTA]** M. Rubinstein, P. Sarnak. *Chebyshev's bias.* Experimental Mathematics 3 (1994), 173–197. [DOI](https://doi.org/10.1080/10586458.1994.10504289)
 - **[SOTA]** J. Kaczorowski. *On the Shanks–Rényi race problem.* Acta Arithmetica 74 (1996), 31–46.
 - **[SOTA]** A. Feuerverger, G. Martin. *Biases in the Shanks–Rényi prime number race.* Experimental Mathematics 9 (2000), 535–570.
 - **[SOTA]** C. Bays, R. H. Hudson. *A new bound for the smallest $x$ with $\pi(x)>\operatorname{li}(x)$.* Mathematics of Computation 69 (2000), 1285–1296.
 - **[SOTA]** K. Ford, S. Konyagin. *The prime number race and zeros of L-functions off the critical line.* Duke Mathematical Journal 113 (2002), 313–330.
 - **[SOTA]** Y. Lamzouri. *The Shanks–Rényi prime number race with many contestants.* Mathematical Research Letters 19 (2012), 649–666.
 - **[SOTA]** D. Fiorilli, G. Martin. *Inequities in the Shanks–Rényi prime number race: an asymptotic formula for the densities.* Journal für die reine und angewandte Mathematik 676 (2013), 121–212.
-- **[SOTA]** D. Fiorilli. *Highly biased prime number races.* Algebra & Number Theory 8 (2014), 1733–1767.
-- **[Recent]** K. Ford, A. Harper, Y. Lamzouri. *Extreme biases in prime number races with many contestants.* Mathematische Annalen 374 (2019), 517–551.
-- **[Recent]** G. Martin, N. Ng. *Inclusive prime number races.* Transactions of the American Mathematical Society 373 (2020), 3561–3607.
+- **[SOTA]** D. Fiorilli. *Highly biased prime number races.* Algebra & Number Theory 8 (2014), 1733–1767. [DOI](https://doi.org/10.2140/ant.2014.8.1733)
+- **[Recent]** K. Ford, A. Harper, Y. Lamzouri. *Extreme biases in prime number races with many contestants.* Mathematische Annalen 374 (2019), 517–551. [DOI](https://doi.org/10.1007/s00208-019-01810-x)
+- **[Recent]** G. Martin, N. Ng. *Inclusive prime number races.* Transactions of the American Mathematical Society 373 (2020), 3561–3607. [DOI](https://doi.org/10.1090/tran/7996)
 - **[Recent]** L. Devin. *Chebyshev's bias for analytic L-functions.* Mathematical Proceedings of the Cambridge Philosophical Society 169 (2020), 103–140.
 - **[Survey]** A. Granville, G. Martin. *Prime number races.* American Mathematical Monthly 113 (2006), 1–33.
+- **[SOTA]** Greg Martin, Pu Justin Scarfy Yang, et al.. *An annotated bibliography for comparative prime number theory.* 2025. — [DOI](https://doi.org/10.1016/j.exmath.2024.125644)
+- **[SOTA]** Sun‐Kai Leung. *Joint distribution of primes in multiple short intervals.* 2026. — [DOI](https://doi.org/10.1016/j.aim.2026.110847)
 
 ## 10. Worked Example / Concrete Special Case
 

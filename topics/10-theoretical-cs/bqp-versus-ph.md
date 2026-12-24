@@ -4,10 +4,11 @@ title: "BQP versus PH"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # BQP versus PH
@@ -101,13 +102,15 @@ The gap is the passage from **query complexity with a promise** to **uniform com
 
 Concretely, one must (i) instantiate the Forrelation oracle with an explicit pseudorandom object whose Fourier-analytic indistinguishability from the Forrelation distribution can be *proved* against $\mathsf{PH}$, and (ii) do so without an oracle, i.e. prove an unconditional $\mathsf{PH}$ lower bound. Step (ii) alone would resolve $\mathsf{P}\ne\mathsf{NP}$. In the containment direction, the missing step is a quantifier-bounded simulation of amplitude cancellation: a $\Sigma_k^{\mathrm p}$ predicate certifying $|\langle 1|U_C|x,0^m\rangle|^2 \ge 2/3$ for constant $k$, where every known certificate needs approximate counting nested to depth $\mathrm{poly}(n)$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Aaronson–Ambainis conjecture.** Progress on special cases: symmetric polynomials, low-degree/block-multilinear forms, and the "one influential variable" version for degree $2$. Full resolution remains open; groups at UT Austin (Aaronson), Waterloo/IQC, and Tel Aviv (Tal) are active. Partial results via hypercontractivity and Fourier-growth machinery continue to appear. *(frontier — verify)*
 - **Fourier growth of stronger circuit classes.** Extending Tal-style $L_1$ bounds beyond $\mathsf{AC}^0$ — to $\mathsf{AC}^0[\oplus]$, low-depth decision trees of parities, and branching programs — with the goal of separating $\mathsf{BQP}$ from richer relativized classes. This is the most active technical front. *(frontier — verify)*
 - **Oracle "acrobatics."** Following Aaronson–Ingram–Kretschmer, constructing oracles that decouple $\mathsf{BQP}$ from $\mathsf{QCMA}$, $\mathsf{QMA}$, $\mathsf{SZK}$, and $\mathsf{PH}$ simultaneously, mapping which combinations of relativized facts are jointly realizable.
 - **Quantum-classical separations from cryptography.** Kretschmer's line on pseudorandom quantum states and oracle-based quantum advantage without $\mathsf{P}\ne\mathsf{NP}$; relatedly, classically-verifiable quantum advantage (Brakerski–Christiano–Mahadev–Vazirani–Vidick) as evidence that $\mathsf{BQP}$ contains problems with no short classical certificates.
 - **Sampling-based collapse arguments.** Sharpening Aaronson–Arkhipov to *approximate* sampling under the Permanent-of-Gaussians and anticoncentration conjectures; Fefferman–Umans's Quantum Fourier Sampling gives an alternative route via $\\#\mathsf P$-hardness of a Fourier-coefficient gap.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Abbas et al. (2024) on *Challenges and opportunities in quantum optimization* ([DOI](https://doi.org/10.1038/s42254-024-00770-9)); and Yamakawa et al. (2024) on *Verifiable Quantum Advantage without Structure* ([DOI](https://doi.org/10.1145/3658665)).
 
 ## 8. Future Work
 
@@ -119,23 +122,25 @@ Concretely, one must (i) instantiate the Forrelation oracle with an explicit pse
 
 ## 9. Key References
 
-- **[Foundational]** E. Bernstein, U. Vazirani. *Quantum Complexity Theory.* SIAM Journal on Computing 26(5):1411–1473, 1997 (STOC 1993).
-- **[Foundational]** L. Adleman, J. DeMarrais, M.-D. Huang. *Quantum Computability.* SIAM Journal on Computing 26(5):1524–1540, 1997.
-- **[Foundational]** L. Fortnow, J. Rogers. *Complexity Limitations on Quantum Computation.* Journal of Computer and System Sciences 59(2):240–252, 1999.
-- **[Foundational]** S. Toda. *PP is as Hard as the Polynomial-Time Hierarchy.* SIAM Journal on Computing 20(5):865–877, 1991.
-- **[Foundational]** C. Bennett, E. Bernstein, G. Brassard, U. Vazirani. *Strengths and Weaknesses of Quantum Computing.* SIAM Journal on Computing 26(5):1510–1523, 1997.
-- **[Foundational]** S. Aaronson. *BQP and the Polynomial Hierarchy.* Proc. 42nd ACM Symposium on Theory of Computing (STOC), 141–150, 2010.
-- **[SOTA / Recent]** R. Raz, A. Tal. *Oracle Separation of BQP and PH.* Proc. 51st STOC, 13–23, 2019; Journal of the ACM 69(4), Article 30, 2022.
-- **[SOTA / Recent]** A. Tal. *Tight Bounds on the Fourier Spectrum of AC0.* Proc. 32nd Computational Complexity Conference (CCC), 15:1–15:31, 2017.
+- **[Foundational]** E. Bernstein, U. Vazirani. *Quantum Complexity Theory.* SIAM Journal on Computing 26(5):1411–1473, 1997 (STOC 1993). [DOI](https://doi.org/10.1145/167088.167097)
+- **[Foundational]** L. Adleman, J. DeMarrais, M.-D. Huang. *Quantum Computability.* SIAM Journal on Computing 26(5):1524–1540, 1997. [DOI](https://doi.org/10.1137/s0097539795293639)
+- **[Foundational]** L. Fortnow, J. Rogers. *Complexity Limitations on Quantum Computation.* Journal of Computer and System Sciences 59(2):240–252, 1999. [DOI](https://doi.org/10.1109/ccc.1998.694606)
+- **[Foundational]** S. Toda. *PP is as Hard as the Polynomial-Time Hierarchy.* SIAM Journal on Computing 20(5):865–877, 1991. [DOI](https://doi.org/10.1137/0220053)
+- **[Foundational]** C. Bennett, E. Bernstein, G. Brassard, U. Vazirani. *Strengths and Weaknesses of Quantum Computing.* SIAM Journal on Computing 26(5):1510–1523, 1997. [DOI](https://doi.org/10.1137/s0097539796300933)
+- **[Foundational]** S. Aaronson. *BQP and the Polynomial Hierarchy.* Proc. 42nd ACM Symposium on Theory of Computing (STOC), 141–150, 2010. [DOI](https://doi.org/10.1145/1806689.1806711)
+- **[SOTA / Recent]** R. Raz, A. Tal. *Oracle Separation of BQP and PH.* Proc. 51st STOC, 13–23, 2019; Journal of the ACM 69(4), Article 30, 2022. [DOI](https://doi.org/10.1145/3530258)
+- **[SOTA / Recent]** A. Tal. *Tight Bounds on the Fourier Spectrum of AC0.* Proc. 32nd Computational Complexity Conference (CCC), 15:1–15:31, 2017. [DOI](https://doi.org/10.4230/lipics.ccc.2017.15)
 - **[SOTA / Recent]** S. Aaronson, A. Ambainis. *Forrelation: A Problem That Optimally Separates Quantum from Classical Computing.* SIAM Journal on Computing 47(3):982–1038, 2018 (STOC 2015).
-- **[SOTA / Recent]** N. Bansal, M. Sinha. *k-Forrelation Optimally Separates Quantum and Classical Query Complexity.* Proc. 53rd STOC, 1303–1316, 2021.
-- **[SOTA / Recent]** A. Sherstov, A. Storozhenko, P. Wu. *An Optimal Separation of Randomized and Quantum Query Complexity.* Proc. 53rd STOC, 1289–1302, 2021.
-- **[SOTA / Recent]** S. Aaronson, D. Ingram, W. Kretschmer. *The Acrobatics of BQP.* Proc. 37th CCC, 20:1–20:17, 2022.
-- **[SOTA / Recent]** S. Aaronson, A. Arkhipov. *The Computational Complexity of Linear Optics.* Theory of Computing 9(4):143–252, 2013.
+- **[SOTA / Recent]** N. Bansal, M. Sinha. *k-Forrelation Optimally Separates Quantum and Classical Query Complexity.* Proc. 53rd STOC, 1303–1316, 2021. [DOI](https://doi.org/10.1145/3406325.3451040)
+- **[SOTA / Recent]** A. Sherstov, A. Storozhenko, P. Wu. *An Optimal Separation of Randomized and Quantum Query Complexity.* Proc. 53rd STOC, 1289–1302, 2021. [DOI](https://doi.org/10.1137/22m1468943)
+- **[SOTA / Recent]** S. Aaronson, D. Ingram, W. Kretschmer. *The Acrobatics of BQP.* Proc. 37th CCC, 20:1–20:17, 2022. [DOI](https://doi.org/10.4230/lipics.ccc.2022.20)
+- **[SOTA / Recent]** S. Aaronson, A. Arkhipov. *The Computational Complexity of Linear Optics.* Theory of Computing 9(4):143–252, 2013. [DOI](https://doi.org/10.1145/1993636.1993682)
 - **[SOTA / Recent]** B. Fefferman, C. Umans. *The Power of Quantum Fourier Sampling.* Proc. 11th Conference on the Theory of Quantum Computation, Communication and Cryptography (TQC), 2016.
 - **[Survey]** S. Aaronson, A. Ambainis. *The Need for Structure in Quantum Speedups.* Theory of Computing 10(6):133–166, 2014.
-- **[Survey]** J. Watrous. *Quantum Computational Complexity.* In *Encyclopedia of Complexity and Systems Science*, Springer, 2009.
+- **[Survey]** J. Watrous. *Quantum Computational Complexity.* In *Encyclopedia of Complexity and Systems Science*, Springer, 2009. [DOI](https://doi.org/10.1007/978-0-387-30440-3_428)
 - **[Survey]** S. Arora, B. Barak. *Computational Complexity: A Modern Approach.* Cambridge University Press, 2009 (Chapters 5, 10, 17).
+- **[SOTA]** Amira Abbas, Andris Ambainis, et al.. *Challenges and opportunities in quantum optimization.* 2024. — [DOI](https://doi.org/10.1038/s42254-024-00770-9)
+- **[SOTA]** Takashi Yamakawa, Mark Zhandry. *Verifiable Quantum Advantage without Structure.* 2024. — [DOI](https://doi.org/10.1145/3658665)
 
 ## 10. Worked Example / Concrete Special Case
 

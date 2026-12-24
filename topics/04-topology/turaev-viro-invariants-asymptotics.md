@@ -4,10 +4,11 @@ title: "Turaev-Viro Invariants Asymptotics"
 topic: 04-topology
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Turaev-Viro Invariants Asymptotics
@@ -79,7 +80,7 @@ General structural results: $l_{TV}$ is additive under connected sums and gluing
 
 Every proven case comes with a *preferred geometric decomposition* — into ideal regular octahedra or into a single explicitly analysable surgery — for which the state sum degenerates to a one- or two-variable oscillating integral. The general conjecture asks for the same conclusion from an *arbitrary* triangulation, where the potential has as many variables as edges. The precise missing step: a uniform saddle-point theorem for the multivariable quantum $6j$ potential showing that (a) the maximum of the real part of the potential over the admissibility polytope equals $\mathrm{Vol}(M)/2$, and (b) it is attained at the colouring corresponding to the complete hyperbolic structure, with a non-degenerate Hessian. Equivalently: a "geometric convergence" statement that the discrete variational problem defined by $6j$-symbol volumes converges to the Rivin/Casson volume functional on hyperbolic structures.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Asymptotic expansions with $1$-loop terms.** Wong–Yang and Ohtsuki push beyond the leading exponential to the conjectured refined form $TV_r(M)\sim C\,r^{a}e^{\,r\mathrm{Vol}/4\pi}$, identifying $C$ with adjoint Reidemeister torsion. *(frontier — verify)*
 - **Discrete Fourier transform / deeply truncated tetrahedra** (Belletti–Yang, Bordeaux–Texas A&M): a uniform integral representation of $6j$-symbols valid across colouring regimes, aimed at removing the octahedral restriction.
@@ -87,6 +88,8 @@ Every proven case comes with a *preferred geometric decomposition* — into idea
 - **Gromov-norm program** (Detcherry, Dijon; Kalfagianni, Michigan State): proving $l_{TV}(M)=v_3\|M\|$ for all $M$ — a weaker but structurally robust statement invariant under JSJ decomposition.
 - **Skein-theoretic positivity** (Frohman–Kania-Bartoszyńska–Lê): unicity of skein-algebra representations at roots of unity, giving representation-theoretic sources for the exponential terms.
 - **Physics input**: the $3d$–$3d$ correspondence identifies the growth rate with the $S^3_b$ partition function of $T[M]$; Gang–Yamazaki-type computations agree numerically. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Detcherry et al. (2025) on *Kauffman bracket skein modules of small 3-manifolds* ([DOI](https://doi.org/10.1016/j.aim.2025.110169)).
 
 ## 8. Future Work
 
@@ -107,11 +110,12 @@ Every proven case comes with a *preferred geometric decomposition* — into idea
 - **[SOTA]** R. Detcherry, E. Kalfagianni, T. Yang. *Turaev–Viro invariants, colored Jones polynomials and volume.* Quantum Topology 9 (2018), 775–813. [DOI](https://doi.org/10.4171/qt/120)
 - **[SOTA]** R. Detcherry, E. Kalfagianni. *Gromov norm and Turaev–Viro invariants of $3$-manifolds.* Annales Scientifiques de l'École Normale Supérieure 53 (2020), 1363–1391. [DOI](https://doi.org/10.24033/asens.2449)
 - **[SOTA]** T. Ohtsuki. *On the asymptotic expansion of the quantum $SU(2)$ invariant at $q=\exp(4\pi\sqrt{-1}/N)$ for closed hyperbolic $3$-manifolds obtained by integral surgery along the figure-eight knot.* Algebraic & Geometric Topology 18 (2018), 4187–4274. [DOI](https://doi.org/10.2140/agt.2018.18.4187)
-- **[SOTA]** G. Belletti, R. Detcherry, E. Kalfagianni, T. Yang. *Growth of Turaev–Viro invariants and cabling.* Mathematical Proceedings of the Cambridge Philosophical Society 170 (2021), 625–650.
+- **[SOTA]** G. Belletti, R. Detcherry, E. Kalfagianni, T. Yang. *Growth of Turaev–Viro invariants and cabling.* Mathematical Proceedings of the Cambridge Philosophical Society 170 (2021), 625–650. [DOI](https://doi.org/10.1142/s021821651950041x)
 - **[SOTA]** G. Belletti. *The maximum volume of hyperbolic polyhedra.* Transactions of the AMS 374 (2021), 1125–1153. [DOI](https://doi.org/10.1090/tran/8215)
-- **[Survey]** H. Murakami. *An introduction to the volume conjecture.* In *Interactions between Hyperbolic Geometry, Quantum Topology and Number Theory*, Contemporary Mathematics 541, AMS, 2011, 1–40.
+- **[Survey]** H. Murakami. *An introduction to the volume conjecture.* In *Interactions between Hyperbolic Geometry, Quantum Topology and Number Theory*, Contemporary Mathematics 541, AMS, 2011, 1–40. [DOI](https://doi.org/10.1090/conm/541/10677)
 - **[Survey]** T. Ohtsuki (ed.). *Problems on invariants of knots and $3$-manifolds.* Geometry & Topology Monographs 4, 2002.
 - **[Background]** L. Kauffman, S. Lins. *Temperley–Lieb Recoupling Theory and Invariants of $3$-Manifolds.* Annals of Mathematics Studies 134, Princeton University Press, 1994.
+- **[SOTA]** Renaud Detcherry, Efstratia Kalfagianni, Adam S. Sikora. *Kauffman bracket skein modules of small 3-manifolds.* 2025. — [DOI](https://doi.org/10.1016/j.aim.2025.110169)
 
 ## 10. Worked Example / Concrete Special Case
 

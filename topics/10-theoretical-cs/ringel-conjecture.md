@@ -4,10 +4,11 @@ title: "Ringel Conjecture"
 topic: 10-theoretical-cs
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Ringel Conjecture
@@ -85,13 +86,15 @@ Two distinct gaps remain.
 1. **The small-$n$ gap.** Proven: all trees with $n \ge n_0$; and all trees with $\le 34$ edges via computational gracefulness. Unproven: trees with $35 \le n < n_0$, where $n_0$ is unspecified and almost certainly enormous. Closing this needs either an effective version of the MPS/Keevash–Staden argument (extracting a concrete $n_0$) or a proof of the graceful tree conjecture. Neither is in reach: the absorption steps are non-constructive in their dependence on regularity parameters.
 2. **The structural gap.** Ringel's conjecture is now a theorem for large $n$, but the *cyclic* strengthening — that a decomposition can always be realised by the rotation group $\mathbb{Z}_{2n+1}$ — is exactly the graceful tree conjecture and remains open for **all** $n$ beyond the computational range. The MPS decomposition is not cyclic; it is built by embedding, not by a labeling. No known reduction upgrades a general decomposition to a cyclic one.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Effective bounds.** Work on quantifying $n_0$ in the Montgomery–Pokrovskiy–Sudakov framework, in parallel with the general programme of de-regularising absorption arguments (Oxford, Warwick, ETH Zürich, Birmingham). *(frontier — verify)*
 - **Graceful tree conjecture via structural decompositions.** Attacks combining $\alpha$-labelings of subtrees with amalgamation; and probabilistic constructions extending Adamaszek–Allen–Grosu–Hladký's "almost graceful" result toward exact gracefulness for typical trees. *(frontier — verify)*
 - **Host-graph generalisations.** Keevash–Staden's quasirandom framework invites the question: for which densities $p$ does $G(n,p)$ admit a $T$-decomposition for all trees $T$ of the right size? Partial answers exist for bounded degree.
 - **Algorithmic angle (TCS).** Given $T$, output a decomposition of $K_{2n+1}$ in polynomial time. Cyclic decompositions are trivially constructive once a graceful labeling is known; the existence proofs for large $n$ are not algorithmic. Complexity of deciding gracefulness for a general *graph* is NP-complete; for trees the decision problem is conjecturally trivial (always yes) but no polynomial-time labeling algorithm is known.
 - **Computational search.** Extension of exhaustive verification past 35 vertices is limited by the $\Theta(n!)$ label space; SAT/CP encodings with symmetry breaking are the current tool of choice. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Sudakov (2026) on *Restricted subgraphs of edge-colored graphs and applications* ([DOI](https://doi.org/10.4171/9ecm/3)); and Janzer et al. (2026) on *Packing the largest trees in the tree packing conjecture* ([DOI](https://doi.org/10.4171/jems/1794)).
 
 ## 8. Future Work
 
@@ -106,16 +109,18 @@ Two distinct gaps remain.
 - **[Foundational]** G. Ringel. *Problem 25*, in **Theory of Graphs and its Applications** (Proc. Symposium Smolenice 1963), Publ. House Czechoslovak Acad. Sci., Prague, 1964, p. 162.
 - **[Foundational]** A. Rosa. *On certain valuations of the vertices of a graph.* In **Theory of Graphs** (Internat. Sympos. Rome 1966), Gordon and Breach, 1967, pp. 349–355.
 - **[SOTA]** R. Montgomery, A. Pokrovskiy, B. Sudakov. *A proof of Ringel's conjecture.* **Geometric and Functional Analysis (GAFA)** 31 (2021), 663–720.
-- **[SOTA]** P. Keevash, K. Staden. *Ringel's tree packing conjecture in quasirandom graphs.* arXiv:2004.09947; **Journal of the European Mathematical Society**.
-- **[SOTA]** F. Joos, J. Kim, D. Kühn, D. Osthus. *Optimal packings of bounded degree trees.* **Journal of the European Mathematical Society** 21 (2019), 3573–3647.
-- **[Recent]** J. Böttcher, J. Hladký, D. Piguet, A. Taraz. *An approximate version of the tree packing conjecture.* **Israel Journal of Mathematics** 211 (2016), 391–446.
-- **[Recent]** J. Kim, D. Kühn, D. Osthus, M. Tyomkyn. *A blow-up lemma for approximate decompositions.* **Transactions of the AMS** 371 (2019), 4655–4742.
+- **[SOTA]** P. Keevash, K. Staden. *Ringel's tree packing conjecture in quasirandom graphs.* arXiv:2004.09947; **Journal of the European Mathematical Society**. [DOI](https://doi.org/10.4171/jems/1604)
+- **[SOTA]** F. Joos, J. Kim, D. Kühn, D. Osthus. *Optimal packings of bounded degree trees.* **Journal of the European Mathematical Society** 21 (2019), 3573–3647. [DOI](https://doi.org/10.4171/jems/909)
+- **[Recent]** J. Böttcher, J. Hladký, D. Piguet, A. Taraz. *An approximate version of the tree packing conjecture.* **Israel Journal of Mathematics** 211 (2016), 391–446. [DOI](https://doi.org/10.1007/s11856-015-1277-2)
+- **[Recent]** J. Kim, D. Kühn, D. Osthus, M. Tyomkyn. *A blow-up lemma for approximate decompositions.* **Transactions of the AMS** 371 (2019), 4655–4742. [DOI](https://doi.org/10.1090/tran/7411)
 - **[Recent]** M. Drmota, A. Lladó. *Almost every tree with $m$ edges decomposes $K_{2m+2}$.* **Combinatorics, Probability and Computing** 23 (2014), 50–65.
-- **[Recent]** M. Adamaszek, P. Allen, C. Grosu, J. Hladký. *Almost all trees are almost graceful.* **Random Structures & Algorithms** 56 (2020), 892–938.
+- **[Recent]** M. Adamaszek, P. Allen, C. Grosu, J. Hladký. *Almost all trees are almost graceful.* **Random Structures & Algorithms** 56 (2020), 892–938. [DOI](https://doi.org/10.1002/rsa.20906)
 - **[Computational]** R. E. L. Aldred, B. D. McKay. *Graceful and harmonious labellings of trees.* **Bulletin of the ICA** 23 (1998), 69–72.
 - **[Computational]** W. Fang. *A computational approach to the graceful tree conjecture.* arXiv:1003.3045, 2010.
-- **[Survey]** J. A. Gallian. *A dynamic survey of graph labeling.* **Electronic Journal of Combinatorics**, Dynamic Survey DS6 (updated annually).
+- **[Survey]** J. A. Gallian. *A dynamic survey of graph labeling.* **Electronic Journal of Combinatorics**, Dynamic Survey DS6 (updated annually). [DOI](https://doi.org/10.37236/11668)
 - **[Foundational, related]** A. Gyárfás, J. Lehel. *Packing trees of different order into $K_n$.* Colloq. Math. Soc. János Bolyai 18, 1978, pp. 463–469.
+- **[SOTA]** Benny Sudakov. *Restricted subgraphs of edge-colored graphs and applications.* 2026. — [DOI](https://doi.org/10.4171/9ecm/3)
+- **[SOTA]** Barnabás Janzer, Richard Montgomery. *Packing the largest trees in the tree packing conjecture.* 2026. — [DOI](https://doi.org/10.4171/jems/1794)
 
 ## 10. Worked Example / Concrete Special Case
 

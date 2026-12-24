@@ -4,10 +4,11 @@ title: "Halperin-Carlsson Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Halperin-Carlsson Conjecture
@@ -77,13 +78,15 @@ Status: open for all $r\ge 4$, in both the rational and mod-$p$ forms.
 
 Proven inputs give: (i) exponential bounds under parity or ellipticity hypotheses, (ii) exponential bounds for $r\le3$, (iii) the commutative-algebra analogue (Walker) for *modules*, i.e. for complexes concentrated in one homology degree. The general statement needs an exponential bound for **complexes with homology spread across many degrees and no parity restriction**. Concretely: the gap is to promote Walker's $2^c$ bound from resolutions of modules to the DG/topological setting while excluding the Iyengar–Walker counterexamples by a property that cochain algebras have and free DG modules do not. Best unconditional general bounds are polynomial or linear in $r$; the missing step is the passage from linear to exponential.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Commutative-algebra side.** Continuation of Walker's Adams-operations / $K$-theoretic method (Nebraska–Lincoln, Utah) toward characteristic 2 and toward DG rings with extra structure. *(frontier — verify)*
 - **Toric topology.** Extending Ustinovskiy's method from moment-angle complexes to polyhedral products and to quotients by general subtori (Moscow/HSE, Manchester, Fudan schools).
 - **Rational homotopy.** Ongoing work on the conjecture for hyperelliptic and coformal spaces, and on Hilali-type inequalities relating $\dim H^*$ to $\dim\pi_*\otimes\mathbb{Q}$, which interact with the toral rank bound.
 - **Nilpotent Lie algebras.** Computer-assisted verification for classified nilpotent Lie algebras in dimension $\le 9$ and structural results for filiform algebras. *(frontier — verify)*
 - **Equivariant stable homotopy.** Attempts to reformulate the mod-$p$ conjecture as a bound on the rank of a $G$-equivariant module spectrum, using the Balmer spectrum of the stable module category.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes PENG et al. (2026) on *Halperin's Toral Rank Conjecture in Rank Five for Poincaré Duality and General Spaces* ([DOI](https://doi.org/10.5281/zenodo.25133709)); and PENG et al. (2026) on *Halperin's Toral Rank Conjecture in Rank Four* ([DOI](https://doi.org/10.5281/zenodo.25132062)).
 
 ## 8. Future Work
 
@@ -102,9 +105,11 @@ Proven inputs give: (i) exponential bounds under parity or ellipticity hypothese
 - **[SOTA]** S. B. Iyengar, M. E. Walker. *Examples of finite free complexes of small rank and small homology.* Acta Mathematica 221 (2018), 143–158. [DOI](https://doi.org/10.4310/acta.2018.v221.n1.a4)
 - **[SOTA]** A. Adem, W. Browder. *The free rank of symmetry of $(S^n)^k$.* Inventiones Mathematicae 92 (1988), 431–440. [DOI](https://doi.org/10.1007/bf01404462)
 - **[SOTA]** Yu. M. Ustinovskiy. *Toral rank conjecture for moment-angle complexes.* Mathematical Notes 90 (2011), 279–283. [DOI](https://doi.org/10.1134/s0001434611070273)
-- **[Survey]** C. Allday, V. Puppe. *Cohomological Methods in Transformation Groups.* Cambridge Studies in Advanced Mathematics 32, Cambridge University Press, 1993.
-- **[Survey]** Y. Félix, S. Halperin, J.-C. Thomas. *Rational Homotopy Theory.* Graduate Texts in Mathematics 205, Springer, 2001.
+- **[Survey]** C. Allday, V. Puppe. *Cohomological Methods in Transformation Groups.* Cambridge Studies in Advanced Mathematics 32, Cambridge University Press, 1993. [DOI](https://doi.org/10.1017/cbo9780511526275)
+- **[Survey]** Y. Félix, S. Halperin, J.-C. Thomas. *Rational Homotopy Theory.* Graduate Texts in Mathematics 205, Springer, 2001. [DOI](https://doi.org/10.11606/d.45.2025.tde-23062025-163248)
 - **[Survey]** V. Puppe. *Multiplicative aspects of the Halperin–Carlsson conjecture.* Georgian Mathematical Journal 16 (2009), 369–379. [DOI](https://doi.org/10.1515/gmj.2009.369)
+- **[SOTA]** Qian PENG, Peiwei Wu. *Halperin's Toral Rank Conjecture in Rank Five for Poincaré Duality and General Spaces.* 2026. — [DOI](https://doi.org/10.5281/zenodo.25133709)
+- **[SOTA]** Qian PENG, Peiwei Wu. *Halperin's Toral Rank Conjecture in Rank Four.* 2026. — [DOI](https://doi.org/10.5281/zenodo.25132062)
 
 ## 10. Worked Example / Concrete Special Case
 

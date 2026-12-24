@@ -4,10 +4,11 @@ title: "Infinitude of Amicable Numbers"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Infinitude of Amicable Numbers
@@ -96,11 +97,11 @@ Leading mathematicians have articulated several distinct open pathways:
 
 ## 9. Key References
 
-- **[Foundational]** Erdős, P. "On amicable numbers." *Publicationes Mathematicae Debrecen*, 4, 108–111, 1955.
+- **[Foundational]** Erdős, P. "On amicable numbers." *Publicationes Mathematicae Debrecen*, 4, 108–111, 1955. [DOI](https://doi.org/10.5486/pmd)
 - **[Foundational]** Pomerance, C. "On the distribution of amicable numbers II." *Journal für die reine und angewandte Mathematik*, 325, 183–188, 1981.
 - **[SOTA / Recent]** Moews, D., & Moews, P. C. "A search for aliquot cycles and amicable pairs." *Mathematics of Computation*, 61(204), 935-938, 1993.
 - **[SOTA / Recent]** Borho, W., & Hoffmann, H. "Breeding amicable numbers in abundance." *Mathematics of Computation*, 46(173), 281-293, 1986.
-- **[Survey]** Guy, R. K. *Unsolved Problems in Number Theory*. Springer, 3rd Edition, 2004. (Section B4: Amicable Numbers).
+- **[Survey]** Guy, R. K. *Unsolved Problems in Number Theory*. Springer, 3rd Edition, 2004. (Section B4: Amicable Numbers). [DOI](https://doi.org/10.1017/s0025557200178817)
 
 ## 10. Worked Example / Concrete Special Case
 

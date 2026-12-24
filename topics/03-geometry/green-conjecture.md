@@ -4,10 +4,11 @@ title: "Green Conjecture"
 topic: 03-geometry
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Green Conjecture
@@ -91,13 +92,15 @@ Statements are for algebraically closed fields; in small positive characteristic
 
 Proven: the vanishing $K_{p,2}=0$ for $p < \operatorname{Cliff}(C)$ whenever $C$ is general in moduli, general in a gonality stratum, lies on a K3, or has $\operatorname{Cliff}(C)\le 3$. Open: an arbitrary curve whose Clifford index is *smaller* than generic and which is not realized on a K3 surface — for instance curves with several distinct minimal pencils, curves on surfaces of general type, or curves in high-codimension Brill–Noether strata. The precise missing step is a mechanism that converts a hypothetical nonzero class in $K_{p,2}(C,K_C)$ with $p<\operatorname{Cliff}(C)$ into a line bundle $L$ with $\operatorname{Cliff}(L)\le p$ — a "syzygy $\Rightarrow$ special linear series" implication valid without genericity. Equivalently: prove that the locus $\{[C] : K_{p,2}\neq 0\}$ in $\mathcal{M}_g$ is *set-theoretically* the Clifford-index stratum, not merely divisorially proportional to it (Hirschowitz–Ramanan gives the divisor-class statement only in the top case).
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Koszul-module school** (Aprodu, Farkas, Raicu, Sam, Weyman; Berlin, Bucharest, Notre Dame, UCSD): representation-theoretic reformulation via the Weyman module $W(V,K)$ and resonance varieties; ongoing effort to lower the characteristic bound below $(g-2)/2$ and to handle non-generic curves by deforming K3 carpets *(frontier — verify)*.
 - **Ein–Lazarsfeld asymptotic syzygies** (Chicago, Stony Brook): the secant-sheaf technique that settled the gonality conjecture is being pushed toward canonical (non-asymptotic) bundles and toward higher-dimensional analogues (syzygies of $\mathbf{P}^n$-embeddings and of abelian varieties).
 - **Prym–Green and Prym-canonical variants** (Farkas–Kemeny, Chiodo–Eisenbud–Farkas–Schreyer): the Prym–Green conjecture is known to *fail* in genera $8$ and $16$, a cautionary datum for the general shape of syzygy conjectures.
 - **Computational verification** (Schreyer, Bopp; Saarbrücken): Macaulay2/`Singular` random-curve experiments over finite fields, including positive-characteristic tests of Green-type statements, extending machine confirmation into genus $\ge 15$ *(frontier — verify)*.
 - **Tropical and Berkovich approaches** (Jensen, Payne, Cools, Draisma): tropical Brill–Noether theory has reproved Green's conjecture for general curves of even genus and is being adapted to gonality strata.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Brown et al. (2025) on *Linear syzygies of curves in weighted projective space* ([DOI](https://doi.org/10.1112/s0010437x25007092)); and Park (2025) on *Syzygies of tangent-developable surfaces and K3 carpets via secant varieties* ([DOI](https://doi.org/10.2140/ant.2025.19.1029)).
 
 ## 8. Future Work
 
@@ -118,7 +121,7 @@ Proven: the vanishing $K_{p,2}=0$ for $p < \operatorname{Cliff}(C)$ whenever $C$
 - **[SOTA]** Voisin, C. *Green's canonical syzygy conjecture for generic curves of odd genus.* Compositio Mathematica **141** (2005), 1163–1190. [DOI](https://doi.org/10.1112/s0010437x05001387)
 - **[SOTA]** Teixidor i Bigas, M. *Green's conjecture for the generic $r$-gonal curve of genus $g \ge 3r-7$.* Duke Mathematical Journal **111** (2002), 195–222. [DOI](https://doi.org/10.1215/s0012-7094-02-11121-1)
 - **[SOTA]** Aprodu, M. *Remarks on syzygies of $d$-gonal curves.* Mathematical Research Letters **12** (2005), 387–400. [DOI](https://doi.org/10.4310/mrl.2005.v12.n3.a9)
-- **[SOTA]** Aprodu, M., Farkas, G. *Green's conjecture for curves on arbitrary K3 surfaces.* Compositio Mathematica **147** (2011), 839–851.
+- **[SOTA]** Aprodu, M., Farkas, G. *Green's conjecture for curves on arbitrary K3 surfaces.* Compositio Mathematica **147** (2011), 839–851. [DOI](https://doi.org/10.1112/s0010437x10005099)
 - **[SOTA / Recent]** Aprodu, M., Farkas, G., Papadima, Ş., Raicu, C., Weyman, J. *Koszul modules and Green's conjecture.* Inventiones Mathematicae **218** (2019), 657–720. [DOI](https://doi.org/10.1007/s00222-019-00894-1)
 - **[SOTA / Recent]** Raicu, C., Sam, S. *Bi-graded Koszul modules, K3 carpets, and Green's conjecture.* Compositio Mathematica **158** (2022), 33–56. [DOI](https://doi.org/10.1112/s0010437x21007703)
 - **[SOTA / Recent]** Ein, L., Lazarsfeld, R. *The gonality conjecture on syzygies of algebraic curves of large degree.* Publications Mathématiques de l'IHÉS **122** (2015), 301–313. [DOI](https://doi.org/10.1007/s10240-015-0072-2)
@@ -126,6 +129,8 @@ Proven: the vanishing $K_{p,2}=0$ for $p < \operatorname{Cliff}(C)$ whenever $C$
 - **[Survey]** Aprodu, M., Nagel, J. *Koszul Cohomology and Algebraic Geometry.* AMS University Lecture Series **52**, 2010. [DOI](https://doi.org/10.1090/ulect/052)
 - **[Survey]** Eisenbud, D. *The Geometry of Syzygies.* Graduate Texts in Mathematics **229**, Springer, 2005. [DOI](https://doi.org/10.1007/b137572)
 - **[Survey]** Farkas, G. *Progress on syzygies of algebraic curves.* In *Moduli of Curves*, Lecture Notes of the Unione Matematica Italiana **21**, Springer, 2017. [DOI](https://doi.org/10.1007/978-3-319-59486-6_4)
+- **[SOTA]** Michael K. Brown, Daniel Erman. *Linear syzygies of curves in weighted projective space.* 2025. — [DOI](https://doi.org/10.1112/s0010437x25007092)
+- **[SOTA]** Jinhyung Park. *Syzygies of tangent-developable surfaces and K3 carpets via secant varieties.* 2025. — [DOI](https://doi.org/10.2140/ant.2025.19.1029)
 
 ## 10. Worked Example / Concrete Special Case
 

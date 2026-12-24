@@ -4,10 +4,11 @@ title: "Multiple Points of Fractional Brownian Motion"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Multiple Points of Fractional Brownian Motion
@@ -104,18 +105,18 @@ The precise step to be crossed: an anisotropic analogue of Talagrand's critical-
 
 ## 9. Key References
 
-- **[Foundational]** B. B. Mandelbrot and J. W. Van Ness. *Fractional Brownian motions, fractional noises and applications.* SIAM Review 10 (1968), 422–437.
+- **[Foundational]** B. B. Mandelbrot and J. W. Van Ness. *Fractional Brownian motions, fractional noises and applications.* SIAM Review 10 (1968), 422–437. [DOI](https://doi.org/10.1137/1010093)
 - **[Foundational]** A. Dvoretzky, P. Erdős and S. Kakutani. *Double points of paths of Brownian motion in $n$-space.* Acta Sci. Math. (Szeged) 12 (1950), 75–81.
 - **[Foundational]** A. Dvoretzky, P. Erdős, S. Kakutani and S. J. Taylor. *Triple points of Brownian paths in 3-space.* Proc. Cambridge Philos. Soc. 53 (1957), 856–862.
 - **[Foundational]** L. D. Pitt. *Local times for Gaussian vector fields.* Indiana University Mathematics Journal 27 (1978), 309–330.
-- **[Foundational]** D. Geman and J. Horowitz. *Occupation densities.* Annals of Probability 8 (1980), 1–67.
-- **[SOTA]** M. Talagrand. *Multiple points of trajectories of multiparameter fractional Brownian motion.* Probability Theory and Related Fields 112 (1998), 545–563.
+- **[Foundational]** D. Geman and J. Horowitz. *Occupation densities.* Annals of Probability 8 (1980), 1–67. [DOI](https://doi.org/10.1214/aop/1176994824)
+- **[SOTA]** M. Talagrand. *Multiple points of trajectories of multiparameter fractional Brownian motion.* Probability Theory and Related Fields 112 (1998), 545–563. [DOI](https://doi.org/10.1007/s004400050200)
 - **[SOTA]** R. C. Dalang, D. Khoshnevisan, E. Nualart, D. Wu and Y. Xiao. *Critical Brownian sheet does not have double points.* Annals of Probability 40 (2012), 1829–1859.
-- **[SOTA]** R. C. Dalang, C. Mueller and Y. Xiao. *Polarity of points for Gaussian random fields.* Annals of Probability 45 (2017), 4700–4751.
-- **[SOTA]** Y. Hu and D. Nualart. *Renormalized self-intersection local time for fractional Brownian motion.* Annals of Probability 33 (2005), 948–983.
-- **[Related]** J. Rosen. *The intersection local time of fractional Brownian motion in the plane.* Journal of Multivariate Analysis 23 (1987), 37–46.
+- **[SOTA]** R. C. Dalang, C. Mueller and Y. Xiao. *Polarity of points for Gaussian random fields.* Annals of Probability 45 (2017), 4700–4751. [DOI](https://doi.org/10.1214/17-aop1176)
+- **[SOTA]** Y. Hu and D. Nualart. *Renormalized self-intersection local time for fractional Brownian motion.* Annals of Probability 33 (2005), 948–983. [DOI](https://doi.org/10.1214/009117905000000017)
+- **[Related]** J. Rosen. *The intersection local time of fractional Brownian motion in the plane.* Journal of Multivariate Analysis 23 (1987), 37–46. [DOI](https://doi.org/10.1016/0047-259x(87)90176-x)
 - **[Related]** P. J. Fitzsimmons and T. S. Salisbury. *Capacity and energy for multiparameter Markov processes.* Annales de l'IHP Probabilités et Statistiques 25 (1989), 325–350.
-- **[Survey]** Y. Xiao. *Sample path properties of anisotropic Gaussian random fields.* In: A Minicourse on Stochastic Partial Differential Equations, Lecture Notes in Mathematics 1962, Springer, 2009, 145–212.
+- **[Survey]** Y. Xiao. *Sample path properties of anisotropic Gaussian random fields.* In: A Minicourse on Stochastic Partial Differential Equations, Lecture Notes in Mathematics 1962, Springer, 2009, 145–212. [DOI](https://doi.org/10.1007/978-3-540-85994-9_5)
 - **[Survey]** D. Khoshnevisan. *Multiparameter Processes: An Introduction to Random Fields.* Springer Monographs in Mathematics, 2002.
 - **[Survey]** J.-P. Kahane. *Some Random Series of Functions*, 2nd edition. Cambridge University Press, 1985.
 

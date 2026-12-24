@@ -4,10 +4,11 @@ title: "Extended Frege Lower Bounds"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Extended Frege Lower Bounds
@@ -86,11 +87,11 @@ Leading theoreticians outline the following pathways to eventually break the Ext
 
 ## 9. Key References
 
-- **[Foundational]** Cook, S. A., & Reckhow, R. A. *The relative efficiency of propositional proof systems.* Journal of Symbolic Logic, 44(1), 36-50, 1979.
+- **[Foundational]** Cook, S. A., & Reckhow, R. A. *The relative efficiency of propositional proof systems.* Journal of Symbolic Logic, 44(1), 36-50, 1979. [DOI](https://doi.org/10.2307/2273702)
 - **[Foundational]** Krajíček, J., & Pudlák, P. *Some consequences of cryptographical conjectures for $S^1_2$ and EF.* Information and Computation, 140(1), 82-94, 1997.
 - **[SOTA / Recent]** Grochow, J. A., & Pitassi, T. *Circuit complexity, proof complexity, and polynomial identity testing: The ideal proof system.* Journal of the ACM (JACM), 65(6), 1-59, 2018.
-- **[SOTA / Recent]** Göös, M., Pitassi, T., & Watson, T. *Deterministic communication vs. partition number.* In Proceedings of the 56th Annual IEEE Symposium on Foundations of Computer Science (FOCS), 1077-1088, 2015.
-- **[Survey]** Krajíček, J. *Proof Complexity.* Encyclopedia of Mathematics and its Applications. Cambridge University Press, 2019.
+- **[SOTA / Recent]** Göös, M., Pitassi, T., & Watson, T. *Deterministic communication vs. partition number.* In Proceedings of the 56th Annual IEEE Symposium on Foundations of Computer Science (FOCS), 1077-1088, 2015. [DOI](https://doi.org/10.1109/focs.2015.70)
+- **[Survey]** Krajíček, J. *Proof Complexity.* Encyclopedia of Mathematics and its Applications. Cambridge University Press, 2019. [DOI](https://doi.org/10.1017/9781108242066)
 - **[Survey]** Razborov, A. A. *Lower bounds for propositional proofs and Boolean circuits.* In Proceedings of the International Congress of Mathematicians, Vol. 1, 47-60, 1995.
 
 ## 10. Worked Example / Concrete Special Case

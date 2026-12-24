@@ -4,10 +4,11 @@ title: "Isaacs-Navarro Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Isaacs-Navarro Conjecture
@@ -81,13 +82,15 @@ The precise missing step is an **inductive Isaacs–Navarro condition** for a si
 1. **Clifford theory modulo $p$.** Show that the congruence class $\pm \chi(1) \bmod p$ is stable under the induction/extension operations used in the McKay reduction, or identify a corrected invariant that is.
 2. **Uniform Lie-type verification.** Compute $\chi(1) \bmod p$ for all $\chi \in \mathrm{Irr}_{p'}(G^F)$ and all $\psi \in \mathrm{Irr}_{p'}(N_{G^F}(P))$ in terms of $e = \mathrm{ord}_p(q)$ and the relative Weyl group $W(\Phi_e)$, uniformly in the root datum.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Wuppertal school (Späth, Ruhstorfer, and collaborators)** and **Paris (Cabanes)** — after the announced proof of McKay (Cabanes–Späth, arXiv 2024) the machinery of $e$-Harish-Chandra series and $\ell$-adic equivariance is being revisited to see which refinements the same bijections carry. *(frontier — verify)* Whether the Cabanes–Späth bijections can be normalized to satisfy the $\pm k$ congruence is open.
 - **Valencia (Navarro, Rizo, Vallejo, Val Ors)** — Galois-theoretic refinements, $p$-rationality of $p'$-degree characters, and the interaction between the Galois–McKay and Isaacs–Navarro statements. No general implication either way is known *(frontier — verify)*.
 - **Kaiserslautern (Malle)** — height-zero characters of Lie-type groups and explicit degree congruences; the main source of Lie-type verifications.
 - **Computational verification** via GAP, CHEVIE and the CTblLib character-table library continues to extend the checked range to quasi-simple groups of moderate rank.
 - Blockwise strengthenings tied to Brauer's height-zero conjecture (proved by Malle–Kessar–Schacht–Späth for the remaining direction, 2024) are being tested for compatibility with $\mathcal{M}_k(B)$ counts *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ruhstorfer et al. (2025) on *The McKay–Navarro conjecture for the prime 2* ([DOI](https://doi.org/10.1016/j.aim.2025.110369)); and Giannelli (2026) on *McKay bijections and character degrees* ([DOI](https://doi.org/10.1016/j.aim.2026.111029)).
 
 ## 8. Future Work
 
@@ -101,16 +104,18 @@ The precise missing step is an **inductive Isaacs–Navarro condition** for a si
 
 - **[Foundational]** I. M. Isaacs, G. Navarro. *New refinements of the McKay conjecture for arbitrary finite groups.* Annals of Mathematics (2) **156** (2002), 333–344. [DOI](https://doi.org/10.2307/3597192)
 - **[Foundational]** J. McKay. *Irreducible representations of odd degree.* Journal of Algebra **20** (1972), 416–418. [DOI](https://doi.org/10.1016/0021-8693(72)90066-x)
-- **[Foundational]** I. M. Isaacs. *Character Theory of Finite Groups.* Academic Press, 1976 (reprinted AMS Chelsea, 2006).
+- **[Foundational]** I. M. Isaacs. *Character Theory of Finite Groups.* Academic Press, 1976 (reprinted AMS Chelsea, 2006). [DOI](https://doi.org/10.1090/chel/359)
 - **[Structural]** I. M. Isaacs, G. Malle, G. Navarro. *A reduction theorem for the McKay conjecture.* Inventiones Mathematicae **170** (2007), 33–101. [DOI](https://doi.org/10.1007/s00222-007-0057-y)
 - **[Related refinement]** G. Navarro. *The McKay conjecture and Galois automorphisms.* Annals of Mathematics (2) **160** (2004), 1129–1140. [DOI](https://doi.org/10.4007/annals.2004.160.1129)
 - **[Related refinement]** A. Turull. *Strengthening the McKay conjecture to include local fields and local Schur indices.* Journal of Algebra **319** (2008), 4853–4868. [DOI](https://doi.org/10.1016/j.jalgebra.2005.12.035)
 - **[SOTA]** G. Malle, B. Späth. *Characters of odd degree.* Annals of Mathematics (2) **184** (2016), 869–908. [DOI](https://doi.org/10.4007/annals.2016.184.3.6)
 - **[SOTA]** B. Späth. *A reduction theorem for the Alperin–McKay conjecture.* Journal für die reine und angewandte Mathematik **680** (2013), 153–189. [DOI](https://doi.org/10.1515/crelle.2012.035)
-- **[SOTA / frontier]** M. Cabanes, B. Späth. *The McKay Conjecture on character degrees.* Preprint, arXiv:2410.20392 (2024).
-- **[Survey]** G. Navarro. *Character Theory and the McKay Conjecture.* Cambridge Studies in Advanced Mathematics **175**, Cambridge University Press, 2018.
+- **[SOTA / frontier]** M. Cabanes, B. Späth. *The McKay Conjecture on character degrees.* Preprint, arXiv:2410.20392 (2024). [DOI](https://doi.org/10.4007/annals.2026.203.3.5)
+- **[Survey]** G. Navarro. *Character Theory and the McKay Conjecture.* Cambridge Studies in Advanced Mathematics **175**, Cambridge University Press, 2018. [DOI](https://doi.org/10.1017/9781108552790)
 - **[Survey]** G. Malle. *Height 0 characters of finite groups of Lie type.* Representation Theory **11** (2007), 192–220. [DOI](https://doi.org/10.1090/s1088-4165-07-00312-3)
 - **[Background]** I. G. Macdonald. *On the degrees of the irreducible representations of symmetric groups.* Bulletin of the London Mathematical Society **3** (1971), 189–192. [DOI](https://doi.org/10.1112/blms/3.2.189)
+- **[SOTA]** Lucas Ruhstorfer, Amanda A. Schaeffer Fry. *The McKay–Navarro conjecture for the prime 2.* 2025. — [DOI](https://doi.org/10.1016/j.aim.2025.110369)
+- **[SOTA]** Eugenio Giannelli. *McKay bijections and character degrees.* 2026. — [DOI](https://doi.org/10.1016/j.aim.2026.111029)
 
 ## 10. Worked Example / Concrete Special Case
 

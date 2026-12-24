@@ -4,10 +4,11 @@ title: "Nirenberg Problem"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Nirenberg Problem
@@ -95,13 +96,15 @@ Proven necessary: $\max K > 0$, plus $\int \langle \nabla K, \nabla x_j\rangle e
 
 The gap is the entire zone between: functions $K$ that are positive somewhere, evade the Kazdan–Warner sign obstruction, but are degenerate or have $\sigma(K) = -1$. Concretely, the missing step is a **complete blow-up classification**: characterise which $K$ admit a sequence $u_k$ with $J_K$ energy approaching a multi-bubble level and no subsequential limit, in terms of $K$'s critical structure alone — including degenerate critical points and non-Morse $K$. Whether a purely local, checkable condition on $K$ characterising solvability exists is itself open; some believe the answer is genuinely non-local.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Flow methods.** Descendants of Struwe's 2005 normalised curvature flow are used to obtain existence and convergence under weakened index hypotheses; groups in Germany (ETH/Zürich school lineage) and China continue this line. *(frontier — verify)*
 - **Critical points at infinity / Bahri theory.** Continued by Bahri's students (Ben Ayed, Chtioui, El Mehdi and collaborators, largely in Tunisia and France), extending index counts to degenerate $K$ and to boundary-value analogues on the ball. Recent work targets $\sigma(K)=-1$ borderline cases. *(frontier — verify)*
 - **Fractional and higher-order versions.** Prescribing $Q$-curvature (Paneitz operator, $n=4$) and fractional curvature for $(-\Delta)^s$ on $S^n$; these replicate the Nirenberg structure with new Kazdan–Warner-type identities. Active work by Jin, Xiong, Y.Y. Li and collaborators.
 - **Sharp compactness.** Extensions of Chen–Lin a priori estimates to lower flatness orders $\beta \le n-2$, where multi-bubbling is expected.
 - **Numerical/computational exploration.** Continuation methods on rotationally symmetric and low-mode $K$ to map the solvability boundary empirically.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Li et al. (2024) on *On the σκ -Nirenberg problem* ([DOI](https://doi.org/10.1353/ajm.2024.a917542)); and Ahmedou et al. (2026) on *Blow-up solutions for the steady state of the Keller-Segel system on Riemann surfaces* ([DOI](https://doi.org/10.1007/s00526-026-03313-5)).
 
 ## 8. Future Work
 
@@ -124,9 +127,11 @@ The gap is the entire zone between: functions $K$ that are positive somewhere, e
 - **[SOTA]** C.-C. Chen, C.-S. Lin. *Estimates of the conformal scalar curvature equation via the method of moving planes.* Communications on Pure and Applied Mathematics 50 (1997), 971–1017. [DOI](https://doi.org/10.1002/(sici)1097-0312(199710)50:10<971::aid-cpa2>3.0.co;2-d)
 - **[SOTA]** M. Struwe. *A flow approach to Nirenberg's problem.* Duke Mathematical Journal 128 (2005), 19–64.
 - **[Related]** J. Escobar, R. Schoen. *Conformal metrics with prescribed scalar curvature.* Inventiones Mathematicae 86 (1986), 243–254. [DOI](https://doi.org/10.1007/bf01389071)
-- **[Related]** W. Chen, W. Ding. *Scalar curvatures on $S^2$.* Transactions of the AMS 303 (1987), 365–382.
+- **[Related]** W. Chen, W. Ding. *Scalar curvatures on $S^2$.* Transactions of the AMS 303 (1987), 365–382. [DOI](https://doi.org/10.2307/2000798)
 - **[Survey]** J. Kazdan. *Prescribing the Curvature of a Riemannian Manifold.* CBMS Regional Conference Series in Mathematics 57, AMS, 1985. [DOI](https://doi.org/10.1090/cbms/057)
 - **[Survey]** T. Aubin. *Some Nonlinear Problems in Riemannian Geometry.* Springer Monographs in Mathematics, 1998. [DOI](https://doi.org/10.1007/978-3-662-13006-3)
+- **[SOTA]** YanYan Li, Luc Nguyen, Bo Wang. *On the σκ -Nirenberg problem.* 2024. — [DOI](https://doi.org/10.1353/ajm.2024.a917542)
+- **[SOTA]** Mohameden Ould Ahmedou, Thomas Bartsch, Zhengni Hu. *Blow-up solutions for the steady state of the Keller-Segel system on Riemann surfaces.* 2026. — [DOI](https://doi.org/10.1007/s00526-026-03313-5)
 
 ## 10. Worked Example / Concrete Special Case
 

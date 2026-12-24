@@ -4,10 +4,11 @@ title: "Rank Into Rank Cardinals Existence"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Rank Into Rank Cardinals Existence
@@ -88,12 +89,14 @@ Proved: the internal logical geometry — implications, reflection, forcing inva
 
 The precise barrier is a single missing object: a **canonical inner model $M$ with $M \models \mathrm{I0}$**, built by an iteration/comparison theory whose wellfoundedness is provable from weaker principles. On the other side, an inconsistency proof would need a combinatorial function $F$ definable in $V_{\lambda+1}$ playing the role of Kunen's $\omega$-Jónsson function one rank lower — and Woodin's I0-based structure theory suggests no such $F$ exists, since $L(V_{\lambda+1})$ under I0 satisfies choice-failure patterns mirroring $L(\mathbb{R}) \models \mathrm{AD}$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Structure theory of $L(V_{\lambda+1})$.** Dimonte (Udine), Shi (Singapore/Vienna), Cramer: inverse-limit reflection, generic absoluteness for $L(V_{\lambda+1})$, and hierarchies I0$_\alpha$ / $\mathrm{E}_\alpha$ stratifying above I0 by the definability class of the target model.
 - **Choiceless large cardinals.** Bagaria, Koellner, Woodin, *Large cardinals beyond choice* (BSL 2019) studies Reinhardt and Berkeley cardinals in ZF; Schlutzenberg's ZF embeddings at $V_{\lambda+2}$ are actively extended. *(frontier — verify)* Recent work asks whether ZF + $j : V_{\lambda+3}\to V_{\lambda+3}$ is refutable.
 - **Ultimate $L$.** Woodin's programme predicts that if the Ultimate $L$ conjecture holds, $\mathrm{HOD}$-style models absorb all large cardinals including I0 — making I0 consistency evidence contingent on a conjecture about supercompacts.
 - **Finitary shadows.** Continued study of Laver tables, self-distributive algebras, and braid orderings (Dehornoy school, Paris) as a source of concrete, checkable consequences of I3.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Jeon et al. (2024) on *VERY LARGE SET AXIOMS OVER CONSTRUCTIVE SET THEORIES* ([DOI](https://doi.org/10.1017/bsl.2024.8)).
 
 ## 8. Future Work
 
@@ -105,16 +108,17 @@ The precise barrier is a single missing object: a **canonical inner model $M$ wi
 
 ## 9. Key References
 
-- **[Foundational]** Kenneth Kunen. *Elementary Embeddings and Infinitary Combinatorics.* Journal of Symbolic Logic 36(3), 1971, 407–413.
-- **[Foundational]** Robert M. Solovay, William N. Reinhardt, Akihiro Kanamori. *Strong Axioms of Infinity and Elementary Embeddings.* Annals of Mathematical Logic 13, 1978, 73–116.
-- **[Foundational]** Richard Laver. *The Left Distributive Law and the Freeness of an Algebra of Elementary Embeddings.* Advances in Mathematics 91(2), 1992, 209–231.
-- **[Foundational]** Randall Dougherty. *Critical Points in an Algebra of Elementary Embeddings.* Annals of Pure and Applied Logic 65, 1993, 211–241.
+- **[Foundational]** Kenneth Kunen. *Elementary Embeddings and Infinitary Combinatorics.* Journal of Symbolic Logic 36(3), 1971, 407–413. [DOI](https://doi.org/10.2307/2269948)
+- **[Foundational]** Robert M. Solovay, William N. Reinhardt, Akihiro Kanamori. *Strong Axioms of Infinity and Elementary Embeddings.* Annals of Mathematical Logic 13, 1978, 73–116. [DOI](https://doi.org/10.1016/0003-4843(78)90031-1)
+- **[Foundational]** Richard Laver. *The Left Distributive Law and the Freeness of an Algebra of Elementary Embeddings.* Advances in Mathematics 91(2), 1992, 209–231. [DOI](https://doi.org/10.1016/0001-8708(92)90016-e)
+- **[Foundational]** Randall Dougherty. *Critical Points in an Algebra of Elementary Embeddings.* Annals of Pure and Applied Logic 65, 1993, 211–241. [DOI](https://doi.org/10.1016/0168-0072(93)90012-3)
 - **[Reference]** Akihiro Kanamori. *The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings.* 2nd edition, Springer, 2003. (Chapter 24.)
-- **[Survey]** Vincenzo Dimonte. *I0 and Rank-into-Rank Axioms.* Bollettino dell'Unione Matematica Italiana 11, 2018, 315–361.
-- **[SOTA]** Vincenzo Dimonte, Sy-David Friedman. *Rank-into-rank Hypotheses and the Failure of GCH.* Archive for Mathematical Logic 53, 2014, 351–366.
+- **[Survey]** Vincenzo Dimonte. *I0 and Rank-into-Rank Axioms.* Bollettino dell'Unione Matematica Italiana 11, 2018, 315–361. [DOI](https://doi.org/10.1007/s40574-017-0136-y)
+- **[SOTA]** Vincenzo Dimonte, Sy-David Friedman. *Rank-into-rank Hypotheses and the Failure of GCH.* Archive for Mathematical Logic 53, 2014, 351–366. [DOI](https://doi.org/10.1007/s00153-014-0369-8)
 - **[SOTA]** Scott Cramer. *Inverse Limit Reflection and the Structure of $L(V_{\lambda+1})$.* Journal of Mathematical Logic 15(1), 2015.
-- **[SOTA]** Joan Bagaria, Peter Koellner, W. Hugh Woodin. *Large Cardinals beyond Choice.* Bulletin of Symbolic Logic 25(3), 2019, 283–318.
-- **[Related]** Patrick Dehornoy. *Braid Groups and Left Distributive Operations.* Transactions of the American Mathematical Society 345(1), 1994, 115–150.
+- **[SOTA]** Joan Bagaria, Peter Koellner, W. Hugh Woodin. *Large Cardinals beyond Choice.* Bulletin of Symbolic Logic 25(3), 2019, 283–318. [DOI](https://doi.org/10.1017/bsl.2019.28)
+- **[Related]** Patrick Dehornoy. *Braid Groups and Left Distributive Operations.* Transactions of the American Mathematical Society 345(1), 1994, 115–150. [DOI](https://doi.org/10.1090/s0002-9947-1994-1214782-4)
+- **[SOTA]** Hanul Jeon, Richard Matthews. *VERY LARGE SET AXIOMS OVER CONSTRUCTIVE SET THEORIES.* 2024. — [DOI](https://doi.org/10.1017/bsl.2024.8)
 
 ## 10. Worked Example / Concrete Special Case
 

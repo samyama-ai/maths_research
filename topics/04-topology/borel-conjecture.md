@@ -4,10 +4,11 @@ title: "Borel Conjecture"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Borel Conjecture
@@ -94,13 +95,15 @@ Proven: Borel holds for $M^n$, $n \ge 5$, whenever $\pi_1(M) \in \mathcal{FJ}$ �
 
 Missing: a proof of FJC for a *general* torsion-free Poincaré duality group, with no geometric input. The exact step is producing, for arbitrary such $G$, the geometric data that transfer arguments consume: a finite-dimensional $G$-space with a flow, covers of controlled dimension and long thin sets in the flow direction, or an equivalent "$\mathcal{N}$-dominated" family. There is currently no candidate construction for a group known only to act freely cocompactly on a contractible manifold. Secondarily, dimension $4$ requires either the disc embedding theorem for all groups (unlikely — Freedman–Quinn suggest it fails) or a route around it.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Munich / Bonn / Münster school (Bartels, Lück, Wegner, Rüping, Kasprowski, Winges).** Extending $\mathcal{FJ}$: FJC for $\mathrm{Out}(F_n)$ remains the flagship open target *(frontier — verify)*; FJC with coefficients in higher categories and for Hecke algebras of reductive $p$-adic groups (Bartels–Lück, 2023) is an active line. Recent work uses "Dress induction" and homotopy-coherent transfer.
 - **Coarse geometry.** Finite decomposition complexity (Guentner–Tessera–Yu) and finite asymptotic dimension give $K$- and $L$-theoretic vanishing/injectivity results and continue to yield Novikov-type theorems for classes broader than $\mathcal{FJ}$.
 - **Davis-style constructions.** Ongoing attempts to produce a closed aspherical manifold whose fundamental group is a counterexample to FJC or has infinite asymptotic dimension — via hyperbolization applied to exotic complexes *(frontier — verify)*.
 - **Dimension 4.** Interaction between the disc embedding theorem (the 2021 Behrens–Kalmár–Kim–Powell–Ray book) and topological rigidity of aspherical $4$-manifolds with free or surface fundamental groups.
 - **Equivariant / stratified analogues.** Farrell–Jones for $L$-theory with $\mathbb{Z}[1/2]$-coefficients, and the Borel Conjecture for orbifolds and for manifolds with boundary.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bunke et al. (2026) on *On the Farrell–Jones conjecture for localising invariants* ([DOI](https://doi.org/10.1016/j.aim.2026.110788)); and Land et al. (2026) on *On the \*K\*-theory of pushouts* ([DOI](https://doi.org/10.4171/jems/1769)).
 
 ## 8. Future Work
 
@@ -113,19 +116,21 @@ Missing: a proof of FJC for a *general* torsion-free Poincaré duality group, wi
 
 ## 9. Key References
 
-- **[Foundational]** C. T. C. Wall. *Surgery on Compact Manifolds.* Academic Press, 1970; 2nd ed., AMS Mathematical Surveys and Monographs 69, 1999.
-- **[Foundational]** R. C. Kirby and L. C. Siebenmann. *Foundational Essays on Topological Manifolds, Smoothings, and Triangulations.* Annals of Mathematics Studies 88, Princeton University Press, 1977.
-- **[Foundational]** F. T. Farrell and L. E. Jones. *A topological analogue of Mostow's rigidity theorem.* Journal of the American Mathematical Society 2 (1989), 257–370.
+- **[Foundational]** C. T. C. Wall. *Surgery on Compact Manifolds.* Academic Press, 1970; 2nd ed., AMS Mathematical Surveys and Monographs 69, 1999. [DOI](https://doi.org/10.1090/surv/069)
+- **[Foundational]** R. C. Kirby and L. C. Siebenmann. *Foundational Essays on Topological Manifolds, Smoothings, and Triangulations.* Annals of Mathematics Studies 88, Princeton University Press, 1977. [DOI](https://doi.org/10.1112/blms/10.3.346)
+- **[Foundational]** F. T. Farrell and L. E. Jones. *A topological analogue of Mostow's rigidity theorem.* Journal of the American Mathematical Society 2 (1989), 257–370. [DOI](https://doi.org/10.1090/s0894-0347-1989-0973309-4)
 - **[Foundational]** F. T. Farrell and L. E. Jones. *Isomorphism conjectures in algebraic $K$-theory.* Journal of the American Mathematical Society 6 (1993), 249–297. [DOI](https://doi.org/10.2307/2152801)
 - **[Foundational]** A. Ranicki. *Algebraic $L$-theory and Topological Manifolds.* Cambridge Tracts in Mathematics 102, Cambridge University Press, 1992.
 - **[SOTA / Recent]** A. Bartels and W. Lück. *The Borel conjecture for hyperbolic and CAT(0)-groups.* Annals of Mathematics 175 (2012), 631–689. [DOI](https://doi.org/10.4007/annals.2012.175.2.5)
 - **[SOTA / Recent]** A. Bartels, W. Lück and H. Reich. *The $K$-theoretic Farrell–Jones conjecture for hyperbolic groups.* Inventiones Mathematicae 172 (2008), 29–70. [DOI](https://doi.org/10.1007/s00222-007-0093-7)
 - **[SOTA / Recent]** C. Wegner. *The Farrell–Jones conjecture for virtually solvable groups.* Journal of Topology 8 (2015), 975–1016. [DOI](https://doi.org/10.1112/jtopol/jtv026)
 - **[SOTA / Recent]** H. Kammeyer, W. Lück and H. Rüping. *The Farrell–Jones conjecture for arbitrary lattices in virtually connected Lie groups.* Geometry & Topology 20 (2016), 1275–1287. [DOI](https://doi.org/10.2140/gt.2016.20.1275)
-- **[Survey]** W. Lück. *Survey on aspherical manifolds.* In: Proceedings of the 5th European Congress of Mathematics, EMS, 2010, 53–82.
+- **[Survey]** W. Lück. *Survey on aspherical manifolds.* In: Proceedings of the 5th European Congress of Mathematics, EMS, 2010, 53–82. [DOI](https://doi.org/10.4171/077-1/4)
 - **[Survey]** W. Lück and H. Reich. *The Baum–Connes and the Farrell–Jones conjectures in $K$- and $L$-theory.* In: Handbook of $K$-theory, Springer, 2005, 703–842. [DOI](https://doi.org/10.1007/978-3-540-27855-9_15)
 - **[Survey]** M. W. Davis. *The Geometry and Topology of Coxeter Groups.* London Mathematical Society Monographs 32, Princeton University Press, 2008.
 - **[Reference]** M. Freedman and F. Quinn. *Topology of 4-Manifolds.* Princeton University Press, 1990.
+- **[SOTA]** Ulrich Bunke, Daniel Kasprowski, Christoph Winges. *On the Farrell–Jones conjecture for localising invariants.* 2026. — [DOI](https://doi.org/10.1016/j.aim.2026.110788)
+- **[SOTA]** Markus Land, Georg Tamme. *On the \*K\*-theory of pushouts.* 2026. — [DOI](https://doi.org/10.4171/jems/1769)
 
 ## 10. Worked Example: the $n$-Torus
 

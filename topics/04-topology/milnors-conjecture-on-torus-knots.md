@@ -4,10 +4,11 @@ title: "Milnor's Conjecture on Torus Knots"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Milnor's Conjecture on Torus Knots
@@ -94,13 +95,15 @@ For the conjecture **as stated**, there is no gap: $u(T_{p,q}) = (p-1)(q-1)/2$ i
 3. **Unknotting number beyond positive braids.** $u(K)$ is unknown for infinitely many knots of low crossing number; no algorithm is known to compute $u$.
 4. **Elementary proof.** No proof avoids either 4-manifold gauge theory or Khovanov/Floer homology. Whether a purely 3-dimensional or combinatorial argument exists is open.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Topological 4-genus of torus knots.** Baader, Feller, Lewark, Liechti (Bern/Fribourg) and collaborators refine upper and lower bounds for $g_4^{\mathrm{top}}(T_{p,q})$; the ratio to the smooth genus is pinned between explicit constants but not determined. *(frontier — verify)*
 - **Concordance invariants from link homology.** Work on $\Upsilon$, $\nu^+$, and $\mathfrak{sl}(N)$ invariants (Ozsváth–Stipsicz–Szabó; Lobb; Lewark) aims to separate the concordance classes of torus knots and to compute genus bounds for cables and satellites.
 - **Unknotting numbers of specific small knots.** Brittenham and Hermiller have settled several long-standing table entries by combining Heegaard Floer obstructions with computer search over unknotting sequences. *(frontier — verify)*
 - **Instanton vs. Floer comparisons.** Kronheimer–Mrowka's framed instanton homology continues to yield genus bounds not visible to Heegaard Floer; whether the two give the same $g_4$ bounds for all knots is open.
 - **Khovanov skein lasagna modules** (Manolescu–Neithalath–Walker and successors) are being tested as genus obstructions for surfaces in general 4-manifolds, generalising the Thom-type statement beyond $B^4$. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Prisa et al. (2026) on *Turk’s head knots and links: A survey* ([DOI](https://doi.org/10.1016/j.exmath.2026.125777)); and Daemi et al. (2025) on *Instantons, special cycles and knot concordance* ([DOI](https://doi.org/10.2140/gt.2025.29.4189)).
 
 ## 8. Future Work
 
@@ -125,7 +128,9 @@ For the conjecture **as stated**, there is no gap: $u(T_{p,q}) = (p-1)(q-1)/2$ i
 - **[Recent]** Lewark, L. *Rasmussen's spectral sequences and the $\mathfrak{sl}_N$-concordance invariants.* Advances in Mathematics 260 (2014), 59–83.
 - **[Survey]** Rudolph, L. *Quasipositivity as an obstruction to sliceness.* Bulletin of the AMS 29 (1993), 51–59. [DOI](https://doi.org/10.1090/s0273-0979-1993-00397-5)
 - **[Survey]** Livingston, C. *A survey of classical knot concordance.* In: Handbook of Knot Theory, Elsevier, 2005, 319–347. [DOI](https://doi.org/10.1016/b978-044451452-3/50008-3)
-- **[Survey]** Gambaudo, J.-M., Ghys, É. *Braids and signatures.* Bulletin de la Société Mathématique de France 133 (2005), 541–579.
+- **[Survey]** Gambaudo, J.-M., Ghys, É. *Braids and signatures.* Bulletin de la Société Mathématique de France 133 (2005), 541–579. [DOI](https://doi.org/10.24033/bsmf.2496)
+- **[SOTA]** Alessio Di Prisa, Oğuz Şavk. *Turk’s head knots and links: A survey.* 2026. — [DOI](https://doi.org/10.1016/j.exmath.2026.125777)
+- **[SOTA]** Aliakbar Daemi, Hayato Imori, et al.. *Instantons, special cycles and knot concordance.* 2025. — [DOI](https://doi.org/10.2140/gt.2025.29.4189)
 
 ## 10. Worked Example / Concrete Special Case
 

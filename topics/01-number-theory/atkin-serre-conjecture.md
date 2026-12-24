@@ -4,10 +4,11 @@ title: "Atkin-Serre Conjecture on Coefficient Growth"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Atkin-Serre Conjecture on Coefficient Growth
@@ -89,13 +90,15 @@ Proven: the bound holds for a density-one set of primes with the stronger expone
 
 The gap is therefore entirely the passage from *statistical* to *pointwise*. Concretely, one needs an effective, prime-specific mechanism: an inequality of the form "if $|a_f(p)|<p^{(k-3)/2-\varepsilon}$ then $p<C(f,\varepsilon)$." Every known tool produces bounds on counts $\pi_f(x)$ of bad primes up to $x$; none produces an upper bound on an individual bad prime. Even the sharpest conditional effective Sato–Tate results give the *least* prime with $\theta_p$ in a fixed interval, not the *largest* prime with $\theta_p$ in a shrinking one. Closing the gap for the single form $\Delta$ and the single weakened conclusion $\tau(p)\ne0$ (Lehmer) is already open.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Effective Sato–Tate.** Thorner's framework (Res. Math. Sci., 2021) and refinements by Chiriac–Jorza give GRH-conditional bounds for $\theta_p$ in shrinking intervals of width $p^{-\delta}$; pushing $\delta$ past $1$ would give Atkin–Serre under GRH. Current admissible $\delta$ remains far below $1$. *(frontier — verify)*
 - **Diophantine methods for coefficient values.** The Ono school (Ono, Tsai, Craig, Balakrishnan, and collaborators at Virginia, Boston University, Emory) continues to convert $a_f(p)=\alpha$ into Thue–Mahler and hyperelliptic equations for explicit small $\alpha$; the method is finite for each target value and cannot yet reach the value $0$ for prime index.
 - **Computation of mod-$\ell$ Galois representations.** The Edixhoven–Couveignes algorithm, as implemented by Derickx, van Hoeij, Zeng and successors in Pari/GP and Magma, extends the verified range for $\tau(n)\neq0$; work on higher-weight and higher-level newforms (Mascot, Zeng) broadens the tested families. *(frontier — verify)*
 - **Sparsity and lacunarity.** Descendants of Serre's *Sur la lacunarité des puissances de $\eta$* study the exact density of $\{p:a_f(p)\equiv0\ (\mathrm{mod}\ \ell)\}$ and its interaction with the $\ell$-adic image, aiming at unconditional improvements to the $x(\log x)^{-3/2}$ exceptional bound.
 - **Large-scale data.** LMFDB coefficient tables permit systematic scanning for near-minimal $|\cos\theta_p|$ across thousands of newforms; no violation of $|a_f(p)|>p^{(k-3)/2}$ has been observed.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Berndt et al. (2025) on *Sums of two squares and the tau-function: Ramanujan’s trail* ([DOI](https://doi.org/10.1016/j.exmath.2025.125721)).
 
 ## 8. Future Work
 
@@ -108,19 +111,20 @@ The gap is therefore entirely the passage from *statistical* to *pointwise*. Con
 ## 9. Key References
 
 - **[Foundational]** D. H. Lehmer. *The vanishing of Ramanujan's function $\tau(n)$.* Duke Mathematical Journal **14** (1947), 429–433.
-- **[Foundational]** P. Deligne. *La conjecture de Weil. I.* Publications Mathématiques de l'IHÉS **43** (1974), 273–307.
+- **[Foundational]** P. Deligne. *La conjecture de Weil. I.* Publications Mathématiques de l'IHÉS **43** (1974), 273–307. [DOI](https://doi.org/10.1007/bf02684373)
 - **[Foundational]** H. P. F. Swinnerton-Dyer. *On $\ell$-adic representations and congruences for coefficients of modular forms.* In: Modular Functions of One Variable III, Lecture Notes in Mathematics 350, Springer, 1973, 1–55.
 - **[Foundational]** J.-P. Serre. *Quelques applications du théorème de densité de Chebotarev.* Publications Mathématiques de l'IHÉS **54** (1981), 123–201.
 - **[Foundational]** J.-P. Serre. *Sur la lacunarité des puissances de $\eta$.* Glasgow Mathematical Journal **27** (1985), 203–221.
-- **[Partial result]** M. R. Murty, V. K. Murty, T. N. Shorey. *Odd values of the Ramanujan $\tau$-function.* Bulletin de la Société Mathématique de France **115** (1987).
-- **[SOTA]** T. Barnet-Lamb, D. Geraghty, M. Harris, R. Taylor. *A family of Calabi–Yau varieties and potential automorphy II.* Publications of RIMS **47** (2011), 29–98.
-- **[SOTA]** J. Rouse, J. Thorner. *The explicit Sato–Tate conjecture and densities pertaining to Lehmer-type questions.* Transactions of the American Mathematical Society **369** (2017).
-- **[SOTA]** J. Thorner. *Effective forms of the Sato–Tate conjecture.* Research in the Mathematical Sciences **8** (2021).
-- **[SOTA / Recent]** J. S. Balakrishnan, W. Craig, K. Ono. *Variations of Lehmer's conjecture for Ramanujan's tau-function.* Journal of Number Theory, 2021.
+- **[Partial result]** M. R. Murty, V. K. Murty, T. N. Shorey. *Odd values of the Ramanujan $\tau$-function.* Bulletin de la Société Mathématique de France **115** (1987). [DOI](https://doi.org/10.24033/bsmf.2083)
+- **[SOTA]** T. Barnet-Lamb, D. Geraghty, M. Harris, R. Taylor. *A family of Calabi–Yau varieties and potential automorphy II.* Publications of RIMS **47** (2011), 29–98. [DOI](https://doi.org/10.2977/prims/31)
+- **[SOTA]** J. Rouse, J. Thorner. *The explicit Sato–Tate conjecture and densities pertaining to Lehmer-type questions.* Transactions of the American Mathematical Society **369** (2017). [DOI](https://doi.org/10.1090/tran/6793)
+- **[SOTA]** J. Thorner. *Effective forms of the Sato–Tate conjecture.* Research in the Mathematical Sciences **8** (2021). [DOI](https://doi.org/10.1007/s40687-020-00234-3)
+- **[SOTA / Recent]** J. S. Balakrishnan, W. Craig, K. Ono. *Variations of Lehmer's conjecture for Ramanujan's tau-function.* Journal of Number Theory, 2021. [DOI](https://doi.org/10.1016/j.jnt.2020.04.009)
 - **[SOTA / Recent]** J. S. Balakrishnan, W. Craig, K. Ono, W.-L. Tsai. *Variants of Lehmer's speculation for newforms.* Advances in Mathematics, 2023.
 - **[Computational]** M. Derickx, M. van Hoeij, J. Zeng. *Computing Galois representations and equations for modular curves $X_H(\ell)$.* Preprint, arXiv:1312.6819, 2013.
 - **[Computational]** N. Lygeros, O. Rozier. *A new solution to the equation $\tau(p)\equiv 0\pmod p$.* Journal of Integer Sequences **13** (2010).
 - **[Survey]** M. Ram Murty. *The Ramanujan $\tau$ function.* In: Ramanujan Revisited, Academic Press, 1988, 269–288.
+- **[SOTA]** Bruce C. Berndt, Pieter Moree. *Sums of two squares and the tau-function: Ramanujan’s trail.* 2025. — [DOI](https://doi.org/10.1016/j.exmath.2025.125721)
 
 ## 10. Worked Example / Concrete Special Case
 

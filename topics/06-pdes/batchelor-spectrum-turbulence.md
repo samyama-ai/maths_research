@@ -4,10 +4,11 @@ title: "Batchelor Spectrum Turbulence"
 topic: 06-pdes
 status: empirically-supported
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Batchelor Spectrum in Passive Scalar Turbulence
@@ -99,13 +100,15 @@ Three distinct barriers separate them.
 2. **Constants and universality.** Show $\lim_{\kappa\to0} k\,\mathcal{E}_\kappa(k)/\chi$ exists and depends only on the Lyapunov spectrum of $u$ (a "Batchelor constant" theorem). Currently the two-sided constants differ by an unquantified factor $C$.
 3. **Removing the noise and the fixed-$\nu$ restriction.** Every known proof of $\lambda_1>0$ for a fluid PDE uses white-in-time forcing and degenerates as $\nu\to0$. Producing a $\nu$-uniform lower bound on $\lambda_1$ — or on the mixing rate $\gamma$ — for Navier–Stokes is the hardest single step, and is essentially equivalent to a quantitative form of the chaotic hypothesis for turbulence.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Maryland / Brown / Tulane school (Bedrossian, Blumenthal, Punshon-Smith, and collaborators).** Extending the CPAM 2022 framework: quantitative dependence of $\lambda_1$ and $\gamma$ on $\nu$, higher-order scalar moments, and intermittency corrections to the Batchelor law. *(frontier — verify)*
 - **Kraichnan model, rigorous side (Gess, Yaroslavtsev; Coti Zelati, Gvalani; Galeati).** Sharp anomalous-dissipation and enhanced-dissipation theorems for transport by rough Gaussian noise, including regularity-dependent dissipation rates as $\xi\to2^-$. This is the most active line producing new theorems.
 - **Explicit anomalous-dissipation constructions (Armstrong–Vicol, Colombo–Crippa–Sorella, Drivas–Elgindi–Nguyen–Iyer).** Deterministic velocity fields, some only Hölder or log-Lipschitz, exhibiting anomalous dissipation with prescribed spectra. These give existence proofs but with non-universal, engineered spectra; whether any such construction yields exactly $k^{-1}$ from a Navier–Stokes solution is open. *(frontier — verify)*
 - **Homogenization / renormalization approaches (Armstrong–Vicol and successors)** aiming to derive scalar spectra from an iterated coarse-graining of the advection operator.
 - **Numerics.** Petascale DNS at $\mathrm{Sc}\gtrsim10^3$ (Gotoh, Yeung groups) and quantum-computing-inspired tensor-network simulations of the passive scalar aiming to extend the resolved viscous-convective range. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cooperman et al. (2025) on *Exponential scalar mixing for the 2D Navier–Stokes equations with degenerate stochastic forcing* ([DOI](https://doi.org/10.1007/s00222-025-01384-3)); and Armstrong et al. (2025) on *Anomalous Diffusion by Fractal Homogenization* ([DOI](https://doi.org/10.1007/s40818-024-00189-6)).
 
 ## 8. Future Work
 
@@ -123,14 +126,16 @@ Three distinct barriers separate them.
 - **[SOTA]** J. Bedrossian, A. Blumenthal, S. Punshon-Smith. *The Batchelor spectrum of passive scalar turbulence in stochastic fluid mechanics at fixed Reynolds number.* Communications on Pure and Applied Mathematics **75**(6), 1237–1291, 2022. [DOI](https://doi.org/10.1002/cpa.22022)
 - **[SOTA]** J. Bedrossian, A. Blumenthal, S. Punshon-Smith. *A regularity method for lower bounds on the Lyapunov exponent for stochastic differential equations.* Inventiones Mathematicae **227**, 429–516, 2022. [DOI](https://doi.org/10.1007/s00222-021-01069-7)
 - **[SOTA]** J. Bedrossian, A. Blumenthal, S. Punshon-Smith. *Almost-sure exponential mixing of passive scalars by the stochastic Navier–Stokes equations.* Annals of Probability **50**(1), 241–303, 2022. [DOI](https://doi.org/10.1214/21-aop1533)
-- **[SOTA]** J. Bedrossian, A. Blumenthal, S. Punshon-Smith. *Lagrangian chaos and scalar advection in stochastic fluid mechanics.* Journal of the European Mathematical Society **24**(6), 1893–1990, 2022.
+- **[SOTA]** J. Bedrossian, A. Blumenthal, S. Punshon-Smith. *Lagrangian chaos and scalar advection in stochastic fluid mechanics.* Journal of the European Mathematical Society **24**(6), 1893–1990, 2022. [DOI](https://doi.org/10.4171/jems/1140)
 - **[SOTA]** J. Bedrossian, A. Blumenthal, S. Punshon-Smith. *Almost-sure enhanced dissipation and uniform-in-diffusivity exponential mixing for advection–diffusion by stochastic Navier–Stokes.* Probability Theory and Related Fields **179**, 777–834, 2021. [DOI](https://doi.org/10.1007/s00440-020-01010-8)
 - **[Survey]** G. Falkovich, K. Gawędzki, M. Vergassola. *Particles and fields in fluid turbulence.* Reviews of Modern Physics **73**(4), 913–975, 2001. [DOI](https://doi.org/10.1103/revmodphys.73.913)
 - **[Survey]** Z. Warhaft. *Passive scalars in turbulent flows.* Annual Review of Fluid Mechanics **32**, 203–240, 2000. [DOI](https://doi.org/10.1146/annurev.fluid.32.1.203)
-- **[Survey]** B. I. Shraiman and E. D. Siggia. *Scalar turbulence.* Nature **405**, 639–646, 2000.
+- **[Survey]** B. I. Shraiman and E. D. Siggia. *Scalar turbulence.* Nature **405**, 639–646, 2000. [DOI](https://doi.org/10.1038/35015000)
 - **[Technical]** Y. Le Jan and O. Raimond. *Integration of Brownian vector fields.* Annals of Probability **30**(2), 826–873, 2002. [DOI](https://doi.org/10.1214/aop/1023481009)
 - **[Technical]** M. Hairer and J. C. Mattingly. *Ergodicity of the 2D Navier–Stokes equations with degenerate stochastic forcing.* Annals of Mathematics **164**(3), 993–1032, 2006. [DOI](https://doi.org/10.4007/annals.2006.164.993)
 - **[Numerics]** P. K. Yeung, D. A. Donzis, K. R. Sreenivasan. *High-Reynolds-number simulation of turbulent mixing.* Physics of Fluids **17**, 081703, 2005. [DOI](https://doi.org/10.1063/1.2001690)
+- **[SOTA]** William Cooperman, Keefer Rowan. *Exponential scalar mixing for the 2D Navier–Stokes equations with degenerate stochastic forcing.* 2025. — [DOI](https://doi.org/10.1007/s00222-025-01384-3)
+- **[SOTA]** Scott N. Armstrong, Vlad C. Vicol. *Anomalous Diffusion by Fractal Homogenization.* 2025. — [DOI](https://doi.org/10.1007/s40818-024-00189-6)
 
 ## 10. Worked Example / Concrete Special Case
 

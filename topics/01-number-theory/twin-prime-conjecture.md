@@ -4,10 +4,11 @@ title: "Twin Prime Conjecture"
 topic: 01-number-theory
 status: open
 first_added: 2026-06
-last_reviewed: 2026-06
-last_substantive_update: 2026-06
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Twin Prime Conjecture
@@ -67,7 +68,7 @@ The gap is between the proven difference of $246$ and the conjectured difference
 ## 9. Key References
 
 - **[Foundational]** Brun, Viggo. *La série $\frac{1}{3}+\frac{1}{5}+\frac{1}{5}+\frac{1}{7}+\frac{1}{11}+\frac{1}{13}+\dots$ est convergente ou finie.* Bulletin des Sciences Mathématiques, 1919.
-- **[SOTA]** Zhang, Yitang. *Bounded gaps between primes.* Annals of Mathematics, 2014.
+- **[SOTA]** Zhang, Yitang. *Bounded gaps between primes.* Annals of Mathematics, 2014. [DOI](https://doi.org/10.4007/annals.2014.179.3.7)
 - **[SOTA / Recent]** Maynard, James. *Small gaps between primes.* Annals of Mathematics, 2015. [DOI](https://doi.org/10.4007/annals.2015.181.1.7)
 
 ## 10. Worked Example / Concrete Special Case

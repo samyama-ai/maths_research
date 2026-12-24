@@ -4,10 +4,11 @@ title: "Seshadri Constant Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Seshadri Constant Conjecture
@@ -110,7 +111,7 @@ For (C2): known lower bounds are of shape $1/\sqrt{r+c}$ with $c > 0$, or $1/\sq
 
 ## 9. Key References
 
-- **[Foundational]** J.-P. Demailly. *Singular Hermitian metrics on positive line bundles.* In: Complex Algebraic Varieties (Bayreuth 1990), Lecture Notes in Math. 1507, Springer, 1992, 87–104.
+- **[Foundational]** J.-P. Demailly. *Singular Hermitian metrics on positive line bundles.* In: Complex Algebraic Varieties (Bayreuth 1990), Lecture Notes in Math. 1507, Springer, 1992, 87–104. [DOI](https://doi.org/10.1007/bfb0094512)
 - **[Foundational]** M. Nagata. *On the 14-th problem of Hilbert.* American Journal of Mathematics 81 (1959), 766–772. [DOI](https://doi.org/10.2307/2372927)
 - **[Foundational]** L. Ein, R. Lazarsfeld. *Seshadri constants on smooth surfaces.* Astérisque 218 (1993), 177–186.
 - **[Foundational]** L. Ein, O. Küchle, R. Lazarsfeld. *Local positivity of ample line bundles.* Journal of Differential Geometry 42 (1995), 193–219. [DOI](https://doi.org/10.4310/jdg/1214457231)

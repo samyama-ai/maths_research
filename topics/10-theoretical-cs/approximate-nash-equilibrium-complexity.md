@@ -4,10 +4,11 @@ title: "Nash Equilibrium Approximation Complexity"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Nash Equilibrium Approximation Complexity
@@ -96,13 +97,15 @@ The gap is the entire interval $\varepsilon \in (0, 1/3)$ under standard assumpt
 1. **Assumption gap.** ETH-for-PPAD is not implied by ETH or by $\mathrm{P}\ne\mathrm{NP}$. Deriving Rubinstein's conclusion from ETH alone requires a *quasi-polynomial PCP for PPAD* — a reduction that amplifies inverse-polynomial equilibrium error to constant error while blowing up size only polynomially. No such amplification is known for any total search problem.
 2. **Exponent gap.** Even granting ETH-for-PPAD, the lower bound $n^{\log^{1-o(1)}n}$ and the upper bound $n^{O(\log n/\varepsilon^2)}$ differ in the $\varepsilon$-dependence of the exponent; the true rate as $\varepsilon \to 0$ is unknown.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **PCP for PPAD.** The central program: build error amplification for `END-OF-LINE`. Rubinstein's birthday-repetition and its refinements (Rubinstein, Deng, Babichenko) remain the only amplification technique; making it lossless would upgrade quasi-polynomial hardness to polynomial-time hardness under ETH. No breakthrough reported. *(frontier — verify)*
 - **Constant-factor algorithms below 1/3.** Groups at Warwick (Savani, Fearnley, Deligkas at Royal Holloway) and AUEB (Markakis, Fasoulakis) continue refining the descent/LP-hybrid framework. Reported attempts to break $1/3$ rely on richer strategy mixtures over three or more supports. *(frontier — verify)*
 - **WSNE below 0.6528.** Believed easier to move than the $\varepsilon$-NE record, since the $\varepsilon^2/8$ conversion loss suggests the two thresholds are not tightly coupled.
 - **Structured classes.** Polymatrix, graphical, and constant-rank games; PTASes for network games with bounded treewidth. Also constrained/optimal $\varepsilon$-NE, where hardness is much better understood (Braverman–Ko–Weinstein).
 - **Beyond worst case.** Smoothed analysis of Lemke–Howson, and average-case complexity of PPAD via cryptographic hardness (Choudhuri–Hubáček–Kamath–Pietrzak–Rosen–Rothblum: PPAD-hardness from `\#SAT`-based assumptions / iterated squaring), aiming to base ETH-for-PPAD on a cryptographic assumption.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Peng et al. (2024) on *Fast Swap Regret Minimization and Applications to Approximate Correlated Equilibria* ([DOI](https://doi.org/10.1145/3618260.3649691)); and Deligkas et al. (2024) on *Pure-Circuit: Tight Inapproximability for PPAD* ([DOI](https://doi.org/10.1145/3678166)).
 
 ## 8. Future Work
 
@@ -114,24 +117,26 @@ The gap is the entire interval $\varepsilon \in (0, 1/3)$ under standard assumpt
 
 ## 9. Key References
 
-- **[Foundational]** John F. Nash. *Non-Cooperative Games.* Annals of Mathematics 54(2):286–295, 1951.
-- **[Foundational]** Christos H. Papadimitriou. *On the Complexity of the Parity Argument and Other Inefficient Proofs of Existence.* Journal of Computer and System Sciences 48(3):498–532, 1994.
-- **[Foundational]** Constantinos Daskalakis, Paul W. Goldberg, Christos H. Papadimitriou. *The Complexity of Computing a Nash Equilibrium.* SIAM Journal on Computing 39(1):195–259, 2009.
-- **[Foundational]** Xi Chen, Xiaotie Deng, Shang-Hua Teng. *Settling the Complexity of Computing Two-Player Nash Equilibria.* Journal of the ACM 56(3), Article 14, 2009.
-- **[Foundational]** Richard J. Lipton, Evangelos Markakis, Aranyak Mehta. *Playing Large Games Using Simple Strategies.* ACM Conference on Electronic Commerce (EC), pp. 36–41, 2003.
-- **[SOTA / Recent]** Aviad Rubinstein. *Settling the Complexity of Computing Approximate Two-Player Nash Equilibria.* IEEE Symposium on Foundations of Computer Science (FOCS), pp. 258–265, 2016.
+- **[Foundational]** John F. Nash. *Non-Cooperative Games.* Annals of Mathematics 54(2):286–295, 1951. [DOI](https://doi.org/10.2307/1969529)
+- **[Foundational]** Christos H. Papadimitriou. *On the Complexity of the Parity Argument and Other Inefficient Proofs of Existence.* Journal of Computer and System Sciences 48(3):498–532, 1994. [DOI](https://doi.org/10.1016/s0022-0000(05)80063-7)
+- **[Foundational]** Constantinos Daskalakis, Paul W. Goldberg, Christos H. Papadimitriou. *The Complexity of Computing a Nash Equilibrium.* SIAM Journal on Computing 39(1):195–259, 2009. [DOI](https://doi.org/10.1137/070699652)
+- **[Foundational]** Xi Chen, Xiaotie Deng, Shang-Hua Teng. *Settling the Complexity of Computing Two-Player Nash Equilibria.* Journal of the ACM 56(3), Article 14, 2009. [DOI](https://doi.org/10.1145/1516512.1516516)
+- **[Foundational]** Richard J. Lipton, Evangelos Markakis, Aranyak Mehta. *Playing Large Games Using Simple Strategies.* ACM Conference on Electronic Commerce (EC), pp. 36–41, 2003. [DOI](https://doi.org/10.1145/779928.779933)
+- **[SOTA / Recent]** Aviad Rubinstein. *Settling the Complexity of Computing Approximate Two-Player Nash Equilibria.* IEEE Symposium on Foundations of Computer Science (FOCS), pp. 258–265, 2016. [DOI](https://doi.org/10.1145/3055589.3055596)
 - **[SOTA / Recent]** Argyrios Deligkas, Michail Fasoulakis, Evangelos Markakis. *A Polynomial-Time Algorithm for 1/3-Approximate Nash Equilibria in Bimatrix Games.* European Symposium on Algorithms (ESA), 2022; journal version, ACM Transactions on Algorithms, 2023.
-- **[SOTA / Recent]** Pravesh K. Kothari, Ruta Mehta. *Sum-of-Squares Meets Nash: Lower Bounds for Finding Any Equilibrium.* ACM Symposium on Theory of Computing (STOC), pp. 1241–1248, 2018.
-- **[SOTA / Recent]** Yakov Babichenko. *Query Complexity of Approximate Nash Equilibria.* Journal of the ACM 63(4), Article 36, 2016.
-- **[SOTA / Recent]** Yakov Babichenko, Aviad Rubinstein. *Communication Complexity of Approximate Nash Equilibria.* ACM Symposium on Theory of Computing (STOC), pp. 878–889, 2017.
+- **[SOTA / Recent]** Pravesh K. Kothari, Ruta Mehta. *Sum-of-Squares Meets Nash: Lower Bounds for Finding Any Equilibrium.* ACM Symposium on Theory of Computing (STOC), pp. 1241–1248, 2018. [DOI](https://doi.org/10.1145/3188745.3188892)
+- **[SOTA / Recent]** Yakov Babichenko. *Query Complexity of Approximate Nash Equilibria.* Journal of the ACM 63(4), Article 36, 2016. [DOI](https://doi.org/10.1145/2908734)
+- **[SOTA / Recent]** Yakov Babichenko, Aviad Rubinstein. *Communication Complexity of Approximate Nash Equilibria.* ACM Symposium on Theory of Computing (STOC), pp. 878–889, 2017. [DOI](https://doi.org/10.1016/j.geb.2020.07.005)
 - **[SOTA / Recent]** Mark Braverman, Young Kun Ko, Omri Weinstein. *Approximating the Best Nash Equilibrium in $n^{o(\log n)}$-Time Breaks the Exponential Time Hypothesis.* ACM–SIAM Symposium on Discrete Algorithms (SODA), pp. 970–982, 2015.
-- **[SOTA / Recent]** Haralampos Tsaknakis, Paul G. Spirakis. *An Optimization Approach for Approximate Nash Equilibria.* Internet Mathematics 5(4):365–382, 2008.
-- **[SOTA / Recent]** Constantinos Daskalakis, Aranyak Mehta, Christos H. Papadimitriou. *A Note on Approximate Nash Equilibria.* Theoretical Computer Science 410(17):1581–1588, 2009.
-- **[SOTA / Recent]** Artur Czumaj, Argyrios Deligkas, Michail Fasoulakis, John Fearnley, Marcin Jurdziński, Rahul Savani. *Distributed Methods for Computing Approximate Equilibria.* Algorithmica 81(3):1205–1231, 2019.
-- **[SOTA / Recent]** Tomás Feder, Hamid Nazerzadeh, Amin Saberi. *Approximating Nash Equilibria Using Small-Support Strategies.* ACM Conference on Electronic Commerce (EC), pp. 352–354, 2007.
-- **[Survey]** Constantinos Daskalakis, Paul W. Goldberg, Christos H. Papadimitriou. *The Complexity of Computing a Nash Equilibrium.* Communications of the ACM 52(2):89–97, 2009.
-- **[Survey]** Noam Nisan, Tim Roughgarden, Éva Tardos, Vijay V. Vazirani (eds.). *Algorithmic Game Theory.* Cambridge University Press, 2007 (Ch. 2 and Ch. 29).
-- **[Survey]** Paul W. Goldberg. *A Survey of PPAD-Completeness for Computing Nash Equilibria.* In Surveys in Combinatorics 2011, London Mathematical Society Lecture Note Series 392, Cambridge University Press, 2011.
+- **[SOTA / Recent]** Haralampos Tsaknakis, Paul G. Spirakis. *An Optimization Approach for Approximate Nash Equilibria.* Internet Mathematics 5(4):365–382, 2008. [DOI](https://doi.org/10.1080/15427951.2008.10129172)
+- **[SOTA / Recent]** Constantinos Daskalakis, Aranyak Mehta, Christos H. Papadimitriou. *A Note on Approximate Nash Equilibria.* Theoretical Computer Science 410(17):1581–1588, 2009. [DOI](https://doi.org/10.1016/j.tcs.2008.12.031)
+- **[SOTA / Recent]** Artur Czumaj, Argyrios Deligkas, Michail Fasoulakis, John Fearnley, Marcin Jurdziński, Rahul Savani. *Distributed Methods for Computing Approximate Equilibria.* Algorithmica 81(3):1205–1231, 2019. [DOI](https://doi.org/10.1007/s00453-018-0465-y)
+- **[SOTA / Recent]** Tomás Feder, Hamid Nazerzadeh, Amin Saberi. *Approximating Nash Equilibria Using Small-Support Strategies.* ACM Conference on Electronic Commerce (EC), pp. 352–354, 2007. [DOI](https://doi.org/10.1145/1250910.1250961)
+- **[Survey]** Constantinos Daskalakis, Paul W. Goldberg, Christos H. Papadimitriou. *The Complexity of Computing a Nash Equilibrium.* Communications of the ACM 52(2):89–97, 2009. [DOI](https://doi.org/10.1137/070699652)
+- **[Survey]** Noam Nisan, Tim Roughgarden, Éva Tardos, Vijay V. Vazirani (eds.). *Algorithmic Game Theory.* Cambridge University Press, 2007 (Ch. 2 and Ch. 29). [DOI](https://doi.org/10.1017/cbo9780511800481)
+- **[Survey]** Paul W. Goldberg. *A Survey of PPAD-Completeness for Computing Nash Equilibria.* In Surveys in Combinatorics 2011, London Mathematical Society Lecture Note Series 392, Cambridge University Press, 2011. [DOI](https://doi.org/10.1017/cbo9781139004114.003)
+- **[SOTA]** Binghui Peng, Aviad Rubinstein. *Fast Swap Regret Minimization and Applications to Approximate Correlated Equilibria.* 2024. — [DOI](https://doi.org/10.1145/3618260.3649691)
+- **[SOTA]** Argyrios Deligkas, John Fearnley, et al.. *Pure-Circuit: Tight Inapproximability for PPAD.* 2024. — [DOI](https://doi.org/10.1145/3678166)
 
 ## 10. Worked Example / Concrete Special Case
 

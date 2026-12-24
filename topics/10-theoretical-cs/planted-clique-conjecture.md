@@ -4,10 +4,11 @@ title: "Planted Clique Conjecture"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Planted Clique Conjecture
@@ -89,13 +90,15 @@ The gap is the entire window
 $$\Theta(\log n) \;\ll\; k \;\ll\; \sqrt n,$$
 a polynomial-sized statistical–computational gap. Two distinct crossings are needed. **(a)** *Algorithmic side:* an efficient statistic whose signal-to-noise at $k = n^{0.49}$ exceeds a constant — necessarily not a bounded-degree polynomial in $A$, by the low-degree bounds. **(b)** *Hardness side:* a reduction transporting hardness from a standard assumption (worst-case lattice problems, refuting random CSPs, or $\mathsf{NP}$-hardness with a non-black-box argument) into a distribution as symmetric as $G(n,1/2,k)$. No candidate for either currently exists past the $\sqrt n$ / restricted-model line.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Low-degree program.** The dominant framework (Hopkins, Kothari, Potechin, Raghavendra, Schramm, Steurer; Wein, Bandeira) treats $\mathrm{Adv}_{\le D}$ as the canonical hardness predictor and now covers most planted problems. Active work: making the low-degree conjecture itself provable in a defined model, and finding counterexamples where it mispredicts *(frontier — verify)*.
 - **Reduction webs.** Brennan–Bresler-style secret-leakage reductions continue to be extended, deriving sharp constants for sparse PCA, biclustering, robust mean estimation, tensor PCA and community detection from planted clique. Groups at MIT, Berkeley, Stanford, EPFL, ETH.
 - **Landscape/geometry.** Overlap-gap arguments (Gamarnik, Zadik, Wein) rule out stable and local algorithms below $\sqrt n$ and are being pushed toward broader classes.
 - **Quantum and continuous-time methods.** Occasional claims of quantum speedups below $\sqrt n$; none survives scrutiny to date *(frontier — verify)*.
 - **Certification vs. search.** Certifying $\omega(G(n,1/2)) \le k$ for $k = n^{0.49}$ remains open even with quasipolynomial time; recent work connects this to refutation of random CSPs *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hirahara et al. (2024) on *Planted Clique Conjectures Are Equivalent* ([DOI](https://doi.org/10.1145/3618260.3649751)); and Kunisky (2025) on *Low coordinate degree algorithms I: Universality of computational thresholds for hypothesis testing* ([DOI](https://doi.org/10.1214/24-aos2484)).
 
 ## 8. Future Work
 
@@ -107,22 +110,24 @@ a polynomial-sized statistical–computational gap. Two distinct crossings are n
 
 ## 9. Key References
 
-- **[Foundational]** M. Jerrum. *Large cliques elude the Metropolis process.* Random Structures & Algorithms, 3(4):347–359, 1992.
-- **[Foundational]** L. Kučera. *Expected complexity of graph partitioning problems.* Discrete Applied Mathematics, 57(2–3):193–212, 1995.
+- **[Foundational]** M. Jerrum. *Large cliques elude the Metropolis process.* Random Structures & Algorithms, 3(4):347–359, 1992. [DOI](https://doi.org/10.1002/rsa.3240030402)
+- **[Foundational]** L. Kučera. *Expected complexity of graph partitioning problems.* Discrete Applied Mathematics, 57(2–3):193–212, 1995. [DOI](https://doi.org/10.1016/0166-218x(94)00103-k)
 - **[Foundational]** N. Alon, M. Krivelevich, B. Sudakov. *Finding a large hidden clique in a random graph.* Random Structures & Algorithms, 13(3–4):457–466, 1998.
 - **[SOTA]** U. Feige, R. Krauthgamer. *Finding and certifying a large hidden clique in a semirandom graph.* Random Structures & Algorithms, 16(2):195–208, 2000.
 - **[SOTA]** Y. Deshpande, A. Montanari. *Finding hidden cliques of size $\sqrt{N/e}$ in nearly linear time.* Foundations of Computational Mathematics, 15(4):1069–1128, 2015.
 - **[SOTA]** Y. Dekel, O. Gurel-Gurevich, Y. Peres. *Finding hidden cliques in linear time with high probability.* Combinatorics, Probability and Computing, 23(1):29–49, 2014.
-- **[SOTA]** B. Barak, S. B. Hopkins, J. Kelner, P. Kothari, A. Moitra, A. Potechin. *A nearly tight sum-of-squares lower bound for the planted clique problem.* SIAM Journal on Computing, 48(2):687–735, 2019 (FOCS 2016).
-- **[SOTA]** R. Meka, A. Potechin, A. Wigderson. *Sum-of-squares lower bounds for planted clique.* STOC 2015.
+- **[SOTA]** B. Barak, S. B. Hopkins, J. Kelner, P. Kothari, A. Moitra, A. Potechin. *A nearly tight sum-of-squares lower bound for the planted clique problem.* SIAM Journal on Computing, 48(2):687–735, 2019 (FOCS 2016). [DOI](https://doi.org/10.1137/17m1138236)
+- **[SOTA]** R. Meka, A. Potechin, A. Wigderson. *Sum-of-squares lower bounds for planted clique.* STOC 2015. [DOI](https://doi.org/10.1145/2746539.2746600)
 - **[SOTA]** V. Feldman, E. Grigorescu, L. Reyzin, S. Vempala, Y. Xiao. *Statistical algorithms and a lower bound for detecting planted cliques.* Journal of the ACM, 64(2):8, 2017.
 - **[SOTA]** B. Rossman. *The monotone complexity of $k$-clique on random graphs.* SIAM Journal on Computing, 43(1):256–279, 2014.
-- **[Applications]** E. Hazan, R. Krauthgamer. *How hard is it to approximate the best Nash equilibrium?* SIAM Journal on Computing, 40(1):79–91, 2011.
-- **[Applications]** B. Applebaum, B. Barak, A. Wigderson. *Public-key cryptography from different assumptions.* STOC 2010.
+- **[Applications]** E. Hazan, R. Krauthgamer. *How hard is it to approximate the best Nash equilibrium?* SIAM Journal on Computing, 40(1):79–91, 2011. [DOI](https://doi.org/10.1137/090766991)
+- **[Applications]** B. Applebaum, B. Barak, A. Wigderson. *Public-key cryptography from different assumptions.* STOC 2010. [DOI](https://doi.org/10.1145/1806689.1806715)
 - **[Applications]** Q. Berthet, P. Rigollet. *Complexity theoretic lower bounds for sparse principal component detection.* COLT 2013.
 - **[Survey]** S. B. Hopkins. *Statistical Inference and the Sum of Squares Method.* PhD thesis, Cornell University, 2018.
-- **[Survey]** A. S. Bandeira, A. El Alaoui, S. B. Hopkins, T. Schramm, A. S. Wein, I. Zadik. *The Franz–Parisi criterion and computational trade-offs in high dimensional statistics.* NeurIPS 2022.
-- **[Survey]** M. Brennan, G. Bresler. *Reducibility and statistical-computational gaps from secret leakage.* COLT 2020.
+- **[Survey]** A. S. Bandeira, A. El Alaoui, S. B. Hopkins, T. Schramm, A. S. Wein, I. Zadik. *The Franz–Parisi criterion and computational trade-offs in high dimensional statistics.* NeurIPS 2022. [DOI](https://doi.org/10.52202/068431-2452)
+- **[Survey]** M. Brennan, G. Bresler. *Reducibility and statistical-computational gaps from secret leakage.* COLT 2020. [arXiv:2005.08099](https://arxiv.org/abs/2005.08099)
+- **[SOTA]** Shuichi Hirahara, Nobutaka Shimizu. *Planted Clique Conjectures Are Equivalent.* 2024. — [DOI](https://doi.org/10.1145/3618260.3649751)
+- **[SOTA]** Dmitriy Kunisky. *Low coordinate degree algorithms I: Universality of computational thresholds for hypothesis testing.* 2025. — [DOI](https://doi.org/10.1214/24-aos2484)
 
 ## 10. Worked Example / Concrete Special Case
 

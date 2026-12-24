@@ -4,10 +4,11 @@ title: "Axiom of Projective Determinacy Consistency"
 topic: 08-logic-set-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Axiom of Projective Determinacy Consistency
@@ -97,13 +98,15 @@ The gap is the **justification gap**:
 $$\text{“}\mathrm{ZFC}+\mathrm{PD} \text{ is consistent”} \quad \Longleftarrow\!\!\!/\!\!\!\Longleftarrow \quad \text{any theory we can prove consistent.}$$
 Crossing it requires either (i) an inner-model construction reaching supercompact cardinals, which by Woodin's "ultimate-$L$" analysis would make the whole hierarchy below it fine-structurally transparent and its consistency as evident as $\mathrm{Con}(L)$ is relative to ZF; or (ii) a *derivation* of an inconsistency. Woodin's **$\Omega$ Conjecture** and the **Mouse Set Conjecture** ($\mathbb{R}\cap\mathrm{HOD}^{L(\mathbb{R})}$ is exactly the set of reals in mice) are the two precise statements whose resolution decides how much of (i) is achievable.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Ultimate-$L$ program (Woodin, Berkeley/Harvard).** Building a fine-structural, generically-absolute inner model compatible with a supercompact. If successful it delivers a canonical universe in which PD holds and whose consistency rests on a hierarchy with no known threat. Status: the "$\mathrm{HOD}$ Dichotomy" and $\Omega$ Conjecture remain unproven. *(frontier — verify)*
 - **Descriptive inner model theory (Sargsyan, IMPAN Warsaw; Steel, Berkeley; Schindler, Münster).** HOD mice, hod pair constructions past $\mathrm{AD}_{\mathbb{R}} + \Theta$ regular; the *Largest Suslin Axiom* (LSA) as a new anchor for equiconsistencies.
 - **Core model induction applications (Schindler, Steel, Adolf, Trang).** Extracting $\mathrm{AD}^{L(\mathbb{R})}$ and beyond from forcing axioms, ideal hypotheses, and failures of square; recent work targets $\mathrm{MM}^{++}$ and its consequences at $\omega_2$. *(frontier — verify)*
 - **Long-game and generalized determinacy (Neeman, Trang).** Determinacy of games of length $\omega\cdot n$ and $\omega^2$ with projective payoff, calibrated against Woodin limits of Woodins.
 - **Reverse mathematics of determinacy (Montalbán, Shore, Nemoto).** Locating $\mathbf{\Sigma}^0_n$ determinacy strictly between $\mathrm{ATR}_0$ and $\Pi^1_1\text{-}\mathrm{CA}_0$ — a low-level analogue of the projective phenomenon.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Sargsyan et al. (2024) on *The Largest Suslin Axiom* ([DOI](https://doi.org/10.1017/9781009520683)); and Sargsyan et al. (2024) on *The exact consistency strength of the generic absoluteness for the universally Baire sets* ([DOI](https://doi.org/10.1017/fms.2023.127)).
 
 ## 8. Future Work
 
@@ -115,22 +118,24 @@ Crossing it requires either (i) an inner-model construction reaching supercompac
 
 ## 9. Key References
 
-- **[Foundational]** D. Gale and F. M. Stewart. *Infinite games with perfect information.* In *Contributions to the Theory of Games II*, Annals of Mathematics Studies 28, Princeton University Press, 1953, pp. 245–266.
+- **[Foundational]** D. Gale and F. M. Stewart. *Infinite games with perfect information.* In *Contributions to the Theory of Games II*, Annals of Mathematics Studies 28, Princeton University Press, 1953, pp. 245–266. [DOI](https://doi.org/10.1515/9781400881970-014)
 - **[Foundational]** J. Mycielski and H. Steinhaus. *A mathematical axiom contradicting the axiom of choice.* Bulletin de l'Académie Polonaise des Sciences 10 (1962), 1–3.
-- **[Foundational]** D. A. Martin. *Measurable cardinals and analytic games.* Fundamenta Mathematicae 66 (1970), 287–291.
-- **[Foundational]** D. A. Martin. *Borel determinacy.* Annals of Mathematics 102 (1975), 363–371.
-- **[Foundational]** L. Harrington. *Analytic determinacy and $0^{\\#}$.* Journal of Symbolic Logic 43 (1978), 685–693.
-- **[SOTA]** D. A. Martin and J. R. Steel. *A proof of projective determinacy.* Journal of the American Mathematical Society 2 (1989), 71–125.
-- **[SOTA]** D. A. Martin and J. R. Steel. *Iteration trees.* Journal of the American Mathematical Society 7 (1994), 1–73.
-- **[SOTA]** W. H. Woodin. *Supercompact cardinals, sets of reals, and weakly homogeneous trees.* Proceedings of the National Academy of Sciences USA 85 (1988), 6587–6591.
-- **[SOTA]** I. Neeman. *Optimal proofs of determinacy.* Bulletin of Symbolic Logic 1 (1995), 327–339; and *Optimal proofs of determinacy II*, Journal of Mathematical Logic 2 (2002), 227–258.
+- **[Foundational]** D. A. Martin. *Measurable cardinals and analytic games.* Fundamenta Mathematicae 66 (1970), 287–291. [DOI](https://doi.org/10.4064/fm-66-3-287-291)
+- **[Foundational]** D. A. Martin. *Borel determinacy.* Annals of Mathematics 102 (1975), 363–371. [DOI](https://doi.org/10.2307/1971035)
+- **[Foundational]** L. Harrington. *Analytic determinacy and $0^{\\#}$.* Journal of Symbolic Logic 43 (1978), 685–693. [DOI](https://doi.org/10.2307/2273508)
+- **[SOTA]** D. A. Martin and J. R. Steel. *A proof of projective determinacy.* Journal of the American Mathematical Society 2 (1989), 71–125. [DOI](https://doi.org/10.1090/s0894-0347-1989-0955605-x)
+- **[SOTA]** D. A. Martin and J. R. Steel. *Iteration trees.* Journal of the American Mathematical Society 7 (1994), 1–73. [DOI](https://doi.org/10.1090/s0894-0347-1994-1224594-7)
+- **[SOTA]** W. H. Woodin. *Supercompact cardinals, sets of reals, and weakly homogeneous trees.* Proceedings of the National Academy of Sciences USA 85 (1988), 6587–6591. [DOI](https://doi.org/10.1073/pnas.85.18.6587)
+- **[SOTA]** I. Neeman. *Optimal proofs of determinacy.* Bulletin of Symbolic Logic 1 (1995), 327–339; and *Optimal proofs of determinacy II*, Journal of Mathematical Logic 2 (2002), 227–258. [DOI](https://doi.org/10.1142/s0219061302000175)
 - **[SOTA]** J. R. Steel. *PFA implies $\mathrm{AD}^{L(\mathbb{R})}$.* Journal of Symbolic Logic 70 (2005), 1255–1296.
-- **[Recent]** G. Sargsyan. *Hod Mice and the Mouse Set Conjecture.* Memoirs of the American Mathematical Society 236 (2014), no. 1111.
-- **[Recent]** P. B. Larson. *Extensions of the Axiom of Determinacy.* University Lecture Series 78, American Mathematical Society, 2023.
+- **[Recent]** G. Sargsyan. *Hod Mice and the Mouse Set Conjecture.* Memoirs of the American Mathematical Society 236 (2014), no. 1111. [DOI](https://doi.org/10.1090/memo/1111)
+- **[Recent]** P. B. Larson. *Extensions of the Axiom of Determinacy.* University Lecture Series 78, American Mathematical Society, 2023. [DOI](https://doi.org/10.1090/ulect/078)
 - **[Survey]** P. Koellner and W. H. Woodin. *Large cardinals from determinacy.* In M. Foreman and A. Kanamori (eds.), *Handbook of Set Theory*, Springer, 2010, pp. 1951–2119.
 - **[Survey]** A. Kanamori. *The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings.* 2nd ed., Springer, 2003.
-- **[Survey]** Y. N. Moschovakis. *Descriptive Set Theory.* 2nd ed., Mathematical Surveys and Monographs 155, AMS, 2009.
-- **[Survey]** W. H. Woodin. *The Axiom of Determinacy, Forcing Axioms, and the Nonstationary Ideal.* 2nd ed., De Gruyter, 2010.
+- **[Survey]** Y. N. Moschovakis. *Descriptive Set Theory.* 2nd ed., Mathematical Surveys and Monographs 155, AMS, 2009. [DOI](https://doi.org/10.1090/surv/155)
+- **[Survey]** W. H. Woodin. *The Axiom of Determinacy, Forcing Axioms, and the Nonstationary Ideal.* 2nd ed., De Gruyter, 2010. [DOI](https://doi.org/10.1515/9783110213171)
+- **[SOTA]** Grigor Sargsyan, Nam Trang. *The Largest Suslin Axiom.* 2024. — [DOI](https://doi.org/10.1017/9781009520683)
+- **[SOTA]** Grigor Sargsyan, Nam Trang. *The exact consistency strength of the generic absoluteness for the universally Baire sets.* 2024. — [DOI](https://doi.org/10.1017/fms.2023.127)
 
 ## 10. Worked Example / Concrete Special Case
 

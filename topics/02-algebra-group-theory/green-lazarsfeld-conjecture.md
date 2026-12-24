@@ -4,10 +4,11 @@ title: "Green-Lazarsfeld Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Green-Lazarsfeld Conjecture
@@ -90,12 +91,14 @@ The exact missing step is a **uniform vanishing statement**: given $C$ arbitrary
 $$K_{p,2}(C;L)=0 .$$
 Every current proof supplies this only after either (a) fixing $p=0$, where a direct base-point-free-pencil-trick argument closes it, (b) putting $\deg L$ at the extreme of the range, where the secant locus is $0$-dimensional and countable, or (c) making $(C,L)$ generic, where a codimension count replaces the vanishing. No argument yet converts $(p+2)$-very ampleness — a statement about $\operatorname{Sym}^{p+2}C$ — into a statement about the $p$-th exterior power of $H^0(L)$ for arbitrary $C$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Farkas (Humboldt) and Kemeny (Wisconsin–Madison)** continue the Koszul-divisor programme, aiming to relax the genericity in the 2016 theorem to "$C$ arbitrary, $L$ general in $\operatorname{Pic}^d(C)$". *(frontier — verify)*
 - **Ein–Lazarsfeld and collaborators** develop asymptotic syzygy methods (secant varieties of the embedded curve, Hilbert schemes $C^{[k]}$, and the tautological bundles $E_{k,L}$ with $K_{p,q}$ realized as cohomology of $\wedge^p E_{k,L}$). This "vector bundle on $C^{[k]}$" formalism is the most promising uniform route.
 - **Aprodu, Farkas, Papadima, Raicu, Weyman** — the representation-theoretic/Koszul-module school; their proof of Green's conjecture for generic curves in almost all characteristics (Publ. IHÉS, 2019) suggests characteristic-free tools that may apply to the secant conjecture. *(frontier — verify)*
 - **Computational:** Schreyer's group (Saarbrücken) with Macaulay2 packages for random curves in prescribed gonality strata; searches now reach genus ~17 over $\mathbb{F}_p$. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Agostini (2024) on *The Martens–Mumford theorem and the Green–Lazarsfeld secant conjecture* ([DOI](https://doi.org/10.1090/jag/819)); and Brown et al. (2025) on *Linear syzygies of curves in weighted projective space* ([DOI](https://doi.org/10.1112/s0010437x25007092)).
 
 ## 8. Future Work
 
@@ -119,7 +122,9 @@ Every current proof supplies this only after either (a) fixing $p=0$, where a di
 - **[Related]** Marian Aprodu. *Remarks on syzygies of d-gonal curves.* Mathematical Research Letters **12** (2005), 387–400. [DOI](https://doi.org/10.4310/mrl.2005.v12.n3.a9)
 - **[Survey]** Marian Aprodu and Jan Nagel. *Koszul Cohomology and Algebraic Geometry.* University Lecture Series 52, American Mathematical Society, 2010. [DOI](https://doi.org/10.1090/ulect/052)
 - **[Survey]** David Eisenbud. *The Geometry of Syzygies.* Graduate Texts in Mathematics 229, Springer, 2005. [DOI](https://doi.org/10.1007/b137572)
-- **[Computational]** Christian Bopp and Frank-Olaf Schreyer. *A version of Green's conjecture in positive characteristic.* Experimental Mathematics **30** (2021).
+- **[Computational]** Christian Bopp and Frank-Olaf Schreyer. *A version of Green's conjecture in positive characteristic.* Experimental Mathematics **30** (2021). [DOI](https://doi.org/10.1080/10586458.2019.1576082)
+- **[SOTA]** Daniele Agostini. *The Martens–Mumford theorem and the Green–Lazarsfeld secant conjecture.* 2024. — [DOI](https://doi.org/10.1090/jag/819)
+- **[SOTA]** Michael K. Brown, Daniel Erman. *Linear syzygies of curves in weighted projective space.* 2025. — [DOI](https://doi.org/10.1112/s0010437x25007092)
 
 ## 10. Worked Example / Concrete Special Case
 

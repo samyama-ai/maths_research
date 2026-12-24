@@ -4,10 +4,11 @@ title: "Andrica's Conjecture"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Andrica's Conjecture
@@ -99,7 +100,7 @@ Future work in bounding Dirichlet polynomials and extending the large sieve ineq
 
 - **[Foundational]** Andrica, D. *Note on a conjecture in prime number theory.* Studia Universitatis Babes-Bolyai Mathematica, 31(4): 44-48, 1986.
 - **[SOTA / Recent]** Baker, R. C., Harman, G., and Pintz, J. *The difference between consecutive primes, II.* Proceedings of the London Mathematical Society, 83(3): 532-562, 2001. [DOI](https://doi.org/10.1112/plms/83.3.532)
-- **[Survey]** Oliveira e Silva, T., Herzog, S., and Pardi, S. *Empirical verification of the even Goldbach conjecture and computation of prime gaps up to $4 \cdot 10^{18}$.* Mathematics of Computation, 83(288): 2033-2060, 2014.
+- **[Survey]** Oliveira e Silva, T., Herzog, S., and Pardi, S. *Empirical verification of the even Goldbach conjecture and computation of prime gaps up to $4 \cdot 10^{18}$.* Mathematics of Computation, 83(288): 2033-2060, 2014. [DOI](https://doi.org/10.1090/s0025-5718-2013-02787-1)
 - **[Foundational]** Guy, R. K. *Unsolved Problems in Number Theory (3rd ed.).* Springer-Verlag, Section A8, 2004. [DOI](https://doi.org/10.1017/s0025557200178817)
 
 ## 10. Worked Example / Concrete Special Case

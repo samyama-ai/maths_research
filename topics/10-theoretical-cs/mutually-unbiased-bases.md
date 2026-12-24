@@ -4,10 +4,11 @@ title: "Mutually Unbiased Bases"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Mutually Unbiased Bases
@@ -91,7 +92,7 @@ Proven: $N(d)=d+1$ for prime powers; $N(d)\ge p_1^{k_1}+1$ in general; $N(d)\ne 
 
 The gap is a **missing upper-bound technique**. Every existing upper bound on $N(d)$ is the linear-algebraic $d+1$, valid for all $d$ and hence carrying zero arithmetic information about $d$. What is needed is an obstruction functional $\Phi$ on MUB sets — a moment inequality, a representation-theoretic invariant, or a rigidity/positivity certificate — that is sensitive to the factorisation of $d$ and provably violated when $N(6)\ge4$. Symmetrically, on the construction side, the gap is the absence of any algebraic object playing the role of $\mathrm{GF}(6)$; ring-theoretic, quantum-group, and near-field substitutes have all failed to produce a fourth basis.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Certified numerics for $d=6$.** Groups in Budapest (Rényi Institute; Matolcsi, Weiner, Szöllősi) continue rigorous interval-arithmetic exclusion arguments over discretised parameter spaces for MUB quadruples. Coverage of the full Hadamard variety remains incomplete. *(frontier — verify)*
 - **Sums-of-squares and noncommutative positivity.** Attempts to encode the MUB conditions as a noncommutative polynomial optimisation problem and use NPA/Lasserre hierarchies; the hierarchies converge slowly and have not yet certified $N(6)\le 3$ at any feasible level. *(frontier — verify)*
@@ -99,6 +100,8 @@ The gap is a **missing upper-bound technique**. Every existing upper bound on $N
 - **MUBs and SIC-POVMs.** Zauner's conjecture on symmetric informationally complete POVMs and the MUB problem are studied jointly (Appleby, Bengtsson, Flammia, Fuchs, Scott); the number-theoretic Stark-unit structure found for SICs has no MUB analogue yet, which is itself a research target.
 - **Entanglement structure.** Classification of MUB sets by the entanglement of their vectors under bipartitions of composite $d$ (McNulty, Weigert, Pittenger–Rubin) continues to rule out structured families in $d=6,10$.
 - **Lower bounds in composite dimensions.** Extensions of the Wocjan–Beth MOLS technique to non-square dimensions and to orthogonal-array constructions; improvements over $p_1^{k_1}+1$ remain sparse and asymptotic.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes McNulty et al. (2026) on *Mutually Unbiased Bases in Composite Dimensions – A Review* ([DOI](https://doi.org/10.22331/q-2026-04-01-2051)); and Cieśliński et al. (2024) on *Analysing quantum systems with randomised measurements* ([DOI](https://doi.org/10.1016/j.physrep.2024.09.009)).
 
 ## 8. Future Work
 
@@ -110,20 +113,22 @@ The gap is a **missing upper-bound technique**. Every existing upper bound on $N
 
 ## 9. Key References
 
-- **[Foundational]** J. Schwinger. *Unitary operator bases.* Proceedings of the National Academy of Sciences 46(4):570–579, 1960.
-- **[Foundational]** I. D. Ivanović. *Geometrical description of quantal state determination.* Journal of Physics A: Mathematical and General 14:3241–3245, 1981.
-- **[Foundational]** W. K. Wootters and B. D. Fields. *Optimal state-determination by mutually unbiased measurements.* Annals of Physics 191(2):363–381, 1989.
+- **[Foundational]** J. Schwinger. *Unitary operator bases.* Proceedings of the National Academy of Sciences 46(4):570–579, 1960. [DOI](https://doi.org/10.1073/pnas.46.4.570)
+- **[Foundational]** I. D. Ivanović. *Geometrical description of quantal state determination.* Journal of Physics A: Mathematical and General 14:3241–3245, 1981. [DOI](https://doi.org/10.1088/0305-4470/14/12/019)
+- **[Foundational]** W. K. Wootters and B. D. Fields. *Optimal state-determination by mutually unbiased measurements.* Annals of Physics 191(2):363–381, 1989. [DOI](https://doi.org/10.1016/0003-4916(89)90322-9)
 - **[Foundational]** A. R. Calderbank, P. J. Cameron, W. M. Kantor, J. J. Seidel. *$\mathbb{Z}_4$-Kerdock codes, orthogonal spreads, and extremal Euclidean line-sets.* Proceedings of the London Mathematical Society 75(2):436–480, 1997.
-- **[Construction]** S. Bandyopadhyay, P. O. Boykin, V. Roychowdhury, F. Vatan. *A new proof for the existence of mutually unbiased bases.* Algorithmica 34:512–528, 2002.
-- **[Construction]** A. Klappenecker and M. Rötteler. *Constructions of mutually unbiased bases.* In Finite Fields and Applications (Fq7), Lecture Notes in Computer Science 2948, Springer, pp. 137–144, 2004.
-- **[Construction]** P. Wocjan and T. Beth. *New construction of mutually unbiased bases in square dimensions.* Quantum Information and Computation 5(2):93–101, 2005.
-- **[Structure]** P. O. Boykin, M. Sitharam, P. H. Tiep, P. Wocjan. *Mutually unbiased bases and orthogonal decompositions of Lie algebras.* Quantum Information and Computation 7(4):371–382, 2007.
-- **[SOTA]** M. Weiner. *A gap for the maximum number of mutually unbiased bases.* Proceedings of the American Mathematical Society 141(6):1963–1969, 2013.
-- **[SOTA / $d=6$]** P. Jaming, M. Matolcsi, P. Móra, F. Szöllősi, M. Weiner. *A generalized Pauli problem and an infinite family of MUB-triplets in dimension 6.* Journal of Physics A: Mathematical and Theoretical 42:245305, 2009.
-- **[SOTA / $d=6$]** P. Raynal, X. Lü, B.-G. Englert. *Mutually unbiased bases in six dimensions: The four most distant bases.* Physical Review A 83:062303, 2011.
-- **[Survey]** T. Durt, B.-G. Englert, I. Bengtsson, K. Życzkowski. *On mutually unbiased bases.* International Journal of Quantum Information 8(4):535–640, 2010.
-- **[Survey]** I. Bengtsson. *Three ways to look at mutually unbiased bases.* AIP Conference Proceedings 889:40–51, 2007.
-- **[Application]** D. P. DiVincenzo, M. Horodecki, D. W. Leung, J. A. Smolin, B. M. Terhal. *Locking classical correlations in quantum states.* Physical Review Letters 92:067902, 2004.
+- **[Construction]** S. Bandyopadhyay, P. O. Boykin, V. Roychowdhury, F. Vatan. *A new proof for the existence of mutually unbiased bases.* Algorithmica 34:512–528, 2002. [DOI](https://doi.org/10.1007/s00453-002-0980-7)
+- **[Construction]** A. Klappenecker and M. Rötteler. *Constructions of mutually unbiased bases.* In Finite Fields and Applications (Fq7), Lecture Notes in Computer Science 2948, Springer, pp. 137–144, 2004. [DOI](https://doi.org/10.1007/978-3-540-24633-6_10)
+- **[Construction]** P. Wocjan and T. Beth. *New construction of mutually unbiased bases in square dimensions.* Quantum Information and Computation 5(2):93–101, 2005. [DOI](https://doi.org/10.26421/qic5.2-1)
+- **[Structure]** P. O. Boykin, M. Sitharam, P. H. Tiep, P. Wocjan. *Mutually unbiased bases and orthogonal decompositions of Lie algebras.* Quantum Information and Computation 7(4):371–382, 2007. [DOI](https://doi.org/10.26421/qic7.4-6)
+- **[SOTA]** M. Weiner. *A gap for the maximum number of mutually unbiased bases.* Proceedings of the American Mathematical Society 141(6):1963–1969, 2013. [DOI](https://doi.org/10.1090/s0002-9939-2013-11487-5)
+- **[SOTA / $d=6$]** P. Jaming, M. Matolcsi, P. Móra, F. Szöllősi, M. Weiner. *A generalized Pauli problem and an infinite family of MUB-triplets in dimension 6.* Journal of Physics A: Mathematical and Theoretical 42:245305, 2009. [DOI](https://doi.org/10.1088/1751-8113/42/24/245305)
+- **[SOTA / $d=6$]** P. Raynal, X. Lü, B.-G. Englert. *Mutually unbiased bases in six dimensions: The four most distant bases.* Physical Review A 83:062303, 2011. [DOI](https://doi.org/10.1103/physreva.83.062303)
+- **[Survey]** T. Durt, B.-G. Englert, I. Bengtsson, K. Życzkowski. *On mutually unbiased bases.* International Journal of Quantum Information 8(4):535–640, 2010. [DOI](https://doi.org/10.1142/s0219749910006502)
+- **[Survey]** I. Bengtsson. *Three ways to look at mutually unbiased bases.* AIP Conference Proceedings 889:40–51, 2007. [DOI](https://doi.org/10.1063/1.2713445)
+- **[Application]** D. P. DiVincenzo, M. Horodecki, D. W. Leung, J. A. Smolin, B. M. Terhal. *Locking classical correlations in quantum states.* Physical Review Letters 92:067902, 2004. [DOI](https://doi.org/10.1103/physrevlett.92.067902)
+- **[SOTA]** Daniel McNulty, Stefan Weigert. *Mutually Unbiased Bases in Composite Dimensions – A Review.* 2026. — [DOI](https://doi.org/10.22331/q-2026-04-01-2051)
+- **[SOTA]** Paweł Cieśliński, Satoya Imai, et al.. *Analysing quantum systems with randomised measurements.* 2024. — [DOI](https://doi.org/10.1016/j.physrep.2024.09.009)
 
 ## 10. Worked Example / Concrete Special Case
 

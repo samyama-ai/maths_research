@@ -4,10 +4,11 @@ title: "Prikry Forcing with Collapsing"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Prikry Forcing with Collapsing
@@ -83,12 +84,14 @@ So the two ingredients are each available at $\aleph_\omega$, and available *tog
 
 Everything proved lives at singulars that are large cardinal limits, or at $\aleph_\omega$ with SCH intact. The gap is a single interaction: the collapses that make $\kappa = \aleph_\omega$ and the measure-theoretic apparatus that makes $2^\kappa$ large together generate a very good scale, and a very good scale kills the tree property. The precise step needed is a Prikry-type forcing with collapses whose generic singularizing sequence carries **no very good scale** on the resulting $\aleph_\omega$ — equivalently, a collapse scheme compatible with $\neg\mathrm{AP}_{\aleph_\omega}$ *and* with the branch-preservation factorization. Alternatively, a ZFC theorem showing that any $\aleph_\omega$ obtained as a Prikry-type limit with collapses and $2^{\aleph_\omega} > \aleph_{\omega+1}$ must carry an $\aleph_{\omega+1}$-Aronszajn tree.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **$\Sigma$-Prikry programme** (Poveda, Rinot, Sinapova; Bar-Ilan / Jerusalem / UIC). The axioms isolate exactly the class of Prikry-type posets closed under the relevant iteration, and the third paper in the series descends to $\aleph_\omega$, killing prescribed weak-square-like objects while preserving $\neg\mathrm{SCH}$. This is currently the most flexible machinery for the problem. *(frontier — verify: extensions handling the full tree property.)*
 - **Extender-based Prikry with collapses** (Gitik, Merimovich). Aims at $\neg\mathrm{SCH}$ at $\aleph_\omega$ from hypotheses near $o(\kappa)=\kappa^{++}$; Merimovich's supercompact extender-based framework is the main tool.
 - **Reflection versus trees** (Ben-Neria, Hayut, Unger, Levine). Stationary reflection at $\aleph_{\omega+1}$ with $\neg\mathrm{SCH}$ is known; the analogous tree-property statement resists the same method because reflection is a $\Pi^1_1$ statement about stationary sets while branches require closure.
 - **Consistency-strength side** (Gitik, Sharon; inner model theorists). Attempts to show supercompactness is *not* needed for the collapsed version.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Benhamou et al. (2026) on *Stationary reflection and the failure of SCH at ℵ_{𝜔₁}* ([DOI](https://doi.org/10.1090/tran/9801)); and Hayut (2026) on *Prikry type forcings and the Bukovský-Dehornoy phenomena* ([DOI](https://doi.org/10.1007/s00153-026-01042-2)).
 
 ## 8. Future Work
 
@@ -100,18 +103,20 @@ Everything proved lives at singulars that are large cardinal limits, or at $\ale
 ## 9. Key References
 
 - **[Foundational]** K. Prikry. *Changing measurable into accessible cardinals.* Dissertationes Mathematicae 68, 1970.
-- **[Foundational]** M. Magidor. *On the singular cardinals problem I.* Israel Journal of Mathematics 28, 1–31, 1977. **and** *On the singular cardinals problem II.* Annals of Mathematics 106, 517–547, 1977.
+- **[Foundational]** M. Magidor. *On the singular cardinals problem I.* Israel Journal of Mathematics 28, 1–31, 1977. **and** *On the singular cardinals problem II.* Annals of Mathematics 106, 517–547, 1977. [DOI](https://doi.org/10.1007/bf02759779)
 - **[Foundational]** M. Gitik. *The negation of the singular cardinal hypothesis from $o(\kappa)=\kappa^{++}$.* Annals of Pure and Applied Logic 43, 209–234, 1989.
-- **[Survey]** M. Gitik. *Prikry-type forcings.* In: Handbook of Set Theory (Foreman, Kanamori, eds.), Springer, 1351–1447, 2010.
-- **[Survey]** J. Cummings. *Iterated forcing and elementary embeddings.* In: Handbook of Set Theory, Springer, 775–883, 2010.
-- **[SOTA]** M. Gitik, A. Sharon. *On SCH and the approachability property.* Proceedings of the American Mathematical Society 136, 311–320, 2008.
-- **[SOTA]** I. Neeman. *Aronszajn trees and failure of the singular cardinal hypothesis.* Journal of Mathematical Logic 9, 139–157, 2009.
+- **[Survey]** M. Gitik. *Prikry-type forcings.* In: Handbook of Set Theory (Foreman, Kanamori, eds.), Springer, 1351–1447, 2010. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_17)
+- **[Survey]** J. Cummings. *Iterated forcing and elementary embeddings.* In: Handbook of Set Theory, Springer, 775–883, 2010. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_13)
+- **[SOTA]** M. Gitik, A. Sharon. *On SCH and the approachability property.* Proceedings of the American Mathematical Society 136, 311–320, 2008. [DOI](https://doi.org/10.1090/s0002-9939-07-08716-3)
+- **[SOTA]** I. Neeman. *Aronszajn trees and failure of the singular cardinal hypothesis.* Journal of Mathematical Logic 9, 139–157, 2009. [DOI](https://doi.org/10.1142/s021906130900080x)
 - **[SOTA]** D. Sinapova. *The tree property at $\aleph_{\omega+1}$.* Journal of Symbolic Logic 77, 279–290, 2012.
 - **[SOTA]** D. Sinapova, S. Unger. *The tree property at $\aleph_{\omega^2+1}$.* Journal of Symbolic Logic 79, 429–443, 2014.
 - **[SOTA]** A. Poveda, A. Rinot, D. Sinapova. *Sigma-Prikry forcing I: The axioms.* Canadian Journal of Mathematics 73, 1205–1238, 2021; *II: Iteration scheme.* Journal of Mathematical Logic 22, 2022.
-- **[Foundational]** M. Foreman, W. H. Woodin. *The generalized continuum hypothesis can fail everywhere.* Annals of Mathematics 133, 1–35, 1991.
-- **[Foundational]** J. Cummings, M. Foreman. *The tree property.* Advances in Mathematics 133, 1–32, 1998.
-- **[Background]** S. Shelah. *Cardinal Arithmetic.* Oxford Logic Guides 29, Oxford University Press, 1994.
+- **[Foundational]** M. Foreman, W. H. Woodin. *The generalized continuum hypothesis can fail everywhere.* Annals of Mathematics 133, 1–35, 1991. [DOI](https://doi.org/10.2307/2944324)
+- **[Foundational]** J. Cummings, M. Foreman. *The tree property.* Advances in Mathematics 133, 1–32, 1998. [DOI](https://doi.org/10.1006/aima.1997.1680)
+- **[Background]** S. Shelah. *Cardinal Arithmetic.* Oxford Logic Guides 29, Oxford University Press, 1994. [DOI](https://doi.org/10.1093/oso/9780198537854.001.0001)
+- **[SOTA]** Tom Benhamou, Dima Sinapova. *Stationary reflection and the failure of SCH at ℵ_{𝜔₁}.* 2026. — [DOI](https://doi.org/10.1090/tran/9801)
+- **[SOTA]** Yair Hayut. *Prikry type forcings and the Bukovský-Dehornoy phenomena.* 2026. — [DOI](https://doi.org/10.1007/s00153-026-01042-2)
 
 ## 10. Worked Example / Concrete Special Case
 

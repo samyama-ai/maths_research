@@ -4,10 +4,11 @@ title: "Alternating Sign Matrix Conjecture"
 topic: 07-combinatorics
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Alternating Sign Matrix Conjecture
@@ -92,13 +93,15 @@ Proved: the cardinalities agree, for all $n$, with all currently known refinemen
 $$\Phi_n:\ \mathrm{ASM}_n \longrightarrow \mathrm{TSSCPP}_n$$
 such that $\Phi_n$ carries the ASM statistics $(\rho, \nu, \mu)$ — inversion number, number of $-1$s, position of the top $1$ — to the corresponding TSSCPP statistics, and such that $\Phi_n$ is defined by local moves rather than by a chain of enumerations. The analogous ASM–DPP map now exists only in the weakened sijection sense. Equivalently: find a combinatorial object $\mathcal{O}_n$ and two "obvious" bijections $\mathrm{ASM}_n \to \mathcal{O}_n \to \mathrm{DPP}_n$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Fischer's school (Vienna).** Ilse Fischer and collaborators continue the operator-formula program: her "monotone triangle operator formula" gives $\alpha(n;k_1,\dots,k_n)$ as a polynomial, and recent work extends sijections to alternating sign trapezoids and to the DASM classes. *(frontier — verify)* Ongoing extensions to $(-1)$-enumerations of symmetry classes.
 - **Integrable-probability groups (Paris–Saclay, MIT).** Zinn-Justin and Di Francesco relate refined ASM counts to quantum Knizhnik–Zamolodchikov equations; the qKZ solution vectors give the Razumov–Stroganov correspondence a representation-theoretic footing.
 - **Cluster algebras and the $\lambda$-determinant.** ASMs index terms in the Laurent expansion of the octahedron recurrence; work by Lai, Musiker and others on double-dimer models is producing new ASM identities.
 - **Higher spin / $U_q(\widehat{\mathfrak{sl}}_2)$ generalizations.** Higher-spin domain-wall partition functions produce ASM analogues whose enumeration formulas remain conjectural.
 - **Computer algebra.** Koutschan's `HolonomicFunctions` and Zeilberger-style creative telescoping remain the workhorse for verifying conjectured determinant evaluations in symmetry classes.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Fischer et al. (2025) on *Alternating sign matrices with reflective symmetry and plane partitions: n+3 pairs of equivalent statistics and a Cauchy-type identity* ([DOI](https://doi.org/10.1017/fms.2025.10104)); and Behrend et al. (2026) on *Diagonally symmetric alternating sign matrices* ([DOI](https://doi.org/10.1016/j.aim.2026.111235)).
 
 ## 8. Future Work
 
@@ -111,16 +114,18 @@ such that $\Phi_n$ carries the ASM statistics $(\rho, \nu, \mu)$ — inversion n
 
 ## 9. Key References
 
-- **[Foundational]** W. H. Mills, D. P. Robbins, H. Rumsey Jr. *Alternating sign matrices and descending plane partitions.* Journal of Combinatorial Theory Series A, 34 (1983), 340–359.
-- **[Foundational]** G. E. Andrews. *Plane partitions III: The weak Macdonald conjecture.* Inventiones Mathematicae, 53 (1979), 193–225.
-- **[Proof]** D. Zeilberger. *Proof of the alternating sign matrix conjecture.* Electronic Journal of Combinatorics, 3(2) (1996), \#R13.
-- **[Proof]** G. Kuperberg. *Another proof of the alternating sign matrix conjecture.* International Mathematics Research Notices, 1996, no. 3, 139–150.
-- **[SOTA]** G. Kuperberg. *Symmetry classes of alternating-sign matrices under one roof.* Annals of Mathematics, 156 (2002), 835–866.
-- **[SOTA]** L. Cantini, A. Sportiello. *Proof of the Razumov–Stroganov conjecture.* Journal of Combinatorial Theory Series A, 118 (2011), 1549–1574.
+- **[Foundational]** W. H. Mills, D. P. Robbins, H. Rumsey Jr. *Alternating sign matrices and descending plane partitions.* Journal of Combinatorial Theory Series A, 34 (1983), 340–359. [DOI](https://doi.org/10.1016/0097-3165(83)90068-7)
+- **[Foundational]** G. E. Andrews. *Plane partitions III: The weak Macdonald conjecture.* Inventiones Mathematicae, 53 (1979), 193–225. [DOI](https://doi.org/10.1007/bf01389763)
+- **[Proof]** D. Zeilberger. *Proof of the alternating sign matrix conjecture.* Electronic Journal of Combinatorics, 3(2) (1996), \#R13. [DOI](https://doi.org/10.37236/1271)
+- **[Proof]** G. Kuperberg. *Another proof of the alternating sign matrix conjecture.* International Mathematics Research Notices, 1996, no. 3, 139–150. [arXiv:math/9712207](https://arxiv.org/abs/math/9712207)
+- **[SOTA]** G. Kuperberg. *Symmetry classes of alternating-sign matrices under one roof.* Annals of Mathematics, 156 (2002), 835–866. [DOI](https://doi.org/10.2307/3597283)
+- **[SOTA]** L. Cantini, A. Sportiello. *Proof of the Razumov–Stroganov conjecture.* Journal of Combinatorial Theory Series A, 118 (2011), 1549–1574. [DOI](https://doi.org/10.1016/j.jcta.2011.01.007)
 - **[SOTA]** I. Fischer, M. Konvalinka. *A bijective proof of the ASM theorem, Part I: the operator formula.* Electronic Journal of Combinatorics, 27(3) (2020), \#P3.35; *Part II: ASM enumeration and ASM–DPP relation.* International Mathematics Research Notices, 2022, no. 10, 7203–7263.
-- **[SOTA]** R. E. Behrend, I. Fischer, C. Koutschan. *Diagonally and antidiagonally symmetric alternating sign matrices of odd order.* Advances in Mathematics, 315 (2017), 324–365.
-- **[Survey]** D. M. Bressoud. *Proofs and Confirmations: The Story of the Alternating Sign Matrix Conjecture.* Cambridge University Press / MAA, 1999.
+- **[SOTA]** R. E. Behrend, I. Fischer, C. Koutschan. *Diagonally and antidiagonally symmetric alternating sign matrices of odd order.* Advances in Mathematics, 315 (2017), 324–365. [DOI](https://doi.org/10.1016/j.aim.2017.05.014)
+- **[Survey]** D. M. Bressoud. *Proofs and Confirmations: The Story of the Alternating Sign Matrix Conjecture.* Cambridge University Press / MAA, 1999. [DOI](https://doi.org/10.1017/cbo9780511613449)
 - **[Survey]** D. P. Robbins. *The story of $1, 2, 7, 42, 429, 7436, \dots$* The Mathematical Intelligencer, 13 (1991), 12–19.
+- **[SOTA]** Ilse Fischer, Hans Höngesberg. *Alternating sign matrices with reflective symmetry and plane partitions: n+3 pairs of equivalent statistics and a Cauchy-type identity.* 2025. — [DOI](https://doi.org/10.1017/fms.2025.10104)
+- **[SOTA]** Roger E. Behrend, Ilse Fischer, Christoph Koutschan. *Diagonally symmetric alternating sign matrices.* 2026. — [DOI](https://doi.org/10.1016/j.aim.2026.111235)
 
 ## 10. Worked Example / Concrete Special Case
 

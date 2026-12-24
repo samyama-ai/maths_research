@@ -4,10 +4,11 @@ title: "Hofer Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hofer Conjecture (Infinite Diameter of the Hofer Metric)
@@ -87,13 +88,15 @@ Missing: a *uniform* construction of an unbounded Hofer-Lipschitz function on $\
 $$\exists\,\nu:\widetilde{\mathrm{Ham}}\to\mathbb{R} \text{ homogeneous quasimorphism, } |\nu|\le C\|\cdot\|_H,\ \nu\not\equiv 0,$$
 for every closed $(M,\omega)$ (this is itself open, and would follow from semisimplicity-free spectral techniques), or a non-quasimorphism substitute — e.g. showing that the barcode of $\phi^n$ contains a bar of length growing in $n$ for some $\phi$ — valid without hypotheses on $QH_*$. The precise barrier is the passage from *semisimple* to *arbitrary* quantum homology.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Barcode / persistence methods.** Kislev–Shelukhin-style quantitative bounds on spectral norms and boundary depth are being pushed to non-monotone and virtually-defined settings; the aim is a lower bound on $\|\phi^n\|_H$ that needs no ring-theoretic hypothesis *(frontier — verify)*.
 - **Quantitative sheaf theory / microlocal methods.** Guillermou–Viterbo-type sheaf quantization gives Hofer-type bounds without $J$-holomorphic curves; extensions from cotangent bundles to closed manifolds are actively pursued (groups in Paris, Kyoto, Tel Aviv) *(frontier — verify)*.
 - **PFH/ECH and surface dynamics.** The Cristofaro-Gardiner–Humilière–Seyfaddini program yields Hofer-continuous quasimorphisms on $\mathrm{Ham}_c(D^2)$ and $\mathrm{Ham}(S^2)$; whether analogues exist in dimension $\ge 4$ is a major question.
 - **Deformed/bulk quantum homology.** Fukaya–Oh–Ohta–Ono bulk deformations restore semisimplicity for some manifolds where the undeformed $QH_*$ fails, enlarging the Entov–Polterovich class (toric and toric-degeneration examples).
 - **Schools.** Tel Aviv (Polterovich, Shelukhin, Entov at Technion), Michigan State (Usher), IAS/Paris (Humilière, Seyfaddini), Kyoto (Ono, Kawamoto).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Alizadeh et al. (2025) on *Lagrangian intersections and the spectral norm in convex-at-infinity symplectic manifolds* ([DOI](https://doi.org/10.1007/s00209-025-03710-0)); and Mailhot (2024) on *Spectral diameter of Liouville domains* ([DOI](https://doi.org/10.2140/agt.2024.24.3759)).
 
 ## 8. Future Work
 
@@ -107,17 +110,19 @@ for every closed $(M,\omega)$ (this is itself open, and would follow from semisi
 
 - **[Foundational]** H. Hofer. *On the topological properties of symplectic maps.* Proc. Roy. Soc. Edinburgh Sect. A **115** (1990), 25–38. [DOI](https://doi.org/10.1017/s0308210500024549)
 - **[Foundational]** H. Hofer, E. Zehnder. *Symplectic Invariants and Hamiltonian Dynamics.* Birkhäuser, 1994. [DOI](https://doi.org/10.1007/978-3-0348-8540-9)
-- **[Foundational]** F. Lalonde, D. McDuff. *The geometry of symplectic energy.* Annals of Mathematics **141** (1995), 349–371.
+- **[Foundational]** F. Lalonde, D. McDuff. *The geometry of symplectic energy.* Annals of Mathematics **141** (1995), 349–371. [DOI](https://doi.org/10.2307/2118524)
 - **[Key result]** L. Polterovich. *Hofer's diameter and Lagrangian intersections.* International Mathematics Research Notices **1998**, no. 4, 217–223.
 - **[Key result]** M. Schwarz. *On the action spectrum for closed symplectically aspherical manifolds.* Pacific Journal of Mathematics **193** (2000), 419–461. [DOI](https://doi.org/10.2140/pjm.2000.193.419)
-- **[Key result]** M. Entov, L. Polterovich. *Calabi quasimorphism and quantum homology.* International Mathematics Research Notices **2003**, no. 30, 1635–1676.
+- **[Key result]** M. Entov, L. Polterovich. *Calabi quasimorphism and quantum homology.* International Mathematics Research Notices **2003**, no. 30, 1635–1676. [arXiv:math/0205247](https://arxiv.org/abs/math/0205247)
 - **[Key result]** Y. Ostrover. *A comparison of Hofer's metrics on Hamiltonian diffeomorphisms and Lagrangian submanifolds.* Communications in Contemporary Mathematics **5** (2003), 803–811. [DOI](https://doi.org/10.1142/s0219199703001154)
 - **[SOTA]** M. Usher. *Hofer's metrics and boundary depth.* Annales Scientifiques de l'École Normale Supérieure **46** (2013), 57–128. [DOI](https://doi.org/10.24033/asens.2185)
 - **[SOTA]** A. Kislev, E. Shelukhin. *Bounds on spectral norms and barcodes.* Geometry & Topology **25** (2021), 3257–3350. [DOI](https://doi.org/10.2140/gt.2021.25.3257)
 - **[SOTA]** D. Cristofaro-Gardiner, V. Humilière, S. Seyfaddini. *Proof of the simplicity conjecture.* Annals of Mathematics **199** (2024), 181–257. [DOI](https://doi.org/10.4007/annals.2024.199.1.3)
 - **[Survey]** L. Polterovich. *The Geometry of the Group of Symplectic Diffeomorphisms.* Lectures in Mathematics ETH Zürich, Birkhäuser, 2001.
-- **[Survey]** Y. Ostrover. *When symplectic topology meets Banach space geometry.* Proceedings of the ICM, Seoul, 2014.
+- **[Survey]** Y. Ostrover. *When symplectic topology meets Banach space geometry.* Proceedings of the ICM, Seoul, 2014. [arXiv:1404.6954](https://arxiv.org/abs/1404.6954)
 - **[Background]** Y.-G. Oh. *Spectral invariants and the length minimizing property of Hamiltonian paths.* Asian Journal of Mathematics **9** (2005), 1–18. [DOI](https://doi.org/10.4310/ajm.2005.v9.n1.a1)
+- **[SOTA]** Habib Alizadeh, Marcelo S. Atallah, Dylan Cant. *Lagrangian intersections and the spectral norm in convex-at-infinity symplectic manifolds.* 2025. — [DOI](https://doi.org/10.1007/s00209-025-03710-0)
+- **[SOTA]** Pierre-Alexandre Mailhot. *Spectral diameter of Liouville domains.* 2024. — [DOI](https://doi.org/10.2140/agt.2024.24.3759)
 
 ## 10. Worked Example / Concrete Special Case
 

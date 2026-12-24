@@ -4,10 +4,11 @@ title: "Kuramoto Synchronization Threshold"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kuramoto Synchronization Threshold
@@ -94,12 +95,14 @@ Three precise gaps separate what is proven from the general statement.
 2. **Shape gap.** Proven: even, unimodal $g$. Wanted: degenerate ($g''(0)=0$, plateau) and multimodal $g$, where the bifurcation may be transcritical, subcritical, or oscillatory rather than the supercritical pitchfork with $r\sim\sqrt{K-K_c}$.
 3. **Constant gap (graphs).** $\mu_c \in [0.6818,\,0.75]$. Closing it requires either a graph construction with a stable twisted state above density $0.6818n$, or a Hessian-positivity argument that beats the current spectral relaxation.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Rigged-space / generalized spectral programs** (Chiba and collaborators, Kyushu; Dietert, Imperial College London) extending resonance-pole methods to bimodal and noise-perturbed $g$, and to Kuramoto–Sakaguchi with phase lag $\alpha$.
 - **Kinetic-theory school** (Giacomin, Gérard-Varet, Fernandez, Paris; Carrillo, Oxford; Ha, Seoul National University) pushing Landau-damping techniques toward Gevrey and finite-regularity classes, importing tools from the Vlasov–Poisson damping literature.
 - **Optimization / random-graph school** (Strogatz, Townsend, Kassabov at Cornell; Bandeira and Abdalla at ETH Zürich) using expansion and Grothendieck-type certificates; expander-based global synchronization results are the most active line. *(frontier — verify)* Refinements pushing the sufficient density below $0.75n$ under added spectral hypotheses circulate as preprints but are not yet consolidated.
 - **Higher-order and network-coupled variants** (simplicial Kuramoto, adaptive coupling) where the threshold can become explosive/first-order; rigorous PDE treatment is nascent. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Abdalla et al. (2026) on *Expander graphs are globally synchronizing* ([DOI](https://doi.org/10.1016/j.aim.2025.110773)); and Strogatz (2024) on *Nonlinear Dynamics and Chaos: With Applications to Physics, Biology, Chemistry, and Engineering* ([DOI](https://doi.org/10.1201/9780429398490)).
 
 ## 8. Future Work
 
@@ -112,24 +115,26 @@ Three precise gaps separate what is proven from the general statement.
 ## 9. Key References
 
 - **[Foundational]** Y. Kuramoto. *Self-entrainment of a population of coupled non-linear oscillators.* In: International Symposium on Mathematical Problems in Theoretical Physics, Lecture Notes in Physics 39, Springer, 1975, pp. 420–422.
-- **[Foundational]** Y. Kuramoto. *Chemical Oscillations, Waves, and Turbulence.* Springer, 1984.
-- **[Survey]** S. H. Strogatz. *From Kuramoto to Crawford: exploring the onset of synchronization in populations of coupled oscillators.* Physica D 143 (2000), 1–20.
-- **[Foundational]** J. D. Crawford. *Amplitude expansions for instabilities in populations of globally-coupled oscillators.* Journal of Statistical Physics 74 (1994), 1047–1084.
-- **[Foundational]** H. Sakaguchi. *Cooperative phenomena in coupled oscillator systems under external fields.* Progress of Theoretical Physics 79 (1988), 39–46.
+- **[Foundational]** Y. Kuramoto. *Chemical Oscillations, Waves, and Turbulence.* Springer, 1984. [DOI](https://doi.org/10.1007/978-3-642-69689-3)
+- **[Survey]** S. H. Strogatz. *From Kuramoto to Crawford: exploring the onset of synchronization in populations of coupled oscillators.* Physica D 143 (2000), 1–20. [DOI](https://doi.org/10.1016/s0167-2789(00)00094-4)
+- **[Foundational]** J. D. Crawford. *Amplitude expansions for instabilities in populations of globally-coupled oscillators.* Journal of Statistical Physics 74 (1994), 1047–1084. [DOI](https://doi.org/10.1007/bf02188217)
+- **[Foundational]** H. Sakaguchi. *Cooperative phenomena in coupled oscillator systems under external fields.* Progress of Theoretical Physics 79 (1988), 39–46. [DOI](https://doi.org/10.1143/ptp.79.39)
 - **[SOTA]** H. Chiba. *A proof of the Kuramoto conjecture for a bifurcation structure of the infinite-dimensional Kuramoto model.* Ergodic Theory and Dynamical Systems 35 (2015), 762–834.
-- **[SOTA]** H. Dietert. *Stability and bifurcation for the Kuramoto model.* Journal de Mathématiques Pures et Appliquées 105 (2016), 451–489.
+- **[SOTA]** H. Dietert. *Stability and bifurcation for the Kuramoto model.* Journal de Mathématiques Pures et Appliquées 105 (2016), 451–489. [DOI](https://doi.org/10.1016/j.matpur.2015.11.001)
 - **[SOTA]** B. Fernandez, D. Gérard-Varet, G. Giacomin. *Landau damping in the Kuramoto model.* Annales Henri Poincaré 17 (2016), 1793–1823.
-- **[Survey]** H. Dietert, B. Fernandez. *The mathematics of asymptotic stability in the Kuramoto model.* Proceedings of the Royal Society A 474 (2018), 20180467.
-- **[Foundational]** R. E. Mirollo, S. H. Strogatz. *The spectrum of the partially locked state for the Kuramoto model.* Journal of Nonlinear Science 17 (2007), 309–347.
-- **[Foundational]** E. Ott, T. M. Antonsen. *Low dimensional behavior of large systems of globally coupled oscillators.* Chaos 18 (2008), 037113.
+- **[Survey]** H. Dietert, B. Fernandez. *The mathematics of asymptotic stability in the Kuramoto model.* Proceedings of the Royal Society A 474 (2018), 20180467. [DOI](https://doi.org/10.1098/rspa.2018.0467)
+- **[Foundational]** R. E. Mirollo, S. H. Strogatz. *The spectrum of the partially locked state for the Kuramoto model.* Journal of Nonlinear Science 17 (2007), 309–347. [DOI](https://doi.org/10.1007/s00332-006-0806-x)
+- **[Foundational]** E. Ott, T. M. Antonsen. *Low dimensional behavior of large systems of globally coupled oscillators.* Chaos 18 (2008), 037113. [DOI](https://doi.org/10.1063/1.2930766)
 - **[Survey]** F. Dörfler, F. Bullo. *Synchronization in complex networks of phase oscillators: A survey.* Automatica 50 (2014), 1539–1564.
-- **[SOTA]** J. A. Carrillo, Y.-P. Choi, S.-Y. Ha, M.-J. Kang, Y. Kim. *Contractivity of transport distances for the kinetic Kuramoto equation.* Journal of Statistical Physics 156 (2014), 395–415.
+- **[SOTA]** J. A. Carrillo, Y.-P. Choi, S.-Y. Ha, M.-J. Kang, Y. Kim. *Contractivity of transport distances for the kinetic Kuramoto equation.* Journal of Statistical Physics 156 (2014), 395–415. [DOI](https://doi.org/10.1007/s10955-014-1005-z)
 - **[SOTA]** S. Ling, R. Xu, A. S. Bandeira. *On the landscape of synchronization networks: a perspective from nonconvex optimization.* SIAM Journal on Optimization 29 (2019), 1879–1907.
-- **[SOTA]** J. Lu, S. Steinerberger. *Synchronization of Kuramoto oscillators in dense networks.* Nonlinearity 33 (2020), 5905–5918.
-- **[SOTA]** M. Kassabov, S. H. Strogatz, A. Townsend. *Sufficiently dense Kuramoto networks are globally synchronizing.* Chaos 31 (2021), 073135.
-- **[SOTA]** A. Townsend, M. Stillman, S. H. Strogatz. *Dense networks that do not synchronize and sparse ones that do.* Chaos 30 (2020), 083142.
+- **[SOTA]** J. Lu, S. Steinerberger. *Synchronization of Kuramoto oscillators in dense networks.* Nonlinearity 33 (2020), 5905–5918. [DOI](https://doi.org/10.1088/1361-6544/ab9baa)
+- **[SOTA]** M. Kassabov, S. H. Strogatz, A. Townsend. *Sufficiently dense Kuramoto networks are globally synchronizing.* Chaos 31 (2021), 073135. [DOI](https://doi.org/10.1063/5.0057659)
+- **[SOTA]** A. Townsend, M. Stillman, S. H. Strogatz. *Dense networks that do not synchronize and sparse ones that do.* Chaos 30 (2020), 083142. [DOI](https://doi.org/10.1063/5.0018322)
 - **[SOTA]** M. Kassabov, S. H. Strogatz, A. Townsend. *A global synchronization theorem for oscillators on a random graph.* Chaos 32 (2022), 093119.
-- **[SOTA]** L. Bertini, G. Giacomin, K. Pakdaman. *Dynamical aspects of mean field plane rotators and the Kuramoto model.* Journal of Statistical Physics 138 (2010), 270–290.
+- **[SOTA]** L. Bertini, G. Giacomin, K. Pakdaman. *Dynamical aspects of mean field plane rotators and the Kuramoto model.* Journal of Statistical Physics 138 (2010), 270–290. [DOI](https://doi.org/10.1007/s10955-009-9908-9)
+- **[SOTA]** Pedro Abdalla, Afonso S. Bandeira, et al.. *Expander graphs are globally synchronizing.* 2026. — [DOI](https://doi.org/10.1016/j.aim.2025.110773)
+- **[SOTA]** Steven H. Strogatz. *Nonlinear Dynamics and Chaos: With Applications to Physics, Biology, Chemistry, and Engineering.* 2024. — [DOI](https://doi.org/10.1201/9780429398490)
 
 ## 10. Worked Example / Concrete Special Case
 

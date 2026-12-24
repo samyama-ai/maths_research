@@ -4,10 +4,11 @@ title: "Limit Shape of the Monomer-Dimer Model"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Limit Shape of the Monomer-Dimer Model
@@ -100,13 +101,15 @@ The precise crossing point is a **two-step gap**:
 
 Bridging (1) and (2) — or exhibiting non-concentration — is the whole problem.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Random path / reflection positivity school (Taggi, Quitmann, Betz; Vienna, Rome Tor Vergata, Darmstadt).** Extending loop-model and self-avoiding-walk representations to prove correlation inequalities and monomer-density bounds; $d\ge 3$ long-range order results are the strongest structural inputs. *(frontier — verify: quantitative $d=2$ decay rates.)*
 - **Pfaffian/renormalization group (Giuliani, Jauslin, Mastropietro; Rome, Princeton).** Constructive RG treatment of interacting dimers and of monomers as boundary defects; the goal is a controlled expansion in small monomer fugacity $\lambda$ around the Kasteleyn solution. *(frontier — verify.)*
 - **Exact solvability of defect ensembles (Ayyer, Chhita, Bufetov, Duits).** Arctic curves for rail-yard graphs, tilings with defects and non-uniform weights; a monomer-fugacity deformation of the Aztec diamond arctic circle is actively sought. *(frontier — verify.)*
 - **Statistical-physics numerics.** Transfer-matrix and worm-algorithm simulations report smooth density profiles with no sharp arctic curve at $\lambda>0$, consistent with a $\lambda$-analytic bulk and a *softened* arctic boundary of width $\sim \lambda^{a} n^{2/3}$. *(frontier — verify the exponent.)*
 - **Mean-field and random-graph extensions (Alberici, Contucci, Mingione; Bologna).** Large deviations and central limit theorems on sparse random graphs, providing a template for the variational formulation.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Astala et al. (2025) on *Dimer models and conformal structures* ([DOI](https://doi.org/10.1002/cpa.70014)); and Berggren et al. (2025) on *Geometry of the doubly periodic Aztec dimer model* ([DOI](https://doi.org/10.1090/cams/52)).
 
 ## 8. Future Work
 
@@ -118,20 +121,22 @@ Bridging (1) and (2) — or exhibiting non-concentration — is the whole proble
 
 ## 9. Key References
 
-- **[Foundational]** O. J. Heilmann and E. H. Lieb. *Theory of monomer-dimer systems.* Communications in Mathematical Physics, 25(3):190–232, 1972.
+- **[Foundational]** O. J. Heilmann and E. H. Lieb. *Theory of monomer-dimer systems.* Communications in Mathematical Physics, 25(3):190–232, 1972. [DOI](https://doi.org/10.1007/bf01877590)
 - **[Foundational]** P. W. Kasteleyn. *The statistics of dimers on a lattice: I. The number of dimer arrangements on a quadratic lattice.* Physica, 27(12):1209–1225, 1961.
 - **[Foundational]** M. E. Fisher and J. Stephenson. *Statistical mechanics of dimers on a plane lattice. II. Dimer correlations and monomers.* Physical Review, 132:1411–1431, 1963.
-- **[Foundational]** H. Cohn, R. Kenyon and J. Propp. *A variational principle for domino tilings.* Journal of the American Mathematical Society, 14(2):297–346, 2001.
-- **[SOTA]** R. Kenyon, A. Okounkov and S. Sheffield. *Dimers and amoebae.* Annals of Mathematics, 163(3):1019–1056, 2006.
-- **[SOTA]** R. Kenyon and A. Okounkov. *Limit shapes and the complex Burgers equation.* Acta Mathematica, 199(2):263–302, 2007.
-- **[SOTA]** A. Giuliani, I. Jauslin and E. H. Lieb. *A Pfaffian formula for monomer-dimer partition functions.* Journal of Statistical Physics, 163(2):211–238, 2016.
-- **[SOTA / Recent]** L. Taggi. *Uniformly positive correlations in the dimer model and macroscopic interacting self-avoiding walk in $\mathbb{Z}^d$, $d\ge 3$.* Communications on Pure and Applied Mathematics, 75(6):1183–1236, 2022.
-- **[Recent]** D. Alberici, P. Contucci and E. Mingione. *A mean-field monomer-dimer model with attractive interaction: exact solution and rigorous results.* Journal of Mathematical Physics, 55, 063301, 2014.
-- **[Computational]** S. Friedland and U. N. Peled. *Theory of computation of multidimensional entropy with an application to the monomer-dimer problem.* Advances in Applied Mathematics, 34(3):486–522, 2005.
+- **[Foundational]** H. Cohn, R. Kenyon and J. Propp. *A variational principle for domino tilings.* Journal of the American Mathematical Society, 14(2):297–346, 2001. [DOI](https://doi.org/10.1090/s0894-0347-00-00355-6)
+- **[SOTA]** R. Kenyon, A. Okounkov and S. Sheffield. *Dimers and amoebae.* Annals of Mathematics, 163(3):1019–1056, 2006. [DOI](https://doi.org/10.4007/annals.2006.163.1019)
+- **[SOTA]** R. Kenyon and A. Okounkov. *Limit shapes and the complex Burgers equation.* Acta Mathematica, 199(2):263–302, 2007. [DOI](https://doi.org/10.1007/s11511-007-0021-0)
+- **[SOTA]** A. Giuliani, I. Jauslin and E. H. Lieb. *A Pfaffian formula for monomer-dimer partition functions.* Journal of Statistical Physics, 163(2):211–238, 2016. [DOI](https://doi.org/10.1007/s10955-016-1484-1)
+- **[SOTA / Recent]** L. Taggi. *Uniformly positive correlations in the dimer model and macroscopic interacting self-avoiding walk in $\mathbb{Z}^d$, $d\ge 3$.* Communications on Pure and Applied Mathematics, 75(6):1183–1236, 2022. [DOI](https://doi.org/10.1002/cpa.22016)
+- **[Recent]** D. Alberici, P. Contucci and E. Mingione. *A mean-field monomer-dimer model with attractive interaction: exact solution and rigorous results.* Journal of Mathematical Physics, 55, 063301, 2014. [DOI](https://doi.org/10.1063/1.4881725)
+- **[Computational]** S. Friedland and U. N. Peled. *Theory of computation of multidimensional entropy with an application to the monomer-dimer problem.* Advances in Applied Mathematics, 34(3):486–522, 2005. [DOI](https://doi.org/10.1016/j.aam.2004.08.005)
 - **[Computational]** C. Kenyon, D. Randall and A. Sinclair. *Approximating the number of monomer-dimer coverings of a lattice.* Journal of Statistical Physics, 83:637–659, 1996.
-- **[Survey]** L. Lovász and M. D. Plummer. *Matching Theory.* North-Holland (Annals of Discrete Mathematics 29), 1986.
-- **[Survey]** R. Kenyon. *Lectures on dimers.* IAS/Park City Mathematics Series, vol. 16, American Mathematical Society, 2009.
-- **[Historical]** W. Jockusch, J. Propp and P. Shor. *Random domino tilings and the arctic circle theorem.* Preprint, 1998 (arXiv:math/9801068).
+- **[Survey]** L. Lovász and M. D. Plummer. *Matching Theory.* North-Holland (Annals of Discrete Mathematics 29), 1986. [DOI](https://doi.org/10.1016/s0304-0208(08)x7172-5)
+- **[Survey]** R. Kenyon. *Lectures on dimers.* IAS/Park City Mathematics Series, vol. 16, American Mathematical Society, 2009. [DOI](https://doi.org/10.1090/pcms/016/04)
+- **[Historical]** W. Jockusch, J. Propp and P. Shor. *Random domino tilings and the arctic circle theorem.* Preprint, 1998 (arXiv:math/9801068). [DOI](https://doi.org/10.4171/aihpd/233)
+- **[SOTA]** Kari Astala, Erik Duse, et al.. *Dimer models and conformal structures.* 2025. — [DOI](https://doi.org/10.1002/cpa.70014)
+- **[SOTA]** Tomas Berggren, Alexei Borodin. *Geometry of the doubly periodic Aztec dimer model.* 2025. — [DOI](https://doi.org/10.1090/cams/52)
 
 ## 10. Worked Example / Concrete Special Case
 

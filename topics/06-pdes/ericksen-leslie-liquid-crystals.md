@@ -4,10 +4,11 @@ title: "Ericksen Leslie Liquid Crystals"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Ericksen-Leslie Equations for Nematic Liquid Crystals
@@ -82,12 +83,14 @@ By 2016, Lin and Wang proved the global existence of weak solutions in 3D for th
 
 The central mathematical gap lies between weak existence (characterized by bounded energy but potential singularities of low Hausdorff dimension) and classical global existence. Mathematics currently lacks a unified theory of "defect-fluid interaction". Specifically, we do not have the analytical tools to determine whether the fluid transport $(v \cdot \nabla) d$ acts to regularize and disperse concentrating energy (suppressing blow-up), or if the topological stress $-\nabla \cdot (\nabla d \odot \nabla d)$ inevitably overpowers fluid viscosity, leading to simultaneous finite-time singular ruptures in both the director field and the fluid velocity field. Bridging this gap requires either a fundamentally new monotonicity formula that couples geometry with fluid mechanics, or a rigorous numerical-analytical blow-up construction.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Finite-Time Blow-Up Constructions:** A major priority is attempting to construct rigorous finite-time blow-up solutions for the 3D simplified system. Researchers are adapting known blow-up profiles from the isolated harmonic map heat flow (building on works by Raphael, Schweyer, and others) and coupling them to fluid flows to force a singularity. *(frontier — verify)*
 - **Weak-Strong Uniqueness:** Establishing weak-strong uniqueness principles; proving that if a strong solution exists on an interval, any suitable weak solution must coincide identically with it.
 - **Active Nematics:** A booming area of research extends these equations to biological fluids (e.g., microtubule networks driven by kinesin). This involves adding an active stress term $\sigma^{active} = \zeta d \otimes d$ to the Navier-Stokes equation. The activity parameter $\zeta$ acts as an internal energy source, breaking the fundamental dissipative energy equality and leading to "active turbulence"—spontaneous chaotic flows driven by constant creation and annihilation of $\pm 1/2$ defects.
 - **Stochastic Formulations:** Introducing stochastic forcing to the Navier-Stokes component to study whether noise regularizes the defect formation, mirroring similar efforts in standard fluid dynamics.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kang et al. (2025) on *Applications of the Green Tensor Estimates of the Nonstationary Stokes System in the Half Space* ([DOI](https://doi.org/10.1137/24m1675801)); and Zhong et al. (2026) on *Global well-posedness to the 2D compressible nematic liquid crystal flows in bounded domains with large initial data and vacuum* ([DOI](https://doi.org/10.1016/j.matpur.2026.103915)).
 
 ## 8. Future Work
 
@@ -103,6 +106,8 @@ The central mathematical gap lies between weak existence (characterized by bound
 - **[SOTA / Recent]** Lin, F.-H., Lin, J., & Wang, C. *Liquid crystal flows in two dimensions.* Archive for Rational Mechanics and Analysis, 2010. [DOI](https://doi.org/10.1007/s00205-009-0278-x)
 - **[SOTA / Recent]** Lin, F.-H., & Wang, C. *Global existence of weak solutions of the nematic liquid crystal flow in dimension three.* Communications on Pure and Applied Mathematics, 2016. [DOI](https://doi.org/10.1002/cpa.21583)
 - **[Survey]** Lin, F.-H., & Wang, C. *Recent developments of analysis for hydrodynamic flow of nematic liquid crystals.* Philosophical Transactions of the Royal Society A, 2014. [DOI](https://doi.org/10.1098/rsta.2013.0361)
+- **[SOTA]** Kyungkeun Kang, Baishun Lai, et al.. *Applications of the Green Tensor Estimates of the Nonstationary Stokes System in the Half Space.* 2025. — [DOI](https://doi.org/10.1137/24m1675801)
+- **[SOTA]** Xin Zhong, Xuan Zhou. *Global well-posedness to the 2D compressible nematic liquid crystal flows in bounded domains with large initial data and vacuum.* 2026. — [DOI](https://doi.org/10.1016/j.matpur.2026.103915)
 
 ## 10. Worked Example / Concrete Special Case
 

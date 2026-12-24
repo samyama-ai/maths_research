@@ -4,10 +4,11 @@ title: "Combinatorial Definition of Rasmussen s-invariant"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Combinatorial Definition of Rasmussen s-invariant
@@ -85,7 +86,7 @@ Section 4 gives closed formulas exactly where $\mathrm{Kh}$ is thin or where the
 1. **Structural.** For thin knots, the two Lee generators are forced into adjacent filtration levels by the shape of $\mathrm{Kh}$; for general knots the level of $[\mathfrak{s}_o]$ depends on higher Lee differentials $d_2, d_3,\dots$, which are *not* functions of $\mathrm{Kh}(K)$ (knight-move failure). Any combinatorial formula must therefore encode data strictly finer than the bigraded Khovanov groups yet coarser than the full filtered complex. No candidate structure of that intermediate size is known.
 2. **Complexity-theoretic.** Even granting a formula, one must beat the $2^c$ cube. The precise open question: is $\{(D,k) : s(K_D)\ge k\}$ in $\mathsf{P}$, or is it hard for some standard class?
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Fast algorithms.** Schütz (Durham) maintains KnotJob, computing $s$ over $\mathbb{F}_2$ and $\mathbb{Q}$ by cancelling in the Bar-Natan cobordism category; integral versions and mod-$p$ discrepancies (Schütz; Lewark–Zibrowius) are actively explored.
 - **Homotopy-theoretic refinements.** Lipshitz–Sarkar (Oregon/UCLA), Sarkar–Scaduto–Stoffregen: Steenrod operations and odd Khovanov homotopy types give $s_i$ refinements and stronger genus bounds.
@@ -93,6 +94,8 @@ Section 4 gives closed formulas exactly where $\mathrm{Kh}$ is thin or where the
 - **Generalized $s$-invariants.** Manolescu–Marengon–Sarkar–Willis extend $s$ to null-homologous surfaces in punctured $\mathbb{CP}^2$-like manifolds, giving new genus bounds.
 - **Gauge-theory comparison.** Whether $s^{\sharp} = s$ remains open; a proof would tie the combinatorial invariant to instantons and likely explain why local formulas are hard to find.
 - **Machine search.** Continuing FGMW-style searches for potential counterexamples to smooth 4D Poincaré, now bounded by $s$-computation cost rather than by ideas.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hayden et al. (2024) on *Khovanov homology and exotic surfaces in the 4-ball* ([DOI](https://doi.org/10.1515/crelle-2024-0001)); and Ren (2024) on *Lee filtration structure of torus links* ([DOI](https://doi.org/10.2140/gt.2024.28.3935)).
 
 ## 8. Future Work
 
@@ -123,6 +126,8 @@ Section 4 gives closed formulas exactly where $\mathrm{Kh}$ is thin or where the
 - **[Related]** T. Abe. *The Rasmussen invariant of a homogeneous knot.* Proc. Amer. Math. Soc. 139 (2011), 2647–2656. [DOI](https://doi.org/10.1090/s0002-9939-2010-10687-1)
 - **[Related]** C. Manolescu, P. Ozsváth, S. Sarkar. *A combinatorial description of knot Floer homology.* Ann. of Math. 169 (2009), 633–660. [DOI](https://doi.org/10.4007/annals.2009.169.633)
 - **[Survey]** P. Turner. *Five lectures on Khovanov homology.* J. Knot Theory Ramifications 26 (2017), 1741009. [DOI](https://doi.org/10.1142/s0218216517410097)
+- **[SOTA]** Kyle Hayden, Isaac Sundberg. *Khovanov homology and exotic surfaces in the 4-ball.* 2024. — [DOI](https://doi.org/10.1515/crelle-2024-0001)
+- **[SOTA]** Qiuyu Ren. *Lee filtration structure of torus links.* 2024. — [DOI](https://doi.org/10.2140/gt.2024.28.3935)
 
 ## 10. Worked Example / Concrete Special Case
 

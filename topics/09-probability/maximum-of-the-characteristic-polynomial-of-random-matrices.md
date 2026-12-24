@@ -4,10 +4,11 @@ title: "Maximum of the Characteristic Polynomial of Random Matrices"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Maximum of the Characteristic Polynomial of Random Matrices
@@ -98,7 +99,7 @@ The exact missing step is a **derivative-martingale convergence theorem for the 
 $$\lim_{N\to\infty}\mathbb P\big(\mathcal X_N \le \log N-\tfrac34\log\log N + x\big)=\mathbb E\big[e^{-C\mathcal B e^{-2x}}\big]$$
 for some constant $C>0$, and identify $C$ and the law of $\mathcal B$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **NYU / Courant (Bourgade and collaborators).** Dynamical and Dyson-Brownian-motion routes to the extremal process; Bourgade–Falconet connect eigenvalue dynamics to Liouville quantum gravity, which would supply the missing GMC object. *(frontier — verify)*
 - **Ohio State / Weizmann (Paquette, Zeitouni).** *The extremal landscape for the C$\beta$E ensemble* aims at the full decorated point process, the strongest program towards item (iii). *(frontier — verify)*
@@ -106,6 +107,8 @@ for some constant $C>0$, and identify $C$ and the law of $\mathcal B$.
 - **Nottingham / Bristol (Fyodorov, Keating, Simm).** Refined freezing predictions, edge and multifractal spectra, and the GUE/G$\beta$E constants.
 - **Number theory side (Arguin, Radziwiłł, Soundararajan, Harper).** Transfer of the ABR method for $\zeta$ back to matrices; Harper's low-moment/better-than-square-root cancellation machinery.
 - **Augeri–Butez–Zeitouni** CLT for characteristic polynomials of random Jacobi matrices supplies tridiagonal recursions that may replay the CMN argument in the Hermitian setting. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bourgade et al. (2025) on *Optimal Rigidity and Maximum of the Characteristic Polynomial of Wigner Matrices* ([DOI](https://doi.org/10.1007/s00039-025-00701-5)); and Cipolloni et al. (2025) on *Maximum of the characteristic polynomial of i.i.d. matrices* ([DOI](https://doi.org/10.1002/cpa.22250)).
 
 ## 8. Future Work
 
@@ -118,23 +121,25 @@ for some constant $C>0$, and identify $C$ and the law of $\mathcal B$.
 ## 9. Key References
 
 - **[Foundational]** J. P. Keating, N. C. Snaith. *Random matrix theory and $\zeta(1/2+it)$.* Communications in Mathematical Physics 214 (2000), 57–89.
-- **[Foundational]** Y. V. Fyodorov, G. A. Hiary, J. P. Keating. *Freezing Transition, Characteristic Polynomials of Random Matrices, and the Riemann Zeta Function.* Physical Review Letters 108 (2012), 170601.
-- **[Foundational]** Y. V. Fyodorov, J. P. Keating. *Freezing transitions and extreme values: random matrix theory, and disordered landscapes.* Philosophical Transactions of the Royal Society A 372 (2014), 20120503.
-- **[Foundational]** M. Bramson. *Maximal displacement of branching Brownian motion.* Communications on Pure and Applied Mathematics 31 (1978), 531–581.
-- **[SOTA]** L.-P. Arguin, D. Belius, P. Bourgade. *Maximum of the characteristic polynomial of random unitary matrices.* Communications in Mathematical Physics 349 (2017), 703–751.
-- **[SOTA]** E. Paquette, O. Zeitouni. *The maximum of the CUE field.* International Mathematics Research Notices 2018 (16), 5028–5119.
+- **[Foundational]** Y. V. Fyodorov, G. A. Hiary, J. P. Keating. *Freezing Transition, Characteristic Polynomials of Random Matrices, and the Riemann Zeta Function.* Physical Review Letters 108 (2012), 170601. [DOI](https://doi.org/10.1103/physrevlett.108.170601)
+- **[Foundational]** Y. V. Fyodorov, J. P. Keating. *Freezing transitions and extreme values: random matrix theory, and disordered landscapes.* Philosophical Transactions of the Royal Society A 372 (2014), 20120503. [DOI](https://doi.org/10.1098/rsta.2012.0503)
+- **[Foundational]** M. Bramson. *Maximal displacement of branching Brownian motion.* Communications on Pure and Applied Mathematics 31 (1978), 531–581. [DOI](https://doi.org/10.1002/cpa.3160310502)
+- **[SOTA]** L.-P. Arguin, D. Belius, P. Bourgade. *Maximum of the characteristic polynomial of random unitary matrices.* Communications in Mathematical Physics 349 (2017), 703–751. [DOI](https://doi.org/10.1007/s00220-016-2740-6)
+- **[SOTA]** E. Paquette, O. Zeitouni. *The maximum of the CUE field.* International Mathematics Research Notices 2018 (16), 5028–5119. [DOI](https://doi.org/10.1093/imrn/rnx033)
 - **[SOTA]** R. Chhaibi, T. Madaule, J. Najnudel. *On the maximum of the C$\beta$E field.* Duke Mathematical Journal 167 (2018), 2243–2345.
-- **[SOTA]** G. Lambert, E. Paquette. *The law of large numbers for the maximum of almost Gaussian log-correlated fields coming from random matrices.* Probability Theory and Related Fields 173 (2019), 157–209.
-- **[SOTA]** G. Lambert. *Maximum of the characteristic polynomial of the Ginibre ensemble.* Communications in Mathematical Physics 378 (2020), 943–985.
+- **[SOTA]** G. Lambert, E. Paquette. *The law of large numbers for the maximum of almost Gaussian log-correlated fields coming from random matrices.* Probability Theory and Related Fields 173 (2019), 157–209. [DOI](https://doi.org/10.1007/s00440-018-0832-2)
+- **[SOTA]** G. Lambert. *Maximum of the characteristic polynomial of the Ginibre ensemble.* Communications in Mathematical Physics 378 (2020), 943–985. [DOI](https://doi.org/10.1007/s00220-020-03813-1)
 - **[SOTA]** T. Claeys, B. Fahs, G. Lambert, C. Webb. *How much can the eigenvalues of a random Hermitian matrix fluctuate?* Duke Mathematical Journal 170 (2021), 2085–2235.
 - **[Related]** Y. V. Fyodorov, N. J. Simm. *On the distribution of the maximum value of the characteristic polynomial of the GUE random matrix.* Nonlinearity 29 (2016), 2837–2855.
 - **[Related]** C. Webb. *The characteristic polynomial of a random unitary matrix and Gaussian multiplicative chaos — the $L^2$-phase.* Electronic Journal of Probability 20 (2015), no. 104.
 - **[Related]** M. Nikula, E. Saksman, C. Webb. *Multiplicative chaos and the characteristic polynomial of the CUE: the $L^1$-phase.* Transactions of the American Mathematical Society 373 (2020), 3905–3965.
 - **[Related]** L.-P. Arguin, D. Belius, P. Bourgade, M. Radziwiłł, K. Soundararajan. *Maximum of the Riemann zeta function on a short interval of the critical line.* Communications on Pure and Applied Mathematics 72 (2019), 500–535.
-- **[Related]** J. Najnudel. *On the extreme values of the Riemann zeta function on random intervals of the critical line.* Probability Theory and Related Fields 172 (2018), 387–452.
+- **[Related]** J. Najnudel. *On the extreme values of the Riemann zeta function on random intervals of the critical line.* Probability Theory and Related Fields 172 (2018), 387–452. [DOI](https://doi.org/10.1007/s00440-017-0812-y)
 - **[Related]** L.-P. Arguin, P. Bourgade, M. Radziwiłł. *The Fyodorov–Hiary–Keating conjecture. I.* arXiv:2007.00988 (2020); *II*, arXiv:2307.00982 (2023).
-- **[Related]** P. Diaconis, M. Shahshahani. *On the eigenvalues of random matrices.* Journal of Applied Probability 31A (1994), 49–62.
-- **[Survey]** L.-P. Arguin. *Extrema of log-correlated random variables: principles and examples.* In *Advances in Disordered Systems, Random Processes and Some Applications*, Cambridge University Press, 2017.
+- **[Related]** P. Diaconis, M. Shahshahani. *On the eigenvalues of random matrices.* Journal of Applied Probability 31A (1994), 49–62. [DOI](https://doi.org/10.1017/s0021900200106989)
+- **[Survey]** L.-P. Arguin. *Extrema of log-correlated random variables: principles and examples.* In *Advances in Disordered Systems, Random Processes and Some Applications*, Cambridge University Press, 2017. [DOI](https://doi.org/10.1017/9781316403877.005)
+- **[SOTA]** Paul Bourgade, Patrick Lopatto, Ofer Zeitouni. *Optimal Rigidity and Maximum of the Characteristic Polynomial of Wigner Matrices.* 2025. — [DOI](https://doi.org/10.1007/s00039-025-00701-5)
+- **[SOTA]** Giorgio Cipolloni, Benjamin Landon. *Maximum of the characteristic polynomial of i.i.d. matrices.* 2025. — [DOI](https://doi.org/10.1002/cpa.22250)
 
 ## 10. Worked Example / Concrete Special Case
 

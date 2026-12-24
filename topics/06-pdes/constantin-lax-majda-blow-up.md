@@ -4,10 +4,11 @@ title: "Constantin-Lax-Majda Equation Blow-Up"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Constantin-Lax-Majda Equation Blow-Up
@@ -102,13 +103,15 @@ The exact barrier is the **regularity threshold in the self-similar construction
 
 Closing either half would also decide whether the $a$-threshold $a_c$ is regularity-dependent — the numerics of Okamoto–Sakajo–Wunsch suggest it is.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Caltech (Hou and collaborators).** Rigorous computer-assisted schemes: interval-arithmetic verification of approximate self-similar profiles plus energy-based stability, transferred from gCLM to Boussinesq and 3D Euler with boundary. Current effort targets raising $\alpha$ toward $1$ in the De Gregorio profile. *(frontier — verify)*
 - **Duke / NYU (Elgindi, Jeong, Drivas).** Structural approach: identify which nonlocal-velocity models admit "fundamental model" reductions with exact scaling symmetry, and classify the $a$-dependence of the leading-order profile.
 - **Minnesota (Šverák school).** Dynamical-systems viewpoint on $S^1$: the $A\sin x$ family as an attractor, gradient-flow-like structure, and the conjecture that all smooth solutions converge to a rotated ground state.
 - **Madrid (Córdoba, Castro, Gómez-Serrano).** Nonlocal transport equations, $\Lambda^\gamma$-dissipative thresholds, and rigorous numerics for singular profiles.
 - **Machine-learned profiles.** Physics-informed neural networks used to generate high-accuracy approximate self-similar solutions of gCLM as the starting point of computer-assisted proofs. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Huang et al. (2024) on *Self-Similar Finite-Time Blowups with Smooth Profiles of the Generalized Constantin–Lax–Majda Model* ([DOI](https://doi.org/10.1007/s00205-024-01971-3)); and Córdoba et al. (2025) on *Finite Time Singularities to the 3D Incompressible Euler Equations for Solutions in\:C^{\infty}(\mathbb{R}^3 \setminus \{0\})\cap C^{1,\alpha}\cap L^2* ([DOI](https://doi.org/10.1007/s40818-025-00214-2)).
 
 ## 8. Future Work
 
@@ -127,14 +130,16 @@ Closing either half would also decide whether the $a$-threshold $a_c$ is regular
 - **[SOTA / Recent]** H. Okamoto, T. Sakajo, M. Wunsch. *On a generalization of the Constantin–Lax–Majda equation.* Nonlinearity, 21(10):2447–2461, 2008. [DOI](https://doi.org/10.1088/0951-7715/21/10/013)
 - **[SOTA / Recent]** A. Castro, D. Córdoba. *Global existence, singularities and ill-posedness for a nonlocal flux.* Advances in Mathematics, 219(6):1916–1936, 2008.
 - **[SOTA / Recent]** H. Jia, S. Stewart, V. Šverák. *On the De Gregorio modification of the Constantin–Lax–Majda model.* Archive for Rational Mechanics and Analysis, 231:1269–1304, 2019. [DOI](https://doi.org/10.1007/s00205-018-1298-1)
-- **[SOTA / Recent]** T. M. Elgindi, I.-J. Jeong. *On the effects of advection and vortex stretching.* Archive for Rational Mechanics and Analysis, 235:1763–1817, 2020.
+- **[SOTA / Recent]** T. M. Elgindi, I.-J. Jeong. *On the effects of advection and vortex stretching.* Archive for Rational Mechanics and Analysis, 235:1763–1817, 2020. [DOI](https://doi.org/10.1007/s00205-019-01455-9)
 - **[SOTA / Recent]** Z. Lei, J. Liu, X. Ren. *On the Constantin–Lax–Majda model with convection.* Communications in Mathematical Physics, 375:765–783, 2020. [DOI](https://doi.org/10.1007/s00220-019-03584-4)
 - **[SOTA / Recent]** J. Chen, T. Y. Hou, D. Huang. *On the finite time blowup of the De Gregorio model for the 3D Euler equations.* Communications on Pure and Applied Mathematics, 74(6):1282–1350, 2021. [DOI](https://doi.org/10.1002/cpa.21991)
-- **[SOTA / Recent]** J. Chen. *On the slightly perturbed De Gregorio model on $S^1$.* Archive for Rational Mechanics and Analysis, 241:1843–1869, 2021.
+- **[SOTA / Recent]** J. Chen. *On the slightly perturbed De Gregorio model on $S^1$.* Archive for Rational Mechanics and Analysis, 241:1843–1869, 2021. [DOI](https://doi.org/10.1007/s00205-021-01685-w)
 - **[SOTA / Recent]** P. M. Lushnikov, D. A. Silantyev, M. Siegel. *Collapse versus blow-up and global existence in the generalized Constantin–Lax–Majda equation.* Journal of Nonlinear Science, 31:82, 2021. [DOI](https://doi.org/10.1007/s00332-021-09737-x)
 - **[SOTA / Recent]** T. M. Elgindi. *Finite-time singularity formation for $C^{1,\alpha}$ solutions to the incompressible Euler equations on $\mathbb{R}^3$.* Annals of Mathematics, 194(3):647–727, 2021. [DOI](https://doi.org/10.4007/annals.2021.194.3.2)
-- **[Survey]** A. J. Majda, A. L. Bertozzi. *Vorticity and Incompressible Flow.* Cambridge University Press, 2002 (Chapter 5 treats the CLM model).
+- **[Survey]** A. J. Majda, A. L. Bertozzi. *Vorticity and Incompressible Flow.* Cambridge University Press, 2002 (Chapter 5 treats the CLM model). [DOI](https://doi.org/10.1017/cbo9780511613203)
 - **[Survey]** T. D. Drivas, T. M. Elgindi. *Singularity formation in the incompressible Euler equation in finite and infinite time.* EMS Surveys in Mathematical Sciences, 10(1):1–100, 2023. [DOI](https://doi.org/10.4171/emss/66)
+- **[SOTA]** De Hao Huang, Xiang Qin, et al.. *Self-Similar Finite-Time Blowups with Smooth Profiles of the Generalized Constantin–Lax–Majda Model.* 2024. — [DOI](https://doi.org/10.1007/s00205-024-01971-3)
+- **[SOTA]** Diego Córdoba, Luis Martínez-Zoroa, Fan Zheng. *Finite Time Singularities to the 3D Incompressible Euler Equations for Solutions in\:C^{\infty}(\mathbb{R}^3 \setminus \{0\})\cap C^{1,\alpha}\cap L^2.* 2025. — [DOI](https://doi.org/10.1007/s40818-025-00214-2)
 
 ## 10. Worked Example / Concrete Special Case
 

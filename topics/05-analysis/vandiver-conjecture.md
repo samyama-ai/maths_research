@@ -4,10 +4,11 @@ title: "Vandiver Conjecture"
 topic: 05-analysis
 status: empirically-supported
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Vandiver Conjecture
@@ -85,13 +86,15 @@ The exact barrier: one needs to show that the map
 $$\mathcal{C}_\infty \hookrightarrow \mathcal{U}_\infty \quad (\text{cyclotomic units into local units})$$
 has cokernel with trivial $\Gamma$-coinvariants in even eigenspaces — equivalently that the "index of cyclotomic units" $[\mathcal{E}:\mathcal{C}] = h_p^+$ is prime to $p$. Every known route computes this index only *as* $h_p^+$, so the statement is a tautology rather than a derivation. Crossing the gap requires an independent handle on $\mathcal{E}/\mathcal{C}$ — e.g. an unconditional construction of $p$-units in real cyclotomic fields (Stark units), or a new Euler system whose derived classes annihilate $A^+$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Mihăilescu's programme.** Preda Mihăilescu (Göttingen) has circulated several preprints since 2010 attacking Vandiver via "Stickelberger and the eigenspace decomposition of $A^+$" and $p$-adic transcendence-style arguments (Baker–Brumer linear forms in $p$-adic logarithms of cyclotomic units). Substantial partial statements — e.g. bounds on $\mathrm{rank}\,A^+$ in terms of $i_p$ — have been claimed. *(frontier — verify)*: no full proof has been refereed and accepted.
 - **Iwasawa-theoretic / Greenberg's conjecture.** Groups at Keio (Kurihara), Tokyo, and Bordeaux study $\lambda^+ = 0$ for real abelian fields; Greenberg's conjecture and Vandiver are logically independent but share the same missing analytic input.
 - **Motivic / K-theoretic route.** Following Kurihara (1992) and Weibel's exposition of Quillen–Lichtenbaum, the equivalence with $K_{4n}(\mathbb{Z})_{(p)} = 0$ has redirected effort toward computing motivic cohomology $H^2_{\mathcal{M}}(\mathbb{Z},\mathbb{Z}(2n+1))$ directly. No independent computation of these groups exists.
 - **Higher-rank Euler/Kolyvagin systems.** Work of Burns, Sano, Sakamoto and collaborators on the equivariant Tamagawa number conjecture and Rubin–Stark elements gives conditional descriptions of $A^+$ assuming Rubin–Stark; the Rubin–Stark conjecture for real cyclotomic fields is itself open. *(frontier — verify)*
 - **Extended computation.** Follow-ups to Hart–Harvey–Ong using GPU Bernoulli arithmetic have been discussed for reaching $10^{10}$. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Sikirić et al. (2025) on *VORONOI COMPLEXES IN HIGHER DIMENSIONS, COHOMOLOGY OF GL_N(\mathbb{Z} ) FOR N\geqslant 8 AND THE TRIVIALITY OF K_8(\mathbb{Z} )* ([DOI](https://doi.org/10.1017/s1474748025101394)); and Fukaya et al. (2024) on *On conjectures of Sharifi* ([DOI](https://doi.org/10.1215/21562261-2023-0018)).
 
 ## 8. Future Work
 
@@ -105,8 +108,8 @@ has cokernel with trivial $\Gamma$-coinvariants in even eigenspaces — equivale
 
 - **[Foundational]** E. E. Kummer. *Über die Zerlegung der aus Wurzeln der Einheit gebildeten complexen Zahlen in ihre Primfactoren.* J. reine angew. Math. 35 (1847), 327–367. [DOI](https://doi.org/10.1515/crll.1847.35.327)
 - **[Foundational]** H. S. Vandiver. *Fermat's last theorem: its history and the nature of the known results concerning it.* American Mathematical Monthly 53 (1946), 555–578. [DOI](https://doi.org/10.1080/00029890.1946.11991754)
-- **[Foundational]** H. S. Vandiver, D. H. Lehmer, E. Lehmer. *An application of high-speed computing to Fermat's last theorem.* Proc. Nat. Acad. Sci. USA 40 (1954), 25–33.
-- **[Textbook]** L. C. Washington. *Introduction to Cyclotomic Fields.* 2nd ed., Graduate Texts in Mathematics 83, Springer, 1997. (Chapters 8, 10, 13; Washington's heuristic on counterexample density.)
+- **[Foundational]** H. S. Vandiver, D. H. Lehmer, E. Lehmer. *An application of high-speed computing to Fermat's last theorem.* Proc. Nat. Acad. Sci. USA 40 (1954), 25–33. [DOI](https://doi.org/10.1073/pnas.40.1.25)
+- **[Textbook]** L. C. Washington. *Introduction to Cyclotomic Fields.* 2nd ed., Graduate Texts in Mathematics 83, Springer, 1997. (Chapters 8, 10, 13; Washington's heuristic on counterexample density.). [DOI](https://doi.org/10.1007/978-1-4612-1934-7)
 - **[Foundational]** B. Ferrero, L. C. Washington. *The Iwasawa invariant $\mu_p$ vanishes for abelian number fields.* Annals of Mathematics 109 (1979), 377–395. [DOI](https://doi.org/10.2307/1971116)
 - **[Foundational]** K. Ribet. *A modular construction of unramified $p$-extensions of $\mathbb{Q}(\mu_p)$.* Inventiones Mathematicae 34 (1976), 151–162.
 - **[Foundational]** B. Mazur, A. Wiles. *Class fields of abelian extensions of $\mathbb{Q}$.* Inventiones Mathematicae 76 (1984), 179–330. [DOI](https://doi.org/10.1007/bf01388599)
@@ -116,6 +119,8 @@ has cokernel with trivial $\Gamma$-coinvariants in even eigenspaces — equivale
 - **[SOTA / Recent]** W. Hart, D. Harvey, W. Ong. *Irregular primes to two billion.* Mathematics of Computation 86 (2017), 3031–3049. [DOI](https://doi.org/10.1090/mcom/3211)
 - **[Computational]** R. Schoof. *Class numbers of real cyclotomic fields of prime conductor.* Mathematics of Computation 72 (2003), 913–937. [DOI](https://doi.org/10.1090/s0025-5718-02-01432-1)
 - **[Survey]** C. Weibel. *Algebraic K-theory of rings of integers in local and global fields.* In: Handbook of K-Theory, Springer, 2005. [DOI](https://doi.org/10.1007/978-3-540-27855-9_5)
+- **[SOTA]** Mathieu Dutour Sikirić, Philippe Elbaz–Vincent, et al.. *VORONOI COMPLEXES IN HIGHER DIMENSIONS, COHOMOLOGY OF GL_N(\mathbb{Z} ) FOR N\geqslant 8 AND THE TRIVIALITY OF K_8(\mathbb{Z} ).* 2025. — [DOI](https://doi.org/10.1017/s1474748025101394)
+- **[SOTA]** Takako Fukaya, Kazuya Katô. *On conjectures of Sharifi.* 2024. — [DOI](https://doi.org/10.1215/21562261-2023-0018)
 
 ## 10. Worked Example / Concrete Special Case
 

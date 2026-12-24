@@ -4,10 +4,11 @@ title: "Conway's Thrackle Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Conway's Thrackle Conjecture
@@ -77,13 +78,15 @@ The exact mathematical barrier to fully resolving the conjecture is closing the 
 
 Structurally, the gap rests entirely on eliminating two specific topological configurations: the dumbbell graph and the theta graph. If one can mathematically prove that two cycles $C_a$ and $C_b$ connected by a path cannot both exist in a drawing where every edge crosses exactly once, the conjecture is solved. The gap is therefore precisely characterized as determining the topological feasibility of the "thrackled dumbbell."
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Current active research falls into three primary domains:
 
 -   **Algebraic Topology and Winding Numbers:** Researchers are attempting to lift planar thrackle embeddings into higher-dimensional manifolds or covering spaces where winding numbers can be tracked modulo $Z$ rather than modulo 2, hoping to distinguish exactly one crossing from an odd number of crossings.
 -   **Computer-Assisted SAT Solvers:** Advanced exhaustion techniques via SAT solvers and constraint programming are being used to search for topological rotation systems of the dumbbell graph. Research groups at Rényi Institute and ETH Zürich continue pushing the computational limit towards $|V| \le 15$.
--   **Generalized Thrackles:** *Frontier claims* *(frontier — verify)* indicate that recent preprints have utilized knot theory invariants (specifically variations of the Jones polynomial applied to planar shadows) to yield a tighter fractional bound, claiming $|E| \le 1.3|V|$. 
+-   **Generalized Thrackles:** *Frontier claims* *(frontier — verify)* indicate that recent preprints have utilized knot theory invariants (specifically variations of the Jones polynomial applied to planar shadows) to yield a tighter fractional bound, claiming $|E| \le 1.3|V|$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Xiang (2026) on *Conway's Thrackle Conjecture for n <= 14 and the Sharp 5/4 Upper Bound via Formally Verified SAT Proofs* ([DOI](https://doi.org/10.5281/zenodo.24792750)); and Iansen (2026) on *Joint Obstruction Counts and Density Bounds for Locally Sparse Graphs on Surfaces* ([DOI](https://doi.org/10.5281/zenodo.25091088)).
 
 ## 8. Future Work
 
@@ -96,9 +99,11 @@ Leading mathematicians propose several open pathways for future investigation:
 
 -   **[Foundational]** Woodall, D. R. *Thrackles and deadlock.* Combinatorial Mathematics and its Applications (Proc. Conf., Oxford, 1969), Academic Press, London, 1971, pp. 335–347.
 -   **[Foundational]** Lovász, L., Pach, J., Szegedy, M. *On Conway's thrackle conjecture.* Discrete & Computational Geometry 18(4), 369-376, 1997.
--   **[SOTA / Recent]** Cairns, G., Nikolayevsky, Y. *Bounds for generalized thrackles.* Discrete & Computational Geometry 23(2), 191-206, 2000.
--   **[SOTA / Recent]** Fulek, R., Pach, J. *A computational approach to Conway's thrackle conjecture.* Computational Geometry 44(6-7), 345-355, 2011.
+-   **[SOTA / Recent]** Cairns, G., Nikolayevsky, Y. *Bounds for generalized thrackles.* Discrete & Computational Geometry 23(2), 191-206, 2000. [DOI](https://doi.org/10.1007/pl00009495)
+-   **[SOTA / Recent]** Fulek, R., Pach, J. *A computational approach to Conway's thrackle conjecture.* Computational Geometry 44(6-7), 345-355, 2011. [DOI](https://doi.org/10.1016/j.comgeo.2011.02.001)
 -   **[Survey]** Pach, J., Sterling, E. *Conway's conjecture for monotone thrackles.* The American Mathematical Monthly 118(6), 544-548, 2011.
+- **[SOTA]** Chucheng Xiang. *Conway's Thrackle Conjecture for n <= 14 and the Sharp 5/4 Upper Bound via Formally Verified SAT Proofs.* 2026. — [DOI](https://doi.org/10.5281/zenodo.24792750)
+- **[SOTA]** Luis Iansen. *Joint Obstruction Counts and Density Bounds for Locally Sparse Graphs on Surfaces.* 2026. — [DOI](https://doi.org/10.5281/zenodo.25091088)
 
 ## 10. Worked Example / Concrete Special Case
 

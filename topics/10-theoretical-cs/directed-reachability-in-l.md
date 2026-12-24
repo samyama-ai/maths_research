@@ -4,10 +4,11 @@ title: "Directed Reachability in L"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Directed Reachability in L
@@ -105,18 +106,18 @@ with *no* intermediate improvement known — not even $O(\log^2 n/\log\log n)$ f
 
 ## 9. Key References
 
-- **[Foundational]** W. J. Savitch. *Relationships between nondeterministic and deterministic tape complexities.* Journal of Computer and System Sciences 4(2):177–192, 1970.
-- **[Foundational]** N. D. Jones. *Space-bounded reducibility among combinatorial problems.* Journal of Computer and System Sciences 11(1):68–85, 1975.
-- **[Foundational]** S. A. Cook, C. W. Rackoff. *Space lower bounds for maze threadability on restricted machines.* SIAM Journal on Computing 9(3):636–652, 1980.
-- **[Foundational]** N. Immerman. *Nondeterministic space is closed under complementation.* SIAM Journal on Computing 17(5):935–938, 1988. / R. Szelepcsényi. *The method of forced enumeration for nondeterministic automata.* Acta Informatica 26:279–284, 1988.
+- **[Foundational]** W. J. Savitch. *Relationships between nondeterministic and deterministic tape complexities.* Journal of Computer and System Sciences 4(2):177–192, 1970. [DOI](https://doi.org/10.1016/s0022-0000(70)80006-x)
+- **[Foundational]** N. D. Jones. *Space-bounded reducibility among combinatorial problems.* Journal of Computer and System Sciences 11(1):68–85, 1975. [DOI](https://doi.org/10.1016/s0022-0000(75)80050-x)
+- **[Foundational]** S. A. Cook, C. W. Rackoff. *Space lower bounds for maze threadability on restricted machines.* SIAM Journal on Computing 9(3):636–652, 1980. [DOI](https://doi.org/10.1137/0209048)
+- **[Foundational]** N. Immerman. *Nondeterministic space is closed under complementation.* SIAM Journal on Computing 17(5):935–938, 1988. / R. Szelepcsényi. *The method of forced enumeration for nondeterministic automata.* Acta Informatica 26:279–284, 1988. [DOI](https://doi.org/10.1137/0217058)
 - **[SOTA]** G. Barnes, J. F. Buss, W. L. Ruzzo, B. Schieber. *A sublinear space, polynomial time algorithm for directed s-t connectivity.* SIAM Journal on Computing 27(5):1273–1282, 1998.
-- **[SOTA]** O. Reingold. *Undirected connectivity in log-space.* Journal of the ACM 55(4), Article 17, 2008.
-- **[SOTA]** K. Reinhardt, E. Allender. *Making nondeterminism unambiguous.* SIAM Journal on Computing 29(4):1118–1131, 2000.
+- **[SOTA]** O. Reingold. *Undirected connectivity in log-space.* Journal of the ACM 55(4), Article 17, 2008. [DOI](https://doi.org/10.1145/1391289.1391291)
+- **[SOTA]** K. Reinhardt, E. Allender. *Making nondeterminism unambiguous.* SIAM Journal on Computing 29(4):1118–1131, 2000. [DOI](https://doi.org/10.1137/s0097539798339041)
 - **[SOTA / Recent]** J. Cook, I. Mertz. *Tree evaluation is in space $O(\log n \cdot \log\log n)$.* STOC 2024.
-- **[SOTA / Recent]** R. R. Williams. *Simulating time with square-root space.* STOC 2025.
+- **[SOTA / Recent]** R. R. Williams. *Simulating time with square-root space.* STOC 2025. [DOI](https://doi.org/10.1145/3798104)
 - **[SOTA / Recent]** H. Buhrman, R. Cleve, M. Koucký, B. Loff, F. Speelman. *Computing with a full memory: catalytic space.* STOC 2014.
 - **[SOTA / Recent]** T. Imai, K. Nakagawa, A. Pavan, N. V. Vinodchandran, O. Watanabe. *An $O(n^{1/2+\varepsilon})$-space and polynomial-time algorithm for directed planar reachability.* CCC 2013. / R. Ashida, K. Nakagawa. *$\tilde O(n^{1/3})$-space algorithm for the grid graph reachability problem.* SoCG 2018.
-- **[Survey]** A. Wigderson. *The complexity of graph connectivity.* MFCS 1992, LNCS 629, 112–132.
+- **[Survey]** A. Wigderson. *The complexity of graph connectivity.* MFCS 1992, LNCS 629, 112–132. [DOI](https://doi.org/10.1007/3-540-55808-x_10)
 - **[Survey]** W. M. Hoza. *Recent progress on derandomizing space-bounded computation.* Bulletin of the EATCS 138, 2022.
 - **[Textbook]** S. Arora, B. Barak. *Computational Complexity: A Modern Approach.* Cambridge University Press, 2009 (Ch. 4).
 

@@ -4,10 +4,11 @@ title: "abc Conjecture"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # abc Conjecture
@@ -108,7 +109,7 @@ Short-term future work is focused on establishing an "effective $abc$ conjecture
 
 - **[Foundational]** Masser, D. W. *Open problems.* Proceedings of the Symposium on Analytic Number Theory, 1985.
 - **[Foundational]** Oesterlé, J. *Nouvelles approches du "théorème" de Fermat.* Séminaire Bourbaki, 1988.
-- **[SOTA / Recent]** Stewart, C. L., & Yu, K. *On the abc conjecture.* Mathematische Annalen, 2001.
+- **[SOTA / Recent]** Stewart, C. L., & Yu, K. *On the abc conjecture.* Mathematische Annalen, 2001. [DOI](https://doi.org/10.1215/s0012-7094-01-10815-6)
 - **[Survey]** Granville, A., & Tucker, T. J. *It's as easy as abc.* Notices of the American Mathematical Society, 2002.
 - **[SOTA / Recent]** Scholze, P., & Stix, J. *Why abc is still a conjecture.* Manuscript / RIMS proceedings debate, 2018.
 

@@ -4,10 +4,11 @@ title: "De Giorgi Conjecture for the Allen–Cahn Equation in Dimensions Nine an
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # De Giorgi Conjecture for the Allen–Cahn Equation in Dimensions Nine and Above
@@ -91,12 +92,14 @@ Three explicit steps separate Section 4 from a complete theory.
 2. **Close the stability interval $3 \le n \le 7$.** Prove or disprove: stable $\Rightarrow$ 1D. The counterexample at $n=8$ (Simons cone) suggests $7$ is the sharp threshold, matching the Bernstein/Simons dimension, but no proof exists past $n=2$.
 3. **Classify the $n \ge 9$ solution set.** Is every monotone entire solution in $\mathbb{R}^n$ asymptotic, after rescaling, to a (possibly affine) entire minimal graph over $\mathbb{R}^{n-1}$? Are the del Pino–Kowalczyk–Wei solutions non-degenerate and unique in their asymptotic class?
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Chile/Chinese Univ. of Hong Kong/UBC axis** (del Pino, Wei, Kowalczyk, Liu): gluing and infinite-dimensional reduction; extensions to fractional Allen–Cahn $(-\Delta)^s u = u - u^3$, where the threshold dimension is governed by nonlocal minimal surfaces and the sharp $n$ for the De Giorgi statement is unresolved for $s \ne 1/2$, $n \ge 4$. *(frontier — verify)*
 - **Barcelona school** (Cabré, and collaborators on saddle-shaped and stable solutions): sharp stability thresholds, Hardy-type inequalities on cones, and the $2m \in \{8,10,12\}$ residual cases for saddle solutions.
 - **Regularity/geometric-measure-theory side** (Savin, Chodosh, Mantoulidis, Wang–Wei): min-max and Allen–Cahn approximations of minimal hypersurfaces; multiplicity-one and curvature estimates for stable Allen–Cahn solutions, which feed directly into the stable-classification problem for $n \le 7$. *(frontier — verify)*
 - **Surveys** keeping the ledger: Farina–Valdinoci (2009); Chan–Wei (2018).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Liu et al. (2026) on *Stable De Giorgi conjecture of the Allen--Cahn equation in \mathbb{R}^3* ([DOI](https://doi.org/10.13140/rg.2.2.34673.85604)); and Chan et al. (2026) on *Global stable solutions to the free boundary Allen–Cahn and Bernoulli problems in 3D are one-dimensional* ([DOI](https://doi.org/10.1090/jams/1074)).
 
 ## 8. Future Work
 
@@ -108,20 +111,22 @@ Three explicit steps separate Section 4 from a complete theory.
 ## 9. Key References
 
 - **[Foundational]** E. De Giorgi. *Convergence problems for functionals and operators.* In *Proceedings of the International Meeting on Recent Methods in Nonlinear Analysis (Rome, 1978)*, Pitagora, Bologna, 1979, 131–188.
-- **[Foundational]** E. Bombieri, E. De Giorgi, E. Giusti. *Minimal cones and the Bernstein problem.* Inventiones Mathematicae 7 (1969), 243–268.
-- **[Foundational]** L. Modica. *A gradient bound and a Liouville theorem for nonlinear Poisson equations.* Communications on Pure and Applied Mathematics 38 (1985), 679–684.
-- **[Foundational]** L. Modica. *The gradient theory of phase transitions and the minimal interface criterion.* Archive for Rational Mechanics and Analysis 98 (1987), 123–142.
-- N. Ghoussoub, C. Gui. *On a conjecture of De Giorgi and some related problems.* Mathematische Annalen 311 (1998), 481–491.
+- **[Foundational]** E. Bombieri, E. De Giorgi, E. Giusti. *Minimal cones and the Bernstein problem.* Inventiones Mathematicae 7 (1969), 243–268. [DOI](https://doi.org/10.1007/bf01404309)
+- **[Foundational]** L. Modica. *A gradient bound and a Liouville theorem for nonlinear Poisson equations.* Communications on Pure and Applied Mathematics 38 (1985), 679–684. [DOI](https://doi.org/10.1002/cpa.3160380515)
+- **[Foundational]** L. Modica. *The gradient theory of phase transitions and the minimal interface criterion.* Archive for Rational Mechanics and Analysis 98 (1987), 123–142. [DOI](https://doi.org/10.1007/bf00251230)
+- N. Ghoussoub, C. Gui. *On a conjecture of De Giorgi and some related problems.* Mathematische Annalen 311 (1998), 481–491. [DOI](https://doi.org/10.1007/s002080050196)
 - L. Ambrosio, X. Cabré. *Entire solutions of semilinear elliptic equations in $\mathbb{R}^3$ and a conjecture of De Giorgi.* Journal of the American Mathematical Society 13 (2000), 725–739.
-- H. Berestycki, F. Hamel, R. Monneau. *One-dimensional symmetry of bounded entire solutions of some elliptic equations.* Duke Mathematical Journal 103 (2000), 375–396.
+- H. Berestycki, F. Hamel, R. Monneau. *One-dimensional symmetry of bounded entire solutions of some elliptic equations.* Duke Mathematical Journal 103 (2000), 375–396. [DOI](https://doi.org/10.1215/s0012-7094-00-10331-6)
 - D. Jerison, R. Monneau. *Towards a counter-example to a conjecture of De Giorgi in high dimensions.* Annali di Matematica Pura ed Applicata 183 (2004), 439–467.
-- **[SOTA]** O. Savin. *Regularity of flat level sets in phase transitions.* Annals of Mathematics 169 (2009), 41–78.
+- **[SOTA]** O. Savin. *Regularity of flat level sets in phase transitions.* Annals of Mathematics 169 (2009), 41–78. [DOI](https://doi.org/10.4007/annals.2009.169.41)
 - **[SOTA]** M. del Pino, M. Kowalczyk, J. Wei. *On De Giorgi's conjecture in dimension $N \ge 9$.* Annals of Mathematics 174 (2011), 1485–1569.
 - F. Pacard, J. Wei. *Stable solutions of the Allen–Cahn equation in dimension 8 and minimal cones.* Journal of Functional Analysis 264 (2013), 1131–1167.
 - Y. Liu, K. Wang, J. Wei. *Global minimizers of the Allen–Cahn equation in dimension $n \ge 8$.* Journal de Mathématiques Pures et Appliquées 108 (2017), 818–840.
 - X. Cabré, J. Terra. *Saddle-shaped solutions of bistable diffusion equations in all of $\mathbb{R}^{2m}$.* Journal of the European Mathematical Society 11 (2009), 819–843.
-- **[Survey]** A. Farina, E. Valdinoci. *The state of the art for a conjecture of De Giorgi and related problems.* In *Recent Progress on Reaction–Diffusion Systems and Viscosity Solutions*, World Scientific, 2009, 74–96.
+- **[Survey]** A. Farina, E. Valdinoci. *The state of the art for a conjecture of De Giorgi and related problems.* In *Recent Progress on Reaction–Diffusion Systems and Viscosity Solutions*, World Scientific, 2009, 74–96. [DOI](https://doi.org/10.1142/9789812834744_0004)
 - **[Survey]** H. Chan, J. Wei. *On De Giorgi's conjecture: recent progress and open problems.* Science China Mathematics 61 (2018), 1925–1946.
+- **[SOTA]** Yong Liu, Tianci Luo, et al.. *Stable De Giorgi conjecture of the Allen--Cahn equation in \mathbb{R}^3.* 2026. — [DOI](https://doi.org/10.13140/rg.2.2.34673.85604)
+- **[SOTA]** Hardy Chan, Xavier Fernández‐Real, et al.. *Global stable solutions to the free boundary Allen–Cahn and Bernoulli problems in 3D are one-dimensional.* 2026. — [DOI](https://doi.org/10.1090/jams/1074)
 
 ## 10. Worked Example / Concrete Special Case
 

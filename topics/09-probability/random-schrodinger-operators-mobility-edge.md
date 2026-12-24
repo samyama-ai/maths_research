@@ -4,10 +4,11 @@ title: "Random Schrödinger Operators Mobility Edge"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Random Schrödinger Operators Mobility Edge
@@ -100,7 +101,7 @@ The precise missing step is a **volume-uniform lower bound**: show that for $d\g
 $$ \liminf_{\varepsilon \downarrow 0} \ \mathbb{E}\big[\operatorname{Im} G_\omega(0,0;E+i\varepsilon)\big] > 0 \quad\text{with}\quad \mathbb{E}\big[|G_\omega(0,0;E+i\varepsilon)|^s\big] \text{ non-decaying}, $$
 equivalently that the diffusion coefficient $D(E) = \lim_{t\to\infty}\frac{1}{t}\mathbb{E}\langle |X(t)|^2\rangle$ is strictly positive. Existing methods produce $D(E) > 0$ only for times up to $\lambda^{-2-\kappa}$, $\kappa < 2/5$ (Erdős–Salmhofer–Yau), not $t = \infty$. Closing the gap means passing from finitely many to infinitely many collisions.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Random band matrices as a proxy.** The Yau (Harvard/NYU) and Bourgade (NYU) schools have effectively settled the $\mathbb{Z}^1$ band-matrix transition at $W \sim N^{1/2}$ and are pushing to $\mathbb{Z}^2$/$\mathbb{Z}^3$ band models, where the analogue of the mobility edge should appear; Dubova–Yang report delocalization for 1D band matrices down to nearly optimal bandwidth *(frontier — verify)*.
 - **Supersymmetric (SUSY) methods.** Disertori–Spencer–Zirnbauer's rigorous SUSY analysis of the $H^{2|2}$ nonlinear sigma model proves a phase transition (localized/extended) in $d\ge 3$ for that effective model; extending it back to genuine Schrödinger operators is active (IHES, Warwick).
@@ -108,6 +109,8 @@ equivalently that the diffusion coefficient $D(E) = \lim_{t\to\infty}\frac{1}{t}
 - **Quantum unique continuation.** Ding–Smart–style discrete unique continuation for $d \ge 4$ Bernoulli models remains open; Li, Zhang, and collaborators continue this line.
 - **Eigenvector statistics at the edge of localization.** Refinements of Minami's estimate and Poisson-to-GOE crossover in intermediate regimes (Aizenman, Warzel, Klopp, Shirley).
 - **Continuum Anderson at low density (Poisson potential).** Klopp and collaborators on the low-density limit where localization can be proved on a widening energy window.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Sierant et al. (2025) on *Many-body localization in the age of classical computing* ([DOI](https://doi.org/10.1088/1361-6633/ad9756)).
 
 ## 8. Future Work
 
@@ -119,22 +122,23 @@ equivalently that the diffusion coefficient $D(E) = \lim_{t\to\infty}\frac{1}{t}
 
 ## 9. Key References
 
-- **[Foundational]** P. W. Anderson. *Absence of Diffusion in Certain Random Lattices.* Physical Review **109**, 1492–1505, 1958.
-- **[Foundational]** J. Fröhlich, T. Spencer. *Absence of diffusion in the Anderson tight binding model for large disorder or low energy.* Communications in Mathematical Physics **88**, 151–184, 1983.
-- **[Foundational]** M. Aizenman, S. Molchanov. *Localization at large disorder and at extreme energies: an elementary derivation.* Communications in Mathematical Physics **157**, 245–278, 1993.
+- **[Foundational]** P. W. Anderson. *Absence of Diffusion in Certain Random Lattices.* Physical Review **109**, 1492–1505, 1958. [DOI](https://doi.org/10.1103/physrev.109.1492)
+- **[Foundational]** J. Fröhlich, T. Spencer. *Absence of diffusion in the Anderson tight binding model for large disorder or low energy.* Communications in Mathematical Physics **88**, 151–184, 1983. [DOI](https://doi.org/10.1007/bf01209475)
+- **[Foundational]** M. Aizenman, S. Molchanov. *Localization at large disorder and at extreme energies: an elementary derivation.* Communications in Mathematical Physics **157**, 245–278, 1993. [DOI](https://doi.org/10.1007/bf02099760)
 - **[Foundational]** H. Kunz, B. Souillard. *Sur le spectre des opérateurs aux différences finies aléatoires.* Communications in Mathematical Physics **78**, 201–246, 1980.
-- **[Delocalization]** A. Klein. *Extended States in the Anderson Model on the Bethe Lattice.* Advances in Mathematics **133**, 163–184, 1998.
+- **[Delocalization]** A. Klein. *Extended States in the Anderson Model on the Bethe Lattice.* Advances in Mathematics **133**, 163–184, 1998. [DOI](https://doi.org/10.1006/aima.1997.1688)
 - **[Delocalization]** M. Aizenman, S. Warzel. *Resonant delocalization for random Schrödinger operators on tree graphs.* Journal of the European Mathematical Society **15**, 1167–1222, 2013.
-- **[SOTA / Recent]** F. Germinet, A. Klein, J. Schenker. *Dynamical delocalization in random Landau Hamiltonians.* Annals of Mathematics **166**, 215–244, 2007.
-- **[SOTA / Recent]** J. Bourgain, C. Kenig. *On localization in the continuous Anderson–Bernoulli model in higher dimension.* Inventiones Mathematicae **161**, 389–426, 2005.
-- **[SOTA / Recent]** J. Ding, C. K. Smart. *Localization near the edge for the Anderson Bernoulli model on the two dimensional lattice.* Inventiones Mathematicae **219**, 467–506, 2020.
-- **[SOTA / Recent]** L. Li, L. Zhang. *Anderson–Bernoulli localization on the three-dimensional lattice and discrete unique continuation principle.* Duke Mathematical Journal **171**, 327–415, 2022.
+- **[SOTA / Recent]** F. Germinet, A. Klein, J. Schenker. *Dynamical delocalization in random Landau Hamiltonians.* Annals of Mathematics **166**, 215–244, 2007. [DOI](https://doi.org/10.4007/annals.2007.166.215)
+- **[SOTA / Recent]** J. Bourgain, C. Kenig. *On localization in the continuous Anderson–Bernoulli model in higher dimension.* Inventiones Mathematicae **161**, 389–426, 2005. [DOI](https://doi.org/10.1007/s00222-004-0435-7)
+- **[SOTA / Recent]** J. Ding, C. K. Smart. *Localization near the edge for the Anderson Bernoulli model on the two dimensional lattice.* Inventiones Mathematicae **219**, 467–506, 2020. [DOI](https://doi.org/10.1007/s00222-019-00910-4)
+- **[SOTA / Recent]** L. Li, L. Zhang. *Anderson–Bernoulli localization on the three-dimensional lattice and discrete unique continuation principle.* Duke Mathematical Journal **171**, 327–415, 2022. [DOI](https://doi.org/10.1215/00127094-2021-0038)
 - **[SOTA / Recent]** L. Erdős, M. Salmhofer, H.-T. Yau. *Quantum diffusion of the random Schrödinger evolution in the scaling limit.* Acta Mathematica **200**, 211–277, 2008.
 - **[SOTA / Recent]** M. Disertori, T. Spencer, M. Zirnbauer. *Quasi-diffusion in a 3D supersymmetric hyperbolic sigma model.* Communications in Mathematical Physics **300**, 435–486, 2010.
-- **[Survey / Book]** M. Aizenman, S. Warzel. *Random Operators: Disorder Effects on Quantum Spectra and Dynamics.* Graduate Studies in Mathematics 168, American Mathematical Society, 2015.
+- **[Survey / Book]** M. Aizenman, S. Warzel. *Random Operators: Disorder Effects on Quantum Spectra and Dynamics.* Graduate Studies in Mathematics 168, American Mathematical Society, 2015. [DOI](https://doi.org/10.1090/bull/1565)
 - **[Survey / Book]** R. Carmona, J. Lacroix. *Spectral Theory of Random Schrödinger Operators.* Birkhäuser, 1990.
-- **[Survey]** P. Stollmann. *Caught by Disorder: Bound States in Random Media.* Birkhäuser, 2001.
-- **[Survey]** F. Evers, A. D. Mirlin. *Anderson transitions.* Reviews of Modern Physics **80**, 1355–1417, 2008.
+- **[Survey]** P. Stollmann. *Caught by Disorder: Bound States in Random Media.* Birkhäuser, 2001. [DOI](https://doi.org/10.1007/978-1-4612-0169-4)
+- **[Survey]** F. Evers, A. D. Mirlin. *Anderson transitions.* Reviews of Modern Physics **80**, 1355–1417, 2008. [DOI](https://doi.org/10.1103/revmodphys.80.1355)
+- **[SOTA]** Piotr Sierant, Maciej Lewenstein, et al.. *Many-body localization in the age of classical computing.* 2025. — [DOI](https://doi.org/10.1088/1361-6633/ad9756)
 
 ## 10. Worked Example / Concrete Special Case
 

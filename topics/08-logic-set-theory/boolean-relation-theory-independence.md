@@ -4,10 +4,11 @@ title: "Friedman's Conjecture on Boolean Relation Theory"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Friedman's Conjecture on Boolean Relation Theory
@@ -100,15 +101,15 @@ The precise barrier is a **normal-form-plus-strength dichotomy**: one needs a th
 
 ## 9. Key References
 
-- **[Foundational]** Harvey M. Friedman. *Finite functions and the necessary use of large cardinals.* Annals of Mathematics, 148(3):803–893, 1998.
-- **[Foundational]** Harvey M. Friedman, Neil Robertson, Paul Seymour. *The metamathematics of the graph minor theorem.* In *Logic and Combinatorics*, Contemporary Mathematics 65, American Mathematical Society, 1987, pp. 229–261.
+- **[Foundational]** Harvey M. Friedman. *Finite functions and the necessary use of large cardinals.* Annals of Mathematics, 148(3):803–893, 1998. [DOI](https://doi.org/10.2307/121032)
+- **[Foundational]** Harvey M. Friedman, Neil Robertson, Paul Seymour. *The metamathematics of the graph minor theorem.* In *Logic and Combinatorics*, Contemporary Mathematics 65, American Mathematical Society, 1987, pp. 229–261. [DOI](https://doi.org/10.1090/conm/065/891251)
 - **[Foundational / SOTA]** Harvey M. Friedman. *Boolean Relation Theory and Incompleteness.* Book manuscript, Ohio State University; drafts circulated 2007–2011 (Association for Symbolic Logic, Lecture Notes in Logic series, announced).
-- **[Survey]** Stephen G. Simpson. *Subsystems of Second Order Arithmetic.* 2nd edition, Perspectives in Logic, Cambridge University Press / ASL, 2009.
-- **[Survey]** Harvey M. Friedman, Stephen G. Simpson. *Issues and problems in reverse mathematics.* In *Computability Theory and Its Applications*, Contemporary Mathematics 257, AMS, 2000, pp. 127–144.
+- **[Survey]** Stephen G. Simpson. *Subsystems of Second Order Arithmetic.* 2nd edition, Perspectives in Logic, Cambridge University Press / ASL, 2009. [DOI](https://doi.org/10.1017/cbo9780511581007)
+- **[Survey]** Harvey M. Friedman, Stephen G. Simpson. *Issues and problems in reverse mathematics.* In *Computability Theory and Its Applications*, Contemporary Mathematics 257, AMS, 2000, pp. 127–144. [DOI](https://doi.org/10.1090/conm/257/04031)
 - **[SOTA / Recent]** Peter A. Cholak, Mariagnese Giusto, Jeffry L. Hirst, Carl G. Jockusch, Jr. *Free sets and reverse mathematics.* In *Reverse Mathematics 2001*, Lecture Notes in Logic 21, ASL, 2005, pp. 104–119.
-- **[SOTA / Recent]** Peter A. Cholak, Ludovic Patey. *Thin set theorems and cone avoidance.* Transactions of the American Mathematical Society, 373(4):2743–2773, 2020.
-- **[SOTA / Recent]** François G. Dorais, Damir D. Dzhafarov, Jeffry L. Hirst, Joseph R. Mileti, Paul Shafer. *On uniform relationships between combinatorial problems.* Transactions of the American Mathematical Society, 368(2):1321–1359, 2016.
-- **[Recent]** Harvey M. Friedman. *Concrete mathematical incompleteness: basic emulation theory.* In *Hilary Putnam on Logic and Mathematics* (G. Hellman, R. Cook, eds.), Outstanding Contributions to Logic, Springer, 2018.
+- **[SOTA / Recent]** Peter A. Cholak, Ludovic Patey. *Thin set theorems and cone avoidance.* Transactions of the American Mathematical Society, 373(4):2743–2773, 2020. [DOI](https://doi.org/10.1090/tran/7987)
+- **[SOTA / Recent]** François G. Dorais, Damir D. Dzhafarov, Jeffry L. Hirst, Joseph R. Mileti, Paul Shafer. *On uniform relationships between combinatorial problems.* Transactions of the American Mathematical Society, 368(2):1321–1359, 2016. [DOI](https://doi.org/10.1090/tran/6465)
+- **[Recent]** Harvey M. Friedman. *Concrete mathematical incompleteness: basic emulation theory.* In *Hilary Putnam on Logic and Mathematics* (G. Hellman, R. Cook, eds.), Outstanding Contributions to Logic, Springer, 2018. [DOI](https://doi.org/10.1007/978-3-319-96274-0_12)
 - **[Background]** Akihiro Kanamori. *The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings.* 2nd edition, Springer, 2003. (Mahlo and $n$-Mahlo cardinals.)
 
 ## 10. Worked Example / Concrete Special Case

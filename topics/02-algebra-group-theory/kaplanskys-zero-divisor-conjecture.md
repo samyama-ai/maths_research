@@ -4,10 +4,11 @@ title: "Kaplansky's Zero Divisor Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kaplansky's Zero Divisor Conjecture
@@ -99,13 +100,15 @@ The uncrossed step is precisely: **a torsion-free group that is neither u.p. nor
 
 The exact barrier: no invariant is known that (a) is defined for every torsion-free group, (b) is multiplicative or subadditive on supports, and (c) is nonzero on nonzero elements. The u.p. property was such an invariant and it is false; von Neumann dimension is such an invariant and it exists only over $\mathbb{C}$ and only conjecturally takes integer values.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Post-Gardam search for zero divisors.** Gardam's SAT/Gröbner methodology (encode $\alpha\beta = 0$ over $\mathbb{F}_2$ on a finite ball of $P$ or of other non-u.p. groups as a Boolean satisfiability instance) is being pushed to larger supports and to Rips–Segev-type and Soelberg-type groups. Searches through support size roughly $\le 30$ on $P$ over $\mathbb{F}_2$ report no zero divisor *(frontier — verify)*.
 - **Non-u.p. group zoo.** Continued construction of small torsion-free non-u.p. groups (after Promislow, Carter 2014, Soelberg's BYU thesis 2018, Gardam's classification of Gardam-type units by "Passman-index"), aimed at finding one where a zero divisor is plausible.
 - **Atiyah/Linnell school.** Linnell, Schick, Lück, Jaikin-Zapirain and collaborators extend the strong Atiyah conjecture and the Hughes-free division ring approach; Jaikin-Zapirain's work on the *free-field* and on $\mathcal{D}_{K[G]}$ (the Hughes-free division ring of fractions) has yielded (Z) for locally indicable groups over arbitrary fields — a genuinely characteristic-free advance via Hughes' theorem on crossed products.
 - **Sofic/approximation methods.** Elek–Szabó style linear-sofic and Connes-embedding arguments give direct finiteness in all characteristics for sofic groups; whether soficity can be upgraded to yield (Z) for torsion-free sofic groups is an active question *(frontier — verify)*.
 - **Groups:** Oxford (Gardam, Kielak, Fisher), Madrid/ICMAT (Jaikin-Zapirain), Münster/Bonn (Lück, Schick, Löh), Virginia Tech (Linnell), Vanderbilt and Chicago geometric-group-theory groups.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Öinert (2024) on *Units, zero-divisors and idempotents in rings graded by torsion-free groups* ([DOI](https://doi.org/10.1515/jgth-2023-0110)); and Fisher et al. (2024) on *Division rings for group algebras of virtually compact special groups and 3-manifold groups* ([DOI](https://doi.org/10.4171/jca/89)).
 
 ## 8. Future Work
 
@@ -117,11 +120,11 @@ The exact barrier: no invariant is known that (a) is defined for every torsion-f
 
 ## 9. Key References
 
-- **[Foundational]** G. Higman. *The units of group-rings.* Proceedings of the London Mathematical Society (2) **46** (1940), 231–248.
+- **[Foundational]** G. Higman. *The units of group-rings.* Proceedings of the London Mathematical Society (2) **46** (1940), 231–248. [DOI](https://doi.org/10.1112/plms/s2-46.1.231)
 - **[Foundational]** I. Kaplansky. *Problems in the theory of rings revisited.* American Mathematical Monthly **77** (1970), 445–454. [DOI](https://doi.org/10.2307/2317376)
-- **[Foundational]** D. S. Passman. *The Algebraic Structure of Group Rings.* Wiley-Interscience, 1977.
+- **[Foundational]** D. S. Passman. *The Algebraic Structure of Group Rings.* Wiley-Interscience, 1977. [DOI](https://doi.org/10.71655/uvcibv.crqva-h1p50)
 - E. Formanek. *The zero divisor question for supersolvable groups.* Bulletin of the Australian Mathematical Society **9** (1973), 69–71. [DOI](https://doi.org/10.1017/s000497270004288x)
-- K. A. Brown. *On zero divisors in group rings.* Bulletin of the London Mathematical Society **8** (1976), 251–256.
+- K. A. Brown. *On zero divisors in group rings.* Bulletin of the London Mathematical Society **8** (1976), 251–256. [DOI](https://doi.org/10.1112/blms/8.3.251)
 - D. R. Farkas and R. L. Snider. *$K_0$ and Noetherian group rings.* Journal of Algebra **42** (1976), 192–198.
 - G. H. Cliff. *Zero divisors and idempotents in group rings.* Canadian Journal of Mathematics **32** (1980), 596–602. [DOI](https://doi.org/10.4153/cjm-1980-046-3)
 - P. H. Kropholler, P. A. Linnell and J. A. Moody. *Applications of a new K-theoretic theorem to soluble group rings.* Proceedings of the American Mathematical Society **104** (1988), 675–684. [DOI](https://doi.org/10.2307/2046771)
@@ -137,6 +140,8 @@ The exact barrier: no invariant is known that (a) is defined for every torsion-f
 - K. Dykema, T. Heister and K. Juschenko. *Finitely presented groups related to Kaplansky's direct finiteness conjecture.* Experimental Mathematics **24** (2015), 326–338. [DOI](https://doi.org/10.1080/10586458.2014.993051)
 - L. Bartholdi. *Amenability of groups is characterized by Myhill's theorem.* Journal of the European Mathematical Society **21** (2019), 3191–3197.
 - **[Survey]** D. S. Passman. *Group rings, crossed products and Galois theory.* CBMS Regional Conference Series in Mathematics **64**, AMS, 1986.
+- **[SOTA]** Johan Öinert. *Units, zero-divisors and idempotents in rings graded by torsion-free groups.* 2024. — [DOI](https://doi.org/10.1515/jgth-2023-0110)
+- **[SOTA]** Sam P. Fisher, Pablo Sánchez-Peralta. *Division rings for group algebras of virtually compact special groups and 3-manifold groups.* 2024. — [DOI](https://doi.org/10.4171/jca/89)
 
 ## 10. Worked Example / Concrete Special Case
 

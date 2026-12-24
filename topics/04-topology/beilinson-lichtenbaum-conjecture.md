@@ -4,10 +4,11 @@ title: "Beilinson-Lichtenbaum Conjecture"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Beilinson-Lichtenbaum Conjecture
@@ -114,12 +115,14 @@ For smooth $X$ over a field with $m$ invertible: **there is no gap** — Section
 
 The exact step to be crossed for (2): identify a filtration on $p$-adic étale/syntomic cohomology whose graded pieces satisfy a Hilbert-90-type acyclicity in weight $n$, playing the role that Rost's norm varieties played for $\ell \ne p$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Syntomic and prismatic motivic cohomology.** Bhatt–Morrow–Scholze's $\mathbb{Z}_p(n)$ and the Antieau–Mathew–Morrow–Nikolaus Beilinson fiber square (*Duke Math. J.* 171, 2022) supply the mixed-characteristic replacement for $\mu_p^{\otimes n}$. Elmanto–Morrow (equicharacteristic) and Bouis (mixed characteristic) have constructed motivic cohomology for general schemes with a BL-style comparison; whether the truncation degree is exactly $n$ in all cases is still being pinned down *(frontier — verify)*.
 - **Non-$\mathbb{A}^1$-invariant motivic homotopy.** Annala–Hoyois–Iwasa's $\mathbb{P}^1$-homotopy theory drops $\mathbb{A}^1$-invariance and aims to house a BL theorem for singular schemes *(frontier — verify)*.
 - **Consequences and reproofs.** Bhatt–Clausen–Mathew's $K(1)$-local reproof of Quillen–Lichtenbaum, and continued work on the Rost motive in characteristic $p$ (Haesemeyer–Weibel; Hoyois–Kelly–Østvær).
 - **Groups.** Institut de Mathématiques de Jussieu; IAS Princeton; Rutgers (Weibel); Bonn/MPIM (Nikolaus, Scholze); Oslo (Østvær); Copenhagen; Northwestern (Antieau).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Tian (2025) on *Local-global principle and integral Tate conjecture for certain varieties* ([DOI](https://doi.org/10.1090/jams/1054)); and Kok et al. (2024) on *Higher Chow groups with finite coefficients and refined unramified cohomology* ([DOI](https://doi.org/10.1016/j.aim.2024.109972)).
 
 ## 8. Future Work
 
@@ -147,6 +150,8 @@ The exact step to be crossed for (2): identify a filtration on $p$-adic étale/s
 - **[Recent]** J. Rognes, C. Weibel. *Two-primary algebraic $K$-theory of rings of integers in number fields.* J. Amer. Math. Soc. 13 (2000), 1–54. [DOI](https://doi.org/10.1090/s0894-0347-99-00317-3)
 - **[Survey]** C. Mazza, V. Voevodsky, C. Weibel. *Lecture Notes on Motivic Cohomology.* Clay Mathematics Monographs 2, AMS, 2006.
 - **[Survey]** C. Weibel. *The norm residue isomorphism theorem.* Journal of Topology 2 (2009), 346–372. [DOI](https://doi.org/10.1112/jtopol/jtp013)
+- **[SOTA]** Zhiyu Tian. *Local-global principle and integral Tate conjecture for certain varieties.* 2025. — [DOI](https://doi.org/10.1090/jams/1054)
+- **[SOTA]** Kees Kok, Lin Zhou. *Higher Chow groups with finite coefficients and refined unramified cohomology.* 2024. — [DOI](https://doi.org/10.1016/j.aim.2024.109972)
 
 ## 10. Worked Example / Concrete Special Case
 

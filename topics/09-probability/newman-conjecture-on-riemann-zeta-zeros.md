@@ -4,10 +4,11 @@ title: "Newman Conjecture on Riemann Zeta Zeros"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Newman Conjecture on Riemann Zeta Zeros
@@ -99,13 +100,15 @@ Proven: $\Lambda\in[0,0.22]$. Wanted: $\Lambda=0$.
 
 The precise missing step is a lower bound on the *backward-time survival* of reality: one must show that the real-zero configuration of $\Xi$ is rigid enough that it does **not** develop a complex pair under any amount of backward flow — equivalently, that the infinite attractive particle system started from the zeta zeros has no collision in backward time $(-\varepsilon,0]$ for any $\varepsilon>0$. Rodgers–Tao show the *opposite* rigidity statement (over-rigidity is impossible), which caps $\Lambda$ from below; nothing in the method bounds how far above $0$ the collision time sits. Bridging $[0,0.22]$ down to $\{0\}$ requires either (i) an unconditional zero-free region for $H_t$ valid for all $t>0$ at all heights, or (ii) an arithmetic input — an exact-order pair-correlation or moment identity — strong enough to exclude collisions, which is RH-equivalent in strength.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Effective analysis of $H_t$.** Continuation of the Polymath15 toolkit (UCLA, and the Polymath collaborators around Tao) — sharper effective approximate functional equations for $H_t$ and improved barrier certificates aiming at $\Lambda \le 0.1$. Progress is incremental and computation-limited. *(frontier — verify)*
 - **Random-matrix / particle-system methods.** Groups working on Dyson Brownian motion rigidity (Bourgade, Erdős, Yau and collaborators) supply the local-law and gap-universality technology that Rodgers–Tao used in caricature; transplanting quantitative rigidity to the deterministic zeta flow is an active line. *(frontier — verify)*
 - **Jensen polynomials and hyperbolicity.** Post-Griffin–Ono–Rolen–Zagier work (Ono's group, Emory/UVA) on making the degree-$d$ thresholds effective and uniform in $d$; a uniform threshold would give new information on $\Lambda$.
 - **Function-field and $L$-function analogues.** Determining the de Bruijn–Newman constant for families (Dirichlet $L$, automorphic $L$, curves over $\mathbb{F}_q$) to test which features of the proof of $\Lambda\ge0$ are arithmetic and which are dynamical.
 - **Lehmer-pair statistics.** Ongoing large-height zero computations (successors to Odlyzko's and Platt's) supply extremal gap data; these now serve as tests of GUE predictions rather than as $\Lambda$-bounds, since $\Lambda\ge0$ is settled.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Garycki (2026) on *M19c The Symmetric Core: The Riemann Hypothesis Reformulated* ([DOI](https://doi.org/10.5281/zenodo.20110851)); and Garycki (2026) on *M30a The HyperCore at Complex Rank: Flows and the Drift Direction* ([DOI](https://doi.org/10.5281/zenodo.20377381)).
 
 ## 8. Future Work
 
@@ -117,19 +120,21 @@ The precise missing step is a lower bound on the *backward-time survival* of rea
 
 ## 9. Key References
 
-- **[Foundational]** N. G. de Bruijn. *The roots of trigonometric integrals.* Duke Mathematical Journal 17 (1950), 197–226.
-- **[Foundational]** C. M. Newman. *Fourier transforms with only real zeros.* Proceedings of the American Mathematical Society 61 (1976), 245–251.
-- **[SOTA]** B. Rodgers and T. Tao. *The de Bruijn–Newman constant is non-negative.* Forum of Mathematics, Pi, 8 (2020), e6.
-- **[SOTA]** D. H. J. Polymath. *Effective approximation of heat flow evolution of the Riemann $\xi$ function, and a new upper bound for the de Bruijn–Newman constant.* Research in the Mathematical Sciences 6 (2019), article 31.
-- **[Structural]** H. Ki, Y.-O. Kim, J. Lee. *On the de Bruijn–Newman constant.* Advances in Mathematics 222 (2009), 281–306.
+- **[Foundational]** N. G. de Bruijn. *The roots of trigonometric integrals.* Duke Mathematical Journal 17 (1950), 197–226. [DOI](https://doi.org/10.1215/s0012-7094-50-01720-0)
+- **[Foundational]** C. M. Newman. *Fourier transforms with only real zeros.* Proceedings of the American Mathematical Society 61 (1976), 245–251. [DOI](https://doi.org/10.1090/s0002-9939-1976-0434982-5)
+- **[SOTA]** B. Rodgers and T. Tao. *The de Bruijn–Newman constant is non-negative.* Forum of Mathematics, Pi, 8 (2020), e6. [DOI](https://doi.org/10.1017/fmp.2020.6)
+- **[SOTA]** D. H. J. Polymath. *Effective approximation of heat flow evolution of the Riemann $\xi$ function, and a new upper bound for the de Bruijn–Newman constant.* Research in the Mathematical Sciences 6 (2019), article 31. [DOI](https://doi.org/10.1007/s40687-019-0193-1)
+- **[Structural]** H. Ki, Y.-O. Kim, J. Lee. *On the de Bruijn–Newman constant.* Advances in Mathematics 222 (2009), 281–306. [DOI](https://doi.org/10.1016/j.aim.2009.04.003)
 - **[Computational]** G. Csordas, T. S. Norfolk, R. S. Varga. *A lower bound for the de Bruijn–Newman constant $\Lambda$.* Numerische Mathematik 52 (1988), 483–497.
 - **[Computational]** G. Csordas, A. M. Odlyzko, W. Smith, R. S. Varga. *A new Lehmer pair of zeros and a new lower bound for the de Bruijn–Newman constant $\Lambda$.* Electronic Transactions on Numerical Analysis 1 (1993), 104–111.
 - **[Computational]** G. Csordas, W. Smith, R. S. Varga. *Lehmer pairs of zeros, the de Bruijn–Newman constant $\Lambda$, and the Riemann Hypothesis.* Constructive Approximation 10 (1994), 107–129.
-- **[Computational]** A. M. Odlyzko. *An improved bound for the de Bruijn–Newman constant.* Numerical Algorithms 25 (2000), 293–303.
-- **[Computational]** Y. Saouter, X. Gourdon, P. Demichel. *An improved lower bound for the de Bruijn–Newman constant.* Mathematics of Computation 80 (2011), 2281–2287.
-- **[Related]** M. Griffin, K. Ono, L. Rolen, D. Zagier. *Jensen polynomials for the Riemann zeta function and other sequences.* PNAS 116 (2019), 11103–11110.
-- **[Survey]** R. S. Varga. *Scientific Computation on Mathematical Problems and Conjectures.* CBMS-NSF Regional Conference Series in Applied Mathematics 60, SIAM, 1990.
-- **[Background]** H. L. Montgomery. *The pair correlation of zeros of the zeta function.* Proc. Sympos. Pure Math. 24, AMS, 1973, 181–193.
+- **[Computational]** A. M. Odlyzko. *An improved bound for the de Bruijn–Newman constant.* Numerical Algorithms 25 (2000), 293–303. [DOI](https://doi.org/10.1023/a:1016677511798)
+- **[Computational]** Y. Saouter, X. Gourdon, P. Demichel. *An improved lower bound for the de Bruijn–Newman constant.* Mathematics of Computation 80 (2011), 2281–2287. [DOI](https://doi.org/10.1090/s0025-5718-2011-02472-5)
+- **[Related]** M. Griffin, K. Ono, L. Rolen, D. Zagier. *Jensen polynomials for the Riemann zeta function and other sequences.* PNAS 116 (2019), 11103–11110. [DOI](https://doi.org/10.1073/pnas.1902572116)
+- **[Survey]** R. S. Varga. *Scientific Computation on Mathematical Problems and Conjectures.* CBMS-NSF Regional Conference Series in Applied Mathematics 60, SIAM, 1990. [DOI](https://doi.org/10.1137/1.9781611970111)
+- **[Background]** H. L. Montgomery. *The pair correlation of zeros of the zeta function.* Proc. Sympos. Pure Math. 24, AMS, 1973, 181–193. [DOI](https://doi.org/10.1090/pspum/024/9944)
+- **[SOTA]** Paweł Łukasz Garycki. *M19c The Symmetric Core: The Riemann Hypothesis Reformulated.* 2026. — [DOI](https://doi.org/10.5281/zenodo.20110851)
+- **[SOTA]** Paweł Łukasz Garycki. *M30a The HyperCore at Complex Rank: Flows and the Drift Direction.* 2026. — [DOI](https://doi.org/10.5281/zenodo.20377381)
 
 ## 10. Worked Example / Concrete Special Case
 

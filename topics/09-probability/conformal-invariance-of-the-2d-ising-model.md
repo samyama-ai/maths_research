@@ -4,10 +4,11 @@ title: "Conformal Invariance of the 2D Ising Model"
 topic: 09-probability
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Conformal Invariance of the 2D Ising Model
@@ -87,7 +88,7 @@ Precisely:
 2. **Full CFT.** Proved: individual correlation families converge to explicit $c=1/2$ formulas. Not proved: that the limit carries a Virasoro action of central charge $1/2$, or that all $\mathcal{M}(4,3)$ fields and their OPEs arise probabilistically as a single coherent scaling limit.
 3. **Dimension three.** No conformal invariance statement in $d=3$ is proven; the conformal bootstrap gives high-precision numerics ($\Delta_\sigma \approx 0.5181489$) but the assumption of conformal invariance itself is unproven.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **S-embeddings and t-embeddings** (Chelkak; Chelkak–Laslier–Russkikh; Chelkak–Ramassamy). The programme extends discrete complex analysis to general weighted planar graphs and to bipartite dimers, with the Lorentz-minimal-surface geometry as the continuum object. *(frontier — verify)* claims of universality for genuinely non-isoradial doubly periodic Ising models remain hypothesis-dependent.
 - **Ising CFT as a probabilistic object** (Hongler, Kytölä, Viklund, Peltola, Zurich/Aalto/Helsinki schools): discrete stress-energy tensor, discrete Virasoro representations, and convergence of discrete correlation kernels.
@@ -95,6 +96,8 @@ Precisely:
 - **Multiple SLEs and partition functions** (Peltola–Wu, Izyurov, Beffara–Peltola–Wu): pure partition functions for $\mathrm{SLE}_3$ with $2N$ boundary points, matching Ising boundary-condition-changing operators.
 - **Bootstrap–probability interface**: reconciling the rigorous $d=2$ limits with the numerical $d=3$ bootstrap; no rigorous bridge yet.
 - **Random geometry**: Ising on random planar maps and its coupling to Liouville quantum gravity with $\gamma=\sqrt{3}$ via mating-of-trees (Gwynne–Miller, Chen–Curien and successors).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chelkak (2025) on *Ising model and s-embeddings of planar graphs* ([DOI](https://doi.org/10.24033/asens.2591)); and Guillarmou et al. (2024) on *Conformal bootstrap in Liouville theory* ([DOI](https://doi.org/10.4310/acta.2024.v233.n1.a2)).
 
 ## 8. Future Work
 
@@ -107,19 +110,21 @@ Precisely:
 ## 9. Key References
 
 - **[Foundational]** L. Onsager. *Crystal Statistics. I. A Two-Dimensional Model with an Order-Disorder Transition.* Physical Review 65, 117–149, 1944.
-- **[Foundational]** A. A. Belavin, A. M. Polyakov, A. B. Zamolodchikov. *Infinite conformal symmetry in two-dimensional quantum field theory.* Nuclear Physics B 241, 333–380, 1984.
-- **[Foundational]** O. Schramm. *Scaling limits of loop-erased random walks and uniform spanning trees.* Israel Journal of Mathematics 118, 221–288, 2000.
+- **[Foundational]** A. A. Belavin, A. M. Polyakov, A. B. Zamolodchikov. *Infinite conformal symmetry in two-dimensional quantum field theory.* Nuclear Physics B 241, 333–380, 1984. [DOI](https://doi.org/10.1016/0550-3213(84)90052-x)
+- **[Foundational]** O. Schramm. *Scaling limits of loop-erased random walks and uniform spanning trees.* Israel Journal of Mathematics 118, 221–288, 2000. [DOI](https://doi.org/10.1007/bf02803524)
 - **[SOTA]** S. Smirnov. *Conformal invariance in random cluster models. I. Holomorphic fermions in the Ising model.* Annals of Mathematics 172, 1435–1467, 2010.
-- **[SOTA]** D. Chelkak, S. Smirnov. *Universality in the 2D Ising model and conformal invariance of fermionic observables.* Inventiones Mathematicae 189, 515–580, 2012.
-- **[SOTA]** D. Chelkak, H. Duminil-Copin, C. Hongler, A. Kemppainen, S. Smirnov. *Convergence of Ising interfaces to Schramm's SLE curves.* Comptes Rendus Mathématique 352, 157–161, 2014.
+- **[SOTA]** D. Chelkak, S. Smirnov. *Universality in the 2D Ising model and conformal invariance of fermionic observables.* Inventiones Mathematicae 189, 515–580, 2012. [DOI](https://doi.org/10.1007/s00222-011-0371-2)
+- **[SOTA]** D. Chelkak, H. Duminil-Copin, C. Hongler, A. Kemppainen, S. Smirnov. *Convergence of Ising interfaces to Schramm's SLE curves.* Comptes Rendus Mathématique 352, 157–161, 2014. [DOI](https://doi.org/10.1016/j.crma.2013.12.002)
 - **[SOTA]** C. Hongler, S. Smirnov. *The energy density of the critical Ising model.* Acta Mathematica 211, 191–225, 2013.
-- **[SOTA]** D. Chelkak, C. Hongler, K. Izyurov. *Conformal invariance of spin correlations in the planar Ising model.* Annals of Mathematics 181, 1087–1138, 2015.
+- **[SOTA]** D. Chelkak, C. Hongler, K. Izyurov. *Conformal invariance of spin correlations in the planar Ising model.* Annals of Mathematics 181, 1087–1138, 2015. [DOI](https://doi.org/10.4007/annals.2015.181.3.5)
 - **[SOTA]** F. Camia, C. Garban, C. M. Newman. *Planar Ising magnetization field I. Uniqueness of the critical scaling limit.* Annals of Probability 43, 528–571, 2015.
 - **[SOTA]** S. Benoist, C. Hongler. *The scaling limit of critical Ising interfaces is CLE(3).* Annals of Probability 47, 2049–2086, 2019.
-- **[Recent]** D. Chelkak, K. Izyurov, R. Mahfouf. *Universality of spin correlations in the Ising model on isoradial graphs.* Annals of Probability 51, 840–898, 2023.
-- **[Survey]** H. Duminil-Copin, S. Smirnov. *Conformal invariance of lattice models.* In: Probability and Statistical Physics in Two and More Dimensions, Clay Mathematics Proceedings 15, AMS, 2012.
-- **[Survey]** D. Chelkak. *Planar Ising model at criticality: state-of-the-art and perspectives.* Proceedings of the ICM 2018, Vol. IV, 2801–2828.
-- **[Survey]** A. Kemppainen, S. Smirnov. *Random curves, scaling limits and Loewner evolutions.* Annals of Probability 45, 698–779, 2017.
+- **[Recent]** D. Chelkak, K. Izyurov, R. Mahfouf. *Universality of spin correlations in the Ising model on isoradial graphs.* Annals of Probability 51, 840–898, 2023. [DOI](https://doi.org/10.1214/22-aop1595)
+- **[Survey]** H. Duminil-Copin, S. Smirnov. *Conformal invariance of lattice models.* In: Probability and Statistical Physics in Two and More Dimensions, Clay Mathematics Proceedings 15, AMS, 2012. [arXiv:1109.1549](https://arxiv.org/abs/1109.1549)
+- **[Survey]** D. Chelkak. *Planar Ising model at criticality: state-of-the-art and perspectives.* Proceedings of the ICM 2018, Vol. IV, 2801–2828. [DOI](https://doi.org/10.1142/9789813272880_0161)
+- **[Survey]** A. Kemppainen, S. Smirnov. *Random curves, scaling limits and Loewner evolutions.* Annals of Probability 45, 698–779, 2017. [DOI](https://doi.org/10.1214/15-aop1074)
+- **[SOTA]** Dmitry Chelkak. *Ising model and s-embeddings of planar graphs.* 2025. — [DOI](https://doi.org/10.24033/asens.2591)
+- **[SOTA]** Colin Guillarmou, Antti J. Kupiainen, et al.. *Conformal bootstrap in Liouville theory.* 2024. — [DOI](https://doi.org/10.4310/acta.2024.v233.n1.a2)
 
 ## 10. Worked Example / Concrete Special Case
 

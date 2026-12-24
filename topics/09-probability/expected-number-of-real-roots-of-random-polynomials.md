@@ -4,10 +4,11 @@ title: "Expected Number of Real Roots of Random Polynomials"
 topic: 09-probability
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Expected Number of Real Roots of Random Polynomials
@@ -93,13 +94,15 @@ Not proven:
 3. **Second-order term for general scalings.** For $\sigma_k=k^\alpha$ only the leading constant is known; the analogue of Wilkins' constant $C(\alpha)$ is not identified.
 4. **Rate of convergence in the CLT.** No Berry–Esseen bound with an explicit power of $\log n$ is known.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Universality of global statistics.** Groups around Van Vu (Yale), Hoi Nguyen (Ohio State) and Oanh Nguyen (Brown) push Lindeberg exchange toward events of polynomially small probability, aiming at persistence universality. *(frontier — verify)*
 - **Cumulant methods for Gaussian fields.** Ancona and Letendre (ENS Lyon), and Louis Gass, develop cumulant asymptotics for zero counts of stationary Gaussian processes, yielding CLTs and moment expansions for Kostlan and trigonometric ensembles.
 - **Integrable probability.** Schehr, Majumdar, Poplavskyi and collaborators (LPTMS Orsay, King's College London) extend the diffusion-persistence correspondence to truncated real Ginibre matrices and to $\sigma_k=k^\alpha$ families, seeking a formula $b(\alpha)$. *(frontier — verify)*
 - **Real algebraic geometry.** Gayet, Welschinger, Lerario and Stecconi study the expected topology of random real hypersurfaces; the $\sqrt n$ Kostlan count is the one-dimensional shadow of the $n^{d/2}$ expected Betti numbers.
 - **Random polynomials over $p$-adic and function fields**, and roots of random polynomials with dependent coefficients (random matrix characteristic polynomials), are active adjacent directions.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Do et al. (2025) on *Real roots of random polynomials: Asymptotics of the variance* ([DOI](https://doi.org/10.1214/25-ejp1375)); and Aguirre et al. (2025) on *Concentration of the number of real roots of random polynomials* ([DOI](https://doi.org/10.1214/25-ejp1383)).
 
 ## 8. Future Work
 
@@ -115,18 +118,20 @@ Not proven:
 - **[Foundational]** J. E. Littlewood and A. C. Offord. *On the number of real roots of a random algebraic equation.* Journal of the London Mathematical Society, 13:288–295, 1938.
 - **[Foundational]** P. Erdős and A. C. Offord. *On the number of real roots of a random algebraic equation.* Proceedings of the London Mathematical Society, 6:139–160, 1956.
 - **[Foundational]** I. A. Ibragimov and N. B. Maslova. *The mean number of real zeros of random polynomials I, II.* Theory of Probability and Its Applications, 16:228–248 and 485–493, 1971.
-- **[Foundational]** N. B. Maslova. *On the variance of the number of real roots of random polynomials.* Theory of Probability and Its Applications, 19:35–52, 1974.
+- **[Foundational]** N. B. Maslova. *On the variance of the number of real roots of random polynomials.* Theory of Probability and Its Applications, 19:35–52, 1974. [DOI](https://doi.org/10.1137/1119004)
 - **[Refinement]** J. E. Wilkins, Jr. *An asymptotic expansion for the expected number of real zeros of a random polynomial.* Proceedings of the American Mathematical Society, 103:1249–1258, 1988.
 - **[Survey]** A. Edelman and E. Kostlan. *How many zeros of a random polynomial are real?* Bulletin of the American Mathematical Society, 32(1):1–37, 1995.
-- **[Book]** A. T. Bharucha-Reid and M. Sambandham. *Random Polynomials.* Academic Press, 1986.
-- **[Persistence]** A. Dembo, B. Poonen, Q.-M. Shao and O. Zeitouni. *Random polynomials having few or no real zeros.* Journal of the American Mathematical Society, 15:857–892, 2002.
-- **[SOTA]** M. Poplavskyi and G. Schehr. *Exact persistence exponent for the 2d-diffusion equation and related Kac polynomials.* Physical Review Letters, 121:150601, 2018.
-- **[SOTA]** T. Tao and V. Vu. *Local universality of zeroes of random polynomials.* International Mathematics Research Notices, 2015(13):5053–5139, 2015.
-- **[SOTA]** Y. Do, H. Nguyen and V. Vu. *Real roots of random polynomials: expectation and repulsion.* Proceedings of the London Mathematical Society, 111(6):1231–1260, 2015.
-- **[SOTA]** Y. Do, O. Nguyen and V. Vu. *Roots of random polynomials with coefficients of polynomial growth.* Annals of Probability, 46(5):2407–2494, 2018.
-- **[SOTA]** O. Nguyen and V. Vu. *Random polynomials: central limit theorems for the real roots.* Duke Mathematical Journal, 170(17):3745–3813, 2021.
-- **[Non-universality]** V. Bally, L. Caramellino and G. Poly. *Non-universality for the variance of the number of real roots of random trigonometric polynomials.* Probability Theory and Related Fields, 174:887–927, 2019.
-- **[Related]** G. Schehr and S. N. Majumdar. *Real roots of random polynomials and zero crossing properties of diffusion equation.* Journal of Statistical Physics, 132:235–273, 2008.
+- **[Book]** A. T. Bharucha-Reid and M. Sambandham. *Random Polynomials.* Academic Press, 1986. [DOI](https://doi.org/10.2307/2981479)
+- **[Persistence]** A. Dembo, B. Poonen, Q.-M. Shao and O. Zeitouni. *Random polynomials having few or no real zeros.* Journal of the American Mathematical Society, 15:857–892, 2002. [DOI](https://doi.org/10.1090/s0894-0347-02-00386-7)
+- **[SOTA]** M. Poplavskyi and G. Schehr. *Exact persistence exponent for the 2d-diffusion equation and related Kac polynomials.* Physical Review Letters, 121:150601, 2018. [DOI](https://doi.org/10.1103/physrevlett.121.150601)
+- **[SOTA]** T. Tao and V. Vu. *Local universality of zeroes of random polynomials.* International Mathematics Research Notices, 2015(13):5053–5139, 2015. [DOI](https://doi.org/10.1093/imrn/rnu084)
+- **[SOTA]** Y. Do, H. Nguyen and V. Vu. *Real roots of random polynomials: expectation and repulsion.* Proceedings of the London Mathematical Society, 111(6):1231–1260, 2015. [DOI](https://doi.org/10.1112/plms/pdv055)
+- **[SOTA]** Y. Do, O. Nguyen and V. Vu. *Roots of random polynomials with coefficients of polynomial growth.* Annals of Probability, 46(5):2407–2494, 2018. [DOI](https://doi.org/10.1214/17-aop1219)
+- **[SOTA]** O. Nguyen and V. Vu. *Random polynomials: central limit theorems for the real roots.* Duke Mathematical Journal, 170(17):3745–3813, 2021. [DOI](https://doi.org/10.1215/00127094-2020-0089)
+- **[Non-universality]** V. Bally, L. Caramellino and G. Poly. *Non-universality for the variance of the number of real roots of random trigonometric polynomials.* Probability Theory and Related Fields, 174:887–927, 2019. [DOI](https://doi.org/10.1007/s00440-018-0869-2)
+- **[Related]** G. Schehr and S. N. Majumdar. *Real roots of random polynomials and zero crossing properties of diffusion equation.* Journal of Statistical Physics, 132:235–273, 2008. [DOI](https://doi.org/10.1007/s10955-008-9574-3)
+- **[SOTA]** Yen Do, Nguyen Du Vi Nhan. *Real roots of random polynomials: Asymptotics of the variance.* 2025. — [DOI](https://doi.org/10.1214/25-ejp1375)
+- **[SOTA]** Ander Aguirre, Hoi H. Nguyen, Jingheng Wang. *Concentration of the number of real roots of random polynomials.* 2025. — [DOI](https://doi.org/10.1214/25-ejp1383)
 
 ## 10. Worked Example / Concrete Special Case
 

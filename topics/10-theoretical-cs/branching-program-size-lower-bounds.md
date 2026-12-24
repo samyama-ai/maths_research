@@ -4,10 +4,11 @@ title: "Barrington-Style Bounded-Width Branching Programs for NC1"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Barrington-Style Bounded-Width Branching Programs for NC1
@@ -109,17 +110,17 @@ For the bounded-width statement (B) the gap is sharper: one needs a length lower
 - **[Foundational]** È. I. Nechiporuk. *On a Boolean Function.* Soviet Mathematics Doklady 7:999–1000, 1966.
 - **[Foundational]** D. A. Barrington, D. Thérien. *Finite Monoids and the Fine Structure of $\mathrm{NC}^1$.* Journal of the ACM 35(4):941–952, 1988.
 - **[Foundational]** A. Borodin, A. A. Razborov, R. Smolensky. *On Lower Bounds for Read-$k$-Times Branching Programs.* Computational Complexity 3:1–18, 1993.
-- **[SOTA]** P. Beame, M. Saks, X. Sun, E. Vee. *Time-Space Trade-off Lower Bounds for Randomized Computation of Decision Problems.* Journal of the ACM 50(2):154–195, 2003.
+- **[SOTA]** P. Beame, M. Saks, X. Sun, E. Vee. *Time-Space Trade-off Lower Bounds for Randomized Computation of Decision Problems.* Journal of the ACM 50(2):154–195, 2003. [DOI](https://doi.org/10.1145/636865.636867)
 - **[SOTA]** M. Ajtai. *A Non-linear Time Lower Bound for Boolean Branching Programs.* FOCS 1999, 60–70.
-- **[SOTA]** D. A. Barrington, H. Straubing. *Superlinear Lower Bounds for Bounded-Width Branching Programs.* Journal of Computer and System Sciences 50(3):374–381, 1995.
+- **[SOTA]** D. A. Barrington, H. Straubing. *Superlinear Lower Bounds for Bounded-Width Branching Programs.* Journal of Computer and System Sciences 50(3):374–381, 1995. [DOI](https://doi.org/10.1006/jcss.1995.1029)
 - **[SOTA / Recent]** J. Cook, I. Mertz. *Tree Evaluation Is in Space $O(\log n \cdot \log\log n)$.* STOC 2024.
-- **[SOTA / Recent]** R. R. Williams. *Simulating Time with Square-Root Space.* STOC 2025.
-- **[Recent]** S. Cook, J. Edmonds, V. Medabalimi, T. Pitassi. *Lower Bounds for Nondeterministic Semantic Read-Once Branching Programs.* ICALP 2016.
-- **[Survey]** I. Wegener. *Branching Programs and Binary Decision Diagrams: Theory and Applications.* SIAM Monographs on Discrete Mathematics and Applications, 2000.
-- **[Survey]** S. Jukna. *Boolean Function Complexity: Advances and Frontiers.* Springer, 2012 (Chapters 14–16).
-- **[Survey]** A. A. Razborov. *Lower Bounds for Deterministic and Nondeterministic Branching Programs.* Fundamentals of Computation Theory (FCT), LNCS 529, 47–60, 1991.
-- **[Context]** J.-Y. Cai, R. J. Lipton. *Subquadratic Simulations of Circuits by Branching Programs.* FOCS 1989, 568–573.
-- **[Context]** A. K. Chandra, M. L. Furst, R. J. Lipton. *Multi-party Protocols.* STOC 1983, 94–99.
+- **[SOTA / Recent]** R. R. Williams. *Simulating Time with Square-Root Space.* STOC 2025. [DOI](https://doi.org/10.1145/3798104)
+- **[Recent]** S. Cook, J. Edmonds, V. Medabalimi, T. Pitassi. *Lower Bounds for Nondeterministic Semantic Read-Once Branching Programs.* ICALP 2016. [DOI](https://doi.org/10.4230/lipics.icalp.2016.36)
+- **[Survey]** I. Wegener. *Branching Programs and Binary Decision Diagrams: Theory and Applications.* SIAM Monographs on Discrete Mathematics and Applications, 2000. [DOI](https://doi.org/10.1137/1.9780898719789)
+- **[Survey]** S. Jukna. *Boolean Function Complexity: Advances and Frontiers.* Springer, 2012 (Chapters 14–16). [DOI](https://doi.org/10.1007/978-3-642-24508-4)
+- **[Survey]** A. A. Razborov. *Lower Bounds for Deterministic and Nondeterministic Branching Programs.* Fundamentals of Computation Theory (FCT), LNCS 529, 47–60, 1991. [DOI](https://doi.org/10.1007/3-540-54458-5_49)
+- **[Context]** J.-Y. Cai, R. J. Lipton. *Subquadratic Simulations of Circuits by Branching Programs.* FOCS 1989, 568–573. [DOI](https://doi.org/10.1109/sfcs.1989.63536)
+- **[Context]** A. K. Chandra, M. L. Furst, R. J. Lipton. *Multi-party Protocols.* STOC 1983, 94–99. [DOI](https://doi.org/10.1145/800061.808737)
 
 ## 10. Worked Example / Concrete Special Case
 

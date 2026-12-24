@@ -4,10 +4,11 @@ title: "P=W Conjecture"
 topic: 03-geometry
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # P=W Conjecture
@@ -107,13 +108,15 @@ For $\mathrm{GL}_n$ with $\gcd(n,d)=1$ there is now no gap: the statement of Sec
 2. **Other groups.** For $G$ reductive beyond type $A$, tautological generation of $H^*(\mathcal{M}_{\mathrm{Dol}}^G)$ is not known, so both existing proof strategies lose their starting point. Endoscopic contributions appear in $Rh_*\mathbb{Q}$ and have no evident Betti counterpart.
 3. **Wild / irregular and higher-dimensional analogues.** For wild Higgs bundles and for $\dim C > 1$ (Simpson's programme), even the correct formulation of $\mathcal{A}$ and of $P_\bullet$ is unsettled.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Fourier-theoretic unification.** Maulik–Shen–Yin's "Perverse filtrations and Fourier transforms" reproves P=W by transporting the perverse filtration through a Fourier–Mukai-type transform on the Hitchin base and identifies the multiplicativity statement as a formal consequence. This framework is being pushed toward PI=WI for arbitrary $(n,d)$ *(frontier — verify)*.
 - **Cohomological Hall algebra methods.** The Hausel–Mellit–Minets–Schiffmann $\mathcal{H}_2$-action is being extended to parabolic and multiplicative (Betti–Deligne) settings by groups at IST Austria, CNRS/Jussieu and Edinburgh; the target is a Lie-algebra proof independent of $\chi$-independence.
 - **$\chi$-independence and enumerative geometry.** Maulik–Shen's cohomological $\chi$-independence for one-dimensional sheaves connects P=W to Gopakumar–Vafa invariants of local surfaces; Kinjo–Koseki and collaborators develop the DT-theoretic version.
 - **Mirror symmetry.** Topological mirror symmetry (Hausel–Thaddeus; proved $p$-adically by Groechenig–Wyss–Ziegler) is being combined with P=W to constrain the $\mathrm{SL}_n/\mathrm{PGL}_n$ pair; the compatibility of $P$, $W$, and the Langlands-dual stringy Hodge numbers is an active question.
 - **Institutions.** MIT (Maulik), Yale/Rutgers (Shen, Yin), IST Austria (Hausel), Stony Brook (de Cataldo), Bologna (Migliorini), IMJ-PRG (Schiffmann), Milan (Mauri, Felisetti).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Maulik et al. (2026) on *Algebraic cycles and Hitchin systems* ([DOI](https://doi.org/10.24033/asens.1645)); and Kinjo et al. (2024) on *Cohomological \chi-independence for Higgs bundles and Gopakumar–Vafa invariants* ([DOI](https://doi.org/10.4171/jems/1487)).
 
 ## 8. Future Work
 
@@ -139,8 +142,10 @@ For $\mathrm{GL}_n$ with $\gcd(n,d)=1$ there is now no gap: the statement of Sec
 - **[SOTA]** C. Felisetti, M. Mauri. *P=W conjectures for character varieties with symplectic resolution.* J. Éc. polytech. Math. 9 (2022), 853–905. [DOI](https://doi.org/10.5802/jep.196)
 - **[SOTA]** J. Shen, Z. Zhang. *Perverse filtrations, Hilbert schemes, and the P=W conjecture for parabolic Higgs bundles.* Algebraic Geometry 8 (2021), 465–489. [DOI](https://doi.org/10.14231/ag-2021-014)
 - **[SOTA]** M. Groechenig, D. Wyss, P. Ziegler. *Mirror symmetry for moduli spaces of Higgs bundles via p-adic integration.* Invent. Math. 221 (2020), 505–596. [DOI](https://doi.org/10.1007/s00222-020-00957-8)
-- **[Survey]** T. Hausel. *Global topology of the Hitchin system.* In *Handbook of Moduli*, Vol. II, Adv. Lect. Math. 25, International Press, 2013, 29–69.
+- **[Survey]** T. Hausel. *Global topology of the Hitchin system.* In *Handbook of Moduli*, Vol. II, Adv. Lect. Math. 25, International Press, 2013, 29–69. [arXiv:1102.1717](https://arxiv.org/abs/1102.1717)
 - **[Survey]** B. C. Ngô. *Le lemme fondamental pour les algèbres de Lie.* Publ. Math. IHÉS 111 (2010), 1–169. (Source of the support theorem.). [DOI](https://doi.org/10.1007/s10240-010-0026-7)
+- **[SOTA]** Davesh Maulik, Junliang Shen, Qizheng Yin. *Algebraic cycles and Hitchin systems.* 2026. — [DOI](https://doi.org/10.24033/asens.1645)
+- **[SOTA]** Tasuki Kinjo, Naoki Koseki. *Cohomological \chi-independence for Higgs bundles and Gopakumar–Vafa invariants.* 2024. — [DOI](https://doi.org/10.4171/jems/1487)
 
 ## 10. Worked Example / Concrete Special Case
 

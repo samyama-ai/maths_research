@@ -4,10 +4,11 @@ title: "Classification of Exotic R4s"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Classification of Exotic $\mathbb{R}^4$s
@@ -86,13 +87,15 @@ Proven: continuum-many diffeomorphism classes exist; a maximum element (universa
 
 The precise gap is the passage from **non-diffeomorphism proofs by contradiction** to **diffeomorphism classification by computation**. Taubes distinguishes $R_s$ from $R_t$ by showing that a diffeomorphism would force a Yang–Mills moduli space on a periodic-end manifold to have inconsistent dimension; the parameter $t$ is not itself extracted from $R_t$ by any known procedure. So the concrete step required is: define a functor from smooth open contractible 4-manifolds with $\mathbb{R}^4$ end to a set of cardinality $2^{\aleph_0}$ (e.g. real-valued, or valued in a space of ends / a Casson-tower moduli) that is a complete diffeomorphism invariant, and prove it complete. No candidate with the right cardinality of range is currently on the table.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Trace-embedding and small exotica.** The trace-embedding lemma links small exotic $\mathbb{R}^4$s and exotic compact contractible manifolds (Mazur manifolds, Akbulut corks) to slice-disk problems for knots; active at Rice (Gompf's lineage), Georgia Tech, and Vienna. Corks and their twists remain the most tractable source of exotic phenomena.
 - **Floer-theoretic obstructions.** Involutive Heegaard Floer and $\mathrm{Pin}(2)$-equivariant Seiberg–Witten homology are being applied to end-periodic and cylindrical-end 4-manifolds (Lin, Manolescu, and collaborators), aiming at end-invariants that survive non-compactness. *(frontier — verify)*
 - **Exotic $\mathbb{R}^4$s and 2-knots / surfaces.** Constructions of exotic $\mathbb{R}^4$s from exotic surface pairs in $S^4$ (Hayden, Sundberg, and others) have made concrete small exotic structures more accessible. *(frontier — verify)*
 - **Gauge-theoretic end invariants.** Continuing work on the Taubes periodic-end index theorem (Mrowka–Ruberman–Saveliev) supplies analytic invariants of ends; whether these give genuinely continuum-valued data on $\mathcal{R}$ is the open question. *(frontier — verify)*
 - **Structural questions.** Whether a minimal exotic $\mathbb{R}^4$ exists, and whether the embedding preorder on $\mathcal{R}$ is a lattice, remain untouched.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Konno et al. (2024) on *Involutions, links, and Floer cohomologies* ([DOI](https://doi.org/10.1112/topo.12340)); and Pardo-Guerra et al. (2026) on *Three Dimensions from a Recognition Requirement* ([DOI](https://doi.org/10.3390/e28111256)).
 
 ## 8. Future Work
 
@@ -104,20 +107,22 @@ The precise gap is the passage from **non-diffeomorphism proofs by contradiction
 
 ## 9. Key References
 
-- **[Foundational]** M. H. Freedman. *The topology of four-dimensional manifolds.* Journal of Differential Geometry **17** (1982), 357–453.
+- **[Foundational]** M. H. Freedman. *The topology of four-dimensional manifolds.* Journal of Differential Geometry **17** (1982), 357–453. [DOI](https://doi.org/10.4310/jdg/1214437136)
 - **[Foundational]** S. K. Donaldson. *An application of gauge theory to four-dimensional topology.* Journal of Differential Geometry **18** (1983), 279–315. [DOI](https://doi.org/10.4310/jdg/1214437665)
 - **[Foundational]** R. E. Gompf. *Three exotic $\mathbb{R}^4$'s and other anomalies.* Journal of Differential Geometry **18** (1983), 317–328.
 - **[Foundational]** R. E. Gompf. *An infinite set of exotic $\mathbb{R}^4$'s.* Journal of Differential Geometry **21** (1985), 283–300.
 - **[Foundational]** C. H. Taubes. *Gauge theory on asymptotically periodic 4-manifolds.* Journal of Differential Geometry **25** (1987), 363–430. [DOI](https://doi.org/10.4310/jdg/1214440981)
 - **[Foundational]** M. H. Freedman and L. R. Taylor. *A universal smoothing of four-space.* Journal of Differential Geometry **24** (1986), 69–78. [DOI](https://doi.org/10.4310/jdg/1214440258)
 - **[SOTA / Recent]** S. DeMichelis and M. H. Freedman. *Uncountably many exotic $\mathbb{R}^4$'s in standard 4-space.* Journal of Differential Geometry **35** (1992), 219–254. [DOI](https://doi.org/10.4310/jdg/1214447810)
-- **[SOTA / Recent]** R. E. Gompf. *An exotic menagerie.* Journal of Differential Geometry **37** (1993), 199–223.
+- **[SOTA / Recent]** R. E. Gompf. *An exotic menagerie.* Journal of Differential Geometry **37** (1993), 199–223. [DOI](https://doi.org/10.4310/jdg/1214453429)
 - **[SOTA / Recent]** Ž. Bižaca and R. E. Gompf. *Elliptic surfaces and some simple exotic $\mathbb{R}^4$'s.* Journal of Differential Geometry **43** (1996), 458–504.
 - **[SOTA / Recent]** L. R. Taylor. *An invariant of smooth 4-manifolds.* Geometry & Topology **1** (1997), 71–89.
-- **[Survey]** R. E. Gompf and A. I. Stipsicz. *4-Manifolds and Kirby Calculus.* Graduate Studies in Mathematics 20, American Mathematical Society, 1999.
+- **[Survey]** R. E. Gompf and A. I. Stipsicz. *4-Manifolds and Kirby Calculus.* Graduate Studies in Mathematics 20, American Mathematical Society, 1999. [DOI](https://doi.org/10.1090/gsm/020)
 - **[Survey]** M. H. Freedman and F. Quinn. *Topology of 4-Manifolds.* Princeton University Press, 1990.
 - **[Survey]** A. Scorpan. *The Wild World of 4-Manifolds.* American Mathematical Society, 2005.
 - **[Survey]** R. C. Kirby. *The Topology of 4-Manifolds.* Lecture Notes in Mathematics 1374, Springer, 1989.
+- **[SOTA]** Hokuto Konno, Jin Miyazawa, Masaki Taniguchi. *Involutions, links, and Floer cohomologies.* 2024. — [DOI](https://doi.org/10.1112/topo.12340)
+- **[SOTA]** Sebastián Pardo-Guerra, Jonathan Washburn. *Three Dimensions from a Recognition Requirement.* 2026. — [DOI](https://doi.org/10.3390/e28111256)
 
 ## 10. Worked Example / Concrete Special Case
 

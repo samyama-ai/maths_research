@@ -4,10 +4,11 @@ title: "Maxwell Klein Gordon Regularity"
 topic: 06-pdes
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Global Regularity for the Maxwell–Klein–Gordon Equations
@@ -98,13 +99,15 @@ The gap has moved rather than closed. Three specific boundaries remain:
 2. **$d \ge 5$ small critical norm → large data.** Even in $d = 5$ the only route would be an a priori bound on $\|\phi\|_{\dot H^{3/2}}$; nothing in the structure supplies it. This is the exact analogue of the supercritical wave-equation problem and is expected to be very hard.
 3. **$d=3$ at $s = s_c = 1/2$.** Local well-posedness is known for $s>1/2$; the endpoint $s=1/2$, where the null-form bilinear estimates fail logarithmically, remains open, as does global well-posedness at $s = 1/2$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Berkeley / KIAS (Oh, Tataru and collaborators).** Extension of the renormalization + energy-dispersion architecture to Yang–Mills in $4+1$ (completed) and, currently, to the massive MKG and Maxwell–Dirac systems, and to curved backgrounds. *(frontier — verify)*
 - **EPFL (Krieger and students).** Concentration-compactness under symmetry, construction of *non-generic* blowup and threshold solutions for critical gauge models, in the spirit of the Krieger–Schlag–Tataru wave-map constructions. Whether MKG admits a critical-energy self-similar or type-II object outside the equivariant class is the natural test question. *(frontier — verify)*
 - **Peking / Tsinghua (Yang, Yu and collaborators).** Vector-field and $r^p$-weighted methods for global dynamics and sharp decay of massive MKG in $3+1$, including large-data results with small Maxwell field.
 - **Oslo / NTNU (Selberg, Tesfahun and collaborators).** Low-regularity and gauge-comparison results, in particular Lorenz-gauge local theory and Maxwell–Dirac.
 - **Numerical / structural.** Equivariant simulations of critical MKG probing whether energy concentrates on a bubble of the static Yang–Mills instanton type; no counterexample to global regularity has been observed.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lee (2025) on *Asymptotic Behavior for the Massive Maxwell-Klein-Gordon System Under the Lorenz Gauge Condition in Dimension (1+4)* ([DOI](https://doi.org/10.1007/978-981-96-9164-7_2)); and Wei et al. (2024) on *On the Global Dynamics of Yang–Mills–Higgs Equations* ([DOI](https://doi.org/10.1007/s00220-023-04881-9)).
 
 ## 8. Future Work
 
@@ -117,18 +120,20 @@ The gap has moved rather than closed. Three specific boundaries remain:
 ## 9. Key References
 
 - **[Foundational]** D. Eardley and V. Moncrief. *The global existence of Yang–Mills–Higgs fields in 4-dimensional Minkowski space, I & II.* Communications in Mathematical Physics 83 (1982), 171–191 and 193–212.
-- **[Foundational]** S. Klainerman and M. Machedon. *On the Maxwell–Klein–Gordon equation with finite energy.* Duke Mathematical Journal 74 (1994), 19–44.
+- **[Foundational]** S. Klainerman and M. Machedon. *On the Maxwell–Klein–Gordon equation with finite energy.* Duke Mathematical Journal 74 (1994), 19–44. [DOI](https://doi.org/10.1215/s0012-7094-94-07402-4)
 - **[Foundational]** M. Machedon and J. Sterbenz. *Almost optimal local well-posedness for the (3+1)-dimensional Maxwell–Klein–Gordon equations.* Journal of the American Mathematical Society 17 (2004), 297–359.
-- **[Foundational]** I. Rodnianski and T. Tao. *Global regularity for the Maxwell–Klein–Gordon equation with small critical Sobolev norm in high dimensions.* Communications in Mathematical Physics 251 (2004), 377–426.
+- **[Foundational]** I. Rodnianski and T. Tao. *Global regularity for the Maxwell–Klein–Gordon equation with small critical Sobolev norm in high dimensions.* Communications in Mathematical Physics 251 (2004), 377–426. [DOI](https://doi.org/10.1007/s00220-004-1152-1)
 - **[SOTA / Recent]** J. Krieger, J. Sterbenz and D. Tataru. *Global well-posedness for the Maxwell–Klein–Gordon equation in 4+1 dimensions: small energy.* Duke Mathematical Journal 164 (2015), 973–1040.
-- **[SOTA / Recent]** J. Krieger and J. Lührmann. *Concentration compactness for the critical Maxwell–Klein–Gordon equation.* Annals of PDE 1 (2015), Article 5.
+- **[SOTA / Recent]** J. Krieger and J. Lührmann. *Concentration compactness for the critical Maxwell–Klein–Gordon equation.* Annals of PDE 1 (2015), Article 5. [DOI](https://doi.org/10.1007/s40818-015-0004-y)
 - **[SOTA / Recent]** S.-J. Oh and D. Tataru. *Local well-posedness of the (4+1)-dimensional Maxwell–Klein–Gordon equation at energy regularity.* Annals of PDE 2 (2016), Article 2.
 - **[SOTA / Recent]** S.-J. Oh and D. Tataru. *Energy dispersed solutions for the (4+1)-dimensional Maxwell–Klein–Gordon equation.* American Journal of Mathematics 140 (2018), 1–82.
 - **[SOTA / Recent]** S.-J. Oh and D. Tataru. *Global well-posedness and scattering of the (4+1)-dimensional Maxwell–Klein–Gordon equation.* Inventiones Mathematicae 205 (2016), 781–877.
-- **[SOTA / Recent]** S. Yang and P. Yu. *On global dynamics of the Maxwell–Klein–Gordon equations.* Cambridge Journal of Mathematics 7 (2019), 365–467.
+- **[SOTA / Recent]** S. Yang and P. Yu. *On global dynamics of the Maxwell–Klein–Gordon equations.* Cambridge Journal of Mathematics 7 (2019), 365–467. [DOI](https://doi.org/10.4310/cjm.2019.v7.n4.a1)
 - **[Recent]** M. Keel, T. Roy and T. Tao. *Global well-posedness of the Maxwell–Klein–Gordon equation below the energy norm.* Discrete and Continuous Dynamical Systems 30 (2011), 573–621.
-- **[Recent]** S. Selberg and A. Tesfahun. *Finite-energy global well-posedness of the Maxwell–Klein–Gordon system in Lorenz gauge.* Communications in Partial Differential Equations 35 (2010), 1029–1057.
+- **[Recent]** S. Selberg and A. Tesfahun. *Finite-energy global well-posedness of the Maxwell–Klein–Gordon system in Lorenz gauge.* Communications in Partial Differential Equations 35 (2010), 1029–1057. [DOI](https://doi.org/10.1080/03605301003717100)
 - **[Survey]** S.-J. Oh and D. Tataru. *The threshold theorem for the (4+1)-dimensional Yang–Mills equation: an overview of the proof.* Bulletin of the American Mathematical Society 56 (2019), 171–210.
+- **[SOTA]** Kiyeon Lee. *Asymptotic Behavior for the Massive Maxwell-Klein-Gordon System Under the Lorenz Gauge Condition in Dimension (1+4).* 2025. — [DOI](https://doi.org/10.1007/978-981-96-9164-7_2)
+- **[SOTA]** Dongyi Wei, Shiwu Yang, Pin Yu. *On the Global Dynamics of Yang–Mills–Higgs Equations.* 2024. — [DOI](https://doi.org/10.1007/s00220-023-04881-9)
 
 ## 10. Worked Example / Concrete Special Case
 

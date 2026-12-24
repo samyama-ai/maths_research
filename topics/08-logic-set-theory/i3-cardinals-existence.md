@@ -4,10 +4,11 @@ title: "I3 Cardinals Existence"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # I3 Cardinals Existence
@@ -99,13 +100,15 @@ The exact gap is the **two-rank window** $[\lambda,\lambda+2)$. To close it, one
 
 Neither direction has a partial prototype. A secondary gap: the four axioms I0–I3 are known to differ *pointwise* (Laver 1997) but no consistency-strength separation, e.g. $\mathrm{Con}(\mathrm{I3})\not\Rightarrow\mathrm{Con}(\mathrm{I2})$, has been established.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **$L(V_{\lambda+1})$ structure theory (Woodin, Dimonte, Cramer, Shi).** The programme transfers descriptive-set-theoretic results from $L(\mathbb R)+\mathrm{AD}$ to $L(V_{\lambda+1})+\mathrm{I0}$: perfect set property, coding lemma, $\Theta$-analysis, generalized degree theory (Shi, *Axiom I0 and higher degree theory*, JSL 2015). Progress here indirectly supports I3's consistency by showing the region is not pathological.
 - **Choiceless cardinals (Bagaria, Koellner, Woodin; Schlutzenberg; Goldberg).** Studying Reinhardt and Berkeley cardinals in ZF probes whether the Kunen bound is a choice artifact. Schlutzenberg's work on ZF-consistency of $j:V_{\lambda+2}\prec V_{\lambda+2}$ is the sharpest current probe *(frontier — verify)*.
 - **Inverse-limit and reflection methods (Cramer, Dimonte).** Inverse-limit embeddings give a $j$-generated hierarchy on $V_{\lambda+1}$ and yield reflection principles for I-axioms; several claimed separations of I1-variants rest on these *(frontier — verify)*.
 - **Forcing with rank-into-rank (Dimonte, Wu, Hayut, Corazza).** Constructing models of I1 with tailored cardinal arithmetic at $\lambda$; also Corazza's wholeness axiom as a weakened, ZFC-compatible surrogate for $j:V\prec V$.
 - **Groups/institutions.** Torino (Dimonte), Beijing Normal (Shi), Berkeley/Harvard (Woodin, Goldberg), Münster (Schlutzenberg), Barcelona (Bagaria).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dimonte et al. (2025) on *DESCRIPTIVE PROPERTIES OF I2-EMBEDDINGS* ([DOI](https://doi.org/10.1017/jsl.2024.75)); and Jeon et al. (2024) on *VERY LARGE SET AXIOMS OVER CONSTRUCTIVE SET THEORIES* ([DOI](https://doi.org/10.1017/bsl.2024.8)).
 
 ## 8. Future Work
 
@@ -117,19 +120,21 @@ Neither direction has a partial prototype. A secondary gap: the four axioms I0�
 
 ## 9. Key References
 
-- **[Foundational]** Kenneth Kunen. *Elementary embeddings and infinitary combinatorics.* Journal of Symbolic Logic 36 (1971), 407–413.
-- **[Foundational]** Robert M. Solovay, William N. Reinhardt, Akihiro Kanamori. *Strong axioms of infinity and elementary embeddings.* Annals of Mathematical Logic 13 (1978), 73–116.
+- **[Foundational]** Kenneth Kunen. *Elementary embeddings and infinitary combinatorics.* Journal of Symbolic Logic 36 (1971), 407–413. [DOI](https://doi.org/10.2307/2269948)
+- **[Foundational]** Robert M. Solovay, William N. Reinhardt, Akihiro Kanamori. *Strong axioms of infinity and elementary embeddings.* Annals of Mathematical Logic 13 (1978), 73–116. [DOI](https://doi.org/10.1016/0003-4843(78)90031-1)
 - **[Reference]** Akihiro Kanamori. *The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings.* 2nd ed., Springer, 2003 (Ch. 24).
-- **[Foundational]** Richard Laver. *The left distributive law and the freeness of an algebra of elementary embeddings.* Advances in Mathematics 91 (1992), 209–231.
+- **[Foundational]** Richard Laver. *The left distributive law and the freeness of an algebra of elementary embeddings.* Advances in Mathematics 91 (1992), 209–231. [DOI](https://doi.org/10.1016/0001-8708(92)90016-e)
 - **[Foundational]** Richard Laver. *On the algebra of elementary embeddings of a rank into itself.* Advances in Mathematics 110 (1995), 334–346.
-- **[Structural]** Richard Laver. *Implications between strong large cardinal axioms.* Annals of Pure and Applied Logic 90 (1997), 79–90.
-- **[Computational]** Randall Dougherty. *Critical points in an algebra of elementary embeddings.* Annals of Pure and Applied Logic 65 (1993), 211–241.
-- **[ZFC replacement]** Patrick Dehornoy. *Braids and Self-Distributivity.* Progress in Mathematics 192, Birkhäuser, 2000.
-- **[Survey]** Vincenzo Dimonte. *I0 and rank-into-rank axioms.* Bollettino dell'Unione Matematica Italiana 11 (2018), 315–361.
-- **[SOTA]** W. Hugh Woodin. *Suitable extender models I.* Journal of Mathematical Logic 10 (2010), 101–339.
+- **[Structural]** Richard Laver. *Implications between strong large cardinal axioms.* Annals of Pure and Applied Logic 90 (1997), 79–90. [DOI](https://doi.org/10.1016/s0168-0072(97)00031-6)
+- **[Computational]** Randall Dougherty. *Critical points in an algebra of elementary embeddings.* Annals of Pure and Applied Logic 65 (1993), 211–241. [DOI](https://doi.org/10.1016/0168-0072(93)90012-3)
+- **[ZFC replacement]** Patrick Dehornoy. *Braids and Self-Distributivity.* Progress in Mathematics 192, Birkhäuser, 2000. [DOI](https://doi.org/10.1007/978-3-0348-8442-6)
+- **[Survey]** Vincenzo Dimonte. *I0 and rank-into-rank axioms.* Bollettino dell'Unione Matematica Italiana 11 (2018), 315–361. [DOI](https://doi.org/10.1007/s40574-017-0136-y)
+- **[SOTA]** W. Hugh Woodin. *Suitable extender models I.* Journal of Mathematical Logic 10 (2010), 101–339. [DOI](https://doi.org/10.1142/s021906131000095x)
 - **[SOTA]** Scott Cramer. *Inverse limit reflection and the structure of $L(V_{\lambda+1})$.* Journal of Mathematical Logic 15 (2015), 1550001.
-- **[SOTA]** Xianghui Shi. *Axiom I0 and higher degree theory.* Journal of Symbolic Logic 80 (2015), 970–1021.
-- **[Beyond choice]** Joan Bagaria, Peter Koellner, W. Hugh Woodin. *Large cardinals beyond choice.* Bulletin of Symbolic Logic 25 (2019), 283–318.
+- **[SOTA]** Xianghui Shi. *Axiom I0 and higher degree theory.* Journal of Symbolic Logic 80 (2015), 970–1021. [DOI](https://doi.org/10.1017/jsl.2015.15)
+- **[Beyond choice]** Joan Bagaria, Peter Koellner, W. Hugh Woodin. *Large cardinals beyond choice.* Bulletin of Symbolic Logic 25 (2019), 283–318. [DOI](https://doi.org/10.1017/bsl.2019.28)
+- **[SOTA]** Vincenzo Dimonte, Martina Iannella, Philipp Moritz Lücke. *DESCRIPTIVE PROPERTIES OF I2-EMBEDDINGS.* 2025. — [DOI](https://doi.org/10.1017/jsl.2024.75)
+- **[SOTA]** Hanul Jeon, Richard Matthews. *VERY LARGE SET AXIOMS OVER CONSTRUCTIVE SET THEORIES.* 2024. — [DOI](https://doi.org/10.1017/bsl.2024.8)
 
 ## 10. Worked Example / Concrete Special Case
 

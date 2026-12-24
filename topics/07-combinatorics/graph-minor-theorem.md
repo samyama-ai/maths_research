@@ -4,10 +4,11 @@ title: "Graph Minor Theorem"
 topic: 07-combinatorics
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Graph Minor Theorem (Robertson–Seymour Theorem)
@@ -94,13 +95,15 @@ Three precise boundaries separate the proved statement from what practitioners w
 2. **Elementary bounds.** Is there a proof of GMT, or at least of the structure theorem, whose constants are elementary (a fixed tower height) in $|V(H)|$? The metamathematics forbids this for the full wqo statement but not for the structure theorem alone; Kawarabayashi–Thomas–Wollan's "quickly excluding a non-planar graph" pushes toward explicit bounds.
 3. **Infinite and directed extensions.** *Open:* are **countable** graphs wqo under minors (Nash-Williams)? Thomas' counterexample only rules out cardinality $\aleph_1$. *Open:* identify the right minor relation on digraphs for which a Robertson–Seymour analogue holds.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Quantitative structure theory.** Chuzhoy and collaborators continue narrowing the excluded-grid gap between $\Omega(k^{1/9}/\mathrm{polylog}\,k)$ and $O(k^{1/2}/\sqrt{\log k})$; a genuine $\Theta(k^{1/2-o(1)})$ bound would tighten essentially every parameterised algorithm built on bidimensionality. *(frontier — verify)*
 - **Simplified structure proofs.** Kawarabayashi, Thomas and Wollan's programme (flat wall theorem, embedding-free structure) is being refined by groups at NII Tokyo, Warsaw, and Hamburg toward a self-contained sub-100-page account.
 - **Beyond minors.** Post-Liu–Thomas work on topological-minor wqo, and wqo for graph classes under vertex-minors and pivot-minors (Oum, Kwon and coauthors) using rank-width in place of tree-width.
 - **Infinite graphs.** The Diestel school (Hamburg) continues the ends/ubiquity programme; Bowler–Carmesin and coauthors have proved ubiquity results for locally finite graphs that are viewed as steps toward countable wqo. *(frontier — verify)*
 - **Explicit obstruction computation.** Ongoing computer searches for toroidal and knotless obstructions (Victoria, Waterloo); no complete genus-1 list yet.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Korhonen et al. (2024) on *Minor Containment and Disjoint Paths in Almost-Linear Time* ([DOI](https://doi.org/10.1109/focs61266.2024.00014)); and Gorsky et al. (2025) on *Polynomial bounds for the Graph Minor Structure Theorem* ([DOI](https://doi.org/10.1109/focs63196.2025.00104)).
 
 ## 8. Future Work
 
@@ -113,22 +116,24 @@ Three precise boundaries separate the proved statement from what practitioners w
 ## 9. Key References
 
 - **[Foundational]** K. Wagner. *Über eine Eigenschaft der ebenen Komplexe.* Mathematische Annalen 114, 570–590, 1937.
-- **[Foundational]** J. B. Kruskal. *Well-quasi-ordering, the tree theorem, and Vazsonyi's conjecture.* Transactions of the AMS 95, 210–225, 1960.
-- **[Foundational]** C. St. J. A. Nash-Williams. *On well-quasi-ordering finite trees.* Proc. Cambridge Philos. Soc. 59, 833–835, 1963.
+- **[Foundational]** J. B. Kruskal. *Well-quasi-ordering, the tree theorem, and Vazsonyi's conjecture.* Transactions of the AMS 95, 210–225, 1960. [DOI](https://doi.org/10.1090/s0002-9947-1960-0111704-1)
+- **[Foundational]** C. St. J. A. Nash-Williams. *On well-quasi-ordering finite trees.* Proc. Cambridge Philos. Soc. 59, 833–835, 1963. [DOI](https://doi.org/10.1017/s0305004100003844)
 - **[Foundational]** N. Robertson, P. D. Seymour. *Graph Minors. V. Excluding a planar graph.* JCTB 41(1), 92–114, 1986.
-- **[Foundational]** N. Robertson, P. D. Seymour. *Graph Minors. XIII. The disjoint paths problem.* JCTB 63(1), 65–110, 1995.
+- **[Foundational]** N. Robertson, P. D. Seymour. *Graph Minors. XIII. The disjoint paths problem.* JCTB 63(1), 65–110, 1995. [DOI](https://doi.org/10.1006/jctb.1995.1006)
 - **[Foundational]** N. Robertson, P. D. Seymour. *Graph Minors. XVI. Excluding a non-planar graph.* JCTB 89(1), 43–76, 2003.
-- **[Foundational]** N. Robertson, P. D. Seymour. *Graph Minors. XX. Wagner's conjecture.* JCTB 92(2), 325–357, 2004.
-- **[SOTA / Recent]** N. Robertson, P. D. Seymour. *Graph Minors. XXIII. Nash-Williams' immersion conjecture.* JCTB 100(2), 181–205, 2010.
-- **[SOTA / Recent]** K. Kawarabayashi, Y. Kobayashi, B. Reed. *The disjoint paths problem in quadratic time.* JCTB 102(2), 424–435, 2012.
-- **[SOTA / Recent]** C. Chekuri, J. Chuzhoy. *Polynomial bounds for the grid-minor theorem.* Journal of the ACM 63(5), Article 40, 2016.
-- **[SOTA / Recent]** J. Chuzhoy, Z. Tan. *Towards tight(er) bounds for the excluded grid theorem.* JCTB 146, 219–265, 2021.
+- **[Foundational]** N. Robertson, P. D. Seymour. *Graph Minors. XX. Wagner's conjecture.* JCTB 92(2), 325–357, 2004. [DOI](https://doi.org/10.1016/j.jctb.2004.08.001)
+- **[SOTA / Recent]** N. Robertson, P. D. Seymour. *Graph Minors. XXIII. Nash-Williams' immersion conjecture.* JCTB 100(2), 181–205, 2010. [DOI](https://doi.org/10.1016/j.jctb.2009.07.003)
+- **[SOTA / Recent]** K. Kawarabayashi, Y. Kobayashi, B. Reed. *The disjoint paths problem in quadratic time.* JCTB 102(2), 424–435, 2012. [DOI](https://doi.org/10.1016/j.jctb.2011.07.004)
+- **[SOTA / Recent]** C. Chekuri, J. Chuzhoy. *Polynomial bounds for the grid-minor theorem.* Journal of the ACM 63(5), Article 40, 2016. [DOI](https://doi.org/10.1145/2820609)
+- **[SOTA / Recent]** J. Chuzhoy, Z. Tan. *Towards tight(er) bounds for the excluded grid theorem.* JCTB 146, 219–265, 2021. [DOI](https://doi.org/10.1016/j.jctb.2020.09.010)
 - **[SOTA / Recent]** C.-H. Liu, R. Thomas. *Robertson's conjecture I. Well-quasi-ordering bounded tree-width graphs by the topological minor relation.* Combinatorica 40, 2020.
-- **[Metamathematics]** H. Friedman, N. Robertson, P. D. Seymour. *The metamathematics of the graph minor theorem.* In: Logic and Combinatorics, Contemporary Mathematics 65, AMS, 229–261, 1987.
-- **[Algorithmic]** M. R. Fellows, M. A. Langston. *Nonconstructive tools for proving polynomial-time decidability.* Journal of the ACM 35(3), 727–739, 1988.
-- **[Related]** N. Robertson, P. D. Seymour, R. Thomas. *Sachs' linkless embedding conjecture.* JCTB 64(2), 185–227, 1995.
-- **[Survey]** L. Lovász. *Graph minor theory.* Bulletin of the AMS 43(1), 75–86, 2006.
-- **[Textbook]** R. Diestel. *Graph Theory*, 5th edition, Springer GTM 173, 2017 (Chapter 12).
+- **[Metamathematics]** H. Friedman, N. Robertson, P. D. Seymour. *The metamathematics of the graph minor theorem.* In: Logic and Combinatorics, Contemporary Mathematics 65, AMS, 229–261, 1987. [DOI](https://doi.org/10.1090/conm/065/891251)
+- **[Algorithmic]** M. R. Fellows, M. A. Langston. *Nonconstructive tools for proving polynomial-time decidability.* Journal of the ACM 35(3), 727–739, 1988. [DOI](https://doi.org/10.1145/44483.44491)
+- **[Related]** N. Robertson, P. D. Seymour, R. Thomas. *Sachs' linkless embedding conjecture.* JCTB 64(2), 185–227, 1995. [DOI](https://doi.org/10.1006/jctb.1995.1032)
+- **[Survey]** L. Lovász. *Graph minor theory.* Bulletin of the AMS 43(1), 75–86, 2006. [DOI](https://doi.org/10.1090/s0273-0979-05-01088-8)
+- **[Textbook]** R. Diestel. *Graph Theory*, 5th edition, Springer GTM 173, 2017 (Chapter 12). [DOI](https://doi.org/10.1007/978-3-662-53622-3)
+- **[SOTA]** Tuukka Korhonen, Michał Pilipczuk, Giannos Stamoulis. *Minor Containment and Disjoint Paths in Almost-Linear Time.* 2024. — [DOI](https://doi.org/10.1109/focs61266.2024.00014)
+- **[SOTA]** Maximilian Gorsky, Michał T. Seweryn, Sebastian Wiederrecht. *Polynomial bounds for the Graph Minor Structure Theorem.* 2025. — [DOI](https://doi.org/10.1109/focs63196.2025.00104)
 
 ## 10. Worked Example / Concrete Special Case
 

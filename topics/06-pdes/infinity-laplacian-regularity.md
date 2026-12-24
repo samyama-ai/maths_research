@@ -4,10 +4,11 @@ title: "Infinity Laplacian Regularity"
 topic: 06-pdes
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Infinity Laplacian Regularity
@@ -87,13 +88,15 @@ The gap is exactly a **quantitative rate of convergence of blow-ups**. One needs
 $$\inf_{\ell \text{ affine}} \|u-\ell\|_{L^\infty(B_r)} \le C r^{1+\alpha}\inf_{\ell}\|u-\ell\|_{L^\infty(B_1)} \quad \text{for all } r<\theta ,$$
 uniform in $n$. Currently $\|u-\ell\|_{L^\infty(B_r)}=o(r)$ pointwise (differentiability) with no rate and no uniformity in the base point. Closing this requires either a genuinely dimension-free improvement-of-flatness iteration, or a Harnack-type inequality for the gradient of a rank-one degenerate operator — neither exists.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Sharp planar exponents.** Groups around Beijing Normal University (Y. Zhou, C. Wang) and Bonn (H. Koch) continue to push planar Sobolev/Hölder estimates toward $\alpha=1/3$; the conjecture that the planar exponent equals $1/3$ remains open. *(frontier — verify)*
 - **Aronsson equations for general $H$.** Regularity for $\mathcal{A}_H$ with convex, non-quadratic $H$ (Katzourakis, Leicester; Wang, Kentucky) is developed via vectorial $L^\infty$ calculus of variations; results parallel but do not exceed the $\Delta_\infty$ case.
 - **Game-theoretic and discrete methods.** Tug-of-war discretizations and their $\varepsilon$-step regularity (Armstrong–Smart-style finite-difference approximations, work in the Helsinki/Jyväskylä school around Parviainen and Lindqvist) aim at estimates stable as $\varepsilon\to0$.
 - **Adjoint / stochastic-control methods.** Refinements of Evans–Smart aiming at a modulus for $Du$ in $n\ge3$; no announced breakthrough. *(frontier — verify)*
 - **Free-boundary and obstacle analogues** for $\Delta_\infty$ (Rossi and collaborators, Buenos Aires) and inhomogeneous problems with sign-changing $f$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dong et al. (2024) on *Jacobian determinants for nonlinear gradient of planar ∞-harmonic functions and applications* ([DOI](https://doi.org/10.1515/crelle-2024-0016)); and Bozorgnia et al. (2024) on *The Infinity Laplacian Eigenvalue Problem: Reformulation and a Numerical Scheme* ([DOI](https://doi.org/10.1007/s10915-023-02425-w)).
 
 ## 8. Future Work
 
@@ -105,20 +108,22 @@ uniform in $n$. Currently $\|u-\ell\|_{L^\infty(B_r)}=o(r)$ pointwise (different
 
 ## 9. Key References
 
-- **[Foundational]** G. Aronsson. *Extension of functions satisfying Lipschitz conditions.* Arkiv för Matematik 6 (1967), 551–561.
+- **[Foundational]** G. Aronsson. *Extension of functions satisfying Lipschitz conditions.* Arkiv för Matematik 6 (1967), 551–561. [DOI](https://doi.org/10.1007/bf02591928)
 - **[Foundational]** G. Aronsson. *On the partial differential equation $u_x^2u_{xx}+2u_xu_yu_{xy}+u_y^2u_{yy}=0$.* Arkiv för Matematik 7 (1968), 395–425.
-- **[Foundational]** R. Jensen. *Uniqueness of Lipschitz extensions: minimizing the sup norm of the gradient.* Arch. Ration. Mech. Anal. 123 (1993), 51–74.
-- **[Foundational]** M. G. Crandall, L. C. Evans, R. F. Gariepy. *Optimal Lipschitz extensions and the infinity Laplacian.* Calc. Var. PDE 13 (2001), 123–139.
-- **[SOTA]** O. Savin. *$C^1$ regularity for infinity harmonic functions in two dimensions.* Arch. Ration. Mech. Anal. 176 (2005), 351–361.
+- **[Foundational]** R. Jensen. *Uniqueness of Lipschitz extensions: minimizing the sup norm of the gradient.* Arch. Ration. Mech. Anal. 123 (1993), 51–74. [DOI](https://doi.org/10.1007/bf00386368)
+- **[Foundational]** M. G. Crandall, L. C. Evans, R. F. Gariepy. *Optimal Lipschitz extensions and the infinity Laplacian.* Calc. Var. PDE 13 (2001), 123–139. [DOI](https://doi.org/10.1007/s005260000065)
+- **[SOTA]** O. Savin. *$C^1$ regularity for infinity harmonic functions in two dimensions.* Arch. Ration. Mech. Anal. 176 (2005), 351–361. [DOI](https://doi.org/10.1007/s00205-005-0355-8)
 - **[SOTA]** L. C. Evans, O. Savin. *$C^{1,\alpha}$ regularity for infinity harmonic functions in two dimensions.* Calc. Var. PDE 32 (2008), 325–347.
-- **[SOTA]** L. C. Evans, C. K. Smart. *Everywhere differentiability of infinity harmonic functions.* Calc. Var. PDE 42 (2011), 289–299.
-- **[SOTA]** L. C. Evans, C. K. Smart. *Adjoint methods for the infinity Laplacian partial differential equation.* Arch. Ration. Mech. Anal. 201 (2011), 87–113.
-- **[SOTA]** Y. Peres, O. Schramm, S. Sheffield, D. B. Wilson. *Tug-of-war and the infinity Laplacian.* J. Amer. Math. Soc. 22 (2009), 167–210.
-- **[SOTA]** H. Koch, Y. R.-Y. Zhang, Y. Zhou. *An asymptotic sharp Sobolev regularity for planar infinity harmonic functions.* J. Math. Pures Appl. 132 (2019), 457–482.
+- **[SOTA]** L. C. Evans, C. K. Smart. *Everywhere differentiability of infinity harmonic functions.* Calc. Var. PDE 42 (2011), 289–299. [DOI](https://doi.org/10.1007/s00526-010-0388-1)
+- **[SOTA]** L. C. Evans, C. K. Smart. *Adjoint methods for the infinity Laplacian partial differential equation.* Arch. Ration. Mech. Anal. 201 (2011), 87–113. [DOI](https://doi.org/10.1007/s00205-011-0399-x)
+- **[SOTA]** Y. Peres, O. Schramm, S. Sheffield, D. B. Wilson. *Tug-of-war and the infinity Laplacian.* J. Amer. Math. Soc. 22 (2009), 167–210. [DOI](https://doi.org/10.1090/s0894-0347-08-00606-1)
+- **[SOTA]** H. Koch, Y. R.-Y. Zhang, Y. Zhou. *An asymptotic sharp Sobolev regularity for planar infinity harmonic functions.* J. Math. Pures Appl. 132 (2019), 457–482. [DOI](https://doi.org/10.1016/j.matpur.2019.02.008)
 - **[Related]** G. Lu, P. Wang. *Inhomogeneous infinity Laplace equation.* Advances in Mathematics 217 (2008), 1838–1868.
-- **[Related]** S. Armstrong, C. K. Smart. *An easy proof of Jensen's theorem on the uniqueness of infinity harmonic functions.* Calc. Var. PDE 37 (2010), 381–384.
-- **[Survey]** G. Aronsson, M. G. Crandall, P. Juutinen. *A tour of the theory of absolutely minimizing functions.* Bull. Amer. Math. Soc. 41 (2004), 439–505.
-- **[Survey]** P. Lindqvist. *Notes on the Infinity Laplace Equation.* SpringerBriefs in Mathematics, Springer, 2016.
+- **[Related]** S. Armstrong, C. K. Smart. *An easy proof of Jensen's theorem on the uniqueness of infinity harmonic functions.* Calc. Var. PDE 37 (2010), 381–384. [DOI](https://doi.org/10.1007/s00526-009-0267-9)
+- **[Survey]** G. Aronsson, M. G. Crandall, P. Juutinen. *A tour of the theory of absolutely minimizing functions.* Bull. Amer. Math. Soc. 41 (2004), 439–505. [DOI](https://doi.org/10.1090/s0273-0979-04-01035-3)
+- **[Survey]** P. Lindqvist. *Notes on the Infinity Laplace Equation.* SpringerBriefs in Mathematics, Springer, 2016. [DOI](https://doi.org/10.1007/978-3-319-31532-4)
+- **[SOTA]** Hongjie Dong, Fa Peng, et al.. *Jacobian determinants for nonlinear gradient of planar ∞-harmonic functions and applications.* 2024. — [DOI](https://doi.org/10.1515/crelle-2024-0016)
+- **[SOTA]** Farid Bozorgnia, Leon Bungert, Daniel Tenbrinck. *The Infinity Laplacian Eigenvalue Problem: Reformulation and a Numerical Scheme.* 2024. — [DOI](https://doi.org/10.1007/s10915-023-02425-w)
 
 ## 10. Worked Example / Concrete Special Case
 

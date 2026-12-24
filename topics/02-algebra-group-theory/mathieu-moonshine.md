@@ -4,10 +4,11 @@ title: "Mathieu Moonshine"
 topic: 02-algebra-group-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Mathieu Moonshine
@@ -85,13 +86,15 @@ Wanted: a canonical algebraic object $\mathcal{A}$ — a vertex operator superal
 
 The precise barrier: bridge Mukai's obstruction. Either (i) show a single object with full $M_{24}$ symmetry exists in a category *broader* than K3 sigma models (a non-geometric or asymmetric orbifold, a $\mathbb{Z}_2$-orbifold at a special point of moduli space), or (ii) make "symmetry surfing" into a theorem: construct a canonical vector space glued from the moduli space on which the surfed symmetries close into $M_{24}$, extending $\mathbb{Z}_2^4\!:\!A_8$ by the missing index-$759$ data.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **BPS-algebra origin.** Paquette, Persson, Volpato (*Monstrous BPS algebras and the superstring origin of moonshine*, 2016; sequel 2017) derive monstrous moonshine from heterotic strings on the Frenkel–Lepowsky–Meurman orbifold. Adapting this to $K3\times T^2$ and $M_{24}$ remains the most-pursued route. *(frontier — verify)*
 - **Symmetry surfing beyond $\mathbb{Z}_2^4\!:\!A_8$.** Taormina–Wendland and collaborators continue to extend the surfed group and to lift the construction to the level of states rather than only the elliptic genus.
 - **Derived/categorical symmetries.** Following Huybrechts' classification of derived-autoequivalence symmetry groups of K3 categories and Duncan–Mack-Crane's Conway-module methods, several groups study whether $\mathrm{D}^b(K3)$ with stability conditions gives room for $M_{24}$.
 - **Optimal growth and Rademacher sums.** Cheng–Duncan's holographic/Rademacher characterization is being pushed toward a uniform, group-theory-free axiomatization of "moonshine".
 - **Institutions/people.** John Duncan (Academia Sinica/Emory), Miranda Cheng (Amsterdam/Academia Sinica), Terry Gannon (Alberta), Matthias Gaberdiel (ETH Zürich), Roberto Volpato (Padova), Anne Taormina (Durham), Katrin Wendland (Trieste/SISSA), Sarah Harrison, Natalie Paquette, Shamit Kachru (Stanford).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Duncan et al. (2026) on *An overview of penumbral moonshine* ([DOI](https://doi.org/10.4310/cntp.260401025011)); and Angius et al. (2024) on *Topological defects in K3 sigma models* ([DOI](https://doi.org/10.1007/jhep07(2024)111)).
 
 ## 8. Future Work
 
@@ -114,9 +117,11 @@ The precise barrier: bridge Mukai's obstruction. Either (i) show a single object
 - **[Symmetry surfing]** A. Taormina, K. Wendland. *The overarching finite symmetry group of Kummer surfaces in the Mathieu group $M_{24}$.* JHEP 2013(8):125. [DOI](https://doi.org/10.1007/jhep08(2013)125)
 - **[K3 sigma models]** M. R. Gaberdiel, S. Hohenegger, R. Volpato. *Symmetries of K3 sigma models.* Communications in Number Theory and Physics 6 (2012), 1–50. [DOI](https://doi.org/10.4310/cntp.2012.v6.n1.a1)
 - **[Conway module]** J. F. R. Duncan, S. Mack-Crane. *Derived Equivalences of K3 Surfaces and Twined Elliptic Genera.* Research in the Mathematical Sciences 3 (2016), article 1. [DOI](https://doi.org/10.1186/s40687-015-0050-9)
-- **[Survey]** J. F. R. Duncan, M. J. Griffin, K. Ono. *Moonshine.* Research in the Mathematical Sciences 2 (2015), article 11.
+- **[Survey]** J. F. R. Duncan, M. J. Griffin, K. Ono. *Moonshine.* Research in the Mathematical Sciences 2 (2015), article 11. [DOI](https://doi.org/10.2307/j.ctt20q21t3.9)
 - **[Survey]** V. Anagiannis, M. C. N. Cheng. *TASI Lectures on Moonshine.* Proceedings of Science, TASI2017 (2018), 010. [DOI](https://doi.org/10.22323/1.305.0010)
 - **[Physics origin]** N. M. Paquette, D. Persson, R. Volpato. *Monstrous BPS-algebras and the superstring origin of moonshine.* Communications in Number Theory and Physics 10 (2016), 433–526. [DOI](https://doi.org/10.4310/cntp.2016.v10.n3.a2)
+- **[SOTA]** John F. R. Duncan, Jeffrey A. Harvey, Brandon C. Rayhaun. *An overview of penumbral moonshine.* 2026. — [DOI](https://doi.org/10.4310/cntp.260401025011)
+- **[SOTA]** Roberta Angius, Stefano Gregorio Giaccari, Roberto Volpato. *Topological defects in K3 sigma models.* 2024. — [DOI](https://doi.org/10.1007/jhep07(2024)111)
 
 ## 10. Worked Example / Concrete Special Case
 

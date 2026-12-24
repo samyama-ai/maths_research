@@ -4,10 +4,11 @@ title: "Enhanced Dissipation"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Enhanced Dissipation
@@ -96,13 +97,15 @@ The precise missing steps:
 2. **Removing the log-square loss.** The transfer theorem loses $|\log\nu|^{-2}$ because the $H^1$ norm of the advected scalar grows like $e^{Ct}$ and the argument stops mixing at $t\sim|\log\nu|$. A version tracking the *distribution* of finite-time Lyapunov exponents, rather than the worst case, would decide whether $\nu|\log\nu|^{-1}$ holds.
 3. **Matching the 3D Couette Sobolev threshold.** The gap between the best perturbative $\gamma$ and the best instability construction is a genuine power of $\nu$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Resolvent/pseudospectral school** (Wei, Zhang, Zhao, Li — Peking University; Ibrahim, Maekawa, Masmoudi — Kyoto/NYU Abu Dhabi): pushing quantitative Gearhart–Prüss to non-shear settings, boundary layers, and MHD analogues (enhanced dissipation by a background magnetic field).
 - **Probabilistic school** (Bedrossian — UCLA; Blumenthal — Emory; Punshon-Smith — Tulane; Coti Zelati — Imperial College): Lagrangian chaos, Lyapunov exponents, and uniform-in-$\nu$ spectral gaps for the two-point Markov chain; extension to deterministic and to hypoelliptic forcing. *(frontier — verify)* Efforts to prove almost-sure enhanced dissipation for physically forced (non-white-in-time) 2D Navier–Stokes remain incomplete.
 - **Universal mixers / optimal design** (Elgindi, Liss, Mattingly, Alberti–Crippa–Mazzucato lineage): explicit Lipschitz and Sobolev-bounded fields saturating mixing and dissipation bounds; the question of optimal enhanced dissipation under a fixed enstrophy budget.
 - **Hypoellipticity route** (Albritton, Beekie, Novack): Hörmander-type proofs giving rates for kinetic and degenerate-diffusion analogues, including enhanced dissipation for the Fokker–Planck and Boltzmann-adjacent operators.
 - **Applications**: suppression of blow-up in Keller–Segel by fast mixing; enhanced dissipation for the 2D/3D Boussinesq system with stratification; anomalous dissipation constructions (Armstrong–Vicol 2023) that stand in tension with enhanced dissipation upper bounds. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2024) on *Transition Threshold for the 3D Couette Flow in a Finite Channel* ([DOI](https://doi.org/10.1090/memo/1478)); and Elgindi et al. (2025) on *Optimal enhanced dissipation and mixing for a time-periodic, Lipschitz velocity field on T2* ([DOI](https://doi.org/10.1215/00127094-2024-0057)).
 
 ## 8. Future Work
 
@@ -115,11 +118,11 @@ The precise missing steps:
 ## 9. Key References
 
 - **[Foundational]** P. Constantin, A. Kiselev, L. Ryzhik, A. Zlatoš. *Diffusion and mixing in fluid flow.* Annals of Mathematics 168 (2008), 643–674. [DOI](https://doi.org/10.4007/annals.2008.168.643)
-- **[Foundational]** C. Villani. *Hypocoercivity.* Memoirs of the American Mathematical Society 202, no. 950 (2009).
+- **[Foundational]** C. Villani. *Hypocoercivity.* Memoirs of the American Mathematical Society 202, no. 950 (2009). [DOI](https://doi.org/10.1090/s0065-9266-09-00567-5)
 - **[Foundational]** J. Bedrossian, M. Coti Zelati. *Enhanced dissipation, hypoellipticity, and anomalous small noise inviscid limits in shear flows.* Archive for Rational Mechanics and Analysis 224 (2017), 1161–1204. [DOI](https://doi.org/10.1007/s00205-017-1099-y)
 - **[Foundational]** J. Bedrossian, N. Masmoudi, V. Vicol. *Enhanced dissipation and inviscid damping in the inviscid limit of the Navier–Stokes equations near the two dimensional Couette flow.* Archive for Rational Mechanics and Analysis 219 (2016), 1087–1159. [DOI](https://doi.org/10.1007/s00205-015-0917-3)
 - **[SOTA / Recent]** M. Coti Zelati, M. G. Delgadino, T. M. Elgindi. *On the relation between enhanced dissipation timescales and mixing rates.* Communications on Pure and Applied Mathematics 73 (2020), 1205–1244. [DOI](https://doi.org/10.1002/cpa.21831)
-- **[SOTA / Recent]** D. Wei. *Diffusion and mixing in fluid flow via the resolvent estimate.* Science China Mathematics 64 (2021), 507–518.
+- **[SOTA / Recent]** D. Wei. *Diffusion and mixing in fluid flow via the resolvent estimate.* Science China Mathematics 64 (2021), 507–518. [DOI](https://doi.org/10.1007/s11425-018-9461-8)
 - **[SOTA / Recent]** D. Wei, Z. Zhang, W. Zhao. *Linear inviscid damping and enhanced dissipation for the Kolmogorov flow.* Advances in Mathematics 362 (2020), 106963. [DOI](https://doi.org/10.1016/j.aim.2019.106963)
 - **[SOTA / Recent]** S. Ibrahim, Y. Maekawa, N. Masmoudi. *On pseudospectral bound for non-selfadjoint operators and its application to stability of Kolmogorov flows.* Annals of PDE 5 (2019), article 14. [DOI](https://doi.org/10.1007/s40818-019-0070-7)
 - **[SOTA / Recent]** J. Bedrossian, A. Blumenthal, S. Punshon-Smith. *Almost-sure enhanced dissipation and uniform-in-diffusivity exponential mixing for advection–diffusion by stochastic Navier–Stokes.* Probability Theory and Related Fields 179 (2021), 777–834. [DOI](https://doi.org/10.1007/s00440-020-01010-8)
@@ -127,6 +130,8 @@ The precise missing steps:
 - **[SOTA / Recent]** T. Gallay. *Enhanced dissipation and axisymmetrization of two-dimensional viscous vortices.* Archive for Rational Mechanics and Analysis 230 (2018), 939–975. [DOI](https://doi.org/10.1007/s00205-018-1262-0)
 - **[Survey]** J. Bedrossian, P. Germain, N. Masmoudi. *Stability of the Couette flow at high Reynolds numbers in two dimensions and three dimensions.* Bulletin of the American Mathematical Society 56 (2019), 373–414. [DOI](https://doi.org/10.1090/bull/1649)
 - **[Survey]** M. Coti Zelati, M. Dolce, Y. Feng, A. Mazzucato. *Global existence for the two-dimensional Kuramoto–Sivashinsky equation with advection* — and, for background, M. Coti Zelati. *Stable mixing estimates in the infinite Péclet number limit.* Journal of Functional Analysis 279 (2020), 108562. [DOI](https://doi.org/10.1080/03605302.2021.1975131)
+- **[SOTA]** Qi Chen, Dongyi Wei, Zhifei Zhang. *Transition Threshold for the 3D Couette Flow in a Finite Channel.* 2024. — [DOI](https://doi.org/10.1090/memo/1478)
+- **[SOTA]** Tarek Mohamed Elgindi, Kyle Liss, Jonathan Christopher Mattingly. *Optimal enhanced dissipation and mixing for a time-periodic, Lipschitz velocity field on T2.* 2025. — [DOI](https://doi.org/10.1215/00127094-2024-0057)
 
 ## 10. Worked Example / Concrete Special Case
 

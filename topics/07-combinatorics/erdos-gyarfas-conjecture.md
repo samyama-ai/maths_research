@@ -4,10 +4,11 @@ title: "Erdős-Gyárfás Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Erdős-Gyárfás Conjecture
@@ -99,13 +100,15 @@ The precise barrier: for a cubic graph $G$ of girth $g\ge 10$ and order $n$, no 
 
 or, in the negative direction, an explicit construction whose cycle spectrum is provably contained in a power-of-two-free set such as $\{\ell : \ell \equiv 3,5,6 \pmod 7\}$-type residue families.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Cycle-spectrum school (Ma, Liu, Gao, Huo; USTC / Texas A&M).** The unified framework of *A unified proof of conjectures on cycle lengths in graphs* (IMRN 2022) settled Thomassen's and Bondy–Vince-type conjectures via minimum degree; extending it from "consecutive even lengths" to "multiplicatively spread lengths" is the natural next target. No such extension exists yet. *(frontier — verify)*
 - **Extremal/probabilistic (Verstraëte, Sudakov, and collaborators; UCSD, Oxford).** Refinements of the girth-versus-cycle-length trade-off, aimed at lowering the density threshold at which a full interval of even lengths appears.
 - **Structural discharging (Heckman and successors; Arizona State).** Attempts to lift the cubic planar proof to bounded genus or to $K_5$-minor-free cubic graphs; the discharging weights used in the planar case rely on Euler's formula and do not survive increased genus. *(frontier — verify)*
 - **Computational search.** Extensions of Markström's search using modern cubic-graph generators (`genreg`, `snarkhunter`) push exhaustive verification well past $n=17$ for cubic graphs; catalogued results at larger $n$ have not, to our knowledge, produced a counterexample. *(frontier — verify)*
 - **Erdős Problems project.** The problem is tracked as an active open Erdős problem with the stated prize, and remains listed as unsolved.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Gao et al. (2024) on *On two cycles of consecutive even lengths* ([DOI](https://doi.org/10.1002/jgt.23074)).
 
 ## 8. Future Work
 
@@ -117,18 +120,19 @@ or, in the negative direction, an explicit construction whose cycle spectrum is 
 
 ## 9. Key References
 
-- **[Foundational]** P. Erdős. *Some old and new problems in various branches of combinatorics.* Discrete Mathematics 165/166 (1997), 227–231.
-- **[Foundational]** P. Erdős and A. Gyárfás. *Split and balanced colorings of complete graphs.* Discrete Mathematics 200 (1999), 79–86.
-- **[Foundational]** J. A. Bondy and M. Simonovits. *Cycles of even length in graphs.* Journal of Combinatorial Theory, Series B 16 (1974), 97–105.
+- **[Foundational]** P. Erdős. *Some old and new problems in various branches of combinatorics.* Discrete Mathematics 165/166 (1997), 227–231. [DOI](https://doi.org/10.1016/s0012-365x(96)00173-2)
+- **[Foundational]** P. Erdős and A. Gyárfás. *Split and balanced colorings of complete graphs.* Discrete Mathematics 200 (1999), 79–86. [DOI](https://doi.org/10.1016/s0012-365x(98)00323-9)
+- **[Foundational]** J. A. Bondy and M. Simonovits. *Cycles of even length in graphs.* Journal of Combinatorial Theory, Series B 16 (1974), 97–105. [DOI](https://doi.org/10.1016/0095-8956(74)90052-5)
 - **[Partial]** S. E. Shauger. *Results and conjectures on the Erdős–Gyárfás problem.* Congressus Numerantium 134 (1998), 61–65.
 - **[Partial]** D. P. Daniel and S. E. Shauger. *A result on the Erdős–Gyárfás conjecture in planar graphs.* Congressus Numerantium 153 (2001), 129–139.
 - **[Computational]** K. Markström. *Extremal graphs for some problems on cycles in graphs.* Congressus Numerantium 171 (2004), 179–192.
 - **[SOTA]** C. C. Heckman and R. Krakovski. *Erdős–Gyárfás conjecture for cubic planar graphs.* Electronic Journal of Combinatorics 20(2) (2013), \#P7.
 - **[SOTA]** P. S. Nowbandegani, H. Esfandiari, M. H. Shirdareh Haghighi and K. Bibak. *On the Erdős–Gyárfás conjecture in claw-free graphs.* Discussiones Mathematicae Graph Theory 34(3) (2014), 635–640.
-- **[SOTA]** B. Sudakov and J. Verstraëte. *Cycle lengths in sparse graphs.* Combinatorica 28 (2008), 357–372.
-- **[SOTA]** J. Gao, Q. Huo, C.-H. Liu and J. Ma. *A unified proof of conjectures on cycle lengths in graphs.* International Mathematics Research Notices 2022(10) (2022), 7615–7653.
-- **[Related]** A. Kostochka, B. Sudakov and J. Verstraëte. *Cycles in triangle-free graphs of large chromatic number.* Combinatorica 37 (2017), 481–494.
-- **[Survey]** J. Verstraëte. *Extremal problems for cycles in graphs.* In: Recent Trends in Combinatorics, IMA Volumes in Mathematics and its Applications 159, Springer, 2016, 83–116.
+- **[SOTA]** B. Sudakov and J. Verstraëte. *Cycle lengths in sparse graphs.* Combinatorica 28 (2008), 357–372. [DOI](https://doi.org/10.1007/s00493-008-2300-6)
+- **[SOTA]** J. Gao, Q. Huo, C.-H. Liu and J. Ma. *A unified proof of conjectures on cycle lengths in graphs.* International Mathematics Research Notices 2022(10) (2022), 7615–7653. [DOI](https://doi.org/10.1093/imrn/rnaa324)
+- **[Related]** A. Kostochka, B. Sudakov and J. Verstraëte. *Cycles in triangle-free graphs of large chromatic number.* Combinatorica 37 (2017), 481–494. [DOI](https://doi.org/10.1007/s00493-015-3262-0)
+- **[Survey]** J. Verstraëte. *Extremal problems for cycles in graphs.* In: Recent Trends in Combinatorics, IMA Volumes in Mathematics and its Applications 159, Springer, 2016, 83–116. [DOI](https://doi.org/10.1007/978-3-319-24298-9_4)
+- **[SOTA]** Jun Gao, Binlong Li, et al.. *On two cycles of consecutive even lengths.* 2024. — [DOI](https://doi.org/10.1002/jgt.23074)
 
 ## 10. Worked Example / Concrete Special Case
 

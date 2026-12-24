@@ -4,10 +4,11 @@ title: "Singer Conjecture"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Singer Conjecture
@@ -99,13 +100,15 @@ Everything proven falls into three buckets: (i) dimension $\le 3$, where duality
 
 The gap is a **single closed aspherical 4-manifold with no extra structure**. Precisely: for $M^4$ aspherical one must show $b_1^{(2)}(\widetilde M)=0$ — by duality this forces $b_3^{(2)}=0$ and $\chi(M)=b_2^{(2)}\ge0$. The needed step is a mechanism producing vanishing of low-degree $L^2$-cohomology from asphericity alone (a Poincaré-duality-group property), rather than from curvature, complex structure, or a group hierarchy. No candidate for such a mechanism is currently known, and even the weaker Hopf conjecture $\chi\ge0$ for aspherical $M^4$ is open (it is known for nonpositively curved $M^4$ by the sign of the Gauss–Bonnet integrand).
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Cubulation and hierarchies.** Okun, Schreve, and collaborators continue pushing hierarchy-based concentration theorems to broader classes of cocompactly cubulated and hyperbolic groups; the target is a class large enough to contain a 4-dimensional aspherical example not covered by curvature hypotheses.
 - **Homology growth and $\ell^2$-torsion.** Avramidi–Okun–Schreve's mod-$p$ growth program (Invent. Math. 2021) is being extended to relate torsion growth in degrees $\neq n/2$ to Singer-type vanishing *(frontier — verify)*.
 - **Agrarian and RFRS methods.** Kielak's RFRS/Bieri–Neumann–Strebel machinery, and work of Fisher, Hughes and coauthors on agrarian invariants and $\ell^2$-Betti numbers of virtually RFRS groups, give new vanishing criteria in degree 1 for large classes of groups *(frontier — verify)*.
 - **Coxeter/flag-complex combinatorics.** Charney–Davis in dimension 3 (flag triangulations of $S^3$) remains the crisp equivalent target; work on $\gamma$-vectors and Gal's conjecture is the combinatorial front.
 - **Groups:** Bonn/Münster ($L^2$-invariants school around Lück), Illinois–Chicago and Michigan State (Schreve, Okun), MPIM Bonn (Avramidi), Oxford (Kielak, Hughes, Fisher), Ohio State (Davis).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kirstein et al. (2025) on *Some problems and conjectures about 𝐿²-invariants* ([DOI](https://doi.org/10.1090/conm/816/16349)).
 
 ## 8. Future Work
 
@@ -130,6 +133,7 @@ The gap is a **single closed aspherical 4-manifold with no extra structure**. Pr
 - **[SOTA]** G. Avramidi, B. Okun, K. Schreve. *Mod p and torsion homology growth in nonpositive curvature.* Invent. Math. 226 (2021), 711–723. [DOI](https://doi.org/10.1007/s00222-021-01057-x)
 - **[Survey / Book]** W. Lück. *$L^2$-Invariants: Theory and Applications to Geometry and K-Theory.* Ergebnisse der Mathematik 44, Springer, 2002.
 - **[Survey / Book]** M. W. Davis. *The Geometry and Topology of Coxeter Groups.* London Math. Soc. Monographs 32, Princeton Univ. Press, 2008.
+- **[SOTA]** Dominik Kirstein, Christian Kremer, Wolfgang Lück. *Some problems and conjectures about 𝐿²-invariants.* 2025. — [DOI](https://doi.org/10.1090/conm/816/16349)
 
 ## 10. Worked Example / Concrete Special Case
 

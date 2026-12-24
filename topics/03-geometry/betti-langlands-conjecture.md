@@ -4,10 +4,11 @@ title: "Betti Langlands Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Betti Langlands Conjecture
@@ -79,13 +80,15 @@ Proven: the torus case, genus $0$ (unpunctured and the $3$-punctured $\mathrm{SL
 
 Missing: a Betti object $\mathcal{W} \in \mathrm{Shv}_{\mathcal{N}}(\mathrm{Bun}_G)$ that (i) generates the category under the spectral action and (ii) has endomorphisms $\mathrm{End}(\mathcal{W}) \simeq \mathcal{O}(\mathrm{Loc}_{G^\vee}(X))$. Given Nadler–Yun's action, the conjecture reduces exactly to producing such a $\mathcal{W}$ and proving these two properties. Every known construction of $\mathcal{W}$ imports the exponential sheaf and therefore lives in the de Rham world. Bridging that step — either by a genuinely topological Whittaker model, or by proving a singular-support-compatible Riemann–Hilbert theorem on $\mathrm{Bun}_G$ — is the barrier.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Austin/Berkeley/MIT (Ben-Zvi, Nadler, Yun).** TQFT formulation: realizing both sides as values of a $3$d/$4$d topological field theory, with the mapping class group action and cutting-and-gluing along pairs of pants as the organizing principle.
 - **Skein theory and quantum character varieties** (Gunningham, Jordan, Safronov). The finiteness of skein modules (Gunningham–Jordan–Safronov, Invent. Math. 232, 2023) supplies the quantum/$A$-model side that the Betti conjecture predicts; deformation quantization of $\mathrm{Loc}_{G^\vee}$ is the natural home for the mapping class group symmetry.
 - **Transport from de Rham.** Following the 2024 de Rham proof, several groups are attempting a categorical Riemann–Hilbert comparison respecting nilpotent singular support *(frontier — verify)*.
 - **Relative and arithmetic analogues.** Ben-Zvi–Sakellaridis–Venkatesh's relative Langlands duality and Zhu's categorical local Langlands programme both use Betti-style spectral stacks; results there feed constraints back into the global Betti statement.
 - **Cohomological Hall / Donaldson–Thomas methods** applied to character stacks give independent computations of $\mathrm{IndCoh}_{\mathcal{N}}(\mathrm{Loc}_{G^\vee})$ in low genus *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Færgeman et al. (2025) on *Non-vanishing of geometric Whittaker coefficients for reductive groups* ([DOI](https://doi.org/10.1090/jams/1051)); and Jordan (2024) on *Langlands duality for skein modules of 3-manifolds* ([DOI](https://doi.org/10.1090/pspum/107/01948)).
 
 ## 8. Future Work
 
@@ -97,7 +100,7 @@ Missing: a Betti object $\mathcal{W} \in \mathrm{Shv}_{\mathcal{N}}(\mathrm{Bun}
 
 ## 9. Key References
 
-- **[Foundational]** D. Ben-Zvi, D. Nadler. *Betti Geometric Langlands.* In *Algebraic Geometry: Salt Lake City 2015*, Proc. Sympos. Pure Math. 97.2, American Mathematical Society, 2018.
+- **[Foundational]** D. Ben-Zvi, D. Nadler. *Betti Geometric Langlands.* In *Algebraic Geometry: Salt Lake City 2015*, Proc. Sympos. Pure Math. 97.2, American Mathematical Society, 2018. [DOI](https://doi.org/10.1090/pspum/097.2/01698)
 - **[Foundational]** D. Arinkin, D. Gaitsgory. *Singular support of coherent sheaves and the geometric Langlands conjecture.* Selecta Mathematica 21 (2015), 1–199. [DOI](https://doi.org/10.1007/s00029-014-0167-5)
 - **[Foundational]** A. Kapustin, E. Witten. *Electric-magnetic duality and the geometric Langlands program.* Communications in Number Theory and Physics 1 (2007), 1–236. [DOI](https://doi.org/10.4310/cntp.2007.v1.n1.a1)
 - **[SOTA]** D. Nadler, Z. Yun. *Spectral action in Betti geometric Langlands.* Israel Journal of Mathematics 232 (2019), 299–349. [DOI](https://doi.org/10.1007/s11856-019-1871-9)
@@ -108,6 +111,8 @@ Missing: a Betti object $\mathcal{W} \in \mathrm{Shv}_{\mathcal{N}}(\mathrm{Bun}
 - **[Related]** S. Gunningham, D. Jordan, P. Safronov. *The finiteness conjecture for skein modules.* Inventiones mathematicae 232 (2023), 301–363. [DOI](https://doi.org/10.1007/s00222-022-01167-0)
 - **[Survey]** I. Mirković, K. Vilonen. *Geometric Langlands duality and representations of algebraic groups over commutative rings.* Annals of Mathematics 166 (2007), 95–143. [DOI](https://doi.org/10.4007/annals.2007.166.95)
 - **[Survey]** O. Gabber, F. Loeser. *Faisceaux pervers $\ell$-adiques sur un tore.* Duke Mathematical Journal 83 (1996), 501–606. [DOI](https://doi.org/10.1215/s0012-7094-96-08317-9)
+- **[SOTA]** Joakim Færgeman, Sam Raskin. *Non-vanishing of geometric Whittaker coefficients for reductive groups.* 2025. — [DOI](https://doi.org/10.1090/jams/1051)
+- **[SOTA]** David A. Jordan. *Langlands duality for skein modules of 3-manifolds.* 2024. — [DOI](https://doi.org/10.1090/pspum/107/01948)
 
 ## 10. Worked Example / Concrete Special Case
 

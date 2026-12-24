@@ -4,10 +4,11 @@ title: "Phase Transition in the Majority Voter Model on Random Graphs"
 topic: 09-probability
 status: empirically-supported
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Phase Transition in the Majority Voter Model on Random Graphs
@@ -79,13 +80,15 @@ Proven: (i) the $q=0$ deterministic problem down to $p \sim n^{-1/2}$; (ii) the 
 
 The precise missing step is a **timescale-separation theorem**: show that for $q<q_c(d)$ the MVM on a random $d$-regular graph started from all-$+$ has $\mathbb{P}\big(M_n(t)>\varepsilon\big)\to1$ for all $t \le e^{cn}$, i.e. an exponential-in-$n$ lower bound on the tunnelling time between the two ordered phases, together with a matching disordered-phase mixing bound $t_{\mathrm{mix}}=O(n\log n)$ for $q>q_c(d)$. For reversible dynamics this is done by bounding the Cheeger constant of the stationary measure; without reversibility one needs either (a) an isoperimetric bound on a non-Gibbsian stationary measure, or (b) a genuinely dynamic contour/percolation argument on the random graph. Neither exists.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Sparse-regime majority dynamics.** Follow-ups to Chakraborti–Kim–Lee–Tran on lowering the unanimity threshold from $\lambda n^{-1/2}$ toward $n^{-1/2}$ and on the structure of absorbing states for $p = c/n$ (Korea/IBS discrete mathematics group; Vu's group at Yale). *(frontier — verify)*
 - **Non-reversible metastability.** Adaptation of potential-theoretic metastability (Bovier–den Hollander) and of Landim's martingale approach to non-reversible mean-field-like chains, applied to majority-type flip rates on the configuration model. *(frontier — verify)*
 - **Hydrodynamic/kinetic limits on graphons.** Dense-graph limits where the MVM's mean-field ODE $\dot m = -m + (1-2q)F(m)$ is derived rigorously; sparse extensions remain open.
 - **Statistical-physics refinements.** Heterogeneous pair approximation and cluster-variational methods giving $q_c$ estimates on scale-free and modular graphs; degree-heterogeneous MVM where $q_c\to 1/2$ when $\mathbb{E}[D^2]=\infty$.
 - **Algorithmic/social-choice side.** Sample complexity of "power of few" bribing results and their extension to noisy dynamics; connections to community detection where majority dynamics is used as a cheap label-propagation primitive.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Caldarelli et al. (2026) on *The physics of news, rumors, and opinions* ([DOI](https://doi.org/10.1016/j.physrep.2026.05.002)); and Peralta et al. (2025) on *Opinion dynamics in social networks: from models to data* ([DOI](https://doi.org/10.4337/9781802207309.00042)).
 
 ## 8. Future Work
 
@@ -98,24 +101,26 @@ The precise missing step is a **timescale-separation theorem**: show that for $q
 
 ## 9. Key References
 
-- **[Foundational]** P. Clifford and A. Sudbury. *A model for spatial conflict.* Biometrika 60(3):581–588, 1973.
-- **[Foundational]** R. Holley and T. M. Liggett. *Ergodic theorems for weakly interacting infinite systems and the voter model.* Annals of Probability 3(4):643–663, 1975.
-- **[Foundational]** T. M. Liggett. *Interacting Particle Systems.* Springer, 1985.
-- **[Foundational]** E. Goles and J. Olivos. *Periodic behaviour of generalized threshold functions.* Discrete Mathematics 30(2):187–189, 1980.
+- **[Foundational]** P. Clifford and A. Sudbury. *A model for spatial conflict.* Biometrika 60(3):581–588, 1973. [DOI](https://doi.org/10.1093/biomet/60.3.581)
+- **[Foundational]** R. Holley and T. M. Liggett. *Ergodic theorems for weakly interacting infinite systems and the voter model.* Annals of Probability 3(4):643–663, 1975. [DOI](https://doi.org/10.1214/aop/1176996306)
+- **[Foundational]** T. M. Liggett. *Interacting Particle Systems.* Springer, 1985. [DOI](https://doi.org/10.1007/978-1-4613-8542-4)
+- **[Foundational]** E. Goles and J. Olivos. *Periodic behaviour of generalized threshold functions.* Discrete Mathematics 30(2):187–189, 1980. [DOI](https://doi.org/10.1016/0012-365x(80)90121-1)
 - **[Foundational]** M. J. de Oliveira. *Isotropic majority-vote model on a square lattice.* Journal of Statistical Physics 66(1–2):273–281, 1992.
-- **[Numerical]** P. R. A. Campos, V. M. de Oliveira, F. G. B. Moreira. *Small-world effects in the majority-vote model.* Physical Review E 67:026104, 2003.
-- **[Numerical]** L. F. C. Pereira and F. G. B. Moreira. *Majority-vote model on random graphs.* Physical Review E 71:016123, 2005.
+- **[Numerical]** P. R. A. Campos, V. M. de Oliveira, F. G. B. Moreira. *Small-world effects in the majority-vote model.* Physical Review E 67:026104, 2003. [DOI](https://doi.org/10.1103/physreve.67.026104)
+- **[Numerical]** L. F. C. Pereira and F. G. B. Moreira. *Majority-vote model on random graphs.* Physical Review E 71:016123, 2005. [DOI](https://doi.org/10.1103/physreve.71.016123)
 - **[Numerical]** F. W. S. Lima. *Majority-vote on directed Barabási–Albert networks.* International Journal of Modern Physics C 17(9):1257–1265, 2006.
-- **[SOTA / Recent]** I. Benjamini, S.-O. Chan, R. O'Donnell, O. Tamuz, L.-Y. Tan. *Convergence, unanimity and disagreement in majority dynamics on unimodular graphs and random graphs.* Stochastic Processes and their Applications 126(9):2719–2733, 2016.
+- **[SOTA / Recent]** I. Benjamini, S.-O. Chan, R. O'Donnell, O. Tamuz, L.-Y. Tan. *Convergence, unanimity and disagreement in majority dynamics on unimodular graphs and random graphs.* Stochastic Processes and their Applications 126(9):2719–2733, 2016. [DOI](https://doi.org/10.1016/j.spa.2016.02.015)
 - **[SOTA / Recent]** N. Fountoulakis, M. Kang, T. Makai. *Resolution of a conjecture on majority dynamics: rapid stabilization in dense random graphs.* Random Structures & Algorithms 57(4):1134–1156, 2020.
 - **[SOTA / Recent]** L. Tran and V. Vu. *Reaching a consensus on random networks: the power of few.* APPROX/RANDOM 2020, LIPIcs vol. 176, art. 20.
-- **[SOTA / Recent]** R. Berkowitz and P. Devlin. *Central limit theorem for majority dynamics: bribing three voters suffices.* Stochastic Processes and their Applications 146:187–206, 2022.
-- **[SOTA / Recent]** D. Chakraborti, J. H. Kim, J. Lee, T. Tran. *Majority dynamics on sparse random graphs.* Random Structures & Algorithms 63(1):171–191, 2023.
+- **[SOTA / Recent]** R. Berkowitz and P. Devlin. *Central limit theorem for majority dynamics: bribing three voters suffices.* Stochastic Processes and their Applications 146:187–206, 2022. [DOI](https://doi.org/10.1016/j.spa.2022.01.010)
+- **[SOTA / Recent]** D. Chakraborti, J. H. Kim, J. Lee, T. Tran. *Majority dynamics on sparse random graphs.* Random Structures & Algorithms 63(1):171–191, 2023. [DOI](https://doi.org/10.1002/rsa.21139)
 - **[SOTA / Recent]** A. N. Zehmakan. *Opinion forming in Erdős–Rényi random graph and expanders.* Discrete Applied Mathematics 277:280–290, 2020.
-- **[Comparison]** A. Dembo and A. Montanari. *Ising models on locally tree-like graphs.* Annals of Applied Probability 20(2):565–592, 2010.
-- **[Comparison]** A. Dembo, A. Montanari, N. Sun. *Factor models on locally tree-like graphs.* Annals of Probability 41(6):4162–4213, 2013.
-- **[Survey]** C. Castellano, S. Fortunato, V. Loreto. *Statistical physics of social dynamics.* Reviews of Modern Physics 81(2):591–646, 2009.
-- **[Survey]** E. Mossel, J. Neeman, O. Tamuz. *Majority dynamics and aggregation of information in social networks.* Autonomous Agents and Multi-Agent Systems 28(3):408–429, 2014.
+- **[Comparison]** A. Dembo and A. Montanari. *Ising models on locally tree-like graphs.* Annals of Applied Probability 20(2):565–592, 2010. [DOI](https://doi.org/10.1214/09-aap627)
+- **[Comparison]** A. Dembo, A. Montanari, N. Sun. *Factor models on locally tree-like graphs.* Annals of Probability 41(6):4162–4213, 2013. [DOI](https://doi.org/10.1214/12-aop828)
+- **[Survey]** C. Castellano, S. Fortunato, V. Loreto. *Statistical physics of social dynamics.* Reviews of Modern Physics 81(2):591–646, 2009. [DOI](https://doi.org/10.1103/revmodphys.81.591)
+- **[Survey]** E. Mossel, J. Neeman, O. Tamuz. *Majority dynamics and aggregation of information in social networks.* Autonomous Agents and Multi-Agent Systems 28(3):408–429, 2014. [DOI](https://doi.org/10.1007/s10458-013-9230-4)
+- **[SOTA]** Guido Caldarelli, Oriol Artime, et al.. *The physics of news, rumors, and opinions.* 2026. — [DOI](https://doi.org/10.1016/j.physrep.2026.05.002)
+- **[SOTA]** Antonio F. Peralta, János Kertész, Gerardo Íñiguez. *Opinion dynamics in social networks: from models to data.* 2025. — [DOI](https://doi.org/10.4337/9781802207309.00042)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Novikov Conjecture Analysis"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Novikov Conjecture Analysis
@@ -104,13 +105,15 @@ The general statement quantifies over **all** countable groups. The exact barrie
 
 Concretely: no technique currently applies to a Gromov monster group $\Gamma_{\mathrm{mon}}$ containing an expander *and* having property (T). Whether the Novikov conjecture holds for such $\Gamma$ is the sharpest open instance.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Controlled/quantitative $K$-theory.** Oyono-Oyono–Yu's quantitative $K$-theory localizes assembly at finite scales, aiming to prove rational injectivity from *sequences* of partial embeddings rather than a global one. Extensions to groups of "finite decomposition complexity" (Guentner–Tessera–Yu) continue.
 - **Warped cones and expanders.** Ongoing work relates coarse non-embeddability of warped cones over (T) actions to failures of coarse Baum–Connes, sharpening exactly which parts of the machinery break *(frontier — verify)*.
 - **Farrell–Jones program.** Bartels–Lück–Reich-style flow-space methods now cover mapping class groups, $\mathrm{GL}_n(\mathbb{Z})$, and normally poly-free groups; each new case yields Novikov as a corollary. Groups: Münster (Bartels, Lück), Bonn, Vanderbilt (Yu), Texas A&M, IMJ-PRG (Skandalis, Lafforgue).
 - **Higher index theory for non-cocompact and singular settings** — Roe algebras on manifolds with boundary, index theory on stratified spaces (Albin, Piazza, Zenobi) — extending higher signatures beyond closed manifolds.
 - **Coarse median / hierarchically hyperbolic groups.** Finite asymptotic dimension for HHGs (Behrstock–Hagen–Sisto) puts new classes into Yu's 1998 theorem *(frontier — verify for the full HHG class)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Guentner et al. (2024) on *Dynamical complexity and controlled operator K-Theory* ([DOI](https://doi.org/10.24033/ast.1224)); and Horbez et al. (2026) on *Boundary amenability and measure equivalence rigidity among two-dimensional Artin groups of hyperbolic type* ([DOI](https://doi.org/10.4310/cjm.261126024749)).
 
 ## 8. Future Work
 
@@ -136,10 +139,12 @@ Concretely: no technique currently applies to a Gromov monster group $\Gamma_{\m
 - **[SOTA]** E. Guentner, N. Higson, S. Weinberger. *The Novikov conjecture for linear groups.* Publications Mathématiques de l'IHÉS 101 (2005), 243–268. [DOI](https://doi.org/10.1007/s10240-005-0030-5)
 - **[SOTA]** A. Bartels, W. Lück. *The Borel conjecture for hyperbolic and CAT(0)-groups.* Annals of Mathematics 175 (2012), 631–689. [DOI](https://doi.org/10.4007/annals.2012.175.2.5)
 - **[Counterexamples]** N. Higson, V. Lafforgue, G. Skandalis. *Counterexamples to the Baum–Connes conjecture.* Geometric and Functional Analysis 12 (2002), 330–354. [DOI](https://doi.org/10.1007/s00039-002-8249-5)
-- **[Counterexamples]** M. Gromov. *Random walk in random groups.* Geometric and Functional Analysis 13 (2003), 73–146.
-- **[Survey]** S. Ferry, A. Ranicki, J. Rosenberg (eds.). *Novikov Conjectures, Index Theorems and Rigidity*, Vols. 1–2. LMS Lecture Note Series 226–227, Cambridge University Press, 1995.
+- **[Counterexamples]** M. Gromov. *Random walk in random groups.* Geometric and Functional Analysis 13 (2003), 73–146. [DOI](https://doi.org/10.1007/s000390300002)
+- **[Survey]** S. Ferry, A. Ranicki, J. Rosenberg (eds.). *Novikov Conjectures, Index Theorems and Rigidity*, Vols. 1–2. LMS Lecture Note Series 226–227, Cambridge University Press, 1995. [DOI](https://doi.org/10.1017/cbo9780511629365)
 - **[Survey]** W. Lück, H. Reich. *The Baum–Connes and the Farrell–Jones conjectures in K- and L-theory.* In *Handbook of K-theory*, Springer, 2005, 703–842. [DOI](https://doi.org/10.1007/978-3-540-27855-9_15)
 - **[Survey]** N. Higson, J. Roe. *Analytic K-Homology.* Oxford University Press, 2000.
+- **[SOTA]** Erik Guentner, Rufus Willett, Guoliang Yu. *Dynamical complexity and controlled operator K-Theory.* 2024. — [DOI](https://doi.org/10.24033/ast.1224)
+- **[SOTA]** Camille Horbez, Jingyin Huang. *Boundary amenability and measure equivalence rigidity among two-dimensional Artin groups of hyperbolic type.* 2026. — [DOI](https://doi.org/10.4310/cjm.261126024749)
 
 ## 10. Worked Example / Concrete Special Case
 

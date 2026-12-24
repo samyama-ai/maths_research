@@ -4,10 +4,11 @@ title: "Benjamini–Schramm Conjecture on Percolation Below the Uniqueness Thres
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Benjamini–Schramm Conjecture on Percolation Below the Uniqueness Threshold
@@ -95,13 +96,15 @@ $$\iota_E(G)>0 \ \Longrightarrow\ \exists\, p>p_c(G)\ \text{with}\ \mathbb{P}_p[
 
 for **unimodular, one-ended, non-hyperbolic** $G$. Concretely: exhibit at some $p>p_c$ either (i) a $\Gamma$-invariant percolation with infinitely many infinite clusters dominated by $\mathbb{P}_p$, or (ii) a quantitative decay $\sum_x \tau_p(o,x)^2 < \infty$-type condition surviving past $p_c$. The Pak–Smirnova-Nagnibeda theorem shows the obstruction is not group-theoretic but **generating-set dependent**: one must transport nonuniqueness from a good generating set to an arbitrary one, and no such transport principle exists — $p_c$ and $p_u$ are not quasi-isometry invariants.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Hutchcroft's programme (Caltech).** Extending the nonunimodular/hyperbolic techniques: relative isoperimetry, anchored expansion, and two-point-function differential inequalities. Recent work on locality of $p_c$ and on percolation for graphs with "enough" hyperbolic directions.
 - **Measured group theory bridge.** Gaboriau–Lyons (Invent. Math. 2009) used the nonuniqueness phase (via Pak–Smirnova-Nagnibeda's good generating set) to solve von Neumann's problem measurably. Conversely, cost/$\ell^2$-Betti-number invariants are being probed as certificates for $p_c<p_u$ — a group with first $\ell^2$-Betti number $\beta_1^{(2)}>0$ has free uniform spanning forest with infinitely many trees, which is a nonuniqueness-type statement. Whether $\beta_1^{(2)}>0$ implies $p_c<p_u$ in every Cayley graph remains open *(frontier — verify)*.
 - **Kazhdan groups.** Hutchcroft–Pete, *Kazhdan groups have cost one* (Invent. Math. 2020), used invariant percolation to settle Gaboriau's cost question; the analogous "cheap" invariant subgraphs are being reused to attack $p_u$ bounds for property (T) lattices *(frontier — verify)*.
 - **Random-cluster and long-range analogues.** Nonuniqueness phases for FK-percolation and for long-range models on nonamenable groups, where continuity/discontinuity of the phase transition interacts with $p_u$.
 - **Groups:** Caltech (Hutchcroft), Rényi Institute (Pete, Timár), Indiana (Lyons), Weizmann/Tel Aviv (Benjamini), Geneva (Smirnova-Nagnibeda).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Grimmett et al. (2024) on *Hyperbolic Site Percolation* ([DOI](https://doi.org/10.1002/rsa.21262)); and Hutchcroft et al. (2024) on *Non-triviality of the phase transition for percolation on finite transitive graphs* ([DOI](https://doi.org/10.4171/jems/1453)).
 
 ## 8. Future Work
 
@@ -114,24 +117,26 @@ for **unimodular, one-ended, non-hyperbolic** $G$. Concretely: exhibit at some $
 ## 9. Key References
 
 - **[Foundational]** I. Benjamini, O. Schramm. *Percolation beyond $\mathbb{Z}^d$, many questions and a few answers.* Electronic Communications in Probability 1 (1996), 71–82.
-- **[Foundational]** R. M. Burton, M. Keane. *Density and uniqueness in percolation.* Communications in Mathematical Physics 121 (1989), 501–505.
-- **[Foundational]** C. M. Newman, L. S. Schulman. *Infinite clusters in percolation models.* Journal of Statistical Physics 26 (1981), 613–628.
+- **[Foundational]** R. M. Burton, M. Keane. *Density and uniqueness in percolation.* Communications in Mathematical Physics 121 (1989), 501–505. [DOI](https://doi.org/10.1007/bf01217735)
+- **[Foundational]** C. M. Newman, L. S. Schulman. *Infinite clusters in percolation models.* Journal of Statistical Physics 26 (1981), 613–628. [DOI](https://doi.org/10.1007/bf01011437)
 - **[Foundational]** G. Grimmett, C. M. Newman. *Percolation in $\infty+1$ dimensions.* In *Disorder in Physical Systems*, Oxford University Press, 1990, 167–190.
-- **[Foundational]** I. Benjamini, R. Lyons, Y. Peres, O. Schramm. *Group-invariant percolation on graphs.* Geometric and Functional Analysis 9 (1999), 29–66.
-- **[Foundational]** I. Benjamini, R. Lyons, Y. Peres, O. Schramm. *Critical percolation on any nonamenable group has no infinite clusters.* Annals of Probability 27 (1999), 1347–1356.
-- **[Foundational]** O. Häggström, Y. Peres. *Monotonicity of uniqueness for percolation on Cayley graphs: all infinite clusters are born simultaneously.* Probability Theory and Related Fields 113 (1999), 273–285.
-- **[Foundational]** R. H. Schonmann. *Stability of infinite clusters in supercritical percolation.* Probability Theory and Related Fields 113 (1999), 287–300.
+- **[Foundational]** I. Benjamini, R. Lyons, Y. Peres, O. Schramm. *Group-invariant percolation on graphs.* Geometric and Functional Analysis 9 (1999), 29–66. [DOI](https://doi.org/10.1007/s000390050080)
+- **[Foundational]** I. Benjamini, R. Lyons, Y. Peres, O. Schramm. *Critical percolation on any nonamenable group has no infinite clusters.* Annals of Probability 27 (1999), 1347–1356. [DOI](https://doi.org/10.1214/aop/1022677450)
+- **[Foundational]** O. Häggström, Y. Peres. *Monotonicity of uniqueness for percolation on Cayley graphs: all infinite clusters are born simultaneously.* Probability Theory and Related Fields 113 (1999), 273–285. [DOI](https://doi.org/10.1007/s004400050208)
+- **[Foundational]** R. H. Schonmann. *Stability of infinite clusters in supercritical percolation.* Probability Theory and Related Fields 113 (1999), 287–300. [DOI](https://doi.org/10.1007/s004400050209)
 - **[Foundational]** R. Lyons, O. Schramm. *Indistinguishability of percolation clusters.* Annals of Probability 27 (1999), 1809–1836.
-- **[Partial results]** S. P. Lalley. *Percolation on Fuchsian groups.* Annales de l'Institut Henri Poincaré, Probabilités et Statistiques 34 (1998), 151–177.
-- **[Partial results]** I. Pak, T. Smirnova-Nagnibeda. *On non-uniqueness of percolation on nonamenable Cayley graphs.* Comptes Rendus de l'Académie des Sciences Paris, Série I 330 (2000), 495–500.
-- **[Partial results]** I. Benjamini, O. Schramm. *Percolation in the hyperbolic plane.* Journal of the American Mathematical Society 14 (2001), 487–507.
-- **[Partial results]** R. H. Schonmann. *Multiplicity of phase transitions and mean-field criticality on highly non-amenable graphs.* Communications in Mathematical Physics 219 (2001), 271–322.
-- **[SOTA / Recent]** T. Hutchcroft. *Nonuniqueness and mean-field criticality for percolation on nonunimodular transitive graphs.* Journal of the American Mathematical Society 33 (2020), 1101–1165.
+- **[Partial results]** S. P. Lalley. *Percolation on Fuchsian groups.* Annales de l'Institut Henri Poincaré, Probabilités et Statistiques 34 (1998), 151–177. [DOI](https://doi.org/10.1016/s0246-0203(98)80022-8)
+- **[Partial results]** I. Pak, T. Smirnova-Nagnibeda. *On non-uniqueness of percolation on nonamenable Cayley graphs.* Comptes Rendus de l'Académie des Sciences Paris, Série I 330 (2000), 495–500. [DOI](https://doi.org/10.1016/s0764-4442(00)00211-1)
+- **[Partial results]** I. Benjamini, O. Schramm. *Percolation in the hyperbolic plane.* Journal of the American Mathematical Society 14 (2001), 487–507. [DOI](https://doi.org/10.1090/s0894-0347-00-00362-3)
+- **[Partial results]** R. H. Schonmann. *Multiplicity of phase transitions and mean-field criticality on highly non-amenable graphs.* Communications in Mathematical Physics 219 (2001), 271–322. [DOI](https://doi.org/10.1007/s002200100417)
+- **[SOTA / Recent]** T. Hutchcroft. *Nonuniqueness and mean-field criticality for percolation on nonunimodular transitive graphs.* Journal of the American Mathematical Society 33 (2020), 1101–1165. [DOI](https://doi.org/10.1090/jams/953)
 - **[SOTA / Recent]** T. Hutchcroft. *Percolation on hyperbolic groups.* Geometric and Functional Analysis, 2020.
 - **[SOTA / Recent]** T. Hutchcroft, G. Pete. *Kazhdan groups have cost one.* Inventiones Mathematicae 221 (2020), 873–891.
-- **[SOTA / Recent]** H. Duminil-Copin, S. Goswami, A. Raoufi, F. Severo, A. Yadin. *Existence of phase transition for percolation using the Gaussian free field.* Duke Mathematical Journal 169 (2020), 3539–3563.
-- **[Related]** D. Gaboriau, R. Lyons. *A measurable-group-theoretic solution to von Neumann's problem.* Inventiones Mathematicae 177 (2009), 533–540.
-- **[Survey / Book]** R. Lyons, Y. Peres. *Probability on Trees and Networks.* Cambridge University Press, 2016 (Chapters 7–8).
+- **[SOTA / Recent]** H. Duminil-Copin, S. Goswami, A. Raoufi, F. Severo, A. Yadin. *Existence of phase transition for percolation using the Gaussian free field.* Duke Mathematical Journal 169 (2020), 3539–3563. [DOI](https://doi.org/10.1215/00127094-2020-0036)
+- **[Related]** D. Gaboriau, R. Lyons. *A measurable-group-theoretic solution to von Neumann's problem.* Inventiones Mathematicae 177 (2009), 533–540. [DOI](https://doi.org/10.1007/s00222-009-0187-5)
+- **[Survey / Book]** R. Lyons, Y. Peres. *Probability on Trees and Networks.* Cambridge University Press, 2016 (Chapters 7–8). [DOI](https://doi.org/10.1017/9781316672815)
+- **[SOTA]** Geoffrey Grimmett, Zhongyang Li. *Hyperbolic Site Percolation.* 2024. — [DOI](https://doi.org/10.1002/rsa.21262)
+- **[SOTA]** Tom Hutchcroft, Matthew C. H. Tointon. *Non-triviality of the phase transition for percolation on finite transitive graphs.* 2024. — [DOI](https://doi.org/10.4171/jems/1453)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Property P Conjecture"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Property P Conjecture
@@ -81,12 +82,14 @@ For Property P itself the gap is closed. What remains open is the quantitative s
 - **Strong Property P.** Whether every nontrivial surgery on every nontrivial non-torus knot has infinite non-cyclic $\pi_1$ is proved only for restricted families (alternating, most Montesinos).
 - **Generalized Property R** (Kirby Problem 1.82): if surgery on an $n$-component link $L$ with framing $0$ yields $\\#^n(S^1\times S^2)$, is $L$ handle-slide equivalent to the $n$-component unlink? Open for $n \ge 2$; equivalent formulations connect to the smooth $4$-dimensional Poincaré conjecture.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Instanton-theoretic $SU(2)$ representation counts.** Baldwin–Sivek and Sivek–Zentner develop framed/sutured instanton homology to classify $SU(2)$-cyclic and $SU(2)$-abelian surgeries; Sivek–Zentner's pillowcase-holonomy method (J. Differential Geom., 2021) constrains the set of $SU(2)$-cyclic slopes of a knot to at most two rationals in many cases. *(frontier — verify: extensions to all hyperbolic knots.)*
 - **$SL(2,\mathbb{C})$ analogues.** Zentner (J. LMS, 2017) proved every integer homology $3$-sphere other than $S^3$ has an irreducible $SL(2,\mathbb{C})$ representation of $\pi_1$; the $SU(2)$ version for all homology spheres is open.
 - **Generalized Property R.** Gompf–Scharlemann–Thompson and later Manolescu–Piccirillo test candidate counterexamples arising from $R$-links; several proposed exotic $4$-spheres have been eliminated. *(frontier — verify.)*
 - **Groups.** Kronheimer–Mrowka (MIT/Cambridge), Baldwin (Boston College), Sivek (Imperial), Zentner (Regensburg), Hedden, Hom, Manolescu, and the Warwick/Regensburg low-dimensional topology programmes.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Baldwin et al. (2024) on *Small Dehn surgery and SU(2)* ([DOI](https://doi.org/10.2140/gt.2024.28.1891)); and Dunfield et al. (2025) on *A unified Casson–Lin invariant for the real forms of SL(2)* ([DOI](https://doi.org/10.2140/gt.2025.29.4055)).
 
 ## 8. Future Work
 
@@ -98,7 +101,7 @@ For Property P itself the gap is closed. What remains open is the quantitative s
 ## 9. Key References
 
 - **[Foundational]** R. H. Bing and J. M. Martin. *Cubes with knotted holes.* Transactions of the American Mathematical Society 155 (1971), 217–231. [DOI](https://doi.org/10.1090/s0002-9947-1971-0278287-4)
-- **[Foundational]** M. Culler, C. McA. Gordon, J. Luecke, P. B. Shalen. *Dehn surgery on knots.* Annals of Mathematics 125 (1987), 237–300.
+- **[Foundational]** M. Culler, C. McA. Gordon, J. Luecke, P. B. Shalen. *Dehn surgery on knots.* Annals of Mathematics 125 (1987), 237–300. [DOI](https://doi.org/10.2307/1971311)
 - **[Foundational]** D. Gabai. *Foliations and the topology of 3-manifolds. III.* Journal of Differential Geometry 26 (1987), 479–536. [DOI](https://doi.org/10.4310/jdg/1214441488)
 - **[Foundational]** C. McA. Gordon and J. Luecke. *Knots are determined by their complements.* Journal of the American Mathematical Society 2 (1989), 371–415. [DOI](https://doi.org/10.1090/s0273-0979-1989-15706-6)
 - **[SOTA]** P. B. Kronheimer and T. S. Mrowka. *Witten's conjecture and Property P.* Geometry & Topology 8 (2004), 295–310.
@@ -111,6 +114,8 @@ For Property P itself the gap is closed. What remains open is the quantitative s
 - **[Survey]** R. Kirby (ed.). *Problems in low-dimensional topology.* In *Geometric Topology* (AMS/IP Studies in Advanced Mathematics 2.2), 1997. [DOI](https://doi.org/10.1090/amsip/002.2/02)
 - **[Background]** Y. Eliashberg and W. Thurston. *Confoliations.* University Lecture Series 13, AMS, 1998. [DOI](https://doi.org/10.1090/ulect/013)
 - **[Background]** S. Akbulut and J. McCarthy. *Casson's Invariant for Oriented Homology 3-Spheres: An Exposition.* Mathematical Notes 36, Princeton University Press, 1990.
+- **[SOTA]** John A. Baldwin, Zhenkun Li, et al.. *Small Dehn surgery and SU(2).* 2024. — [DOI](https://doi.org/10.2140/gt.2024.28.1891)
+- **[SOTA]** Nathan M. Dunfield, Jacob Rasmussen. *A unified Casson–Lin invariant for the real forms of SL(2).* 2025. — [DOI](https://doi.org/10.2140/gt.2025.29.4055)
 
 ## 10. Worked Example / Concrete Special Case
 

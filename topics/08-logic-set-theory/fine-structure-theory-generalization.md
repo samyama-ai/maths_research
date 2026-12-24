@@ -4,10 +4,11 @@ title: "Fine Structure Theory Generalization"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Fine Structure Theory Generalization to Large Cardinals
@@ -76,11 +77,11 @@ Leading mathematicians propose several open research pathways:
 
 ## 9. Key References
 
-- **[Foundational]** Jensen, R. B. *The Fine Structure of the Constructible Hierarchy*. Annals of Mathematical Logic, 4(3), 229-308, 1972.
-- **[Foundational]** Mitchell, W. J., & Steel, J. R. *Fine Structure and Iteration Trees*. Lecture Notes in Logic, Springer-Verlag, 1994.
-- **[SOTA / Recent]** Woodin, W. H. *In search of Ultimate-L: The 19th Midrasha Mathematicae Lectures*. Bulletin of Symbolic Logic, 23(1), 1-109, 2017.
+- **[Foundational]** Jensen, R. B. *The Fine Structure of the Constructible Hierarchy*. Annals of Mathematical Logic, 4(3), 229-308, 1972. [DOI](https://doi.org/10.1016/0003-4843(72)90008-3)
+- **[Foundational]** Mitchell, W. J., & Steel, J. R. *Fine Structure and Iteration Trees*. Lecture Notes in Logic, Springer-Verlag, 1994. [DOI](https://doi.org/10.1007/978-3-662-21903-4)
+- **[SOTA / Recent]** Woodin, W. H. *In search of Ultimate-L: The 19th Midrasha Mathematicae Lectures*. Bulletin of Symbolic Logic, 23(1), 1-109, 2017. [DOI](https://doi.org/10.1017/bsl.2016.34)
 - **[SOTA / Recent]** Sargsyan, G., & Trang, N. *Non-tame Mouse from a Tame Pointclass*. Journal of Mathematical Logic, 14(01), 2014.
-- **[Survey]** Zeman, M. *Inner Models and Large Cardinals*. De Gruyter Series in Logic and Its Applications, 2002.
+- **[Survey]** Zeman, M. *Inner Models and Large Cardinals*. De Gruyter Series in Logic and Its Applications, 2002. [DOI](https://doi.org/10.1515/9783110857818)
 
 ## 10. Worked Example / Concrete Special Case
 

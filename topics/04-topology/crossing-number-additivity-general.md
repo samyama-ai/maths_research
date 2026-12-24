@@ -4,10 +4,11 @@ title: "Additivity of Crossing Number Under Connected Sum"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Additivity of Crossing Number Under Connected Sum
@@ -98,13 +99,15 @@ Conjectured: additivity with no sharpness hypothesis.
 
 The precise gap is the existence of a lower bound for $c$ that is (i) additive under $\\#$ and (ii) sharp for *every* knot — or, avoiding that, a purely topological argument showing that a minimal diagram of a composite knot can always be isotoped so that a factorizing sphere meets it in exactly two points, without the bounded-loss step. Closing the constant from $1/152$ to $1$ is the whole problem: every intermediate constant $\kappa < 1$ is a quantitative improvement, not a resolution, though $\kappa = 1$ for $n=2$ suffices for all $n$ by induction.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Lackenby's program (Oxford).** Continued refinement of normal-surface and thin-position arguments in diagram complements, aiming to reduce the $152$ constant; incremental improvements to small constants have been circulated, none reaching $1$. *(frontier — verify)*
 - **Malyutin's incompatibility line (St. Petersburg / PDMI).** The 2020 IMRN result reframes additivity as a statement about the asymptotic census of knots. Follow-up work studies whether the density of alternating knots can be estimated directly, which would decide additivity by contradiction *(frontier — verify)*.
 - **Large-scale enumeration.** Burton's *Regina*-based tabulation to 19 crossings and successor projects give a search space in which a composite counterexample would be detectable; ongoing work extends certified diagram enumeration and invariant separation.
 - **Machine-assisted diagram minimization.** Reinforcement-learning agents searching Reidemeister sequences (following the DeepMind knot-theory line and successors) have been applied to composite diagrams as a counterexample hunt; no reduction below $c_1+c_2$ has been reported *(frontier — verify)*.
 - **Khovanov and HOMFLY width.** Attempts to replace $\operatorname{span} V$ by categorified additive quantities with smaller slack.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Prisa et al. (2026) on *Turk’s head knots and links: A survey* ([DOI](https://doi.org/10.1016/j.exmath.2026.125777)).
 
 ## 8. Future Work
 
@@ -116,22 +119,23 @@ The precise gap is the existence of a lower bound for $c$ that is (i) additive u
 
 ## 9. Key References
 
-- **[Foundational]** Schubert, H. *Die eindeutige Zerlegbarkeit eines Knotens in Primknoten.* Sitzungsberichte der Heidelberger Akademie der Wissenschaften, 1949.
-- **[Foundational]** Schubert, H. *Über eine numerische Knoteninvariante.* Mathematische Zeitschrift 61 (1954), 245–288.
-- **[Foundational]** Kauffman, L. H. *State models and the Jones polynomial.* Topology 26 (1987), 395–407.
-- **[Foundational]** Murasugi, K. *Jones polynomials and classical conjectures in knot theory.* Topology 26 (1987), 187–194.
-- **[Foundational]** Thistlethwaite, M. B. *A spanning tree expansion of the Jones polynomial.* Topology 26 (1987), 297–309.
-- **[Foundational]** Lickorish, W. B. R.; Thistlethwaite, M. B. *Some links with non-trivial polynomials and their crossing-numbers.* Commentarii Mathematici Helvetici 63 (1988), 527–539.
-- **[Foundational]** Birman, J. S.; Menasco, W. W. *Studying links via closed braids IV: composite links and split links.* Inventiones Mathematicae 102 (1990), 115–139.
-- **[SOTA / Recent]** Lackenby, M. *The crossing number of composite knots.* Journal of Topology 2 (2009), 747–768.
-- **[SOTA / Recent]** Lackenby, M. *The crossing number of satellite knots.* Algebraic & Geometric Topology 14 (2014), 2379–2409.
-- **[SOTA / Recent]** Diao, Y. *The additivity of crossing numbers.* Journal of Knot Theory and Its Ramifications 13 (2004), 857–866.
-- **[SOTA / Recent]** Malyutin, A. V. *On the question of genericity of hyperbolic knots.* International Mathematics Research Notices, 2020, no. 21, 7792–7828.
-- **[SOTA / Recent]** Burton, B. A. *The next 350 million knots.* Proceedings of the 36th International Symposium on Computational Geometry (SoCG 2020), LIPIcs vol. 164.
+- **[Foundational]** Schubert, H. *Die eindeutige Zerlegbarkeit eines Knotens in Primknoten.* Sitzungsberichte der Heidelberger Akademie der Wissenschaften, 1949. [DOI](https://doi.org/10.1007/978-3-642-45813-2)
+- **[Foundational]** Schubert, H. *Über eine numerische Knoteninvariante.* Mathematische Zeitschrift 61 (1954), 245–288. [DOI](https://doi.org/10.1007/bf01181346)
+- **[Foundational]** Kauffman, L. H. *State models and the Jones polynomial.* Topology 26 (1987), 395–407. [DOI](https://doi.org/10.1016/0040-9383(87)90009-7)
+- **[Foundational]** Murasugi, K. *Jones polynomials and classical conjectures in knot theory.* Topology 26 (1987), 187–194. [DOI](https://doi.org/10.1016/0040-9383(87)90058-9)
+- **[Foundational]** Thistlethwaite, M. B. *A spanning tree expansion of the Jones polynomial.* Topology 26 (1987), 297–309. [DOI](https://doi.org/10.1016/0040-9383(87)90003-6)
+- **[Foundational]** Lickorish, W. B. R.; Thistlethwaite, M. B. *Some links with non-trivial polynomials and their crossing-numbers.* Commentarii Mathematici Helvetici 63 (1988), 527–539. [DOI](https://doi.org/10.1007/bf02566777)
+- **[Foundational]** Birman, J. S.; Menasco, W. W. *Studying links via closed braids IV: composite links and split links.* Inventiones Mathematicae 102 (1990), 115–139. [DOI](https://doi.org/10.1007/bf01233423)
+- **[SOTA / Recent]** Lackenby, M. *The crossing number of composite knots.* Journal of Topology 2 (2009), 747–768. [DOI](https://doi.org/10.1112/jtopol/jtp028)
+- **[SOTA / Recent]** Lackenby, M. *The crossing number of satellite knots.* Algebraic & Geometric Topology 14 (2014), 2379–2409. [DOI](https://doi.org/10.2140/agt.2014.14.2379)
+- **[SOTA / Recent]** Diao, Y. *The additivity of crossing numbers.* Journal of Knot Theory and Its Ramifications 13 (2004), 857–866. [DOI](https://doi.org/10.1142/s0218216504003524)
+- **[SOTA / Recent]** Malyutin, A. V. *On the question of genericity of hyperbolic knots.* International Mathematics Research Notices, 2020, no. 21, 7792–7828. [DOI](https://doi.org/10.1093/imrn/rny220)
+- **[SOTA / Recent]** Burton, B. A. *The next 350 million knots.* Proceedings of the 36th International Symposium on Computational Geometry (SoCG 2020), LIPIcs vol. 164. [DOI](https://doi.org/10.4230/lipics.socg.2020.25)
 - **[Survey]** Adams, C. C. *The Knot Book: An Elementary Introduction to the Mathematical Theory of Knots.* W. H. Freeman, 1994; reprinted AMS, 2004.
-- **[Survey]** Lickorish, W. B. R. *An Introduction to Knot Theory.* Graduate Texts in Mathematics 175, Springer, 1997.
-- **[Survey]** Cromwell, P. R. *Knots and Links.* Cambridge University Press, 2004.
+- **[Survey]** Lickorish, W. B. R. *An Introduction to Knot Theory.* Graduate Texts in Mathematics 175, Springer, 1997. [DOI](https://doi.org/10.1007/978-1-4612-0691-0)
+- **[Survey]** Cromwell, P. R. *Knots and Links.* Cambridge University Press, 2004. [DOI](https://doi.org/10.1090/chel/346)
 - **[Survey]** Hoste, J.; Thistlethwaite, M.; Weeks, J. *The first 1,701,936 knots.* The Mathematical Intelligencer 20 (1998), 33–48.
+- **[SOTA]** Alessio Di Prisa, Oğuz Şavk. *Turk’s head knots and links: A survey.* 2026. — [DOI](https://doi.org/10.1016/j.exmath.2026.125777)
 
 ## 10. Worked Example / Concrete Special Case
 

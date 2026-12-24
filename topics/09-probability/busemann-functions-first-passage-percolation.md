@@ -4,10 +4,11 @@ title: "Uniqueness of Busemann Functions in First-Passage Percolation"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Uniqueness of Busemann Functions in First-Passage Percolation
@@ -93,13 +94,15 @@ Missing: promoting "a.e. direction" to "every direction" and "distributional lim
 
 Everything else (bigeodesic non-existence, coalescence, the midpoint problem in general FPP) follows from standard arguments once this is available. The barrier is that the natural comparison $B \le B'$ or $\ge$ (available in LPP via monotone couplings of the stationary cocycle family in $\rho$) has no general-FPP counterpart, because the family $\{B_\xi\}$ is not known to be monotone in $\xi$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Seppäläinen's group (Wisconsin) and Busani (Bristol/IMPA), Sorensen (Toronto).** Stationary-horizon program: extend the classification of Busemann processes from the directed landscape down to pre-limit models, hoping universality arguments transfer uniqueness. *(frontier — verify)*
 - **Damron and collaborators (Georgia Tech).** Structural FPP: quantitative geodesic coalescence without curvature; sharper versions of the 2014 increment construction with a.s. convergence along sparse subsequences. *(frontier — verify)*
 - **Basu, Sly, and the KPZ-integrability school (ICTS Bangalore, Caltech).** Transferring the geometric bigeodesic arguments of Basu–Hoffman–Sly to models with weaker integrability (e.g. LPP with general weights), aimed at removing the exact-solvability crutch.
 - **Ahlberg (Stockholm).** Ergodic-theoretic treatment of the direction-indexed geodesic measures, with the aim of shrinking the exceptional direction set from Lebesgue-null to empty.
 - **Alexander (USC).** Higher-dimensional coalescence and bigeodesic exclusion in $d \ge 3$, where even Hoffman-type multiplicity results are weaker.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Groathouse et al. (2025) on *Non-Existence of Non-Trivial Bi-Infinite Geodesics in Geometric Last Passage Percolation* ([DOI](https://doi.org/10.1007/s10955-025-03462-5)); and Dembin et al. (2024) on *Coalescence of Geodesics and the BKS Midpoint Problem in Planar First-Passage Percolation* ([DOI](https://doi.org/10.1007/s00039-024-00672-z)).
 
 ## 8. Future Work
 
@@ -111,21 +114,23 @@ Everything else (bigeodesic non-existence, coalescence, the midpoint problem in 
 
 ## 9. Key References
 
-- **[Foundational]** C. M. Newman. *A surface view of first-passage percolation.* Proceedings of the ICM (Zürich 1994), Birkhäuser, 1995, pp. 1017–1023.
-- **[Foundational]** C. Licea, C. M. Newman. *Geodesics in two-dimensional first-passage percolation.* Annals of Probability 24(1):399–410, 1996.
-- **[Foundational]** C. Hoffman. *Geodesics in first passage percolation.* Annals of Applied Probability 18(5):1944–1969, 2008.
-- **[Foundational]** C. Hoffman. *Coexistence for Richardson type competing spatial growth models.* Annals of Applied Probability 15(1B):739–747, 2005.
-- **[SOTA]** M. Damron, J. Hanson. *Busemann functions and infinite geodesics in two-dimensional first-passage percolation.* Communications in Mathematical Physics 325(3):917–963, 2014.
-- **[SOTA]** M. Damron, J. Hanson. *Bigeodesics in first-passage percolation.* Communications in Mathematical Physics 349(2):753–776, 2017.
+- **[Foundational]** C. M. Newman. *A surface view of first-passage percolation.* Proceedings of the ICM (Zürich 1994), Birkhäuser, 1995, pp. 1017–1023. [DOI](https://doi.org/10.1007/978-3-0348-9078-6_94)
+- **[Foundational]** C. Licea, C. M. Newman. *Geodesics in two-dimensional first-passage percolation.* Annals of Probability 24(1):399–410, 1996. [DOI](https://doi.org/10.1214/aop/1042644722)
+- **[Foundational]** C. Hoffman. *Geodesics in first passage percolation.* Annals of Applied Probability 18(5):1944–1969, 2008. [DOI](https://doi.org/10.1214/07-aap510)
+- **[Foundational]** C. Hoffman. *Coexistence for Richardson type competing spatial growth models.* Annals of Applied Probability 15(1B):739–747, 2005. [DOI](https://doi.org/10.1214/105051604000000729)
+- **[SOTA]** M. Damron, J. Hanson. *Busemann functions and infinite geodesics in two-dimensional first-passage percolation.* Communications in Mathematical Physics 325(3):917–963, 2014. [DOI](https://doi.org/10.1007/s00220-013-1875-y)
+- **[SOTA]** M. Damron, J. Hanson. *Bigeodesics in first-passage percolation.* Communications in Mathematical Physics 349(2):753–776, 2017. [DOI](https://doi.org/10.1007/s00220-016-2743-3)
 - **[SOTA]** D. Ahlberg, C. Hoffman. *Random coalescing geodesics in first-passage percolation.* arXiv:1609.02447, 2016.
-- **[SOTA]** N. Georgiou, F. Rassoul-Agha, T. Seppäläinen. *Stationary cocycles and Busemann functions for the corner growth model.* Probability Theory and Related Fields 169:177–222, 2017.
-- **[SOTA]** T. Seppäläinen. *Existence, uniqueness and coalescence of directed planar geodesics: proof via the increment-stationary growth process.* Annales de l'IHP Probabilités et Statistiques 56(3):1775–1791, 2020.
-- **[SOTA]** M. Balázs, O. Busani, T. Seppäläinen. *Non-existence of bi-infinite geodesics in the exponential corner growth model.* Forum of Mathematics, Sigma 8, e46, 2020.
-- **[SOTA]** R. Basu, C. Hoffman, A. Sly. *Nonexistence of bigeodesics in planar exponential last passage percolation.* Communications in Mathematical Physics 389:1–30, 2022.
-- **[SOTA]** O. Busani, T. Seppäläinen, E. Sorensen. *The stationary horizon and semi-infinite geodesics in the directed landscape.* Annals of Probability 52(1), 2024.
-- **[Related]** E. Cator, L. P. R. Pimentel. *Busemann functions and equilibrium measures in last passage percolation models.* Probability Theory and Related Fields 154:89–125, 2012.
-- **[Survey]** A. Auffinger, M. Damron, J. Hanson. *50 Years of First-Passage Percolation.* AMS University Lecture Series 68, 2017.
+- **[SOTA]** N. Georgiou, F. Rassoul-Agha, T. Seppäläinen. *Stationary cocycles and Busemann functions for the corner growth model.* Probability Theory and Related Fields 169:177–222, 2017. [DOI](https://doi.org/10.1007/s00440-016-0729-x)
+- **[SOTA]** T. Seppäläinen. *Existence, uniqueness and coalescence of directed planar geodesics: proof via the increment-stationary growth process.* Annales de l'IHP Probabilités et Statistiques 56(3):1775–1791, 2020. [DOI](https://doi.org/10.1214/19-aihp1016)
+- **[SOTA]** M. Balázs, O. Busani, T. Seppäläinen. *Non-existence of bi-infinite geodesics in the exponential corner growth model.* Forum of Mathematics, Sigma 8, e46, 2020. [DOI](https://doi.org/10.1017/fms.2020.31)
+- **[SOTA]** R. Basu, C. Hoffman, A. Sly. *Nonexistence of bigeodesics in planar exponential last passage percolation.* Communications in Mathematical Physics 389:1–30, 2022. [DOI](https://doi.org/10.1007/s00220-021-04246-0)
+- **[SOTA]** O. Busani, T. Seppäläinen, E. Sorensen. *The stationary horizon and semi-infinite geodesics in the directed landscape.* Annals of Probability 52(1), 2024. [DOI](https://doi.org/10.1214/23-aop1655)
+- **[Related]** E. Cator, L. P. R. Pimentel. *Busemann functions and equilibrium measures in last passage percolation models.* Probability Theory and Related Fields 154:89–125, 2012. [DOI](https://doi.org/10.1007/s00440-011-0363-6)
+- **[Survey]** A. Auffinger, M. Damron, J. Hanson. *50 Years of First-Passage Percolation.* AMS University Lecture Series 68, 2017. [DOI](https://doi.org/10.1090/ulect/068)
 - **[Survey]** C. Janjigian, F. Rassoul-Agha. *Busemann functions and semi-infinite geodesics in a random environment.* Annales de l'IHP Probabilités et Statistiques 56(1):373–430, 2020.
+- **[SOTA]** Sean Groathouse, Christopher Janjigian, Firas Rassoul‐Agha. *Non-Existence of Non-Trivial Bi-Infinite Geodesics in Geometric Last Passage Percolation.* 2025. — [DOI](https://doi.org/10.1007/s10955-025-03462-5)
+- **[SOTA]** Barbara Dembin, Dor Elboim, Ron Peled. *Coalescence of Geodesics and the BKS Midpoint Problem in Planar First-Passage Percolation.* 2024. — [DOI](https://doi.org/10.1007/s00039-024-00672-z)
 
 ## 10. Worked Example / Concrete Special Case
 

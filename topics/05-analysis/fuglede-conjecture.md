@@ -4,10 +4,11 @@ title: "Fuglede Conjecture"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Fuglede Conjecture
@@ -80,13 +81,15 @@ The defining gap that must be crossed to resolve the remaining open cases of the
 
 To solve this, researchers must establish a precise rigid link between the zeroes of the exponential polynomial $\sum_{j=1}^N c_j e^{i \omega_j x}$ (which dictates the spectral condition) and the structural periodicity required for translational tiling. Current algebraic number theory can describe the structure of these zeroes, but lacks the sharpness required to enforce a global geometric tiling lattice. A resolution requires either discovering a novel analytic identity forcing these zeroes into a lattice, or executing a massively scaled computational search in highly composite cyclic groups $\mathbb{Z}_N$ to find a counterexample.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Current research focuses heavily on Arithmetic Combinatorics and Harmonic Analysis over finite fields.
 - **Discrete Fuglede on Cyclic Groups:** Researchers are intensely dissecting the conjecture on $\mathbb{Z}_N$. The behavior of polynomials with $\{0, 1\}$ coefficients evaluated at roots of unity is a primary tool. It is known that for $N = p^k q^l$ (where $p, q$ are primes), the discrete conjecture holds, but larger composite moduli remain highly active.
 - **Universal Spectra Analysis:** Research is exploring whether specific tiling sets admit a "universal spectrum" (a single set $\Lambda$ that serves as a spectrum for all translations of a tiling fundamental domain).
 - **Weak Tiling Constraints:** Lev and Matolcsi successfully utilized "weak tiling" (where translated sets cover the space with a uniform non-negative integer weight $w \ge 1$ instead of $w=1$) to constrain convex bodies. Generalizing weak tiling bounds to highly disconnected sets is a major frontier.
 - `*(frontier — verify)*`: Advanced SAT-solvers and integer programming algorithms are currently deployed on supercomputing clusters to search for spectral-but-non-tiling subsets in $\mathbb{Z}_N$ for highly composite moduli $N > 10^7$. Finding one would instantly translate to a counterexample in $\mathbb{R}^1$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kolountzakis (2024) on *Orthogonal Fourier Analysis on domains* ([DOI](https://doi.org/10.1016/j.exmath.2024.125629)); and Greenfeld et al. (2026) on *Tiling, spectrality and aperiodicity of connected sets* ([DOI](https://doi.org/10.1007/s11856-026-2916-5)).
 
 ## 8. Future Work
 
@@ -102,6 +105,8 @@ Leading mathematicians suggest the following pathways:
 - **[SOTA / Recent]** Lev, N., and Matolcsi, M. *The Fuglede conjecture for convex domains is true in all dimensions.* Acta Mathematica, 2022. [DOI](https://doi.org/10.4310/acta.2022.v228.n2.a3)
 - **[SOTA / Recent]** Farkas, B., Matolcsi, M., and Móra, P. *On Fuglede's conjecture and the existence of universal spectra.* Journal of Fourier Analysis and Applications, 2006. [DOI](https://doi.org/10.1007/s00041-005-5069-7)
 - **[Survey]** Kolountzakis, M. N. *The study of translational tiling with Fourier Analysis.* Fourier Analysis and Convexity, 2004. [DOI](https://doi.org/10.1007/978-0-8176-8172-2_7)
+- **[SOTA]** Mihail N. Kolountzakis. *Orthogonal Fourier Analysis on domains.* 2024. — [DOI](https://doi.org/10.1016/j.exmath.2024.125629)
+- **[SOTA]** Rachel Greenfeld, Mihail N. Kolountzakis. *Tiling, spectrality and aperiodicity of connected sets.* 2026. — [DOI](https://doi.org/10.1007/s11856-026-2916-5)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Global Solvability of the Boltzmann Equation Without Angular Cutoff for 
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Global Solvability of the Boltzmann Equation Without Angular Cutoff for Soft Potentials
@@ -106,13 +107,15 @@ The gap has two components:
 
 Crossing the gap means finding a new coercive/monotone quantity — a genuinely nonlinear a priori estimate beyond the $H$-theorem — or a self-consistent bootstrap of the conditional regularity into itself.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Fisher information route.** Guillen–Silvestre's proof of Villani's conjecture (monotonicity of $I(f)=\int |\nabla \sqrt{f}|^2\,dv$ along the collision flow) supplies an $H^{1/2}_v \hookrightarrow L^3_v$ bound. Since $3>3/(3+\gamma+2s)$ whenever $\gamma+2s>-2$, this closes the auxiliary $L^p$ hypothesis in Section 6(2) on that range, leaving only $-3<\gamma+2s\le-2$ *(frontier — verify the inhomogeneous, $x$-localized version)*. Groups: Chicago (Silvestre), CMAP/Paris (Imbert), Cambridge (Mouhot).
 - **Kinetic De Giorgi–Nash–Moser and Schauder theory** for integro-differential equations with degenerate coefficients — Golse, Imbert, Mouhot, Vasseur, Loher — aiming at estimates uniform as $\gamma+2s\downarrow -3$.
 - **Polynomial-weight perturbative theory** (Duan, Strain, Sakamoto; Alonso, Morimoto, Sun, Yang; He, Jiang) — enlarging the basin of attraction of the Maxwellian toward non-Gaussian tails, with the goal of merging with large-data conditional results.
 - **Grazing-collision asymptotics.** Transferring the Landau–Coulomb theorem back to Boltzmann with $s\to 1^-$, uniformly in $s$ *(frontier — verify uniformity of constants)*.
 - **Hydrodynamic limits and boundary problems** for soft potentials, where the same missing estimates obstruct rigorous Navier–Stokes limits.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Henderson et al. (2025) on *Classical solutions of the Boltzmann equation with irregular initial data* ([DOI](https://doi.org/10.24033/asens.2603)); and Cao et al. (2024) on *Propagation of Moments and Sharp Convergence Rate for Inhomogeneous Noncutoff Boltzmann Equation with Soft Potentials* ([DOI](https://doi.org/10.1137/23m1560148)).
 
 ## 8. Future Work
 
@@ -125,21 +128,23 @@ Crossing the gap means finding a new coercive/monotone quantity — a genuinely 
 ## 9. Key References
 
 - **[Foundational]** H. Grad. *Asymptotic theory of the Boltzmann equation, II.* In: Rarefied Gas Dynamics (J. Laurmann, ed.), Academic Press, 1963.
-- **[Foundational]** R. Alexandre, L. Desvillettes, C. Villani, B. Wennberg. *Entropy dissipation and long-range interactions.* Archive for Rational Mechanics and Analysis, 152(4):327–355, 2000.
-- **[Foundational]** R. J. DiPerna, P.-L. Lions. *On the Cauchy problem for Boltzmann equations: global existence and weak stability.* Annals of Mathematics, 130(2):321–366, 1989.
-- **[SOTA]** P. T. Gressman, R. M. Strain. *Global classical solutions of the Boltzmann equation without angular cut-off.* Journal of the American Mathematical Society, 24(3):771–847, 2011.
-- **[SOTA]** R. Alexandre, Y. Morimoto, S. Ukai, C.-J. Xu, T. Yang. *Global existence and full regularity of the Boltzmann equation without angular cutoff.* Communications in Mathematical Physics, 304(2):513–581, 2011.
+- **[Foundational]** R. Alexandre, L. Desvillettes, C. Villani, B. Wennberg. *Entropy dissipation and long-range interactions.* Archive for Rational Mechanics and Analysis, 152(4):327–355, 2000. [DOI](https://doi.org/10.1007/s002050000083)
+- **[Foundational]** R. J. DiPerna, P.-L. Lions. *On the Cauchy problem for Boltzmann equations: global existence and weak stability.* Annals of Mathematics, 130(2):321–366, 1989. [DOI](https://doi.org/10.2307/1971423)
+- **[SOTA]** P. T. Gressman, R. M. Strain. *Global classical solutions of the Boltzmann equation without angular cut-off.* Journal of the American Mathematical Society, 24(3):771–847, 2011. [DOI](https://doi.org/10.1090/s0894-0347-2011-00697-8)
+- **[SOTA]** R. Alexandre, Y. Morimoto, S. Ukai, C.-J. Xu, T. Yang. *Global existence and full regularity of the Boltzmann equation without angular cutoff.* Communications in Mathematical Physics, 304(2):513–581, 2011. [DOI](https://doi.org/10.1007/s00220-011-1242-9)
 - **[SOTA]** R. Alexandre, Y. Morimoto, S. Ukai, C.-J. Xu, T. Yang. *The Boltzmann equation without angular cutoff in the whole space: I, Global existence for soft potential.* Journal of Functional Analysis, 262(3):915–1010, 2012.
-- **[SOTA]** C. Imbert, L. Silvestre. *Global regularity estimates for the Boltzmann equation without cut-off.* Journal of the American Mathematical Society, 35(3):625–703, 2022.
-- **[SOTA]** L. Silvestre. *A new regularization mechanism for the Boltzmann equation without cut-off.* Communications in Mathematical Physics, 348(1):69–100, 2016.
-- **[SOTA]** C. Imbert, C. Mouhot, L. Silvestre. *Decay estimates for large velocities in the Boltzmann equation without cutoff.* Journal de l'École polytechnique — Mathématiques, 7:143–183, 2020.
-- **[SOTA]** R. Duan, S. Liu, S. Sakamoto, R. M. Strain. *Global mild solutions of the Landau and non-cutoff Boltzmann equations.* Communications on Pure and Applied Mathematics, 74(5):932–1020, 2021.
-- **[Recent]** R. Alonso, Y. Morimoto, W. Sun, T. Yang. *Non-cutoff Boltzmann equation with polynomial decay perturbations.* Revista Matemática Iberoamericana, 37(1):189–292, 2021.
-- **[Recent]** N. Guillen, L. Silvestre. *The Landau equation does not blow up.* arXiv:2311.09420, 2023.
-- **[Recent]** S. Chaturvedi. *Stability of vacuum for the Boltzmann equation with moderately soft potentials.* Annals of PDE, 7(2), Article 15, 2021.
-- **[Foundational]** L. Desvillettes, B. Wennberg. *Smoothness of the solution of the spatially homogeneous Boltzmann equation without cutoff.* Communications in Partial Differential Equations, 29(1–2):133–155, 2004.
-- **[Survey]** C. Villani. *A review of mathematical topics in collisional kinetic theory.* Handbook of Mathematical Fluid Dynamics, Vol. I, North-Holland, 2002, pp. 71–305.
-- **[Survey]** C. Imbert, L. Silvestre. *The weak Harnack inequality for the Boltzmann equation without cut-off.* Journal of the European Mathematical Society, 22(2):507–592, 2020.
+- **[SOTA]** C. Imbert, L. Silvestre. *Global regularity estimates for the Boltzmann equation without cut-off.* Journal of the American Mathematical Society, 35(3):625–703, 2022. [DOI](https://doi.org/10.1090/jams/986)
+- **[SOTA]** L. Silvestre. *A new regularization mechanism for the Boltzmann equation without cut-off.* Communications in Mathematical Physics, 348(1):69–100, 2016. [DOI](https://doi.org/10.1007/s00220-016-2757-x)
+- **[SOTA]** C. Imbert, C. Mouhot, L. Silvestre. *Decay estimates for large velocities in the Boltzmann equation without cutoff.* Journal de l'École polytechnique — Mathématiques, 7:143–183, 2020 — [DOI](https://doi.org/10.5802/jep.113)
+- **[SOTA]** R. Duan, S. Liu, S. Sakamoto, R. M. Strain. *Global mild solutions of the Landau and non-cutoff Boltzmann equations.* Communications on Pure and Applied Mathematics, 74(5):932–1020, 2021. [DOI](https://doi.org/10.1002/cpa.21920)
+- **[Recent]** R. Alonso, Y. Morimoto, W. Sun, T. Yang. *Non-cutoff Boltzmann equation with polynomial decay perturbations.* Revista Matemática Iberoamericana, 37(1):189–292, 2021. [DOI](https://doi.org/10.4171/rmi/1206)
+- **[Recent]** N. Guillen, L. Silvestre. *The Landau equation does not blow up.* arXiv:2311.09420, 2023. [DOI](https://doi.org/10.4310/acta.2025.v234.n2.a2)
+- **[Recent]** S. Chaturvedi. *Stability of vacuum for the Boltzmann equation with moderately soft potentials.* Annals of PDE, 7(2), Article 15, 2021. [DOI](https://doi.org/10.1007/s40818-021-00103-4)
+- **[Foundational]** L. Desvillettes, B. Wennberg. *Smoothness of the solution of the spatially homogeneous Boltzmann equation without cutoff.* Communications in Partial Differential Equations, 29(1–2):133–155, 2004. [DOI](https://doi.org/10.1081/pde-120028847)
+- **[Survey]** C. Villani. *A review of mathematical topics in collisional kinetic theory.* Handbook of Mathematical Fluid Dynamics, Vol. I, North-Holland, 2002, pp. 71–305. [DOI](https://doi.org/10.1016/s1874-5792(02)80004-0)
+- **[Survey]** C. Imbert, L. Silvestre. *The weak Harnack inequality for the Boltzmann equation without cut-off.* Journal of the European Mathematical Society, 22(2):507–592, 2020. [DOI](https://doi.org/10.4171/jems/928)
+- **[SOTA]** Christopher Henderson, Stanley Snelson, Andrei Tarfulea. *Classical solutions of the Boltzmann equation with irregular initial data.* 2025. — [DOI](https://doi.org/10.24033/asens.2603)
+- **[SOTA]** Chuqi Cao, Ling-Bing He, Jie Ji. *Propagation of Moments and Sharp Convergence Rate for Inhomogeneous Noncutoff Boltzmann Equation with Soft Potentials.* 2024. — [DOI](https://doi.org/10.1137/23m1560148)
 
 ## 10. Worked Example / Concrete Special Case
 

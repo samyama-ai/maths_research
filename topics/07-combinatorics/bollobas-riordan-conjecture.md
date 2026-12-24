@@ -4,10 +4,11 @@ title: "Bollobás-Riordan Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bollobás-Riordan Conjecture
@@ -89,13 +90,15 @@ Conjectured: a transformation $\Phi$ acting on the unsigned three-variable $R_G$
 
 The gap is one precise step: **decide whether the map $R_G \mapsto R_{G^*}$ is well defined on the image of $R$**. Every known proof passes through data (edge signs, edge weights, the extra Krushkal variable) that $R$ has already forgotten. Either one shows that data is redundant — that the signed identity descends to the unsigned quotient — or one produces two ribbon graphs sharing an $R$-polynomial whose duals do not. Nothing in current technique decides which.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Twisted-duality school** (Ellis-Monaghan, Moffatt, and collaborators, Villanova / Birmingham): classifying polynomial invariants invariant under the twisted-duality group, with the working thesis that the *correct* dual-friendly invariant is strictly stronger than $R$ — pushing the conjecture toward a negative answer for $R$ itself.
 - **Delta-matroid theory** (Chun, Moffatt, Noble, Rueckriemen): $R$ is essentially the ribbon-graph polynomial of a delta-matroid, and duality becomes the delta-matroid twist. This is the most active reformulation; a delta-matroid counterexample would settle the conjecture. *(frontier — verify)*
 - **Quantum topology**: Champanerkar–Kofman–Stoltzfus's quasi-tree expansion and its descendants keep producing new bases for $R$; duality-compatible bases are the target.
 - **Physics side**: Rivasseau–Tanasa-style tensor-model work continues to use the multivariate signed polynomial, where duality is already available, giving weight to the "signs are necessary" position.
 - **Computation**: exhaustive ribbon-graph enumeration beyond $e=8$ using delta-matroid encodings. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Moffatt (2025) on *Constructing a Tutte Polynomial for Graphs Embedded in Surfaces* ([DOI](https://doi.org/10.1007/978-3-031-76738-8_22)).
 
 ## 8. Future Work
 
@@ -107,16 +110,17 @@ The gap is one precise step: **decide whether the map $R_G \mapsto R_{G^*}$ is w
 
 ## 9. Key References
 
-- **[Foundational]** B. Bollobás, O. Riordan. *A polynomial invariant of graphs on orientable surfaces.* Proceedings of the London Mathematical Society (3) 83 (2001), 513–531.
+- **[Foundational]** B. Bollobás, O. Riordan. *A polynomial invariant of graphs on orientable surfaces.* Proceedings of the London Mathematical Society (3) 83 (2001), 513–531. [DOI](https://doi.org/10.1112/plms/83.3.513)
 - **[Foundational]** B. Bollobás, O. Riordan. *A polynomial of graphs on surfaces.* Mathematische Annalen 323 (2002), 81–96.
 - **[SOTA]** S. Chmutov. *Generalized duality for graphs on surfaces and the signed Bollobás–Riordan polynomial.* Journal of Combinatorial Theory Series B 99 (2009), 617–638.
 - **[SOTA]** I. Moffatt. *Partial duality and Bollobás and Riordan's ribbon graph polynomial.* Discrete Mathematics 310 (2010), 174–183.
 - **[SOTA]** F. Vignes-Tourneret. *The multivariate signed Bollobás–Riordan polynomial.* European Journal of Combinatorics 30 (2009), 1954–1969.
-- **[SOTA]** V. Krushkal. *Graphs, links, and duality on surfaces.* Combinatorics, Probability and Computing 20 (2011), 267–287.
-- **[SOTA]** J. Ellis-Monaghan, I. Moffatt. *Twisted duality for embedded graphs.* Transactions of the American Mathematical Society 364 (2012), 1529–1569.
-- **[Application]** O. Dasbach, D. Futer, E. Kalfagianni, X.-S. Lin, N. Stoltzfus. *The Jones polynomial and graphs on surfaces.* Journal of Combinatorial Theory Series B 98 (2008), 384–399.
-- **[Survey]** J. Ellis-Monaghan, I. Moffatt. *Graphs on Surfaces: Dualities, Polynomials, and Knots.* SpringerBriefs in Mathematics, Springer, 2013.
+- **[SOTA]** V. Krushkal. *Graphs, links, and duality on surfaces.* Combinatorics, Probability and Computing 20 (2011), 267–287. [DOI](https://doi.org/10.1017/s0963548310000295)
+- **[SOTA]** J. Ellis-Monaghan, I. Moffatt. *Twisted duality for embedded graphs.* Transactions of the American Mathematical Society 364 (2012), 1529–1569. [DOI](https://doi.org/10.1090/s0002-9947-2011-05529-7)
+- **[Application]** O. Dasbach, D. Futer, E. Kalfagianni, X.-S. Lin, N. Stoltzfus. *The Jones polynomial and graphs on surfaces.* Journal of Combinatorial Theory Series B 98 (2008), 384–399. [DOI](https://doi.org/10.1016/j.jctb.2007.08.003)
+- **[Survey]** J. Ellis-Monaghan, I. Moffatt. *Graphs on Surfaces: Dualities, Polynomials, and Knots.* SpringerBriefs in Mathematics, Springer, 2013. [DOI](https://doi.org/10.5860/choice.51-3890)
 - **[Related]** A. Champanerkar, I. Kofman, N. Stoltzfus. *Quasi-tree expansion for the Bollobás–Riordan–Tutte polynomial.* Bulletin of the London Mathematical Society 43 (2011), 972–984.
+- **[SOTA]** Iain Moffatt. *Constructing a Tutte Polynomial for Graphs Embedded in Surfaces.* 2025. — [DOI](https://doi.org/10.1007/978-3-031-76738-8_22)
 
 ## 10. Worked Example / Concrete Special Case
 

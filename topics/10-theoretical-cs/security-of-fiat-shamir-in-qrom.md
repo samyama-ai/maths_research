@@ -4,10 +4,11 @@ title: "Security of Fiat-Shamir in QROM"
 topic: 10-theoretical-cs
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Security of Fiat-Shamir in the Quantum Random Oracle Model
@@ -87,13 +88,15 @@ Proven: FS is sound in the QROM for $3$-round protocols with loss $\Theta(q^2)$,
 
 The precise missing step is a **round-composable extraction lemma**: a statement that a measure-and-reprogram step applied at round $j$ degrades the prover's success on rounds $j+1,\dots,n$ by an *additive* $\mathrm{poly}(q)$ term rather than a *multiplicative* $1/q^2$ factor. Equivalently, one needs an efficient quantum analogue of "the prover's transcript prefix is classical information already fixed in the oracle database" for non-collapsing first messages. All current proofs obtain this only when the first message is a collapsing commitment.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **CWI Amsterdam / QuSoft (Fehr, Majenz, Schaffner, Don)** continue the measure-and-reprogram programme; the target is a multi-round bound with loss $\mathrm{poly}(q)\cdot C^n$ for absolute constant $C$. *(frontier — verify)*
 - **Chiesa (EPFL), Spooner (Cornell), Zhandry (NTT Research)** work on post-quantum security of IOP-based SNARKs; the live question is whether FS-compiled IOPs are *knowledge-sound* with explicit polynomial degree, not just sound.
 - **Lombardi (Princeton), Ma, Spooner** develop general quantum rewinding via "state repair with commitments", aiming at post-quantum simulation-extractability for constant-round protocols. *(frontier — verify)*
 - **Formal-methods school (Radboud/Nijmegen, Hülsing; Inria/MPI, Barthe, Grégoire)** machine-check QROM proofs in EasyCrypt; the mechanised Dilithium proof is being extended to Falcon-style and to FS-with-aborts in general.
 - **NIST-adjacent concrete-security work** on whether the $q^2$ loss can be dropped for ML-DSA under MSIS alone, which would shrink recommended parameters.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Yamakawa et al. (2024) on *Verifiable Quantum Advantage without Structure* ([DOI](https://doi.org/10.1145/3658665)); and Battagliola et al. (2024) on *Cutting the GRASS: Threshold GRoup Action Signature Schemes* ([DOI](https://doi.org/10.1007/978-3-031-58868-6_18)).
 
 ## 8. Future Work
 
@@ -107,17 +110,19 @@ The precise missing step is a **round-composable extraction lemma**: a statement
 
 - **[Foundational]** A. Fiat, A. Shamir. *How to Prove Yourself: Practical Solutions to Identification and Signature Problems.* CRYPTO 1986.
 - **[Foundational]** D. Boneh, Ö. Dagdelen, M. Fischlin, A. Lehmann, C. Schaffner, M. Zhandry. *Random Oracles in a Quantum World.* ASIACRYPT 2011.
-- **[Foundational]** A. Ambainis, A. Rosmanis, D. Unruh. *Quantum Attacks on Classical Proof Systems: The Hardness of Quantum Rewinding.* FOCS 2014.
-- **[Foundational]** M. Zhandry. *How to Record Quantum Queries, and Applications to Quantum Indifferentiability.* CRYPTO 2019.
-- **[SOTA]** J. Don, S. Fehr, C. Majenz, C. Schaffner. *Security of the Fiat-Shamir Transformation in the Quantum Random-Oracle Model.* CRYPTO 2019.
-- **[SOTA]** Q. Liu, M. Zhandry. *Revisiting Post-Quantum Fiat-Shamir.* CRYPTO 2019.
-- **[SOTA]** J. Don, S. Fehr, C. Majenz, C. Schaffner. *Online-Extractability in the Quantum Random-Oracle Model.* EUROCRYPT 2022.
-- **[SOTA]** A. Chiesa, F. Ma, N. Spooner, M. Zhandry. *Post-Quantum Succinct Arguments: Breaking the Quantum Rewinding Barrier.* FOCS 2021.
-- **[SOTA]** E. Kiltz, V. Lyubashevsky, C. Schaffner. *A Concrete Treatment of Fiat-Shamir Signatures in the Quantum Random-Oracle Model.* EUROCRYPT 2018.
-- **[SOTA]** A. B. Grilo, K. Hövelmanns, A. Hülsing, C. Majenz. *Tight Adaptive Reprogramming in the QROM.* ASIACRYPT 2021.
-- **[SOTA]** M. Barbosa, G. Barthe, C. Doczkal, J. Don, S. Fehr, B. Grégoire, Y.-H. Huang, A. Hülsing, Y. Lee, X. Wu. *Fixing and Mechanizing the Security Proof of Fiat-Shamir with Aborts and Dilithium.* CRYPTO 2023.
-- **[Survey]** D. Unruh. *Post-Quantum Security of Fiat-Shamir.* ASIACRYPT 2017.
+- **[Foundational]** A. Ambainis, A. Rosmanis, D. Unruh. *Quantum Attacks on Classical Proof Systems: The Hardness of Quantum Rewinding.* FOCS 2014. [DOI](https://doi.org/10.1109/focs.2014.57)
+- **[Foundational]** M. Zhandry. *How to Record Quantum Queries, and Applications to Quantum Indifferentiability.* CRYPTO 2019. [DOI](https://doi.org/10.1007/978-3-030-26951-7_9)
+- **[SOTA]** J. Don, S. Fehr, C. Majenz, C. Schaffner. *Security of the Fiat-Shamir Transformation in the Quantum Random-Oracle Model.* CRYPTO 2019. [DOI](https://doi.org/10.1007/978-3-030-26951-7_13)
+- **[SOTA]** Q. Liu, M. Zhandry. *Revisiting Post-Quantum Fiat-Shamir.* CRYPTO 2019. [DOI](https://doi.org/10.1007/978-3-030-26951-7_12)
+- **[SOTA]** J. Don, S. Fehr, C. Majenz, C. Schaffner. *Online-Extractability in the Quantum Random-Oracle Model.* EUROCRYPT 2022. [DOI](https://doi.org/10.1007/978-3-031-07082-2_24)
+- **[SOTA]** A. Chiesa, F. Ma, N. Spooner, M. Zhandry. *Post-Quantum Succinct Arguments: Breaking the Quantum Rewinding Barrier.* FOCS 2021. [DOI](https://doi.org/10.1109/focs52979.2021.00014)
+- **[SOTA]** E. Kiltz, V. Lyubashevsky, C. Schaffner. *A Concrete Treatment of Fiat-Shamir Signatures in the Quantum Random-Oracle Model.* EUROCRYPT 2018. [DOI](https://doi.org/10.1007/978-3-319-78372-7_18)
+- **[SOTA]** A. B. Grilo, K. Hövelmanns, A. Hülsing, C. Majenz. *Tight Adaptive Reprogramming in the QROM.* ASIACRYPT 2021. [DOI](https://doi.org/10.1007/978-3-030-92062-3_22)
+- **[SOTA]** M. Barbosa, G. Barthe, C. Doczkal, J. Don, S. Fehr, B. Grégoire, Y.-H. Huang, A. Hülsing, Y. Lee, X. Wu. *Fixing and Mechanizing the Security Proof of Fiat-Shamir with Aborts and Dilithium.* CRYPTO 2023. [DOI](https://doi.org/10.1007/978-3-031-38554-4_12)
+- **[Survey]** D. Unruh. *Post-Quantum Security of Fiat-Shamir.* ASIACRYPT 2017. [DOI](https://doi.org/10.1007/978-3-319-70694-8_3)
 - **[Survey]** A. Hülsing, K. Hövelmanns et al. *A Tutorial on the Quantum Random Oracle Model.* (lecture notes / IACR ePrint), 2023.
+- **[SOTA]** Takashi Yamakawa, Mark Zhandry. *Verifiable Quantum Advantage without Structure.* 2024. — [DOI](https://doi.org/10.1145/3658665)
+- **[SOTA]** Michele Battagliola, Giacomo Borin, et al.. *Cutting the GRASS: Threshold GRoup Action Signature Schemes.* 2024. — [DOI](https://doi.org/10.1007/978-3-031-58868-6_18)
 
 ## 10. Worked Example / Concrete Special Case
 

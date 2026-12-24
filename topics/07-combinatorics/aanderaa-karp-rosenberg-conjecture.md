@@ -4,10 +4,11 @@ title: "Aanderaa-Karp-Rosenberg Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Aanderaa-Karp-Rosenberg Conjecture (Evasiveness of Monotone Graph Properties)
@@ -109,21 +110,21 @@ Two precise gaps:
 
 - **[Foundational]** A. L. Rosenberg. *On the time required to recognize properties of graphs: a problem.* SIGACT News 5(4), 15–16, 1973.
 - **[Foundational]** M. R. Best, P. van Emde Boas, H. W. Lenstra Jr. *A sharpened version of the Aanderaa–Rosenberg conjecture.* Report ZW 30/74, Mathematisch Centrum, Amsterdam, 1974.
-- **[Foundational]** R. L. Rivest, J. Vuillemin. *On recognizing graph properties from adjacency matrices.* Theoretical Computer Science 3(3), 371–384, 1976.
-- **[Foundational]** J. Kahn, M. Saks, D. Sturtevant. *A topological approach to evasiveness.* Combinatorica 4(4), 297–306, 1984.
-- **[Foundational]** R. Oliver. *Fixed-point sets of group actions on finite acyclic complexes.* Commentarii Mathematici Helvetici 50, 155–177, 1975.
-- **[Counterexample]** N. Illies. *A counterexample to the generalized Aanderaa–Rosenberg conjecture.* Information Processing Letters 7(3), 154–155, 1978.
-- **[Bipartite]** A. C.-C. Yao. *Monotone bipartite graph properties are evasive.* SIAM Journal on Computing 17(3), 517–520, 1988.
+- **[Foundational]** R. L. Rivest, J. Vuillemin. *On recognizing graph properties from adjacency matrices.* Theoretical Computer Science 3(3), 371–384, 1976. [DOI](https://doi.org/10.1016/0304-3975(76)90053-0)
+- **[Foundational]** J. Kahn, M. Saks, D. Sturtevant. *A topological approach to evasiveness.* Combinatorica 4(4), 297–306, 1984. [DOI](https://doi.org/10.1007/bf02579140)
+- **[Foundational]** R. Oliver. *Fixed-point sets of group actions on finite acyclic complexes.* Commentarii Mathematici Helvetici 50, 155–177, 1975. [DOI](https://doi.org/10.1007/bf02565743)
+- **[Counterexample]** N. Illies. *A counterexample to the generalized Aanderaa–Rosenberg conjecture.* Information Processing Letters 7(3), 154–155, 1978. [DOI](https://doi.org/10.1016/0020-0190(78)90081-9)
+- **[Bipartite]** A. C.-C. Yao. *Monotone bipartite graph properties are evasive.* SIAM Journal on Computing 17(3), 517–520, 1988. [DOI](https://doi.org/10.1137/0217031)
 - **[Randomized]** P. Hajnal. *An $\Omega(n^{4/3})$ lower bound on the randomized complexity of graph properties.* Combinatorica 11(2), 131–143, 1991.
-- **[Randomized]** A. Chakrabarti, S. Khot. *Improved lower bounds on the randomized complexity of graph properties.* Random Structures & Algorithms 30(3), 427–440, 2007.
-- **[SOTA]** T. Korneffel, E. Triesch. *An asymptotic bound for the complexity of monotone graph properties.* Combinatorica 30(6), 735–743, 2010.
-- **[SOTA]** R. Scheidweiler, E. Triesch. *A lower bound for the complexity of monotone graph properties.* SIAM Journal on Discrete Mathematics 27(1), 257–265, 2013.
-- **[SOTA]** L. Babai, A. Banerjee, R. Kulkarni, V. Naik. *Evasiveness and the distribution of prime numbers.* STACS 2010, LIPIcs 5, 71–82.
+- **[Randomized]** A. Chakrabarti, S. Khot. *Improved lower bounds on the randomized complexity of graph properties.* Random Structures & Algorithms 30(3), 427–440, 2007. [DOI](https://doi.org/10.1002/rsa.20164)
+- **[SOTA]** T. Korneffel, E. Triesch. *An asymptotic bound for the complexity of monotone graph properties.* Combinatorica 30(6), 735–743, 2010. [DOI](https://doi.org/10.1007/s00493-010-2485-3)
+- **[SOTA]** R. Scheidweiler, E. Triesch. *A lower bound for the complexity of monotone graph properties.* SIAM Journal on Discrete Mathematics 27(1), 257–265, 2013. [DOI](https://doi.org/10.1137/120888703)
+- **[SOTA]** L. Babai, A. Banerjee, R. Kulkarni, V. Naik. *Evasiveness and the distribution of prime numbers.* STACS 2010, LIPIcs 5, 71–82. [DOI](https://doi.org/10.4230/lipics.stacs.2010.2445)
 - **[SOTA]** R. Kulkarni, Y. Qiao, X. Sun. *Any monotone property of 3-uniform hypergraphs is weakly evasive.* Theoretical Computer Science 588, 16–23, 2015 (conf. version CSR 2013).
-- **[Subgraphs]** A. Chakrabarti, S. Khot, Y. Shi. *Evasiveness of subgraph containment and related properties.* SIAM Journal on Computing 31(3), 866–875, 2002.
+- **[Subgraphs]** A. Chakrabarti, S. Khot, Y. Shi. *Evasiveness of subgraph containment and related properties.* SIAM Journal on Computing 31(3), 866–875, 2002. [DOI](https://doi.org/10.1137/s0097539700382005)
 - **[Survey]** L. Lovász, N. Young. *Lecture notes on evasiveness of graph properties.* arXiv:cs/0205031, 2002 (orig. Princeton TR, 1994).
-- **[Survey]** C. A. Miller. *Evasiveness of graph properties and topological fixed-point theorems.* Foundations and Trends in Theoretical Computer Science 7(4), 337–415, 2013.
-- **[Textbook]** S. Jukna. *Extremal Combinatorics: With Applications in Computer Science.* 2nd ed., Springer, 2011, ch. on decision trees.
+- **[Survey]** C. A. Miller. *Evasiveness of graph properties and topological fixed-point theorems.* Foundations and Trends in Theoretical Computer Science 7(4), 337–415, 2013. [DOI](https://doi.org/10.1561/0400000055)
+- **[Textbook]** S. Jukna. *Extremal Combinatorics: With Applications in Computer Science.* 2nd ed., Springer, 2011, ch. on decision trees. [DOI](https://doi.org/10.1007/978-3-642-17364-6)
 
 ## 10. Worked Example / Concrete Special Case
 

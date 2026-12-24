@@ -4,10 +4,11 @@ title: "Measurable Cardinals Existence"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Measurable Cardinals: Existence and Consistency
@@ -86,13 +87,15 @@ Proven: measurability is not refutable by any argument formalizable in ZFC + Con
 
 Not proven, and the precise boundary: **no absolute consistency proof, and no refutation.** Crossing the gap in the positive direction would require a *new* form of evidence — e.g. Woodin's Ultimate-$L$ conjecture, which if proved would give a single canonical inner model absorbing all large cardinals and thereby a structural coherence argument, without ever supplying a consistency proof in the Hilbertian sense. Crossing it negatively requires deriving $0=1$ from a $\kappa$-complete ultrafilter — the only known template being Kunen's reflection-of-Erdős–Hajnal-style argument, which bites only at the $j:V\to V$ level.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Ultimate-$L$ (Woodin, Berkeley; Steel, Sargsyan, Rutgers).** The HOD dichotomy and the Ultimate-$L$ conjecture: if $\delta$ is extendible, either large cardinals are "close to" HOD or not; a positive resolution would give an $L$-like model with a supercompact, subsuming all measurables. Still open. *(frontier — verify)*
 - **Ultrapower Axiom (Goldberg).** UA — any two ultrapowers have a common comparison — yields GCH above a supercompact and a linear order on measures; it is expected to hold in Ultimate-$L$ and is the sharpest current structure theory for measures.
 - **Descriptive inner model theory (Sargsyan, Steel, Trang).** Hod mice, derived models, and $\mathrm{AD}^+$: calibrating determinacy hypotheses against long extender sequences.
 - **Choiceless large cardinals (Bagaria, Koellner, Woodin; Cutolo, Goldberg).** Reinhardt/Berkeley cardinals in ZF: exploring whether the Kunen refutation extends without AC, which probes how close the hierarchy is to inconsistency.
 - **Singular cardinal combinatorics (Gitik, Neeman, Sinapova).** Prikry-type forcings and PCF, continuing to convert cardinal-arithmetic statements into exact Mitchell-order requirements.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Benhamou et al. (2024) on *COFINAL TYPES OF ULTRAFILTERS OVER MEASURABLE CARDINALS* ([DOI](https://doi.org/10.1017/jsl.2024.12)).
 
 ## 8. Future Work
 
@@ -104,23 +107,24 @@ Not proven, and the precise boundary: **no absolute consistency proof, and no re
 
 ## 9. Key References
 
-- **[Foundational]** S. Ulam. *Zur Masstheorie in der allgemeinen Mengenlehre.* Fundamenta Mathematicae 16 (1930), 140–150.
+- **[Foundational]** S. Ulam. *Zur Masstheorie in der allgemeinen Mengenlehre.* Fundamenta Mathematicae 16 (1930), 140–150. [DOI](https://doi.org/10.4064/fm-16-1-140-150)
 - **[Foundational]** D. Scott. *Measurable cardinals and constructible sets.* Bulletin de l'Académie Polonaise des Sciences 9 (1961), 521–524.
 - **[Foundational]** H. J. Keisler, A. Tarski. *From accessible to inaccessible cardinals.* Fundamenta Mathematicae 53 (1964), 225–308.
-- **[Foundational]** A. Levy, R. Solovay. *Measurable cardinals and the continuum hypothesis.* Israel Journal of Mathematics 5 (1967), 234–248.
-- **[Foundational]** K. Kunen. *Some applications of iterated ultrapowers in set theory.* Annals of Mathematical Logic 1 (1970), 179–227.
-- **[Foundational]** K. Kunen. *Elementary embeddings and infinitary combinatorics.* Journal of Symbolic Logic 36 (1971), 407–413.
-- **[Foundational]** R. Solovay. *Real-valued measurable cardinals.* In: Axiomatic Set Theory, Proc. Sympos. Pure Math. XIII, Part 1, AMS (1971), 397–428.
-- **[SOTA]** W. Mitchell. *Sets constructible from sequences of ultrafilters.* Journal of Symbolic Logic 39 (1974), 57–66.
-- **[SOTA]** A. Dodd, R. Jensen. *The core model.* Annals of Mathematical Logic 20 (1981), 43–75.
+- **[Foundational]** A. Levy, R. Solovay. *Measurable cardinals and the continuum hypothesis.* Israel Journal of Mathematics 5 (1967), 234–248. [DOI](https://doi.org/10.1007/bf02771612)
+- **[Foundational]** K. Kunen. *Some applications of iterated ultrapowers in set theory.* Annals of Mathematical Logic 1 (1970), 179–227. [DOI](https://doi.org/10.1016/0003-4843(70)90013-6)
+- **[Foundational]** K. Kunen. *Elementary embeddings and infinitary combinatorics.* Journal of Symbolic Logic 36 (1971), 407–413. [DOI](https://doi.org/10.2307/2269948)
+- **[Foundational]** R. Solovay. *Real-valued measurable cardinals.* In: Axiomatic Set Theory, Proc. Sympos. Pure Math. XIII, Part 1, AMS (1971), 397–428. [DOI](https://doi.org/10.1090/pspum/013.1/0290961)
+- **[SOTA]** W. Mitchell. *Sets constructible from sequences of ultrafilters.* Journal of Symbolic Logic 39 (1974), 57–66. [DOI](https://doi.org/10.2307/2272343)
+- **[SOTA]** A. Dodd, R. Jensen. *The core model.* Annals of Mathematical Logic 20 (1981), 43–75. [DOI](https://doi.org/10.1017/cbo9780511600586)
 - **[SOTA]** M. Gitik. *The negation of the singular cardinal hypothesis from $o(\kappa)=\kappa^{++}$.* Annals of Pure and Applied Logic 43 (1989), 209–234.
-- **[SOTA]** J. Steel. *The Core Model Iterability Problem.* Lecture Notes in Logic 8, Springer, 1996.
-- **[SOTA / Recent]** G. Goldberg. *The Ultrapower Axiom.* De Gruyter, Series in Logic and Its Applications, 2022.
-- **[SOTA / Recent]** J. Bagaria, P. Koellner, W. H. Woodin. *Large cardinals beyond choice.* Bulletin of Symbolic Logic 25 (2019), 283–318.
+- **[SOTA]** J. Steel. *The Core Model Iterability Problem.* Lecture Notes in Logic 8, Springer, 1996. [DOI](https://doi.org/10.1007/978-3-662-22485-4)
+- **[SOTA / Recent]** G. Goldberg. *The Ultrapower Axiom.* De Gruyter, Series in Logic and Its Applications, 2022. [DOI](https://doi.org/10.1515/9783110719734)
+- **[SOTA / Recent]** J. Bagaria, P. Koellner, W. H. Woodin. *Large cardinals beyond choice.* Bulletin of Symbolic Logic 25 (2019), 283–318. [DOI](https://doi.org/10.1017/bsl.2019.28)
 - **[Survey]** A. Kanamori. *The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings.* 2nd ed., Springer, 2003.
-- **[Survey]** T. Jech. *Set Theory.* 3rd millennium edition, Springer, 2003.
-- **[Survey]** P. Maddy. *Believing the axioms, I & II.* Journal of Symbolic Logic 53 (1988), 481–511 and 736–764.
+- **[Survey]** T. Jech. *Set Theory.* 3rd millennium edition, Springer, 2003. [DOI](https://doi.org/10.1007/3-540-44761-x)
+- **[Survey]** P. Maddy. *Believing the axioms, I & II.* Journal of Symbolic Logic 53 (1988), 481–511 and 736–764. [DOI](https://doi.org/10.2307/2274569)
 - **[Survey]** W. H. Woodin. *The Continuum Hypothesis, Part I / Part II.* Notices of the AMS 48 (2001), 567–576 and 681–690.
+- **[SOTA]** Tom Benhamou, Natasha Dobrinen. *COFINAL TYPES OF ULTRAFILTERS OVER MEASURABLE CARDINALS.* 2024. — [DOI](https://doi.org/10.1017/jsl.2024.12)
 
 ## 10. Worked Example / Concrete Special Case
 

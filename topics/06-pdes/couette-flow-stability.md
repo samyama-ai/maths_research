@@ -4,10 +4,11 @@ title: "Couette Flow Stability"
 topic: 06-pdes
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Couette Flow Stability
@@ -89,13 +90,15 @@ Two gaps remain sharp.
 1. **2D Euler in Sobolev.** Proven: stability in Gevrey-$\frac1s$, $s>1/2$; instability for $s<1/2$. Open: whether in $H^\sigma$ ($\sigma$ finite) *some* weaker statement survives — e.g. does the velocity still converge weakly, or does $\|\omega(t)\|_{H^\sigma}\to\infty$ for generic small data? Deng–Masmoudi give norm inflation but not a full description of the $\omega$-limit set.
 2. **Sharpness of $\gamma$.** For 3D Gevrey the pair $\gamma=1$ (stability) / $\varepsilon\gg\nu$ (instability) matches. For 3D Sobolev, stability holds at $\gamma=1$ (Wei–Zhang) but no matching instability construction exists at $\varepsilon\ll\nu$; likewise the 2D Sobolev value $\gamma=1/3$ has only heuristic/numerical lower bounds. Crossing the gap requires **constructing** solutions that transition just above the claimed threshold — an inherently nonperturbative task.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Courant/NYU (Masmoudi, Deng, Zhao) and Princeton/Maryland (Bedrossian, Ionescu, Jia).** Extending Gevrey-$2$ nonlinear inviscid damping beyond Couette: monotone shears in channels (done), non-monotone shears with critical points, and Kolmogorov flow. *(frontier — verify)* Work on shear flows with an interior critical layer where Rayleigh's operator has embedded modes.
 - **Peking/Zhejiang (Wei, Zhang, Chen).** Resolvent-estimate and "space-time" energy methods that avoid Gevrey machinery, aimed at optimal Sobolev thresholds with boundaries; also transition thresholds for pipe and Poiseuille flow.
 - **Instability constructions.** Post-Deng–Masmoudi programs to build explicit transitioning solutions at $\varepsilon\sim\nu^{\gamma}$ for 3D, which would make $\gamma$ sharp. *(frontier — verify)*
 - **Mixing and enhanced dissipation abstractly.** Coti Zelati, Bedrossian, Vicol: enhanced dissipation rates for general shear/vortex flows, hypocoercivity, and the vortex axisymmetrization analogue.
 - **Numerics/DNS.** Threshold-exponent measurements for plane Couette turbulence continue to cluster near $\gamma\approx 1$; edge-state and self-sustaining-process computations aim to identify which mechanism saturates the bound.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2024) on *Transition Threshold for the 3D Couette Flow in a Finite Channel* ([DOI](https://doi.org/10.1090/memo/1478)); and Chen et al. (2026) on *Nonlinear Stability for 3-D Plane Poiseuille Flow in a Finite Channel* ([DOI](https://doi.org/10.1090/memo/1640)).
 
 ## 8. Future Work
 
@@ -110,11 +113,11 @@ Two gaps remain sharp.
 - **[Foundational]** W. Thomson (Lord Kelvin). *Stability of fluid motion — rectilineal motion of viscous fluid between two parallel planes.* Philosophical Magazine 24 (1887), 188–196. [DOI](https://doi.org/10.1017/s0370164600004119)
 - **[Foundational]** V. A. Romanov. *Stability of plane-parallel Couette flow.* Functional Analysis and Its Applications 7 (1973), 137–146. [DOI](https://doi.org/10.1007/bf01078886)
 - **[Foundational]** L. N. Trefethen, A. E. Trefethen, S. C. Reddy, T. A. Driscoll. *Hydrodynamic stability without eigenvalues.* Science 261 (1993), 578–584. [DOI](https://doi.org/10.1126/science.261.5121.578)
-- **[Foundational]** P. G. Drazin, W. H. Reid. *Hydrodynamic Stability*, 2nd ed. Cambridge University Press, 2004.
+- **[Foundational]** P. G. Drazin, W. H. Reid. *Hydrodynamic Stability*, 2nd ed. Cambridge University Press, 2004. [DOI](https://doi.org/10.1017/cbo9780511616938)
 - **[Breakthrough]** J. Bedrossian, N. Masmoudi. *Inviscid damping and the asymptotic stability of planar shear flows in the 2D Euler equations.* Publications mathématiques de l'IHÉS 122 (2015), 195–300. [DOI](https://doi.org/10.1007/s10240-015-0070-4)
 - **[SOTA]** J. Bedrossian, N. Masmoudi, V. Vicol. *Enhanced dissipation and inviscid damping in the inviscid limit of the Navier–Stokes equations near the two-dimensional Couette flow.* Archive for Rational Mechanics and Analysis 219 (2016), 1087–1159. [DOI](https://doi.org/10.1007/s00205-015-0917-3)
 - **[SOTA]** J. Bedrossian, P. Germain, N. Masmoudi. *On the stability threshold for the 3D Couette flow in Sobolev regularity.* Annals of Mathematics 185 (2017), 541–608. [DOI](https://doi.org/10.4007/annals.2017.185.2.4)
-- **[SOTA]** J. Bedrossian, V. Vicol, F. Wang. *The Sobolev stability threshold for 2D shear flows near Couette.* Journal of Nonlinear Science 28 (2018), 2051–2075.
+- **[SOTA]** J. Bedrossian, V. Vicol, F. Wang. *The Sobolev stability threshold for 2D shear flows near Couette.* Journal of Nonlinear Science 28 (2018), 2051–2075. [DOI](https://doi.org/10.1007/s00332-016-9330-9)
 - **[SOTA]** J. Bedrossian, P. Germain, N. Masmoudi. *Dynamics near the subcritical transition of the 3D Couette flow I: Below threshold case.* Memoirs of the AMS 266 (2020), no. 1294. [DOI](https://doi.org/10.1090/memo/1294)
 - **[SOTA]** Q. Chen, D. Wei, Z. Zhang. *Transition threshold for the 2-D Couette flow in a finite channel.* Archive for Rational Mechanics and Analysis 238 (2020), 125–183. [DOI](https://doi.org/10.1007/s00205-020-01538-y)
 - **[SOTA]** D. Wei, Z. Zhang. *Transition threshold for the 3D Couette flow in Sobolev space.* Communications on Pure and Applied Mathematics 74 (2021), 2398–2479. [DOI](https://doi.org/10.1002/cpa.21948)
@@ -122,6 +125,8 @@ Two gaps remain sharp.
 - **[SOTA / Sharpness]** Y. Deng, N. Masmoudi. *Long-time instability of the Couette flow in low Gevrey spaces.* Communications on Pure and Applied Mathematics 76 (2023), 2804–2887. [DOI](https://doi.org/10.1002/cpa.22092)
 - **[Related]** A. D. Ionescu, H. Jia. *Inviscid damping near the Couette flow in a channel.* Communications in Mathematical Physics 374 (2020), 2015–2096. [DOI](https://doi.org/10.1007/s00220-019-03550-0)
 - **[Survey]** J. Bedrossian, P. Germain, N. Masmoudi. *Stability of the Couette flow at high Reynolds numbers in two dimensions and three dimensions.* Bulletin of the AMS 56 (2019), 373–414. [DOI](https://doi.org/10.1090/bull/1649)
+- **[SOTA]** Qi Chen, Dongyi Wei, Zhifei Zhang. *Transition Threshold for the 3D Couette Flow in a Finite Channel.* 2024. — [DOI](https://doi.org/10.1090/memo/1478)
+- **[SOTA]** Qi Chen, Shijin Ding, et al.. *Nonlinear Stability for 3-D Plane Poiseuille Flow in a Finite Channel.* 2026. — [DOI](https://doi.org/10.1090/memo/1640)
 
 ## 10. Worked Example / Concrete Special Case
 

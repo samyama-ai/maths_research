@@ -4,10 +4,11 @@ title: "Rowbottom Cardinals Existence"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Rowbottom Cardinals Existence
@@ -101,20 +102,20 @@ For the local questions the gap is sharper: $\aleph_\omega$ Rowbottom is known f
 
 ## 9. Key References
 
-- **[Foundational]** F. Rowbottom. *Some strong axioms of infinity incompatible with the axiom of constructibility.* Annals of Mathematical Logic 3 (1971), 1–44.
+- **[Foundational]** F. Rowbottom. *Some strong axioms of infinity incompatible with the axiom of constructibility.* Annals of Mathematical Logic 3 (1971), 1–44. [DOI](https://doi.org/10.1016/0003-4843(71)90009-x)
 - **[Foundational]** P. Erdős, A. Hajnal. *On a problem of B. Jónsson.* Bulletin de l'Académie Polonaise des Sciences 14 (1966), 19–23.
 - **[Foundational]** K. Prikry. *Changing measurable into accessible cardinals.* Dissertationes Mathematicae 68 (1970), 1–52.
-- **[Foundational]** K. Kunen. *Some applications of iterated ultrapowers in set theory.* Annals of Mathematical Logic 1 (1970), 179–227.
+- **[Foundational]** K. Kunen. *Some applications of iterated ultrapowers in set theory.* Annals of Mathematical Logic 1 (1970), 179–227. [DOI](https://doi.org/10.1016/0003-4843(70)90013-6)
 - **[SOTA / Recent]** W. J. Mitchell. *Jónsson cardinals, Erdős cardinals, and the core model.* Journal of Symbolic Logic 64 (1999), 1065–1086.
 - **[SOTA]** H.-D. Donder, P. Koepke. *On the consistency strength of "accessible" Jónsson cardinals and of the weak Chang conjecture.* Annals of Pure and Applied Logic 25 (1983), 233–261.
-- **[SOTA]** H.-D. Donder, J.-P. Levinski. *Some principles related to Chang's conjecture.* Annals of Pure and Applied Logic 45 (1989), 39–101.
+- **[SOTA]** H.-D. Donder, J.-P. Levinski. *Some principles related to Chang's conjecture.* Annals of Pure and Applied Logic 45 (1989), 39–101. [DOI](https://doi.org/10.1016/0168-0072(89)90030-4)
 - **[Related]** J. Tryba. *On Jónsson cardinals with uncountable cofinality.* Israel Journal of Mathematics 49 (1984), 315–324.
-- **[Related]** A. Dodd, R. Jensen. *The core model.* Annals of Mathematical Logic 20 (1981), 43–75.
-- **[Related]** E. M. Kleinberg. *Infinitary Combinatorics and the Axiom of Determinateness.* Lecture Notes in Mathematics 612, Springer, 1977.
+- **[Related]** A. Dodd, R. Jensen. *The core model.* Annals of Mathematical Logic 20 (1981), 43–75. [DOI](https://doi.org/10.1017/cbo9780511600586)
+- **[Related]** E. M. Kleinberg. *Infinitary Combinatorics and the Axiom of Determinateness.* Lecture Notes in Mathematics 612, Springer, 1977. [DOI](https://doi.org/10.1007/bfb0069385)
 - **[Survey]** A. Kanamori. *The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings.* 2nd ed., Springer, 2003 (§8: Rowbottom and Jónsson cardinals).
 - **[Survey]** T. Jech. *Set Theory: The Third Millennium Edition.* Springer, 2003 (Ch. 17, 18).
-- **[Survey]** K. Devlin. *Constructibility.* Perspectives in Mathematical Logic, Springer, 1984.
-- **[Related]** S. Shelah. *Cardinal Arithmetic.* Oxford University Press, 1994.
+- **[Survey]** K. Devlin. *Constructibility.* Perspectives in Mathematical Logic, Springer, 1984. [DOI](https://doi.org/10.1007/978-3-662-21723-8)
+- **[Related]** S. Shelah. *Cardinal Arithmetic.* Oxford University Press, 1994. [DOI](https://doi.org/10.1093/oso/9780198537854.001.0001)
 
 ## 10. Worked Example / Concrete Special Case
 

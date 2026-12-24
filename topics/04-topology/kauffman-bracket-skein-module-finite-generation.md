@@ -4,10 +4,11 @@ title: "Kauffman Bracket Skein Module Finite Generation"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kauffman Bracket Skein Module Finite Generation
@@ -95,13 +96,15 @@ Proven: finite dimensionality over $\mathbb{Q}(A)$ for closed $M$ (all cases). O
 
 The missing step for (1) is a JSJ-type decomposition theorem for skein modules: a proof that cutting along an incompressible torus produces a Mayer–Vietoris sequence whose failure to be exact is precisely the torsion.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Edinburgh / Toronto / Geneva (Gunningham, Jordan, Safronov).** Extending the finiteness theorem to skein modules of manifolds with boundary as dualizable objects, and to non-generic $A$ (roots of unity), where finiteness is subtler and connects to the Witten–Reshetikhin–Turaev TQFT dimension counts. *(frontier — verify)*
 - **Dijon / Michigan State (Detcherry, Kalfagianni, Sikora).** Explicit dimension counts and the character-variety dimension formula; skein modules of Seifert-fibered and graph manifolds.
 - **Warsaw / GWU (Przytycki school, Mroczkowski, Bakshi, Mukherjee).** Integral computations for prism, Seifert, and non-orientable manifolds, and the torsion conjecture; Bakshi–Mukherjee–Przytycki–Silvero work on skein modules of small Seifert spaces.
 - **Quantum-algebraic side (Korinman, Karuo, Frohman–Kania-Bartoszynska–Lê).** Representation theory of skein algebras at roots of unity, unicity theorems, and Azumaya loci — supplying finiteness statements for the Poisson-order structure that constrain $K(M)$.
 - Frontier claims of explicit bases for closed hyperbolic manifolds obtained by machine-assisted skein reduction should be checked against independent computation. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Detcherry et al. (2025) on *Kauffman bracket skein modules of small 3-manifolds* ([DOI](https://doi.org/10.1016/j.aim.2025.110169)); and Jordan (2024) on *Langlands duality for skein modules of 3-manifolds* ([DOI](https://doi.org/10.1090/pspum/107/01948)).
 
 ## 8. Future Work
 
@@ -126,7 +129,9 @@ The missing step for (1) is a JSJ-type decomposition theorem for skein modules: 
 - **[Computation]** P. M. Gilmer. *On the Kauffman bracket skein module of the 3-torus.* Indiana University Mathematics Journal 67 (2018), 993–998. [DOI](https://doi.org/10.1512/iumj.2018.67.7327)
 - **[Computation]** R. Detcherry, M. Wolff. *A basis for the Kauffman bracket skein module of the product of a surface and a circle.* Algebraic & Geometric Topology 21 (2021), 2947–2973. [DOI](https://doi.org/10.2140/agt.2021.21.2959)
 - **[Structure]** C. Frohman, R. Gelca. *Skein modules and the noncommutative torus.* Transactions of the AMS 352 (2000), 4877–4888. [DOI](https://doi.org/10.1090/s0002-9947-00-02512-5)
-- **[Survey]** J. H. Przytycki. *Fundamentals of Kauffman bracket skein modules.* Kobe Journal of Mathematics 16 (1999), 45–66.
+- **[Survey]** J. H. Przytycki. *Fundamentals of Kauffman bracket skein modules.* Kobe Journal of Mathematics 16 (1999), 45–66. [arXiv:math/9809113](https://arxiv.org/abs/math/9809113)
+- **[SOTA]** Renaud Detcherry, Efstratia Kalfagianni, Adam S. Sikora. *Kauffman bracket skein modules of small 3-manifolds.* 2025. — [DOI](https://doi.org/10.1016/j.aim.2025.110169)
+- **[SOTA]** David A. Jordan. *Langlands duality for skein modules of 3-manifolds.* 2024. — [DOI](https://doi.org/10.1090/pspum/107/01948)
 
 ## 10. Worked Example / Concrete Special Case
 

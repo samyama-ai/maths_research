@@ -4,10 +4,11 @@ title: "Abhyankar-Moh Theorem"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Abhyankar-Moh Theorem
@@ -95,12 +96,14 @@ The proven statement (Section 4) is: *char $0$, or char $p$ with $p \nmid \gcd(\
 
 For the Abhyankar–Sathaye conjecture the gap is different: even in char $0$, no method converts the abstract isomorphism $k[x,y,z]/(F) \cong k^{[2]}$ into a variable-ness statement for $F$ when $F$ has no $\mathbb{A}^1$-fibration hypothesis attached.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Affine algebraic geometry school** (Miyanishi–Masuda tradition in Japan; Dubouloz, Poloni and collaborators in France; Gupta, Dutta and the ISI Kolkata group in India). N. Gupta's disproof of the Zariski cancellation problem in positive characteristic (Invent. Math. 2014; Adv. Math. 2014) is the model result: it shows characteristic-$p$ affine geometry admits genuinely new phenomena and has redirected attention to char-$p$ embedding questions.
 - **Epimorphism problem for non-linear targets.** Ongoing work asks which plane curves $\{F = 0\}$ with $F$ having one place at infinity are variables; the "$\delta$-invariant" and Abhyankar–Moh inequality remain the sharpest tools.
 - **Derivation-theoretic methods.** Locally nilpotent derivations (char $0$) and exponential maps / $\mathbb{G}_a$-actions (char $p$) are used to detect rectifiability; the char-$p$ theory of $\mathbb{G}_a$-actions is much richer and is the main current lever. *(frontier — verify)*
 - **Computational search** for characteristic-$p$ counterexamples of small degree beyond the Segre–Nagata family, via Gröbner-basis membership tests for $k[f,g] = k[t]$. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ghosh et al. (2026) on *On Embedding of Linear Hypersurfaces* ([DOI](https://doi.org/10.1007/s00031-026-09998-4)); and Kraft et al. (2025) on *Automorphism groups of affine varieties and their Lie algebras* ([DOI](https://doi.org/10.1090/conm/830/16564)).
 
 ## 8. Future Work
 
@@ -121,12 +124,14 @@ For the Abhyankar–Sathaye conjecture the gap is different: even in char $0$, n
 - **[SOTA / Recent]** L. Rudolph. *Embeddings of the line in the plane.* J. reine angew. Math. **337** (1982), 113–118. [DOI](https://doi.org/10.1515/crll.1982.337.113)
 - **[SOTA / Recent]** S. Kaliman. *Extensions of isomorphisms between affine algebraic subvarieties of $k^n$ to automorphisms of $k^n$.* Proceedings of the American Mathematical Society **113** (1991), 325–334. [DOI](https://doi.org/10.2307/2048516)
 - **[SOTA / Recent]** Z. Jelonek. *The extension of regular and rational embeddings.* Mathematische Annalen **277** (1987), 113–120. [DOI](https://doi.org/10.1007/bf01457281)
-- **[SOTA / Recent]** A. Sathaye. *On linear planes.* Proceedings of the American Mathematical Society **56** (1976), 1–7.
+- **[SOTA / Recent]** A. Sathaye. *On linear planes.* Proceedings of the American Mathematical Society **56** (1976), 1–7. [DOI](https://doi.org/10.1090/s0002-9939-1976-0409472-6)
 - **[SOTA / Recent]** I. P. Shestakov and U. U. Umirbaev. *The tame and the wild automorphisms of polynomial rings in three variables.* Journal of the AMS **17** (2004), 197–227. [DOI](https://doi.org/10.1090/s0894-0347-03-00440-5)
 - **[SOTA / Recent]** N. Gupta. *On the cancellation problem for the affine space $\mathbb{A}^3$ in characteristic $p$.* Inventiones Mathematicae **195** (2014), 279–288. [DOI](https://doi.org/10.1007/s00222-013-0455-2)
 - **[Survey]** A. van den Essen. *Polynomial Automorphisms and the Jacobian Conjecture.* Progress in Mathematics 190, Birkhäuser, 2000. [DOI](https://doi.org/10.2307/3621827)
 - **[Survey]** R. Ganong. *The pencil of translates of a line in the plane.* In *Affine Algebraic Geometry*, CRM Proceedings and Lecture Notes **54**, AMS, 2011, 57–71. [DOI](https://doi.org/10.1090/crmp/054/05)
 - **[Survey]** M. Miyanishi. *Open Algebraic Surfaces.* CRM Monograph Series 12, AMS, 2001. [DOI](https://doi.org/10.1090/crmm/012/02)
+- **[SOTA]** Parnashree Ghosh, Neena Gupta, Ananya Pal. *On Embedding of Linear Hypersurfaces.* 2026. — [DOI](https://doi.org/10.1007/s00031-026-09998-4)
+- **[SOTA]** Hanspeter Kraft, Mikhail Grigor'evich Zaidenberg. *Automorphism groups of affine varieties and their Lie algebras.* 2025. — [DOI](https://doi.org/10.1090/conm/830/16564)
 
 ## 10. Worked Example / Concrete Special Case
 

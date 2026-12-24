@@ -4,10 +4,11 @@ title: "Regularity of Solutions to the Monge-Kantorovich Flow with Congestion"
 topic: 06-pdes
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Regularity of Solutions to the Monge-Kantorovich Flow with Congestion
@@ -97,13 +98,15 @@ The precise missing step: an estimate of the form
 $$\|p(t,\cdot)\|_{L^\infty} \;\le\; C\big(d, \|V\|_{C^{1,1}}, \operatorname{diam}\Omega\big)$$
 uniform in $t$ and in the JKO step $\tau$. Every known route to such a bound uses either (i) the comparison principle for the porous-medium approximation, which requires $\Delta V$ to have a sign, or (ii) an $H^1$ bound from diffusion. Removing both hypotheses simultaneously is the barrier. Equivalently: control the geometry of $\{\rho_t = 1\}$ well enough that the Dirichlet problem $-\Delta p = \Delta V$ on it satisfies a uniform Wiener-type exterior-density condition — but the flow itself is the only source of such geometric information, making the argument circular.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Lyon (Santambrogio, Institut Camille Jordan)** and **Durham (Mészáros)** continue the JKO/BV programme, pushing toward Sobolev estimates on $p$ under structural assumptions on $\Delta V$. *(frontier — verify)* recent work targets $p \in L^\infty_t BV_x$ for star-shaped saturated zones.
 - **UCLA / ISTA (I. Kim, Y. Yao)** and collaborators develop viscosity-solution and patch-persistence theory for Hele-Shaw-type congested flows, including tumour-growth models where the same complementarity condition $p(1-\rho)=0$ appears with a source term.
 - **UCSB / Purdue (M. Jacobs)** combines the back-and-forth method for numerical $W_2$ projections with rigorous $L^\infty$ pressure estimates for Darcy's law with a source; this is currently the most promising analytic route to (P1).
 - **ETH Zürich (Figalli)** and the free-boundary school pursue $\varepsilon$-regularity for degenerate/very degenerate operators, feeding the traffic-congestion strand.
 - **Numerics.** Entropic-regularized and back-and-forth JKO solvers produce high-resolution pressure fields; simulations consistently show bounded, apparently Lipschitz pressure with corner singularities at merging events — consistent with, but not proof of, a positive answer to (P1). *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Craig et al. (2025) on *Nonlocal approximation of slow and fast diffusion* ([DOI](https://doi.org/10.1016/j.jde.2025.01.035)); and Kim et al. (2024) on *The Stefan problem and free targets of optimal Brownian martingale transport* ([DOI](https://doi.org/10.1214/23-aap2026)).
 
 ## 8. Future Work
 
@@ -115,20 +118,22 @@ uniform in $t$ and in the JKO step $\tau$. Every known route to such a bound use
 
 ## 9. Key References
 
-- **[Foundational]** B. Maury, A. Roudneff-Chupin, F. Santambrogio. *A macroscopic crowd motion model of gradient flow type.* Mathematical Models and Methods in Applied Sciences, 20(10):1787–1821, 2010.
+- **[Foundational]** B. Maury, A. Roudneff-Chupin, F. Santambrogio. *A macroscopic crowd motion model of gradient flow type.* Mathematical Models and Methods in Applied Sciences, 20(10):1787–1821, 2010. [DOI](https://doi.org/10.1142/s0218202510004799)
 - **[Foundational]** L. Ambrosio, N. Gigli, G. Savaré. *Gradient Flows in Metric Spaces and in the Space of Probability Measures.* Birkhäuser, 2nd edition, 2008.
-- **[Foundational]** B. Maury, A. Roudneff-Chupin, F. Santambrogio, J. Venel. *Handling congestion in crowd motion modeling.* Networks and Heterogeneous Media, 6(3):485–519, 2011.
-- **[SOTA / Recent]** G. De Philippis, A. R. Mészáros, F. Santambrogio, B. Velichkov. *BV estimates in optimal transportation and applications.* Archive for Rational Mechanics and Analysis, 219:829–860, 2016.
-- **[SOTA / Recent]** A. R. Mészáros, F. Santambrogio. *Advection–diffusion equations with density constraints.* Analysis & PDE, 9(3):615–644, 2016.
-- **[SOTA / Recent]** P. Cardaliaguet, A. R. Mészáros, F. Santambrogio. *First order mean field games with density constraints: pressure equals price.* SIAM Journal on Control and Optimization, 54(5):2672–2709, 2016.
-- **[SOTA / Recent]** K. Craig, I. Kim, Y. Yao. *Congested aggregation via Newtonian interaction.* Archive for Rational Mechanics and Analysis, 227:1–67, 2018.
-- **[SOTA / Recent]** D. Alexander, I. Kim, Y. Yao. *Quasi-static evolution and congested crowd transport.* Nonlinearity, 27(4):823–858, 2014.
-- **[SOTA / Recent]** M. Colombo, A. Figalli. *Regularity results for very degenerate elliptic equations.* Journal de Mathématiques Pures et Appliquées, 101(1):94–117, 2014.
-- **[SOTA / Recent]** B. Perthame, F. Quirós, J. L. Vázquez. *The Hele-Shaw asymptotics for mechanical models of tumor growth.* Archive for Rational Mechanics and Analysis, 212:93–127, 2014.
-- **[Survey]** F. Santambrogio. *Crowd motion and evolution PDEs under density constraints.* ESAIM: Proceedings and Surveys, 64:137–157, 2018.
+- **[Foundational]** B. Maury, A. Roudneff-Chupin, F. Santambrogio, J. Venel. *Handling congestion in crowd motion modeling.* Networks and Heterogeneous Media, 6(3):485–519, 2011. [DOI](https://doi.org/10.3934/nhm.2011.6.485)
+- **[SOTA / Recent]** G. De Philippis, A. R. Mészáros, F. Santambrogio, B. Velichkov. *BV estimates in optimal transportation and applications.* Archive for Rational Mechanics and Analysis, 219:829–860, 2016. [DOI](https://doi.org/10.1007/s00205-015-0909-3)
+- **[SOTA / Recent]** A. R. Mészáros, F. Santambrogio. *Advection–diffusion equations with density constraints.* Analysis & PDE, 9(3):615–644, 2016. [DOI](https://doi.org/10.2140/apde.2016.9.615)
+- **[SOTA / Recent]** P. Cardaliaguet, A. R. Mészáros, F. Santambrogio. *First order mean field games with density constraints: pressure equals price.* SIAM Journal on Control and Optimization, 54(5):2672–2709, 2016. [DOI](https://doi.org/10.1137/15m1029849)
+- **[SOTA / Recent]** K. Craig, I. Kim, Y. Yao. *Congested aggregation via Newtonian interaction.* Archive for Rational Mechanics and Analysis, 227:1–67, 2018. [DOI](https://doi.org/10.1007/s00205-017-1156-6)
+- **[SOTA / Recent]** D. Alexander, I. Kim, Y. Yao. *Quasi-static evolution and congested crowd transport.* Nonlinearity, 27(4):823–858, 2014. [DOI](https://doi.org/10.1088/0951-7715/27/4/823)
+- **[SOTA / Recent]** M. Colombo, A. Figalli. *Regularity results for very degenerate elliptic equations.* Journal de Mathématiques Pures et Appliquées, 101(1):94–117, 2014. [DOI](https://doi.org/10.1016/j.matpur.2013.05.005)
+- **[SOTA / Recent]** B. Perthame, F. Quirós, J. L. Vázquez. *The Hele-Shaw asymptotics for mechanical models of tumor growth.* Archive for Rational Mechanics and Analysis, 212:93–127, 2014. [DOI](https://doi.org/10.1007/s00205-013-0704-y)
+- **[Survey]** F. Santambrogio. *Crowd motion and evolution PDEs under density constraints.* ESAIM: Proceedings and Surveys, 64:137–157, 2018. [DOI](https://doi.org/10.1051/proc/201864137)
 - **[Survey]** F. Santambrogio. *Optimal Transport for Applied Mathematicians.* Birkhäuser, Progress in Nonlinear Differential Equations and Their Applications 87, 2015.
-- **[Related]** L. Brasco, G. Carlier, F. Santambrogio. *Congested traffic dynamics, weak flows and very degenerate elliptic equations.* Journal de Mathématiques Pures et Appliquées, 93(6):652–671, 2010.
-- **[Related]** S. Di Marino, A. R. Mészáros. *Uniqueness issues for evolution equations with density constraints.* Mathematical Models and Methods in Applied Sciences, 26(9):1761–1783, 2016.
+- **[Related]** L. Brasco, G. Carlier, F. Santambrogio. *Congested traffic dynamics, weak flows and very degenerate elliptic equations.* Journal de Mathématiques Pures et Appliquées, 93(6):652–671, 2010. [DOI](https://doi.org/10.1016/j.matpur.2010.03.010)
+- **[Related]** S. Di Marino, A. R. Mészáros. *Uniqueness issues for evolution equations with density constraints.* Mathematical Models and Methods in Applied Sciences, 26(9):1761–1783, 2016. [DOI](https://doi.org/10.1142/s0218202516500445)
+- **[SOTA]** Katy Craig, Matt Jacobs, Olga Turanova. *Nonlocal approximation of slow and fast diffusion.* 2025. — [DOI](https://doi.org/10.1016/j.jde.2025.01.035)
+- **[SOTA]** Inwon C. Kim, Young‐Heon Kim. *The Stefan problem and free targets of optimal Brownian martingale transport.* 2024. — [DOI](https://doi.org/10.1214/23-aap2026)
 
 ## 10. Worked Example / Concrete Special Case
 

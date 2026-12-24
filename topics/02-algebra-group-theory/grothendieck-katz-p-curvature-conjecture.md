@@ -4,10 +4,11 @@ title: "Grothendieck-Katz p-curvature Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Grothendieck-Katz p-curvature Conjecture
@@ -81,13 +82,15 @@ Proved: the conjecture whenever an *extra structure* is available — a Hodge fi
 
 The precise missing step: from $\psi_p = 0$ for almost all $p$, produce a *uniform* $p$-adic radius of convergence estimate for the formal horizontal sections at a point, strong enough to feed into an algebraicity criterion (Bost's, or the Borel–Dwork rationality criterion). Currently the estimate obtained is enough only when the Galois group's derived series terminates, or when a Frobenius structure is imported from rigidity.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Rigidity and companions.** The Esnault–Groechenig programme (Berlin/Toronto) links rigid local systems, integrality, and $F$-isocrystals; extensions to *irregular* and non-cohomologically-rigid connections are being pursued. Reported progress on relaxing projectivity to quasi-projective with tame ramification *(frontier — verify)*.
 - **$p$-adic Hodge theory for local systems.** Work in the circle around Petrov, Klevdal–Patrikis, and Litt on de Rham-ness and integrality of $\ell$-adic and $p$-adic local systems supplies new routes to "geometric origin", which would import Katz's 1972 theorem *(frontier — verify)*.
 - **Arakelov/Diophantine approximation.** Continuation of Bost–Chambert-Loir style algebraicity criteria; the target is a slope inequality valid for reductive Galois groups.
 - **Algorithmic.** Improved algorithms for computing $\psi_p$ and for testing finiteness of differential Galois groups (van Hoeij, Compoint, Singer school; Inria/RISC groups) allow systematic scans of Heun and Lamé families.
 - **Positive characteristic analogues.** Esnault–Langer-type equicharacteristic statements as a testing ground for the mechanism.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bostan et al. (2024) on *Algebraic solutions of linear differential equations: An arithmetic approach* ([DOI](https://doi.org/10.1090/bull/1835)); and Litt (2024) on *Motives, mapping class groups, and monodromy* ([DOI](https://doi.org/10.4310/cdm.250429173419)).
 
 ## 8. Future Work
 
@@ -102,7 +105,7 @@ The precise missing step: from $\psi_p = 0$ for almost all $p$, produce a *unifo
 - **[Foundational]** N. Katz. *Nilpotent connections and the monodromy theorem: applications of a result of Turrittin.* Publications Mathématiques de l'IHÉS 39 (1970), 175–232. [DOI](https://doi.org/10.1007/bf02684688)
 - **[Foundational]** N. Katz. *Algebraic solutions of differential equations ($p$-curvature and the Hodge filtration).* Inventiones Mathematicae 18 (1972), 1–118. [DOI](https://doi.org/10.1007/bf01389714)
 - **[Foundational]** N. Katz. *A conjecture in the arithmetic theory of differential equations.* Bulletin de la Société Mathématique de France 110 (1982), 203–239 (corrections, 347–348). [DOI](https://doi.org/10.24033/bsmf.1960)
-- **[Partial results]** D. V. Chudnovsky, G. V. Chudnovsky. *Applications of Padé approximations to the Grothendieck conjecture on linear differential equations.* In: Number Theory (New York 1983–84), Lecture Notes in Mathematics 1135, Springer, 1985, 52–100.
+- **[Partial results]** D. V. Chudnovsky, G. V. Chudnovsky. *Applications of Padé approximations to the Grothendieck conjecture on linear differential equations.* In: Number Theory (New York 1983–84), Lecture Notes in Mathematics 1135, Springer, 1985, 52–100. [DOI](https://doi.org/10.1007/bfb0074601)
 - **[Partial results]** J.-B. Bost. *Algebraic leaves of algebraic foliations over number fields.* Publications Mathématiques de l'IHÉS 93 (2001), 161–221. [DOI](https://doi.org/10.1007/s10240-001-8191-3)
 - **[Partial results]** Y. André. *Sur la conjecture des $p$-courbures de Grothendieck–Katz et un problème de Dwork.* In: Geometric Aspects of Dwork Theory, Vol. I, Walter de Gruyter, 2004, 55–112. [DOI](https://doi.org/10.1515/9783110198133.1.55)
 - **[Partial results]** B. Farb, M. Kisin. *Rigidity, locally symmetric varieties, and the Grothendieck–Katz conjecture.* International Mathematics Research Notices 2009, no. 22, 4159–4167. [DOI](https://doi.org/10.1093/imrn/rnp082)
@@ -110,8 +113,10 @@ The precise missing step: from $\psi_p = 0$ for almost all $p$, produce a *unifo
 - **[SOTA / Recent]** H. Esnault, M. Groechenig. *Rigid connections and $F$-isocrystals.* Acta Mathematica 225 (2020), no. 1, 103–158. [DOI](https://doi.org/10.4310/acta.2020.v225.n1.a2)
 - **[SOTA / Recent]** H. Esnault, A. Langer. *On a positive equicharacteristic variant of the $p$-curvature conjecture.* Documenta Mathematica 18 (2013), 23–50. [DOI](https://doi.org/10.4171/dm/390)
 - **[Survey]** A. Chambert-Loir. *Théorèmes d'algébricité en géométrie diophantienne (d'après J.-B. Bost, Y. André, D. & G. Chudnovsky).* Séminaire Bourbaki, Exp. 886, Astérisque 282 (2002), 175–209.
-- **[Background]** M. van der Put, M. F. Singer. *Galois Theory of Linear Differential Equations.* Grundlehren der mathematischen Wissenschaften 328, Springer, 2003.
+- **[Background]** M. van der Put, M. F. Singer. *Galois Theory of Linear Differential Equations.* Grundlehren der mathematischen Wissenschaften 328, Springer, 2003. [DOI](https://doi.org/10.1007/978-3-642-55750-7)
 - **[Background]** F. Beukers, G. Heckman. *Monodromy for the hypergeometric function ${}_nF_{n-1}$.* Inventiones Mathematicae 95 (1989), 325–354.
+- **[SOTA]** Alin Bostan, Xavier Caruso, Julien Roques. *Algebraic solutions of linear differential equations: An arithmetic approach.* 2024. — [DOI](https://doi.org/10.1090/bull/1835)
+- **[SOTA]** Daniel Litt. *Motives, mapping class groups, and monodromy.* 2024. — [DOI](https://doi.org/10.4310/cdm.250429173419)
 
 ## 10. Worked Example / Concrete Special Case
 

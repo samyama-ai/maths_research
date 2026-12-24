@@ -4,10 +4,11 @@ title: "Erdős-Ko-Rado Theorem q-analogue"
 topic: 07-combinatorics
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Erdős-Ko-Rado Theorem q-analogue
@@ -87,12 +88,14 @@ The classical EKR $q$-analogue is closed. The gap now lies one level up: for eve
 $$\max\left\{ \begin{bmatrix} (s+1)k-1 \\ k \end{bmatrix}_q,\; \begin{bmatrix} n \\ k \end{bmatrix}_q - \begin{bmatrix} n-s \\ k \end{bmatrix}_q \right\},$$
 and the exact step to be crossed is a stability/junta argument whose error term is uniform in $q$ and valid at $n = (s+1)k$ rather than $n \gg k$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Global hypercontractivity school** (Keller, Lifshitz, Minzer, Ellis, Kindler; Bar-Ilan, Hebrew University, Cambridge). Replaces shifting by junta approximation for "global" functions on $\mathrm{Gr}_q(n,k)$ and on spaces of linear maps; has already delivered $q$-analogues of Frankl–Rödl forbidden intersections and simplex-type theorems. *(frontier — verify: extension of the method down to $n = 2k+O(1)$ uniformly in $q$.)*
 - **Finite-geometry school** (Storme, Metsch, Ihringer, Blokhuis, Szőnyi; Ghent, Giessen, Budapest). Pushes EKR into polar and dual polar spaces, attenuated spaces, and $q$-analogues of designs; the remaining polar-space cases are small rank with $q$ even.
 - **Algebraic combinatorics / association schemes** (Godsil, Meagher, Tanaka; Waterloo, Regina, Tohoku). Terwilliger-algebra SDP hierarchies to sharpen the ratio bound for $t\ge2$ and for non-uniform (Boolean-lattice-analogue) versions.
 - **Spread and matching problems.** Ongoing work on $q$-analogues of the Erdős matching conjecture and of Kneser hypergraph colourings, driven by progress in subspace designs and $q$-Steiner systems.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ellis et al. (2024) on *Stability for the complete intersection theorem, and the forbidden intersection problem of Erdős and Sós* ([DOI](https://doi.org/10.4171/jems/1441)); and Keller et al. (2024) on *On t-intersecting families of permutations* ([DOI](https://doi.org/10.1016/j.aim.2024.109650)).
 
 ## 8. Future Work
 
@@ -104,19 +107,21 @@ and the exact step to be crossed is a stability/junta argument whose error term 
 
 ## 9. Key References
 
-- **[Foundational]** P. Erdős, C. Ko, R. Rado. *Intersection theorems for systems of finite sets.* Quarterly Journal of Mathematics (Oxford), 12 (1961), 313–320.
-- **[Foundational]** W. N. Hsieh. *Intersection theorems for systems of finite vector spaces.* Discrete Mathematics, 12 (1975), 1–16.
+- **[Foundational]** P. Erdős, C. Ko, R. Rado. *Intersection theorems for systems of finite sets.* Quarterly Journal of Mathematics (Oxford), 12 (1961), 313–320. [DOI](https://doi.org/10.1093/qmath/12.1.313)
+- **[Foundational]** W. N. Hsieh. *Intersection theorems for systems of finite vector spaces.* Discrete Mathematics, 12 (1975), 1–16. [DOI](https://doi.org/10.1016/0012-365x(75)90091-6)
 - **[Foundational]** P. Frankl, R. M. Wilson. *The Erdős–Ko–Rado theorem for vector spaces.* Journal of Combinatorial Theory Series A, 43 (1986), 228–236.
-- **[SOTA]** C. Godsil, M. Newman. *Independent sets in association schemes.* Combinatorica, 26 (2006), 431–443.
-- **[SOTA]** H. Tanaka. *Classification of subsets with minimal width and dual width in Grassmann, bilinear forms and dual polar graphs.* Journal of Combinatorial Theory Series A, 113 (2006), 903–910.
-- **[SOTA]** A. Blokhuis, A. E. Brouwer, A. Chowdhury, P. Frankl, T. Mussche, B. Patkós, T. Szőnyi. *A Hilton–Milner theorem for vector spaces.* Electronic Journal of Combinatorics, 17 (2010), \#R71.
+- **[SOTA]** C. Godsil, M. Newman. *Independent sets in association schemes.* Combinatorica, 26 (2006), 431–443. [DOI](https://doi.org/10.1007/s00493-006-0024-z)
+- **[SOTA]** H. Tanaka. *Classification of subsets with minimal width and dual width in Grassmann, bilinear forms and dual polar graphs.* Journal of Combinatorial Theory Series A, 113 (2006), 903–910. [DOI](https://doi.org/10.1016/j.jcta.2005.08.006)
+- **[SOTA]** A. Blokhuis, A. E. Brouwer, A. Chowdhury, P. Frankl, T. Mussche, B. Patkós, T. Szőnyi. *A Hilton–Milner theorem for vector spaces.* Electronic Journal of Combinatorics, 17 (2010), \#R71. [DOI](https://doi.org/10.37236/343)
 - **[SOTA]** A. Blokhuis, A. E. Brouwer, T. Szőnyi. *On the chromatic number of $q$-Kneser graphs.* Designs, Codes and Cryptography, 65 (2013), 187–197.
 - **[SOTA]** V. Pepe, L. Storme, F. Vanhove. *Theorems of Erdős–Ko–Rado type in polar spaces.* Journal of Combinatorial Theory Series A, 118 (2011), 1291–1312.
 - **[SOTA]** F. Ihringer, K. Metsch. *On the maximum size of Erdős–Ko–Rado sets in $H(2d+1,q^2)$.* Designs, Codes and Cryptography, 72 (2014), 311–316.
 - **[SOTA]** N. Keller, N. Lifshitz. *The junta method for hypergraphs and the Erdős–Chvátal simplex conjecture.* Advances in Mathematics, 392 (2021), 107991.
-- **[Related]** R. Ahlswede, L. H. Khachatrian. *The complete intersection theorem for systems of finite sets.* European Journal of Combinatorics, 18 (1997), 125–136.
+- **[Related]** R. Ahlswede, L. H. Khachatrian. *The complete intersection theorem for systems of finite sets.* European Journal of Combinatorics, 18 (1997), 125–136. [DOI](https://doi.org/10.1006/eujc.1995.0092)
 - **[Survey]** C. Godsil, K. Meagher. *Erdős–Ko–Rado Theorems: Algebraic Approaches.* Cambridge University Press, 2016.
-- **[Survey]** P. Frankl, N. Tokushige. *Invitation to intersection problems for finite sets.* Journal of Combinatorial Theory Series A, 144 (2016), 157–211.
+- **[Survey]** P. Frankl, N. Tokushige. *Invitation to intersection problems for finite sets.* Journal of Combinatorial Theory Series A, 144 (2016), 157–211. [DOI](https://doi.org/10.1016/j.jcta.2016.06.017)
+- **[SOTA]** David Ellis, Nathan Keller, Noam Lifshitz. *Stability for the complete intersection theorem, and the forbidden intersection problem of Erdős and Sós.* 2024. — [DOI](https://doi.org/10.4171/jems/1441)
+- **[SOTA]** Nathan Keller, Noam Lifshitz, et al.. *On t-intersecting families of permutations.* 2024. — [DOI](https://doi.org/10.1016/j.aim.2024.109650)
 
 ## 10. Worked Example / Concrete Special Case
 

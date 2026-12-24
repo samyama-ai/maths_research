@@ -4,10 +4,11 @@ title: "Feit-Thompson Theorem"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Feit-Thompson Theorem
@@ -121,13 +122,13 @@ For the theorem itself the obstacle is now historical, but the *residual* obstac
 - **[Foundational]** M. Suzuki. *The nonexistence of a certain type of simple groups of odd order.* Proceedings of the American Mathematical Society, 8 (1957), 686–695. [DOI](https://doi.org/10.1090/s0002-9939-1957-0086818-0)
 - **[Foundational]** W. Feit, M. Hall Jr., J. G. Thompson. *Finite groups in which the centralizer of any non-identity element is nilpotent.* Mathematische Zeitschrift, 74 (1960), 1–17. [DOI](https://doi.org/10.1007/bf01180468)
 - **[Foundational]** J. G. Thompson. *Normal $p$-complements for finite groups.* Mathematische Zeitschrift, 72 (1959), 332–354.
-- **[SOTA]** H. Bender and G. Glauberman. *Local Analysis for the Odd Order Theorem.* London Mathematical Society Lecture Note Series 188, Cambridge University Press, 1994.
-- **[SOTA]** T. Peterfalvi. *Character Theory for the Odd Order Theorem.* London Mathematical Society Lecture Note Series 272, Cambridge University Press, 2000.
+- **[SOTA]** H. Bender and G. Glauberman. *Local Analysis for the Odd Order Theorem.* London Mathematical Society Lecture Note Series 188, Cambridge University Press, 1994. [DOI](https://doi.org/10.1017/cbo9780511665592)
+- **[SOTA]** T. Peterfalvi. *Character Theory for the Odd Order Theorem.* London Mathematical Society Lecture Note Series 272, Cambridge University Press, 2000. [DOI](https://doi.org/10.1017/cbo9780511565861)
 - **[SOTA / Recent]** G. Gonthier, A. Asperti, J. Avigad, Y. Bertot, C. Cohen, F. Garillot, S. Le Roux, A. Mahboubi, R. O'Connor, S. Ould Biha, I. Pasca, L. Rideau, A. Solovyev, E. Tassi, L. Théry. *A Machine-Checked Proof of the Odd Order Theorem.* In Interactive Theorem Proving (ITP 2013), Lecture Notes in Computer Science 7998, Springer, 163–179. [DOI](https://doi.org/10.1007/978-3-642-39634-2_14)
 - **[Related]** N. M. Stephens. *On the Feit–Thompson conjecture.* Mathematics of Computation, 25 (1971), 625. [DOI](https://doi.org/10.1090/s0025-5718-1971-0297686-1)
 - **[Related]** G. Glauberman. *A characteristic subgroup of a $p$-stable group.* Canadian Journal of Mathematics, 20 (1968), 1101–1135. [DOI](https://doi.org/10.4153/cjm-1968-107-2)
-- **[Survey]** M. Aschbacher. *Finite Group Theory.* 2nd ed., Cambridge Studies in Advanced Mathematics 10, Cambridge University Press, 2000.
-- **[Survey]** D. Gorenstein. *Finite Simple Groups: An Introduction to Their Classification.* Plenum Press, 1982.
+- **[Survey]** M. Aschbacher. *Finite Group Theory.* 2nd ed., Cambridge Studies in Advanced Mathematics 10, Cambridge University Press, 2000. [DOI](https://doi.org/10.1017/cbo9781139175319)
+- **[Survey]** D. Gorenstein. *Finite Simple Groups: An Introduction to Their Classification.* Plenum Press, 1982. [DOI](https://doi.org/10.1090/s0273-0979-1983-15101-7)
 
 ## 10. Worked Example / Concrete Special Case
 

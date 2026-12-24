@@ -4,10 +4,11 @@ title: "Six Exponentials Theorem"
 topic: 05-analysis
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Six Exponentials Theorem
@@ -114,7 +115,7 @@ Open: the bare $2\times2$ statement. The precise missing step is a transcendence
 - **[SOTA]** Diaz, G. *La conjecture des quatre exponentielles et les conjectures de D. Bertrand sur la fonction modulaire.* Journal de Théorie des Nombres de Bordeaux **9** (1997), 229–245. [DOI](https://doi.org/10.5802/jtnb.198)
 - **[Survey]** Waldschmidt, M. *Diophantine Approximation on Linear Algebraic Groups: Transcendence Properties of the Exponential Function in Several Variables.* Grundlehren der mathematischen Wissenschaften 326, Springer, 2000.
 - **[Survey]** Waldschmidt, M. *Open Diophantine problems.* Moscow Mathematical Journal **4** (2004), no. 1, 245–305. [DOI](https://doi.org/10.17323/1609-4514-2004-4-1-245-305)
-- **[Background]** Baker, A. *Transcendental Number Theory.* Cambridge University Press, 1975.
+- **[Background]** Baker, A. *Transcendental Number Theory.* Cambridge University Press, 1975. [DOI](https://doi.org/10.1017/cbo9780511565977)
 - **[Background]** Nesterenko, Yu. V. *Modular functions and transcendence problems.* Comptes Rendus de l'Académie des Sciences Paris, Série I, **322** (1996), 909–914.
 
 ## 10. Worked Example / Concrete Special Case

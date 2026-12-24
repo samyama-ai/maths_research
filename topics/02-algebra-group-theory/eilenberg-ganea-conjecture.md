@@ -4,10 +4,11 @@ title: "Eilenberg-Ganea Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Eilenberg-Ganea Conjecture
@@ -92,12 +93,14 @@ Bestvina and Brady proved that $BB_\Gamma$ has $\text{cd}(BB_\Gamma) \le 2$ if a
 
 To construct a counterexample to the Eilenberg-Ganea conjecture, one must find an acyclic flag complex $\Gamma$ such that $BB_\Gamma$ cannot be the fundamental group of an aspherical 2-complex. The gap lies purely in determining the geometric dimension of $BB_\Gamma$ for a carefully chosen acyclic, non-contractible 2-complex $\Gamma$. If the Whitehead conjecture is true, any such $\Gamma$ forces $\text{gd}(BB_\Gamma) = 3$, crossing the gap and disproving Eilenberg-Ganea. If Eilenberg-Ganea is true, no such obstruction exists, meaning the Whitehead conjecture must yield to a counterexample.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Research continues to focus aggressively on the Bestvina-Brady dichotomy, searching for counterexamples in both domains. 
 
 - **Bredon Cohomology Analogues *(frontier — verify)*:** Recent research has explored the conjecture in the broader context of Bredon cohomology, which incorporates group actions and families of subgroups. In 2010, researchers (e.g., Martinez-Perez, Nucinkis) established that the Eilenberg-Ganea theorem *fails* for Bredon cohomology with respect to the family of virtually cyclic subgroups. Specifically, they found groups where the Bredon cohomological dimension is 3, but the Bredon geometric dimension is exactly 4. While this does not strictly solve the classical $n=2$ problem, the presence of structural Eilenberg-Ganea gaps in closely related categorical settings provides strong heuristic evidence to modern researchers that the classical Eilenberg-Ganea conjecture is likely false.
 - **Computational Homology of RAAGs:** Computational approaches are mapping the subgroups of RAAGs using discrete Morse theory to search for finite 2-complexes that could realize the $BB_\Gamma$ groups geometrically, attempting to forcefully construct a $K(G, 1)$ and thereby disprove the Whitehead conjecture.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Davis (2025) on *The Geometry and Topology of Coxeter Groups* ([DOI](https://doi.org/10.1007/978-3-031-91303-7)); and Li et al. (2024) on *Bounded acyclicity and relative simplicial volume* ([DOI](https://doi.org/10.1142/s1793525324500365)).
 
 ## 8. Future Work
 
@@ -115,6 +118,8 @@ Prominent geometric group theorists suggest the following pathways to finally re
 - **[SOTA / Recent]** Bestvina, M., & Brady, N. *Morse theory and finiteness properties of groups.* Inventiones mathematicae, 1997. [DOI](https://doi.org/10.1007/s002220050168)
 - **[Survey]** Brown, K. S. *Cohomology of Groups.* Springer-Verlag, 1982.
 - **[SOTA / Recent]** Martinez-Perez, C., & Nucinkis, B. *Bredon cohomological dimension for out(F_n).* Journal of Topology, 2010.
+- **[SOTA]** Michael W. Davis. *The Geometry and Topology of Coxeter Groups.* 2025. — [DOI](https://doi.org/10.1007/978-3-031-91303-7)
+- **[SOTA]** Kevin Li, Clara Löh, Marco Moraschini. *Bounded acyclicity and relative simplicial volume.* 2024. — [DOI](https://doi.org/10.1142/s1793525324500365)
 
 ## 10. Worked Example / Concrete Special Case
 

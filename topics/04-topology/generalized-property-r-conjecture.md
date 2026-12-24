@@ -4,10 +4,11 @@ title: "Generalized Property R Conjecture"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Generalized Property R Conjecture
@@ -84,7 +85,7 @@ Missing: any technique that controls a *system* of reducing spheres in $\\#_n(S^
 
 For $n=1$ this is exactly Gabai's theorem. For $n\ge2$ no version of thin position, sutured hierarchy, or Heegaard-splitting sweepout is known to achieve it. On the other side, a disproof needs an obstruction to sliding that is invariant under slides and non-trivial on some explicit link — no such invariant exists today.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Trisections and bridge trisections** (Meier, Zupan, and collaborators): reformulating handle reduction of $\\#_n(S^1\times S^2)$ as trisection-diagram simplification; their theorem that generalized-square-knot homotopy spheres are standard came from this route. Extending it to the underlying $2$-component links is the active target. *(frontier — verify)*
 - **Zero-surgery homeomorphism machinery** (Manolescu–Piccirillo and successors): systematic production of knots/links with prescribed $0$-surgeries, feeding new Property 2R candidates and simultaneously new candidate exotic definite $4$-manifolds.
@@ -93,6 +94,8 @@ For $n=1$ this is exactly Gabai's theorem. For $n\ge2$ no version of thin positi
 - **Sutured-manifold generalizations**: attempts to run Gabai-style hierarchies on link exteriors with multiple torus boundary components, so far without a working induction.
 
 Groups: UC Santa Barbara / UC Davis (Scharlemann, Thompson school), UT Austin (Gompf), Nebraska–Lincoln and Colby (Zupan, Meier), Stanford/MIT (Manolescu, Piccirillo).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hayden et al. (2024) on *Khovanov homology and exotic surfaces in the 4-ball* ([DOI](https://doi.org/10.1515/crelle-2024-0001)); and Gukov et al. (2025) on *Searching for ribbons with machine learning* ([DOI](https://doi.org/10.1088/2632-2153/ade362)).
 
 ## 8. Future Work
 
@@ -105,17 +108,19 @@ Groups: UC Santa Barbara / UC Davis (Scharlemann, Thompson school), UT Austin (G
 ## 9. Key References
 
 - **[Foundational]** Kirby, R. *A calculus for framed links in $S^3$.* Inventiones Mathematicae 45 (1978), 35–56.
-- **[Foundational]** Gabai, D. *Foliations and the topology of 3-manifolds. II, III.* Journal of Differential Geometry 26 (1987), 461–478 and 479–536. (Property R.)
-- **[Problem list]** Kirby, R. (ed.). *Problems in low-dimensional topology.* AMS/IP Studies in Advanced Mathematics 2.2, 1997. (Problem 1.82.)
-- **[SOTA]** Gompf, R., Scharlemann, M., Thompson, A. *Fibered knots and potential counterexamples to the Property 2R and slice-ribbon conjectures.* Geometry & Topology 14 (2010), 2305–2347.
-- **[SOTA]** Scharlemann, M., Thompson, A. *Fibered knots and Property 2R.* Preprint, 2009.
-- **[SOTA]** Freedman, M., Gompf, R., Morrison, S., Walker, K. *Man and machine thinking about the smooth 4-dimensional Poincaré conjecture.* Quantum Topology 1 (2010), 171–208.
-- **[SOTA]** Scharlemann, M. *Proposed Property 2R counterexamples examined.* Illinois Journal of Mathematics 60 (2016).
+- **[Foundational]** Gabai, D. *Foliations and the topology of 3-manifolds. II, III.* Journal of Differential Geometry 26 (1987), 461–478 and 479–536. (Property R.). [DOI](https://doi.org/10.4310/jdg/1214441488)
+- **[Problem list]** Kirby, R. (ed.). *Problems in low-dimensional topology.* AMS/IP Studies in Advanced Mathematics 2.2, 1997. (Problem 1.82.). [DOI](https://doi.org/10.1090/amsip/002.2/02)
+- **[SOTA]** Gompf, R., Scharlemann, M., Thompson, A. *Fibered knots and potential counterexamples to the Property 2R and slice-ribbon conjectures.* Geometry & Topology 14 (2010), 2305–2347. [DOI](https://doi.org/10.2140/gt.2010.14.2305)
+- **[SOTA]** Scharlemann, M., Thompson, A. *Fibered knots and Property 2R.* Preprint, 2009. [arXiv:0901.2319](https://arxiv.org/abs/0901.2319)
+- **[SOTA]** Freedman, M., Gompf, R., Morrison, S., Walker, K. *Man and machine thinking about the smooth 4-dimensional Poincaré conjecture.* Quantum Topology 1 (2010), 171–208. [DOI](https://doi.org/10.4171/qt/5)
+- **[SOTA]** Scharlemann, M. *Proposed Property 2R counterexamples examined.* Illinois Journal of Mathematics 60 (2016). [DOI](https://doi.org/10.1215/ijm/1498032031)
 - **[SOTA / Recent]** Meier, J., Zupan, A. *Generalized square knots and homotopy 4-spheres.* Journal of Differential Geometry (preprint 2019).
 - **[SOTA / Recent]** Manolescu, C., Piccirillo, L. *From zero surgeries to candidates for exotic definite four-manifolds.* Preprint, 2021.
-- **[Textbook]** Gompf, R., Stipsicz, A. *4-Manifolds and Kirby Calculus.* Graduate Studies in Mathematics 20, AMS, 1999.
-- **[Related]** Rasmussen, J. *Khovanov homology and the slice genus.* Inventiones Mathematicae 182 (2010), 419–447.
-- **[Related]** Andrews, J. J., Curtis, M. L. *Free groups and handlebodies.* Proceedings of the AMS 16 (1965), 192–195.
+- **[Textbook]** Gompf, R., Stipsicz, A. *4-Manifolds and Kirby Calculus.* Graduate Studies in Mathematics 20, AMS, 1999. [DOI](https://doi.org/10.1090/gsm/020)
+- **[Related]** Rasmussen, J. *Khovanov homology and the slice genus.* Inventiones Mathematicae 182 (2010), 419–447. [DOI](https://doi.org/10.1007/s00222-010-0275-6)
+- **[Related]** Andrews, J. J., Curtis, M. L. *Free groups and handlebodies.* Proceedings of the AMS 16 (1965), 192–195. [DOI](https://doi.org/10.1090/s0002-9939-1965-0173241-8)
+- **[SOTA]** Kyle Hayden, Isaac Sundberg. *Khovanov homology and exotic surfaces in the 4-ball.* 2024. — [DOI](https://doi.org/10.1515/crelle-2024-0001)
+- **[SOTA]** Sergei Gukov, James Halverson, et al.. *Searching for ribbons with machine learning.* 2025. — [DOI](https://doi.org/10.1088/2632-2153/ade362)
 
 ## 10. Worked Example / Concrete Special Case
 

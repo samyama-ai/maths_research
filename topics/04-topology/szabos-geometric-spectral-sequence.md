@@ -4,10 +4,11 @@ title: "Szabo's Geometric Spectral Sequence"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Szabó's Geometric Spectral Sequence
@@ -85,13 +86,15 @@ The precise missing step is a chain-level comparison: produce a filtered quasi-i
 $$\Phi:\bigl(CKh(\bar L;\mathbb{F}_2),D_{\mathrm{tot}}\bigr)\;\longrightarrow\;\bigl(\mathrm{CF}(\text{surgery hypercube of }\Sigma(L)),\textstyle\sum \mathcal{D}_{u,v}\bigr)$$
 inducing the identity on $E_2=\widetilde{Kh}$. Equivalently: show that Szabó's configuration maps $D_C$ compute the holomorphic-polygon maps $\mathcal{D}_{u,v}$ of the branched-cover hypercube, at least up to filtered homotopy. Not even the first genuinely higher term ($k=2$) has been matched in general.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Bordered and algebraic models.** Lipshitz–Ozsváth–Thurston bordered Floer homology, and Szabó's and Ozsváth–Szabó's bordered knot-Floer algebras, are the main route to a hypercube computation local in the crossings — the structure needed to compare with a cube-of-resolutions formula. Manion and Manion–Rouquier's higher-representation-theoretic reformulations of these algebras are the most active branch *(frontier — verify current status)*.
 - **Khovanov–Floer theories.** Extending Baldwin–Hedden–Lobb's axioms to cover Szabó's construction would give functoriality and could reduce the conjecture to a skein induction; whether the geometric sequence is a Khovanov–Floer theory is an open technical question *(frontier — verify)*.
 - **Stable-homotopy comparisons.** Lipshitz–Sarkar's Steenrod square $Sq^2$ on Khovanov homology gives a computable operation to test against the $k=2$ term of $D_{\mathrm{tot}}$; comparisons of $d_2$ with the dual of $Sq^2$ have been made computationally *(frontier — verify)*.
 - **Perturbations and concordance.** Sarkar–Seed–Szabó's deformed differentials produce $s$-type invariants over $\mathbb{F}_2$; determining whether these equal Rasmussen's $s$ mod 2 is an active side question with independent interest.
 - **Large-scale computation.** Extensions of `knotkit`-style computation to 16–17 crossing knots and to links, checked against `HFHat` computations of branched covers.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Manolescu et al. (2025) on *Heegaard Floer homology and integer surgeries on links* ([DOI](https://doi.org/10.2140/gt.2025.29.2783)); and Hedden et al. (2024) on *A surgery formula for knot Floer homology* ([DOI](https://doi.org/10.4171/qt/188)).
 
 ## 8. Future Work
 
@@ -110,12 +113,14 @@ inducing the identity on $E_2=\widetilde{Kh}$. Equivalently: show that Szabó's 
 - **[SOTA / Recent]** J. A. Baldwin, M. Hedden, A. Lobb. *On the functoriality of Khovanov–Floer theories.* Advances in Mathematics 345 (2019), 1162–1205. [DOI](https://doi.org/10.1016/j.aim.2019.01.026)
 - **[SOTA / Recent]** J. A. Baldwin. *On the spectral sequence from Khovanov homology to Heegaard Floer homology.* International Mathematics Research Notices 2011, no. 15, 3426–3470. [DOI](https://doi.org/10.1093/imrn/rnq220)
 - **[SOTA / Recent]** R. Lipshitz, S. Sarkar. *A Steenrod square on Khovanov homology.* Journal of Topology 7 (2014), 817–848. [DOI](https://doi.org/10.1112/jtopol/jtu005)
-- **[Related]** C. Manolescu, P. Ozsváth. *On the Khovanov and knot Floer homologies of quasi-alternating links.* Proceedings of the Gökova Geometry-Topology Conference 2007, 60–81, 2008.
+- **[Related]** C. Manolescu, P. Ozsváth. *On the Khovanov and knot Floer homologies of quasi-alternating links.* Proceedings of the Gökova Geometry-Topology Conference 2007, 60–81, 2008. [arXiv:0708.3249](https://arxiv.org/abs/0708.3249)
 - **[Related]** J. M. Bloom. *A link surgery spectral sequence in monopole Floer homology.* Advances in Mathematics 226 (2011), 3216–3281. [DOI](https://doi.org/10.1016/j.aim.2010.10.014)
 - **[Related]** P. B. Kronheimer, T. S. Mrowka. *Khovanov homology is an unknot-detector.* Publications Mathématiques de l'IHÉS 113 (2011), 97–208. [DOI](https://doi.org/10.1007/s10240-010-0030-y)
-- **[Related]** R. Lipshitz, P. Ozsváth, D. Thurston. *Bordered Heegaard Floer homology.* Memoirs of the American Mathematical Society, vol. 254, no. 1216, 2018.
+- **[Related]** R. Lipshitz, P. Ozsváth, D. Thurston. *Bordered Heegaard Floer homology.* Memoirs of the American Mathematical Society, vol. 254, no. 1216, 2018. [DOI](https://doi.org/10.1090/memo/1216)
 - **[Survey]** P. Turner. *Five lectures on Khovanov homology.* Journal of Knot Theory and Its Ramifications 26 (2017), no. 3. [DOI](https://doi.org/10.1142/s0218216517410097)
 - **[Software]** C. Seed. *knotkit* — computer program for Khovanov homology and the Szabó spectral sequence.
+- **[SOTA]** Ciprian Manolescu, Peter Ozsváth. *Heegaard Floer homology and integer surgeries on links.* 2025. — [DOI](https://doi.org/10.2140/gt.2025.29.2783)
+- **[SOTA]** Matthew Hedden, Adam Simon Levine. *A surgery formula for knot Floer homology.* 2024. — [DOI](https://doi.org/10.4171/qt/188)
 
 ## 10. Worked Example / Concrete Special Case
 

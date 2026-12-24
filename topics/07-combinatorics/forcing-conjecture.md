@@ -4,10 +4,11 @@ title: "Forcing Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Forcing Conjecture
@@ -82,13 +83,15 @@ Proved: forcing for weakly norming graphs, for graphs with a vertex complete to 
 
 The precise missing step is a **strict** Sidorenko inequality for bipartite graphs that are neither norming nor reducible by a tree/random-walk decomposition. The smallest well-known test cases are $K_{5,5}$ minus a perfect matching (Sidorenko is known by other means; the *equality case* is the residual issue) and the incidence graphs of finite projective planes, e.g. the Heawood graph (bipartite, $3$-regular, girth $6$, $14$ vertices), where no known decomposition applies. Even granting Sidorenko for all bipartite $H$, forcing would remain open: one would still have to show that $t(H,W)=p^{e(H)}$ implies $\|W-p\|_\square = 0$, which no current proof of Sidorenko delivers as a black box.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Norm theory of graphs** (Conlon, Lee, Kráľ and coauthors): classifying weakly norming graphs via reflection groups, and studying "step Sidorenko" as an intermediate property. The programme now aims at replacing norms by weaker *strict convexity* statements sufficient for forcing. *(frontier — verify)*
 - **Entropy and Markov-chain methods** (Szegedy's information-theoretic framework; Kim–Lee–Lee): current work seeks stability versions — quantitative bounds of the form $t(H,W) \ge p^{e(H)} + c_H\|W-p\|_\square^{C}$ — which would give forcing with an explicit rate. Partial rates exist for $C_{2k}$ and $K_{a,b}$.
 - **Flag algebras and SDP certificates** (Kráľ's group, Brno/Leipzig; Razborov school): machine-generated strict certificates for individual bipartite graphs up to ~10 vertices. *(frontier — verify)*
 - **Blow-up and tensor tricks** (Conlon–Lee): proving properties for $H^{(k)}$ and transferring back to $H$; the transfer step remains lossy for forcing.
 - **Analytic/limit-theory groups** at Oxford, Caltech, KAIST, Masaryk and Warwick are the principal centres.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Li et al. (2025) on *On the logarithmic calculus and Sidorenko's conjecture* ([DOI](https://doi.org/10.1007/s10474-026-01582-2)); and Cook et al. (2024) on *Regularity method and large deviation principles for the Erdős–Rényi hypergraph* ([DOI](https://doi.org/10.1215/00127094-2023-0029)).
 
 ## 8. Future Work
 
@@ -100,18 +103,20 @@ The precise missing step is a **strict** Sidorenko inequality for bipartite grap
 
 ## 9. Key References
 
-- **[Foundational]** F. R. K. Chung, R. L. Graham, R. M. Wilson. *Quasi-random graphs.* Combinatorica **9** (1989), 345–362.
-- **[Foundational]** A. F. Sidorenko. *A correlation inequality for bipartite graphs.* Graphs and Combinatorics **9** (1993), 201–204.
-- **[Foundational]** J. Skokan, L. Thoma. *Bipartite subgraphs and quasi-randomness.* Graphs and Combinatorics **20** (2004), 255–262.
+- **[Foundational]** F. R. K. Chung, R. L. Graham, R. M. Wilson. *Quasi-random graphs.* Combinatorica **9** (1989), 345–362. [DOI](https://doi.org/10.1007/bf02125347)
+- **[Foundational]** A. F. Sidorenko. *A correlation inequality for bipartite graphs.* Graphs and Combinatorics **9** (1993), 201–204. [DOI](https://doi.org/10.1007/bf02988307)
+- **[Foundational]** J. Skokan, L. Thoma. *Bipartite subgraphs and quasi-randomness.* Graphs and Combinatorics **20** (2004), 255–262. [DOI](https://doi.org/10.1007/s00373-004-0556-1)
 - **[Foundational]** H. Hatami. *Graph norms and Sidorenko's conjecture.* Israel Journal of Mathematics **175** (2010), 125–150.
 - **[SOTA]** D. Conlon, J. Fox, B. Sudakov. *An approximate version of Sidorenko's conjecture.* Geometric and Functional Analysis **20** (2010), 1354–1366.
 - **[SOTA]** J. H. Kim, C. Lee, J. Lee. *Two approaches to Sidorenko's conjecture.* Transactions of the American Mathematical Society **368** (2016), 5057–5074.
-- **[SOTA]** D. Conlon, J. Lee. *Finite reflection groups and graph norms.* Advances in Mathematics **315** (2017), 130–165.
+- **[SOTA]** D. Conlon, J. Lee. *Finite reflection groups and graph norms.* Advances in Mathematics **315** (2017), 130–165. [DOI](https://doi.org/10.1016/j.aim.2017.05.009)
 - **[SOTA]** D. Conlon, J. H. Kim, C. Lee, J. Lee. *Some advances on Sidorenko's conjecture.* Journal of the London Mathematical Society **98** (2018), 593–608.
-- **[SOTA]** D. Kráľ, T. Martins, P. P. Pach, M. Wrochna. *The step Sidorenko property and non-norming edge-transitive graphs.* Journal of Combinatorial Theory Series A **162** (2019), 34–54.
+- **[SOTA]** D. Kráľ, T. Martins, P. P. Pach, M. Wrochna. *The step Sidorenko property and non-norming edge-transitive graphs.* Journal of Combinatorial Theory Series A **162** (2019), 34–54. [DOI](https://doi.org/10.1016/j.jcta.2018.09.012)
 - **[SOTA]** D. Conlon, J. Lee. *Sidorenko's conjecture for blow-ups.* Discrete Analysis **2021:2**.
-- **[Survey]** L. Lovász. *Large Networks and Graph Limits.* AMS Colloquium Publications, vol. 60, 2012.
-- **[Survey]** H. Hatami, S. Norine. *Undecidability of linear inequalities in graph homomorphism densities.* Journal of the American Mathematical Society **24** (2011), 547–565.
+- **[Survey]** L. Lovász. *Large Networks and Graph Limits.* AMS Colloquium Publications, vol. 60, 2012. [DOI](https://doi.org/10.1090/coll/060)
+- **[Survey]** H. Hatami, S. Norine. *Undecidability of linear inequalities in graph homomorphism densities.* Journal of the American Mathematical Society **24** (2011), 547–565. [DOI](https://doi.org/10.1090/s0894-0347-2010-00687-x)
+- **[SOTA]** X. Li, Balázs Szegedy. *On the logarithmic calculus and Sidorenko's conjecture.* 2025. — [DOI](https://doi.org/10.1007/s10474-026-01582-2)
+- **[SOTA]** Nicholas A. Cook, Amir Dembo, Huy Tuan Pham. *Regularity method and large deviation principles for the Erdős–Rényi hypergraph.* 2024. — [DOI](https://doi.org/10.1215/00127094-2023-0029)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Danzer's Problem on Dense Forests and Bounded Density Sets"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Danzer's Problem on Dense Forests and Bounded Density Sets
@@ -106,11 +107,11 @@ Known: $0 \leq \gamma_d \leq 1$. Unknown: whether $\gamma_d = 0$ and whether the
 ## 9. Key References
 
 - **[Foundational]** R. P. Bambah, A. C. Woods. *On a problem of Danzer.* Pacific Journal of Mathematics, 37(2):295–301, 1971.
-- **[Foundational]** H. T. Croft, K. J. Falconer, R. K. Guy. *Unsolved Problems in Geometry.* Springer-Verlag, Problem Books in Mathematics, 1991.
-- **[SOTA]** Y. Solomon, B. Weiss. *Dense forests and Danzer sets.* Annales Scientifiques de l'École Normale Supérieure, 49(5):1053–1074, 2016.
-- **[SOTA]** N. Alon. *Uniformly discrete forests with poor visibility.* Combinatorics, Probability and Computing, 27(4):442–448, 2018.
+- **[Foundational]** H. T. Croft, K. J. Falconer, R. K. Guy. *Unsolved Problems in Geometry.* Springer-Verlag, Problem Books in Mathematics, 1991. [DOI](https://doi.org/10.1007/978-1-4612-0963-8)
+- **[SOTA]** Y. Solomon, B. Weiss. *Dense forests and Danzer sets.* Annales Scientifiques de l'École Normale Supérieure, 49(5):1053–1074, 2016. [DOI](https://doi.org/10.24033/asens.2303)
+- **[SOTA]** N. Alon. *Uniformly discrete forests with poor visibility.* Combinatorics, Probability and Computing, 27(4):442–448, 2018. [DOI](https://doi.org/10.1017/s0963548317000505)
 - **[SOTA]** F. Adiceam. *How far can you see in a forest?* International Mathematics Research Notices, 2016(16):4867–4881, 2016.
-- **[SOTA / Recent]** F. Adiceam, Y. Solomon, B. Weiss. *Cut-and-project quasicrystals, lattices, and dense forests.* Journal of the London Mathematical Society, 2022.
+- **[SOTA / Recent]** F. Adiceam, Y. Solomon, B. Weiss. *Cut-and-project quasicrystals, lattices, and dense forests.* Journal of the London Mathematical Society, 2022. [DOI](https://doi.org/10.1112/jlms.12534)
 - **[Context]** C. J. Bishop. *How far can you see in a forest?* International Mathematics Research Notices, 2011.
 - **[Survey]** W. T. Gowers. *Rough structure and classification.* Geometric and Functional Analysis (GAFA), Special Volume, Part I, 79–117, 2000.
 - **[Problem list]** J. H. Conway. *Five \$1,000 Problems (Update 2017).* Problem list (the "Dead Fly Problem"), distributed via the OEIS.

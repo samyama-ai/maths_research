@@ -4,10 +4,11 @@ title: "Gromov-Witten Invariants Integrality"
 topic: 04-topology
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Gromov-Witten Invariants Integrality
@@ -74,12 +75,14 @@ which is manifestly integral; equality with the GW-derived $n^g_\beta$ is the co
 
 Proven: for a *generic* almost complex structure on a symplectic Calabi–Yau 6-manifold, GW invariants have the GV form with integer, finitely-supported $n^g_\beta$ (Ionel–Parker; Doan–Ionel–Walpuski). Conjectured: the same integers are (a) intrinsically defined by the geometry of $X$ — independent of $J$ in a way that assigns a meaning to $n^g_\beta$ per curve class, and (b) computed by the sheaf-theoretic formula of Maulik–Toda. The exact missing step is a **GW $=$ sheaf-count theorem in fixed complex structure**: proving that the perverse-sheaf-theoretic $n^g_\beta$ of $M_\beta$ agree with the GW-derived ones. Equivalently, proving the full GW/PT correspondence for arbitrary Calabi–Yau 3-folds (known for toric, and for many complete intersections only in low genus or low degree) would transport integrality from $P_{n,\beta}\in\mathbb{Z}$ to $n^g_\beta$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Categorified/cohomological DT.** Extending Maulik–Toda to a globally defined perverse sheaf requires orientation data and gluing of critical charts; work in the Oxford (Joyce and collaborators) and Tokyo (Toda) circles continues on $(-1)$-shifted symplectic structures and Darboux-type theorems. *(frontier — verify)*
 - **Higher-genus quintic.** Guo–Janda–Ruan's logarithmic/Mixed-Spin-P-field program, and the Chang–Li–Li–Liu NMSP approach, have produced structural results (finite generation, holomorphic anomaly) allowing higher-genus computations; integrality checks now extend into genus $\sim 60$ for the quintic. *(frontier — verify)*
 - **Symplectic side.** Doan, Ionel and Walpuski's methods are being pushed toward non-generic $J$ and toward open/relative settings.
 - **Knots–quivers.** Ongoing extension of the correspondence (Sułkowski's Warsaw group, Ekholm, Stošić) aims at LMOV integrality for all knots by exhibiting a quiver whose DT invariants are the BPS counts.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bousseau et al. (2024) on *Stable maps to Looijenga pairs* ([DOI](https://doi.org/10.2140/gt.2024.28.393)); and Katz et al. (2024) on *Topological Strings on Non-commutative Resolutions* ([DOI](https://doi.org/10.1007/s00220-023-04896-2)).
 
 ## 8. Future Work
 
@@ -91,21 +94,23 @@ Proven: for a *generic* almost complex structure on a symplectic Calabi–Yau 6-
 
 ## 9. Key References
 
-- **[Foundational]** R. Gopakumar and C. Vafa. *M-theory and Topological Strings I, II.* Preprints hep-th/9809187, hep-th/9812127, 1998.
+- **[Foundational]** R. Gopakumar and C. Vafa. *M-theory and Topological Strings I, II.* Preprints hep-th/9809187, hep-th/9812127, 1998. [arXiv:hep-th/9812127](https://arxiv.org/abs/hep-th/9812127)
 - **[Foundational]** M. Kontsevich. *Enumeration of rational curves via torus actions.* In *The Moduli Space of Curves*, Progr. Math. 129, Birkhäuser, 1995. [DOI](https://doi.org/10.1007/978-1-4612-4264-2_12)
 - **[Foundational]** J. Bryan and R. Pandharipande. *BPS states of curves in Calabi–Yau 3-folds.* Geometry & Topology 5 (2001), 287–318. [DOI](https://doi.org/10.2140/gt.2001.5.287)
 - **[SOTA]** E.-N. Ionel and T. H. Parker. *The Gopakumar–Vafa formula for symplectic manifolds.* Annals of Mathematics 187 (2018), 1–64. [DOI](https://doi.org/10.4007/annals.2018.187.1.1)
-- **[SOTA]** A. Doan, E.-N. Ionel and T. Walpuski. *The Gopakumar–Vafa finiteness conjecture.* Preprint arXiv:2103.08221, 2021.
+- **[SOTA]** A. Doan, E.-N. Ionel and T. Walpuski. *The Gopakumar–Vafa finiteness conjecture.* Preprint arXiv:2103.08221, 2021. [DOI](https://doi.org/10.4007/annals.2026.204.3.1)
 - **[SOTA]** D. Maulik and Y. Toda. *Gopakumar–Vafa invariants via vanishing cycles.* Inventiones Mathematicae 213 (2018), 1017–1097. [DOI](https://doi.org/10.1007/s00222-018-0800-6)
 - **[SOTA]** R. Pandharipande and R. P. Thomas. *The Katz–Klemm–Vafa conjecture for K3 surfaces.* Forum of Mathematics, Pi 4 (2016), e4. [DOI](https://doi.org/10.1017/fmp.2016.2)
 - **[Verified case]** P. Peng. *A simple proof of Gopakumar–Vafa conjecture for local toric Calabi–Yau manifolds.* Communications in Mathematical Physics 276 (2007), 551–569. [DOI](https://doi.org/10.1007/s00220-007-0348-6)
-- **[Verified case]** Y. Konishi. *Integrality of Gopakumar–Vafa invariants of toric Calabi–Yau threefolds.* Advances in Theoretical and Mathematical Physics 12 (2008), 289–318.
+- **[Verified case]** Y. Konishi. *Integrality of Gopakumar–Vafa invariants of toric Calabi–Yau threefolds.* Advances in Theoretical and Mathematical Physics 12 (2008), 289–318. [DOI](https://doi.org/10.2977/prims/1166642118)
 - **[Verified case]** A. Zinger. *The reduced genus 1 Gromov–Witten invariants of Calabi–Yau hypersurfaces.* Journal of the AMS 22 (2009), 691–737. [DOI](https://doi.org/10.1090/s0894-0347-08-00625-5)
 - **[Knots]** H. Ooguri and C. Vafa. *Knot invariants and topological strings.* Nuclear Physics B 577 (2000), 419–438. [DOI](https://doi.org/10.1016/s0550-3213(00)00118-8)
 - **[Knots]** K. Liu and P. Peng. *Proof of the Labastida–Mariño–Ooguri–Vafa conjecture.* Journal of Differential Geometry 85 (2010), 479–525. [DOI](https://doi.org/10.4310/jdg/1292940692)
 - **[Knots]** P. Kucharski, M. Reineke, M. Stošić and P. Sułkowski. *BPS states, knots and quivers.* Physical Review D 96 (2017), 121902. [DOI](https://doi.org/10.1103/physrevd.96.121902)
-- **[Survey]** M. Mariño. *Chern–Simons Theory, Matrix Models, and Topological Strings.* Oxford University Press, 2005.
+- **[Survey]** M. Mariño. *Chern–Simons Theory, Matrix Models, and Topological Strings.* Oxford University Press, 2005. [DOI](https://doi.org/10.1093/acprof:oso/9780198568490.001.0001)
 - **[Survey]** R. Pandharipande and R. P. Thomas. *13/2 ways of counting curves.* In *Moduli Spaces*, LMS Lecture Note Series 411, Cambridge University Press, 2014. [DOI](https://doi.org/10.1017/cbo9781107279544.007)
+- **[SOTA]** Pierrick Bousseau, Andrea Brini, Michel van Garrel. *Stable maps to Looijenga pairs.* 2024. — [DOI](https://doi.org/10.2140/gt.2024.28.393)
+- **[SOTA]** Sheldon Katz, Albrecht Klemm, et al.. *Topological Strings on Non-commutative Resolutions.* 2024. — [DOI](https://doi.org/10.1007/s00220-023-04896-2)
 
 ## 10. Worked Example / Concrete Special Case
 

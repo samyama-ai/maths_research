@@ -4,10 +4,11 @@ title: "Direct Summand Conjecture"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Direct Summand Conjecture
@@ -90,7 +91,7 @@ The critical mathematical step required was a mechanism to systematically transl
 
 André bridged the gap by constructing a perfectoid algebra over the mixed characteristic regular local ring $R$ that satisfies certain flatness conditions, allowing the characteristic $p$ splitting (which was already known via Frobenius) to be "tilted" back to solve the problem in mixed characteristic.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Since the Direct Summand Conjecture is now a theorem, the current state of the art focuses on the profound consequences of its proof and the newly available perfectoid techniques in commutative algebra.
 
@@ -98,6 +99,8 @@ Since the Direct Summand Conjecture is now a theorem, the current state of the a
 - **Big Cohen-Macaulay (BCM) Algebras:** André's proof explicitly established the existence of (weakly) functorial Big Cohen-Macaulay algebras in mixed characteristic. Current research focuses on classifying these algebras and using them to define new mixed characteristic singularity types.
 - **Tight Closure in Mixed Characteristic:** Characteristic $p$ commutative algebra was revolutionized by Hochster and Huneke's tight closure theory. A major active frontier is establishing a robust analogue of tight closure in mixed characteristic using perfectoid test ideals and BCM algebras `*(frontier — verify)*`.
 - **The Small Cohen-Macaulay Modules Conjecture:** While the Direct Summand Conjecture implies the existence of *Big* Cohen-Macaulay modules, the existence of *finitely generated* (Small) Cohen-Macaulay modules in mixed characteristic dimension $\ge 4$ remains a massive, actively researched open problem.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Murayama (2026) on *Uniform bounds on symbolic powers in regular rings* ([DOI](https://doi.org/10.1515/crelle-2023-0064)); and Bhatt et al. (2026) on *Lim Cohen–Macaulay sequences of modules* ([DOI](https://doi.org/10.1515/crelle-2026-0021)).
 
 ## 8. Future Work
 
@@ -114,7 +117,9 @@ Leading mathematicians outline several strategic pathways proceeding from the re
 - **[SOTA / Recent]** André, Y. *La conjecture du facteur direct.* Publications Mathématiques de l'IHÉS, 2018. [DOI](https://doi.org/10.1007/s10240-017-0097-9)
 - **[SOTA / Recent]** Bhatt, B. *On the direct summand conjecture and its derived variant.* Inventiones mathematicae, 2018. [DOI](https://doi.org/10.1007/s00222-017-0768-7)
 - **[Survey]** Ma, L., and Schwede, K. *Perfectoid multiplier/test ideals in regular rings and bounds on symbolic powers.* Inventiones mathematicae, 2021.
-- **[Survey]** Bhatt, B. *Algebraic geometry in mixed characteristic.* Proceedings of the International Congress of Mathematicians (ICM), 2022.
+- **[Survey]** Bhatt, B. *Algebraic geometry in mixed characteristic.* Proceedings of the International Congress of Mathematicians (ICM), 2022. [DOI](https://doi.org/10.4171/icm2022/113)
+- **[SOTA]** Takumi Murayama. *Uniform bounds on symbolic powers in regular rings.* 2026. — [DOI](https://doi.org/10.1515/crelle-2023-0064)
+- **[SOTA]** Bhargav Bhatt, Melvin Hochster, Linquan Ma. *Lim Cohen–Macaulay sequences of modules.* 2026. — [DOI](https://doi.org/10.1515/crelle-2026-0021)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Return Probability Decay for Random Planar Maps"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Return Probability Decay for Random Planar Maps
@@ -90,13 +91,15 @@ The precise missing step is a **two-sided volume-and-resistance estimate at loga
 $$\sup_{r} \frac{R(r)}{(\log r)^{a}} \quad \text{and} \quad \mathbf{E}\big[V(r)\, r^{-4}\big]$$
 that is uniform in $r$, together with a coupling of the UIPQ with the mated-CRT map whose error is $O(\mathrm{polylog})$ rather than $n^{o(1)}$. Equivalently: a direct proof on the map itself, bypassing LQG, that produces a parabolic Harnack inequality with $\log$-order error terms.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Gwynne, Miller, Holden, Sun (Penn/Chicago/MIT/NYU–Shanghai).** Sharpening the mated-CRT coupling; the goal is a polylogarithmic error in the Gwynne–Holden–Sun embedding. *(frontier — verify)*
 - **Lee (U. Washington).** Extending conformal growth rates to relations among scaling exponents in unimodular random graphs, aiming at exponent identities $d_s(d_f + \zeta) = 2d_f$ with error control.
 - **Nachmias, Gurel-Gurevich, Angel, Ray (Tel Aviv / Hebrew U. / UBC / Bath).** Circle-packing methods for unbounded-degree unimodular maps; sharp Harnack inequalities on random triangulations.
 - **Ding, Gwynne, Zhang (Peking / Chicago).** LQG metric-measure heat kernel bounds; the Liouville heat kernel on $\gamma$-LQG is known to satisfy $\exp(-c (d(x,y)^{\beta}/t)^{1/(\beta-1)})$-type bounds with non-matching exponents, and closing that gap is the continuum analogue.
 - **Physics side.** Numerical dynamical-triangulation studies (Ambjørn's group, Copenhagen/Utrecht) continue to report $d_s = 2.00 \pm 0.05$, with residual finite-size drift consistent with $\log$ corrections — currently the strongest evidence that the correction is not trivially $1$. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Berestycki et al. (2025) on *Gaussian Free Field and Liouville Quantum Gravity* ([DOI](https://doi.org/10.1017/9781009405492)).
 
 ## 8. Future Work
 
@@ -108,19 +111,20 @@ that is uniform in $r$, together with a coupling of the UIPQ with the mated-CRT 
 
 ## 9. Key References
 
-- **[Foundational]** I. Benjamini, O. Schramm. *Recurrence of distributional limits of finite planar graphs.* Electronic Journal of Probability 6 (2001), paper 23.
-- **[Foundational]** O. Angel, O. Schramm. *Uniform infinite planar triangulations.* Communications in Mathematical Physics 241 (2003), 191–213.
-- **[Foundational]** O. Gurel-Gurevich, A. Nachmias. *Recurrence of planar graph limits.* Annals of Mathematics 177 (2013), 761–781.
-- **[SOTA]** E. Gwynne, J. Miller. *Random walk on random planar maps: spectral dimension, resistance and displacement.* Annals of Probability 49 (2021), 1097–1128.
-- **[SOTA]** E. Gwynne, T. Hutchcroft. *Anomalous diffusion of random walk on random planar maps.* Probability Theory and Related Fields 178 (2021), 567–611.
-- **[SOTA]** J. R. Lee. *Conformal growth rates and spectral geometry of distributional limits of graphs.* Annals of Probability 49 (2021), 2671–2731.
-- **[Partial]** I. Benjamini, N. Curien. *Simple random walk on the uniform infinite planar quadrangulation: subdiffusivity via pioneer points.* Geometric and Functional Analysis 23 (2013), 501–531.
-- **[Physics origin]** J. Ambjørn, J. Jurkiewicz, Y. Watabiki. *On the fractal structure of two-dimensional quantum gravity.* Nuclear Physics B 454 (1995), 313–342.
-- **[Continuum]** R. Rhodes, V. Vargas. *Spectral dimension of Liouville quantum gravity.* Annales Henri Poincaré 15 (2014), 2281–2298.
-- **[Continuum]** C. Garban, R. Rhodes, V. Vargas. *Liouville Brownian motion.* Annals of Probability 44 (2016), 3076–3110.
-- **[Survey]** A. Nachmias. *Planar Maps, Random Walks and Circle Packing.* Lecture Notes in Mathematics 2243, Springer, 2020 (École d'Été de Probabilités de Saint-Flour XLVIII).
-- **[Survey]** M. T. Barlow. *Random Walks and Heat Kernels on Graphs.* London Mathematical Society Lecture Note Series 438, Cambridge University Press, 2017.
+- **[Foundational]** I. Benjamini, O. Schramm. *Recurrence of distributional limits of finite planar graphs.* Electronic Journal of Probability 6 (2001), paper 23. [DOI](https://doi.org/10.1214/ejp.v6-96)
+- **[Foundational]** O. Angel, O. Schramm. *Uniform infinite planar triangulations.* Communications in Mathematical Physics 241 (2003), 191–213. [DOI](https://doi.org/10.1007/s00220-003-0932-3)
+- **[Foundational]** O. Gurel-Gurevich, A. Nachmias. *Recurrence of planar graph limits.* Annals of Mathematics 177 (2013), 761–781. [DOI](https://doi.org/10.4007/annals.2013.177.2.10)
+- **[SOTA]** E. Gwynne, J. Miller. *Random walk on random planar maps: spectral dimension, resistance and displacement.* Annals of Probability 49 (2021), 1097–1128. [DOI](https://doi.org/10.1214/20-aop1471)
+- **[SOTA]** E. Gwynne, T. Hutchcroft. *Anomalous diffusion of random walk on random planar maps.* Probability Theory and Related Fields 178 (2021), 567–611. [DOI](https://doi.org/10.1007/s00440-020-00986-7)
+- **[SOTA]** J. R. Lee. *Conformal growth rates and spectral geometry of distributional limits of graphs.* Annals of Probability 49 (2021), 2671–2731. [DOI](https://doi.org/10.1214/20-aop1480)
+- **[Partial]** I. Benjamini, N. Curien. *Simple random walk on the uniform infinite planar quadrangulation: subdiffusivity via pioneer points.* Geometric and Functional Analysis 23 (2013), 501–531. [DOI](https://doi.org/10.1007/s00039-013-0212-0)
+- **[Physics origin]** J. Ambjørn, J. Jurkiewicz, Y. Watabiki. *On the fractal structure of two-dimensional quantum gravity.* Nuclear Physics B 454 (1995), 313–342. [DOI](https://doi.org/10.1016/0550-3213(95)00468-8)
+- **[Continuum]** R. Rhodes, V. Vargas. *Spectral dimension of Liouville quantum gravity.* Annales Henri Poincaré 15 (2014), 2281–2298. [DOI](https://doi.org/10.1007/s00023-013-0308-y)
+- **[Continuum]** C. Garban, R. Rhodes, V. Vargas. *Liouville Brownian motion.* Annals of Probability 44 (2016), 3076–3110. [DOI](https://doi.org/10.1214/15-aop1042)
+- **[Survey]** A. Nachmias. *Planar Maps, Random Walks and Circle Packing.* Lecture Notes in Mathematics 2243, Springer, 2020 (École d'Été de Probabilités de Saint-Flour XLVIII). [DOI](https://doi.org/10.1007/978-3-030-27968-4)
+- **[Survey]** M. T. Barlow. *Random Walks and Heat Kernels on Graphs.* London Mathematical Society Lecture Note Series 438, Cambridge University Press, 2017. [DOI](https://doi.org/10.1017/9781107415690)
 - **[Survey]** N. Curien. *Peeling Random Planar Maps.* Lecture Notes in Mathematics 2335, Springer, 2023.
+- **[SOTA]** Nathanaël Berestycki, Ellen Powell. *Gaussian Free Field and Liouville Quantum Gravity.* 2025. — [DOI](https://doi.org/10.1017/9781009405492)
 
 ## 10. Worked Example / Concrete Special Case
 

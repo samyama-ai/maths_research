@@ -4,10 +4,11 @@ title: "Furstenberg Set Problem"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Furstenberg Set Problem
@@ -89,7 +90,7 @@ The precise boundary between what is proven (Section 4) and the general statemen
 
 To resolve the conjecture in $\mathbb{R}^n$, one must cross the mathematical gap of bounding the overlap of $\delta$-tubes that satisfy structural non-degeneracy conditions without assuming they lie on a 2-plane. Specifically, the required step is to formulate and prove a continuous incidence theorem for a Frostman measure $\mu$ supported on $\mathbb{R}^3$ intersecting a family of tubes $\mathcal{T}$, such that if the tubes do not over-concentrate in any algebraic variety of degree $d$, the energy integral $I_s(\mu)$ drops commensurately. This requires seamlessly marrying the algebraic geometry of Guth-Katz with the geometric measure theory of Frostman capacities.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 The problem remains a hotbed of activity at the intersection of harmonic analysis and geometric measure theory. Key active directions include:
 
@@ -97,6 +98,8 @@ The problem remains a hotbed of activity at the intersection of harmonic analysi
 - **Higher-Dimensional Flats:** Extending the underlying geometry from 1-dimensional lines to $k$-dimensional affine flats. Researchers are analyzing $(s, t)$-Furstenberg sets where the structural requirement is an $s$-dimensional intersection with $k$-planes. *(frontier — verify)*
 - **Fractal Uncertainty Principles:** Applying Bourgain-Dyatlov fractal uncertainty principles to higher-dimensional Lie groups to establish strict $L^q$ bounds for the X-ray transform over skew lines.
 - **Key Institutions:** This research is aggressively pursued by groups at MIT, UC Berkeley, the University of Chicago, and the University of Helsinki. Notable researchers actively pushing these frontiers include Hong Wang, Tuomas Orponen, Pablo Shmerkin, and Larry Guth.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Shmerkin et al. (2025) on *On the Distance Sets Spanned by Sets of Dimension d/2 in \mathbb{R}^{d}* ([DOI](https://doi.org/10.1007/s00039-024-00696-5)).
 
 ## 8. Future Work
 
@@ -109,9 +112,10 @@ Leading mathematicians have articulated several necessary pathways to break the 
 
 - **[Foundational]** Wolff, T. *Recent work connected with the Kakeya problem.* Prospects in Mathematics (Princeton, NJ), 1999.
 - **[Foundational]** Bourgain, J. *On the Erdős-Volkmann and Katz-Tao ring conjectures.* Geometric and Functional Analysis, 2003. [DOI](https://doi.org/10.1007/s000390300008)
-- **[SOTA / Recent]** Ren, K., & Wang, H. *The Furstenberg set conjecture.* arXiv preprint arXiv:2307.01138, 2023.
+- **[SOTA / Recent]** Ren, K., & Wang, H. *Furstenberg sets estimate in the plane.* [arXiv:2308.08819](https://arxiv.org/abs/2308.08819), 2023.
 - **[SOTA / Recent]** Orponen, T., & Shmerkin, P. *On the Hausdorff dimension of Furstenberg sets and orthogonal projections in the plane.* Duke Mathematical Journal, 2023. [DOI](https://doi.org/10.1215/00127094-2022-0103)
-- **[Survey]** Mattila, P. *Fourier Analysis and Hausdorff Dimension.* Cambridge University Press, 2015.
+- **[Survey]** Mattila, P. *Fourier Analysis and Hausdorff Dimension.* Cambridge University Press, 2015. [DOI](https://doi.org/10.1017/cbo9781316227619)
+- **[SOTA]** Pablo Shmerkin, Hong Wang. *On the Distance Sets Spanned by Sets of Dimension d/2 in \mathbb{R}^{d}.* 2025. — [DOI](https://doi.org/10.1007/s00039-024-00696-5)
 
 ## 10. Worked Example / Concrete Special Case
 

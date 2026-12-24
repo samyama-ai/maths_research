@@ -4,10 +4,11 @@ title: "Extended Riemann Hypothesis"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Extended Riemann Hypothesis
@@ -96,7 +97,7 @@ Future strategies consistently articulated by leading mathematicians include:
 - **[Foundational]** Piltz, A. *Über die Häufigkeit der Primzahlen in arithmetischen Progressionen und über verwandte Gesetze*. Habilitationsschrift, Jena, 1884.
 - **[Foundational]** Davenport, H. *Multiplicative Number Theory*. Springer Graduate Texts in Mathematics, 3rd Edition, 2000.
 - **[SOTA / Recent]** Platt, D. J. *Computing degree 1 L-functions rigorously*. LMS Journal of Computation and Mathematics, 17(1), 282-308, 2014.
-- **[Survey]** Iwaniec, H., & Kowalski, E. *Analytic Number Theory*. American Mathematical Society Colloquium Publications, Vol. 53, 2004.
+- **[Survey]** Iwaniec, H., & Kowalski, E. *Analytic Number Theory*. American Mathematical Society Colloquium Publications, Vol. 53, 2004. [DOI](https://doi.org/10.1090/coll/053)
 - **[Survey]** Katz, N. M., & Sarnak, P. *Zeroes of zeta functions and symmetry*. Bulletin of the American Mathematical Society, 36(1), 1-26, 1999. [DOI](https://doi.org/10.1090/s0273-0979-99-00766-1)
 
 ## 10. Worked Example / Concrete Special Case

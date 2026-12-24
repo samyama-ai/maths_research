@@ -4,10 +4,11 @@ title: "Erdős-Nešetřil Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Erdős–Nešetřil Conjecture
@@ -107,13 +108,15 @@ Proven asymptotically: $\chi'_s \le 1.772\,\Delta^2$ for $\Delta$ large. Conject
 
 Precisely, the missing step is: **show that every graph $G$ with $\Delta(G)=\Delta$ whose conflict graph $L(G)^2$ has clique number close to $\tfrac54\Delta^2$ is (near-)structurally a blow-up of $C_5$, and colour the remaining, locally sparse graphs by density-based methods.** Both halves are partly available — the extremal characterisation of $\omega'_s$ (Chung et al.) and the sparse-neighbourhood colouring (Bonamy–Perrett–Postle; Hurley et al.) — but no *stability* theorem links them: it is unknown whether $\omega'_s(G) \ge (1.25-\varepsilon)\Delta^2$ forces $C_5$-blow-up-like structure with $\varepsilon$ independent of $\Delta$. For finite $\Delta$ the gap is a single integer at $\Delta=4$: $20$ versus $21$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Local-density colouring.** The Hurley–de Joannis de Verclos–Kang framework (occupancy method plus hard-core model entropy) is the active engine; further constant improvements are expected to come from sharpening the occupancy-fraction analysis rather than new combinatorics. *(frontier — verify)* Reported refinements below $1.75\Delta^2$ circulate as preprints.
 - **Small cases.** Groups around G. Yu (William & Mary) and M. Santana continue the $\Delta = 4$ attack; a claimed reduction from $21$ to $20$ would settle the first open exact case. *(frontier — verify)*
 - **Strong clique stability.** Work by Cames van Batenburg, Kang and collaborators on strong cliques in graph classes (claw-free, $C_4$-free, bounded local density) targets exactly the structural half of Section 6.
 - **List and correspondence versions.** Whether the strong list chromatic index obeys the same bound is open even asymptotically; techniques transfer from list colouring of squares.
 - **Bipartite and planar refinements.** The Brualdi–Quinn Massey conjecture and planar variants (girth conditions, $\Delta$-dependent constants) are the most-published subfields, with contributions from groups in Bordeaux (Montassier, Raspaud), Prague, and China (Wang, Chen).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kang (2026) on *Halfway to the Erdős–Nešetřil conjecture? (With addenda)* ([DOI](https://doi.org/10.5281/zenodo.24545026)); and Zheng et al. (2025) on *Weak degeneracy of the square of the line graph of a subcubic graph* ([DOI](https://doi.org/10.3934/math.2025933)).
 
 ## 8. Future Work
 
@@ -125,20 +128,22 @@ Precisely, the missing step is: **show that every graph $G$ with $\Delta(G)=\Del
 
 ## 9. Key References
 
-- **[Foundational]** P. Erdős. *Problems and results in combinatorial analysis and graph theory.* Discrete Mathematics **72** (1988), 81–92.
+- **[Foundational]** P. Erdős. *Problems and results in combinatorial analysis and graph theory.* Discrete Mathematics **72** (1988), 81–92. [DOI](https://doi.org/10.1016/0012-365x(88)90196-3)
 - **[Foundational]** F. R. K. Chung, A. Gyárfás, W. T. Trotter, Zs. Tuza. *The maximum number of edges in $2K_2$-free graphs of bounded degree.* Discrete Mathematics **81** (1990), 129–135.
 - **[Foundational]** R. J. Faudree, A. Gyárfás, R. H. Schelp, Zs. Tuza. *The strong chromatic index of graphs.* Ars Combinatoria **29B** (1990), 205–211.
 - **[Partial results]** L. D. Andersen. *The strong chromatic index of a cubic graph is at most 10.* Discrete Mathematics **108** (1992), 231–252.
-- **[Partial results]** P. Horák, H. Qing, W. T. Trotter. *Induced matchings in cubic graphs.* Journal of Graph Theory **17** (1993), 151–160.
+- **[Partial results]** P. Horák, H. Qing, W. T. Trotter. *Induced matchings in cubic graphs.* Journal of Graph Theory **17** (1993), 151–160. [DOI](https://doi.org/10.1002/jgt.3190170204)
 - **[SOTA lineage]** M. Molloy, B. Reed. *A bound on the strong chromatic index of a graph.* Journal of Combinatorial Theory Series B **69** (1997), 103–109.
 - **[SOTA lineage]** H. Bruhn, F. Joos. *A stronger bound for the strong chromatic index.* Combinatorics, Probability and Computing **27** (2018), 21–43.
-- **[SOTA lineage]** M. Bonamy, T. Perrett, L. Postle. *Colouring graphs with sparse neighbourhoods: bounds and applications.* Journal of Combinatorial Theory Series B **155** (2022), 130–164.
-- **[SOTA / Recent]** E. Hurley, R. de Joannis de Verclos, R. J. Kang. *An improved procedure for colouring graphs of bounded local density.* Advances in Combinatorics (2022); preliminary version in Proc. SODA 2021.
+- **[SOTA lineage]** M. Bonamy, T. Perrett, L. Postle. *Colouring graphs with sparse neighbourhoods: bounds and applications.* Journal of Combinatorial Theory Series B **155** (2022), 130–164. [DOI](https://doi.org/10.1016/j.jctb.2022.01.009)
+- **[SOTA / Recent]** E. Hurley, R. de Joannis de Verclos, R. J. Kang. *An improved procedure for colouring graphs of bounded local density.* Advances in Combinatorics (2022); preliminary version in Proc. SODA 2021. [DOI](https://doi.org/10.19086/aic.2022.7)
 - **[Small cases]** D. W. Cranston. *Strong edge-coloring of graphs with maximum degree 4 using 22 colors.* Discrete Mathematics **306** (2006), 2772–2778.
-- **[Small cases]** M. Huang, M. Santana, G. Yu. *Strong chromatic index of graphs with maximum degree four.* Electronic Journal of Combinatorics **25**(3) (2018), \#P3.31.
-- **[Planar]** A. V. Kostochka, X. Li, W. Ruksasakchai, M. Santana, T. Wang, G. Yu. *Strong chromatic index of subcubic planar multigraphs.* European Journal of Combinatorics **51** (2016), 380–397.
+- **[Small cases]** M. Huang, M. Santana, G. Yu. *Strong chromatic index of graphs with maximum degree four.* Electronic Journal of Combinatorics **25**(3) (2018), \#P3.31. [DOI](https://doi.org/10.37236/7016)
+- **[Planar]** A. V. Kostochka, X. Li, W. Ruksasakchai, M. Santana, T. Wang, G. Yu. *Strong chromatic index of subcubic planar multigraphs.* European Journal of Combinatorics **51** (2016), 380–397. [DOI](https://doi.org/10.1016/j.ejc.2015.07.002)
 - **[Sparse]** M. Mahdian. *The strong chromatic index of $C_4$-free graphs.* Random Structures & Algorithms **17** (2000), 357–375.
-- **[Survey]** T. R. Jensen, B. Toft. *Graph Coloring Problems.* Wiley-Interscience, 1995 (Problem 12.3, strong chromatic index).
+- **[Survey]** T. R. Jensen, B. Toft. *Graph Coloring Problems.* Wiley-Interscience, 1995 (Problem 12.3, strong chromatic index). [DOI](https://doi.org/10.1002/9781118032497)
+- **[SOTA]** Ross J. Kang. *Halfway to the Erdős–Nešetřil conjecture? (With addenda).* 2026. — [DOI](https://doi.org/10.5281/zenodo.24545026)
+- **[SOTA]** Yanling Zheng, Jingxiang He. *Weak degeneracy of the square of the line graph of a subcubic graph.* 2025. — [DOI](https://doi.org/10.3934/math.2025933)
 
 ## 10. Worked Example / Concrete Special Case
 

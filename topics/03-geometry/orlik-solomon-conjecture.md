@@ -4,10 +4,11 @@ title: "Orlik-Solomon Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Orlik-Solomon Conjecture
@@ -113,7 +114,7 @@ The gap is exactly: **does the upper bound above (or any combinatorial refinemen
 
 - **[Foundational]** P. Orlik, L. Solomon. *Combinatorics and topology of complements of hyperplanes.* Inventiones Mathematicae **56** (1980), 167–189. [DOI](https://doi.org/10.1007/bf01392549)
 - **[Foundational]** J. Milnor. *Singular Points of Complex Hypersurfaces.* Annals of Mathematics Studies 61, Princeton University Press, 1968.
-- **[Foundational]** P. Orlik, H. Terao. *Arrangements of Hyperplanes.* Grundlehren der mathematischen Wissenschaften 300, Springer, 1992.
+- **[Foundational]** P. Orlik, H. Terao. *Arrangements of Hyperplanes.* Grundlehren der mathematischen Wissenschaften 300, Springer, 1992. [DOI](https://doi.org/10.1007/978-3-662-02772-1)
 - **[Foundational]** H. Esnault, V. Schechtman, E. Viehweg. *Cohomology of local systems on the complement of hyperplanes.* Inventiones Mathematicae **109** (1992), 557–561. [DOI](https://doi.org/10.1007/bf01232443)
 - **[SOTA]** A. Dimca, S. Papadima. *Hypersurface complements, Milnor fibers and higher homotopy groups of arrangements.* Annals of Mathematics **158** (2003), 473–507. [DOI](https://doi.org/10.4007/annals.2003.158.473)
 - **[SOTA]** M. Falk, S. Yuzvinsky. *Multinets, resonance varieties, and pencils of plane curves.* Compositio Mathematica **143** (2007), 1069–1088. [DOI](https://doi.org/10.1112/s0010437x07002722)

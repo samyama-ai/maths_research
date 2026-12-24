@@ -4,10 +4,11 @@ title: "BPL versus L"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # BPL versus L
@@ -90,13 +91,15 @@ Everything proven leaves one quantitative gap: **seed length $\log^2 n$ versus $
 
 Precisely: for the general case no construction improves on $O(\log^2 n)$ seed for *any* width $w = n^{\Omega(1)}$ with error $\varepsilon = 1/10$, and no black-box improvement is known even for width $n^{0.001}$. The proven cases (undirected, Eulerian, regular, constant-width, permutation) all supply *extra algebraic structure* — symmetry, doubly-stochasticity, or bounded state count — which the generic simulation lacks. The crossing step is: **fool arbitrary substochastic matrix products with error that does not accumulate linearly in the number of layers**, or equivalently produce a $\tilde O(\log n)$-seed hitting set for general width-$n$ ROBPs (which by Cheng–Hoza would immediately give $\mathbf{BPL}=\mathbf{L}$).
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Spectral / Laplacian-solver school** (Vadhan, Sidford, Murtagh, Kelner, Peebles, Ahmadinejad; Harvard/Stanford/Simons). Pushing singular-value approximation and sparsification from Eulerian to general directed chains; "singular value approximation" notions are the current best route *(frontier — verify)*.
 - **Weighted PRG / error-reduction school** (Braverman, Cohen, Garg, Hoza, Pyne, Chen, Tal). Iterated Richardson-extrapolation of INW; the current target is a WPRG with seed $o(\log^2 n)$ for constant error, which would break the wall for the first time.
 - **Hardness-vs-randomness for space** (Pyne–Raz–Zhan, *Certified hardness vs. randomness for log-space*, FOCS 2023; Doron–Pyne–Tell, STOC 2024). Conditional $\mathbf{BPL}=\mathbf{L}$ under space-bounded hardness assumptions, with reconstruction procedures that themselves run in small space.
 - **Catalytic and shared-memory models** (Cook, Mertz, Pyne). The Cook–Mertz tree-evaluation breakthrough ($O(\log n\log\log n)$ space) has revived compress-or-random techniques and suggests catalytic space as a route to $\mathbf{BPL}$ derandomization.
 - **Structured-class extension** (Meka, Reingold, Tal, Lee): fooling read-once $\mathrm{AC}^0$, $\mathbb{F}_2$-polynomials over ROBPs, and unordered/unbounded-width models.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hatami et al. (2024) on *Paradigms for Unconditional Pseudorandom Generators* ([DOI](https://doi.org/10.1561/0400000109)); and Doron et al. (2024) on *Opening Up the Distinguisher: A Hardness to Randomness Approach for BPL=L That Uses Properties of BPL* ([DOI](https://doi.org/10.1145/3618260.3649772)).
 
 ## 8. Future Work
 
@@ -108,23 +111,25 @@ Precisely: for the general case no construction improves on $O(\log^2 n)$ seed f
 
 ## 9. Key References
 
-- **[Foundational]** Noam Nisan. *Pseudorandom generators for space-bounded computation.* Combinatorica 12(4):449–461, 1992.
-- **[Foundational]** Russell Impagliazzo, Noam Nisan, Avi Wigderson. *Pseudorandomness for network algorithms.* STOC 1994.
+- **[Foundational]** Noam Nisan. *Pseudorandom generators for space-bounded computation.* Combinatorica 12(4):449–461, 1992. [DOI](https://doi.org/10.1007/bf01305237)
+- **[Foundational]** Russell Impagliazzo, Noam Nisan, Avi Wigderson. *Pseudorandomness for network algorithms.* STOC 1994. [DOI](https://doi.org/10.1145/195058.195190)
 - **[Foundational]** Noam Nisan. *RL ⊆ SC.* Computational Complexity 4:1–11, 1994.
-- **[Foundational]** Noam Nisan, David Zuckerman. *Randomness is linear in space.* Journal of Computer and System Sciences 52(1):43–52, 1996.
+- **[Foundational]** Noam Nisan, David Zuckerman. *Randomness is linear in space.* Journal of Computer and System Sciences 52(1):43–52, 1996. [DOI](https://doi.org/10.1006/jcss.1996.0004)
 - **[Foundational]** Michael Saks, Shiyu Zhou. *$\mathrm{BP}_H\mathrm{SPACE}(S)\subseteq \mathrm{DSPACE}(S^{3/2})$.* JCSS 58(2):376–403, 1999.
 - **[Foundational]** Omer Reingold. *Undirected connectivity in log-space.* Journal of the ACM 55(4), 2008 (STOC 2005).
 - **[Foundational]** Omer Reingold, Luca Trevisan, Salil Vadhan. *Pseudorandom walks on regular digraphs and the RL vs. L problem.* STOC 2006.
-- **[SOTA]** Mark Braverman, Anup Rao, Ran Raz, Amir Yehudayoff. *Pseudorandom generators for regular branching programs.* SIAM Journal on Computing 43(3):973–986, 2014 (FOCS 2010).
-- **[SOTA]** Mark Braverman, Gil Cohen, Sumegha Garg. *Pseudorandom pseudo-distributions with near-optimal error for read-once branching programs.* SIAM Journal on Computing 49(5), 2020 (STOC 2018).
-- **[SOTA]** William Hoza, David Zuckerman. *Simple optimal hitting sets for small-success RL.* SIAM Journal on Computing 49(4), 2020 (FOCS 2018).
+- **[SOTA]** Mark Braverman, Anup Rao, Ran Raz, Amir Yehudayoff. *Pseudorandom generators for regular branching programs.* SIAM Journal on Computing 43(3):973–986, 2014 (FOCS 2010). [DOI](https://doi.org/10.1109/focs.2010.11)
+- **[SOTA]** Mark Braverman, Gil Cohen, Sumegha Garg. *Pseudorandom pseudo-distributions with near-optimal error for read-once branching programs.* SIAM Journal on Computing 49(5), 2020 (STOC 2018). [DOI](https://doi.org/10.1137/18m1197734)
+- **[SOTA]** William Hoza, David Zuckerman. *Simple optimal hitting sets for small-success RL.* SIAM Journal on Computing 49(4), 2020 (FOCS 2018). [DOI](https://doi.org/10.1137/19m1268707)
 - **[SOTA]** Kuan Cheng, William Hoza. *Hitting sets give two-sided derandomization of small space.* CCC 2020.
-- **[SOTA]** AmirMahdi Ahmadinejad, Jonathan Kelner, Jack Murtagh, John Peebles, Aaron Sidford, Salil Vadhan. *High-precision estimation of random walks in small space.* FOCS 2020.
+- **[SOTA]** AmirMahdi Ahmadinejad, Jonathan Kelner, Jack Murtagh, John Peebles, Aaron Sidford, Salil Vadhan. *High-precision estimation of random walks in small space.* FOCS 2020. [DOI](https://doi.org/10.1109/focs46700.2020.00123)
 - **[SOTA]** Edward Pyne, Salil Vadhan. *Pseudodistributions that beat all pseudorandom generators.* CCC 2021.
-- **[SOTA]** William Hoza. *Better pseudodistributions and derandomization for space-bounded computation.* RANDOM 2021.
-- **[SOTA]** Edward Pyne, Ran Raz, Wei Zhan. *Certified hardness vs. randomness for log-space.* FOCS 2023.
+- **[SOTA]** William Hoza. *Better pseudodistributions and derandomization for space-bounded computation.* RANDOM 2021. [DOI](https://doi.org/10.4230/lipics.approx/random.2021.28)
+- **[SOTA]** Edward Pyne, Ran Raz, Wei Zhan. *Certified hardness vs. randomness for log-space.* FOCS 2023. [DOI](https://doi.org/10.1109/focs57990.2023.00061)
 - **[Survey]** William Hoza. *Recent progress on derandomizing space-bounded computation.* Bulletin of the EATCS, 2022.
 - **[Survey]** Michael Saks. *Randomization and derandomization in space-bounded computation.* Proceedings of Computational Complexity (CCC), 1996.
+- **[SOTA]** Pooya Hatami, William M. Hoza. *Paradigms for Unconditional Pseudorandom Generators.* 2024. — [DOI](https://doi.org/10.1561/0400000109)
+- **[SOTA]** Dean Doron, Edward Pyne, Roei Tell. *Opening Up the Distinguisher: A Hardness to Randomness Approach for BPL=L That Uses Properties of BPL.* 2024. — [DOI](https://doi.org/10.1145/3618260.3649772)
 
 ## 10. Worked Example / Concrete Special Case
 

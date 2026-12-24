@@ -4,10 +4,11 @@ title: "Coclass Conjectures for Pro-p Groups"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Coclass Conjectures for Pro-p Groups
@@ -94,17 +95,17 @@ The gap is no longer existence but **effectivity and periodicity in full general
 
 ## 9. Key References
 
-- **[Foundational]** C. R. Leedham-Green, M. F. Newman. *Space groups and groups of prime-power order I.* Archiv der Mathematik 35 (1980), 193–202.
+- **[Foundational]** C. R. Leedham-Green, M. F. Newman. *Space groups and groups of prime-power order I.* Archiv der Mathematik 35 (1980), 193–202. [DOI](https://doi.org/10.1007/bf01235338)
 - **[Foundational]** C. R. Leedham-Green, S. McKay, W. Plesken. *Space groups and groups of prime power order V: a bound to the dimension of a 2-adic space group with fixed coclass.* Proc. London Math. Soc. (3) 52 (1986), 73–94.
 - **[Foundational]** S. Donkin. *Space groups and groups of prime-power order VIII: pro-p-groups of finite coclass and p-adic Lie algebras.* Journal of Algebra 111 (1987), 8–33.
 - **[SOTA]** C. R. Leedham-Green. *The structure of finite p-groups.* J. London Math. Soc. (2) 50 (1994), 49–67.
 - **[SOTA]** A. Shalev. *The structure of finite p-groups: effective proof of the coclass conjectures.* Inventiones Mathematicae 115 (1994), 315–345.
 - **[SOTA]** A. Shalev, E. I. Zelmanov. *Narrow Lie algebras: a coclass theory and a characterization of the Witt algebra.* Journal of Algebra 189 (1997), 294–331.
 - **[SOTA / Recent]** M. du Sautoy. *Counting p-groups and nilpotent groups.* Publ. Math. IHÉS 92 (2000), 63–112.
-- **[SOTA / Recent]** B. Eick, C. R. Leedham-Green. *On the classification of prime-power groups by coclass.* Bull. London Math. Soc. 40 (2008), 274–288.
+- **[SOTA / Recent]** B. Eick, C. R. Leedham-Green. *On the classification of prime-power groups by coclass.* Bull. London Math. Soc. 40 (2008), 274–288. [DOI](https://doi.org/10.1112/blms/bdn007)
 - **[SOTA / Recent]** B. Eick, C. R. Leedham-Green, M. F. Newman, E. A. O'Brien. *On the classification of groups of prime-power order by coclass: the 3-groups of coclass 2.* Internat. J. Algebra Comput. 23 (2013), 1243–1288.
-- **[Counterexample]** A. Caranti, S. Mattarei, M. F. Newman. *Graded Lie algebras of maximal class.* Trans. Amer. Math. Soc. 349 (1997), 4021–4051.
-- **[Survey / Book]** C. R. Leedham-Green, S. McKay. *The Structure of Groups of Prime Power Order.* LMS Monographs New Series 27, Oxford University Press, 2002.
+- **[Counterexample]** A. Caranti, S. Mattarei, M. F. Newman. *Graded Lie algebras of maximal class.* Trans. Amer. Math. Soc. 349 (1997), 4021–4051. [DOI](https://doi.org/10.1090/s0002-9947-97-02005-9)
+- **[Survey / Book]** C. R. Leedham-Green, S. McKay. *The Structure of Groups of Prime Power Order.* LMS Monographs New Series 27, Oxford University Press, 2002. [DOI](https://doi.org/10.1093/oso/9780198535485.001.0001)
 - **[Survey / Book]** J. D. Dixon, M. du Sautoy, A. Mann, D. Segal. *Analytic Pro-p Groups.* 2nd ed., Cambridge University Press, 1999.
 - **[Survey]** A. Shalev. *Finite p-groups.* In *Finite and Locally Finite Groups*, NATO ASI Series C 471, Kluwer, 1995, 401–450.
 

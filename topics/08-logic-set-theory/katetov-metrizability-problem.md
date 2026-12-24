@@ -4,10 +4,11 @@ title: "Katetov Metrizability Problem"
 topic: 08-logic-set-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Katetov Metrizability Problem
@@ -113,14 +114,14 @@ The gap is therefore **not** "prove the conjecture" but: *identify the exact com
 
 - **[Foundational]** M. Katětov. *Complete normality of Cartesian products.* Fundamenta Mathematicae 35 (1948), 271–274; correction, Fund. Math. 40 (1953), 203–205.
 - **[Foundational]** V. E. Šneĭder. *Continuous images of Suslin and Borel sets; metrization theorems.* Doklady Akad. Nauk SSSR 50 (1945), 77–79.
-- **[Foundational]** V. V. Fedorchuk. *Fully closed mappings and the consistency of some theorems of general topology with the axioms of set theory.* Mathematics of the USSR–Sbornik 28 (1976), 3–33.
+- **[Foundational]** V. V. Fedorchuk. *Fully closed mappings and the consistency of some theorems of general topology with the axioms of set theory.* Mathematics of the USSR–Sbornik 28 (1976), 3–33. [DOI](https://doi.org/10.1070/sm1976v028n01abeh001637)
 - **[SOTA]** G. Gruenhage, P. Nyikos. *Normality in $X^2$ for compact $X$.* Transactions of the American Mathematical Society 340 (1993), 563–586.
 - **[SOTA]** P. Larson, S. Todorcevic. *Katětov's problem.* Transactions of the American Mathematical Society 354 (2002), 1783–1791.
 - **[SOTA / Recent]** A. Dow, F. D. Tall. *Hereditarily normal manifolds of dimension $>1$ may all be metrizable.* Transactions of the American Mathematical Society 372 (2019), 6805–6851.
-- **[Related]** P. Larson, S. Todorcevic. *Chain conditions in maximal models.* Fundamenta Mathematicae 168 (2001), 77–104.
+- **[Related]** P. Larson, S. Todorcevic. *Chain conditions in maximal models.* Fundamenta Mathematicae 168 (2001), 77–104. [DOI](https://doi.org/10.4064/fm168-1-3)
 - **[Survey]** G. Gruenhage. *Perfectly normal compacta, cosmic spaces, and some partition problems.* In: Open Problems in Topology (J. van Mill, G. M. Reed, eds.), North-Holland, 1990.
-- **[Survey]** G. Gruenhage, J. T. Moore. *Perfect compacta and basis problems in topology.* In: Open Problems in Topology II (E. Pearl, ed.), Elsevier, 2007, 151–159.
-- **[Reference]** R. Engelking. *General Topology*, revised ed., Heldermann Verlag, 1989.
+- **[Survey]** G. Gruenhage, J. T. Moore. *Perfect compacta and basis problems in topology.* In: Open Problems in Topology II (E. Pearl, ed.), Elsevier, 2007, 151–159. [DOI](https://doi.org/10.1016/b978-044452208-5/50016-8)
+- **[Reference]** R. Engelking. *General Topology*, revised ed., Heldermann Verlag, 1989. [DOI](https://doi.org/10.1007/978-3-642-61703-4)
 
 ## 10. Worked Example / Concrete Special Case
 

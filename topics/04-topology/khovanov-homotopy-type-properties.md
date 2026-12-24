@@ -4,10 +4,11 @@ title: "Khovanov Homotopy Type Properties"
 topic: 04-topology
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Khovanov Homotopy Type Properties
@@ -84,13 +85,15 @@ Proven: $\mathcal{X}(L)$ exists, is invariant, and $Sq^2$ separates links that $
 
 The precise barrier is the passage from **first-order framed data** (moduli spaces of dimension $\le 1$, which admit a finite combinatorial description via the Burnside functor $F:\underline{2}^n \to \mathscr{B}\mathrm{urn}$) to **higher coherence data** (the full $\infty$-functor, equivalently all $k$-invariants of $\mathcal{X}^j$). Concretely: give an algorithm computing $Sq^4$, or a criterion for formality of $\mathcal{X}^j(L)$ in terms of the diagram, or a natural map $\mathcal{X}^j(L) \to \Sigma^m SWF(\Sigma(L))$ realizing the Ozsváth–Szabó spectral sequence. Crossing any one of these would convert the refinement from a computable-in-principle gadget into a structural tool.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Oregon / Princeton (Lipshitz, Sarkar) and collaborators:** spectrum-level products and module structures, equivariant refinements, and applications of $s_{Sq^i}$ to 4-dimensional questions.
 - **Equivariant and localization school (Stoffregen, Zhang, Sarkar–Scaduto–Stoffregen):** Smith inequalities, odd Khovanov homotopy, and $\mathbb{Z}/2$-equivariant refinements of $s$.
 - **Durham (Lobb, Schütz, Jones):** $\mathfrak{sl}_n$ and colored refinements, plus fast computational tools (`KnotJob`) that extend $Sq^2$ tables.
 - **Skein lasagna frontier:** Ren–Willis (2024) computed Khovanov skein lasagna modules and used them to detect exotic $\mathbb{R}^4$-like phenomena and distinguish exotic pairs of $4$-manifolds *(frontier — verify)*; whether a homotopy-type-level lasagna invariant exists and is stronger is actively pursued *(frontier — verify)*.
 - **Floer-homotopy comparison:** the conjectural identification with $SWF(\Sigma(L))$ remains the organizing conjecture; partial evidence exists in low crossing number and for connected sums *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dai et al. (2026) on *Lattice homology and Seiberg–Witten Floer spectra* ([DOI](https://doi.org/10.4171/jems/1809)).
 
 ## 8. Future Work
 
@@ -108,7 +111,7 @@ The precise barrier is the passage from **first-order framed data** (moduli spac
 - **[Foundational]** R. Lipshitz, S. Sarkar. *A Khovanov stable homotopy type.* Journal of the American Mathematical Society 27 (2014), 983–1042. [DOI](https://doi.org/10.1090/s0894-0347-2014-00785-2)
 - **[Foundational]** R. Lipshitz, S. Sarkar. *A Steenrod square on Khovanov homology.* Journal of Topology 7 (2014), 817–848. [DOI](https://doi.org/10.1112/jtopol/jtu005)
 - **[SOTA]** R. Lipshitz, S. Sarkar. *A refinement of Rasmussen's s-invariant.* Duke Mathematical Journal 163 (2014), 923–952.
-- **[SOTA]** T. Lawson, R. Lipshitz, S. Sarkar. *Khovanov homotopy type, Burnside category, and products.* arXiv:1505.00213, 2015.
+- **[SOTA]** T. Lawson, R. Lipshitz, S. Sarkar. *Khovanov homotopy type, Burnside category, and products.* arXiv:1505.00213, 2015. [DOI](https://doi.org/10.2140/gt.2020.24.623)
 - **[SOTA]** T. Lawson, R. Lipshitz, S. Sarkar. *Khovanov spectra for tangles.* Journal of Topology 15 (2022), 1054–1131. [DOI](https://doi.org/10.1017/s147474802100044x)
 - **[SOTA]** S. Sarkar, C. Scaduto, M. Stoffregen. *An odd Khovanov homotopy type.* Advances in Mathematics 367 (2020), 107112. [DOI](https://doi.org/10.1016/j.aim.2020.107112)
 - **[SOTA]** R. Lipshitz, S. Sarkar. *Khovanov homotopy type, periodic links and localizations.* Mathematische Annalen 377 (2020), 459–503. [DOI](https://doi.org/10.1007/s00208-021-02157-y)
@@ -119,6 +122,7 @@ The precise barrier is the passage from **first-order framed data** (moduli spac
 - **[Related]** A. Lobb, P. Orson, D. Schütz. *A Khovanov stable homotopy type for colored links.* Algebraic & Geometric Topology 17 (2017), 1261–1281. [DOI](https://doi.org/10.2140/agt.2017.17.1261)
 - **[Related]** J. Rasmussen. *Khovanov homology and the slice genus.* Inventiones Mathematicae 182 (2010), 419–447. [DOI](https://doi.org/10.1007/s00222-010-0275-6)
 - **[Survey]** R. Lipshitz, S. Sarkar. *Spatial refinements and Khovanov homology.* Proceedings of the ICM 2018, Rio de Janeiro, Vol. II, 1153–1173. [DOI](https://doi.org/10.1142/9789813272880_0091)
+- **[SOTA]** Irving Dai, Hirofumi Sasahira, Matthew Stoffregen. *Lattice homology and Seiberg–Witten Floer spectra.* 2026. — [DOI](https://doi.org/10.4171/jems/1809)
 
 ## 10. Worked Example / Concrete Special Case
 

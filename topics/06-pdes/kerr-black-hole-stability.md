@@ -4,10 +4,11 @@ title: "Kerr Black Hole Stability"
 topic: 06-pdes
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kerr Black Hole Stability
@@ -93,13 +94,15 @@ Section 4 stops at $|a_0|/m_0 \ll 1$ nonlinearly, and at $|a|<m$ *linearly for a
 
 The precise barrier: **an integrated local energy decay estimate for the linearized Einstein equations on Kerr, valid for all $|a|<m$, proved by physical-space vector-field multipliers/commutators that are stable under perturbation of the background metric.**
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Princeton (Klainerman, Szeftel — Paris, Giorgi — NYU, Shen).** Extending the GCM machinery beyond small $a$; simplification and streamlining of the ~1000-page proof; treating Kerr–Newman. *(frontier — verify)*
 - **Cambridge / Princeton (Dafermos, Holzegel — Münster, Rodnianski, Taylor, Shlapentokh-Rothman — Toronto).** Pushing the full-subextremal-range Teukolsky estimates toward nonlinear applicability; the announced program on the **interior** (strong cosmic censorship) is closely coupled.
 - **Microlocal school (Hintz — ETH, Vasy — Stanford, Häfner — Grenoble).** Resolution/b-calculus and "global" Fredholm methods; Hintz's work on gluing, on the black hole merger and extremal limits. *(frontier — verify)*
 - **Extremal and near-extremal.** Aretakis-type instabilities, Gajic–Luk on the extremal Reissner–Nordström interior, and the question of what the correct *stability statement* is at $|a|=m$.
 - **Numerics.** Quasinormal-mode spectra of Kerr at $a/m \to 1$ (Casals, Zimmerman, Hussain–Zimmerman) supporting mode stability up to extremality; ringdown fits to LIGO/Virgo/KAGRA data as empirical support.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Andersson et al. (2025) on *Stability for Linearized Gravity on the Kerr Spacetime* ([DOI](https://doi.org/10.1007/s40818-024-00193-w)); and Giorgi (2024) on *The Carter tensor and the physical-space analysis in perturbations of Kerr–Newman spacetime* ([DOI](https://doi.org/10.4310/jdg/1717356159)).
 
 ## 8. Future Work
 
@@ -114,20 +117,22 @@ The precise barrier: **an integrated local energy decay estimate for the lineari
 
 - **[Foundational]** R. P. Kerr. *Gravitational field of a spinning mass as an example of algebraically special metrics.* Physical Review Letters 11, 237–238, 1963.
 - **[Foundational]** S. A. Teukolsky. *Perturbations of a rotating black hole. I.* Astrophysical Journal 185, 635–647, 1973.
-- **[Foundational]** B. F. Whiting. *Mode stability of the Kerr black hole.* Journal of Mathematical Physics 30, 1301–1305, 1989.
-- **[Foundational]** D. Christodoulou, S. Klainerman. *The Global Nonlinear Stability of the Minkowski Space.* Princeton University Press, 1993.
-- **[SOTA]** M. Dafermos, I. Rodnianski, Y. Shlapentokh-Rothman. *Decay for solutions of the wave equation on Kerr exterior spacetimes III: the full subextremal case $|a|<M$.* Annals of Mathematics 183(3), 787–913, 2016.
-- **[SOTA]** M. Dafermos, G. Holzegel, I. Rodnianski. *The linear stability of the Schwarzschild solution to gravitational perturbations.* Acta Mathematica 222, 1–214, 2019.
-- **[SOTA]** P. Hintz, A. Vasy. *The global non-linear stability of the Kerr–de Sitter family of black holes.* Acta Mathematica 220, 1–206, 2018.
-- **[SOTA]** D. Häfner, P. Hintz, A. Vasy. *Linear stability of slowly rotating Kerr black holes.* Inventiones Mathematicae 223, 1227–1406, 2021.
-- **[SOTA]** S. Klainerman, J. Szeftel. *Global Nonlinear Stability of Schwarzschild Spacetime under Polarized Perturbations.* Annals of Mathematics Studies 210, Princeton University Press, 2020.
-- **[SOTA]** S. Klainerman, J. Szeftel. *Kerr stability for small angular momentum.* Pure and Applied Mathematics Quarterly 19(3), 2023.
-- **[SOTA]** E. Giorgi, S. Klainerman, J. Szeftel. *Wave equations estimates and the nonlinear stability of slowly rotating Kerr black holes.* arXiv:2205.14808, 2022.
+- **[Foundational]** B. F. Whiting. *Mode stability of the Kerr black hole.* Journal of Mathematical Physics 30, 1301–1305, 1989. [DOI](https://doi.org/10.1063/1.528308)
+- **[Foundational]** D. Christodoulou, S. Klainerman. *The Global Nonlinear Stability of the Minkowski Space.* Princeton University Press, 1993. [DOI](https://doi.org/10.1515/9781400863174)
+- **[SOTA]** M. Dafermos, I. Rodnianski, Y. Shlapentokh-Rothman. *Decay for solutions of the wave equation on Kerr exterior spacetimes III: the full subextremal case $|a|<M$.* Annals of Mathematics 183(3), 787–913, 2016. [DOI](https://doi.org/10.4007/annals.2016.183.3.2)
+- **[SOTA]** M. Dafermos, G. Holzegel, I. Rodnianski. *The linear stability of the Schwarzschild solution to gravitational perturbations.* Acta Mathematica 222, 1–214, 2019. [DOI](https://doi.org/10.4310/acta.2019.v222.n1.a1)
+- **[SOTA]** P. Hintz, A. Vasy. *The global non-linear stability of the Kerr–de Sitter family of black holes.* Acta Mathematica 220, 1–206, 2018. [DOI](https://doi.org/10.4310/acta.2018.v220.n1.a1)
+- **[SOTA]** D. Häfner, P. Hintz, A. Vasy. *Linear stability of slowly rotating Kerr black holes.* Inventiones Mathematicae 223, 1227–1406, 2021. [DOI](https://doi.org/10.1007/s00222-020-01002-4)
+- **[SOTA]** S. Klainerman, J. Szeftel. *Global Nonlinear Stability of Schwarzschild Spacetime under Polarized Perturbations.* Annals of Mathematics Studies 210, Princeton University Press, 2020. [DOI](https://doi.org/10.2307/j.ctv15r57cw)
+- **[SOTA]** S. Klainerman, J. Szeftel. *Kerr stability for small angular momentum.* Pure and Applied Mathematics Quarterly 19(3), 2023. [DOI](https://doi.org/10.4310/pamq.2023.v19.n3.a1)
+- **[SOTA]** E. Giorgi, S. Klainerman, J. Szeftel. *Wave equations estimates and the nonlinear stability of slowly rotating Kerr black holes.* arXiv:2205.14808, 2022. [DOI](https://doi.org/10.4310/pamq.241128023033)
 - **[SOTA]** M. Dafermos, G. Holzegel, I. Rodnianski, M. Taylor. *The non-linear stability of the Schwarzschild family of black holes.* arXiv:2104.08222, 2021.
 - **[SOTA]** Y. Shlapentokh-Rothman, R. Teixeira da Costa. *Boundedness and decay for the Teukolsky equation on Kerr in the full subextremal range $|a|<M$.* arXiv:2007.07211, 2020.
 - **[Survey]** M. Dafermos, I. Rodnianski. *Lectures on black holes and linear waves.* Clay Mathematics Proceedings 17, 97–205, 2013.
-- **[Survey]** S. Klainerman, J. Szeftel. *Brief introduction to the nonlinear stability of Kerr.* Pure and Applied Mathematics Quarterly, 2024.
-- **[Related]** S. Aretakis. *Horizon instability of extremal black holes.* Advances in Theoretical and Mathematical Physics 19(3), 507–530, 2015.
+- **[Survey]** S. Klainerman, J. Szeftel. *Brief introduction to the nonlinear stability of Kerr.* Pure and Applied Mathematics Quarterly, 2024. [DOI](https://doi.org/10.4310/pamq.2024.v20.n4.a8)
+- **[Related]** S. Aretakis. *Horizon instability of extremal black holes.* Advances in Theoretical and Mathematical Physics 19(3), 507–530, 2015. [DOI](https://doi.org/10.4310/atmp.2015.v19.n3.a1)
+- **[SOTA]** Lars Andersson, Thomas Bäckdahl, et al.. *Stability for Linearized Gravity on the Kerr Spacetime.* 2025. — [DOI](https://doi.org/10.1007/s40818-024-00193-w)
+- **[SOTA]** Elena Giorgi. *The Carter tensor and the physical-space analysis in perturbations of Kerr–Newman spacetime.* 2024. — [DOI](https://doi.org/10.4310/jdg/1717356159)
 
 ## 10. Worked Example / Concrete Special Case
 

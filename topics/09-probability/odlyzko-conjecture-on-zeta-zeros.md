@@ -4,10 +4,11 @@ title: "Odlyzko Conjecture on Zeta Zeros"
 topic: 09-probability
 status: empirically-supported
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Odlyzko Conjecture on Zeta Zeros
@@ -91,13 +92,15 @@ The proved region is a **cone of band-limited test functions**, $\sum_j|\xi_j| <
 
 Everything else — all $k$-point correlations, hence all gap and spacing statistics — follows from the Bogomolny–Keating machinery once that off-diagonal input is available. So the gap is not a family of separate problems; it is one arithmetic input of twin-prime strength, sitting under a conjecture that is otherwise structurally understood.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Ratios and moments.** The Conrey–Farmer–Keating–Rubinstein–Snaith recipe and the $L$-functions ratios conjectures continue to generate lower-order terms testable against Odlyzko-scale data; the agreement to $1/\log T$ and beyond is the strongest quantitative evidence for the conjecture. Groups at Bristol (Keating, Snaith) and AIM lead this line.
 - **Extreme-value probability.** The Fyodorov–Hiary–Keating conjecture for $\max_{|h|\le1}|\zeta(\tfrac12+it+ih)|$ predicts branching-random-walk behaviour; Arguin–Belius–Bourgade–Radziwiłł–Soundararajan (2019) proved the leading order. Refinements to the full $\log\log$ term remain active *(frontier — verify)*.
 - **Universality transfer.** Techniques from Dyson-Brownian-motion universality (Erdős–Schlein–Yau, Tao–Vu) prove sine-kernel limits for wide matrix classes but have no known arithmetic analogue; attempts to build a stochastic-dynamics model whose stationary law is the zero process are exploratory *(frontier — verify)*.
 - **Function-field and random-multiplicative models.** Statistics over families of curves and over random multiplicative functions are used as testbeds where theorems are provable.
 - **Computation.** Independent recomputation and extension of Odlyzko's high-height datasets, and rigorous interval-arithmetic zero verification (Platt and successors), remain ongoing.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kandhil et al. (2026) on *Pair correlation of zeros of Dirichlet L-functions: a possible path towards the conjectures of Chowla, Elliott-Halberstam and Montgomery* ([DOI](https://doi.org/10.1007/s00208-026-03383-y)).
 
 ## 8. Future Work
 
@@ -109,22 +112,23 @@ Everything else — all $k$-point correlations, hence all gap and spacing statis
 
 ## 9. Key References
 
-- **[Foundational]** H. L. Montgomery. *The pair correlation of zeros of the zeta function.* In *Analytic Number Theory*, Proc. Sympos. Pure Math. XXIV, AMS, 1973, 181–193.
+- **[Foundational]** H. L. Montgomery. *The pair correlation of zeros of the zeta function.* In *Analytic Number Theory*, Proc. Sympos. Pure Math. XXIV, AMS, 1973, 181–193. [DOI](https://doi.org/10.1090/pspum/024/9944)
 - **[Foundational]** M. Gaudin. *Sur la loi limite de l'espacement des valeurs propres d'une matrice aléatoire.* Nuclear Physics 25 (1961), 447–458.
-- **[Foundational / Numerics]** A. M. Odlyzko. *On the distribution of spacings between zeros of the zeta function.* Mathematics of Computation 48 (1987), 273–308.
-- **[Numerics]** A. M. Odlyzko, A. Schönhage. *Fast algorithms for multiple evaluations of the Riemann zeta function.* Transactions of the AMS 309 (1988), 797–809.
-- **[Numerics]** A. M. Odlyzko. *The $10^{22}$-nd zero of the Riemann zeta function.* In *Dynamical, Spectral, and Arithmetic Zeta Functions*, Contemp. Math. 290, AMS, 2001, 139–144.
-- **[Theory]** Z. Rudnick, P. Sarnak. *Zeros of principal $L$-functions and random matrix theory.* Duke Mathematical Journal 81 (1996), 269–322.
+- **[Foundational / Numerics]** A. M. Odlyzko. *On the distribution of spacings between zeros of the zeta function.* Mathematics of Computation 48 (1987), 273–308. [DOI](https://doi.org/10.1090/s0025-5718-1987-0866115-0)
+- **[Numerics]** A. M. Odlyzko, A. Schönhage. *Fast algorithms for multiple evaluations of the Riemann zeta function.* Transactions of the AMS 309 (1988), 797–809. [DOI](https://doi.org/10.1090/s0002-9947-1988-0961614-2)
+- **[Numerics]** A. M. Odlyzko. *The $10^{22}$-nd zero of the Riemann zeta function.* In *Dynamical, Spectral, and Arithmetic Zeta Functions*, Contemp. Math. 290, AMS, 2001, 139–144. [DOI](https://doi.org/10.1090/conm/290/04578)
+- **[Theory]** Z. Rudnick, P. Sarnak. *Zeros of principal $L$-functions and random matrix theory.* Duke Mathematical Journal 81 (1996), 269–322. [DOI](https://doi.org/10.1215/s0012-7094-96-08115-6)
 - **[Theory]** D. A. Hejhal. *On the triple correlation of zeros of the zeta function.* International Mathematics Research Notices 1994, no. 7, 293–302.
 - **[Theory]** E. B. Bogomolny, J. P. Keating. *Random matrix theory and the Riemann zeros II: $n$-point correlations.* Nonlinearity 9 (1996), 911–935.
 - **[Theory]** M. Jimbo, T. Miwa, Y. Môri, M. Sato. *Density matrix of an impenetrable Bose gas and the fifth Painlevé transcendent.* Physica D 1 (1980), 80–158.
-- **[Theory]** D. A. Goldston, H. L. Montgomery. *Pair correlation of zeros and primes in short intervals.* In *Analytic Number Theory and Diophantine Problems*, Birkhäuser, 1987, 183–203.
-- **[SOTA / Recent]** J. B. Conrey, N. C. Snaith. *Correlations of eigenvalues and Riemann zeros.* Communications in Number Theory and Physics 2 (2008), 477–536.
+- **[Theory]** D. A. Goldston, H. L. Montgomery. *Pair correlation of zeros and primes in short intervals.* In *Analytic Number Theory and Diophantine Problems*, Birkhäuser, 1987, 183–203. [DOI](https://doi.org/10.1007/978-1-4612-4816-3_10)
+- **[SOTA / Recent]** J. B. Conrey, N. C. Snaith. *Correlations of eigenvalues and Riemann zeros.* Communications in Number Theory and Physics 2 (2008), 477–536. [DOI](https://doi.org/10.4310/cntp.2008.v2.n3.a1)
 - **[SOTA / Recent]** L.-P. Arguin, D. Belius, P. Bourgade, M. Radziwiłł, K. Soundararajan. *Maximum of the Riemann zeta function on a short interval of the critical line.* Comm. Pure Appl. Math. 72 (2019), 500–535.
 - **[SOTA / Recent]** D. J. Platt, T. S. Trudgian. *The Riemann hypothesis is true up to $3\cdot10^{12}$.* Bulletin of the LMS 53 (2021), 792–797.
-- **[Survey]** N. M. Katz, P. Sarnak. *Zeroes of zeta functions and symmetry.* Bulletin of the AMS 36 (1999), 1–26.
+- **[Survey]** N. M. Katz, P. Sarnak. *Zeroes of zeta functions and symmetry.* Bulletin of the AMS 36 (1999), 1–26. [DOI](https://doi.org/10.1090/s0273-0979-99-00766-1)
 - **[Survey]** P. Bourgade, J. P. Keating. *Quantum chaos, random matrix theory, and the Riemann $\zeta$-function.* Séminaire Poincaré XIV (2010), 115–153.
 - **[Book]** M. L. Mehta. *Random Matrices*, 3rd ed. Elsevier/Academic Press, 2004.
+- **[SOTA]** Neelam Kandhil, Alessandro Languasco, Pieter Moree. *Pair correlation of zeros of Dirichlet L-functions: a possible path towards the conjectures of Chowla, Elliott-Halberstam and Montgomery.* 2026. — [DOI](https://doi.org/10.1007/s00208-026-03383-y)
 
 ## 10. Worked Example / Concrete Special Case
 

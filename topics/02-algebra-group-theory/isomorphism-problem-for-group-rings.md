@@ -4,10 +4,11 @@ title: "Isomorphism Problem for Group Rings"
 topic: 02-algebra-group-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Isomorphism Problem for Group Rings
@@ -94,12 +95,14 @@ Proven (Section 4): the answer is *no* for $|G| \le p^5$, for abelian, metacycli
 
 The precise barrier: all positive odd-$p$ results proceed by reconstructing $G$ from *canonical filtration quotients* of $\mathbb{F}_pG$ (Jennings, Külshammer, the $p$-th power map on $I/I^2$). These quotients determine $G$ only up to nilpotency class $2$ plus small corrections. The step to be crossed is either (a) a construction of a canonical map $\mathbb{F}_pG \to G$-data reaching class $\ge 3$ for odd $p$, or (b) a class-3 pair of odd-order groups whose group algebras are shown isomorphic by an explicit filtered isomorphism — the odd analogue of the $2$-group "obelisk" families. A second, quite separate gap: MIP over $\mathbb{Z}_p$ for $p$-groups remains open even at $p = 2$, because the $2^9$ counterexample is genuinely characteristic-$2$ and lifts no further.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Murcia / Vrije Universiteit Brussel school** (Á. del Río, D. García-Lucas, L. Margolis). After the $2^9$ counterexamples, the programme is to map exactly which classes still satisfy MIP: results for $p$-groups of class $3$, "obelisks", and $2$-generated groups. Their conclusion — MIP survives in strong form for class $\le 2$ and small rank — is the current consensus.
 - **Braunschweig / computational algebra** (B. Eick, T. Moede). Revised algorithms for testing $\mathbb{F}_pG \cong \mathbb{F}_pH$ using the associated graded Lie ring; verification pushed to further small orders for $p = 3, 5, 7$. *(frontier — verify)* Reports of complete verification at order $3^7$ should be checked against the published tables.
 - **Stuttgart** (W. Kimmerle and collaborators). The **prime graph question**: does $V(\mathbb{Z}G)$ have the same prime graph as $G$? Confirmed for solvable groups and for all almost simple groups whose order has few prime divisors; treated as the strongest surviving form of the "$\mathbb{Z}G$ knows $G$" philosophy after ZC1 fell.
 - **Post-ZC1 rigidity.** Work on the "HeLP" (Hertweck–Luthar–Passi) method and on lattice-theoretic reformulations, asking which weakened Zassenhaus statements are still true (e.g. ZC1 for solvable groups of derived length $\le 2$ with restricted Sylow structure).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Margolis et al. (2025) on *The modular isomorphism problem over all fields* ([DOI](https://doi.org/10.1007/s40863-025-00517-z)); and García-Blázquez et al. (2025) on *The isomorphism problem for rational group algebras of finite metacyclic groups* ([DOI](https://doi.org/10.1016/j.jpaa.2025.107951)).
 
 ## 8. Future Work
 
@@ -111,7 +114,7 @@ The precise barrier: all positive odd-$p$ results proceed by reconstructing $G$ 
 
 ## 9. Key References
 
-- **[Foundational]** G. Higman. *The units of group-rings.* Proceedings of the London Mathematical Society (2) **46** (1940), 231–248.
+- **[Foundational]** G. Higman. *The units of group-rings.* Proceedings of the London Mathematical Society (2) **46** (1940), 231–248. [DOI](https://doi.org/10.1112/plms/s2-46.1.231)
 - **[Foundational]** S. Perlis and G. L. Walker. *Abelian group algebras of finite order.* Transactions of the American Mathematical Society **68** (1950), 420–426. [DOI](https://doi.org/10.1090/s0002-9947-1950-0034758-3)
 - **[Foundational]** W. E. Deskins. *Finite abelian groups with isomorphic group algebras.* Duke Mathematical Journal **23** (1956), 35–40. [DOI](https://doi.org/10.1215/s0012-7094-56-02304-3)
 - **[Foundational]** D. S. Passman. *The group algebras of groups of order $p^4$ over a modular field.* Michigan Mathematical Journal **12** (1965), 405–415. [DOI](https://doi.org/10.1307/mmj/1028999424)
@@ -122,7 +125,7 @@ The precise barrier: all positive odd-$p$ results proceed by reconstructing $G$ 
 - **[SOTA]** F. Eisele and L. Margolis. *A counterexample to the first Zassenhaus conjecture.* Advances in Mathematics **339** (2018), 599–641. [DOI](https://doi.org/10.1016/j.aim.2018.10.004)
 - **[SOTA]** D. García-Lucas, L. Margolis and Á. del Río. *Non-isomorphic 2-groups with isomorphic modular group algebras.* Journal für die reine und angewandte Mathematik (Crelle) **783** (2022), 269–274. [DOI](https://doi.org/10.1515/crelle-2021-0074)
 - **[SOTA]** B. Eick. *Computing automorphism groups and testing isomorphisms for modular group algebras.* Journal of Algebra **320** (2008), 3895–3910. [DOI](https://doi.org/10.1016/j.jalgebra.2008.05.002)
-- **[SOTA]** B. Eick and A. Konovalov. *The modular isomorphism problem for the groups of order 512.* In *Groups St Andrews 2009*, LMS Lecture Note Series **388**, Cambridge University Press (2011), 375–383.
+- **[SOTA]** B. Eick and A. Konovalov. *The modular isomorphism problem for the groups of order 512.* In *Groups St Andrews 2009*, LMS Lecture Note Series **388**, Cambridge University Press (2011), 375–383. [DOI](https://doi.org/10.1017/cbo9780511842474.005)
 - **[Partial results]** C. Bagiński. *The isomorphism question for modular group algebras of metacyclic $p$-groups.* Proceedings of the American Mathematical Society **104** (1988), 39–42. [DOI](https://doi.org/10.2307/2047457)
 - **[Partial results]** R. Sandling. *The modular group algebra of a central-elementary-by-abelian $p$-group.* Archiv der Mathematik **52** (1989), 22–27.
 - **[Partial results]** M. A. M. Salim and R. Sandling. *The modular group algebra problem for groups of order $p^5$.* Journal of the Australian Mathematical Society (Series A) **61** (1996), 229–237. [DOI](https://doi.org/10.1017/s1446788700000215)
@@ -130,6 +133,8 @@ The precise barrier: all positive odd-$p$ results proceed by reconstructing $G$ 
 - **[Survey]** R. Sandling. *The isomorphism problem for group rings: a survey.* In *Orders and Their Applications*, Lecture Notes in Mathematics **1142**, Springer (1985), 256–288. [DOI](https://doi.org/10.1007/bfb0074806)
 - **[Survey]** S. K. Sehgal. *Units in Integral Group Rings.* Longman Scientific & Technical, 1993.
 - **[Survey]** L. Margolis and Á. del Río. *Finite subgroups of group rings: a survey.* Advances in Group Theory and Applications **8** (2019), 1–37.
+- **[SOTA]** Leo Margolis, Taro Sakurai. *The modular isomorphism problem over all fields.* 2025. — [DOI](https://doi.org/10.1007/s40863-025-00517-z)
+- **[SOTA]** Àngel García-Blázquez, Ángel del Río. *The isomorphism problem for rational group algebras of finite metacyclic groups.* 2025. — [DOI](https://doi.org/10.1016/j.jpaa.2025.107951)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "SIC-POVM Existence"
 topic: 10-theoretical-cs
 status: empirically-supported
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # SIC-POVM Existence (Zauner's Conjecture)
@@ -77,13 +78,15 @@ and the conjecture states a fiducial exists in the $\omega$-eigenspace of $U_Z$ 
 
 Everything proven is dimension-by-dimension: a finite (though growing) list of $d$ where an explicit algebraic fiducial has been exhibited and checked. The conjecture is a statement about *all* $d$. The exact step missing is an **effective, $d$-uniform construction** of the fiducial's entries — equivalently, an explicit description of the relevant ray class field of $\mathbb{Q}(\sqrt{(d+1)(d-3)})$ together with a proof that the specific Galois-orbit combination of Stark units assembled from it satisfies the quartic overlap equations. Kopp's programme converts this into: (i) prove the relevant rank-1 Stark conjecture, and (ii) prove that the *ghost*/real-SIC correspondence — currently verified case by case — holds identically. Neither (i) nor (ii) is available in general, and (ii) has no proof even assuming (i) in full generality.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Stark-unit programme.** Kopp (Louisiana State), Appleby, Bengtsson (Stockholm), Grassl (ICTQT Gdańsk), Flammia and Yard drive the arithmetic route: express fiducial overlaps as explicit polynomials in Stark units of real quadratic orders. Recent work generalises the $d = n^2+3$ prime family to further congruence classes.
 - **Ghost SICs.** Appleby and Bengtsson's "ghost" objects live in the Galois-conjugate field where the Hermitian structure is lost; ghosts are far easier to construct, and mapping ghost $\to$ SIC is the current bottleneck. Announced constructions of SICs in infinite families of dimensions, conditional on Stark, have circulated in preprint form *(frontier — verify)*.
 - **Computational extension.** Grassl and collaborators continue pushing numerics and exact recognition into $d > 200$ using $p$-adic and lattice-reduction methods (PSLQ/LLL) on high-precision fiducials.
 - **Quantum-foundations angle.** QBism (Fuchs, Stacey) uses SICs to rewrite the Born rule as a deformation of the law of total probability, motivating the search for a "reason" SICs exist. *(frontier — verify)* claims relating SIC existence to Zauner's conjecture on the *triple products* $\langle\psi_j|\psi_k\rangle\langle\psi_k|\psi_l\rangle\langle\psi_l|\psi_j\rangle$ lying in specific class fields remain partially checked.
 - **Applications driving interest.** Optimal quantum state tomography, quantum key distribution, compressed sensing measurement matrices with minimal coherence $\mu = 1/\sqrt{d+1}$, and equiangular tight frames in signal processing.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes McNulty et al. (2026) on *Mutually Unbiased Bases in Composite Dimensions – A Review* ([DOI](https://doi.org/10.22331/q-2026-04-01-2051)).
 
 ## 8. Future Work
 
@@ -96,17 +99,18 @@ Everything proven is dimension-by-dimension: a finite (though growing) list of $
 ## 9. Key References
 
 - **[Foundational]** G. Zauner. *Quantendesigns: Grundzüge einer nichtkommutativen Designtheorie.* PhD thesis, Universität Wien, 1999. (English translation: *Quantum designs: foundations of a non-commutative design theory*, Int. J. Quantum Inf. 9 (2011), 445–507.)
-- **[Foundational]** J. M. Renes, R. Blume-Kohout, A. J. Scott, C. M. Caves. *Symmetric informationally complete quantum measurements.* Journal of Mathematical Physics 45 (2004), 2171–2180.
+- **[Foundational]** J. M. Renes, R. Blume-Kohout, A. J. Scott, C. M. Caves. *Symmetric informationally complete quantum measurements.* Journal of Mathematical Physics 45 (2004), 2171–2180. [DOI](https://doi.org/10.1063/1.1737053)
 - **[Foundational]** P. Delsarte, J. M. Goethals, J. J. Seidel. *Bounds for systems of lines and Jacobi polynomials.* Philips Research Reports 30 (1975), 91–105.
 - **[SOTA]** A. J. Scott, M. Grassl. *Symmetric informationally complete positive-operator-valued measures: A new computer study.* Journal of Mathematical Physics 51 (2010), 042203.
 - **[SOTA]** A. J. Scott. *SICs: Extending the list of solutions.* arXiv:1703.03993, 2017.
-- **[SOTA]** M. Appleby, S. Flammia, G. McConnell, J. Yard. *Generating ray class fields of real quadratic fields via complex equiangular lines.* Acta Arithmetica 192 (2020), 211–233.
-- **[SOTA]** G. S. Kopp. *SIC-POVMs and the Stark conjectures.* International Mathematics Research Notices 2021, no. 18, 13812–13838.
-- **[SOTA]** M. Appleby, I. Bengtsson, M. Grassl, M. Harrison, G. McConnell. *SIC-POVMs from Stark units: prime dimensions $n^2+3$.* Journal of Mathematical Physics 63 (2022), 112205.
-- **[SOTA]** M. Grassl, A. J. Scott. *Fibonacci–Lucas SIC-POVMs.* Journal of Mathematical Physics 58 (2017), 122201.
-- **[Survey]** C. A. Fuchs, M. C. Hoang, B. C. Stacey. *The SIC question: History and state of play.* Axioms 6 (2017), 21.
-- **[Survey]** I. Bengtsson, K. Życzkowski. *Geometry of Quantum States: An Introduction to Quantum Entanglement.* 2nd ed., Cambridge University Press, 2017 (Chapter 12).
-- **[Survey]** I. Bengtsson. *The number behind the simplest SIC-POVM.* Foundations of Physics 47 (2017), 1031–1041.
+- **[SOTA]** M. Appleby, S. Flammia, G. McConnell, J. Yard. *Generating ray class fields of real quadratic fields via complex equiangular lines.* Acta Arithmetica 192 (2020), 211–233. [DOI](https://doi.org/10.4064/aa180508-21-6)
+- **[SOTA]** G. S. Kopp. *SIC-POVMs and the Stark conjectures.* International Mathematics Research Notices 2021, no. 18, 13812–13838. [DOI](https://doi.org/10.1093/imrn/rnz153)
+- **[SOTA]** M. Appleby, I. Bengtsson, M. Grassl, M. Harrison, G. McConnell. *SIC-POVMs from Stark units: prime dimensions $n^2+3$.* Journal of Mathematical Physics 63 (2022), 112205. [DOI](https://doi.org/10.1063/5.0083520)
+- **[SOTA]** M. Grassl, A. J. Scott. *Fibonacci–Lucas SIC-POVMs.* Journal of Mathematical Physics 58 (2017), 122201. [DOI](https://doi.org/10.1063/1.4995444)
+- **[Survey]** C. A. Fuchs, M. C. Hoang, B. C. Stacey. *The SIC question: History and state of play.* Axioms 6 (2017), 21. [DOI](https://doi.org/10.3390/axioms6030021)
+- **[Survey]** I. Bengtsson, K. Życzkowski. *Geometry of Quantum States: An Introduction to Quantum Entanglement.* 2nd ed., Cambridge University Press, 2017 (Chapter 12). [DOI](https://doi.org/10.1017/9781139207010)
+- **[Survey]** I. Bengtsson. *The number behind the simplest SIC-POVM.* Foundations of Physics 47 (2017), 1031–1041. [DOI](https://doi.org/10.1007/s10701-017-0078-3)
+- **[SOTA]** Daniel McNulty, Stefan Weigert. *Mutually Unbiased Bases in Composite Dimensions – A Review.* 2026. — [DOI](https://doi.org/10.22331/q-2026-04-01-2051)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Berger Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Berger Conjecture (Manifolds All of Whose Geodesics Are Closed)
@@ -105,12 +106,12 @@ which current Bott-iteration bounds do not deliver.
 
 ## 9. Key References
 
-- **[Foundational]** R. Bott. *On manifolds all of whose geodesics are closed.* Annals of Mathematics **60** (1954), 375–382.
+- **[Foundational]** R. Bott. *On manifolds all of whose geodesics are closed.* Annals of Mathematics **60** (1954), 375–382. [DOI](https://doi.org/10.2307/1969839)
 - **[Foundational]** H. Samelson. *On manifolds with many closed geodesics.* Portugaliae Mathematica **22** (1963), 193–196.
 - **[Foundational]** L. W. Green. *Auf Wiedersehensflächen.* Annals of Mathematics **78** (1963), 289–299.
 - **[Foundational]** M. Berger. *Lectures on Geodesics in Riemannian Geometry.* Tata Institute of Fundamental Research, Bombay, 1965.
 - **[Foundational]** A. W. Wadsley. *Geodesic foliations by circles.* Journal of Differential Geometry **10** (1975), 541–549. [DOI](https://doi.org/10.4310/jdg/1214433160)
-- **[Foundational]** A. Weinstein. *On the volume of manifolds all of whose geodesics are closed.* Journal of Differential Geometry **9** (1974), 513–517.
+- **[Foundational]** A. Weinstein. *On the volume of manifolds all of whose geodesics are closed.* Journal of Differential Geometry **9** (1974), 513–517. [DOI](https://doi.org/10.4310/jdg/1214432547)
 - **[Survey / canonical]** A. L. Besse. *Manifolds all of whose Geodesics are Closed.* Ergebnisse der Mathematik und ihrer Grenzgebiete 93, Springer, 1978. [DOI](https://doi.org/10.1007/978-3-642-61876-5)
 - **[Partial result]** D. Gromoll, K. Grove. *On metrics on $S^2$ all of whose geodesics are closed.* Inventiones Mathematicae **65** (1981), 175–177. [DOI](https://doi.org/10.1007/bf01389300)
 - **[SOTA]** M. Radeschi, B. Wilking. *On the Berger conjecture for manifolds all of whose geodesics are closed.* Inventiones Mathematicae **210** (2017), 911–962. [DOI](https://doi.org/10.1007/s00222-017-0742-4)

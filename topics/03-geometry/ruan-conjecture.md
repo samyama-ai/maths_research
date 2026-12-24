@@ -4,10 +4,11 @@ title: "Ruan Conjecture"
 topic: 03-geometry
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Ruan Conjecture (Crepant Resolution / Crepant Transformation Conjecture)
@@ -91,13 +92,15 @@ Proven: the conjecture for pairs where **one side admits a computable $I$-functi
 
 Unproven: the conjecture for a general Gorenstein orbifold or a general $K$-equivalent pair. The exact missing step is a *geometric* (as opposed to computational) construction of the symplectic transformation $\mathbb{U}$ — one derived from the derived-equivalence $D^{b}(\mathcal{X})\simeq D^{b}(Y)$ (Bridgeland–King–Reid) rather than from mirror hypergeometrics — together with an a priori analyticity theorem for the quantum connection of $Y$ near the wall separating the two large-radius limits. Concretely: prove that the quantum connection of a $K$-equivalent pair extends to a flat connection on a punctured domain containing both limit points, with monodromy matching the Fourier–Mukai action on $K^{0}$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Integral structures and $\Gamma$-conjecture programme** (Iritani, Kyoto; Coates, Imperial College London): showing $\mathbb{U}$ is the map induced by $\mathbb{F}=$ Fourier–Mukai on $K$-theory with $\hat\Gamma$-class framing. Verified for all toric cases; extension to non-abelian GIT quotients is active. *(frontier — verify)*
 - **Quasimap and $\epsilon$-wall-crossing** (Ciocan-Fontanine, Kim; Cheong; Zhou): deriving crepant transformations as limits of stability wall-crossings, which sidesteps mirror theorems for some non-toric targets.
 - **Non-abelian and Grassmannian flops** (Lee–Lin–Wang school in Taipei; Halpern-Leistner's magic windows via derived categories): the "window" subcategory formalism produces derived equivalences for many non-toric VGIT flops, and matching them with quantum $D$-modules is the current frontier. *(frontier — verify)*
 - **Higher genus / holomorphic anomaly** (Lho, Pandharipande, Guo, Ross–Ruan): all-genus crepant resolution for local $\mathbb{P}^2$-type geometries, with modularity of the resummed potentials as the mechanism enforcing continuation.
 - **Analyticity** (Iritani; Coates–Iritani "Fock sheaf" line): reducing convergence to conjectural bounds on GW invariants; no unconditional theorem for general CY targets. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Nabijou et al. (2024) on *GV and GW invariants via the enhanced movable cone* ([DOI](https://doi.org/10.1112/mod.2024.4)); and Satriano et al. (2024) on *Crepant resolutions of log-terminal singularities via Artin stacks* ([DOI](https://doi.org/10.1215/00127094-2024-0021)).
 
 ## 8. Future Work
 
@@ -113,7 +116,7 @@ Unproven: the conjecture for a general Gorenstein orbifold or a general $K$-equi
 - **[Foundational]** W. Chen and Y. Ruan. *A new cohomology theory of orbifold.* Communications in Mathematical Physics 248 (2004), 1–31. [DOI](https://doi.org/10.1007/s00220-004-1089-4)
 - **[Foundational]** Y. Ruan. *The cohomology ring of crepant resolutions of orbifolds.* In: Gromov–Witten Theory of Spin Curves and Orbifolds, Contemporary Mathematics 403, AMS, 2006, 117–126. [DOI](https://doi.org/10.1090/conm/403/07597)
 - **[Foundational]** A.-M. Li and Y. Ruan. *Symplectic surgery and Gromov–Witten invariants of Calabi–Yau 3-folds.* Inventiones Mathematicae 145 (2001), 151–218. [DOI](https://doi.org/10.1007/s002220100146)
-- **[SOTA]** J. Bryan and T. Graber. *The crepant resolution conjecture.* Proceedings of Symposia in Pure Mathematics 80.1 (2009), 23–42.
+- **[SOTA]** J. Bryan and T. Graber. *The crepant resolution conjecture.* Proceedings of Symposia in Pure Mathematics 80.1 (2009), 23–42. [DOI](https://doi.org/10.1090/pspum/080.1/2483931)
 - **[SOTA]** T. Coates and Y. Ruan. *Quantum cohomology and crepant resolutions: a conjecture.* Annales de l'Institut Fourier 63 (2013), 431–478. [DOI](https://doi.org/10.5802/aif.2766)
 - **[SOTA]** T. Coates, H. Iritani and H.-H. Tseng. *Wall-crossings in toric Gromov–Witten theory I: crepant examples.* Geometry & Topology 13 (2009), 2675–2744. [DOI](https://doi.org/10.2140/gt.2009.13.2675)
 - **[SOTA]** T. Coates, H. Iritani and Y. Jiang. *The crepant transformation conjecture for toric complete intersections.* Advances in Mathematics 329 (2018), 1002–1087. [DOI](https://doi.org/10.1016/j.aim.2017.11.017)
@@ -124,6 +127,8 @@ Unproven: the conjecture for a general Gorenstein orbifold or a general $K$-equi
 - **[SOTA]** H. Lho and R. Pandharipande. *Crepant resolution and the holomorphic anomaly equation for $[\mathbb{C}^3/\mathbb{Z}_3]$.* Proceedings of the London Mathematical Society 119 (2019), 781–813.
 - **[Survey]** T. Coates, A. Corti, H. Iritani and H.-H. Tseng. *Hodge-theoretic mirror symmetry for toric stacks.* Journal of Differential Geometry 114 (2020), 41–115. [DOI](https://doi.org/10.4310/jdg/1577502022)
 - **[Survey]** C.-L. Wang. *K-equivalence in birational geometry and characterizations of complex elliptic genera.* Journal of Algebraic Geometry 12 (2003), 285–306. [DOI](https://doi.org/10.1090/s1056-3911-02-00312-0)
+- **[SOTA]** Navid Nabijou, Michael Wemyss. *GV and GW invariants via the enhanced movable cone.* 2024. — [DOI](https://doi.org/10.1112/mod.2024.4)
+- **[SOTA]** Matthew Satriano, Jeremy Usatine. *Crepant resolutions of log-terminal singularities via Artin stacks.* 2024. — [DOI](https://doi.org/10.1215/00127094-2024-0021)
 
 ## 10. Worked Example / Concrete Special Case
 

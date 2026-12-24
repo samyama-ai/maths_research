@@ -4,10 +4,11 @@ title: "Schiffer's Conjecture"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Schiffer's Conjecture
@@ -84,13 +85,15 @@ Proven: rigidity when $\alpha$ is the *lowest* nonzero Neumann eigenvalue, or wh
 
 The exact barrier: for high $k$ the eigenfunction oscillates on scale $\alpha^{-1/2}$, and the nodal set meets $\partial\Omega$ in a complicated pattern; all known rigidity mechanisms (maximum principle, first-eigenvalue variational characterization, low-degree conformal expansion) are uniform-in-$k$ blind. One needs either (i) a $k$-uniform integral identity forcing $\partial\Omega$ to have constant mean curvature, or (ii) a bound on the zero variety of $\widehat{\chi_\Omega}$ ruling out an entire complex sphere.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Counterexamples in curved/periodic settings.** Enciso, Fernández, Ruiz and Sicbaldi (Madrid–Granada school) built non-trivial Schiffer domains on $S^2$ and the cylinder by local bifurcation from degenerate spherical caps/bands. Ongoing work asks whether analogous constructions can survive in $\mathbb{R}^n$ under weakened hypotheses (disconnected boundary, unbounded periodic domains). *(frontier — verify)*
 - **Overdetermined problems by gluing/perturbation.** Techniques from Fall–Minlend–Weth and Schlenk–Sicbaldi (nontrivial extremal/Serrin domains) are being adapted to sign-changing eigenfunctions.
 - **Complex-analytic continuation.** Continuation of the line of Ebenfelt and Khavinson–Lundberg on the Cauchy problem for the Helmholtz operator and quadrature domains, aiming at all planar algebraic boundaries.
 - **Claimed proofs.** A. G. Ramm has posted several claimed resolutions of the Pompeiu/Schiffer conjecture; these are not accepted by the community and gaps have been reported. *(frontier — verify)*
 - **Numerics.** Shape-optimization searches over analytic boundary parametrizations minimizing the residual $\|u - \bar u\|_{L^2(\partial\Omega)}$ over Neumann eigenfunctions consistently return only the ball.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Enciso et al. (2025) on *A Schiffer-type problem for annuli with applications to stationary planar Euler flows* ([DOI](https://doi.org/10.1215/00127094-2024-0054)); and Hovsepyan et al. (2026) on *Scattering from analytic and piecewise analytic inhomogeneities* ([DOI](https://doi.org/10.1007/s00205-026-02215-2)).
 
 ## 8. Future Work
 
@@ -107,13 +110,15 @@ The exact barrier: for high $k$ the eigenfunction oscillates on scale $\alpha^{-
 - **[Foundational]** L. Brown, B. M. Schreiber, B. A. Taylor. *Spectral synthesis and the Pompeiu problem.* Annales de l'Institut Fourier 23 (1973), 125–154. [DOI](https://doi.org/10.5802/aif.474)
 - **[Foundational]** J. Serrin. *A symmetry problem in potential theory.* Archive for Rational Mechanics and Analysis 43 (1971), 304–318; H. F. Weinberger, *Remark on the preceding paper of Serrin*, same volume, 319–320. [DOI](https://doi.org/10.1007/bf00250468)
 - **[Partial]** C. A. Berenstein. *An inverse spectral theorem and its relation to the Pompeiu problem.* Journal d'Analyse Mathématique 37 (1980), 128–144. [DOI](https://doi.org/10.1007/bf02797683)
-- **[Partial]** C. A. Berenstein, P. C. Yang. *An inverse Neumann problem.* Journal für die reine und angewandte Mathematik 382 (1987), 1–21.
+- **[Partial]** C. A. Berenstein, P. C. Yang. *An inverse Neumann problem.* Journal für die reine und angewandte Mathematik 382 (1987), 1–21. [DOI](https://doi.org/10.1515/crll.1987.382.1)
 - **[Partial]** P. Aviles. *Symmetry theorems related to Pompeiu's problem.* American Journal of Mathematics 108 (1986), 1023–1036. [DOI](https://doi.org/10.2307/2374594)
 - **[Partial]** N. Garofalo, F. Segàla. *Univalent functions and the Pompeiu problem.* Transactions of the American Mathematical Society 346 (1994), 137–146. [DOI](https://doi.org/10.2307/2154945)
 - **[Partial]** P. Ebenfelt. *Propagation of singularities from singular and infinite points in certain complex-analytic Cauchy problems and an application to the Pompeiu problem.* Duke Mathematical Journal 73 (1994), 561–582. [DOI](https://doi.org/10.1215/s0012-7094-94-07323-7)
-- **[SOTA / Recent]** A. Enciso, A. J. Fernández, D. Ruiz, P. Sicbaldi. *The Schiffer problem on the cylinder and on the 2-sphere.* arXiv:2306.03449 (2023).
+- **[SOTA / Recent]** A. Enciso, A. J. Fernández, D. Ruiz, P. Sicbaldi. *The Schiffer problem on the cylinder and on the 2-sphere.* J. Eur. Math. Soc. (2025), [arXiv:2303.17036](https://arxiv.org/abs/2303.17036) — [DOI](https://doi.org/10.4171/jems/1612).
 - **[Survey]** L. Zalcman. *A bibliographic survey of the Pompeiu problem.* In: B. Fuglede et al. (eds.), *Approximation by Solutions of Partial Differential Equations*, NATO ASI Series C 365, Kluwer, 1992, 185–194; with *Supplementary bibliography*, Contemporary Mathematics 278 (2001), 69–74. [DOI](https://doi.org/10.1007/978-94-011-2436-2_17)
-- **[Survey]** S.-T. Yau (ed.). *Problem section*, in *Seminar on Differential Geometry*, Annals of Mathematics Studies 102, Princeton University Press, 1982 (Problem 80).
+- **[Survey]** S.-T. Yau (ed.). *Problem section*, in *Seminar on Differential Geometry*, Annals of Mathematics Studies 102, Princeton University Press, 1982 (Problem 80). [DOI](https://doi.org/10.1515/9781400881918-035)
+- **[SOTA]** Alberto Enciso, Antonio J. Fernández, et al.. *A Schiffer-type problem for annuli with applications to stationary planar Euler flows.* 2025. — [DOI](https://doi.org/10.1215/00127094-2024-0054)
+- **[SOTA]** Narek Hovsepyan, Michael S. Vogelius. *Scattering from analytic and piecewise analytic inhomogeneities.* 2026. — [DOI](https://doi.org/10.1007/s00205-026-02215-2)
 
 ## 10. Worked Example / Concrete Special Case
 

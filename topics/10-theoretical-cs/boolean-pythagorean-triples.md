@@ -4,10 +4,11 @@ title: "Boolean Pythagorean Triples"
 topic: 10-theoretical-cs
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Boolean Pythagorean Triples
@@ -84,12 +85,14 @@ The barrier is that finite verification cannot climb to a general theorem. Two c
 1. **A finite certificate for $k=3$**: compute $P_3$, as was done for $S(5)$. This is an engineering-plus-theory problem (better symmetry breaking, streamlining, compressed proof formats), not a conceptual one — but current bounds put it out of reach by several orders of magnitude.
 2. **A structural theorem**: an arithmetic-combinatorics argument, presumably via multiplicative structure (Euclid's parametrisation turns triples into a statement about Gaussian integers $m+ni$), showing directly that $x^2+y^2=z^2$ is partition regular. Nothing in the literature currently constrains $P_3$ from above at all — even a proof that $P_3 < \infty$ without a value would be a first.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **CMU (Heule's group).** Continued scaling of cube-and-conquer plus DRAT/LRAT, with recent focus on *proof compression* and on verified checkers so that petabyte-scale results remain trustworthy. Targets include Schur-like and Rado-type numbers rather than $P_3$ directly.
 - **Swansea (Kullmann).** Theory of hardness measures for CNF and of "good splittings" — quantifying when cube-and-conquer beats plain CDCL, which is the limiting factor for any $k=3$ attempt.
 - **Arithmetic combinatorics.** Groups working on nonlinear partition regularity (Moreira's $\{x, x+y, xy\}$ theorem, 2017; Bowen–Sabok's results on $x+y=uv$-type equations) provide the only genuinely non-computational handle on quadratic Ramsey statements *(frontier — none of these methods yet touches $x^2+y^2=z^2$)*.
 - **Local-search records.** Improved 3-colouring constructions circulate as preprints and code repositories; published, refereed lower bounds for $P_3$ remain scarce *(frontier — verify any quoted record)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Michaelson et al. (2025) on *Producing Proofs of Unsatisfiability with Distributed Clause-Sharing SAT Solvers* ([DOI](https://doi.org/10.1007/s10817-025-09725-w)); and Schreiber et al. (2024) on *MallobSat: Scalable SAT Solving by Clause Sharing* ([DOI](https://doi.org/10.1613/jair.1.15827)).
 
 ## 8. Future Work
 
@@ -101,17 +104,19 @@ The barrier is that finite verification cannot climb to a general theorem. Two c
 
 ## 9. Key References
 
-- **[Foundational]** R. Rado. *Studien zur Kombinatorik.* Mathematische Zeitschrift 36, 424–470, 1933.
+- **[Foundational]** R. Rado. *Studien zur Kombinatorik.* Mathematische Zeitschrift 36, 424–470, 1933. [DOI](https://doi.org/10.1007/bf01188632)
 - **[Foundational]** I. Schur. *Über die Kongruenz $x^m+y^m\equiv z^m \pmod p$.* Jahresbericht der DMV 25, 114–117, 1917.
 - **[Foundational]** R. L. Graham. *Some of my favorite problems in Ramsey theory.* INTEGERS: Electronic Journal of Combinatorial Number Theory 7(2), \#A15, 2007.
-- **[SOTA]** M. J. H. Heule, O. Kullmann, V. W. Marek. *Solving and Verifying the Boolean Pythagorean Triples Problem via Cube-and-Conquer.* SAT 2016, LNCS 9710, Springer, 228–245, 2016. arXiv:1605.00723.
-- **[Survey]** M. J. H. Heule, O. Kullmann. *The Science of Brute Force.* Communications of the ACM 60(8), 70–79, 2017.
-- **[Method]** M. J. H. Heule, O. Kullmann, S. Wieringa, A. Biere. *Cube and Conquer: Guiding CDCL SAT Solvers by Lookaheads.* HVC 2011, LNCS 7261, Springer, 50–65, 2012.
-- **[Verification]** L. Cruz-Filipe, M. J. H. Heule, W. A. Hunt Jr., M. Kaufmann, P. Schneider-Kamp. *Efficient Certified RAT Verification.* CADE-26, LNCS 10395, Springer, 220–236, 2017.
-- **[Verification]** L. Cruz-Filipe, J. Marques-Silva, P. Schneider-Kamp. *Efficient Certified Resolution Proof Checking.* TACAS 2017, LNCS 10205, Springer, 118–135, 2017.
-- **[Scaling]** M. J. H. Heule. *Schur Number Five.* AAAI-18, 6598–6606, 2018.
-- **[Related]** J. Cooper, C. Poirel. *Pythagorean Partition-Regularity and Ordered Triple Systems with the Sum Property.* arXiv preprint, 2010.
-- **[Related]** J. Moreira. *Monochromatic sums and products in $\mathbb{N}$.* Annals of Mathematics 185(3), 1069–1090, 2017.
+- **[SOTA]** M. J. H. Heule, O. Kullmann, V. W. Marek. *Solving and Verifying the Boolean Pythagorean Triples Problem via Cube-and-Conquer.* SAT 2016, LNCS 9710, Springer, 228–245, 2016. arXiv:1605.00723. [DOI](https://doi.org/10.1007/978-3-319-40970-2_15)
+- **[Survey]** M. J. H. Heule, O. Kullmann. *The Science of Brute Force.* Communications of the ACM 60(8), 70–79, 2017. [DOI](https://doi.org/10.1145/3107239)
+- **[Method]** M. J. H. Heule, O. Kullmann, S. Wieringa, A. Biere. *Cube and Conquer: Guiding CDCL SAT Solvers by Lookaheads.* HVC 2011, LNCS 7261, Springer, 50–65, 2012. [DOI](https://doi.org/10.1007/978-3-642-34188-5_8)
+- **[Verification]** L. Cruz-Filipe, M. J. H. Heule, W. A. Hunt Jr., M. Kaufmann, P. Schneider-Kamp. *Efficient Certified RAT Verification.* CADE-26, LNCS 10395, Springer, 220–236, 2017. [DOI](https://doi.org/10.1007/978-3-319-63046-5_14)
+- **[Verification]** L. Cruz-Filipe, J. Marques-Silva, P. Schneider-Kamp. *Efficient Certified Resolution Proof Checking.* TACAS 2017, LNCS 10205, Springer, 118–135, 2017. [DOI](https://doi.org/10.1007/978-3-662-54577-5_7)
+- **[Scaling]** M. J. H. Heule. *Schur Number Five.* AAAI-18, 6598–6606, 2018. [DOI](https://doi.org/10.1609/aaai.v32i1.12209)
+- **[Related]** J. Cooper, C. Poirel. *Pythagorean Partition-Regularity and Ordered Triple Systems with the Sum Property.* arXiv preprint, 2010. [arXiv:0809.3478](https://arxiv.org/abs/0809.3478)
+- **[Related]** J. Moreira. *Monochromatic sums and products in $\mathbb{N}$.* Annals of Mathematics 185(3), 1069–1090, 2017. [DOI](https://doi.org/10.4007/annals.2017.185.3.10)
+- **[SOTA]** Dawn Michaelson, Dominik Schreiber, et al.. *Producing Proofs of Unsatisfiability with Distributed Clause-Sharing SAT Solvers.* 2025. — [DOI](https://doi.org/10.1007/s10817-025-09725-w)
+- **[SOTA]** Dominik Schreiber, Peter Sanders. *MallobSat: Scalable SAT Solving by Clause Sharing.* 2024. — [DOI](https://doi.org/10.1613/jair.1.15827)
 
 ## 10. Worked Example / Concrete Special Case
 

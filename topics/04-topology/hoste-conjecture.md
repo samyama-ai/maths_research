@@ -4,10 +4,11 @@ title: "Hoste Conjecture"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hoste Conjecture
@@ -87,12 +88,14 @@ The exact missing step is a mechanism that converts the arithmetic normalization
 
 Even the weaker statement "there exists a universal $C > 0$ with $\operatorname{Re}(z) > -C$ for all knot Alexander polynomial roots" is open. Nothing currently rules out a high-degree irreducible reciprocal integer polynomial that takes value $\pm1$ at $t=1$ while placing a conjugate pair deep inside $D$; the obstruction, if real, must come from the interaction of integrality with reciprocity across *all* conjugates simultaneously — an equidistribution/height phenomenon of the same flavour as Lehmer's problem, and no such tool is currently available at the needed precision.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Coefficient-criteria school (Murasugi lineage; Toronto, Meijo).** Extending the Lyubich–Murasugi and Hirasawa–Murasugi "stability" hierarchy — *stable* (all roots in a half-plane), *bi-stable*, *quasi-stable* — to broader alternating and Montesinos families, and to non-alternating knots with controlled Seifert matrices.
 - **Arithmetic-dynamics viewpoint.** Treating (H′) as a height/Mahler-measure question: the set of reciprocal integer polynomials with $f(1)=\pm1$ and bounded Mahler measure is where the extreme root behaviour concentrates (Lehmer's polynomial, $\Delta$ of the $(-2,3,7)$-pretzel knot, has $\Delta(-1)=1$ and eight unimodular roots). Whether small Mahler measure forces roots away from $D$ is open. *(frontier — verify)*
 - **Enumeration beyond 16 crossings.** Root scans over $17$–$19$ crossing tabulations and over random braid-closure samples, searching for near-counterexamples with $\operatorname{Re}(z)$ close to $-1$ that are not torus-like. *(frontier — verify)*
 - **Twisted and categorified refinements.** Whether twisted Alexander polynomials or the Alexander grading of knot Floer homology impose additional root constraints; so far these control degree and fiberedness rather than root position.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Prisa et al. (2026) on *Turk’s head knots and links: A survey* ([DOI](https://doi.org/10.1016/j.exmath.2026.125777)).
 
 ## 8. Future Work
 
@@ -115,7 +118,8 @@ Even the weaker statement "there exists a universal $C > 0$ with $\operatorname{
 - **[Related]** E. Hironaka. *The Lehmer polynomial and pretzel links.* Canadian Mathematical Bulletin 44 (2001), 440–451. [DOI](https://doi.org/10.4153/cmb-2001-044-x)
 - **[Related]** D. Silver, S. Williams. *Mahler measure, links and homology growth.* Topology 41 (2002), 979–991. [DOI](https://doi.org/10.1016/s0040-9383(01)00014-3)
 - **[Tool]** N. Anderson, E. B. Saff, R. S. Varga. *On the Eneström–Kakeya theorem and its sharpness.* Linear Algebra and its Applications 28 (1979), 5–16. [DOI](https://doi.org/10.1016/0024-3795(79)90113-7)
-- **[Survey / Textbook]** W. B. R. Lickorish. *An Introduction to Knot Theory.* Graduate Texts in Mathematics 175, Springer, 1997.
+- **[Survey / Textbook]** W. B. R. Lickorish. *An Introduction to Knot Theory.* Graduate Texts in Mathematics 175, Springer, 1997. [DOI](https://doi.org/10.1007/978-1-4612-0691-0)
+- **[SOTA]** Alessio Di Prisa, Oğuz Şavk. *Turk’s head knots and links: A survey.* 2026. — [DOI](https://doi.org/10.1016/j.exmath.2026.125777)
 
 ## 10. Worked Example / Concrete Special Case
 

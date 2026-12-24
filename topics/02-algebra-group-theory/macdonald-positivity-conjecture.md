@@ -4,10 +4,11 @@ title: "Macdonald Positivity Conjecture"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Macdonald Positivity Conjecture
@@ -89,13 +90,15 @@ Positivity itself: **closed** (Haiman 2001). The remaining gap is threefold.
 2. **Elementary-proof gap.** Haiman's proof is algebro-geometric and does not give a basis of $R_\mu$. An explicit $n!$-element basis of $R_\mu$ is still unknown for general $\mu$.
 3. **Type gap.** For a reduced root system $R\ne A_{n-1}$, positivity of the $q,t$-analogues of Kostka numbers (Macdonald's conjecture in the general setting, and Cherednik-algebra analogues) is open; there is no Hilbert-scheme substitute for $\mathrm{Hilb}^n(\mathbb{C}^2)$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Elliptic Hall / shuffle-theorem school** (Berkeley, Penn, Virginia, Michigan): Carlsson–Mellit's proof of the shuffle theorem (*JAMS* 31, 2018) and Mellit's compositional refinement fed into Blasiak–Haiman–Morse–Pun–Seelinger, "A shuffle theorem for paths under any line" (*Forum Math. Pi* 11, 2023) and their work expressing LLT polynomials inside the Schiffmann algebra — a route toward uniform, positivity-explaining formulas. *(frontier — verify)*
 - **Dual equivalence and crystal methods** (Assaf and collaborators): extending dual equivalence graphs and "$k$-Schur / queer crystal" structures to produce statistic-level proofs of $\tilde K_{\lambda\mu}$ positivity for wider $\mu$. *(frontier — verify)*
 - **Categorification**: Gorsky–Negut–Rasmussen and successors relate Hilbert-scheme sheaves to Khovanov–Rozansky homology, giving homological interpretations of $q,t$-statistics.
 - **Non-symmetric and wreath analogues**: Haglund–Haiman–Loehr non-symmetric Macdonald polynomials, and Orellana–Zabrocki / Bergeron work on Macdonald polynomials for $G\wr S_n$ and the "delta conjecture" family (D'Adderio–Mellit's proof of the compositional delta conjecture, 2022). *(frontier — verify)*
 - **Other root systems**: Cherednik-algebra and affine-Springer-fibre approaches (Gorsky, Oblomkov, Yun) aiming at geometric models beyond type $A$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hikita (2026) on *A proof of the Stanley-Stembridge conjecture* ([DOI](https://doi.org/10.1090/jams/1090)); and Bergeron (2024) on *(GL_{e}×𝕊_{𝕟})-modules of multivariate diagonal harmonics* ([DOI](https://doi.org/10.1090/pspum/110/02011)).
 
 ## 8. Future Work
 
@@ -107,11 +110,11 @@ Positivity itself: **closed** (Haiman 2001). The remaining gap is threefold.
 ## 9. Key References
 
 - **[Foundational]** I. G. Macdonald. *A new class of symmetric functions.* Séminaire Lotharingien de Combinatoire, 20 (1988), Article B20a.
-- **[Foundational]** I. G. Macdonald. *Symmetric Functions and Hall Polynomials*, 2nd edition. Oxford University Press, 1995 (Chapter VI).
+- **[Foundational]** I. G. Macdonald. *Symmetric Functions and Hall Polynomials*, 2nd edition. Oxford University Press, 1995 (Chapter VI). [DOI](https://doi.org/10.1093/oso/9780198534891.001.0001)
 - **[Foundational]** A. M. Garsia and M. Haiman. *A graded representation model for Macdonald's polynomials.* Proc. Natl. Acad. Sci. USA, 90 (1993), 3607–3610. [DOI](https://doi.org/10.1073/pnas.90.8.3607)
 - **[SOTA]** M. Haiman. *Hilbert schemes, polygraphs and the Macdonald positivity conjecture.* Journal of the American Mathematical Society, 14 (2001), 941–1006. [DOI](https://doi.org/10.1090/s0894-0347-01-00373-3)
 - **[SOTA]** M. Haiman. *Vanishing theorems and character formulas for the Hilbert scheme of points in the plane.* Inventiones Mathematicae, 149 (2002), 371–407. [DOI](https://doi.org/10.1142/9789812810007_0001)
-- **[SOTA]** J. Haglund, M. Haiman and N. Loehr. *A combinatorial formula for Macdonald polynomials.* Journal of the American Mathematical Society, 18 (2005), 735–761.
+- **[SOTA]** J. Haglund, M. Haiman and N. Loehr. *A combinatorial formula for Macdonald polynomials.* Journal of the American Mathematical Society, 18 (2005), 735–761. [DOI](https://doi.org/10.1090/s0894-0347-05-00485-6)
 - **[Recent]** S. Assaf. *Dual equivalence graphs I: A new paradigm for Schur positivity.* Forum of Mathematics, Sigma, 3 (2015), e12. [DOI](https://doi.org/10.1017/fms.2015.15)
 - **[Recent]** J. Blasiak, M. Haiman, J. Morse, A. Pun and G. Seelinger. *A shuffle theorem for paths under any line.* Forum of Mathematics, Pi, 11 (2023), e5. [DOI](https://doi.org/10.1017/fmp.2023.4)
 - **[Recent]** E. Carlsson and A. Mellit. *A proof of the shuffle conjecture.* Journal of the American Mathematical Society, 31 (2018), 661–697. [DOI](https://doi.org/10.1090/jams/893)
@@ -119,8 +122,10 @@ Positivity itself: **closed** (Haiman 2001). The remaining gap is threefold.
 - **[Partial results]** S. Sahi. *Interpolation, integrality, and a generalization of Macdonald's polynomials.* International Mathematics Research Notices, 1996, no. 10, 457–471.
 - **[Partial results]** A. M. Garsia and G. Tesler. *Plethystic formulas for Macdonald $q,t$-Kostka coefficients.* Advances in Mathematics, 123 (1996), 144–222.
 - **[Partial results]** S. Fishel. *Statistics for special $q,t$-Kostka polynomials.* Proceedings of the American Mathematical Society, 123 (1995), 2961–2969. [DOI](https://doi.org/10.2307/2160648)
-- **[Survey]** J. Haglund. *The $q,t$-Catalan Numbers and the Space of Diagonal Harmonics.* AMS University Lecture Series 41, 2008.
+- **[Survey]** J. Haglund. *The $q,t$-Catalan Numbers and the Space of Diagonal Harmonics.* AMS University Lecture Series 41, 2008. [DOI](https://doi.org/10.1090/ulect/041)
 - **[Survey]** M. Haiman. *Combinatorics, symmetric functions and Hilbert schemes.* Current Developments in Mathematics 2002, International Press, 2003, 39–111. [DOI](https://doi.org/10.4310/cdm.2002.v2002.n1.a2)
+- **[SOTA]** Tatsuyuki Hikita. *A proof of the Stanley-Stembridge conjecture.* 2026. — [DOI](https://doi.org/10.1090/jams/1090)
+- **[SOTA]** François Bergeron. *(GL_{e}×𝕊_{𝕟})-modules of multivariate diagonal harmonics.* 2024. — [DOI](https://doi.org/10.1090/pspum/110/02011)
 
 ## 10. Worked Example / Concrete Special Case
 

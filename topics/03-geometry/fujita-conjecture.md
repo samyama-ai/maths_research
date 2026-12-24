@@ -4,10 +4,11 @@ title: "Fujita Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Fujita Conjecture
@@ -115,7 +116,7 @@ together with vanishing that tolerates the residual positivity $ (m-c)L$ being m
 
 ## 9. Key References
 
-- **[Foundational]** T. Fujita. *On polarized manifolds whose adjoint bundles are not semipositive.* In: Algebraic Geometry, Sendai 1985, Advanced Studies in Pure Mathematics 10, North-Holland, 1987, pp. 167–178.
+- **[Foundational]** T. Fujita. *On polarized manifolds whose adjoint bundles are not semipositive.* In: Algebraic Geometry, Sendai 1985, Advanced Studies in Pure Mathematics 10, North-Holland, 1987, pp. 167–178. [DOI](https://doi.org/10.2969/aspm/01010167)
 - **[Foundational]** I. Reider. *Vector bundles of rank 2 and linear systems on algebraic surfaces.* Annals of Mathematics 127 (1988), 309–316. [DOI](https://doi.org/10.2307/2007055)
 - **[Foundational]** L. Ein, R. Lazarsfeld. *Global generation of pluricanonical and adjoint linear series on smooth projective threefolds.* Journal of the American Mathematical Society 6 (1993), 875–903. [DOI](https://doi.org/10.1090/s0894-0347-1993-1207013-5)
 - **[Foundational]** J. Kollár. *Effective base point freeness.* Mathematische Annalen 296 (1993), 595–605. [DOI](https://doi.org/10.1007/bf01445123)

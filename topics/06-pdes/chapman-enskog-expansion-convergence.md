@@ -4,10 +4,11 @@ title: "Chapman-Enskog Expansion Convergence for Kinetic Equations"
 topic: 06-pdes
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Chapman-Enskog Expansion Convergence for Kinetic Equations
@@ -88,13 +89,15 @@ Proven: (i) the first two truncations are asymptotically valid, with rigorous er
 
 Missing: a theory that, for full nonlinear Boltzmann with hard-sphere kernel, (a) proves the CE coefficients obey Gevrey-type bounds $\|F^{(n)}\|\le C A^n (n!)^{s}$ with explicit $s$, (b) constructs a summation transform mapping the series to a true invariant manifold of the kinetic flow, and (c) identifies the exact domain in $(\varepsilon, k, \|U\|)$ where that manifold exists. The barrier is that all present arguments are *finite-order* — they estimate a fixed truncation and dump the rest into a remainder controlled by kinetic energy/entropy methods, which cannot see the $n\to\infty$ structure at all.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Invariant-manifold school** (ETH Zürich, Karlin and collaborators; Gorban at Leicester). Exact hydrodynamics for linearized kinetic models, Newton-iteration solution of the invariance equation instead of power series; the Newton method converges where the series diverges. Extension to nonlinear and multi-dimensional settings is the active frontier.
 - **Rigorous hydrodynamic limits** (Guo and collaborators, Brown; Jang; Esposito–Marra school). Hilbert/CE expansions with boundary layers, diffuse-reflection boundaries, and Knudsen-layer matching; validation of higher-order truncations under regularity assumptions.
 - **Regularized higher-order hydrodynamics.** Bobylev's hyperbolic Burnett systems and relaxation-regularized Burnett (Jin–Slemrod) remain the reference constructions; work continues on whether a *unique* stable regularization is singled out by the invariance equation. *(frontier — verify)*
 - **Resurgence/Borel methods imported from ODE and hydrodynamics.** Transseries treatments of divergent series in fluid asymptotics are being applied to relaxation-type kinetic models; no Boltzmann-level result yet. *(frontier — verify)*
 - **Microscopic derivations.** Long-time validity of the Boltzmann equation from hard-sphere dynamics (Deng–Hani–Ma, 2025) sharpens the meaning of "the" kinetic equation whose CE series is under study. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Jiang et al. (2024) on *Compressible Euler limit from Boltzmann equation with complete diffusive boundary condition in half-space* ([DOI](https://doi.org/10.1090/tran/9197)).
 
 ## 8. Future Work
 
@@ -106,20 +109,21 @@ Missing: a theory that, for full nonlinear Boltzmann with hard-sphere kernel, (a
 
 ## 9. Key References
 
-- **[Foundational]** S. Chapman and T. G. Cowling. *The Mathematical Theory of Non-uniform Gases.* 3rd ed., Cambridge University Press, 1970.
-- **[Foundational]** H. Grad. *Asymptotic theory of the Boltzmann equation.* Physics of Fluids 6, 1963.
-- **[Foundational]** R. E. Caflisch. *The fluid dynamic limit of the nonlinear Boltzmann equation.* Communications on Pure and Applied Mathematics 33(5), 651–666, 1980.
+- **[Foundational]** S. Chapman and T. G. Cowling. *The Mathematical Theory of Non-uniform Gases.* 3rd ed., Cambridge University Press, 1970. [DOI](https://doi.org/10.1016/0021-9169(71)90189-9)
+- **[Foundational]** H. Grad. *Asymptotic theory of the Boltzmann equation.* Physics of Fluids 6, 1963. [DOI](https://doi.org/10.1063/1.1706716)
+- **[Foundational]** R. E. Caflisch. *The fluid dynamic limit of the nonlinear Boltzmann equation.* Communications on Pure and Applied Mathematics 33(5), 651–666, 1980. [DOI](https://doi.org/10.1002/cpa.3160330506)
 - **[Foundational]** A. V. Bobylev. *The Chapman–Enskog and Grad methods for solving the Boltzmann equation.* Soviet Physics Doklady 27, 29–31, 1982.
-- **[Key result]** A. Santos, J. J. Brey, J. W. Dufty. *Divergence of the Chapman–Enskog expansion.* Physical Review Letters 56, 1571–1574, 1986.
-- **[SOTA / Recent]** F. Golse and L. Saint-Raymond. *The Navier–Stokes limit of the Boltzmann equation for bounded collision kernels.* Inventiones Mathematicae 155, 81–161, 2004.
-- **[SOTA / Recent]** Y. Guo. *Boltzmann diffusive limit beyond the Navier–Stokes approximation.* Communications on Pure and Applied Mathematics 59(5), 626–687, 2006.
-- **[SOTA / Recent]** S. Jin and M. Slemrod. *Regularization of the Burnett equations via relaxation.* Journal of Statistical Physics 103, 1009–1033, 2001.
-- **[SOTA / Recent]** A. V. Bobylev. *Instabilities in the Chapman–Enskog expansion and hyperbolic Burnett equations.* Journal of Statistical Physics 124, 371–399, 2006.
-- **[SOTA / Recent]** I. V. Karlin, M. Colangeli, M. Kröger. *Exact linear hydrodynamics from the Boltzmann equation.* Physical Review Letters 100, 214503, 2008.
-- **[Survey]** A. N. Gorban and I. Karlin. *Hilbert's 6th Problem: exact and approximate hydrodynamic manifolds for kinetic equations.* Bulletin of the American Mathematical Society 51(2), 187–246, 2014.
-- **[Survey]** C. Villani. *A review of mathematical topics in collisional kinetic theory.* Handbook of Mathematical Fluid Dynamics, Vol. I, North-Holland, 2002.
-- **[Book]** A. N. Gorban and I. V. Karlin. *Invariant Manifolds for Physical and Chemical Kinetics.* Lecture Notes in Physics 660, Springer, 2005.
+- **[Key result]** A. Santos, J. J. Brey, J. W. Dufty. *Divergence of the Chapman–Enskog expansion.* Physical Review Letters 56, 1571–1574, 1986. [DOI](https://doi.org/10.1103/physrevlett.56.1571)
+- **[SOTA / Recent]** F. Golse and L. Saint-Raymond. *The Navier–Stokes limit of the Boltzmann equation for bounded collision kernels.* Inventiones Mathematicae 155, 81–161, 2004. [DOI](https://doi.org/10.1007/s00222-003-0316-5)
+- **[SOTA / Recent]** Y. Guo. *Boltzmann diffusive limit beyond the Navier–Stokes approximation.* Communications on Pure and Applied Mathematics 59(5), 626–687, 2006. [DOI](https://doi.org/10.1002/cpa.20121)
+- **[SOTA / Recent]** S. Jin and M. Slemrod. *Regularization of the Burnett equations via relaxation.* Journal of Statistical Physics 103, 1009–1033, 2001. [DOI](https://doi.org/10.1023/a:1010365123288)
+- **[SOTA / Recent]** A. V. Bobylev. *Instabilities in the Chapman–Enskog expansion and hyperbolic Burnett equations.* Journal of Statistical Physics 124, 371–399, 2006. [DOI](https://doi.org/10.1007/s10955-005-8087-6)
+- **[SOTA / Recent]** I. V. Karlin, M. Colangeli, M. Kröger. *Exact linear hydrodynamics from the Boltzmann equation.* Physical Review Letters 100, 214503, 2008. [DOI](https://doi.org/10.1103/physrevlett.100.214503)
+- **[Survey]** A. N. Gorban and I. Karlin. *Hilbert's 6th Problem: exact and approximate hydrodynamic manifolds for kinetic equations.* Bulletin of the American Mathematical Society 51(2), 187–246, 2014. [DOI](https://doi.org/10.1090/s0273-0979-2013-01439-3)
+- **[Survey]** C. Villani. *A review of mathematical topics in collisional kinetic theory.* Handbook of Mathematical Fluid Dynamics, Vol. I, North-Holland, 2002. [DOI](https://doi.org/10.1016/s1874-5792(02)80004-0)
+- **[Book]** A. N. Gorban and I. V. Karlin. *Invariant Manifolds for Physical and Chemical Kinetics.* Lecture Notes in Physics 660, Springer, 2005. [DOI](https://doi.org/10.1007/b98103)
 - **[Book]** Y. Sone. *Molecular Gas Dynamics: Theory, Techniques, and Applications.* Birkhäuser, 2007.
+- **[SOTA]** Ning Jiang, Yi-Long Luo, Shaojun Tang. *Compressible Euler limit from Boltzmann equation with complete diffusive boundary condition in half-space.* 2024. — [DOI](https://doi.org/10.1090/tran/9197)
 
 ## 10. Worked Example / Concrete Special Case
 

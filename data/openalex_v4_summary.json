@@ -1,0 +1,132 @@
+{
+  "iteration": "2026-12",
+  "method": "OpenAlex V4 (pipe-batched citation bridge + 4,516-Topic ontology profile + per-problem 2024-2026 anchor co-citation coupling + GROBID full-text R4 status proposals)",
+  "catalog": "maths",
+  "problems_total": 1162,
+  "problems_with_openalex_anchors": 1157,
+  "problems_ontology_grounded_4516_topics": 1156,
+  "problems_with_2024_2026_frontier_evidence": 1148,
+  "problems_with_strong_cocite_ge2": 1031,
+  "problems_with_very_strong_cocite_ge3": 812,
+  "citation_verification": {
+    "total_refs": 14565,
+    "unresolved": 3658,
+    "resolved_oa": 10897,
+    "method_backfill_oa_search": 6066,
+    "method_backfill_cached_oa": 565,
+    "method_existing_doi": 3939,
+    "method_backfill_crossref_oa": 92,
+    "method_existing_arxiv": 235,
+    "has_id_not_in_oa": 9,
+    "wrong_id_flagged": 17,
+    "resolved_crossref_no_oa": 1
+  },
+  "catalog_updates_applied": {
+    "doi_backfilled": 6192,
+    "arxiv_linked": 103,
+    "frontier_added": 1343,
+    "samyama_added": 0
+  },
+  "top_25_openalex_topics": [
+    {
+      "topic": "Algebraic Geometry and Number Theory",
+      "problems": 110
+    },
+    {
+      "topic": "Analytic Number Theory Research",
+      "problems": 98
+    },
+    {
+      "topic": "Geometric and Algebraic Topology",
+      "problems": 98
+    },
+    {
+      "topic": "Advanced Topology and Set Theory",
+      "problems": 91
+    },
+    {
+      "topic": "Stochastic processes and statistical mechanics",
+      "problems": 70
+    },
+    {
+      "topic": "Complexity and Algorithms in Graphs",
+      "problems": 65
+    },
+    {
+      "topic": "Advanced Graph Theory Research",
+      "problems": 53
+    },
+    {
+      "topic": "Advanced Algebra and Geometry",
+      "problems": 45
+    },
+    {
+      "topic": "Limits and Structures in Graph Theory",
+      "problems": 38
+    },
+    {
+      "topic": "Geometric Analysis and Curvature Flows",
+      "problems": 36
+    },
+    {
+      "topic": "Navier-Stokes equation solutions",
+      "problems": 34
+    },
+    {
+      "topic": "Finite Group Theory Research",
+      "problems": 32
+    },
+    {
+      "topic": "Advanced Combinatorial Mathematics",
+      "problems": 22
+    },
+    {
+      "topic": "Advanced Mathematical Physics Problems",
+      "problems": 20
+    },
+    {
+      "topic": "Advanced Harmonic Analysis Research",
+      "problems": 18
+    },
+    {
+      "topic": "Algebraic structures and combinatorial models",
+      "problems": 17
+    },
+    {
+      "topic": "Homotopy and Cohomology in Algebraic Topology",
+      "problems": 17
+    },
+    {
+      "topic": "Nonlinear Partial Differential Equations",
+      "problems": 16
+    },
+    {
+      "topic": "Geometry and complex manifolds",
+      "problems": 15
+    },
+    {
+      "topic": "Holomorphic and Operator Theory",
+      "problems": 14
+    },
+    {
+      "topic": "Rings, Modules, and Algebras",
+      "problems": 13
+    },
+    {
+      "topic": "Advanced Differential Geometry Research",
+      "problems": 13
+    },
+    {
+      "topic": "Point processes and geometric inequalities",
+      "problems": 13
+    },
+    {
+      "topic": "Computability, Logic, AI Algorithms",
+      "problems": 13
+    },
+    {
+      "topic": "Quantum Computing Algorithms and Architecture",
+      "problems": 11
+    }
+  ]
+}

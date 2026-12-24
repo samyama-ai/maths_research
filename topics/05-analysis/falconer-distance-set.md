@@ -4,10 +4,11 @@ title: "Falconer Distance Set"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Falconer Distance Set Problem
@@ -76,11 +77,13 @@ The precise mathematical gap is twofold. First, there is the numerical gap: brid
 
 Second, and more profoundly, there is the methodological gap. The boundary between what is proven (Section 4) and the general statement (Section 1) represents the boundary between $L^2$ Lebesgue density and $L^1$ weak-type measure bounds. To cross this barrier, researchers must entirely discard or radically alter the Mattila integral dependency and formulate a new non-$L^2$ mechanism that directly demonstrates $\mathcal{L}^1(\Delta(E)) > 0$ without demanding that the distance measure possess finite variance.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Active research continues to leverage heavily on **Wave Packet Decomposition** and **Polynomial Partitioning**. By decomposing the Frostman measure into localized wave packets (cylindrical tubes in physical space mapped to specific frequency caps), researchers reframe the analysis of distances into the study of tube intersections in $\mathbb{R}^d$. The Decoupling Theorem developed by Bourgain and Demeter is frequently employed to manage the interference between these wave packets.
 
 A major vanguard of current research focuses on higher-order Fourier restriction and moving beyond the $L^2$ barrier. Leading groups at MIT, UW-Madison, and Cambridge are actively investigating $L^p$ densities of the distance measure for $p \in (1, 2)$. * (frontier — verify)* Recent preprints claim that by analyzing the $L^p$ norms of spherical averages using multilinear Kakeya-type constraints, one can extract just enough cancellation to breach the $5/4$ barrier in the plane, suggesting an imminent pathway to lower thresholds. Additive combinatorics over fractal subsets is also gaining extreme traction as a tool to rule out the exact geometric structures that cause the Mattila integral to diverge.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Fraser (2024) on *The Fourier spectrum and sumset type problems* ([DOI](https://doi.org/10.1007/s00208-024-02843-7)); and Palsson et al. (2024) on *A Mattila–Sjölin theorem for simplices in low dimensions* ([DOI](https://doi.org/10.1007/s00208-024-02948-z)).
 
 ## 8. Future Work
 
@@ -96,7 +99,9 @@ Leading mathematicians, including Larry Guth and Hong Wang, have articulated sev
 - **[Foundational]** Mattila, P. *Spherical averages of Fourier transforms of measures with finite energy; dimension of intersections and distance sets*. Mathematika 34.2, 1987. [DOI](https://doi.org/10.1112/s0025579300013462)
 - **[SOTA / Recent]** Guth, L., Iosevich, A., Ou, Y., Wang, H. *On Falconer's distance set problem in the plane*. Inventiones mathematicae 219.3, 2020. [DOI](https://doi.org/10.1007/s00222-019-00917-x)
 - **[SOTA / Recent]** Du, X., Guth, L., Ou, Y., Wang, H., Wilson, B., Zhang, R. *Weighted restriction estimates and application to Falconer distance set problem*. American Journal of Mathematics 143.1, 2021. [DOI](https://doi.org/10.1353/ajm.2021.0005)
-- **[Survey]** Mattila, P. *Fourier Analysis and Hausdorff Dimension*. Cambridge University Studies in Advanced Mathematics, Cambridge University Press, 2015.
+- **[Survey]** Mattila, P. *Fourier Analysis and Hausdorff Dimension*. Cambridge University Studies in Advanced Mathematics, Cambridge University Press, 2015. [DOI](https://doi.org/10.1017/cbo9781316227619)
+- **[SOTA]** Jonathan M. Fraser. *The Fourier spectrum and sumset type problems.* 2024. — [DOI](https://doi.org/10.1007/s00208-024-02843-7)
+- **[SOTA]** Eyvindur Ari Palsson, Francisco Romero Acosta. *A Mattila–Sjölin theorem for simplices in low dimensions.* 2024. — [DOI](https://doi.org/10.1007/s00208-024-02948-z)
 
 ## 10. Worked Example / Concrete Special Case
 

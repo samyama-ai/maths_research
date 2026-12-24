@@ -4,10 +4,11 @@ title: "Tait Flyping Conjecture"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Tait Flyping Conjecture
@@ -81,13 +82,15 @@ For the original statement there is no remaining gap: primeness plus alternation
 2. **From $S^3$ to $\Sigma\times I$ and virtual links.** Boden–Karimi handle checkerboard-colourable alternating surface links; the non-checkerboard-colourable and non-cellularly-embedded cases lack a flyping theorem.
 3. **From existence to effectiveness.** Menasco–Thistlethwaite gives decidability but the number of flypes needed, and hence the size of the flype orbit, is bounded only by the (exponentially large) count of tangle decompositions. A polynomial bound on the flype distance between two reduced alternating diagrams of the same link is not proved.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Intrinsic characterisations.** Greene's *definite spanning surface* criterion and Howie's *two-sided essential surface* criterion (both 2017) are being pushed toward a purely topological re-derivation of the flyping theorem, which would replace the crossing-ball combinatorics by surface-theoretic uniqueness. Groups at Boston College, Auckland and MPIM Bonn are active here. *(frontier — verify)*
 - **Surface and virtual links.** Boden, Karimi and Sikora continue the thickened-surface programme; the open target is a flype theorem for alternating links in $\Sigma\times I$ without checkerboard colourability.
 - **Enumeration and physics.** The Zinn-Justin–Zuber matrix-model approach to counting alternating tangles is being revisited with modern random-map techniques to obtain subexponential corrections to $A_n \sim C\,\mu^n n^{-\alpha}$; flype quotienting is the combinatorial heart of the computation.
 - **Computation.** Burton's `Regina`-based 19-crossing census and successor efforts to 20+ crossings rely on flype-orbit canonical forms; the practical bottleneck is isomorphism testing of flype orbits, not diagram generation. *(frontier — verify)*
 - **Quantum-invariant reformulations.** Attempts to see the flype orbit as a groupoid acting on a categorified invariant (Khovanov homology of alternating links is thin, hence carries no extra data) have so far confirmed that categorification adds nothing here — a negative result that sharpens the case for geometric methods.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Shimizu et al. (2026) on *A note on the unknotting number and the region unknotting number of weaving knots* ([DOI](https://doi.org/10.32917/h2024018)); and Prisa et al. (2026) on *Turk’s head knots and links: A survey* ([DOI](https://doi.org/10.1016/j.exmath.2026.125777)).
 
 ## 8. Future Work
 
@@ -112,9 +115,11 @@ For the original statement there is no remaining gap: primeness plus alternation
 - **[SOTA / Recent]** H. U. Boden and H. Karimi. *The Jones–Krushkal polynomial and minimal diagrams of surface links.* Annales de l'Institut Fourier 72 (2022), 1437–1475. [DOI](https://doi.org/10.5802/aif.3516)
 - **[Computational]** C. Sundberg and M. Thistlethwaite. *The rate of growth of the number of prime alternating links and tangles.* Pacific Journal of Mathematics 182 (1998), 329–358. [DOI](https://doi.org/10.2140/pjm.1998.182.329)
 - **[Computational]** J. Hoste, M. Thistlethwaite and J. Weeks. *The first 1,701,936 knots.* The Mathematical Intelligencer 20 (1998), 33–48.
-- **[Computational]** B. A. Burton. *The next 350 million knots.* Proceedings of the 36th International Symposium on Computational Geometry (SoCG 2020), LIPIcs 164.
-- **[Survey]** W. B. R. Lickorish. *An Introduction to Knot Theory.* Springer GTM 175, 1997 (Chapters 5–6 for the Tait conjectures).
+- **[Computational]** B. A. Burton. *The next 350 million knots.* Proceedings of the 36th International Symposium on Computational Geometry (SoCG 2020), LIPIcs 164. [DOI](https://doi.org/10.4230/lipics.socg.2020.25)
+- **[Survey]** W. B. R. Lickorish. *An Introduction to Knot Theory.* Springer GTM 175, 1997 (Chapters 5–6 for the Tait conjectures). [DOI](https://doi.org/10.1007/978-1-4612-0691-0)
 - **[Survey]** P. Zinn-Justin and J.-B. Zuber. *Matrix integrals and the counting of tangles and links.* Discrete Mathematics 246 (2002), 343–360. [DOI](https://doi.org/10.1016/s0012-365x(01)00267-9)
+- **[SOTA]** Ayaka Shimizu, Amrendra Gill, Sahil Joshi. *A note on the unknotting number and the region unknotting number of weaving knots.* 2026. — [DOI](https://doi.org/10.32917/h2024018)
+- **[SOTA]** Alessio Di Prisa, Oğuz Şavk. *Turk’s head knots and links: A survey.* 2026. — [DOI](https://doi.org/10.1016/j.exmath.2026.125777)
 
 ## 10. Worked Example / Concrete Special Case
 

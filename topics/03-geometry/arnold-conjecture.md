@@ -4,10 +4,11 @@ title: "Arnold Conjecture"
 topic: 03-geometry
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Arnold Conjecture
@@ -90,13 +91,15 @@ Two gaps remain.
 1. **Degenerate general case.** Proven only for symplectically aspherical and monotone $M$; open for a general closed $(M,\omega)$. Missing step: a Floer-theoretic Lusternik–Schnirelmann theory over $\Lambda$ that produces $\mathrm{cl}(M)+1$ distinct critical *values* (hence orbits) even when the virtual machinery only delivers homology ranks. Passing from ranks to a cup-length count requires a well-defined, associative product on filtered Floer homology with integral coefficients and control of spectral invariants $c(a,H)$ under degeneration.
 2. **Integral nondegenerate case.** The $\mathbb{Z}$-statement rests on recent, technically heavy foundations (FOP perturbations, Morava K-theory Floer homotopy types) whose independent verification is ongoing; the community consensus is that $\mathbb{F}_p$ (Abouzaid–Blumberg) is settled and $\mathbb{Z}$ is credible but not yet folklore.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Floer homotopy theory.** Abouzaid, Blumberg, McLean, Smith: stable-homotopy refinements of Floer theory, complex-oriented Gromov–Witten invariants, and Morava K-theoretic Arnold bounds. Active at Stanford, Columbia, Oxford, Cambridge.
 - **Derived orbifolds and integral virtual cycles.** Bai (Simons Center/Michigan) and Xu (Rutgers/Westlake) extend FOP perturbation theory toward Hamiltonian Floer homology over $\mathbb{Z}$ and toward degenerate counts. *(frontier — verify)*
 - **Polyfolds.** Hofer–Wysocki–Zehnder school (Institute for Advanced Study, Augsburg): sc-Fredholm foundations, with efforts to obtain integral counts from polyfold branched ensembles.
 - **Quantitative and $C^0$ symplectic topology.** Humilière, Seyfaddini, Le Roux, Cristofaro-Gardiner (Paris, Maryland): barcodes, spectral invariants, and the boundary between smooth rigidity and $C^0$ flexibility; links to the simplicity conjecture for $\mathrm{Ham}(D^2)$ (resolved 2020) and the Conley conjecture on infinitely many periodic points.
 - **Degenerate case via spectral invariants.** Work using Oh–Schwarz spectral numbers and persistence modules to produce lower bounds on the number of distinct action values.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Abouzaid et al. (2024) on *Gromov-Witten Invariants in Complex and Morava-Local K-Theories* ([DOI](https://doi.org/10.1007/s00039-024-00697-4)); and Siegel (2025) on *Higher symplectic capacities* ([DOI](https://doi.org/10.2140/agt.2025.25.5205)).
 
 ## 8. Future Work
 
@@ -109,7 +112,7 @@ Two gaps remain.
 ## 9. Key References
 
 - **[Foundational]** V. I. Arnold. *Sur une propriété topologique des applications globalement canoniques de la mécanique classique.* C. R. Acad. Sci. Paris **261** (1965), 3719–3722.
-- **[Foundational]** V. I. Arnold. *Mathematical Methods of Classical Mechanics.* Springer, 1978 (Appendix 9).
+- **[Foundational]** V. I. Arnold. *Mathematical Methods of Classical Mechanics.* Springer, 1978 (Appendix 9). [DOI](https://doi.org/10.1007/978-1-4757-1693-1)
 - **[Foundational]** C. Conley, E. Zehnder. *The Birkhoff–Lewis fixed point theorem and a conjecture of V. I. Arnold.* Inventiones Mathematicae **73** (1983), 33–49. [DOI](https://doi.org/10.1007/bf01393824)
 - **[Foundational]** M. Gromov. *Pseudo holomorphic curves in symplectic manifolds.* Inventiones Mathematicae **82** (1985), 307–347. [DOI](https://doi.org/10.1007/bf01388806)
 - **[Foundational]** A. Floer. *Symplectic fixed points and holomorphic spheres.* Communications in Mathematical Physics **120** (1989), 575–611. [DOI](https://doi.org/10.1007/bf01260388)
@@ -124,7 +127,9 @@ Two gaps remain.
 - **[Related]** Y. Rudyak, J. Oprea. *On the Lusternik–Schnirelmann category of symplectic manifolds and the Arnold conjecture.* Mathematische Zeitschrift **230** (1999), 673–678. [DOI](https://doi.org/10.1007/pl00004709)
 - **[Survey]** D. McDuff, D. Salamon. *J-holomorphic Curves and Symplectic Topology.* AMS Colloquium Publications 52, 2nd ed., 2012.
 - **[Survey]** D. Salamon. *Lectures on Floer homology.* In *Symplectic Geometry and Topology*, IAS/Park City Mathematics Series 7, AMS, 1999.
-- **[Survey]** H. Hofer, K. Wysocki, E. Zehnder. *Polyfold and Fredholm Theory.* Ergebnisse der Mathematik, Springer, 2021.
+- **[Survey]** H. Hofer, K. Wysocki, E. Zehnder. *Polyfold and Fredholm Theory.* Ergebnisse der Mathematik, Springer, 2021. [DOI](https://doi.org/10.1007/978-3-030-78007-4)
+- **[SOTA]** Mohammed Abouzaid, Mark McLean, Ivan Smith. *Gromov-Witten Invariants in Complex and Morava-Local K-Theories.* 2024. — [DOI](https://doi.org/10.1007/s00039-024-00697-4)
+- **[SOTA]** Kyler Siegel. *Higher symplectic capacities.* 2025. — [DOI](https://doi.org/10.2140/agt.2025.25.5205)
 
 ## 10. Worked Example / Concrete Special Case
 

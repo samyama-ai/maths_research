@@ -4,10 +4,11 @@ title: "Graceful Tree Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Graceful Tree Conjecture
@@ -101,13 +102,15 @@ The proven region is: (i) all trees with $n \le 35$ vertices; (ii) trees constra
 
 The general statement needs a labeling for trees of unbounded diameter **and** unbounded leaf count simultaneously — precisely where every existing constructive scheme (which fixes a spine and zig-zags labels along it) loses control. The single missing step is a mechanism that converts an approximate perfect difference system on a tree, with $\varepsilon n$ slack, into an exact one — i.e. a "de-slacking" or rounding step for difference systems. Equivalently: strengthen Montgomery–Pokrovskiy–Sudakov from an arbitrary decomposition of $K_{2n+1}$ to a **cyclic** ($\mathbb{Z}_{2n+1}$-rotational) one.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Absorption / regularity school** (Montgomery, Pokrovskiy, Sudakov, Keevash, Staden, and groups at Warwick, ETH Zürich, Birmingham, UCL): pushing tree-decomposition results toward cyclic and near-optimal-host versions, and toward decompositions of $K_n$ for $n$ not of the form $2q+1$. *(frontier — verify)* Work on rotational/cyclic strengthenings of Ringel is reported but no cyclic analogue covering all trees is established.
 - **Constructive labeling school** (Slovak/Czech tradition following Rosa, Hrnčiar, Haviar; Indian groups on lobsters and spiders): incremental extension of the diameter hierarchy to diameter $6$ and structured lobster families.
 - **Computational school**: SAT/CP encodings and GPU-accelerated backtracking aiming to push exhaustive verification past $n = 35$. *(frontier — verify)* Claims of verification beyond 37 vertices circulate but require independent replication.
 - **Relaxation school**: sharpening range-relaxed and near-graceful bounds — reducing the Adamaszek et al. label range from $(1+\varepsilon)n$ toward $n + O(1)$ and removing the maximum-degree restriction.
 - **Equivalent reformulations**: Broersma–Hoede's reformulation via "strongly graceful" orientations and Eulerian-type conditions continues to be used as an alternative attack surface.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Letzter et al. (2026) on *On the Gracesize of Trees* ([DOI](https://doi.org/10.56994/jamr.004.002.003)).
 
 ## 8. Future Work
 
@@ -124,17 +127,18 @@ The general statement needs a labeling for trees of unbounded diameter **and** u
 - **[Foundational]** G. Ringel. *Problem 25.* In *Theory of Graphs and its Applications (Smolenice, 1963)*, Publ. House Czechoslovak Acad. Sci., Prague, 1964, p. 162.
 - **[Foundational]** A. Kotzig. *On certain vertex-valuations of finite graphs.* Utilitas Mathematica 4 (1973), 261–290.
 - **[SOTA / Recent]** R. Montgomery, A. Pokrovskiy, B. Sudakov. *A proof of Ringel's conjecture.* Geometric and Functional Analysis 31 (2021), 663–720.
-- **[SOTA / Recent]** A. Adamaszek, P. Allen, C. Grosu, J. Hladký. *Almost all trees are almost graceful.* Random Structures & Algorithms 56 (2020), 948–987.
-- **[Partial results]** P. Hrnčiar, A. Haviar. *All trees of diameter five are graceful.* Discrete Mathematics 233 (2001), 133–150.
+- **[SOTA / Recent]** A. Adamaszek, P. Allen, C. Grosu, J. Hladký. *Almost all trees are almost graceful.* Random Structures & Algorithms 56 (2020), 948–987. [DOI](https://doi.org/10.1002/rsa.20906)
+- **[Partial results]** P. Hrnčiar, A. Haviar. *All trees of diameter five are graceful.* Discrete Mathematics 233 (2001), 133–150. [DOI](https://doi.org/10.1016/s0012-365x(00)00233-8)
 - **[Partial results]** C. Huang, A. Kotzig, A. Rosa. *Further results on tree labellings.* Utilitas Mathematica 21 (1982), 31–48.
-- **[Partial results]** P. Bahls, S. Lake, A. Wertheim. *Gracefulness of families of spiders.* Involve 3 (2010), 241–247.
+- **[Partial results]** P. Bahls, S. Lake, A. Wertheim. *Gracefulness of families of spiders.* Involve 3 (2010), 241–247. [DOI](https://doi.org/10.2140/involve.2010.3.241)
 - **[Computational]** R. E. L. Aldred, B. D. McKay. *Graceful and harmonious labellings of trees.* Bulletin of the Institute of Combinatorics and its Applications 23 (1998), 69–72.
 - **[Computational]** W. Fang. *A computational approach to the graceful tree conjecture.* arXiv:1003.3045, 2010.
-- **[Relaxation]** F. Van Bussel. *Relaxed graceful labellings of trees.* Electronic Journal of Combinatorics 9 (2002), \#R4.
+- **[Relaxation]** F. Van Bussel. *Relaxed graceful labellings of trees.* Electronic Journal of Combinatorics 9 (2002), \#R4. [DOI](https://doi.org/10.37236/1621)
 - **[Reformulation]** H. J. Broersma, C. Hoede. *Another equivalent of the graceful tree conjecture.* Ars Combinatoria 51 (1999), 183–192.
-- **[Survey]** J. A. Gallian. *A Dynamic Survey of Graph Labeling.* Electronic Journal of Combinatorics, Dynamic Survey DS6 (updated annually).
+- **[Survey]** J. A. Gallian. *A Dynamic Survey of Graph Labeling.* Electronic Journal of Combinatorics, Dynamic Survey DS6 (updated annually). [DOI](https://doi.org/10.37236/11668)
 - **[Survey]** M. Edwards, L. Howard. *A survey of graceful trees.* Atlantic Electronic Journal of Mathematics 1 (2006), 5–30.
 - **[Survey]** J.-C. Bermond. *Graceful graphs, radio antennae and French windmills.* In *Graph Theory and Combinatorics*, Pitman, London, 1979, pp. 18–37.
+- **[SOTA]** Shoham Letzter, Alexey Pokrovskiy, Ella Williams. *On the Gracesize of Trees.* 2026. — [DOI](https://doi.org/10.56994/jamr.004.002.003)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Mazur's Torsion Conjecture"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Mazur's Torsion Conjecture for Number Fields
@@ -91,13 +92,15 @@ The boundary between current knowledge and the full resolution of the conjecture
 1. **Effective Arithmetic Geometry:** Extending the classification from $d=3$ to $d=4$ requires mapping out the low-degree points of specific high-genus modular curves like $X_1(17)$ or $X_1(19)$ over quartic fields. The gap here is computational and relies on developing effective quadratic Chabauty methods and more advanced sieve techniques.
 2. **From Exponential to Polynomial:** The gap in the Strong Torsion Conjecture is theoretical. We know $|E(K)_{\text{tors}}| \le \exp(C \sqrt{d})$. Bridging the gap to $C \cdot d^\gamma$ necessitates an entirely new perspective on how the degrees of points on modular curves grow asymptotically with their genus.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Active research in this area is being heavily driven by both theoretical bounds and massive computational paradigms:
 - **The Arithmetic of Modular Curves:** Researchers are systematically computing points on $X_1(M, N)$ for higher dimensions to rule out candidate torsion groups.
 - **Gonality Bounds:** Improving lower bounds on the gonality of modular curves $X_1(N)$ and $X_0(N)$ over $\mathbb{Q}$ and number fields is a highly active strategy. If the $\mathbb{Q}$-gonality is larger than $d$, sporadic points are still possible, but there are no parameterized families of torsion points.
 - **Quadratic and Non-Abelian Chabauty:** The ongoing development of the non-abelian Chabauty method (spearheaded by Minhyong Kim and made explicit by Balakrishnan, Dogra, and others) is being heavily deployed to compute exact sets of points on modular curves where classical Chabauty fails.
 - `*(frontier — verify)*` Recent preprints have claimed explicit classification of $\Phi(4)$ and partial results for $\Phi(5)$ utilizing massive parallel computation of Selmer groups and $p$-adic $L$-functions on modular Jacobians.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bourdon et al. (2026) on *Sporadic points of odd degree on X1(N) coming from ℚ-curves* ([DOI](https://doi.org/10.2140/ant.2026.20.1901)); and Balakrishnan et al. (2025) on *Ogg’s torsion conjecture: Fifty years later* ([DOI](https://doi.org/10.1090/bull/1851)).
 
 ## 8. Future Work
 
@@ -111,8 +114,10 @@ Leading mathematicians suggest the following pathways:
 - **[Foundational]** Mazur, B. *Modular curves and the Eisenstein ideal*. Publications Mathématiques de l'IHÉS, 1977. [DOI](https://doi.org/10.1007/bf02684339)
 - **[Foundational]** Merel, L. *Bornes pour la torsion des courbes elliptiques sur les corps de nombres*. Inventiones mathematicae, 1996. [DOI](https://doi.org/10.1007/s002220050059)
 - **[SOTA / Recent]** Derickx, M., Etropolski, A., van Hoeij, M., Morrow, J. S., & Zureick-Brown, D. *Torsion of elliptic curves over cubic fields*. Algebra & Number Theory, 2021.
-- **[Survey]** Clark, P. L. *Elliptic curves over number fields with complex multiplication*. International Journal of Number Theory, 2014. 
+- **[Survey]** Clark, P. L. *Elliptic curves over number fields with complex multiplication*. International Journal of Number Theory, 2014.
 - **[SOTA / Recent]** Balakrishnan, J. S., Dogra, N., Müller, J. S., Tuitman, J., & Vonk, J. *Explicit Chabauty-Kim for the split Cartan modular curve of level 13*. Annals of Mathematics, 2019. [DOI](https://doi.org/10.4007/annals.2019.189.3.6)
+- **[SOTA]** Abbey Bourdon, Filip Najman. *Sporadic points of odd degree on X1(N) coming from ℚ-curves.* 2026. — [DOI](https://doi.org/10.2140/ant.2026.20.1901)
+- **[SOTA]** Jennifer S. Balakrishnan, Barry Mazur. *Ogg’s torsion conjecture: Fifty years later.* 2025. — [DOI](https://doi.org/10.1090/bull/1851)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Global Well-posedness of the Chern-Simons-Schrodinger Equation at Critic
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Global Well-posedness of the Chern-Simons-Schrödinger Equation at Critical Regularity
@@ -95,13 +96,15 @@ The exact missing steps are:
 2. **A rigidity theorem.** Rule out the minimal-mass "almost-periodic" critical element produced by profile decomposition. For NLS this uses the virial/Morawetz identity; here $E\ge0$ makes the identity vacuous, so a new monotonicity formula adapted to the Bogomolny operator $\mathbf{D}=D_1+iD_2$ is needed.
 3. **The $m=0$ and non-equivariant cases**, where even the $H^1$ threshold statement is not established.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **KAIST / Berkeley / IHES axis (Kwon, Kim, Oh).** The dominant program: modulation analysis in the "Bogomolny-conjugated" variables, giving soliton resolution and blow-up classification. Extension of resolution from weighted Sobolev to the energy space, and then to $L^2$, is the announced next step *(frontier — verify)*.
 - **Critical function spaces.** Adaptation of Tataru-style heat-gauge $U^2/V^2$ spaces to reach $H^s$, $s<1$, non-equivariantly; partial progress reported for $s>1/2$ *(frontier — verify)*.
 - **Continuity of the flow map.** Attempts to prove the $L^2$ flow map is *not* uniformly continuous, which would show the problem is ill-posed in the Hadamard sense and reframe (A) as a question about weak solutions *(frontier — verify)*.
 - **Numerics.** Spectral simulation of equivariant CSS near threshold to test whether the $m=1$ rate $\lambda(t)\sim te^{-\sqrt{2|\log t|}}$ is generic and whether $m=0$ blow-up occurs at all.
 - **Related models.** Techniques are being cross-applied to the self-dual Maxwell–Chern–Simons–Schrödinger system and to equivariant harmonic map heat flow / Schrödinger maps, which share the $r^{-2}$ potential structure.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kim (2025) on *Rigidity of smooth finite-time blow-up for equivariant self-dual Chern–Simons–Schrödinger equation* ([DOI](https://doi.org/10.4171/jems/1569)).
 
 ## 8. Future Work
 
@@ -114,18 +117,19 @@ The exact missing steps are:
 ## 9. Key References
 
 - **[Foundational]** R. Jackiw, S.-Y. Pi. *Soliton solutions to the gauged nonlinear Schrödinger equation on the plane.* Physical Review Letters 64 (1990), 2969–2972.
-- **[Foundational]** R. Jackiw, S.-Y. Pi. *Classical and quantal nonrelativistic Chern–Simons theory.* Physical Review D 42 (1990), 3500–3513.
+- **[Foundational]** R. Jackiw, S.-Y. Pi. *Classical and quantal nonrelativistic Chern–Simons theory.* Physical Review D 42 (1990), 3500–3513. [DOI](https://doi.org/10.1103/physrevd.42.3500)
 - **[Foundational]** L. Bergé, A. de Bouard, J.-C. Saut. *Blowing up time-dependent solutions of the planar, Chern–Simons gauged nonlinear Schrödinger equation.* Nonlinearity 8 (1995), 235–253.
 - **[Foundational]** H. Huh. *Blow-up solutions of the Chern–Simons–Schrödinger equations.* Nonlinearity 22 (2009), 967–974.
 - **[SOTA]** B. Liu, P. Smith, D. Tataru. *Local wellposedness of Chern–Simons–Schrödinger.* International Mathematics Research Notices 2014, no. 23, 6341–6398.
 - **[SOTA]** B. Liu, P. Smith. *Global wellposedness of the equivariant Chern–Simons–Schrödinger equation.* Revista Matemática Iberoamericana 32 (2016), no. 3, 751–794.
 - **[SOTA]** S.-J. Oh, F. Pusateri. *Decay and scattering for the Chern–Simons–Schrödinger equations.* International Mathematics Research Notices 2015, no. 24, 13122–13147.
 - **[SOTA / Recent]** K. Kim, S. Kwon. *On pseudoconformal blow-up solutions to the self-dual Chern–Simons–Schrödinger equation: existence, uniqueness, and instability.* Memoirs of the American Mathematical Society 284 (2023), no. 1409.
-- **[SOTA / Recent]** K. Kim, S. Kwon, S.-J. Oh. *Blow-up dynamics for smooth finite energy radial data solutions to the self-dual Chern–Simons–Schrödinger equation.* arXiv:2010.03252 (2020).
-- **[SOTA / Recent]** K. Kim, S. Kwon, S.-J. Oh. *Soliton resolution for equivariant self-dual Chern–Simons–Schrödinger equation in weighted Sobolev class.* arXiv:2202.07314 (2022).
+- **[SOTA / Recent]** K. Kim, S. Kwon, S.-J. Oh. *Blow-up dynamics for smooth finite energy radial data solutions to the self-dual Chern–Simons–Schrödinger equation.* arXiv:2010.03252 (2020). [DOI](https://doi.org/10.24033/asens.2596)
+- **[SOTA / Recent]** K. Kim, S. Kwon, S.-J. Oh. *Soliton resolution for equivariant self-dual Chern–Simons–Schrödinger equation in weighted Sobolev class.* arXiv:2202.07314 (2022). [DOI](https://doi.org/10.1353/ajm.2025.a975701)
 - **[Background]** H. Huh, J. Seok. *The equivalence of the Chern–Simons–Schrödinger equations and its self-dual system.* Journal of Mathematical Physics 52 (2011), 052301.
 - **[Survey]** P. Raphaël. *Stability and blow up for the nonlinear Schrödinger equation.* Clay Mathematics Institute lecture notes (Park City / IAS), 2008.
-- **[Survey / comparison]** F. Merle, P. Raphaël. *The blow-up dynamic and upper bound on the blow-up rate for critical nonlinear Schrödinger equation.* Annals of Mathematics 161 (2005), 157–222.
+- **[Survey / comparison]** F. Merle, P. Raphaël. *The blow-up dynamic and upper bound on the blow-up rate for critical nonlinear Schrödinger equation.* Annals of Mathematics 161 (2005), 157–222. [DOI](https://doi.org/10.4007/annals.2005.161.157)
+- **[SOTA]** Kihyun Kim. *Rigidity of smooth finite-time blow-up for equivariant self-dual Chern–Simons–Schrödinger equation.* 2025. — [DOI](https://doi.org/10.4171/jems/1569)
 
 ## 10. Worked Example / Concrete Special Case
 

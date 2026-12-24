@@ -4,10 +4,11 @@ title: "Consistency of Quine New Foundations"
 topic: 08-logic-set-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Consistency of Quine's New Foundations (NF)
@@ -97,13 +98,15 @@ What remains open:
 2. **NF + Counting** (Rosser's axiom $|\{1,\dots,n\}|=n$) proves $\mathrm{Con}(\mathrm{NF})$ (Orey), so its consistency is *not* settled by the 2024 result.
 3. Structure theory: which cardinal arithmetic, which $\mathcal{P}_1$-behaviour, which "Cantorian" sets are realized in the Holmes models.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Boise State (Holmes) and Cambridge (Wilshaw).** Consolidating the Lean development, extracting a human-readable proof of the same construction, and pushing the metatheory down. *(frontier — verify)*
 - **Strength program.** Determining whether $\mathrm{Con}(\mathrm{TTT})$ is provable in Mac Lane set theory or Zermelo set theory; the answer would place NF firmly below ZFC. *(frontier — verify)*
 - **Cambridge school (Forster and students).** Cardinal arithmetic in NF, the $T$-operation $T|x|=|\mathcal{P}_1(x)|$, and the status of $|V|$-type identities in the new models.
 - **Formalization methodology.** `con-nf` is cited as a case study in mathematics where machine-checking settled priority for a contested informal proof, alongside the Kepler and Feit–Thompson formalizations.
 - **NFU-side refinements.** Continued work on strong axioms of infinity in NFU-style theories, now with the goal of transferring them across to genuine NF.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cabbolet et al. (2026) on *Relative Consistency of a Finite Nonclassical Theory Incorporating ZF and Category Theory with ZF* ([DOI](https://doi.org/10.1007/s11225-026-10235-y)).
 
 ## 8. Future Work
 
@@ -115,18 +118,19 @@ What remains open:
 
 ## 9. Key References
 
-- **[Foundational]** W. V. Quine. *New Foundations for Mathematical Logic.* American Mathematical Monthly 44 (1937), 70–80.
-- **[Foundational]** E. Specker. *The Axiom of Choice in Quine's New Foundations for Mathematical Logic.* Proceedings of the National Academy of Sciences USA 39 (1953), 972–975.
+- **[Foundational]** W. V. Quine. *New Foundations for Mathematical Logic.* American Mathematical Monthly 44 (1937), 70–80. [DOI](https://doi.org/10.1080/00029890.1937.11987928)
+- **[Foundational]** E. Specker. *The Axiom of Choice in Quine's New Foundations for Mathematical Logic.* Proceedings of the National Academy of Sciences USA 39 (1953), 972–975. [DOI](https://doi.org/10.1073/pnas.39.9.972)
 - **[Foundational]** E. Specker. *Typical Ambiguity.* In: Logic, Methodology and Philosophy of Science (Proc. 1960 Int. Congress), Stanford University Press, 1962, 116–124.
-- **[Foundational]** T. Hailperin. *A Set of Axioms for Logic.* Journal of Symbolic Logic 9 (1944), 1–19.
+- **[Foundational]** T. Hailperin. *A Set of Axioms for Logic.* Journal of Symbolic Logic 9 (1944), 1–19. [DOI](https://doi.org/10.2307/2267307)
 - **[Foundational]** R. B. Jensen. *On the Consistency of a Slight (?) Modification of Quine's New Foundations.* Synthese 19 (1969), 250–263.
 - **[Foundational]** M. R. Holmes. *The Equivalence of NF-style Set Theories with "Tangled" Theories; the Construction of $\omega$-models of Predicative NF (and more).* Journal of Symbolic Logic 60 (1995), 178–190.
 - **[SOTA / Recent]** M. R. Holmes and S. Wilshaw. *NF is Consistent.* Preprint / Lean 4 formalization, 2024. Formal development: `leanprover-community/con-nf`.
 - **[Survey]** T. E. Forster. *Set Theory with a Universal Set: Exploring an Untyped Universe.* Oxford Logic Guides 31, 2nd ed., Oxford University Press, 1995.
 - **[Survey]** M. R. Holmes. *Elementary Set Theory with a Universal Set.* Cahiers du Centre de Logique 10, Academia-Bruylant, 1998.
-- **[Related]** S. Orey. *New Foundations and the Axiom of Counting.* Duke Mathematical Journal 31 (1964), 655–660.
-- **[Related]** M. Crabbé. *On the Consistency of an Impredicative Subsystem of Quine's NF.* Journal of Symbolic Logic 47 (1982), 131–136.
+- **[Related]** S. Orey. *New Foundations and the Axiom of Counting.* Duke Mathematical Journal 31 (1964), 655–660. [DOI](https://doi.org/10.1215/s0012-7094-64-03163-1)
+- **[Related]** M. Crabbé. *On the Consistency of an Impredicative Subsystem of Quine's NF.* Journal of Symbolic Logic 47 (1982), 131–136. [DOI](https://doi.org/10.2307/2273386)
 - **[Related]** M. Boffa. *ZFJ and the Consistency Problem for NF.* Jahrbuch der Kurt-Gödel-Gesellschaft (1988), 102–106.
+- **[SOTA]** Marcoen J. T. F. Cabbolet, Adrian R. D. Mathias. *Relative Consistency of a Finite Nonclassical Theory Incorporating ZF and Category Theory with ZF.* 2026. — [DOI](https://doi.org/10.1007/s11225-026-10235-y)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Winkler Blanket Time Conjecture"
 topic: 09-probability
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Winkler Blanket Time Conjecture
@@ -101,13 +102,15 @@ $$\text{Proved:}\quad 1 \le \frac{t_{\mathrm{bl}}(G,\delta)}{t_{\mathrm{cov}}(G)
 
 Equivalently: is the blanket time *asymptotically equal* to the cover time for small $\delta$, uniformly over graphs? The DLP proof passes through the majorizing-measure equivalence, whose constants are non-explicit (they come from the generic-chaining partition construction), so it cannot produce $1+o_\delta(1)$. Also open: identifying $\lim t_{\mathrm{cov}}/\big(m(\mathbb{E}\max\eta)^2\big)$ — believed to be $1$ for bounded-degree graphs whose GFF maximum is not concentrated, proven by Ding (2014) in that regime.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Asymptotic blanket times.** Extending Ding's $(1+o(1))$ cover-time identity from bounded-degree graphs and trees to general graphs, which would settle the $\delta \to 0$ refinement for those classes. Groups at Penn, Berkeley, Cambridge and the Weizmann Institute. *(frontier — verify)*
 - **Log-correlated fields and thick points.** Abe–Biskup and collaborators characterize the point process of exceptionally late/thick points at multiples of the cover time on $\mathbb{Z}_n^2$; Belius–Kistler give the subleading $\log\log$ correction. This yields blanket-time constants $C(\delta)$ with sharp asymptotics on the 2D torus.
 - **Concentration.** Zhai's exponential concentration bound is conjecturally not sharp for graphs with $t_{\mathrm{cov}} \gg m \cdot \mathrm{diam}_{R}$; improving it would give blanket times with high probability, not just in expectation. *(frontier — verify)*
 - **Algorithmic side.** Deterministic approximation of $\gamma_2$ by semidefinite programming; whether cover time admits a PTAS (rather than $O(1)$-approximation) is open.
 - **Beyond reversibility.** Blanket times for non-reversible chains and for random walks in random environment have no GFF analogue; partial results only via Dirichlet-form comparison. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cai et al. (2024) on *One-arm exponent of critical level-set for metric graph Gaussian free field in high dimensions* ([DOI](https://doi.org/10.1007/s00440-024-01295-z)).
 
 ## 8. Future Work
 
@@ -119,19 +122,20 @@ Equivalently: is the blanket time *asymptotically equal* to the cover time for s
 
 ## 9. Key References
 
-- **[Foundational]** P. Winkler, D. Zuckerman. *Multiple cover time.* Random Structures & Algorithms, 9(4):403–411, 1996.
-- **[Foundational]** P. Matthews. *Covering problems for Brownian motion on spheres.* Annals of Probability, 16(1):189–199, 1988.
-- **[Foundational]** D. Aldous. *Threshold limits for cover times.* Journal of Theoretical Probability, 4(1):197–211, 1991.
-- **[Foundational]** J. Kahn, J. H. Kim, L. Lovász, V. H. Vu. *The cover time, the blanket time, and the Matthews bound.* Proc. 41st IEEE FOCS, 467–475, 2000.
-- **[SOTA]** J. Ding, J. R. Lee, Y. Peres. *Cover times, blanket times, and majorizing measures.* Annals of Mathematics, 175(3):1409–1471, 2012. (Conference version: STOC 2011.)
-- **[SOTA]** J. Ding. *Asymptotics of cover times via Gaussian free fields: bounded-degree graphs and general trees.* Annals of Probability, 42(2):464–496, 2014.
-- **[SOTA]** A. Zhai. *Exponential concentration of cover times.* Electronic Journal of Probability, 23, paper 32, 2018.
-- **[Technical]** N. Eisenbaum, H. Kaspi, M. B. Marcus, J. Rosen, Z. Shi. *A Ray–Knight theorem for symmetric Markov processes.* Annals of Probability, 28(4):1781–1796, 2000.
+- **[Foundational]** P. Winkler, D. Zuckerman. *Multiple cover time.* Random Structures & Algorithms, 9(4):403–411, 1996. [DOI](https://doi.org/10.1002/(sici)1098-2418(199612)9:4<403::aid-rsa4>3.0.co;2-0)
+- **[Foundational]** P. Matthews. *Covering problems for Brownian motion on spheres.* Annals of Probability, 16(1):189–199, 1988. [DOI](https://doi.org/10.1214/aop/1176991894)
+- **[Foundational]** D. Aldous. *Threshold limits for cover times.* Journal of Theoretical Probability, 4(1):197–211, 1991. [DOI](https://doi.org/10.1007/bf01047002)
+- **[Foundational]** J. Kahn, J. H. Kim, L. Lovász, V. H. Vu. *The cover time, the blanket time, and the Matthews bound.* Proc. 41st IEEE FOCS, 467–475, 2000. [DOI](https://doi.org/10.1109/sfcs.2000.892134)
+- **[SOTA]** J. Ding, J. R. Lee, Y. Peres. *Cover times, blanket times, and majorizing measures.* Annals of Mathematics, 175(3):1409–1471, 2012. (Conference version: STOC 2011.). [DOI](https://doi.org/10.4007/annals.2012.175.3.8)
+- **[SOTA]** J. Ding. *Asymptotics of cover times via Gaussian free fields: bounded-degree graphs and general trees.* Annals of Probability, 42(2):464–496, 2014. [DOI](https://doi.org/10.1214/12-aop822)
+- **[SOTA]** A. Zhai. *Exponential concentration of cover times.* Electronic Journal of Probability, 23, paper 32, 2018. [DOI](https://doi.org/10.1214/18-ejp149)
+- **[Technical]** N. Eisenbaum, H. Kaspi, M. B. Marcus, J. Rosen, Z. Shi. *A Ray–Knight theorem for symmetric Markov processes.* Annals of Probability, 28(4):1781–1796, 2000. [DOI](https://doi.org/10.1214/aop/1019160507)
 - **[Technical]** M. Talagrand. *Upper and Lower Bounds for Stochastic Processes.* Springer, 2014.
-- **[Related]** A. Dembo, Y. Peres, J. Rosen, O. Zeitouni. *Cover times for Brownian motion and random walks in two dimensions.* Annals of Mathematics, 160(2):433–464, 2004.
-- **[Related]** D. Belius, N. Kistler. *The subleading order of two dimensional cover times.* Probability Theory and Related Fields, 167:461–552, 2017.
-- **[Survey]** D. A. Levin, Y. Peres. *Markov Chains and Mixing Times*, 2nd ed. American Mathematical Society, 2017.
-- **[Survey]** M. B. Marcus, J. Rosen. *Markov Processes, Gaussian Processes, and Local Times.* Cambridge University Press, 2006.
+- **[Related]** A. Dembo, Y. Peres, J. Rosen, O. Zeitouni. *Cover times for Brownian motion and random walks in two dimensions.* Annals of Mathematics, 160(2):433–464, 2004. [DOI](https://doi.org/10.4007/annals.2004.160.433)
+- **[Related]** D. Belius, N. Kistler. *The subleading order of two dimensional cover times.* Probability Theory and Related Fields, 167:461–552, 2017. [DOI](https://doi.org/10.1007/s00440-015-0689-6)
+- **[Survey]** D. A. Levin, Y. Peres. *Markov Chains and Mixing Times*, 2nd ed. American Mathematical Society, 2017. [DOI](https://doi.org/10.1090/mbk/107)
+- **[Survey]** M. B. Marcus, J. Rosen. *Markov Processes, Gaussian Processes, and Local Times.* Cambridge University Press, 2006. [DOI](https://doi.org/10.1017/cbo9780511617997)
+- **[SOTA]** Zhenhao Cai, Jian Ding. *One-arm exponent of critical level-set for metric graph Gaussian free field in high dimensions.* 2024. — [DOI](https://doi.org/10.1007/s00440-024-01295-z)
 
 ## 10. Worked Example / Concrete Special Case
 

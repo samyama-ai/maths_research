@@ -4,10 +4,11 @@ title: "Club Guessing Principle Consistency"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Club Guessing Principle Consistency
@@ -113,15 +114,15 @@ Neither exists. The dividing line is exactly the identity $\lambda=\kappa^{+}$, 
 
 ## 9. Key References
 
-- **[Foundational]** Saharon Shelah. *Cardinal Arithmetic.* Oxford Logic Guides 29, Oxford University Press, 1994. (Chapter III: club guessing theorems and ideals.)
-- **[Foundational]** Saharon Shelah. *Proper and Improper Forcing*, 2nd edition. Perspectives in Mathematical Logic, Springer, 1998. (Iterations without new reals; consistency of failure of guessing at $\omega_1$.)
-- **[SOTA / Recent]** Assaf Rinot. *On guessing generalized clubs at the successors of regulars.* Annals of Pure and Applied Logic, 162(7):566–577, 2011.
-- **[SOTA / Recent]** Tetsuya Ishiu. *Club guessing sequences and filters.* The Journal of Symbolic Logic, 70(4):1037–1071, 2005.
+- **[Foundational]** Saharon Shelah. *Cardinal Arithmetic.* Oxford Logic Guides 29, Oxford University Press, 1994. (Chapter III: club guessing theorems and ideals.). [DOI](https://doi.org/10.1093/oso/9780198537854.001.0001)
+- **[Foundational]** Saharon Shelah. *Proper and Improper Forcing*, 2nd edition. Perspectives in Mathematical Logic, Springer, 1998. (Iterations without new reals; consistency of failure of guessing at $\omega_1$.). [DOI](https://doi.org/10.1007/978-3-662-12831-2)
+- **[SOTA / Recent]** Assaf Rinot. *On guessing generalized clubs at the successors of regulars.* Annals of Pure and Applied Logic, 162(7):566–577, 2011. [DOI](https://doi.org/10.1016/j.apal.2011.01.007)
+- **[SOTA / Recent]** Tetsuya Ishiu. *Club guessing sequences and filters.* The Journal of Symbolic Logic, 70(4):1037–1071, 2005. [DOI](https://doi.org/10.2178/jsl/1129642114)
 - **[SOTA / Recent]** Mirna Džamonja and Saharon Shelah. *On squares, outside guessing of clubs and $I_{<f}[\lambda]$.* Fundamenta Mathematicae, 148(2):165–198, 1995.
-- **[Survey]** Todd Eisworth. *Successors of singular cardinals.* In M. Foreman and A. Kanamori (eds.), *Handbook of Set Theory*, Springer, 2010, pp. 1229–1350.
-- **[Survey]** Matthew Foreman. *Ideals and generic elementary embeddings.* In *Handbook of Set Theory*, Springer, 2010, pp. 885–1147.
+- **[Survey]** Todd Eisworth. *Successors of singular cardinals.* In M. Foreman and A. Kanamori (eds.), *Handbook of Set Theory*, Springer, 2010, pp. 1229–1350. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_16)
+- **[Survey]** Matthew Foreman. *Ideals and generic elementary embeddings.* In *Handbook of Set Theory*, Springer, 2010, pp. 885–1147. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_14)
 - **[Survey]** Saharon Shelah. *On what I do not understand (and have something to say), model theory.* Fundamenta Mathematicae, 166(1–2):1–82, 2000.
-- **[Background]** Thomas Jech. *Set Theory*, 3rd millennium edition. Springer Monographs in Mathematics, 2003.
+- **[Background]** Thomas Jech. *Set Theory*, 3rd millennium edition. Springer Monographs in Mathematics, 2003. [DOI](https://doi.org/10.1007/3-540-44761-x)
 
 ## 10. Worked Example / Concrete Special Case
 

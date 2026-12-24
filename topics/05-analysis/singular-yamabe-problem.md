@@ -4,10 +4,11 @@ title: "Singular Yamabe Problem"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Singular Yamabe Problem
@@ -104,13 +105,15 @@ Two precise gaps remain.
 1. **Positive case, sufficiency.** Schoen–Yau prove $\dim_{\mathcal H}\Lambda \le \frac{n-2}{2}$ is **necessary**. Constructions prove existence for $\Lambda$ a finite union of smooth submanifolds of dimension $< \frac{n-2}{2}$, and for Kleinian limit sets. The gap is everything in between: is there a capacity- or Minkowski-content criterion, analogous to Labutin's $C_{2,(n+2)/4}$ criterion in the negative case, that is both necessary and sufficient? Even the borderline smooth case $\dim\Lambda = \frac{n-2}{2}$ exactly (e.g. curves in $n=4$) is not resolved.
 2. **Negative case, obstruction.** Characterize the hypersurfaces $\Sigma^{n-1} \subset M^n$ with $\mathcal{B}_\Sigma \equiv 0$, i.e. those for which the singular Yamabe metric is smooth (conormally) to all orders. Umbilic $\Sigma$ give $\mathcal{B}=0$; for $n=3$, $\mathcal{B}=0$ iff $\Sigma$ is Willmore. **Conjecture:** for $n \ge 4$, $\mathcal{B}_\Sigma \equiv 0$ characterizes a nontrivial "higher Willmore" class, and $\mathcal{B}$ is never identically zero for a generic embedding.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Conformal hypersurface geometry (Gover–Waldron, Auckland/UC Davis; Graham, Washington).** Tractor-calculus machinery computes the singular Yamabe obstruction $\mathcal{B}$ and the associated renormalized volume anomaly in fixed low dimensions. Explicit formulas are known through $n=5$; $n=6$ is being pushed *(frontier — verify)*.
 - **Low-regularity Loewner–Nirenberg (Han, Notre Dame; Shen, Jiang; Jin & Xiong, HKUST/Peking).** Sharp boundary expansions and optimal regularity in domains with corners, edges and conic points, and for singular sets that are not submanifolds. This is the most active direction with concrete recent output.
 - **Fractal singular sets in the positive case.** Extending Schoen–Yau/Kleinian constructions to self-similar $\Lambda$ of dimension close to $\frac{n-2}{2}$ using thermodynamic-formalism estimates on limit sets *(frontier — verify)*.
 - **Relativity applications.** Hyperboloidal initial data and conformal compactification of asymptotically flat spacetimes continue to drive the obstruction question (Chruściel and collaborators, Vienna).
 - **Fully nonlinear analogues.** Singular $\sigma_k$-Yamabe problems (Gonzalez, Li, Nguyen) where $\sigma_k(A_g) = $ const; the Schoen–Yau dimension bound has $\sigma_k$-analogues but the existence theory is far thinner.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Frank (2024) on *The Sharp Sobolev Inequality and Its Stability: An Introduction* ([DOI](https://doi.org/10.1007/978-3-031-67601-7_1)); and He et al. (2024) on *Gradient estimate for solutions of the equation \Delta _pv +av^{q}=0 on a complete Riemannian manifold* ([DOI](https://doi.org/10.1007/s00209-024-03446-3)).
 
 ## 8. Future Work
 
@@ -138,7 +141,9 @@ Two precise gaps remain.
 - **[SOTA / Recent]** A. R. Gover, A. Waldron. *Conformal hypersurface geometry via a boundary Loewner–Nirenberg–Yamabe problem.* Communications in Contemporary Mathematics 23 (2021). [DOI](https://doi.org/10.4310/cag.2021.v29.n4.a2)
 - **[SOTA / Recent]** Q. Han, W. Shen. *The Loewner–Nirenberg problem in singular domains.* Journal of Functional Analysis 279 (2020), 108604. [DOI](https://doi.org/10.1016/j.jfa.2020.108604)
 - **[Survey]** R. Mazzeo. *Elliptic theory of differential edge operators I.* Communications in Partial Differential Equations 16 (1991), 1615–1664. [DOI](https://doi.org/10.1080/03605309108820815)
-- **[Survey]** J. M. Lee, T. H. Parker. *The Yamabe problem.* Bulletin of the American Mathematical Society 17 (1987), 37–91.
+- **[Survey]** J. M. Lee, T. H. Parker. *The Yamabe problem.* Bulletin of the American Mathematical Society 17 (1987), 37–91. [DOI](https://doi.org/10.1090/s0273-0979-1987-15514-5)
+- **[SOTA]** Rupert L. Frank. *The Sharp Sobolev Inequality and Its Stability: An Introduction.* 2024. — [DOI](https://doi.org/10.1007/978-3-031-67601-7_1)
+- **[SOTA]** Jie He, Youde Wang, Guodong Wei. *Gradient estimate for solutions of the equation \Delta _pv +av^{q}=0 on a complete Riemannian manifold.* 2024. — [DOI](https://doi.org/10.1007/s00209-024-03446-3)
 
 ## 10. Worked Example / Concrete Special Case
 

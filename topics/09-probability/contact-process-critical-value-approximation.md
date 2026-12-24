@@ -4,10 +4,11 @@ title: "Contact Process Critical Value Approximation"
 topic: 09-probability
 status: empirically-supported
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Contact Process Critical Value Approximation
@@ -87,13 +88,15 @@ Proven: $\lambda_c \in [1.539, 1.942]$, plus the full qualitative phase picture.
 
 The precise missing step is a **convergent variational characterization**. Upper bounds need a family $\mathcal{M}_n$ of trial measures with $\inf\{\lambda : \exists \mu \in \mathcal{M}_n \text{ supersolution}\} \downarrow \lambda_c$; lower bounds need finite truncations whose failure thresholds increase to $\lambda_c$. Each side has candidates; neither has a convergence proof. Concretely, no one has shown that the Ziezold–Grillenberger truncation at level $n$ gives $\ell_n \to \lambda_c$ rather than stalling below it, and no one has shown that renewal measures of unbounded order exhaust the survival region. Closing the gap therefore does not require a new phase-transition theorem — it requires converting the qualitative renormalization into a scheme with computable, shrinking constants.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Rigorous computational probability.** Interval-arithmetic and SDP-relaxation approaches to particle-system generators: pose "does a supersolution exist in this $n$-parameter family?" as a certified feasibility problem. Groups working on computer-assisted proofs for lattice models are the natural home; no published improvement on $1.942$ yet. *(frontier — verify)*
 - **Sum-of-squares / moment hierarchies for interacting particle systems.** Adapting Lasserre-type hierarchies to the correlation equations, which would give lower bounds with certified convergence in principle. Applied successfully to some spin systems; contact-process instances are reported but not yet competitive with $1.539$. *(frontier — verify)*
 - **High-precision numerics.** Tensor-network and density-matrix renormalization treatments of the $1+1$-D directed-percolation transfer matrix continue to refine $\tilde\lambda_c$; current consensus values agree to $\sim 10^{-6}$.
 - **Structural probability.** Continued work on contact processes in random environments, on trees, on scale-free and evolving graphs, where the phenomenon $\lambda_c = 0$ (heavy-tailed degrees) is the focus; this is where most current effort sits, rather than on the $\mathbb{Z}$ constant.
 - **Conjectural non-closed-form.** Informal consensus, echoing the situation for the 2-D self-avoiding walk connective constant, is that $\lambda_c(\mathbb{Z})$ has no closed form; no proof technique for such a statement exists.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Swart (2026) on *A Course in Interacting Particle Systems* ([DOI](https://doi.org/10.1017/9781009843485)).
 
 ## 8. Future Work
 
@@ -106,23 +109,24 @@ The precise missing step is a **convergent variational characterization**. Upper
 ## 9. Key References
 
 - **[Foundational]** Harris, T. E. *Contact interactions on a lattice.* Annals of Probability 2 (1974), 969–988.
-- **[Foundational]** Holley, R. and Liggett, T. M. *The survival of contact processes.* Annals of Probability 6 (1978), 198–206.
-- **[Foundational]** Durrett, R. *On the growth of one dimensional contact processes.* Annals of Probability 8 (1980), 890–907.
-- **[Foundational]** Griffeath, D. *The basic contact processes.* Stochastic Processes and their Applications 11 (1981), 151–185.
-- **[Structural]** Bezuidenhout, C. and Grimmett, G. *The critical contact process dies out.* Annals of Probability 18 (1990), 1462–1482.
-- **[Structural]** Bezuidenhout, C. and Grimmett, G. *Exponential decay for subcritical contact and percolation processes.* Annals of Probability 19 (1991), 984–1009.
-- **[Bounds — lower]** Ziezold, H. and Grillenberger, C. *On the critical infection rate of the one-dimensional basic contact process: numerical results.* Journal of Applied Probability 25 (1988), 1–8.
-- **[Bounds — upper / SOTA]** Liggett, T. M. *Improved upper bounds for the contact process critical value.* Annals of Probability 23 (1995), 697–723.
-- **[Bounds]** Katori, M. and Konno, N. *Upper bounds for survival probability of the contact process.* Journal of Statistical Physics 63 (1991), 115–130.
-- **[Trees]** Pemantle, R. *The contact process on trees.* Annals of Probability 20 (1992), 2089–2116.
-- **[Numerics]** Dickman, R. and Jensen, I. *Time-dependent perturbation theory for nonequilibrium lattice models.* Physical Review Letters 67 (1991), 2391–2394.
+- **[Foundational]** Holley, R. and Liggett, T. M. *The survival of contact processes.* Annals of Probability 6 (1978), 198–206. [DOI](https://doi.org/10.1214/aop/1176995567)
+- **[Foundational]** Durrett, R. *On the growth of one dimensional contact processes.* Annals of Probability 8 (1980), 890–907. [DOI](https://doi.org/10.1214/aop/1176994619)
+- **[Foundational]** Griffeath, D. *The basic contact processes.* Stochastic Processes and their Applications 11 (1981), 151–185. [DOI](https://doi.org/10.1016/0304-4149(81)90002-8)
+- **[Structural]** Bezuidenhout, C. and Grimmett, G. *The critical contact process dies out.* Annals of Probability 18 (1990), 1462–1482. [DOI](https://doi.org/10.1214/aop/1176990627)
+- **[Structural]** Bezuidenhout, C. and Grimmett, G. *Exponential decay for subcritical contact and percolation processes.* Annals of Probability 19 (1991), 984–1009. [DOI](https://doi.org/10.1214/aop/1176990332)
+- **[Bounds — lower]** Ziezold, H. and Grillenberger, C. *On the critical infection rate of the one-dimensional basic contact process: numerical results.* Journal of Applied Probability 25 (1988), 1–8 — [DOI](https://doi.org/10.1017/s0021900200040584)
+- **[Bounds — upper / SOTA]** Liggett, T. M. *Improved upper bounds for the contact process critical value.* Annals of Probability 23 (1995), 697–723 — [DOI](https://doi.org/10.1214/aop/1176988285)
+- **[Bounds]** Katori, M. and Konno, N. *Upper bounds for survival probability of the contact process.* Journal of Statistical Physics 63 (1991), 115–130. [DOI](https://doi.org/10.1007/bf01026595)
+- **[Trees]** Pemantle, R. *The contact process on trees.* Annals of Probability 20 (1992), 2089–2116. [DOI](https://doi.org/10.1214/aop/1176989541)
+- **[Numerics]** Dickman, R. and Jensen, I. *Time-dependent perturbation theory for nonequilibrium lattice models.* Physical Review Letters 67 (1991), 2391–2394. [DOI](https://doi.org/10.1007/bf01048090)
 - **[Numerics]** Jensen, I. *Low-density series expansions for directed percolation: I. A new efficient algorithm with applications to the square lattice.* Journal of Physics A 32 (1999), 5233–5249.
 - **[Approximations]** ben-Avraham, D. and Köhler, J. *Mean-field (n,m)-cluster approximation for lattice models.* Physical Review A 45 (1992), 8358–8370.
-- **[Book / Survey]** Liggett, T. M. *Stochastic Interacting Systems: Contact, Voter and Exclusion Processes.* Springer, Grundlehren 324, 1999.
-- **[Book]** Liggett, T. M. *Interacting Particle Systems.* Springer, 1985.
-- **[Survey]** Hinrichsen, H. *Non-equilibrium critical phenomena and phase transitions into absorbing states.* Advances in Physics 49 (2000), 815–958.
-- **[Book]** Marro, J. and Dickman, R. *Nonequilibrium Phase Transitions in Lattice Models.* Cambridge University Press, 1999.
+- **[Book / Survey]** Liggett, T. M. *Stochastic Interacting Systems: Contact, Voter and Exclusion Processes.* Springer, Grundlehren 324, 1999. [DOI](https://doi.org/10.1007/978-3-662-03990-8)
+- **[Book]** Liggett, T. M. *Interacting Particle Systems.* Springer, 1985. [DOI](https://doi.org/10.1007/978-1-4613-8542-4)
+- **[Survey]** Hinrichsen, H. *Non-equilibrium critical phenomena and phase transitions into absorbing states.* Advances in Physics 49 (2000), 815–958. [DOI](https://doi.org/10.1080/00018730050198152)
+- **[Book]** Marro, J. and Dickman, R. *Nonequilibrium Phase Transitions in Lattice Models.* Cambridge University Press, 1999. [DOI](https://doi.org/10.1017/cbo9780511524288)
 - **[Book]** Henkel, M., Hinrichsen, H. and Lübeck, S. *Non-Equilibrium Phase Transitions, Vol. 1: Absorbing Phase Transitions.* Springer, 2008.
+- **[SOTA]** Jan M. Swart. *A Course in Interacting Particle Systems.* 2026. — [DOI](https://doi.org/10.1017/9781009843485)
 
 ## 10. Worked Example / Concrete Special Case
 

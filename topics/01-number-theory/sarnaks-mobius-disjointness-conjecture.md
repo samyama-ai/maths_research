@@ -4,10 +4,11 @@ title: "Sarnak's Mobius Disjointness Conjecture"
 topic: 01-number-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Sarnak's Mobius Disjointness Conjecture
@@ -80,13 +81,15 @@ The precise mathematical boundary between what is proven (Section 4) and the gen
 
 To fully resolve the conjecture, one must cross the barrier of "intermediate word growth" (e.g., systems with complexity $p(n) \sim e^{n^{\alpha}}$ for $0 < \alpha < 1$). Crossing this gap requires either a completely novel factorization theorem in ergodic theory for all zero-entropy systems, or a radically new prime number theorem capable of yielding bilinear bounds without exploiting continuous symmetries or Fourier decompositions.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Current research is highly active at the intersection of ergodic theory and multiplicative number theory, heavily utilizing the Matomäki-Radziwiłł theorems on multiplicative functions in short intervals. 
 
 Leading schools (including researchers like Frantzikinakis, Host, Kra, and Lemanczyk) are exploring the "Logarithmic Sarnak Conjecture" as a stepping stone. In this variant, the standard Cesàro average is replaced by a logarithmic average: $\frac{1}{\log N} \sum_{n=1}^N \frac{\mu(n)}{n} f(T^n x) \to 0$.
 
 Recent preprints have focused on smooth diffeomorphisms of compact manifolds that possess zero entropy but complex topological features. * (frontier — verify)* New claims suggest that local Gowers uniformity norms in sparse arithmetic regimes might provide a proxy for structural decomposition in arbitrary metric spaces, potentially bridging the intermediate complexity gap.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kanigowski et al. (2024) on *Prime number theorem for analytic skew products* ([DOI](https://doi.org/10.4007/annals.2024.199.2.2)); and Drmota et al. (2025) on *Primes as Sums of Fibonacci Numbers* ([DOI](https://doi.org/10.1090/memo/1537)).
 
 ## 8. Future Work
 
@@ -101,7 +104,9 @@ Leading mathematicians have outlined several strategic pathways:
 - **[Foundational]** Green, B., Tao, T. *The Möbius function is strongly orthogonal to nilsequences.* Annals of Mathematics, 2012. [DOI](https://doi.org/10.4007/annals.2012.175.2.3)
 - **[SOTA / Recent]** Bourgain, J., Sarnak, P., Ziegler, T. *Disjointness of Moebius from horocycle flows.* In "Functions in Number Theory and Their Probabilistic Aspects", Springer, 2013. [DOI](https://doi.org/10.1007/978-1-4614-4075-8_5)
 - **[SOTA / Recent]** Tao, T. *The logarithmically averaged Chowla and Elliott conjectures for two-point correlations.* Forum of Mathematics, Pi, 2015. [DOI](https://doi.org/10.1017/fmp.2016.6)
-- **[Survey]** Ferenczi, S., Kułaga-Przymus, J., Lemańczyk, M. *Sarnak's Conjecture: What's New.* In "Ergodic Theory and Dynamical Systems in their Interactions with Arithmetics and Combinatorics", Springer, 2018.
+- **[Survey]** Ferenczi, S., Kułaga-Przymus, J., Lemańczyk, M. *Sarnak's Conjecture: What's New.* In "Ergodic Theory and Dynamical Systems in their Interactions with Arithmetics and Combinatorics", Springer, 2018. [DOI](https://doi.org/10.1007/978-3-319-74908-2_11)
+- **[SOTA]** Adam Kanigowski, Mariusz Lemańczyk, Maksym Radziwiłł. *Prime number theorem for analytic skew products.* 2024. — [DOI](https://doi.org/10.4007/annals.2024.199.2.2)
+- **[SOTA]** Michael Drmota, Clemens Müllner, Lukas Spiegelhofer. *Primes as Sums of Fibonacci Numbers.* 2025. — [DOI](https://doi.org/10.1090/memo/1537)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Polynomial Identity Testing"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Polynomial Identity Testing
@@ -91,7 +92,7 @@ What is proven: polynomial-time deterministic PIT for classes whose *structure i
 
 The precise crossing point is **depth 4 with unbounded top fan-in and degree $d = \Theta(\sqrt{\text{size}})$**: by the chasm results, a blackbox hitting set of size $s^{O(1)}$ for $\Sigma\Pi\Sigma\Pi^{[\sqrt d]}$ circuits of size $s^{O(\sqrt d)}$ yields quasipolynomial-time PIT for all of $\mathsf{VP}$. Equivalently, by bootstrapping (AGS 2018; KST 2019), it suffices to construct, for some constant $k \ge 2$, hitting sets of size $s^{o(1)}$ for $k$-variate degree-$s$ size-$s$ circuits — beating the trivial $s^{k}$ grid by any $s^{\varepsilon}$ factor. The gap is therefore not a matter of scale but of a single super-constant-saving step that no current method delivers.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Hardness-to-randomness after LST.** Turning the Limaye–Srinivasan–Tavenas constant-depth lower bounds into *polynomial* (not quasipolynomial) hitting sets for constant depth is the most active line, using the Guo–Kumar–Saptharishi–Solomon cone-closed-basis generator and Andrews–Forbes ideal-based lower bounds. *(frontier — verify)* Several 2024–2026 preprints claim improved parameters for $\Sigma\Pi\Sigma\Pi$ set-multilinear PIT.
 - **Bootstrapping the constant-variate case.** Groups around Nitin Saxena (IIT Kanpur), Mrinal Kumar (TIFR), and Ramprasad Saptharishi (TIFR) pursue $s^{o(1)}$ hitting sets for few-variate circuits, and the related question of PIT for the *border* class $\overline{\mathsf{VP}}$.
@@ -99,6 +100,8 @@ The precise crossing point is **depth 4 with unbounded top fan-in and degree $d 
 - **Closure and factoring.** Dutta–Saxena–Sinhababu's uniform closure of algebraic classes under factoring is being used to show hitting sets are robust under taking factors and roots.
 - **Matching / isolation.** Deterministic $\mathsf{NC}$ for perfect matching remains open; work by Gurjar, Thierauf, Svensson continues on derandomizing the Isolation Lemma for polytopes with small face-lattice complexity.
 - **Proof complexity.** Ideal Proof System lower bounds (Grochow–Pitassi) are being read back as PIT hardness statements.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Wigderson et al. (2026) on *Asymptotic spectra: Theory, applications, and extensions* ([DOI](https://doi.org/10.1090/bull/1880)); and Björklund et al. (2024) on *The Asymptotic Rank Conjecture and the Set Cover Conjecture Are Not Both True* ([DOI](https://doi.org/10.1145/3618260.3649656)).
 
 ## 8. Future Work
 
@@ -111,27 +114,29 @@ The precise crossing point is **depth 4 with unbounded top fan-in and degree $d 
 
 ## 9. Key References
 
-- **[Foundational]** R. A. DeMillo, R. J. Lipton. *A probabilistic remark on algebraic program testing.* Information Processing Letters 7(4), 1978.
-- **[Foundational]** J. T. Schwartz. *Fast probabilistic algorithms for verification of polynomial identities.* Journal of the ACM 27(4), 1980.
-- **[Foundational]** R. Zippel. *Probabilistic algorithms for sparse polynomials.* EUROSAM 1979, LNCS 72.
+- **[Foundational]** R. A. DeMillo, R. J. Lipton. *A probabilistic remark on algebraic program testing.* Information Processing Letters 7(4), 1978. [DOI](https://doi.org/10.1016/0020-0190(78)90067-4)
+- **[Foundational]** J. T. Schwartz. *Fast probabilistic algorithms for verification of polynomial identities.* Journal of the ACM 27(4), 1980. [DOI](https://doi.org/10.1145/322217.322225)
+- **[Foundational]** R. Zippel. *Probabilistic algorithms for sparse polynomials.* EUROSAM 1979, LNCS 72. [DOI](https://doi.org/10.1007/3-540-09519-5_73)
 - **[Foundational]** J. Heintz, C.-P. Schnorr. *Testing polynomials which are easy to compute.* STOC 1980.
 - **[Foundational]** L. Lovász. *On determinants, matchings, and random algorithms.* Fundamentals of Computation Theory (FCT), 1979.
-- **[Foundational]** K. Mulmuley, U. V. Vazirani, V. V. Vazirani. *Matching is as easy as matrix inversion.* Combinatorica 7(1), 1987.
-- **[Foundational]** V. Kabanets, R. Impagliazzo. *Derandomizing polynomial identity tests means proving circuit lower bounds.* Computational Complexity 13(1–2), 2004.
-- **[Foundational]** M. Agrawal, N. Kayal, N. Saxena. *PRIMES is in P.* Annals of Mathematics 160(2), 2004.
-- **[SOTA / Recent]** N. Limaye, S. Srinivasan, S. Tavenas. *Superpolynomial lower bounds against low-depth algebraic circuits.* FOCS 2021.
-- **[SOTA / Recent]** M. Agrawal, S. Ghosh, N. Saxena. *Bootstrapping variables in algebraic circuits.* STOC 2018; PNAS 116(17), 2019.
-- **[SOTA / Recent]** M. Kumar, R. Saptharishi, A. Tengse. *Near-optimal bootstrapping of hitting sets for algebraic circuits.* SODA 2019.
-- **[SOTA / Recent]** Z. Guo, M. Kumar, R. Saptharishi, N. Solomon. *Derandomization from algebraic hardness.* FOCS 2019; SIAM J. Computing 51(2), 2022.
-- **[SOTA / Recent]** M. A. Forbes, A. Shpilka. *Quasipolynomial-time identity testing of non-commutative and read-once oblivious algebraic branching programs.* FOCS 2013.
+- **[Foundational]** K. Mulmuley, U. V. Vazirani, V. V. Vazirani. *Matching is as easy as matrix inversion.* Combinatorica 7(1), 1987. [DOI](https://doi.org/10.1007/bf02579206)
+- **[Foundational]** V. Kabanets, R. Impagliazzo. *Derandomizing polynomial identity tests means proving circuit lower bounds.* Computational Complexity 13(1–2), 2004. [DOI](https://doi.org/10.1007/s00037-004-0182-6)
+- **[Foundational]** M. Agrawal, N. Kayal, N. Saxena. *PRIMES is in P.* Annals of Mathematics 160(2), 2004. [DOI](https://doi.org/10.4007/annals.2004.160.781)
+- **[SOTA / Recent]** N. Limaye, S. Srinivasan, S. Tavenas. *Superpolynomial lower bounds against low-depth algebraic circuits.* FOCS 2021. [DOI](https://doi.org/10.1109/focs52979.2021.00083)
+- **[SOTA / Recent]** M. Agrawal, S. Ghosh, N. Saxena. *Bootstrapping variables in algebraic circuits.* STOC 2018; PNAS 116(17), 2019. [DOI](https://doi.org/10.1073/pnas.1901272116)
+- **[SOTA / Recent]** M. Kumar, R. Saptharishi, A. Tengse. *Near-optimal bootstrapping of hitting sets for algebraic circuits.* SODA 2019. [DOI](https://doi.org/10.1137/1.9781611975482.40)
+- **[SOTA / Recent]** Z. Guo, M. Kumar, R. Saptharishi, N. Solomon. *Derandomization from algebraic hardness.* FOCS 2019; SIAM J. Computing 51(2), 2022. [DOI](https://doi.org/10.1137/20m1347395)
+- **[SOTA / Recent]** M. A. Forbes, A. Shpilka. *Quasipolynomial-time identity testing of non-commutative and read-once oblivious algebraic branching programs.* FOCS 2013. [DOI](https://doi.org/10.1109/focs.2013.34)
 - **[SOTA / Recent]** M. Agrawal, R. Gurjar, A. Korwar, N. Saxena. *Hitting-sets for ROABP and sum of set-multilinear polynomials.* SIAM J. Computing 44(3), 2015.
 - **[SOTA / Recent]** N. Saxena, C. Seshadhri. *From Sylvester–Gallai configurations to rank bounds: improved blackbox identity test for depth-3 circuits.* Journal of the ACM 60(5), 2013.
-- **[SOTA / Recent]** S. Fenner, R. Gurjar, T. Thierauf. *Bipartite perfect matching is in quasi-NC.* STOC 2016.
+- **[SOTA / Recent]** S. Fenner, R. Gurjar, T. Thierauf. *Bipartite perfect matching is in quasi-NC.* STOC 2016. [DOI](https://doi.org/10.1145/2897518.2897564)
 - **[SOTA / Recent]** A. Gupta, P. Kamath, N. Kayal, R. Saptharishi. *Arithmetic circuits: A chasm at depth 3.* SIAM J. Computing 45(3), 2016.
 - **[SOTA / Recent]** M. A. Forbes, A. Shpilka, I. Tzameret, A. Wigderson. *Proof complexity lower bounds from algebraic circuit complexity.* Theory of Computing 17, 2021.
 - **[Survey]** A. Shpilka, A. Yehudayoff. *Arithmetic circuits: A survey of recent results and open questions.* Foundations and Trends in TCS 5(3–4), 2010.
-- **[Survey]** N. Saxena. *Progress on polynomial identity testing.* Bulletin of the EATCS 99, 2009; and *Progress on polynomial identity testing — II*, in Perspectives in Computational Complexity, Birkhäuser, 2014.
+- **[Survey]** N. Saxena. *Progress on polynomial identity testing.* Bulletin of the EATCS 99, 2009; and *Progress on polynomial identity testing — II*, in Perspectives in Computational Complexity, Birkhäuser, 2014 — [DOI](https://doi.org/10.1007/978-3-319-05446-9_7)
 - **[Survey]** R. Saptharishi. *A survey of lower bounds in arithmetic circuit complexity.* Living survey, GitHub, continuously updated.
+- **[SOTA]** Avi Wigderson, Jeroen Zuiddam. *Asymptotic spectra: Theory, applications, and extensions.* 2026. — [DOI](https://doi.org/10.1090/bull/1880)
+- **[SOTA]** Andreas Björklund, Petteri Kaski. *The Asymptotic Rank Conjecture and the Set Cover Conjecture Are Not Both True.* 2024. — [DOI](https://doi.org/10.1145/3618260.3649656)
 
 ## 10. Worked Example / Concrete Special Case
 

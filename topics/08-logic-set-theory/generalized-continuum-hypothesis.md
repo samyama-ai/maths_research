@@ -4,10 +4,11 @@ title: "Generalized Continuum Hypothesis"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Generalized Continuum Hypothesis
@@ -120,27 +121,27 @@ The exact step needed: either a pcf localisation theorem showing $\mathrm{pcf}(\
 
 ## 9. Key References
 
-- **[Foundational]** G. Cantor. *Ein Beitrag zur Mannigfaltigkeitslehre.* Journal für die reine und angewandte Mathematik 84 (1878), 242–258.
+- **[Foundational]** G. Cantor. *Ein Beitrag zur Mannigfaltigkeitslehre.* Journal für die reine und angewandte Mathematik 84 (1878), 242–258. [DOI](https://doi.org/10.1515/crelle-1878-18788413)
 - **[Foundational]** F. Hausdorff. *Grundzüge einer Theorie der geordneten Mengen.* Mathematische Annalen 65 (1908), 435–505.
-- **[Foundational]** K. Gödel. *The Consistency of the Axiom of Choice and of the Generalized Continuum-Hypothesis.* Proceedings of the National Academy of Sciences 24 (1938), 556–557.
+- **[Foundational]** K. Gödel. *The Consistency of the Axiom of Choice and of the Generalized Continuum-Hypothesis.* Proceedings of the National Academy of Sciences 24 (1938), 556–557. [DOI](https://doi.org/10.1073/pnas.24.12.556)
 - **[Foundational]** K. Gödel. *The Consistency of the Continuum Hypothesis.* Annals of Mathematics Studies 3, Princeton University Press, 1940.
-- **[Foundational]** P. J. Cohen. *The Independence of the Continuum Hypothesis.* PNAS 50 (1963), 1143–1148; *II*, PNAS 51 (1964), 105–110.
-- **[Foundational]** W. B. Easton. *Powers of Regular Cardinals.* Annals of Mathematical Logic 1 (1970), 139–178.
+- **[Foundational]** P. J. Cohen. *The Independence of the Continuum Hypothesis.* PNAS 50 (1963), 1143–1148; *II*, PNAS 51 (1964), 105–110. [DOI](https://doi.org/10.1073/pnas.50.6.1143)
+- **[Foundational]** W. B. Easton. *Powers of Regular Cardinals.* Annals of Mathematical Logic 1 (1970), 139–178. [DOI](https://doi.org/10.1016/0003-4843(70)90012-4)
 - **[Foundational]** W. Sierpiński. *L'hypothèse généralisée du continu et l'axiome du choix.* Fundamenta Mathematicae 34 (1947), 1–5.
-- **[Foundational]** E. Specker. *Verallgemeinerte Kontinuumshypothese und Auswahlaxiom.* Archiv der Mathematik 5 (1954), 332–337.
+- **[Foundational]** E. Specker. *Verallgemeinerte Kontinuumshypothese und Auswahlaxiom.* Archiv der Mathematik 5 (1954), 332–337. [DOI](https://doi.org/10.1007/bf01898373)
 - **[SOTA]** J. Silver. *On the Singular Cardinals Problem.* Proceedings of the ICM Vancouver 1974, Vol. 1, Canadian Mathematical Congress, 1975, 265–268.
-- **[SOTA]** F. Galvin and A. Hajnal. *Inequalities for Cardinal Powers.* Annals of Mathematics 101 (1975), 491–498.
-- **[SOTA]** R. Solovay. *Strongly Compact Cardinals and the GCH.* Proceedings of the Tarski Symposium, Proc. Sympos. Pure Math. 25, AMS, 1974, 365–372.
-- **[SOTA]** M. Magidor. *On the Singular Cardinals Problem II.* Annals of Mathematics 106 (1977), 517–547.
+- **[SOTA]** F. Galvin and A. Hajnal. *Inequalities for Cardinal Powers.* Annals of Mathematics 101 (1975), 491–498. [DOI](https://doi.org/10.2307/1970936)
+- **[SOTA]** R. Solovay. *Strongly Compact Cardinals and the GCH.* Proceedings of the Tarski Symposium, Proc. Sympos. Pure Math. 25, AMS, 1974, 365–372. [DOI](https://doi.org/10.1090/pspum/025/0379200)
+- **[SOTA]** M. Magidor. *On the Singular Cardinals Problem II.* Annals of Mathematics 106 (1977), 517–547. [DOI](https://doi.org/10.2307/1971065)
 - **[SOTA]** M. Gitik. *The Negation of the Singular Cardinal Hypothesis from $o(\kappa)=\kappa^{++}$.* Annals of Pure and Applied Logic 43 (1989), 209–234.
-- **[SOTA]** M. Foreman and W. H. Woodin. *The Generalized Continuum Hypothesis Can Fail Everywhere.* Annals of Mathematics 133 (1991), 1–35.
-- **[SOTA]** S. Shelah. *Cardinal Arithmetic.* Oxford Logic Guides 29, Oxford University Press, 1994.
-- **[SOTA]** S. Shelah. *The Generalized Continuum Hypothesis Revisited.* Israel Journal of Mathematics 116 (2000), 285–321.
-- **[Recent]** D. Asperó and R. Schindler. *Martin's Maximum$^{++}$ Implies Woodin's Axiom $(*)$.* Annals of Mathematics 193 (2021), 793–835.
-- **[Recent]** W. H. Woodin. *In Search of Ultimate-L: The 19th Midrasha Mathematicae Lectures.* Bulletin of Symbolic Logic 23 (2017), 1–109.
+- **[SOTA]** M. Foreman and W. H. Woodin. *The Generalized Continuum Hypothesis Can Fail Everywhere.* Annals of Mathematics 133 (1991), 1–35. [DOI](https://doi.org/10.2307/2944324)
+- **[SOTA]** S. Shelah. *Cardinal Arithmetic.* Oxford Logic Guides 29, Oxford University Press, 1994. [DOI](https://doi.org/10.1093/oso/9780198537854.001.0001)
+- **[SOTA]** S. Shelah. *The Generalized Continuum Hypothesis Revisited.* Israel Journal of Mathematics 116 (2000), 285–321. [DOI](https://doi.org/10.1007/bf02773223)
+- **[Recent]** D. Asperó and R. Schindler. *Martin's Maximum$^{++}$ Implies Woodin's Axiom $(*)$.* Annals of Mathematics 193 (2021), 793–835. [DOI](https://doi.org/10.4007/annals.2021.193.3.3)
+- **[Recent]** W. H. Woodin. *In Search of Ultimate-L: The 19th Midrasha Mathematicae Lectures.* Bulletin of Symbolic Logic 23 (2017), 1–109. [DOI](https://doi.org/10.1017/bsl.2016.34)
 - **[Survey]** W. H. Woodin. *The Continuum Hypothesis, Part I / Part II.* Notices of the AMS 48 (2001), 567–576 and 681–690.
-- **[Survey]** U. Abraham and M. Magidor. *Cardinal Arithmetic.* In: Handbook of Set Theory (Foreman, Kanamori, eds.), Springer, 2010, 1149–1227.
-- **[Survey]** M. Gitik. *Prikry-Type Forcings.* In: Handbook of Set Theory, Springer, 2010, 1351–1447.
+- **[Survey]** U. Abraham and M. Magidor. *Cardinal Arithmetic.* In: Handbook of Set Theory (Foreman, Kanamori, eds.), Springer, 2010, 1149–1227. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_15)
+- **[Survey]** M. Gitik. *Prikry-Type Forcings.* In: Handbook of Set Theory, Springer, 2010, 1351–1447. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_17)
 - **[Reference]** T. Jech. *Set Theory: The Third Millennium Edition.* Springer, 2003.
 
 ## 10. Worked Example / Concrete Special Case

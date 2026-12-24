@@ -4,10 +4,11 @@ title: "Duffin-Schaeffer Conjecture"
 topic: 01-number-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Duffin-Schaeffer Conjecture
@@ -73,7 +74,7 @@ Before Koukoulopoulos and Maynard's proof, the precise mathematical barrier was 
 
 The gap was bridged by departing from traditional number theory and employing structural graph theory. Koukoulopoulos and Maynard mapped the arithmetic structure of prime factors to a network flow problem. They developed a novel iterative compression algorithm to show that if a GCD graph were to violate the required bounds, it would contain a highly structured "bottleneck." They then used the fundamental arithmetic properties of primes to prove that such a strictly localized bottleneck cannot exist globally in the integers.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 With the primary conjecture solved, the frontier of metric number theory has shifted to generalized paradigms:
 
@@ -81,6 +82,8 @@ With the primary conjecture solved, the frontier of metric number theory has shi
 - **$p$-adic and Function Fields:** While some function field analogues were resolved concurrently or shortly after, sharp bounds on local fields ($\mathbb{Q}_p$) remain a highly active area of refinement. 
 - **Dynamical Systems:** Reinterpreting the Koukoulopoulos-Maynard network flow method to study the "shrinking target problem" on homogeneous spaces and unipotent flows.
 - **Quantitative Bounds:** Establishing effective rates of convergence; knowing *how many* coprime solutions $p/q$ exist up to a height $Q$, with precise error terms.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Koukoulopoulos et al. (2025) on *An almost sharp quantitative version of the Duffin–Schaeffer conjecture* ([DOI](https://doi.org/10.1215/00127094-2024-0055)); and Ramírez (2024) on *The Duffin–Schaeffer conjecture for systems of linear forms* ([DOI](https://doi.org/10.1112/jlms.12909)).
 
 ## 8. Future Work
 
@@ -90,11 +93,13 @@ Leading researchers emphasize several open pathways built on the ashes of the Du
 
 ## 9. Key References
 
-- **[Foundational]** R. J. Duffin, A. C. Schaeffer. *Khintchine's problem in metric Diophantine approximation.* Duke Mathematical Journal, 1941.
+- **[Foundational]** R. J. Duffin, A. C. Schaeffer. *Khintchine's problem in metric Diophantine approximation.* Duke Mathematical Journal, 1941. [DOI](https://doi.org/10.1215/s0012-7094-41-00818-9)
 - **[Foundational]** A. Khinchin. *Einige Sätze über Kettenbrüche, mit Anwendungen auf die Theorie der Diophantischen Approximationen.* Mathematische Annalen, 1924. [DOI](https://doi.org/10.1007/bf01448437)
 - **[SOTA / Recent]** D. Koukoulopoulos, J. Maynard. *On the Duffin-Schaeffer conjecture.* Annals of Mathematics, 2020. [DOI](https://doi.org/10.4007/annals.2020.192.1.5)
 - **[Survey]** G. Harman. *Metric Number Theory.* LMS Monographs, 1998. [DOI](https://doi.org/10.1093/oso/9780198500834.001.0001)
 - **[Survey]** A. Pollington, R. C. Vaughan. *The k-dimensional Duffin and Schaeffer conjecture.* Journal de Théorie des Nombres de Bordeaux, 1990. [DOI](https://doi.org/10.1112/s0025579300012900)
+- **[SOTA]** Dimitris Koukoulopoulos, James Maynard, Daodao Yang. *An almost sharp quantitative version of the Duffin–Schaeffer conjecture.* 2025. — [DOI](https://doi.org/10.1215/00127094-2024-0055)
+- **[SOTA]** Felipe A. Ramírez. *The Duffin–Schaeffer conjecture for systems of linear forms.* 2024. — [DOI](https://doi.org/10.1112/jlms.12909)
 
 ## 10. Worked Example / Concrete Special Case
 

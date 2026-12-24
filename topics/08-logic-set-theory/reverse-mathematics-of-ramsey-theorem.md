@@ -4,10 +4,11 @@ title: "Reverse Mathematics of Ramsey Theorem"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Reverse Mathematics of Ramsey's Theorem
@@ -93,13 +94,15 @@ Let $T_1 = \mathsf{RCA}_0 + \mathsf{B}\Sigma^0_2$ and $T_2 = \mathsf{RCA}_0 + \m
 $$T_1 \subseteq \mathrm{Th}_{\Pi^1_1}(\mathsf{RCA}_0 + \mathsf{RT}^2_2) \subsetneq T_2 .$$
 The left inclusion is Hirst; the right non-inclusion is Chong–Slaman–Yang 2017. **The gap is whether the left inclusion is an equality.** Patey–Yokoyama close the gap for $\Pi^0_3$ sentences (equality there). So the open region is exactly $\Pi^0_4$ and higher, together with $\Sigma^0_2$-statements about arbitrary sets. Crossing it requires either (a) a model construction turning any model of $\mathsf{B}\Sigma^0_2$ into one of $\mathsf{RT}^2_2$ with the same first-order part, or (b) a specific $\Pi^0_4$ (or $\Pi^1_1$) sentence provable from $\mathsf{RT}^2_2$ but not from $\mathsf{B}\Sigma^0_2$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Proof-size and conservation.** Kołodziejczyk–Wong–Yokoyama analyse how $\mathsf{RT}^2_2$ proofs of collection blow up, giving quantitative limits on conservation and evidence about the $\Pi^0_4$ frontier. *(frontier — verify)* Several 2023–2025 preprints claim sharper characterisations of the first-order part in terms of a "$\Sigma^0_2$-approximation" scheme strictly between $\mathsf{B}\Sigma^0_2$ and $\mathsf{I}\Sigma^0_2$. *(frontier — verify)*
 - **Forcing with partition genericity.** Monin and Patey (Créteil / CNRS–Lyon) extend the technique used for $\mathsf{SRT}^2_2 \nvdash_\omega \mathsf{RT}^2_2$ to pigeonhole-type basis theorems, aiming at the non-$\omega$-model version.
 - **Non-standard models.** Chong, Slaman, Yang, Wong (NUS, Berkeley) continue the $\alpha$-largeness/indicator programme for $\mathsf{B}\Sigma^0_2$ models.
 - **Higher exponents with weak colour bounds.** Free-set, thin-set, and rainbow Ramsey analogues ($\mathsf{FS}^n$, $\mathsf{TS}^n$, $\mathsf{RRT}^n_k$) at $n \ge 3$ remain open in strength; Cholak–Patey and Dzhafarov–Patey are active here.
 - **Formalisation.** Partial Lean/Isabelle formalisations of $\mathsf{RT}^n_k \equiv \mathsf{ACA}_0$ for $n\ge3$. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Benham et al. (2024) on *The Ginsburg–Sands theorem and computability theory* ([DOI](https://doi.org/10.1016/j.aim.2024.109618)); and Houérou et al. (2025) on *Conservation of Ramsey’s theorem for pairs and well-foundedness* ([DOI](https://doi.org/10.1090/tran/9336)).
 
 ## 8. Future Work
 
@@ -117,14 +120,16 @@ The left inclusion is Hirst; the right non-inclusion is Chong–Slaman–Yang 20
 - **[Foundational]** D. Seetapun, T. A. Slaman. *On the strength of Ramsey's theorem.* Notre Dame Journal of Formal Logic 36(4), 570–582, 1995.
 - **[Foundational]** P. A. Cholak, C. G. Jockusch, T. A. Slaman. *On the strength of Ramsey's theorem for pairs.* Journal of Symbolic Logic 66(1), 1–55, 2001.
 - **[SOTA]** J. Liu. *$\mathsf{RT}^2_2$ does not imply $\mathsf{WKL}_0$.* Journal of Symbolic Logic 77(2), 609–620, 2012.
-- **[SOTA]** J. Liu. *Cone avoiding closed sets.* Transactions of the AMS 367, 1609–1630, 2015.
-- **[SOTA]** C. T. Chong, T. A. Slaman, Y. Yang. *The metamathematics of stable Ramsey's theorem for pairs.* Journal of the AMS 27(3), 863–892, 2014.
-- **[SOTA]** C. T. Chong, T. A. Slaman, Y. Yang. *The inductive strength of Ramsey's theorem for pairs.* Advances in Mathematics 308, 121–141, 2017.
-- **[SOTA]** L. Patey, K. Yokoyama. *The proof-theoretic strength of Ramsey's theorem for pairs and two colors.* Advances in Mathematics 330, 1034–1070, 2018.
+- **[SOTA]** J. Liu. *Cone avoiding closed sets.* Transactions of the AMS 367, 1609–1630, 2015. [DOI](https://doi.org/10.1090/s0002-9947-2014-06049-2)
+- **[SOTA]** C. T. Chong, T. A. Slaman, Y. Yang. *The metamathematics of stable Ramsey's theorem for pairs.* Journal of the AMS 27(3), 863–892, 2014. [DOI](https://doi.org/10.1090/s0894-0347-2014-00789-x)
+- **[SOTA]** C. T. Chong, T. A. Slaman, Y. Yang. *The inductive strength of Ramsey's theorem for pairs.* Advances in Mathematics 308, 121–141, 2017. [DOI](https://doi.org/10.1016/j.aim.2016.11.036)
+- **[SOTA]** L. Patey, K. Yokoyama. *The proof-theoretic strength of Ramsey's theorem for pairs and two colors.* Advances in Mathematics 330, 1034–1070, 2018. [DOI](https://doi.org/10.1016/j.aim.2018.03.035)
 - **[SOTA]** B. Monin, L. Patey. *$\mathsf{SRT}^2_2$ does not imply $\mathsf{RT}^2_2$ in $\omega$-models.* Advances in Mathematics 389, 107903, 2021.
-- **[Survey]** S. G. Simpson. *Subsystems of Second Order Arithmetic.* 2nd ed., Cambridge University Press / ASL, 2009.
-- **[Survey]** D. R. Hirschfeldt. *Slicing the Truth: On the Computable and Reverse Mathematics of Combinatorial Principles.* World Scientific, IMS Lecture Notes Series 28, 2015.
-- **[Survey]** D. D. Dzhafarov, C. Mummert. *Reverse Mathematics: Problems, Reductions, and Proofs.* Springer, 2022.
+- **[Survey]** S. G. Simpson. *Subsystems of Second Order Arithmetic.* 2nd ed., Cambridge University Press / ASL, 2009. [DOI](https://doi.org/10.1017/cbo9780511581007)
+- **[Survey]** D. R. Hirschfeldt. *Slicing the Truth: On the Computable and Reverse Mathematics of Combinatorial Principles.* World Scientific, IMS Lecture Notes Series 28, 2015. [DOI](https://doi.org/10.1142/9208)
+- **[Survey]** D. D. Dzhafarov, C. Mummert. *Reverse Mathematics: Problems, Reductions, and Proofs.* Springer, 2022. [DOI](https://doi.org/10.1007/978-3-031-11367-3)
+- **[SOTA]** Heidi Benham, Andrew DeLapo, et al.. *The Ginsburg–Sands theorem and computability theory.* 2024. — [DOI](https://doi.org/10.1016/j.aim.2024.109618)
+- **[SOTA]** Quentin Le Houérou, Ludovic Levy Patey, Keita Yokoyama. *Conservation of Ramsey’s theorem for pairs and well-foundedness.* 2025. — [DOI](https://doi.org/10.1090/tran/9336)
 
 ## 10. Worked Example / Concrete Special Case
 

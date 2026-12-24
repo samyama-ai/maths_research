@@ -4,10 +4,11 @@ title: "Depth-Three Arithmetic Circuit Lower Bounds over Infinite Fields"
 topic: 10-theoretical-cs
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Depth-Three Arithmetic Circuit Lower Bounds over Infinite Fields
@@ -92,13 +93,15 @@ Two concrete steps separate them:
 
 Crossing step 1 alone would already be a landmark; crossing both is equivalent to $\mathrm{VP}\ne\mathrm{VNP}$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Post-LST program** (Limaye, Srinivasan, Tavenas; Forbes; Andrews): extend set-multilinear lower bounds to arbitrary characteristic (Forbes, CCC 2024) and to larger degree by replacing set-multilinearisation with direct decompositions.
 - **Bypassing set-multilinearisation** (Amireddy, Garg, Kayal, Saha, Thankey, ICALP 2023): measures applied directly to non-homogeneous low-depth circuits, giving cleaner and in places stronger constant-depth bounds *(frontier — verify the exact depth-3 exponent claimed in the latest version)*.
 - **Ideal-theoretic and border complexity methods** (Andrews–Forbes, STOC 2022): lower bounds for polynomial ideals and for *border* $\Sigma\Pi\Sigma$ complexity, where degeneration can only help the circuit.
 - **Geometric complexity theory** (Bürgisser, Ikenmeyer, Panova): occurrence obstructions were ruled out for the $\det$ vs $\mathrm{perm}$ setting (2019), redirecting effort towards multiplicity obstructions; depth-3 remains a testbed.
 - Active groups: IISc/TIFR/CMI (Kayal, Saha, Limaye, Srinivasan, Saptharishi), UIUC (Forbes), Rutgers/IAS (Saraf, Wigderson), Tel Aviv (Shpilka), Paderborn/Saarbrücken (Ikenmeyer, Bläser).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bhargav et al. (2024) on *Improved Lower Bound, and Proof Barrier, for Constant Depth Algebraic Circuits* ([DOI](https://doi.org/10.1145/3689957)); and Limaye et al. (2024) on *Superpolynomial Lower Bounds Against Low-Depth Algebraic Circuits* ([DOI](https://doi.org/10.1145/3734215)).
 
 ## 8. Future Work
 
@@ -110,24 +113,26 @@ Crossing step 1 alone would already be a landmark; crossing both is equivalent t
 
 ## 9. Key References
 
-- **[Foundational]** L. G. Valiant. *Completeness classes in algebra.* STOC 1979, 249–261.
-- **[Foundational]** N. Nisan, A. Wigderson. *Lower bounds on arithmetic circuits via partial derivatives.* Computational Complexity 6(3):217–234, 1997.
+- **[Foundational]** L. G. Valiant. *Completeness classes in algebra.* STOC 1979, 249–261. [DOI](https://doi.org/10.1145/3749740.3749750)
+- **[Foundational]** N. Nisan, A. Wigderson. *Lower bounds on arithmetic circuits via partial derivatives.* Computational Complexity 6(3):217–234, 1997. [DOI](https://doi.org/10.1007/bf01294256)
 - **[Foundational]** D. Grigoriev, M. Karpinski. *An exponential lower bound for depth 3 arithmetic circuits.* STOC 1998, 577–582.
 - **[Foundational]** D. Grigoriev, A. Razborov. *Exponential lower bounds for depth 3 arithmetic circuits in algebras of functions over finite fields.* Applicable Algebra in Engineering, Communication and Computing 10(6):465–487, 2000.
 - **[Foundational]** A. Shpilka, A. Wigderson. *Depth-3 arithmetic circuits over fields of characteristic zero.* Computational Complexity 10(1):1–27, 2001.
 - **[Depth reduction]** M. Agrawal, V. Vinay. *Arithmetic circuits: A chasm at depth four.* FOCS 2008, 67–75.
-- **[Depth reduction]** P. Koiran. *Arithmetic circuits: The chasm at depth four gets wider.* Theoretical Computer Science 448:56–65, 2012.
+- **[Depth reduction]** P. Koiran. *Arithmetic circuits: The chasm at depth four gets wider.* Theoretical Computer Science 448:56–65, 2012. [DOI](https://doi.org/10.1016/j.tcs.2012.03.041)
 - **[Depth reduction]** S. Tavenas. *Improved bounds for reduction to depth 4 and depth 3.* Information and Computation 240:2–11, 2015.
 - **[Key]** A. Gupta, P. Kamath, N. Kayal, R. Saptharishi. *Arithmetic circuits: A chasm at depth 3.* SIAM Journal on Computing 45(3):1064–1079, 2016 (FOCS 2013).
-- **[Key]** A. Gupta, P. Kamath, N. Kayal, R. Saptharishi. *Approaching the chasm at depth four.* Journal of the ACM 61(6):33, 2014.
+- **[Key]** A. Gupta, P. Kamath, N. Kayal, R. Saptharishi. *Approaching the chasm at depth four.* Journal of the ACM 61(6):33, 2014. [DOI](https://doi.org/10.1145/2629541)
 - **[SOTA]** N. Kayal, C. Saha. *Lower bounds for depth-three arithmetic circuits with small bottom fanin.* Computational Complexity 25(2):419–454, 2016.
-- **[SOTA]** N. Kayal, N. Limaye, C. Saha, S. Srinivasan. *An exponential lower bound for homogeneous depth four arithmetic formulas.* SIAM Journal on Computing 46(1):307–335, 2017.
-- **[SOTA / Recent]** N. Limaye, S. Srinivasan, S. Tavenas. *Superpolynomial lower bounds against low-depth algebraic circuits.* FOCS 2021, 804–814.
-- **[SOTA / Recent]** M. A. Forbes. *Low-depth algebraic circuit lower bounds over any field.* CCC 2024.
+- **[SOTA]** N. Kayal, N. Limaye, C. Saha, S. Srinivasan. *An exponential lower bound for homogeneous depth four arithmetic formulas.* SIAM Journal on Computing 46(1):307–335, 2017. [DOI](https://doi.org/10.1137/151002423)
+- **[SOTA / Recent]** N. Limaye, S. Srinivasan, S. Tavenas. *Superpolynomial lower bounds against low-depth algebraic circuits.* FOCS 2021, 804–814. [DOI](https://doi.org/10.1109/focs52979.2021.00083)
+- **[SOTA / Recent]** M. A. Forbes. *Low-depth algebraic circuit lower bounds over any field.* CCC 2024. [DOI](https://doi.org/10.4230/lipics.ccc.2024.31)
 - **[SOTA / Recent]** P. Amireddy, A. Garg, N. Kayal, C. Saha, B. Thankey. *Low-depth arithmetic circuit lower bounds: bypassing set-multilinearization.* ICALP 2023.
-- **[Barrier]** K. Efremenko, A. Garg, R. Oliveira, A. Wigderson. *Barriers for rank methods in arithmetic complexity.* ITCS 2018.
+- **[Barrier]** K. Efremenko, A. Garg, R. Oliveira, A. Wigderson. *Barriers for rank methods in arithmetic complexity.* ITCS 2018. [DOI](https://doi.org/10.4230/lipics.itcs.2018.1)
 - **[Survey]** A. Shpilka, A. Yehudayoff. *Arithmetic circuits: A survey of recent results and open questions.* Foundations and Trends in Theoretical Computer Science 5(3–4):207–388, 2010.
 - **[Survey]** R. Saptharishi. *A survey of lower bounds in arithmetic circuit complexity.* Living survey, 2015–present.
+- **[SOTA]** C. S. Bhargav, Sagnik Dutta, Nitin Saxena. *Improved Lower Bound, and Proof Barrier, for Constant Depth Algebraic Circuits.* 2024. — [DOI](https://doi.org/10.1145/3689957)
+- **[SOTA]** Nutan Limaye, Srikanth Srinivasan, Sébastien Tavenas. *Superpolynomial Lower Bounds Against Low-Depth Algebraic Circuits.* 2024. — [DOI](https://doi.org/10.1145/3734215)
 
 ## 10. Worked Example / Concrete Special Case
 

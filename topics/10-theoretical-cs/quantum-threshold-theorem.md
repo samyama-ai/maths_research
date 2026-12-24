@@ -4,10 +4,11 @@ title: "Quantum Threshold Theorem"
 topic: 10-theoretical-cs
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Quantum Threshold Theorem
@@ -97,7 +98,7 @@ Crossing the gap requires one of:
 - **From above:** an impossibility argument valid at small $p$, which would have to exhibit an obstruction other than classical simulability — none is known, and many believe none exists below $\sim 10\%$.
 - **For the model boundary:** a sharp correlation-decay exponent $\alpha^{\ast}$ such that bath couplings decaying as $r^{-\alpha}$ admit a threshold iff $\alpha > \alpha^{\ast}$. Preskill (2013) gives a sufficient condition; the matching counterexample is missing.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **qLDPC fault tolerance.** Bivariate bicycle codes (IBM, 2024) achieve $[[144,12,12]]$ with weight-6 checks and a numerical circuit-level threshold near $0.7\%$ at $\sim 1/10$ the qubit cost of the surface code. Rigorous threshold proofs for these specific families remain incomplete *(frontier — verify)*.
 - **Single-shot and soundness.** Work on 3D/4D homological and quantum expander codes aims at thresholds without repeated syndrome extraction, using the confinement property of the code (Bombín; Campbell; Fawzi–Grospellier–Leverrier lineage).
@@ -105,6 +106,8 @@ Crossing the gap requires one of:
 - **Erasure-biased hardware.** Dual-rail superconducting and neutral-atom platforms convert most errors into detected erasures, raising thresholds toward the percolation limits (Yale, AWS, Harvard/QuEra groups).
 - **Experimental below-threshold operation.** Google's $d=7$ surface-code memory and subsequent scaling; neutral-atom logical-qubit arrays (Harvard/MIT/QuEra). These are demonstrations, not proofs, but they pin the empirical threshold near $0.5$–$1\%$.
 - **Institutions.** Caltech IQIM, Perimeter/IQC Waterloo, IBM Research, Google Quantum AI, Delft QuTech, Sydney, Yale, Inria Paris (Leverrier group).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhou et al. (2025) on *Low-overhead transversal fault tolerance for universal quantum computation* ([DOI](https://doi.org/10.1038/s41586-025-09543-5)); and Bluvstein et al. (2025) on *A fault-tolerant neutral-atom architecture for universal quantum computation* ([DOI](https://doi.org/10.1038/s41586-025-09848-5)).
 
 ## 8. Future Work
 
@@ -118,25 +121,27 @@ Crossing the gap requires one of:
 
 - **[Foundational]** P. W. Shor. *Fault-tolerant quantum computation.* Proc. 37th Annual Symposium on Foundations of Computer Science (FOCS), 1996.
 - **[Foundational]** D. Aharonov, M. Ben-Or. *Fault-Tolerant Quantum Computation with Constant Error Rate.* SIAM Journal on Computing 38(4):1207–1282, 2008 (conference version STOC 1997).
-- **[Foundational]** E. Knill, R. Laflamme, W. H. Zurek. *Resilient Quantum Computation.* Science 279:342–345, 1998.
-- **[Foundational]** A. Yu. Kitaev. *Quantum computations: algorithms and error correction.* Russian Mathematical Surveys 52(6):1191–1249, 1997.
-- **[Foundational]** A. Yu. Kitaev. *Fault-tolerant quantum computation by anyons.* Annals of Physics 303(1):2–30, 2003.
+- **[Foundational]** E. Knill, R. Laflamme, W. H. Zurek. *Resilient Quantum Computation.* Science 279:342–345, 1998. [DOI](https://doi.org/10.1126/science.279.5349.342)
+- **[Foundational]** A. Yu. Kitaev. *Quantum computations: algorithms and error correction.* Russian Mathematical Surveys 52(6):1191–1249, 1997. [DOI](https://doi.org/10.1070/rm1997v052n06abeh002155)
+- **[Foundational]** A. Yu. Kitaev. *Fault-tolerant quantum computation by anyons.* Annals of Physics 303(1):2–30, 2003. [DOI](https://doi.org/10.1016/s0003-4916(02)00018-0)
 - **[SOTA]** P. Aliferis, D. Gottesman, J. Preskill. *Quantum accuracy threshold for concatenated distance-3 codes.* Quantum Information and Computation 6(2):97–165, 2006.
-- **[SOTA]** P. Aliferis, A. W. Cross. *Subsystem fault tolerance with the Bacon-Shor code.* Physical Review Letters 98:220502, 2007.
-- **[SOTA]** E. Dennis, A. Kitaev, A. Landahl, J. Preskill. *Topological quantum memory.* Journal of Mathematical Physics 43:4452–4505, 2002.
-- **[SOTA]** R. Raussendorf, J. Harrington. *Fault-tolerant quantum computation with high threshold in two dimensions.* Physical Review Letters 98:190504, 2007.
-- **[SOTA]** A. G. Fowler, M. Mariantoni, J. M. Martinis, A. N. Cleland. *Surface codes: Towards practical large-scale quantum computation.* Physical Review A 86:032324, 2012.
-- **[SOTA]** D. Gottesman. *Fault-tolerant quantum computation with constant overhead.* Quantum Information and Computation 14(15–16):1338–1372, 2014.
-- **[SOTA]** O. Fawzi, A. Grospellier, A. Leverrier. *Constant overhead quantum fault-tolerance with quantum expander codes.* Proc. 59th IEEE FOCS, 2018.
-- **[Upper bounds]** A. A. Razborov. *An upper bound on the threshold quantum decoherence rate.* Quantum Information and Computation 4(3):222–228, 2004.
-- **[Upper bounds]** J. Kempe, O. Regev, F. Unger, R. de Wolf. *Upper bounds on the noise threshold for fault-tolerant quantum computing.* Proc. ICALP, LNCS 5125, 2008.
-- **[Noise models]** B. M. Terhal, G. Burkard. *Fault-tolerant quantum computation for local non-Markovian noise.* Physical Review A 71:012336, 2005.
-- **[Noise models]** D. Aharonov, A. Kitaev, J. Preskill. *Fault-tolerant quantum computation with long-range correlated noise.* Physical Review Letters 96:050504, 2006.
-- **[Noise models]** J. Preskill. *Sufficient condition on noise correlations for scalable quantum computing.* Quantum Information and Computation 13(3–4):181–194, 2013.
-- **[Structural]** B. Eastin, E. Knill. *Restrictions on transversal encoded quantum gate sets.* Physical Review Letters 102:110502, 2009.
-- **[Experimental]** Google Quantum AI and Collaborators. *Quantum error correction below the surface code threshold.* Nature 638:920–926, 2025.
-- **[Survey]** D. Gottesman. *An Introduction to Quantum Error Correction and Fault-Tolerant Quantum Computation.* In Quantum Information Science and Its Contributions to Mathematics, Proc. Symposia in Applied Mathematics 68, AMS, 2010.
-- **[Survey]** B. M. Terhal. *Quantum error correction for quantum memories.* Reviews of Modern Physics 87:307, 2015.
+- **[SOTA]** P. Aliferis, A. W. Cross. *Subsystem fault tolerance with the Bacon-Shor code.* Physical Review Letters 98:220502, 2007. [DOI](https://doi.org/10.1103/physrevlett.98.220502)
+- **[SOTA]** E. Dennis, A. Kitaev, A. Landahl, J. Preskill. *Topological quantum memory.* Journal of Mathematical Physics 43:4452–4505, 2002. [DOI](https://doi.org/10.1063/1.1499754)
+- **[SOTA]** R. Raussendorf, J. Harrington. *Fault-tolerant quantum computation with high threshold in two dimensions.* Physical Review Letters 98:190504, 2007. [DOI](https://doi.org/10.1103/physrevlett.98.190504)
+- **[SOTA]** A. G. Fowler, M. Mariantoni, J. M. Martinis, A. N. Cleland. *Surface codes: Towards practical large-scale quantum computation.* Physical Review A 86:032324, 2012. [DOI](https://doi.org/10.1103/physreva.86.032324)
+- **[SOTA]** D. Gottesman. *Fault-tolerant quantum computation with constant overhead.* Quantum Information and Computation 14(15–16):1338–1372, 2014. [DOI](https://doi.org/10.26421/qic14.15-16-5)
+- **[SOTA]** O. Fawzi, A. Grospellier, A. Leverrier. *Constant overhead quantum fault-tolerance with quantum expander codes.* Proc. 59th IEEE FOCS, 2018. [DOI](https://doi.org/10.1145/3434163)
+- **[Upper bounds]** A. A. Razborov. *An upper bound on the threshold quantum decoherence rate.* Quantum Information and Computation 4(3):222–228, 2004. [DOI](https://doi.org/10.26421/qic4.3-7)
+- **[Upper bounds]** J. Kempe, O. Regev, F. Unger, R. de Wolf. *Upper bounds on the noise threshold for fault-tolerant quantum computing.* Proc. ICALP, LNCS 5125, 2008. [DOI](https://doi.org/10.26421/qic10.5-6-1)
+- **[Noise models]** B. M. Terhal, G. Burkard. *Fault-tolerant quantum computation for local non-Markovian noise.* Physical Review A 71:012336, 2005. [DOI](https://doi.org/10.1103/physreva.71.012336)
+- **[Noise models]** D. Aharonov, A. Kitaev, J. Preskill. *Fault-tolerant quantum computation with long-range correlated noise.* Physical Review Letters 96:050504, 2006. [DOI](https://doi.org/10.1103/physrevlett.96.050504)
+- **[Noise models]** J. Preskill. *Sufficient condition on noise correlations for scalable quantum computing.* Quantum Information and Computation 13(3–4):181–194, 2013. [DOI](https://doi.org/10.26421/qic13.3-4-1)
+- **[Structural]** B. Eastin, E. Knill. *Restrictions on transversal encoded quantum gate sets.* Physical Review Letters 102:110502, 2009. [DOI](https://doi.org/10.1103/physrevlett.102.110502)
+- **[Experimental]** Google Quantum AI and Collaborators. *Quantum error correction below the surface code threshold.* Nature 638:920–926, 2025. [DOI](https://doi.org/10.1038/s41586-024-08449-y)
+- **[Survey]** D. Gottesman. *An Introduction to Quantum Error Correction and Fault-Tolerant Quantum Computation.* In Quantum Information Science and Its Contributions to Mathematics, Proc. Symposia in Applied Mathematics 68, AMS, 2010. [DOI](https://doi.org/10.1090/psapm/068/2762145)
+- **[Survey]** B. M. Terhal. *Quantum error correction for quantum memories.* Reviews of Modern Physics 87:307, 2015. [DOI](https://doi.org/10.1103/revmodphys.87.307)
+- **[SOTA]** Hengyun Zhou, Chen Zhao, et al.. *Low-overhead transversal fault tolerance for universal quantum computation.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-09543-5)
+- **[SOTA]** Dolev Bluvstein, Alexandra A. Geim, et al.. *A fault-tolerant neutral-atom architecture for universal quantum computation.* 2025. — [DOI](https://doi.org/10.1038/s41586-025-09848-5)
 
 ## 10. Worked Example / Concrete Special Case
 

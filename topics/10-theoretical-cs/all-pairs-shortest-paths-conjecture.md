@@ -4,10 +4,11 @@ title: "All-Pairs Shortest Paths Conjecture"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # All-Pairs Shortest Paths Conjecture
@@ -117,23 +118,23 @@ Concretely, crossing it in the algorithmic direction requires one of:
 
 ## 9. Key References
 
-- **[Foundational]** M. L. Fredman. *New bounds on the complexity of the shortest path problem.* SIAM Journal on Computing, 5(1):83–89, 1976.
+- **[Foundational]** M. L. Fredman. *New bounds on the complexity of the shortest path problem.* SIAM Journal on Computing, 5(1):83–89, 1976. [DOI](https://doi.org/10.1137/0205006)
 - **[Foundational]** L. R. Kerr. *The effect of algebraic structure on the computational complexity of matrix multiplication.* Ph.D. thesis, Cornell University, 1970.
-- **[Foundational]** R. Seidel. *On the all-pairs-shortest-path problem in unweighted undirected graphs.* Journal of Computer and System Sciences, 51(3):400–403, 1995.
-- **[Foundational]** N. Alon, Z. Galil, O. Margalit. *On the exponent of the all pairs shortest path problem.* Journal of Computer and System Sciences, 54(2):255–262, 1997.
-- **[Foundational]** U. Zwick. *All pairs shortest paths using bridging sets and rectangular matrix multiplication.* Journal of the ACM, 49(3):289–317, 2002.
-- **[Key equivalence]** V. Vassilevska Williams, R. Williams. *Subcubic equivalences between path, matrix, and triangle problems.* Journal of the ACM, 65(5):27, 2018 (FOCS 2010).
-- **[SOTA]** R. Williams. *Faster all-pairs shortest paths via circuit complexity.* SIAM Journal on Computing, 47(5):1965–1985, 2018 (STOC 2014).
-- **[SOTA]** T. M. Chan. *More algorithms for all-pairs shortest paths in weighted graphs.* SIAM Journal on Computing, 39(5):2075–2089, 2010.
+- **[Foundational]** R. Seidel. *On the all-pairs-shortest-path problem in unweighted undirected graphs.* Journal of Computer and System Sciences, 51(3):400–403, 1995. [DOI](https://doi.org/10.1006/jcss.1995.1078)
+- **[Foundational]** N. Alon, Z. Galil, O. Margalit. *On the exponent of the all pairs shortest path problem.* Journal of Computer and System Sciences, 54(2):255–262, 1997. [DOI](https://doi.org/10.1006/jcss.1997.1388)
+- **[Foundational]** U. Zwick. *All pairs shortest paths using bridging sets and rectangular matrix multiplication.* Journal of the ACM, 49(3):289–317, 2002. [DOI](https://doi.org/10.1145/567112.567114)
+- **[Key equivalence]** V. Vassilevska Williams, R. Williams. *Subcubic equivalences between path, matrix, and triangle problems.* Journal of the ACM, 65(5):27, 2018 (FOCS 2010). [DOI](https://doi.org/10.1109/focs.2010.67)
+- **[SOTA]** R. Williams. *Faster all-pairs shortest paths via circuit complexity.* SIAM Journal on Computing, 47(5):1965–1985, 2018 (STOC 2014). [DOI](https://doi.org/10.1145/2591796.2591811)
+- **[SOTA]** T. M. Chan. *More algorithms for all-pairs shortest paths in weighted graphs.* SIAM Journal on Computing, 39(5):2075–2089, 2010. [DOI](https://doi.org/10.1137/08071990x)
 - **[SOTA]** Y. Han, T. Takaoka. *An $O(n^3\log\log n/\log^2 n)$ time algorithm for all pairs shortest paths.* Journal of Discrete Algorithms, 2016 (SWAT 2012).
 - **[Recent]** T. M. Chan, V. Vassilevska Williams, Y. Xu. *Algorithms, reductions and equivalences for small weight variants of all-pairs shortest paths.* ICALP 2021.
-- **[Recent]** T. M. Chan, V. Vassilevska Williams, Y. Xu. *Fredman's trick meets dominance product: fine-grained complexity of unweighted APSP, 3SUM counting, and more.* STOC 2023.
-- **[Recent]** A. Abboud, F. Grandoni, V. Vassilevska Williams. *Subcubic equivalences between graph centrality problems, APSP and diameter.* SODA 2015.
-- **[Recent]** K. Bringmann, P. Gawrychowski, S. Mozes, O. Weimann. *Tree edit distance cannot be computed in strongly subcubic time (unless APSP can).* ACM Transactions on Algorithms, 16(4), 2020 (SODA 2018).
-- **[Recent]** M. Carmosino, J. Gao, R. Impagliazzo, I. Mihajlin, R. Paturi, S. Schneider. *Nondeterministic extensions of the Strong Exponential Time Hypothesis and consequences for non-reducibility.* ITCS 2016.
-- **[Recent]** J. Alman, R. Duan, V. Vassilevska Williams, Y. Xu, Z. Xu, R. Zhou. *More asymmetry yields faster matrix multiplication.* SODA 2025.
-- **[Survey]** V. Vassilevska Williams. *On some fine-grained questions in algorithms and complexity.* Proceedings of the International Congress of Mathematicians (ICM 2018), Vol. 3, pp. 3447–3487.
-- **[Survey]** S. Pettie. *A new approach to all-pairs shortest paths on real-weighted graphs.* Theoretical Computer Science, 312(1):47–74, 2004.
+- **[Recent]** T. M. Chan, V. Vassilevska Williams, Y. Xu. *Fredman's trick meets dominance product: fine-grained complexity of unweighted APSP, 3SUM counting, and more.* STOC 2023. [DOI](https://doi.org/10.1145/3564246.3585237)
+- **[Recent]** A. Abboud, F. Grandoni, V. Vassilevska Williams. *Subcubic equivalences between graph centrality problems, APSP and diameter.* SODA 2015. [DOI](https://doi.org/10.1137/1.9781611973730.112)
+- **[Recent]** K. Bringmann, P. Gawrychowski, S. Mozes, O. Weimann. *Tree edit distance cannot be computed in strongly subcubic time (unless APSP can).* ACM Transactions on Algorithms, 16(4), 2020 (SODA 2018). [DOI](https://doi.org/10.1145/3381878)
+- **[Recent]** M. Carmosino, J. Gao, R. Impagliazzo, I. Mihajlin, R. Paturi, S. Schneider. *Nondeterministic extensions of the Strong Exponential Time Hypothesis and consequences for non-reducibility.* ITCS 2016. [DOI](https://doi.org/10.1145/2840728.2840746)
+- **[Recent]** J. Alman, R. Duan, V. Vassilevska Williams, Y. Xu, Z. Xu, R. Zhou. *More asymmetry yields faster matrix multiplication.* SODA 2025. [DOI](https://doi.org/10.1137/1.9781611978322.63)
+- **[Survey]** V. Vassilevska Williams. *On some fine-grained questions in algorithms and complexity.* Proceedings of the International Congress of Mathematicians (ICM 2018), Vol. 3, pp. 3447–3487. [DOI](https://doi.org/10.1142/9789813272880_0188)
+- **[Survey]** S. Pettie. *A new approach to all-pairs shortest paths on real-weighted graphs.* Theoretical Computer Science, 312(1):47–74, 2004. [DOI](https://doi.org/10.1016/s0304-3975(03)00402-x)
 
 ## 10. Worked Example / Concrete Special Case
 

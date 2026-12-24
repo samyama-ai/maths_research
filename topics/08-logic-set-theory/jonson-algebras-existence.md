@@ -4,10 +4,11 @@ title: "Jonson Algebras Existence"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Existence of Jónsson Algebras (Jónsson Cardinals)
@@ -88,7 +89,7 @@ Proved (§4): $J[\lambda^+]$ whenever $\lambda$ is regular, or singular with $\m
 
 The exact missing step: given $H\subseteq\lambda^+$ unbounded with $|H|=\lambda^+$ and $\mathrm{cf}(\lambda)=\omega$, produce from finitely many parameters in $H$ a uniformly definable surjection onto $\lambda^+$ *without* assuming a coherent sequence $\langle C_\alpha:\alpha<\lambda^+\rangle$. Equivalently: replace stationarity-based club guessing at $\mathrm{cf}(\lambda)=\omega$ by a pcf-scale device that is provably present in ZFC.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **pcf and scales.** Continuing work in the Shelah–Eisworth line on better scales, very good points, and the ideal $I[\lambda^+]$, aiming to extract Jónsson algebras from any ZFC-provable scale structure at $\aleph_\omega$.
 - **Strong colourings.** Rinot, Todorcevic and collaborators develop rectangular and transformation-based colourings on successors of singulars; the target is upgrading $\mathrm{Pr}_1(\lambda^+,\lambda^+,\lambda^+,\mathrm{cf}\lambda)$-type statements to the onto-ness required for $J[\lambda^+]$. *(frontier — verify)*
@@ -96,6 +97,8 @@ The exact missing step: given $H\subseteq\lambda^+$ unbounded with $|H|=\lambda^
 - **Chang-conjecture analogy.** Levinski–Magidor–Shelah obtained $\mathrm{Con}((\aleph_{\omega+1},\aleph_\omega)\twoheadrightarrow(\aleph_1,\aleph_0))$ from a huge-type hypothesis. That result does *not* imply $\aleph_{\omega+1}$ is Jónsson (its substructure has size $\aleph_1<\aleph_{\omega+1}$), but its supercompact-style forcing is the main template people try to adapt.
 
 Groups active: set theory at Jerusalem (Shelah school), Bar-Ilan (Rinot), Ohio University (Eisworth), Toronto/CNRS (Todorcevic), Münster/Vienna/Bonn (inner-model theory).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Inamdar et al. (2024) on *A CLUB GUESSING TOOLBOX I* ([DOI](https://doi.org/10.1017/bsl.2024.27)).
 
 ## 8. Future Work
 
@@ -106,19 +109,20 @@ Groups active: set theory at Jerusalem (Shelah school), Bar-Ilan (Rinot), Ohio U
 
 ## 9. Key References
 
-- **[Foundational]** B. Jónsson. *Universal relational systems.* Mathematica Scandinavica 4 (1956), 193–208.
+- **[Foundational]** B. Jónsson. *Universal relational systems.* Mathematica Scandinavica 4 (1956), 193–208. [DOI](https://doi.org/10.7146/math.scand.a-10468)
 - **[Foundational]** P. Erdős, A. Hajnal. *On a problem of B. Jónsson.* Bulletin de l'Académie Polonaise des Sciences, Sér. Sci. Math. Astronom. Phys. 14 (1966), 19–23.
-- **[Foundational]** F. Rowbottom. *Some strong axioms of infinity incompatible with the axiom of constructibility.* Annals of Mathematical Logic 3 (1971), 1–44.
-- **[Foundational]** K. Kunen. *Some applications of iterated ultrapowers in set theory.* Annals of Mathematical Logic 1 (1970), 179–227.
-- **[SOTA]** S. Shelah. *Cardinal Arithmetic.* Oxford Logic Guides 29, Oxford University Press, 1994 (Chapter III on Jónsson algebras).
+- **[Foundational]** F. Rowbottom. *Some strong axioms of infinity incompatible with the axiom of constructibility.* Annals of Mathematical Logic 3 (1971), 1–44. [DOI](https://doi.org/10.1016/0003-4843(71)90009-x)
+- **[Foundational]** K. Kunen. *Some applications of iterated ultrapowers in set theory.* Annals of Mathematical Logic 1 (1970), 179–227. [DOI](https://doi.org/10.1016/0003-4843(70)90013-6)
+- **[SOTA]** S. Shelah. *Cardinal Arithmetic.* Oxford Logic Guides 29, Oxford University Press, 1994 (Chapter III on Jónsson algebras). [DOI](https://doi.org/10.1093/oso/9780198537854.001.0001)
 - **[SOTA]** J. Tryba. *On Jónsson cardinals with uncountable cofinality.* Israel Journal of Mathematics 49 (1984), 315–324.
 - **[SOTA]** H.-D. Donder, P. Koepke. *On the consistency strength of 'accessible' Jónsson cardinals and of the weak Chang conjecture.* Annals of Pure and Applied Logic 25 (1983), 233–261.
 - **[SOTA]** W. J. Mitchell. *Jónsson cardinals, Erdős cardinals, and the core model.* Journal of Symbolic Logic 64 (1999), 1065–1086.
 - **[SOTA]** J.-P. Levinski, M. Magidor, S. Shelah. *Chang's conjecture for $\aleph_\omega$.* Israel Journal of Mathematics 69 (1990), 161–172.
-- **[SOTA]** T. Eisworth, S. Shelah. *Successors of singular cardinals and coloring theorems I.* Archive for Mathematical Logic 44 (2005), 597–618.
-- **[Survey]** T. Eisworth. *Successors of singular cardinals.* In: Handbook of Set Theory (M. Foreman, A. Kanamori, eds.), Springer, 2010, 1229–1350.
-- **[Survey]** A. Kanamori. *The Higher Infinite.* Springer, 2nd edition, 2003 (Jónsson and Rowbottom cardinals).
-- **[Survey]** S. Todorcevic. *Walks on Ordinals and Their Characteristics.* Progress in Mathematics 263, Birkhäuser, 2007.
+- **[SOTA]** T. Eisworth, S. Shelah. *Successors of singular cardinals and coloring theorems I.* Archive for Mathematical Logic 44 (2005), 597–618. [DOI](https://doi.org/10.1007/s00153-004-0258-7)
+- **[Survey]** T. Eisworth. *Successors of singular cardinals.* In: Handbook of Set Theory (M. Foreman, A. Kanamori, eds.), Springer, 2010, 1229–1350. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_16)
+- **[Survey]** A. Kanamori. *The Higher Infinite.* Springer, 2nd edition, 2003 (Jónsson and Rowbottom cardinals). [DOI](https://doi.org/10.1007/978-3-540-88867-3)
+- **[Survey]** S. Todorcevic. *Walks on Ordinals and Their Characteristics.* Progress in Mathematics 263, Birkhäuser, 2007. [DOI](https://doi.org/10.1007/978-3-7643-8529-3)
+- **[SOTA]** Tanmay Inamdar, Assaf Rinot. *A CLUB GUESSING TOOLBOX I.* 2024. — [DOI](https://doi.org/10.1017/bsl.2024.27)
 
 ## 10. Worked Example / Concrete Special Case
 

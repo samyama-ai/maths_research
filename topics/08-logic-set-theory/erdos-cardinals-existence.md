@@ -4,10 +4,11 @@ title: "Erdos Cardinals Existence"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Existence and Consistency of Erdős Cardinals
@@ -112,10 +113,10 @@ Leading set theorists have articulated several future pathways to fully resolve 
 
 ## 9. Key References
 
--   **[Foundational]** Erdős, P., Hajnal, A., & Rado, R. *Partition relations for cardinal numbers*. Acta Mathematica Academiae Scientiarum Hungaricae, 1965.
--   **[Foundational]** Silver, J. H. *Some applications of model theory in set theory*. Annals of Mathematical Logic, 1970.
+-   **[Foundational]** Erdős, P., Hajnal, A., & Rado, R. *Partition relations for cardinal numbers*. Acta Mathematica Academiae Scientiarum Hungaricae, 1965. [DOI](https://doi.org/10.1007/bf01886396)
+-   **[Foundational]** Silver, J. H. *Some applications of model theory in set theory*. Annals of Mathematical Logic, 1970. [DOI](https://doi.org/10.1016/0003-4843(71)90010-6)
 -   **[Foundational]** Baumgartner, J. E., & Galvin, F. *Generalized Erdős cardinals and $0^\\#$*. Annals of Mathematical Logic, 1978.
--   **[SOTA / Recent]** Schimmerling, E., & Steel, J. R. *The maximality of the core model*. Transactions of the American Mathematical Society, 1999.
+-   **[SOTA / Recent]** Schimmerling, E., & Steel, J. R. *The maximality of the core model*. Transactions of the American Mathematical Society, 1999. [DOI](https://doi.org/10.1090/s0002-9947-99-02411-3)
 -   **[Survey]** Kanamori, A. *The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings* (2nd ed.). Springer-Verlag, 2003.
 
 ## 10. Worked Example / Concrete Special Case

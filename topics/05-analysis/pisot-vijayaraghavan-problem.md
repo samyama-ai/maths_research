@@ -4,10 +4,11 @@ title: "Pisot-Vijayaraghavan Problem"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Pisot–Vijayaraghavan Problem
@@ -90,12 +91,14 @@ The entire gap is the implication
 $$\varepsilon_n \to 0 \quad \stackrel{?}{\Longrightarrow} \quad \sum_n \varepsilon_n^2 < \infty ,$$
 which is false for arbitrary sequences but is expected to be forced here by the recursion $a_{n+1} = \theta a_n + (\varepsilon_{n+1} - \theta\varepsilon_n)$ tying the integers $a_n$ to $\theta$. Concretely: rule out any $\theta>1$ with, say, $\|\theta^n\| \asymp n^{-1/2}$ or $\|\theta^n\| \asymp 1/\log n$. Even weakening Pisot's hypothesis from $\ell^2$ to $\ell^p$ for some $p>2$ would be a genuine advance; none is known.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Diophantine bounds for algebraic bases.** Dubickas, Zaïmi, Kaneko and coauthors continue to sharpen explicit lower bounds for $\limsup\|\xi\alpha^n\|$ when $\alpha$ is algebraic and not Pisot/Salem, and for fractional powers $(p/q)^n$; these refine §4 rows 4–5 but stay inside the algebraic case.
 - **$\beta$-expansions and spectra.** The Erdős–Joó–Komornik spectra $\{\sum_{i=0}^{n} \epsilon_i\theta^i : \epsilon_i \in \{0,\pm1\}\}$ have positive separation exactly when $\theta$ is Pisot; groups in Hungary, France and China exploit this to characterize $S$ by metric/combinatorial rather than analytic means. *(frontier — verify)*
 - **Salem-number frontier.** Whether $S \cup T$ is closed, and whether Salem numbers are dense in $[1,\infty)$, remain open and are pursued alongside Lehmer's problem; progress there would clarify the boundary of the PV condition.
 - **Additive-combinatorial attacks on lacunary orbits** (Peres–Schlag-style local-lemma constructions) currently produce only lower bounds on $\|\lambda\theta^n\|$, i.e. results in the direction opposite to the conjecture. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Salem (2026) on *Salem's construction at a bounded level: limit points and the gap at 1* ([DOI](https://doi.org/10.5281/zenodo.24662277)).
 
 ## 8. Future Work
 
@@ -110,14 +113,15 @@ which is false for arbitrary sequences but is expected to be forced here by the 
 - **[Foundational]** C. Pisot. *La répartition modulo 1 et les nombres algébriques.* Annali della Scuola Normale Superiore di Pisa, 7 (1938), 205–248.
 - **[Foundational]** R. Salem. *A remarkable class of algebraic integers. Proof of a conjecture of Vijayaraghavan.* Duke Mathematical Journal, 11 (1944), 103–108. [DOI](https://doi.org/10.1215/s0012-7094-44-01111-7)
 - **[Foundational]** C. L. Siegel. *Algebraic integers whose conjugates lie in the unit circle.* Duke Mathematical Journal, 11 (1944), 597–602. [DOI](https://doi.org/10.1215/s0012-7094-44-01152-x)
-- **[Book / Survey]** M.-J. Bertin, A. Decomps-Guilloux, M. Grandet-Hugot, M. Pathiaux-Delefosse, J.-P. Schreiber. *Pisot and Salem Numbers.* Birkhäuser, 1992.
+- **[Book / Survey]** M.-J. Bertin, A. Decomps-Guilloux, M. Grandet-Hugot, M. Pathiaux-Delefosse, J.-P. Schreiber. *Pisot and Salem Numbers.* Birkhäuser, 1992. [DOI](https://doi.org/10.1007/978-3-0348-8632-1)
 - **[Book]** R. Salem. *Algebraic Numbers and Fourier Analysis.* D. C. Heath, 1963.
-- **[Book]** J. W. S. Cassels. *An Introduction to Diophantine Approximation.* Cambridge University Press, 1957.
-- **[Survey]** Y. Bugeaud. *Distribution Modulo One and Diophantine Approximation.* Cambridge Tracts in Mathematics 193, Cambridge University Press, 2012.
+- **[Book]** J. W. S. Cassels. *An Introduction to Diophantine Approximation.* Cambridge University Press, 1957. [DOI](https://doi.org/10.2307/2310752)
+- **[Survey]** Y. Bugeaud. *Distribution Modulo One and Diophantine Approximation.* Cambridge Tracts in Mathematics 193, Cambridge University Press, 2012. [DOI](https://doi.org/10.1017/cbo9781139017732)
 - **[SOTA]** A. Dubickas. *Arithmetical properties of powers of algebraic numbers.* Bulletin of the London Mathematical Society, 38 (2006), 70–80. [DOI](https://doi.org/10.1017/s0024609305017728)
 - **[SOTA]** L. Flatto, J. C. Lagarias, A. D. Pollington. *On the range of fractional parts $\{\xi(p/q)^n\}$.* Acta Arithmetica, 70 (1995), 125–147.
 - **[Related]** K. Mahler. *An unsolved problem on the powers of 3/2.* Journal of the Australian Mathematical Society, 8 (1968), 313–321. [DOI](https://doi.org/10.1017/s1446788700005371)
 - **[Computational]** D. W. Boyd. *Pisot and Salem numbers in intervals of the real line.* Mathematics of Computation, 32 (1978), 1244–1260. [DOI](https://doi.org/10.1090/s0025-5718-1978-0491587-8)
+- **[SOTA]** Timothy Alec Salem. *Salem's construction at a bounded level: limit points and the gap at 1.* 2026. — [DOI](https://doi.org/10.5281/zenodo.24662277)
 
 ## 10. Worked Example / Concrete Special Case
 

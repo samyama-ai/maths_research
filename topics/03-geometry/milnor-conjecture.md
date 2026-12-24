@@ -4,10 +4,11 @@ title: "Milnor Conjecture"
 topic: 03-geometry
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Milnor Conjecture (Fundamental Groups of Manifolds with Nonnegative Ricci Curvature)
@@ -83,13 +84,15 @@ abelian, torsion, locally finite, not finitely generated.
 
 The remaining gap is dimensions $4$ and $5$. Below dimension $4$ the splitting theorem plus $3$-manifold topology closes the problem. From dimension $6$ up the construction exists. The open question is whether $4$- and $5$-dimensional geometry has enough room for the Bruè–Naber–Semola mechanism, which requires: (i) a base with a family of shrinking, topologically nontrivial circle fibrations, (ii) enough transverse directions to keep $\mathrm{Ric}\ge0$ while the fiber degenerates, and (iii) a compatible tower of covers realizing $\varinjlim \mathbb{Z}/a_k$. Known constructions need at least $6$ dimensions for (ii). The gap to close is: either a dimension-specific rigidity theorem for $n=4,5$ (likely via $4$-dimensional collapsing theory and the Gauss–Bonnet/Chern–Gauss–Bonnet constraint), or a sharper construction.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Bruè (Bocconi), Naber (Northwestern), Semola (Vienna/ETH):** extending the counterexample technology to constrain which groups arise; the conjectural picture is that $\pi_1(M^n)$ for $\mathrm{Ric}\ge0$ is always a finitely generated-by-locally-finite extension, with an explicit bound on the "finitely generated part" in terms of $n$ *(frontier — verify)*.
 - **Jiayin Pan (UC Santa Cruz) and Guofang Wei (UCSB):** classification of the escape rate / critical rescaling invariants that force finite generation; sharpened versions of the stability-at-infinity criterion.
 - **Dimensions 4–5:** groups working on $4$-dimensional Ricci limit spaces (Naber–Zhang, Cheeger–Jiang–Naber $\varepsilon$-regularity) are the natural source of a positive answer, since codimension-4 singular set estimates are strongest exactly there.
 - **RCD analogue:** whether an $\mathrm{RCD}(0,N)$ space can have non-finitely-generated "revised fundamental group"; Mondino–Wei and collaborators.
 - **Wilking's reduction** remains the organizing principle: any surviving low-dimensional case may be assumed abelian.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Pan (2025) on *Nonnegative Ricci curvature, almost stability at infinity, and structure of fundamental groups* ([DOI](https://doi.org/10.1016/j.aim.2025.110310)); and Babenko et al. (2025) on *Minimal volume entropy and fiber growth* ([DOI](https://doi.org/10.5802/jep.295)).
 
 ## 8. Future Work
 
@@ -110,12 +113,14 @@ The remaining gap is dimensions $4$ and $5$. Below dimension $4$ the splitting t
 - **[Partial]** C. Sormani. *Nonnegative Ricci curvature, small linear diameter growth and finite generation of fundamental groups.* Journal of Differential Geometry, 54 (2000), 547–559. [DOI](https://doi.org/10.4310/jdg/1214339792)
 - **[Partial]** B. Wilking. *On fundamental groups of manifolds of nonnegative curvature.* Differential Geometry and its Applications, 13 (2000), 129–165. [DOI](https://doi.org/10.1016/s0926-2245(00)00030-9)
 - **[Partial]** G. Liu. *3-manifolds with nonnegative Ricci curvature.* Inventiones Mathematicae, 193 (2013), 367–375. [DOI](https://doi.org/10.1007/s00222-012-0428-x)
-- **[SOTA]** E. Bruè, A. Naber, D. Semola. *Fundamental Groups and the Milnor Conjecture.* arXiv:2303.15347 (2023); Annals of Mathematics (2025).
-- **[SOTA]** E. Bruè, A. Naber, D. Semola. *Six dimensional counterexample to the Milnor Conjecture.* arXiv:2311.12155 (2023).
+- **[SOTA]** E. Bruè, A. Naber, D. Semola. *Fundamental Groups and the Milnor Conjecture.* arXiv:2303.15347 (2023); Annals of Mathematics (2025). [DOI](https://doi.org/10.4007/annals.2025.201.1.4)
+- **[SOTA]** E. Bruè, A. Naber, D. Semola. *Six dimensional counterexample to the Milnor Conjecture.* arXiv:2311.12155 (2023). [DOI](https://doi.org/10.4171/jems/1737)
 - **[SOTA]** J. Pan. *Nonnegative Ricci curvature, stability at infinity and finite generation of fundamental groups.* Geometry & Topology, 23 (2019), 3203–3231. [DOI](https://doi.org/10.2140/gt.2019.23.3203)
 - **[SOTA]** J. Pan, G. Wei. *Examples of Ricci limit spaces with non-integer Hausdorff dimension.* Geometric and Functional Analysis, 32 (2022), 676–685. [DOI](https://doi.org/10.1007/s00039-022-00598-4)
 - **[Survey]** J. Cheeger, T. Colding. *On the structure of spaces with Ricci curvature bounded below, I.* Journal of Differential Geometry, 46 (1997), 406–480. [DOI](https://doi.org/10.4310/jdg/1214459974)
 - **[Survey]** V. Kapovitch, B. Wilking. *Structure of fundamental groups of manifolds with Ricci curvature bounded below.* arXiv:1105.5955 (2011).
+- **[SOTA]** Jiayin Pan. *Nonnegative Ricci curvature, almost stability at infinity, and structure of fundamental groups.* 2025. — [DOI](https://doi.org/10.1016/j.aim.2025.110310)
+- **[SOTA]** Ivan Konstantinovich Babenko, Stéphane Sabourau. *Minimal volume entropy and fiber growth.* 2025. — [DOI](https://doi.org/10.5802/jep.295)
 
 ## 10. Worked Example / Concrete Special Case
 

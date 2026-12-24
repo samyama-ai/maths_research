@@ -4,10 +4,11 @@ title: "Dinitz Conjecture"
 topic: 07-combinatorics
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Dinitz Conjecture
@@ -82,12 +83,12 @@ Leading algebraic combinatorialists suggest the following pathways:
 
 ## 9. Key References
 
-- **[Foundational]** Erdős, P., Rubin, A. L., & Taylor, H. *Choosability in graphs*. Congressus Numerantium, 1979. 
+- **[Foundational]** Erdős, P., Rubin, A. L., & Taylor, H. *Choosability in graphs*. Congressus Numerantium, 1979.
 - **[Foundational]** Dinitz, J. H. *Problem posed at the 10th Southeastern Conference on Combinatorics, Graph Theory, and Computing*. 1979.
 - **[SOTA / Recent]** Galvin, F. *The list chromatic index of a bipartite multigraph*. Journal of Combinatorial Theory, Series B, 1995.
-- **[SOTA / Recent]** Kahn, J. *Asymptotically good list-colorings*. Journal of Combinatorial Theory, Series A, 1996.
-- **[Survey]** Alon, N. *Restricted colorings of graphs*. Surveys in Combinatorics, 1993.
-- **[SOTA / Recent]** Janssen, J. C. M. *The Dinitz problem solved for rectangles*. Bulletin of the American Mathematical Society, 1993.
+- **[SOTA / Recent]** Kahn, J. *Asymptotically good list-colorings*. Journal of Combinatorial Theory, Series A, 1996. [DOI](https://doi.org/10.1006/jcta.1996.0001)
+- **[Survey]** Alon, N. *Restricted colorings of graphs*. Surveys in Combinatorics, 1993. [DOI](https://doi.org/10.1017/cbo9780511662089.002)
+- **[SOTA / Recent]** Janssen, J. C. M. *The Dinitz problem solved for rectangles*. Bulletin of the American Mathematical Society, 1993. [DOI](https://doi.org/10.1090/s0273-0979-1993-00430-0)
 - **[Survey]** Schauz, U. *Mr. Paint and Mrs. Fault: Elements of Epistemic Graph Theory*. The Electronic Journal of Combinatorics, 2009.
 
 ## 10. Worked Example / Concrete Special Case

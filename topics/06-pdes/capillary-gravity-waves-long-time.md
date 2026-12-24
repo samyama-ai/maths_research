@@ -4,10 +4,11 @@ title: "Global Existence for the Two-Dimensional Water Wave Equation with Surfac
 topic: 06-pdes
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Global Existence for the Two-Dimensional Water Wave Equation with Surface Tension and Vorticity
@@ -88,13 +89,15 @@ Proven: **cubic** lifespan $T_\varepsilon\gtrsim\varepsilon^{-2}$ via a single n
 
 The exact missing step is the **treatment of the resonant quadratic interaction at $k_\ast=\sqrt{g/2\sigma}$ on time scales beyond $\varepsilon^{-2}$.** One must show that the $(k_\ast,k_\ast)\to 2k_\ast$ interaction either (a) is genuinely null — the symbol of the resonant quadratic term vanishes on $\mathcal{R}_{st}$, as happened for 2D gravity waves — or (b) drives only a bounded, phase-type correction (an integrable ODE system on the resonant manifold) rather than secular growth. Neither is established. With $\gamma\neq0$, one must additionally decide whether the $\gamma$-shifted resonance set stays a finite union of transverse curves or acquires tangencies. **No known computation of the resonant symbol at $k_\ast$ for $g,\sigma>0$ has been shown to vanish.**
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Paradifferential Birkhoff normal forms** (Berti, Feola, Maspero, Murgante, Pusateri; SISSA / Sapienza / Zürich): iterated normal forms preserving Hamiltonian structure and avoiding derivative loss, so far in the **periodic** setting, yielding $T\gtrsim\varepsilon^{-N}$ for generic $(g,\sigma)$ outside measure-zero sets. Extending to the line and to $\gamma\neq0$ is the active frontier *(frontier — verify)*.
 - **Holomorphic coordinates** (Ifrim, Tataru, Hunter, Harrop-Griffiths; Berkeley / UCSB): exact algebraic structure of the 2D problem; quartic-lifespan and modified-scattering statements for constant vorticity in the presence of surface tension are the announced targets *(frontier — verify)*.
 - **Space-time resonances / $Z$-norm method** (Ionescu, Pusateri, Deng, Pausader; Princeton / Toronto): pushing the 3D gravity–capillary machinery down to 2D by exploiting the finiteness of the resonant frequency set.
 - **Vorticity beyond constant** (Coutand, Shkoller, Zhang, Su, Wang): long-time behavior with point vortices and with compactly supported vorticity; the coupling of a non-dispersive vorticity field to a dispersive interface is largely unexplored.
 - **Numerics/validation**: high-order boundary-integral and conformal-mapping simulations to test whether resonant energy exchange near $k_\ast$ is bounded or secular.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Berti et al. (2024) on *Hamiltonian Birkhoff Normal Form for Gravity-Capillary Water Waves with Constant Vorticity: Almost Global Existence* ([DOI](https://doi.org/10.1007/s40818-024-00182-z)); and Feola et al. (2024) on *Quasi-Periodic Traveling Waves on an Infinitely Deep Perfect Fluid Under Gravity* ([DOI](https://doi.org/10.1090/memo/1471)).
 
 ## 8. Future Work
 
@@ -107,21 +110,23 @@ The exact missing step is the **treatment of the resonant quadratic interaction 
 ## 9. Key References
 
 - **[Foundational]** V. E. Zakharov. *Stability of periodic waves of finite amplitude on the surface of a deep fluid.* J. Appl. Mech. Tech. Phys. 9 (1968), 190–194.
-- **[Foundational]** S. Wu. *Well-posedness in Sobolev spaces of the full water wave problem in 2-D.* Invent. Math. 130 (1997), 39–72.
+- **[Foundational]** S. Wu. *Well-posedness in Sobolev spaces of the full water wave problem in 2-D.* Invent. Math. 130 (1997), 39–72. [DOI](https://doi.org/10.1007/s002220050177)
 - **[Foundational]** D. M. Ambrose, N. Masmoudi. *The zero surface tension limit of two-dimensional water waves.* Comm. Pure Appl. Math. 58 (2005), 1287–1315.
-- **[Foundational]** H. Lindblad. *Well-posedness for the motion of an incompressible liquid with free surface boundary.* Ann. of Math. 162 (2005), 109–194.
-- **[Foundational]** D. Coutand, S. Shkoller. *Well-posedness of the free-surface incompressible Euler equations with or without surface tension.* J. Amer. Math. Soc. 20 (2007), 829–930.
-- **[SOTA]** A. D. Ionescu, F. Pusateri. *Global solutions for the gravity water waves system in 2d.* Invent. Math. 199 (2015), 653–804.
-- **[SOTA]** T. Alazard, J.-M. Delort. *Global solutions and asymptotic behavior for two dimensional gravity water waves.* Ann. Sci. Éc. Norm. Supér. 48 (2015), 1149–1238.
-- **[SOTA]** A. D. Ionescu, F. Pusateri. *Global regularity for 2D water waves with surface tension.* Memoirs of the AMS 256, no. 1227 (2018).
-- **[SOTA]** Y. Deng, A. D. Ionescu, B. Pausader, F. Pusateri. *Global solutions of the gravity-capillary water-wave system in three dimensions.* Acta Math. 219 (2017), 213–402.
-- **[SOTA]** M. Ifrim, D. Tataru. *The lifespan of small data solutions in two dimensional capillary water waves.* Arch. Ration. Mech. Anal. 225 (2017), 1279–1346.
+- **[Foundational]** H. Lindblad. *Well-posedness for the motion of an incompressible liquid with free surface boundary.* Ann. of Math. 162 (2005), 109–194. [DOI](https://doi.org/10.4007/annals.2005.162.109)
+- **[Foundational]** D. Coutand, S. Shkoller. *Well-posedness of the free-surface incompressible Euler equations with or without surface tension.* J. Amer. Math. Soc. 20 (2007), 829–930. [DOI](https://doi.org/10.1090/s0894-0347-07-00556-5)
+- **[SOTA]** A. D. Ionescu, F. Pusateri. *Global solutions for the gravity water waves system in 2d.* Invent. Math. 199 (2015), 653–804. [DOI](https://doi.org/10.1007/s00222-014-0521-4)
+- **[SOTA]** T. Alazard, J.-M. Delort. *Global solutions and asymptotic behavior for two dimensional gravity water waves.* Ann. Sci. Éc. Norm. Supér. 48 (2015), 1149–1238. [DOI](https://doi.org/10.24033/asens.2268)
+- **[SOTA]** A. D. Ionescu, F. Pusateri. *Global regularity for 2D water waves with surface tension.* Memoirs of the AMS 256, no. 1227 (2018). [DOI](https://doi.org/10.1090/memo/1227)
+- **[SOTA]** Y. Deng, A. D. Ionescu, B. Pausader, F. Pusateri. *Global solutions of the gravity-capillary water-wave system in three dimensions.* Acta Math. 219 (2017), 213–402. [DOI](https://doi.org/10.4310/acta.2017.v219.n2.a1)
+- **[SOTA]** M. Ifrim, D. Tataru. *The lifespan of small data solutions in two dimensional capillary water waves.* Arch. Ration. Mech. Anal. 225 (2017), 1279–1346. [DOI](https://doi.org/10.1007/s00205-017-1126-z)
 - **[SOTA]** M. Ifrim, D. Tataru. *Two dimensional gravity water waves with constant vorticity: I. Cubic lifespan.* Anal. PDE 12 (2019), 903–967.
-- **[SOTA]** M. Berti, J.-M. Delort. *Almost Global Solutions of Capillary-Gravity Water Waves Equations on the Circle.* Lecture Notes of the Unione Matematica Italiana 24, Springer, 2018.
-- **[SOTA]** M. Berti, R. Feola, F. Pusateri. *Birkhoff normal form and long time existence for periodic gravity water waves.* Comm. Pure Appl. Math. 76 (2023), 1416–1494.
-- **[Survey]** W. Craig, C. Sulem. *Numerical simulation of gravity waves.* J. Comput. Phys. 108 (1993), 73–83. (Origin of the Craig–Sulem formulation.)
+- **[SOTA]** M. Berti, J.-M. Delort. *Almost Global Solutions of Capillary-Gravity Water Waves Equations on the Circle.* Lecture Notes of the Unione Matematica Italiana 24, Springer, 2018. [DOI](https://doi.org/10.1007/978-3-319-99486-4)
+- **[SOTA]** M. Berti, R. Feola, F. Pusateri. *Birkhoff normal form and long time existence for periodic gravity water waves.* Comm. Pure Appl. Math. 76 (2023), 1416–1494. [DOI](https://doi.org/10.1002/cpa.22041)
+- **[Survey]** W. Craig, C. Sulem. *Numerical simulation of gravity waves.* J. Comput. Phys. 108 (1993), 73–83. (Origin of the Craig–Sulem formulation.). [DOI](https://doi.org/10.1006/jcph.1993.1164)
 - **[Survey]** D. Lannes. *The Water Waves Problem: Mathematical Analysis and Asymptotics.* Mathematical Surveys and Monographs 188, AMS, 2013.
 - **[Classical]** J. R. Wilton. *On ripples.* Philos. Mag. 29 (1915), 688–700.
+- **[SOTA]** Massimiliano Berti, Alberto Maspero, Federico Murgante. *Hamiltonian Birkhoff Normal Form for Gravity-Capillary Water Waves with Constant Vorticity: Almost Global Existence.* 2024. — [DOI](https://doi.org/10.1007/s40818-024-00182-z)
+- **[SOTA]** Roberto Feola, Filippo Giuliani. *Quasi-Periodic Traveling Waves on an Infinitely Deep Perfect Fluid Under Gravity.* 2024. — [DOI](https://doi.org/10.1090/memo/1471)
 
 ## 10. Worked Example / Concrete Special Case
 

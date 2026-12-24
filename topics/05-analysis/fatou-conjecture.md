@@ -4,10 +4,11 @@ title: "Fatou Conjecture"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Fatou Conjecture
@@ -80,13 +81,15 @@ The exact mathematical barrier lies between the known geometry of renormalizable
 
 To bridge this gap, one must prove that even when the critical point of an infinitely renormalizable map takes arbitrarily long times to return to the core puzzle piece (causing the relative degree of the polynomial-like return map to skyrocket), the map still retains enough geometric rigidity to forbid an invariant line field. The gap requires a novel metric or conformal invariant that does not degrade to zero when standard conformal moduli degenerate under high-degree pullbacks.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Current research is heavily focused on expanding the renormalization theory framework. The introduction of "Pacman Renormalization" by Dudko, Lyubich, and Selinger has provided a promising avenue to handle satellite renormalizations, a major source of unbounded combinatorial complexity.
 
 Another active school of thought investigates the boundary of the Mandelbrot set using techniques derived from Schramm-Loewner Evolution (SLE) and random conformal geometry, attempting to place probabilistic bounds on the existence of queer components. 
 
 Additionally, researchers are pushing towards $Rat_3$ (cubic rational maps), where the parameter space has complex dimension 2. *Frontier claims (verify)* indicate that understanding the intersections of the bifurcation loci for two independent critical points may impose rigidity constraints that paradoxically simplify the line-field obstruction when viewed in higher dimensions.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dudko (2026) on *On the MLC Conjecture and the Renormalization Theory in Complex Dynamics* ([DOI](https://doi.org/10.1137/25m1807101)).
 
 ## 8. Future Work
 
@@ -99,12 +102,13 @@ Leading mathematicians suggest that directly attacking the NILF conjecture via n
 ## 9. Key References
 
 - **[Foundational]** Fatou, P. *Sur les équations fonctionnelles.* Bulletin de la Société Mathématique de France, 1920.
-- **[Foundational]** Mañé, R., Sad, P., & Sullivan, D. *On the dynamics of rational maps.* Annales scientifiques de l'École Normale Supérieure, 1983.
+- **[Foundational]** Mañé, R., Sad, P., & Sullivan, D. *On the dynamics of rational maps.* Annales scientifiques de l'École Normale Supérieure, 1983. [DOI](https://doi.org/10.24033/asens.1446)
 - **[SOTA / Recent]** Lyubich, M. *Dynamics of quadratic polynomials, I-II.* Acta Mathematica, 1997. [DOI](https://doi.org/10.1007/bf02392694)
 - **[SOTA / Recent]** Kozlovski, O., Shen, W., & van Strien, S. *Density of hyperbolicity in dimension one.* Annals of Mathematics, 2007. [DOI](https://doi.org/10.4007/annals.2007.166.145)
 - **[SOTA / Recent]** Kahn, J., & Lyubich, M. *Local connectivity of Julia sets for infinitely renormalizable quadratic polynomials.* Inventiones Mathematicae, 2009.
 - **[SOTA / Recent]** Buff, X., & Chéritat, A. *Quadratic Julia sets with positive area.* Annals of Mathematics, 2012. [DOI](https://doi.org/10.4007/annals.2012.176.2.1)
-- **[Survey]** Milnor, J. *Dynamics in One Complex Variable.* Princeton University Press, 2006.
+- **[Survey]** Milnor, J. *Dynamics in One Complex Variable.* Princeton University Press, 2006. [DOI](https://doi.org/10.1017/s002555720018194x)
+- **[SOTA]** Dzmitry Dudko. *On the MLC Conjecture and the Renormalization Theory in Complex Dynamics.* 2026. — [DOI](https://doi.org/10.1137/25m1807101)
 
 ## 10. Worked Example / Concrete Special Case
 

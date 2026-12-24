@@ -4,10 +4,11 @@ title: "Foulkes' Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Foulkes' Conjecture
@@ -95,7 +96,7 @@ The proven region is $\{m \le 5\} \cup \{\ell(\lambda)\le 2\} \cup \{n \ge N(m)\
 
 The first genuinely open symmetric case is $m=n=6$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **GCT-driven plethysm study** (Ikenmeyer, Panova, Bürgisser, and collaborators; Saarbrücken / USC / TU Berlin lineage): rectangular Kronecker and plethysm coefficients, vanishing behaviour, and the demonstration that occurrence obstructions alone cannot separate $\mathbf{VP}_{ws}$ from $\mathbf{VNP}$. Foulkes' conjecture is the model positivity question in this program.
 - **Representation-theoretic school around Foulkes modules** (Paget, Wildon, Bowman, de Visscher, Orellana; Royal Holloway / Kent / City St George's): twisted Foulkes modules $H^{(m,n)} \otimes \mathrm{sgn}$, maximal and minimal constituents of $s_\nu \circ s_\mu$, and partition-algebra models for plethysm.
@@ -103,6 +104,8 @@ The first genuinely open symmetric case is $m=n=6$.
 - **Computational verification** using modular character theory and Chevie/GAP/Magma at $m=n=6$ restricted to families of $\lambda$. *(frontier — verify)* No claimed full resolution of $(6,6)$ has been confirmed.
 
 No credible claim of a proof or counterexample to the general conjecture is currently in circulation.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Panova (2024) on *Complexity and asymptotics of structure constants* ([DOI](https://doi.org/10.1090/pspum/110/02016)); and Pak (2024) on *What is a combinatorial interpretation?* ([DOI](https://doi.org/10.1090/pspum/110/02007)).
 
 ## 8. Future Work
 
@@ -127,7 +130,9 @@ No credible claim of a proof or counterexample to the general conjecture is curr
 - **[SOTA / Recent]** N. Fischer and C. Ikenmeyer. *The computational complexity of plethysm coefficients.* Computational Complexity **29** (2020), article 8. [DOI](https://doi.org/10.1007/s00037-020-00198-4)
 - **[SOTA / Recent]** R. Paget and M. Wildon. *Generalized Foulkes modules and maximal and minimal constituents of plethysms of Schur functions.* Proceedings of the London Mathematical Society **118** (2019), 1153–1187. [DOI](https://doi.org/10.1112/plms.12210)
 - **[Survey]** R. P. Stanley. *Positivity problems and conjectures in algebraic combinatorics.* In *Mathematics: Frontiers and Perspectives*, American Mathematical Society, 2000, 295–319.
-- **[Survey / Textbook]** I. G. Macdonald. *Symmetric Functions and Hall Polynomials*, 2nd edition. Oxford University Press, 1995. (Chapter I.8 and Appendix A: plethysm.)
+- **[Survey / Textbook]** I. G. Macdonald. *Symmetric Functions and Hall Polynomials*, 2nd edition. Oxford University Press, 1995. (Chapter I.8 and Appendix A: plethysm.). [DOI](https://doi.org/10.1093/oso/9780198534891.001.0001)
+- **[SOTA]** Greta Panova. *Complexity and asymptotics of structure constants.* 2024. — [DOI](https://doi.org/10.1090/pspum/110/02016)
+- **[SOTA]** Igor Pak. *What is a combinatorial interpretation?.* 2024. — [DOI](https://doi.org/10.1090/pspum/110/02007)
 
 ## 10. Worked Example / Concrete Special Case
 

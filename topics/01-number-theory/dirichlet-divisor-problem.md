@@ -4,10 +4,11 @@ title: "Dirichlet Divisor Problem"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Dirichlet Divisor Problem
@@ -107,7 +108,7 @@ Leading analytic number theorists suggest the following pathways:
 
 - **[Foundational]** Voronoi, G. *Sur une fonction transcendante et ses applications à la sommation de quelques séries tirées de la théorie des nombres.* Annales Scientifiques de l'École Normale Supérieure, 1904.
 - **[Foundational]** Hardy, G. H. *On Dirichlet's divisor problem.* Proceedings of the London Mathematical Society, 1916.
-- **[SOTA / Recent]** Huxley, M. N. *Exponential Sums and Lattice Points III.* Proceedings of the London Mathematical Society, 2003.
+- **[SOTA / Recent]** Huxley, M. N. *Exponential Sums and Lattice Points III.* Proceedings of the London Mathematical Society, 2003. [DOI](https://doi.org/10.1112/s0024611503014485)
 - **[Survey]** Ivić, A. *The Riemann Zeta-Function: Theory and Applications.* Dover Publications, 2003. (Contains extensive discussion on the divisor problem and exponential sums).
 - **[Survey]** Titchmarsh, E. C. (Revised by Heath-Brown, D. R.). *The Theory of the Riemann Zeta-Function.* Oxford University Press, 1986.
 

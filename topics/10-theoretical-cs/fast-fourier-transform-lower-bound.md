@@ -4,10 +4,11 @@ title: "Fast Fourier Transform Lower Bound"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Fast Fourier Transform Lower Bound
@@ -106,13 +107,13 @@ Leading mathematicians and complexity theorists suggest several open pathways:
 
 ## 9. Key References
 
-- **[Foundational]** Cooley, J. W., & Tukey, J. W. *An algorithm for the machine calculation of complex Fourier series.* Mathematics of Computation, 1965.
+- **[Foundational]** Cooley, J. W., & Tukey, J. W. *An algorithm for the machine calculation of complex Fourier series.* Mathematics of Computation, 1965. [DOI](https://doi.org/10.1090/s0025-5718-1965-0178586-1)
 - **[Foundational]** Morgenstern, J. *Note on a lower bound of the linear complexity of the fast Fourier transform.* Journal of the ACM (JACM), 1973.
-- **[Foundational]** Valiant, L. G. *Graph-Theoretic Arguments in Low-Level Complexity.* Mathematical Foundations of Computer Science (MFCS), 1977.
-- **[Foundational]** Winograd, S. *On computing the discrete Fourier transform.* Mathematics of Computation, 1978.
+- **[Foundational]** Valiant, L. G. *Graph-Theoretic Arguments in Low-Level Complexity.* Mathematical Foundations of Computer Science (MFCS), 1977. [DOI](https://doi.org/10.1007/3-540-08353-7_135)
+- **[Foundational]** Winograd, S. *On computing the discrete Fourier transform.* Mathematics of Computation, 1978. [DOI](https://doi.org/10.1090/s0025-5718-1978-0468306-4)
 - **[SOTA / Recent]** Alman, J., & Williams, R. *Probabilistic Polynomials and Hamming Weight Queries.* 58th IEEE Annual Symposium on Foundations of Computer Science (FOCS), 2017.
-- **[Survey]** Lokam, S. V. *Complexity Lower Bounds using Linear Algebra.* Foundations and Trends in Theoretical Computer Science, 2009.
-- **[Survey]** Bürgisser, P., Clausen, M., & Shokrollahi, M. A. *Algebraic Complexity Theory.* Springer, 1997.
+- **[Survey]** Lokam, S. V. *Complexity Lower Bounds using Linear Algebra.* Foundations and Trends in Theoretical Computer Science, 2009. [DOI](https://doi.org/10.1561/0400000011)
+- **[Survey]** Bürgisser, P., Clausen, M., & Shokrollahi, M. A. *Algebraic Complexity Theory.* Springer, 1997. [DOI](https://doi.org/10.1007/978-3-662-03338-8)
 
 ## 10. Worked Example / Concrete Special Case
 

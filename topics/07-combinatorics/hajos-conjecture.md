@@ -4,10 +4,11 @@ title: "Hajós Conjecture"
 topic: 07-combinatorics
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hajós Conjecture
@@ -110,18 +111,18 @@ For (H6) the gap is wider: no reduction to a bounded connectivity class is known
 - **[Foundational]** G. Hajós. *Über eine Konstruktion nicht $n$-färbbarer Graphen.* Wissenschaftliche Zeitschrift der Martin-Luther-Universität Halle-Wittenberg, Math.-Naturwiss. Reihe 10 (1961), 116–117.
 - **[Refutation]** P. A. Catlin. *Hajós' graph-coloring conjecture: variations and counterexamples.* Journal of Combinatorial Theory, Series B 26 (1979), 268–274.
 - **[Refutation]** P. Erdős and S. Fajtlowicz. *On the conjecture of Hajós.* Combinatorica 1 (1981), 141–143.
-- **[Foundational]** B. Bollobás and P. A. Catlin. *Topological cliques of random graphs.* Journal of Combinatorial Theory, Series B 30 (1981), 224–227.
-- **[Extremal]** J. Komlós and E. Szemerédi. *Topological cliques in graphs II.* Combinatorics, Probability and Computing 5 (1996), 79–90.
+- **[Foundational]** B. Bollobás and P. A. Catlin. *Topological cliques of random graphs.* Journal of Combinatorial Theory, Series B 30 (1981), 224–227. [DOI](https://doi.org/10.1016/0095-8956(81)90066-6)
+- **[Extremal]** J. Komlós and E. Szemerédi. *Topological cliques in graphs II.* Combinatorics, Probability and Computing 5 (1996), 79–90. [DOI](https://doi.org/10.1017/s096354830000184x)
 - **[Extremal]** B. Bollobás and A. Thomason. *Proof of a conjecture of Mader, Erdős and Hajnal on topological complete subgraphs.* European Journal of Combinatorics 19 (1998), 883–887.
 - **[SOTA]** J. Fox, C. Lee and B. Sudakov. *Chromatic number, clique subdivisions, and the conjectures of Hajós and Erdős–Fajtlowicz.* Combinatorica 33 (2013), 421–431.
 - **[SOTA]** X. Yu and F. Zickfeld. *Reducing Hajós' 4-coloring conjecture to 4-connected graphs.* Journal of Combinatorial Theory, Series B 96 (2006), 482–492.
 - **[SOTA]** D. He, Y. Wang and X. Yu. *The Kelmans–Seymour conjecture I–IV.* Journal of Combinatorial Theory, Series B 144 (2020).
 - **[Structural]** C. Thomassen. *Some remarks on Hajós' conjecture.* Journal of Combinatorial Theory, Series B 93 (2005), 95–105.
 - **[Structural]** C. Thomassen. *Hajós' conjecture for line graphs.* Journal of Combinatorial Theory, Series B 97 (2007), 156–157.
-- **[Structural]** D. Kühn and D. Osthus. *Topological minors in graphs of large girth.* Journal of Combinatorial Theory, Series B 86 (2002), 364–380.
+- **[Structural]** D. Kühn and D. Osthus. *Topological minors in graphs of large girth.* Journal of Combinatorial Theory, Series B 86 (2002), 364–380. [DOI](https://doi.org/10.1006/jctb.2002.2133)
 - **[Related]** N. Robertson, P. Seymour and R. Thomas. *Hadwiger's conjecture for $K_6$-free graphs.* Combinatorica 13 (1993), 279–361.
-- **[Survey]** P. Seymour. *Hadwiger's conjecture.* In: J. F. Nash Jr. and M. Th. Rassias (eds.), *Open Problems in Mathematics*, Springer, 2016, 417–437.
-- **[Textbook]** R. Diestel. *Graph Theory*, 5th edition. Springer GTM 173, 2017 (Ch. 7).
+- **[Survey]** P. Seymour. *Hadwiger's conjecture.* In: J. F. Nash Jr. and M. Th. Rassias (eds.), *Open Problems in Mathematics*, Springer, 2016, 417–437. [DOI](https://doi.org/10.1007/978-3-319-32162-2_13)
+- **[Textbook]** R. Diestel. *Graph Theory*, 5th edition. Springer GTM 173, 2017 (Ch. 7). [DOI](https://doi.org/10.1007/978-3-662-53622-3)
 
 ## 10. Worked Example / Concrete Special Case
 

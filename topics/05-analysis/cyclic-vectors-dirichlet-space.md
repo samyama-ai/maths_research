@@ -4,10 +4,11 @@ title: "Cyclicity in Dirichlet-Type Spaces"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cyclicity in Dirichlet-Type Spaces
@@ -92,13 +93,15 @@ the key tool for the structure of $D$-invariant subspaces.
 
 Proven: the two Brown–Shields conditions are necessary, and they are sufficient when the zero set sits inside a Bergman–Smirnov exceptional set — which requires *exhibiting* an auxiliary cyclic function $\varphi \in D \cap A(\overline{\mathbb{D}})$ vanishing on $E$ with quantitative control on $1/\varphi$. Missing: a proof that **every** compact $E \subset \mathbb{T}$ with $c_\alpha(E) = 0$ is Bergman–Smirnov exceptional, plus a mechanism to pass from $f \in D \cap A(\overline{\mathbb{D}})$ to arbitrary outer $f \in D_\alpha$ with no boundary continuity. The precise step to cross: convert the vanishing of the $\alpha$-energy of $E$ into an explicit sequence of polynomials $p_n$ with $\|p_n f - 1\|_\alpha \to 0$, uniformly over the (uncountable, non-self-similar) capacity-zero compacta.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **OPA school** (Bénéteau–Khavinson–Liaw–Seco–Simanek–Sola; South Florida, Baylor, UAM Madrid, Stockholm): explicit extremal polynomials, sharp rates, and the theorem that zeros of optimal polynomial approximants lie outside $\overline{\mathbb{D}}$, with Jentzsch-type limit distributions (Rev. Mat. Iberoam. 2019). Ongoing: extending zero-location bounds to non-polynomial $f$ and to weighted/anisotropic scales.
 - **Potential-theoretic school** (El-Fallah, Kellay, Ransford, Mashreghi; Rabat, Bordeaux, Laval): enlarging the class of Bergman–Smirnov exceptional sets; capacity of Cantor sets under general gauge functions.
 - **Several-variable programme** (Knese, Kosiński, Sola): cyclicity of rational and polynomial functions on $\mathbb{D}^n$, contact order of zero varieties with the distinguished boundary, and the role of stable polynomials. *(frontier — verify)* Reports of thresholds for cyclicity of $\prod(1-z_i)$-type polynomials on $\mathbb{D}^n$ in terms of $\sum_i \alpha_i$.
 - **Operator-theoretic** (Richter–Sundberg lineage; Luo, Aleman): weak products $D \odot D$, corona and Toeplitz-type criteria for membership in $[f]$.
 - *(frontier — verify)* Numerical work computing $\|p_nf-1\|_\alpha$ for engineered $f$ with fat capacity-zero zero sets, intended to search for a counterexample; no counterexample has been reported.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ziarati (2026) on *Cyclicity in Poletsky–Stessin weighted Bergman spaces* ([DOI](https://doi.org/10.4153/s0008439526102665)); and Ziarati (2026) on *Cyclicity of Multipliers on the Unit Ball of \mathbb {C}^n: A Corona-Based Approach* ([DOI](https://doi.org/10.1007/s13324-026-01220-8)).
 
 ## 8. Future Work
 
@@ -110,20 +113,22 @@ Proven: the two Brown–Shields conditions are necessary, and they are sufficien
 
 ## 9. Key References
 
-- **[Foundational]** L. Brown, A. L. Shields. *Cyclic vectors in the Dirichlet space.* Transactions of the American Mathematical Society **285** (1984), 269–304.
-- **[Foundational]** L. Brown, W. Cohn. *Some examples of cyclic vectors in the Dirichlet space.* Proceedings of the American Mathematical Society **95** (1985), 42–46.
+- **[Foundational]** L. Brown, A. L. Shields. *Cyclic vectors in the Dirichlet space.* Transactions of the American Mathematical Society **285** (1984), 269–304. [DOI](https://doi.org/10.1090/s0002-9947-1984-0748841-0)
+- **[Foundational]** L. Brown, W. Cohn. *Some examples of cyclic vectors in the Dirichlet space.* Proceedings of the American Mathematical Society **95** (1985), 42–46. [DOI](https://doi.org/10.1090/s0002-9939-1985-0796443-9)
 - **[Foundational]** H. S. Shapiro. *Weakly invertible elements in certain function spaces, and generators in $\ell_1$.* Michigan Mathematical Journal **11** (1964), 161–165.
-- **[Structure]** S. Richter, C. Sundberg. *A formula for the local Dirichlet integral.* Michigan Mathematical Journal **38** (1991), 355–379.
-- **[Structure]** H. Hedenmalm, A. L. Shields. *Invariant subspaces in Banach spaces of analytic functions.* Michigan Mathematical Journal **37** (1990), 91–104.
+- **[Structure]** S. Richter, C. Sundberg. *A formula for the local Dirichlet integral.* Michigan Mathematical Journal **38** (1991), 355–379. [DOI](https://doi.org/10.1307/mmj/1029004388)
+- **[Structure]** H. Hedenmalm, A. L. Shields. *Invariant subspaces in Banach spaces of analytic functions.* Michigan Mathematical Journal **37** (1990), 91–104. [DOI](https://doi.org/10.1307/mmj/1029004068)
 - **[Structure]** A. Aleman, S. Richter, C. Sundberg. *Beurling's theorem for the Bergman space.* Acta Mathematica **177** (1996), 275–310.
-- **[SOTA]** O. El-Fallah, K. Kellay, T. Ransford. *Cyclicity in the Dirichlet space.* Arkiv för Matematik **44** (2006), 61–86.
-- **[SOTA]** O. El-Fallah, K. Kellay, T. Ransford. *On the Brown–Shields conjecture for cyclicity in the Dirichlet space.* Advances in Mathematics **222** (2009), 2196–2214.
-- **[SOTA]** C. Bénéteau, A. A. Condori, C. Liaw, D. Seco, A. A. Sola. *Cyclicity in Dirichlet-type spaces and extremal polynomials.* Journal d'Analyse Mathématique **126** (2015), 259–286.
-- **[SOTA]** C. Bénéteau, D. Khavinson, C. Liaw, D. Seco, A. A. Sola. *Cyclic polynomials in two variables.* Transactions of the American Mathematical Society **368** (2016), 8737–8754.
-- **[SOTA]** C. Bénéteau, G. Knese, Ł. Kosiński, C. Liaw, D. Seco, A. A. Sola. *Cyclic polynomials in anisotropic Dirichlet spaces.* Journal d'Analyse Mathématique **138** (2019), 185–217.
-- **[SOTA]** C. Bénéteau, D. Khavinson, C. Liaw, D. Seco, B. Simanek. *Zeros of optimal polynomial approximants: Jacobi matrices and Jentzsch-type theorems.* Revista Matemática Iberoamericana **35** (2019), 607–642.
-- **[Survey / Book]** O. El-Fallah, K. Kellay, J. Mashreghi, T. Ransford. *A Primer on the Dirichlet Space.* Cambridge Tracts in Mathematics 203, Cambridge University Press, 2014.
-- **[Book]** H. Hedenmalm, B. Korenblum, K. Zhu. *Theory of Bergman Spaces.* Graduate Texts in Mathematics 199, Springer, 2000.
+- **[SOTA]** O. El-Fallah, K. Kellay, T. Ransford. *Cyclicity in the Dirichlet space.* Arkiv för Matematik **44** (2006), 61–86. [DOI](https://doi.org/10.1007/s11512-005-0008-z)
+- **[SOTA]** O. El-Fallah, K. Kellay, T. Ransford. *On the Brown–Shields conjecture for cyclicity in the Dirichlet space.* Advances in Mathematics **222** (2009), 2196–2214. [DOI](https://doi.org/10.1016/j.aim.2009.07.011)
+- **[SOTA]** C. Bénéteau, A. A. Condori, C. Liaw, D. Seco, A. A. Sola. *Cyclicity in Dirichlet-type spaces and extremal polynomials.* Journal d'Analyse Mathématique **126** (2015), 259–286. [DOI](https://doi.org/10.1007/s11854-015-0017-1)
+- **[SOTA]** C. Bénéteau, D. Khavinson, C. Liaw, D. Seco, A. A. Sola. *Cyclic polynomials in two variables.* Transactions of the American Mathematical Society **368** (2016), 8737–8754. [DOI](https://doi.org/10.1090/tran6689)
+- **[SOTA]** C. Bénéteau, G. Knese, Ł. Kosiński, C. Liaw, D. Seco, A. A. Sola. *Cyclic polynomials in anisotropic Dirichlet spaces.* Journal d'Analyse Mathématique **138** (2019), 185–217. [DOI](https://doi.org/10.1007/s11854-019-0014-x)
+- **[SOTA]** C. Bénéteau, D. Khavinson, C. Liaw, D. Seco, B. Simanek. *Zeros of optimal polynomial approximants: Jacobi matrices and Jentzsch-type theorems.* Revista Matemática Iberoamericana **35** (2019), 607–642. [DOI](https://doi.org/10.4171/rmi/1064)
+- **[Survey / Book]** O. El-Fallah, K. Kellay, J. Mashreghi, T. Ransford. *A Primer on the Dirichlet Space.* Cambridge Tracts in Mathematics 203, Cambridge University Press, 2014. [DOI](https://doi.org/10.1017/cbo9781107239425)
+- **[Book]** H. Hedenmalm, B. Korenblum, K. Zhu. *Theory of Bergman Spaces.* Graduate Texts in Mathematics 199, Springer, 2000. [DOI](https://doi.org/10.1007/978-1-4612-0497-8)
+- **[SOTA]** Pouriya Torkinejad Ziarati. *Cyclicity in Poletsky–Stessin weighted Bergman spaces.* 2026. — [DOI](https://doi.org/10.4153/s0008439526102665)
+- **[SOTA]** Pouriya Torkinejad Ziarati. *Cyclicity of Multipliers on the Unit Ball of \mathbb {C}^n: A Corona-Based Approach.* 2026. — [DOI](https://doi.org/10.1007/s13324-026-01220-8)
 
 ## 10. Worked Example / Concrete Special Case
 

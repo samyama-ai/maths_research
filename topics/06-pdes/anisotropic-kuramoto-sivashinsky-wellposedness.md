@@ -4,10 +4,11 @@ title: "Global Well-posedness of the Two-Dimensional Kuramoto–Sivashinsky Equa
 topic: 06-pdes
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Global Well-posedness of the Two-Dimensional Kuramoto–Sivashinsky Equation with Anisotropic Viscosity
@@ -111,21 +112,21 @@ or any substitute — a Lyapunov functional, a monotonicity/entropy structure, o
 
 ## 9. Key References
 
-- **[Foundational]** Y. Kuramoto, T. Tsuzuki. *Persistent Propagation of Concentration Waves in Dissipative Media Far from Thermal Equilibrium.* Progress of Theoretical Physics 55 (1976), 356–369.
+- **[Foundational]** Y. Kuramoto, T. Tsuzuki. *Persistent Propagation of Concentration Waves in Dissipative Media Far from Thermal Equilibrium.* Progress of Theoretical Physics 55 (1976), 356–369. [DOI](https://doi.org/10.1143/ptp.55.356)
 - **[Foundational]** G. I. Sivashinsky. *Nonlinear analysis of hydrodynamic instability in laminar flames — I. Derivation of basic equations.* Acta Astronautica 4 (1977), 1177–1206.
-- **[Foundational]** E. Tadmor. *The well-posedness of the Kuramoto–Sivashinsky equation.* SIAM Journal on Mathematical Analysis 17 (1986), 884–893.
-- **[Foundational]** P. Collet, J.-P. Eckmann, H. Epstein, J. Stubbe. *A global attracting set for the Kuramoto–Sivashinsky equation.* Communications in Mathematical Physics 152 (1993), 203–214.
-- **[2D thin domains]** G. R. Sell, M. Taboada. *Local dissipativity and attractors for the Kuramoto–Sivashinsky equation in thin 2D domains.* Nonlinear Analysis: Theory, Methods & Applications 18 (1992), 671–687.
+- **[Foundational]** E. Tadmor. *The well-posedness of the Kuramoto–Sivashinsky equation.* SIAM Journal on Mathematical Analysis 17 (1986), 884–893. [DOI](https://doi.org/10.1137/0517063)
+- **[Foundational]** P. Collet, J.-P. Eckmann, H. Epstein, J. Stubbe. *A global attracting set for the Kuramoto–Sivashinsky equation.* Communications in Mathematical Physics 152 (1993), 203–214. [DOI](https://doi.org/10.1007/bf02097064)
+- **[2D thin domains]** G. R. Sell, M. Taboada. *Local dissipativity and attractors for the Kuramoto–Sivashinsky equation in thin 2D domains.* Nonlinear Analysis: Theory, Methods & Applications 18 (1992), 671–687. [DOI](https://doi.org/10.1016/0362-546x(92)90006-z)
 - **[2D]** L. Molinet. *Local dissipativity in $L^2$ for the Kuramoto–Sivashinsky equation in spatial dimension 2.* Journal of Dynamics and Differential Equations 12 (2000), 533–556.
-- **[Anisotropic]** S. Benachour, I. Kukavica, W. Rusin, M. Ziane. *Anisotropic estimates for the two-dimensional Kuramoto–Sivashinsky equation.* Journal of Dynamics and Differential Equations 26 (2014), 461–476.
-- **[SOTA]** D. M. Ambrose, A. L. Mazzucato. *Global existence and analyticity for the 2D Kuramoto–Sivashinsky equation.* Journal of Dynamics and Differential Equations 31 (2019), 1525–1547.
+- **[Anisotropic]** S. Benachour, I. Kukavica, W. Rusin, M. Ziane. *Anisotropic estimates for the two-dimensional Kuramoto–Sivashinsky equation.* Journal of Dynamics and Differential Equations 26 (2014), 461–476. [DOI](https://doi.org/10.1007/s10884-014-9372-3)
+- **[SOTA]** D. M. Ambrose, A. L. Mazzucato. *Global existence and analyticity for the 2D Kuramoto–Sivashinsky equation.* Journal of Dynamics and Differential Equations 31 (2019), 1525–1547. [DOI](https://doi.org/10.1007/s10884-018-9656-0)
 - **[SOTA]** D. M. Ambrose, A. L. Mazzucato. *Global solutions of the two-dimensional Kuramoto–Sivashinsky equation with a linearly growing mode in each direction.* Journal of Nonlinear Science 31 (2021), article 96.
-- **[SOTA]** A. Larios, K. Yamazaki. *On the well-posedness of an anisotropically-reduced two-dimensional Kuramoto–Sivashinsky equation.* Physica D: Nonlinear Phenomena 411 (2020), 132560.
+- **[SOTA]** A. Larios, K. Yamazaki. *On the well-posedness of an anisotropically-reduced two-dimensional Kuramoto–Sivashinsky equation.* Physica D: Nonlinear Phenomena 411 (2020), 132560. [DOI](https://doi.org/10.1016/j.physd.2020.132560)
 - **[SOTA]** M. Coti Zelati, M. Dolce, Y. Feng, A. L. Mazzucato. *Global existence for the two-dimensional Kuramoto–Sivashinsky equation with a shear flow.* Journal of Evolution Equations 21 (2021), 5079–5099.
-- **[SOTA]** Y. Feng, A. L. Mazzucato. *Global existence for the two-dimensional Kuramoto–Sivashinsky equation with advection.* Communications in Partial Differential Equations 47 (2022), 279–306.
-- **[1D bounds]** L. Giacomelli, F. Otto. *New bounds for the Kuramoto–Sivashinsky equation.* Communications on Pure and Applied Mathematics 58 (2005), 297–318.
-- **[1D bounds]** F. Otto. *Optimal bounds on the Kuramoto–Sivashinsky equation.* Journal of Functional Analysis 257 (2009), 2188–2245.
-- **[Survey/Background]** R. Temam. *Infinite-Dimensional Dynamical Systems in Mechanics and Physics.* 2nd ed., Springer, 1997.
+- **[SOTA]** Y. Feng, A. L. Mazzucato. *Global existence for the two-dimensional Kuramoto–Sivashinsky equation with advection.* Communications in Partial Differential Equations 47 (2022), 279–306. [DOI](https://doi.org/10.1080/03605302.2021.1975131)
+- **[1D bounds]** L. Giacomelli, F. Otto. *New bounds for the Kuramoto–Sivashinsky equation.* Communications on Pure and Applied Mathematics 58 (2005), 297–318. [DOI](https://doi.org/10.1002/cpa.20031)
+- **[1D bounds]** F. Otto. *Optimal bounds on the Kuramoto–Sivashinsky equation.* Journal of Functional Analysis 257 (2009), 2188–2245. [DOI](https://doi.org/10.1016/j.jfa.2009.01.034)
+- **[Survey/Background]** R. Temam. *Infinite-Dimensional Dynamical Systems in Mechanics and Physics.* 2nd ed., Springer, 1997. [DOI](https://doi.org/10.1007/978-1-4612-0645-3)
 
 ## 10. Worked Example / Concrete Special Case
 

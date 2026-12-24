@@ -4,10 +4,11 @@ title: "Muskat Problem Singularities"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Muskat Problem Singularities
@@ -101,7 +102,7 @@ $$1 \le \|\partial_x f_0\|_{L^\infty} < \infty, \qquad \|f_0\|_{\dot H^{3/2}} \t
 
 Crossing it requires either (a) a maximum principle or nonlinear-parabolic argument that survives kernel degeneracy at large slope — i.e. showing the modulus of continuity $\omega$ with $\omega'(0)=\infty$ is preserved for *all* slopes — or (b) a blow-up construction, presumably self-similar or via a moving-corner ansatz, exhibiting $\|\partial_x f\|_{L^\infty}\to\infty$ in finite time while remaining a graph. Which alternative holds is not known even conjecturally with consensus.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Critical/endpoint well-posedness.** Alazard–Nguyen's quasilinearization and paradifferential toolbox continue to be pushed toward $\dot B^1_{\infty,1}$ globally-in-time for medium slope. Chen–Nguyen–Zhou and collaborators work on global results with slope bounds independent of the viscosity jump. *(frontier — verify)*
 - **Corner dynamics and desingularization.** García-Juárez, Gómez-Serrano, Haziot and Pausader constructed exact self-similar solutions for the Muskat equation and proved that small moving corners are instantaneously desingularized — evidence that Lipschitz-type singularities are unstable, i.e. *against* finite-time slope blow-up. *(frontier — verify)*
@@ -109,6 +110,8 @@ Crossing it requires either (a) a maximum principle or nonlinear-parabolic argum
 - **Unstable regime and mixing.** Castro, Faraco, Mengual, Székelyhidi: degraded mixing solutions, subsolutions, and selection criteria; the question of which weak solution is the "physical" one is open.
 - **Viscosity jump and three dimensions.** Gancedo–García-Juárez–Patel–Strain-type global results with $A_\mu\neq 0$; 3D large-data theory remains far behind 2D.
 - **Key groups:** ICMAT Madrid (Córdoba, Gancedo, Lazar), Princeton/Brown (Fefferman, Gómez-Serrano), Sorbonne/ENS (Alazard), Brown & Temple (Nguyen), UPenn (García-Juárez).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Castro et al. (2025) on *Entropy solutions to the macroscopic incompressible porous media equation* ([DOI](https://doi.org/10.2140/apde.2025.18.2241)); and Lazar (2026) on *Global well-posedness of arbitrarily large Lipschitz solutions for the Muskat problem with surface tension* ([DOI](https://doi.org/10.1016/j.aim.2026.111483)).
 
 ## 8. Future Work
 
@@ -121,25 +124,27 @@ Crossing it requires either (a) a maximum principle or nonlinear-parabolic argum
 
 ## 9. Key References
 
-- **[Foundational]** M. Muskat. *Two fluid systems in porous media. The encroachment of water into an oil sand.* Physics **5** (1934), 250–264.
+- **[Foundational]** M. Muskat. *Two fluid systems in porous media. The encroachment of water into an oil sand.* Physics **5** (1934), 250–264. [DOI](https://doi.org/10.1063/1.1745259)
 - **[Foundational]** D. Córdoba, F. Gancedo. *Contour dynamics of incompressible 3-D fluids in a porous medium with different densities.* Comm. Math. Phys. **273** (2007), 445–471.
-- **[Foundational]** M. Siegel, R. Caflisch, S. Howison. *Global existence, singular solutions, and ill-posedness for the Muskat problem.* Comm. Pure Appl. Math. **57** (2004), 1374–1411.
-- **[Singularity]** A. Castro, D. Córdoba, C. Fefferman, F. Gancedo, M. López-Fernández. *Rayleigh–Taylor breakdown for the Muskat problem with applications to water waves.* Ann. of Math. **175** (2012), 909–948.
-- **[Singularity]** A. Castro, D. Córdoba, C. Fefferman, F. Gancedo. *Breakdown of smoothness for the Muskat problem.* Arch. Ration. Mech. Anal. **208** (2013), 805–909.
-- **[Singularity]** A. Castro, D. Córdoba, C. Fefferman, F. Gancedo. *Splash singularities for the one-phase Muskat problem in stable regimes.* Arch. Ration. Mech. Anal. **222** (2016), 213–243.
-- **[Structure]** F. Gancedo, R. M. Strain. *Absence of splash singularities for surface quasi-geostrophic sharp fronts and the Muskat problem.* Proc. Natl. Acad. Sci. USA **111** (2014), 635–639.
-- **[Global]** P. Constantin, D. Córdoba, F. Gancedo, R. M. Strain. *On the global existence for the Muskat problem.* J. Eur. Math. Soc. **15** (2013), 201–227.
-- **[Global]** P. Constantin, D. Córdoba, F. Gancedo, L. Rodríguez-Piazza, R. M. Strain. *On the Muskat problem: global in time results in 2D and 3D.* Amer. J. Math. **138** (2016), 1455–1494.
-- **[SOTA]** S. Cameron. *Global well-posedness for the two-dimensional Muskat problem with slope less than 1.* Analysis & PDE **12** (2019), 997–1022.
-- **[SOTA]** F. Deng, Z. Lei, F. Lin. *On the two-dimensional Muskat problem with monotone large initial data.* Comm. Pure Appl. Math. **70** (2017), 1115–1145.
-- **[SOTA]** D. Córdoba, O. Lazar. *Global well-posedness for the 2D stable Muskat problem in $H^{3/2}$.* Ann. Sci. Éc. Norm. Supér. **54** (2021), 1315–1351.
-- **[SOTA]** F. Gancedo, O. Lazar. *Global well-posedness for the three dimensional Muskat problem in the critical Sobolev space.* Comm. Pure Appl. Math. **75** (2022), 2586–2620.
-- **[SOTA]** T. Alazard, O. Lazar. *Paralinearization of the Muskat equation and application to the Cauchy problem.* Arch. Ration. Mech. Anal. **237** (2020), 545–583.
-- **[SOTA]** H. Q. Nguyen, B. Pausader. *A paradifferential approach for well-posedness of the Muskat problem.* Arch. Ration. Mech. Anal. **237** (2020), 35–100.
-- **[SOTA]** T. Alazard, Q.-H. Nguyen. *Endpoint Sobolev theory for the Muskat equation.* Comm. Math. Phys. **397** (2023), 1043–1102.
-- **[Weak solutions]** L. Székelyhidi Jr. *Relaxation of the incompressible porous media equation.* Ann. Sci. Éc. Norm. Supér. **45** (2012), 491–509.
-- **[Weak solutions]** Á. Castro, D. Faraco, F. Mengual. *Degraded mixing solutions for the Muskat problem.* Calc. Var. Partial Differential Equations **58** (2019), art. 58.
+- **[Foundational]** M. Siegel, R. Caflisch, S. Howison. *Global existence, singular solutions, and ill-posedness for the Muskat problem.* Comm. Pure Appl. Math. **57** (2004), 1374–1411. [DOI](https://doi.org/10.1002/cpa.20040)
+- **[Singularity]** A. Castro, D. Córdoba, C. Fefferman, F. Gancedo, M. López-Fernández. *Rayleigh–Taylor breakdown for the Muskat problem with applications to water waves.* Ann. of Math. **175** (2012), 909–948. [DOI](https://doi.org/10.4007/annals.2012.175.2.9)
+- **[Singularity]** A. Castro, D. Córdoba, C. Fefferman, F. Gancedo. *Breakdown of smoothness for the Muskat problem.* Arch. Ration. Mech. Anal. **208** (2013), 805–909. [DOI](https://doi.org/10.1007/s00205-013-0616-x)
+- **[Singularity]** A. Castro, D. Córdoba, C. Fefferman, F. Gancedo. *Splash singularities for the one-phase Muskat problem in stable regimes.* Arch. Ration. Mech. Anal. **222** (2016), 213–243. [DOI](https://doi.org/10.1007/s00205-016-0999-6)
+- **[Structure]** F. Gancedo, R. M. Strain. *Absence of splash singularities for surface quasi-geostrophic sharp fronts and the Muskat problem.* Proc. Natl. Acad. Sci. USA **111** (2014), 635–639. [DOI](https://doi.org/10.1073/pnas.1320554111)
+- **[Global]** P. Constantin, D. Córdoba, F. Gancedo, R. M. Strain. *On the global existence for the Muskat problem.* J. Eur. Math. Soc. **15** (2013), 201–227. [DOI](https://doi.org/10.4171/jems/360)
+- **[Global]** P. Constantin, D. Córdoba, F. Gancedo, L. Rodríguez-Piazza, R. M. Strain. *On the Muskat problem: global in time results in 2D and 3D.* Amer. J. Math. **138** (2016), 1455–1494. [DOI](https://doi.org/10.1353/ajm.2016.0044)
+- **[SOTA]** S. Cameron. *Global well-posedness for the two-dimensional Muskat problem with slope less than 1.* Analysis & PDE **12** (2019), 997–1022. [DOI](https://doi.org/10.2140/apde.2019.12.997)
+- **[SOTA]** F. Deng, Z. Lei, F. Lin. *On the two-dimensional Muskat problem with monotone large initial data.* Comm. Pure Appl. Math. **70** (2017), 1115–1145. [DOI](https://doi.org/10.1002/cpa.21669)
+- **[SOTA]** D. Córdoba, O. Lazar. *Global well-posedness for the 2D stable Muskat problem in $H^{3/2}$.* Ann. Sci. Éc. Norm. Supér. **54** (2021), 1315–1351. [DOI](https://doi.org/10.24033/asens.2483)
+- **[SOTA]** F. Gancedo, O. Lazar. *Global well-posedness for the three dimensional Muskat problem in the critical Sobolev space.* Comm. Pure Appl. Math. **75** (2022), 2586–2620. [DOI](https://doi.org/10.1007/s00205-022-01808-x)
+- **[SOTA]** T. Alazard, O. Lazar. *Paralinearization of the Muskat equation and application to the Cauchy problem.* Arch. Ration. Mech. Anal. **237** (2020), 545–583. [DOI](https://doi.org/10.1007/s00205-020-01514-6)
+- **[SOTA]** H. Q. Nguyen, B. Pausader. *A paradifferential approach for well-posedness of the Muskat problem.* Arch. Ration. Mech. Anal. **237** (2020), 35–100. [DOI](https://doi.org/10.1007/s00205-020-01494-7)
+- **[SOTA]** T. Alazard, Q.-H. Nguyen. *Endpoint Sobolev theory for the Muskat equation.* Comm. Math. Phys. **397** (2023), 1043–1102. [DOI](https://doi.org/10.1007/s00220-022-04514-7)
+- **[Weak solutions]** L. Székelyhidi Jr. *Relaxation of the incompressible porous media equation.* Ann. Sci. Éc. Norm. Supér. **45** (2012), 491–509. [DOI](https://doi.org/10.24033/asens.2171)
+- **[Weak solutions]** Á. Castro, D. Faraco, F. Mengual. *Degraded mixing solutions for the Muskat problem.* Calc. Var. Partial Differential Equations **58** (2019), art. 58. [DOI](https://doi.org/10.1007/s00526-019-1489-0)
 - **[Survey]** F. Gancedo. *A survey for the Muskat problem and a new estimate.* SeMA Journal **74** (2017), 21–35.
+- **[SOTA]** Ángel Castro, Daniel Faraco, Björn Gebhard. *Entropy solutions to the macroscopic incompressible porous media equation.* 2025. — [DOI](https://doi.org/10.2140/apde.2025.18.2241)
+- **[SOTA]** Omar Lazar. *Global well-posedness of arbitrarily large Lipschitz solutions for the Muskat problem with surface tension.* 2026. — [DOI](https://doi.org/10.1016/j.aim.2026.111483)
 
 ## 10. Worked Example / Concrete Special Case
 

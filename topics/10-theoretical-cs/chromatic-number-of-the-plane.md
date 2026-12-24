@@ -4,10 +4,11 @@ title: "Chromatic Number of the Plane"
 topic: 10-theoretical-cs
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Chromatic Number of the Plane (Hadwiger–Nelson Problem)
@@ -76,13 +77,15 @@ Proven: a finite $5$-chromatic unit-distance graph exists (509 vertices), so $\c
 
 The single crossing step: extend the rhombus-chaining/SAT method from forcing $5$ colours on $509$ points to forcing $6$, or prove an upper-bound theorem certifying $6$-colourability of every finite unit-distance graph.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Polymath16 legacy searches.** Continued SAT/CDCL searches over vertex sets in $\mathbb{Z}[\omega]$-type rings for $6$-chromatic graphs, with symmetry breaking and clausal-proof trimming (Heule, CMU). No $6$-chromatic example found; negative results now cover large restricted families. *(frontier — verify)*
 - **Density and LP hierarchies.** The Ambrus–Csiszárik–Matolcsi–Varga–Zsámboki program pushes $m_1(\mathbb{R}^2)$ downward using large fractional-relaxation LPs on finite point configurations; a bound $m_1 < 1/5$ would give $\chi_m \ge 6$ and is the most concrete near-term target. Groups at Rényi Institute (Budapest) and Bordeaux (Bachoc, Pêcher, Moustrou) lead here.
 - **Fractional chromatic number.** Improving $\chi_f \ge 3.8992$ toward $4$ and beyond (Cranston, Rabern and successors); $\chi_f > 4$ would not immediately settle $\chi$ but would refute large classes of proposed $5$-colourings.
 - **Set-theoretic angle.** Study of which distance-graph chromatic numbers are ZF-absolute, following Shelah–Soifer and Payne; relevant to whether the problem is answerable by construction at all.
 - **Structural results on unit-distance graphs**, including edge-count bounds (Erdős unit-distance problem) and girth/chromatic trade-offs, as indirect constraints on the size of any $6$-chromatic witness.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Raigorodskii et al. (2025) on *Johnson graphs, their random subgraphs, and some of their extremal characteristics* ([DOI](https://doi.org/10.4213/rm10233e)).
 
 ## 8. Future Work
 
@@ -96,19 +99,20 @@ The single crossing step: extend the rhombus-chaining/SAT method from forcing $5
 
 - **[Foundational]** H. Hadwiger. *Überdeckung des euklidischen Raumes durch kongruente Mengen.* Portugaliae Mathematica 4, 1945, 238–242.
 - **[Foundational]** N. G. de Bruijn, P. Erdős. *A colour problem for infinite graphs and a problem in the theory of relations.* Indagationes Mathematicae 13, 1951, 369–373.
-- **[Foundational]** D. R. Woodall. *Distances realized by sets covering the plane.* Journal of Combinatorial Theory Series A 14, 1973, 187–200.
+- **[Foundational]** D. R. Woodall. *Distances realized by sets covering the plane.* Journal of Combinatorial Theory Series A 14, 1973, 187–200. [DOI](https://doi.org/10.1016/0097-3165(73)90020-4)
 - **[Foundational]** K. J. Falconer. *The realization of distances in measurable subsets covering $\mathbb{R}^n$.* Journal of Combinatorial Theory Series A 31, 1981, 184–189.
-- **[Foundational]** P. Frankl, R. M. Wilson. *Intersection theorems with geometric consequences.* Combinatorica 1, 1981, 357–368.
-- **[SOTA / Recent]** A. D. N. J. de Grey. *The chromatic number of the plane is at least 5.* Geombinatorics 28(1), 2018, 18–31.
-- **[SOTA / Recent]** M. J. H. Heule. *Computing small unit-distance graphs with chromatic number 5.* Geombinatorics 28(1), 2018, 32–50.
-- **[SOTA / Recent]** M. J. H. Heule. *Trimming graphs using clausal proof optimization.* Principles and Practice of Constraint Programming (CP 2019), LNCS 11802, Springer, 251–267.
+- **[Foundational]** P. Frankl, R. M. Wilson. *Intersection theorems with geometric consequences.* Combinatorica 1, 1981, 357–368. [DOI](https://doi.org/10.1007/bf02579457)
+- **[SOTA / Recent]** A. D. N. J. de Grey. *The chromatic number of the plane is at least 5.* Geombinatorics 28(1), 2018, 18–31. [arXiv:1804.02385](https://arxiv.org/abs/1804.02385)
+- **[SOTA / Recent]** M. J. H. Heule. *Computing small unit-distance graphs with chromatic number 5.* Geombinatorics 28(1), 2018, 32–50. [arXiv:1805.12181](https://arxiv.org/abs/1805.12181)
+- **[SOTA / Recent]** M. J. H. Heule. *Trimming graphs using clausal proof optimization.* Principles and Practice of Constraint Programming (CP 2019), LNCS 11802, Springer, 251–267. [DOI](https://doi.org/10.1007/978-3-030-30048-7_15)
 - **[SOTA / Recent]** G. Exoo, D. Ismailescu. *The chromatic number of the plane is at least 5: a new proof.* Discrete & Computational Geometry 64, 2020, 216–226.
-- **[SOTA / Recent]** D. W. Cranston, L. Rabern. *The fractional chromatic number of the plane.* Combinatorica 37, 2017, 837–861.
-- **[SOTA / Recent]** G. Ambrus, A. Csiszárik, M. Matolcsi, D. Varga, P. Zsámboki. *The density of planar sets avoiding unit distances.* Mathematical Programming, 2025 (arXiv:2207.14179).
-- **[SOTA / Recent]** S. Shelah, A. Soifer. *Axiom of choice and chromatic number of the plane.* Journal of Combinatorial Theory Series A 103, 2003, 387–391.
-- **[SOTA / Recent]** O. Nechushtan. *On the space chromatic number.* Discrete Mathematics 256, 2002, 499–507; D. Coulson. *A 15-colouring of 3-space omitting distance one.* Discrete Mathematics 256, 2002, 83–90.
-- **[Survey]** A. Soifer. *The Mathematical Coloring Book: Mathematics of Coloring and the Colorful Life of its Creators.* Springer, 2009.
-- **[Survey]** A. M. Raigorodskii. *Coloring Distance Graphs and Graphs of Diameters.* In: Thirty Essays on Geometric Graph Theory, Springer, 2013, 429–460.
+- **[SOTA / Recent]** D. W. Cranston, L. Rabern. *The fractional chromatic number of the plane.* Combinatorica 37, 2017, 837–861. [DOI](https://doi.org/10.1007/s00493-016-3380-3)
+- **[SOTA / Recent]** G. Ambrus, A. Csiszárik, M. Matolcsi, D. Varga, P. Zsámboki. *The density of planar sets avoiding unit distances.* Mathematical Programming, 2025 (arXiv:2207.14179). [DOI](https://doi.org/10.1007/s10107-023-02012-9)
+- **[SOTA / Recent]** S. Shelah, A. Soifer. *Axiom of choice and chromatic number of the plane.* Journal of Combinatorial Theory Series A 103, 2003, 387–391. [DOI](https://doi.org/10.1016/s0097-3165(03)00102-x)
+- **[SOTA / Recent]** O. Nechushtan. *On the space chromatic number.* Discrete Mathematics 256, 2002, 499–507; D. Coulson. *A 15-colouring of 3-space omitting distance one.* Discrete Mathematics 256, 2002, 83–90. [DOI](https://doi.org/10.1016/s0012-365x(00)00406-4)
+- **[Survey]** A. Soifer. *The Mathematical Coloring Book: Mathematics of Coloring and the Colorful Life of its Creators.* Springer, 2009. [DOI](https://doi.org/10.1007/978-0-387-74642-5)
+- **[Survey]** A. M. Raigorodskii. *Coloring Distance Graphs and Graphs of Diameters.* In: Thirty Essays on Geometric Graph Theory, Springer, 2013, 429–460. [DOI](https://doi.org/10.1007/978-1-4614-0110-0_23)
+- **[SOTA]** Andrei Mikhailovich Raigorodskii, Petr Sergeevich Sinelnikov-Murylev. *Johnson graphs, their random subgraphs, and some of their extremal characteristics.* 2025. — [DOI](https://doi.org/10.4213/rm10233e)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Dictator Testing Conjecture"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Dictator Testing Conjecture
@@ -101,21 +102,21 @@ The exact missing step is a **satisfiability-preserving outer PCP**: a reduction
 
 ## 9. Key References
 
-- **[Foundational]** M. Blum, M. Luby, R. Rubinfeld. *Self-Testing/Correcting with Applications to Numerical Problems.* Journal of Computer and System Sciences 47(3), 1993.
-- **[Foundational]** M. Bellare, O. Goldreich, M. Sudan. *Free Bits, PCPs, and Nonapproximability — Towards Tight Results.* SIAM Journal on Computing 27(3), 1998.
+- **[Foundational]** M. Blum, M. Luby, R. Rubinfeld. *Self-Testing/Correcting with Applications to Numerical Problems.* Journal of Computer and System Sciences 47(3), 1993. [DOI](https://doi.org/10.1016/0022-0000(93)90044-w)
+- **[Foundational]** M. Bellare, O. Goldreich, M. Sudan. *Free Bits, PCPs, and Nonapproximability — Towards Tight Results.* SIAM Journal on Computing 27(3), 1998 — [DOI](https://doi.org/10.1137/s0097539796302531)
 - **[Foundational]** J. Håstad. *Some Optimal Inapproximability Results.* Journal of the ACM 48(4), 2001.
 - **[Foundational]** U. Zwick. *Approximation Algorithms for Constraint Satisfaction Problems Involving at Most Three Variables per Constraint.* SODA 1998.
 - **[Foundational]** S. Khot. *On the Power of Unique 2-Prover 1-Round Games.* STOC 2002.
-- **[Foundational]** E. Mossel, R. O'Donnell, K. Oleszkiewicz. *Noise Stability of Functions with Low Influences: Invariance and Optimality.* Annals of Mathematics 171(1), 2010.
+- **[Foundational]** E. Mossel, R. O'Donnell, K. Oleszkiewicz. *Noise Stability of Functions with Low Influences: Invariance and Optimality.* Annals of Mathematics 171(1), 2010. [DOI](https://doi.org/10.4007/annals.2010.171.295)
 - **[SOTA]** R. O'Donnell, Y. Wu. *3-Bit Dictator Testing: 1 vs. 5/8.* SODA 2009.
 - **[SOTA]** R. O'Donnell, Y. Wu. *Conditional Hardness for Satisfiable 3-CSPs.* STOC 2009.
-- **[SOTA]** J. Håstad. *On the NP-Hardness of Max-Not-2.* SIAM Journal on Computing 43(1), 2014.
-- **[SOTA]** S. O. Chan. *Approximation Resistance from Pairwise-Independent Subgroups.* Journal of the ACM 63(3), 2016.
-- **[SOTA]** P. Austrin, E. Mossel. *Approximation Resistant Predicates from Pairwise Independence.* Computational Complexity 18(2), 2009.
-- **[SOTA]** S. Khot, D. Minzer, M. Safra. *Pseudorandom Sets in Grassmann Graph Have Near-Perfect Expansion.* FOCS 2018.
-- **[SOTA]** J. Håstad, S. Khot. *Query Efficient PCPs with Perfect Completeness.* Theory of Computing 1, 2005.
-- **[Survey]** R. O'Donnell. *Analysis of Boolean Functions.* Cambridge University Press, 2014.
-- **[Survey]** P. Raghavendra. *Optimal Algorithms and Inapproximability Results for Every CSP?* STOC 2008.
+- **[SOTA]** J. Håstad. *On the NP-Hardness of Max-Not-2.* SIAM Journal on Computing 43(1), 2014. [DOI](https://doi.org/10.1137/120882718)
+- **[SOTA]** S. O. Chan. *Approximation Resistance from Pairwise-Independent Subgroups.* Journal of the ACM 63(3), 2016. [DOI](https://doi.org/10.1145/2873054)
+- **[SOTA]** P. Austrin, E. Mossel. *Approximation Resistant Predicates from Pairwise Independence.* Computational Complexity 18(2), 2009. [DOI](https://doi.org/10.1109/ccc.2008.20)
+- **[SOTA]** S. Khot, D. Minzer, M. Safra. *Pseudorandom Sets in Grassmann Graph Have Near-Perfect Expansion.* FOCS 2018. [DOI](https://doi.org/10.1109/focs.2018.00062)
+- **[SOTA]** J. Håstad, S. Khot. *Query Efficient PCPs with Perfect Completeness.* Theory of Computing 1, 2005. [DOI](https://doi.org/10.4086/toc.2005.v001a007)
+- **[Survey]** R. O'Donnell. *Analysis of Boolean Functions.* Cambridge University Press, 2014. [DOI](https://doi.org/10.1017/cbo9781139814782)
+- **[Survey]** P. Raghavendra. *Optimal Algorithms and Inapproximability Results for Every CSP?* STOC 2008. [DOI](https://doi.org/10.1145/1374376.1374414)
 
 ## 10. Worked Example / Concrete Special Case
 

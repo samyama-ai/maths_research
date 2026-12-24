@@ -4,10 +4,11 @@ title: "Kadison-Singer Problem"
 topic: 05-analysis
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kadison–Singer Problem
@@ -84,13 +85,15 @@ The original gap — between structured classes (Section 4) and arbitrary zero-d
 2. **Algorithmics.** Interlacing families prove existence by showing $\min_{\text{leaf}}\le$ root value. Finding a good partition in time polynomial in $m,d$ is open; the best known constructions are quasi-polynomial or restricted to special measures. *(frontier — verify)*
 3. **Beyond MASAs.** Uniqueness of pure-state extension for general C\*-inclusions ("Kadison–Singer property" for arbitrary abelian subalgebras, group C\*-algebras, von Neumann algebras of type II$_1$) is only partially charted.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Yale / Berkeley / Washington (Spielman, Srivastava, Ravichandran, Marcus):** effective and algorithmic interlacing families; barrier-function analyses that also drive spectral sparsification and restricted invertibility.
 - **Missouri / Oregon (Casazza, Speegle, Bownik):** frame-theoretic consequences — Feichtinger decompositions with explicit Riesz bounds, exponential frames for sets of positive measure, sampling theory.
 - **Real stability community (Brändén, Anari, Oveis Gharan, Vinzant):** completely log-concave / Lorentzian polynomials as the successor framework, with applications to matroid counting and TSP.
 - **Operator algebras (Weaver, Akemann, Tao's expository account):** the Lyapunov-type theorem from Kadison–Singer, and Kadison–Singer properties for non-atomic and non-commutative inclusions.
 - Reported near-optimal or polynomial-time partitioning algorithms for special frame families continue to appear as preprints. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bownik (2026) on *Selector form of Weaver's conjecture and frame sparsification* ([DOI](https://doi.org/10.1112/plms.70235)); and Lau et al. (2025) on *Spectral Sparsification by Deterministic Discrepancy Walk* ([DOI](https://doi.org/10.1137/1.9781611978315.24)).
 
 ## 8. Future Work
 
@@ -109,12 +112,14 @@ The original gap — between structured classes (Section 4) and arbitrary zero-d
 - **[Solution]** A. Marcus, D. A. Spielman, N. Srivastava. *Interlacing families II: Mixed characteristic polynomials and the Kadison–Singer problem.* Annals of Mathematics 182 (2015), 327–350. [DOI](https://doi.org/10.4007/annals.2015.182.1.8)
 - **[Companion]** A. Marcus, D. A. Spielman, N. Srivastava. *Interlacing families I: Bipartite Ramanujan graphs of all degrees.* Annals of Mathematics 182 (2015), 307–325. [DOI](https://doi.org/10.4007/annals.2015.182.1.7)
 - **[SOTA / Recent]** M. Bownik, P. G. Casazza, A. Marcus, D. Speegle. *Improved bounds in Weaver and Feichtinger conjectures.* Journal für die reine und angewandte Mathematik 749 (2019), 267–293.
-- **[SOTA / Recent]** M. Ravichandran, N. Srivastava. *Asymptotically optimal multi-paving.* International Mathematics Research Notices 2021.
-- **[Related]** N. Anari, S. Oveis Gharan. *The Kadison–Singer problem for strongly Rayleigh measures and applications to asymmetric TSP.* Preprint, 2014.
+- **[SOTA / Recent]** M. Ravichandran, N. Srivastava. *Asymptotically optimal multi-paving.* International Mathematics Research Notices 2021. [DOI](https://doi.org/10.1093/imrn/rnz111)
+- **[Related]** N. Anari, S. Oveis Gharan. *The Kadison–Singer problem for strongly Rayleigh measures and applications to asymmetric TSP.* Preprint, 2014. [arXiv:1412.1143](https://arxiv.org/abs/1412.1143)
 - **[Survey]** P. G. Casazza, M. Fickus, J. C. Tremain, E. Weber. *The Kadison–Singer problem in mathematics and engineering: a detailed account.* Contemporary Mathematics 414 (2006), 299–355. [DOI](https://doi.org/10.1090/conm/414/07820)
-- **[Survey]** P. G. Casazza and J. C. Tremain. *The Kadison–Singer problem in mathematics and engineering.* PNAS 103 (2006), 2032–2039.
+- **[Survey]** P. G. Casazza and J. C. Tremain. *The Kadison–Singer problem in mathematics and engineering.* PNAS 103 (2006), 2032–2039. [DOI](https://doi.org/10.1073/pnas.0507888103)
 - **[Book]** M. Stevens. *The Kadison–Singer Property.* SpringerBriefs in Mathematical Physics, Springer, 2016. [DOI](https://doi.org/10.1007/978-3-319-47702-2)
 - **[Related]** C. Akemann and N. Weaver. *A Lyapunov-type theorem from Kadison–Singer.* Bulletin of the London Mathematical Society 46 (2014), 517–524. [DOI](https://doi.org/10.1112/blms/bdu005)
+- **[SOTA]** Marcin Bownik. *Selector form of Weaver's conjecture and frame sparsification.* 2026. — [DOI](https://doi.org/10.1112/plms.70235)
+- **[SOTA]** Lap Chi Lau, Robert Wang, Hong Xiu Zhou. *Spectral Sparsification by Deterministic Discrepancy Walk.* 2025. — [DOI](https://doi.org/10.1137/1.9781611978315.24)
 
 ## 10. Worked Example / Concrete Special Case
 

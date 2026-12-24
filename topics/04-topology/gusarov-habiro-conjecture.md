@@ -4,10 +4,11 @@ title: "Gusarov-Habiro Conjecture"
 topic: 04-topology
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Gusarov-Habiro Conjecture
@@ -87,12 +88,14 @@ Missing: an **integral, unstable** surjectivity statement. Concretely, one must 
 $$\mathcal{Y}_n\big/\mathcal{Y}_{n+1} \;\longrightarrow\; \mathrm{Hom}\big(\mathcal{V}_n/\mathcal{V}_{n-1},\, \mathbb{Z}\big)$$
 is injective over $\mathbb{Z}$, not merely after tensoring with $\mathbb{Q}$. Equivalently: rule out a pair $M, M'$ with all degree-$<n$ invariants equal that are separated only by a torsion class in the graded piece. For $n \ge 4$ this is where the dimension subgroup obstruction bites, and no technique currently distinguishes "torsion that is a genuine geometric obstruction" from "torsion killed by an unnoticed clasper relation".
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Clasper calculus and homology cylinders.** Groups around Massuyeau (Dijon), Meilhan (Grenoble) and Habiro (Kyoto/RIMS) continue to study the monoid of homology cylinders, the Johnson filtration and the $Y_n$-tower; results there feed directly into (B) via the mapping-class-group correspondence.
 - **Integral homology-sphere invariants.** Refinements of the LMO invariant and Habiro's cyclotomic ring $\widehat{\mathbb{Z}[q]}$ are the leading candidates for an integral universal invariant; whether Habiro's unified WRT invariant is universal for the $Y_n$-filtration over $\mathbb{Z}$ is an active question *(frontier — verify)*.
 - **Link case.** Extensions of Meilhan–Yasuhara's programme to degree 5–6 for string links and to closed links via self-$C_n$-equivalence and $C_n$-concordance *(frontier — verify)*.
 - **Dimension subgroup interface.** Ongoing attempts to determine whether the groups arising as $\pi_1$ of 3-manifolds (or their nilpotent quotients) avoid Rips-type torsion, which would upgrade Massuyeau's rational result to $\mathbb{Z}$ in higher degrees.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kosanović (2024) on *Embedding calculus and grope cobordism of knots* ([DOI](https://doi.org/10.1016/j.aim.2024.109779)); and Lescop (2024) on *Invariants of Links and 3-Manifolds from Graph Configurations* ([DOI](https://doi.org/10.4171/emm/12)).
 
 ## 8. Future Work
 
@@ -116,9 +119,11 @@ is injective over $\mathbb{Z}$, not merely after tensoring with $\mathbb{Q}$. Eq
 - **[SOTA]** E. Auclair, C. Lescop. *Clover calculus for homology spheres via basic algebraic topology.* Algebraic & Geometric Topology 5 (2005), 71–106. [DOI](https://doi.org/10.2140/agt.2005.5.71)
 - **[SOTA]** D. Moussard. *Finite type invariants of rational homology 3-spheres.* Algebraic & Geometric Topology 12 (2012), 2389–2428. [DOI](https://doi.org/10.2140/agt.2012.12.2389)
 - **[Related]** J. Conant, P. Teichner. *Grope cobordism of classical knots.* Topology 43 (2004), 119–156. [DOI](https://doi.org/10.1016/s0040-9383(03)00031-4)
-- **[Survey]** D. Bar-Natan. *On the Vassiliev knot invariants.* Topology 34 (1995), 423–472.
-- **[Survey]** S. Chmutov, S. Duzhin, J. Mostovoy. *Introduction to Vassiliev Knot Invariants.* Cambridge University Press, 2012.
+- **[Survey]** D. Bar-Natan. *On the Vassiliev knot invariants.* Topology 34 (1995), 423–472. [DOI](https://doi.org/10.1016/0040-9383(95)93237-2)
+- **[Survey]** S. Chmutov, S. Duzhin, J. Mostovoy. *Introduction to Vassiliev Knot Invariants.* Cambridge University Press, 2012. [DOI](https://doi.org/10.1017/cbo9781139107846)
 - **[Survey]** K. Habiro, G. Massuyeau. *From mapping class groups to monoids of homology cobordisms: a survey.* In: Handbook of Teichmüller Theory, Vol. III, EMS Publishing House, 2012. [DOI](https://doi.org/10.4171/103-1/9)
+- **[SOTA]** Danica Kosanović. *Embedding calculus and grope cobordism of knots.* 2024. — [DOI](https://doi.org/10.1016/j.aim.2024.109779)
+- **[SOTA]** Christine Lescop. *Invariants of Links and 3-Manifolds from Graph Configurations.* 2024. — [DOI](https://doi.org/10.4171/emm/12)
 
 ## 10. Worked Example / Concrete Special Case
 

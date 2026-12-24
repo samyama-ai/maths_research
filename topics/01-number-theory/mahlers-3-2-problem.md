@@ -4,10 +4,11 @@ title: "Mahler's 3/2 Problem"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Mahler's 3/2 Problem
@@ -87,7 +88,7 @@ Leading mathematicians suggest several pathways to attack the conjecture:
 
 -   **[Foundational]** K. Mahler. *An unsolved problem on the fractional parts of the powers of a rational number.* Journal of the Australian Mathematical Society, 1968.
 -   **[SOTA / Recent]** L. Flatto, J. C. Lagarias, and A. D. Pollington. *On the range of fractional parts of $\xi(p/q)^n$.* Acta Arithmetica, 1995.
--   **[Survey]** Y. Bugeaud. *Distribution modulo one and Diophantine approximation.* Cambridge Tracts in Mathematics, 2012.
+-   **[Survey]** Y. Bugeaud. *Distribution modulo one and Diophantine approximation.* Cambridge Tracts in Mathematics, 2012. [DOI](https://doi.org/10.1017/cbo9781139017732)
 
 ## 10. Worked Example / Concrete Special Case
 

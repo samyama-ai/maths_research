@@ -4,10 +4,11 @@ title: "Adams-Barbasch-Vogan Conjecture"
 topic: 02-algebra-group-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Adams-Barbasch-Vogan Conjecture
@@ -77,13 +78,15 @@ the **micropacket** attached to $S_\psi$: the set of irreducibles whose IC sheaf
 
 Proved: equality for tempered parameters, for Adams–Johnson parameters over real classical groups, for complex groups, for $\mathrm{GL}_n$, and in explicitly computed low-rank cases. Unproved: parameters $\psi$ whose $\mathrm{SL}(2)$-part is non-trivial and for which $\phi_\psi$ has **singular or non-integral infinitesimal character**, exceptional groups $G_2, F_4, E_{6,7,8}$ over $\mathbb{R}$, and non-quasisplit inner forms. The precise missing step is a **local characterization theorem**: a proof that the stable virtual character $\eta^{\mathrm{mic}}_\psi$ constructed microlocally is *the* stable distribution whose twisted transfer to $\mathrm{GL}_N$ is the character of the Speh-type representation attached to $\psi$ — without passing through a global argument. Equivalently, one needs to show the microlocal multiplicity matrix $\big(\chi^{\mathrm{mic}}_{S_\psi}(P(\xi))\big)$ is computed by the same unitriangular matrix that governs Arthur's spectral transfer.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **The Cunningham school (Calgary/Voganish project).** Systematic development of ABV packets for $p$-adic groups: vanishing-cycle functors on Vogan varieties, "open" and "unipotent" parameter families, and software (`Voganish`) for computing microlocal multiplicities. Recent output includes ABV packets for $p$-adic $\mathrm{Sp}(4)$, $G_2$ and classification of parameters for which packets are singletons. *(frontier — verify)*
 - **Adams–Arancibia–Mezo–Vogan circle.** Comparison for real classical groups beyond AJ parameters, and packets at singular infinitesimal character via translation functors and the Atlas software.
 - **Moeglin–Renard.** Explicit constructions of real Arthur packets from Moeglin's $p$-adic construction, and irreducibility/multiplicity-one statements for the constituents.
 - **Unipotent representations.** Work of Barbasch, Ma, Sun, Vogan and Losev–Mason-Brown–Matvieievskyi on unipotent representations attached to nilpotent orbits with the expected associated varieties gives independent access to the constituents of unipotent $\Pi_\psi$. *(frontier — verify)*
 - **Local Arthur packets as local objects.** Attempts to characterize $\Pi_\psi$ by twisted endoscopic character relations alone (Mezo; Xu for classical groups) — this is the route that would close the gap in Section 6.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cunningham et al. (2025) on *Proof of Vogan’s conjecture on Arthur packets for \mathop {GL}_n over p-adic fields* ([DOI](https://doi.org/10.1007/s00229-025-01679-y)); and Hazeltine et al. (2025) on *The closure ordering conjecture on local Arthur packets of classical groups* ([DOI](https://doi.org/10.1515/crelle-2025-0012)).
 
 ## 8. Future Work
 
@@ -102,13 +105,15 @@ Proved: equality for tempered parameters, for Adams–Johnson parameters over re
 - **[Foundational]** M. Kashiwara. *Index theorem for constructible sheaves.* Astérisque 130 (1985), 193–209.
 - **[SOTA]** J. Arthur. *The Endoscopic Classification of Representations: Orthogonal and Symplectic Groups.* AMS Colloquium Publications 61, 2013. [DOI](https://doi.org/10.1365/s13291-014-0088-4)
 - **[SOTA]** N. Arancibia, C. Moeglin, D. Renard. *Paquets d'Arthur des groupes classiques et unitaires.* Annales de la Faculté des Sciences de Toulouse 27 (2018), 1023–1105. [DOI](https://doi.org/10.5802/afst.1590)
-- **[SOTA]** J. Adams, N. Arancibia Robert, P. Mezo. *Equivalent definitions of Arthur packets for real classical groups.* arXiv:2108.05788, 2021.
+- **[SOTA]** J. Adams, N. Arancibia Robert, P. Mezo. *Equivalent definitions of Arthur packets for real classical groups.* arXiv:2108.05788, 2021. [DOI](https://doi.org/10.1090/memo/1503)
 - **[SOTA]** C. Cunningham, A. Fiori, A. Moussaoui, J. Mracek, B. Xu. *Arthur packets for $p$-adic groups by way of microlocal vanishing cycles of perverse sheaves, with examples.* Memoirs of the AMS 276 (2022), no. 1353. [DOI](https://doi.org/10.1090/memo/1353)
 - **[SOTA]** C. Cunningham, M. Ray. *Proof of Vogan's conjecture on Arthur packets: irreducible parameters of $p$-adic general linear groups.* arXiv:2206.01027, 2022. [DOI](https://doi.org/10.1007/s00229-023-01490-7)
 - **[SOTA]** C. Cunningham, A. Fiori, B. Xu. *Arthur packets for $G_2$ and perverse sheaves on cubics.* Advances in Mathematics 395 (2022), 108074.
-- **[Survey]** D. A. Vogan Jr. *The local Langlands conjecture.* In *Representation Theory of Groups and Algebras*, Contemporary Mathematics 145, AMS, 1993, 305–379.
+- **[Survey]** D. A. Vogan Jr. *The local Langlands conjecture.* In *Representation Theory of Groups and Algebras*, Contemporary Mathematics 145, AMS, 1993, 305–379. [DOI](https://doi.org/10.1090/conm/145/1216197)
 - **[Survey]** P. Mezo. *Character identities in the twisted endoscopy of real reductive groups.* Memoirs of the AMS 222 (2013), no. 1042. [DOI](https://doi.org/10.1090/s0065-9266-2012-00661-7)
-- **[Computational]** J. Adams, M. van Leeuwen, P. Trapa, D. A. Vogan Jr. *Unitary representations of real reductive groups.* Astérisque 417 (2020).
+- **[Computational]** J. Adams, M. van Leeuwen, P. Trapa, D. A. Vogan Jr. *Unitary representations of real reductive groups.* Astérisque 417 (2020). [DOI](https://doi.org/10.1007/0-8176-4430-x_3)
+- **[SOTA]** Clifton Cunningham, Mishty Ray. *Proof of Vogan’s conjecture on Arthur packets for \mathop {GL}_n over p-adic fields.* 2025. — [DOI](https://doi.org/10.1007/s00229-025-01679-y)
+- **[SOTA]** Alexander Hazeltine, Baiying Liu, et al.. *The closure ordering conjecture on local Arthur packets of classical groups.* 2025. — [DOI](https://doi.org/10.1515/crelle-2025-0012)
 
 ## 10. Worked Example / Concrete Special Case
 

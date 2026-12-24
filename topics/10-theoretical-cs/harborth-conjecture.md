@@ -4,10 +4,11 @@ title: "Harborth Conjecture"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Harborth Conjecture
@@ -104,16 +105,16 @@ Solymosi–de Zeeuw's conditional theorem suggests the four-anchor set is *not* 
 ## 9. Key References
 
 - **[Foundational]** H. Harborth, A. Kemnitz, M. Möller, A. Süssenbach. *Ganzzahlige planare Darstellungen der platonischen Körper.* Elemente der Mathematik 42 (1987), 118–122.
-- **[Foundational]** J. H. J. Almering. *Rational quadrilaterals.* Indagationes Mathematicae 25 (1963), 192–199.
+- **[Foundational]** J. H. J. Almering. *Rational quadrilaterals.* Indagationes Mathematicae 25 (1963), 192–199. [DOI](https://doi.org/10.1016/s1385-7258(63)50020-1)
 - **[Foundational]** I. Fáry. *On straight line representation of planar graphs.* Acta Scientiarum Mathematicarum (Szeged) 11 (1948), 229–233.
-- **[Key partial result]** J. Geelen, A. Guo, D. McKinnon. *Straight line embeddings of cubic planar graphs with integer edge lengths.* Journal of Graph Theory 58(3) (2008), 270–274.
+- **[Key partial result]** J. Geelen, A. Guo, D. McKinnon. *Straight line embeddings of cubic planar graphs with integer edge lengths.* Journal of Graph Theory 58(3) (2008), 270–274. [DOI](https://doi.org/10.1002/jgt.20304)
 - **[Key partial result]** T. Biedl. *Drawing some planar graphs with integer edge-lengths.* Proceedings of the 23rd Canadian Conference on Computational Geometry (CCCG), 2011.
-- **[SOTA / Recent]** J. Solymosi, F. de Zeeuw. *On a question of Erdős and Ulam.* Discrete & Computational Geometry 43(2) (2010), 393–401.
+- **[SOTA / Recent]** J. Solymosi, F. de Zeeuw. *On a question of Erdős and Ulam.* Discrete & Computational Geometry 43(2) (2010), 393–401. [DOI](https://doi.org/10.1007/s00454-009-9179-x)
 - **[SOTA / Recent]** K. Ascher, L. Braune, A. Turchet. *The Erdős–Ulam problem, Lang's conjecture and uniformity.* Bulletin of the London Mathematical Society 52(6) (2020), 1053–1063.
-- **[Related]** A. Kemnitz, H. Harborth. *Plane integral drawings of planar graphs.* Discrete Mathematics 236(1–3) (2001), 191–195.
-- **[Complexity]** P. Eades, N. C. Wormald. *Fixed edge-length graph drawing is NP-hard.* Discrete Applied Mathematics 28(2) (1990), 111–134.
-- **[Survey]** P. Brass, W. Moser, J. Pach. *Research Problems in Discrete Geometry.* Springer, 2005 (Chapter 5, integral distances).
-- **[Survey]** R. K. Guy. *Unsolved Problems in Number Theory,* 3rd ed., Springer, 2004 (Problem D20, rational distances).
+- **[Related]** A. Kemnitz, H. Harborth. *Plane integral drawings of planar graphs.* Discrete Mathematics 236(1–3) (2001), 191–195. [DOI](https://doi.org/10.1016/s0012-365x(00)00442-8)
+- **[Complexity]** P. Eades, N. C. Wormald. *Fixed edge-length graph drawing is NP-hard.* Discrete Applied Mathematics 28(2) (1990), 111–134. [DOI](https://doi.org/10.1016/0166-218x(90)90110-x)
+- **[Survey]** P. Brass, W. Moser, J. Pach. *Research Problems in Discrete Geometry.* Springer, 2005 (Chapter 5, integral distances). [DOI](https://doi.org/10.1007/0-387-29929-7)
+- **[Survey]** R. K. Guy. *Unsolved Problems in Number Theory,* 3rd ed., Springer, 2004 (Problem D20, rational distances). [DOI](https://doi.org/10.1017/s0025557200178817)
 
 ## 10. Worked Example / Concrete Special Case
 

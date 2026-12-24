@@ -4,10 +4,11 @@ title: "Categorification of Witten-Reshetikhin-Turaev Invariants"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Categorification of Witten-Reshetikhin-Turaev Invariants
@@ -84,13 +85,15 @@ Proven: categorification of the *link* invariant for all colors and all $\mathfr
 
 Required: a single construction that (a) accepts the Kirby color as a categorified object — an object $\Omega$ in a suitable derived/completed skein category with $[\Omega] = \omega$; (b) proves handle-slide invariance as an explicit chain homotopy equivalence $\Omega \otimes (-) \simeq (-)$; (c) yields finitely generated homology; (d) recovers $J_M(q)$ or $\hat{Z}_b(M;q)$ on Euler characteristics. The exact barrier is step (b) together with the completion needed for (a): the categorified $\omega$ is an infinite complex, and current homotopy-limit machinery gives invariance only after imposing hypotheses (adequacy, negative-definiteness) that exclude general $M$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Skein lasagna school** (Manolescu, Walker, Wedrich, Morrison; Ren–Willis; Stanford/Sydney/MPIM Bonn). Computations of $\mathcal{S}_0(W;L)$ for closed $4$-manifolds and handlebodies; vanishing and non-vanishing criteria; exotic detection. *(frontier — verify)* Reported extensions of the Ren–Willis exotic-detection argument to further $2$-handlebody pairs.
 - **$\hat{Z}$ and quantum modularity** (Gukov, Putrov, Park, Cheng, Chun; Caltech/IPMU/IHES). Extending $\hat{Z}_b$ beyond negative-definite plumbings, to positive-definite and non-plumbed manifolds, and to $\mathfrak{sl}_N$ / higher rank; relations to false theta functions and resurgence.
 - **Categorified quantum groups and Hochschild-type traces** (Beliakova, Putyra, Wehrli, Lauda, Webster). Trace decategorification and horizontal trace as the mechanism for closing up $3$-manifolds from tangle categories.
 - **Non-semisimple TQFT** (Blanchet, Costantino, Geer, Patureau-Mirand). Modified traces and unrolled quantum groups give $3$-manifold invariants with richer $\mathbb{Z}[q]$-integrality; their categorification is an active target.
 - **Foam and annular technology** (Queffelec, Rose, Hogancamp, Elias). $\mathfrak{sl}_N$ foam evaluation and stable homology of infinite twists, feeding the categorified Kirby-color problem.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Creutzig et al. (2024) on *A QFT for non-semisimple TQFT* ([DOI](https://doi.org/10.4310/atmp.2024.v28.n1.a4)); and Hayden et al. (2024) on *Khovanov homology and exotic surfaces in the 4-ball* ([DOI](https://doi.org/10.1515/crelle-2024-0001)).
 
 ## 8. Future Work
 
@@ -123,6 +126,8 @@ Required: a single construction that (a) accepts the Kirby color as a categorifi
 - **[SOTA / Recent]** Q. Ren, M. Willis. *Khovanov skein lasagna detects exotic 4-manifolds.* arXiv:2402.10452 (2024).
 - **[Survey]** M. Khovanov. *Categorifications from planar diagrammatics.* Japanese Journal of Mathematics 5 (2010), 153–181. [DOI](https://doi.org/10.1007/s11537-010-0925-x)
 - **[Survey]** V. G. Turaev. *Quantum Invariants of Knots and 3-Manifolds.* De Gruyter Studies in Mathematics 18, 3rd edition, 2016.
+- **[SOTA]** Thomas Creutzig, Tudor Dimofte, et al.. *A QFT for non-semisimple TQFT.* 2024. — [DOI](https://doi.org/10.4310/atmp.2024.v28.n1.a4)
+- **[SOTA]** Kyle Hayden, Isaac Sundberg. *Khovanov homology and exotic surfaces in the 4-ball.* 2024. — [DOI](https://doi.org/10.1515/crelle-2024-0001)
 
 ## 10. Worked Example / Concrete Special Case
 

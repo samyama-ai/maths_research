@@ -4,10 +4,11 @@ title: "Chang-Marshall Sharp Exponential Inequality Extremals"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Chang-Marshall Sharp Exponential Inequality Extremals
@@ -101,17 +102,17 @@ Missing: (i) a rigorous proof that *every* concentrating maximizing sequence has
 
 ## 9. Key References
 
-- **[Foundational]** S.-Y. A. Chang and D. E. Marshall. *On a sharp inequality concerning the Dirichlet integral.* American Journal of Mathematics, 107 (1985), 1015–1033.
+- **[Foundational]** S.-Y. A. Chang and D. E. Marshall. *On a sharp inequality concerning the Dirichlet integral.* American Journal of Mathematics, 107 (1985), 1015–1033. [DOI](https://doi.org/10.2307/2374345)
 - **[Foundational]** J. Moser. *A sharp form of an inequality by N. Trudinger.* Indiana University Mathematics Journal, 20 (1971), 1077–1092.
-- **[Foundational]** N. S. Trudinger. *On imbeddings into Orlicz spaces and some applications.* Journal of Mathematics and Mechanics, 17 (1967), 473–483.
+- **[Foundational]** N. S. Trudinger. *On imbeddings into Orlicz spaces and some applications.* Journal of Mathematics and Mechanics, 17 (1967), 473–483. [DOI](https://doi.org/10.1512/iumj.1968.17.17028)
 - **[Foundational]** D. E. Marshall. *A new proof of a sharp inequality concerning the Dirichlet integral.* Arkiv för Matematik, 27 (1989), 131–137.
 - **[SOTA / Method]** L. Carleson and S.-Y. A. Chang. *On the existence of an extremal function for an inequality of J. Moser.* Bulletin des Sciences Mathématiques, 110 (1986), 113–127.
 - **[SOTA]** M. Flucher. *Extremal functions for the Trudinger–Moser inequality in 2 dimensions.* Commentarii Mathematici Helvetici, 67 (1992), 471–497.
 - **[SOTA]** K.-C. Lin. *Extremal functions for Moser's inequality.* Transactions of the American Mathematical Society, 348 (1996), 2663–2671.
-- **[SOTA]** W. Beckner. *Sharp Sobolev inequalities on the sphere and the Moser–Trudinger inequality.* Annals of Mathematics, 138 (1993), 213–242.
+- **[SOTA]** W. Beckner. *Sharp Sobolev inequalities on the sphere and the Moser–Trudinger inequality.* Annals of Mathematics, 138 (1993), 213–242. [DOI](https://doi.org/10.2307/2946638)
 - **[Related]** D. R. Adams. *A sharp inequality of J. Moser for higher order derivatives.* Annals of Mathematics, 128 (1988), 385–398.
 - **[Background]** P. L. Duren. *Univalent Functions.* Grundlehren der mathematischen Wissenschaften 259, Springer, 1983. (Lebedev–Milin inequalities, Ch. 5.)
-- **[Survey]** S.-Y. A. Chang. *Non-linear Elliptic Equations in Conformal Geometry.* Zurich Lectures in Advanced Mathematics, European Mathematical Society, 2004.
+- **[Survey]** S.-Y. A. Chang. *Non-linear Elliptic Equations in Conformal Geometry.* Zurich Lectures in Advanced Mathematics, European Mathematical Society, 2004. [DOI](https://doi.org/10.4171/006)
 
 ## 10. Worked Example / Concrete Special Case
 

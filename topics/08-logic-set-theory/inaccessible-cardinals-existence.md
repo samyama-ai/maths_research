@@ -4,10 +4,11 @@ title: "Inaccessible Cardinals Existence"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Inaccessible Cardinals Existence
@@ -95,13 +96,15 @@ The precise barrier is that IC is a $\Sigma_2$ statement about $V$ with no reduc
 
 Reflection schemas provable in ZFC (Lévy) reflect only *first-order* formulas one at a time; the step to reflecting the *satisfaction relation* is exactly the step that produces an inaccessible, and it is precisely the step ZFC cannot take.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Inner model program (Woodin; Steel; Schindler; Sargsyan; Jensen).** Ultimate-$L$ aims at a canonical inner model absorbing all known large cardinals; if the Ultimate-$L$ conjecture holds, large-cardinal axioms including IC gain strong extrinsic justification through a single canonical picture of $V$. *(frontier — verify)*
 - **Reflection and structural principles (Bagaria, Barcelona; Koellner, Harvard).** $C^{(n)}$-cardinals and higher-order reflection principles (Bagaria, *Archive for Mathematical Logic* 51, 2012) recast the hierarchy as an ascending sequence of reflection strengths, with IC as the first genuine level.
 - **Multiverse views (Hamkins, Oxford/Notre Dame; Väänänen, Helsinki).** On the multiverse picture the question "does an inaccessible exist?" is not determinate; it is replaced by the study of which universes have them. Väänänen's second-order/internal-categoricity work bears directly on Zermelo's quasi-categoricity reading.
 - **Reverse mathematics of Grothendieck machinery (McLarty, Case Western).** Ongoing formalization work continues to push universe-free foundations for algebraic geometry, with proof assistants (Lean's mathlib, Coq/UniMath) making the elimination checkable rather than programmatic.
 - **Set-theoretic geology and forcing axioms (Viale, Turin; Asperó–Schindler).** The 2021 proof that $\mathrm{MM}^{++}\Rightarrow(*)$ has renewed interest in whether forcing axioms give a preferred theory of $H_{\omega_2}$; their large-cardinal cost sits far above IC.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Barton (2024) on *Iterative Conceptions of Set* ([DOI](https://doi.org/10.1017/9781009227223)).
 
 ## 8. Future Work
 
@@ -116,18 +119,19 @@ Reflection schemas provable in ZFC (Lévy) reflect only *first-order* formulas o
 - **[Foundational]** E. Zermelo. *Über Grenzzahlen und Mengenbereiche: Neue Untersuchungen über die Grundlagen der Mengenlehre.* Fundamenta Mathematicae 16 (1930), 29–47.
 - **[Foundational]** W. Sierpiński, A. Tarski. *Sur une propriété caractéristique des nombres inaccessibles.* Fundamenta Mathematicae 15 (1930), 292–300.
 - **[Foundational]** J. C. Shepherdson. *Inner models for set theory — Part II / Part III.* Journal of Symbolic Logic 17 (1952), 225–237; 18 (1953), 145–167.
-- **[Foundational]** R. M. Solovay. *A model of set-theory in which every set of reals is Lebesgue measurable.* Annals of Mathematics 92 (1970), 1–56.
-- **[SOTA / Recent]** S. Shelah. *Can you take Solovay's inaccessible away?* Israel Journal of Mathematics 48 (1984), 1–47.
-- **[SOTA / Recent]** C. McLarty. *What does it take to prove Fermat's Last Theorem? Grothendieck and the logic of number theory.* Bulletin of Symbolic Logic 16 (2010), 359–377.
-- **[SOTA / Recent]** C. McLarty. *The large structures of Grothendieck founded on finite-order arithmetic.* Review of Symbolic Logic 13 (2020), 296–325.
+- **[Foundational]** R. M. Solovay. *A model of set-theory in which every set of reals is Lebesgue measurable.* Annals of Mathematics 92 (1970), 1–56. [DOI](https://doi.org/10.2307/1970696)
+- **[SOTA / Recent]** S. Shelah. *Can you take Solovay's inaccessible away?* Israel Journal of Mathematics 48 (1984), 1–47. [DOI](https://doi.org/10.1007/bf02760522)
+- **[SOTA / Recent]** C. McLarty. *What does it take to prove Fermat's Last Theorem? Grothendieck and the logic of number theory.* Bulletin of Symbolic Logic 16 (2010), 359–377. [DOI](https://doi.org/10.2178/bsl/1286284558)
+- **[SOTA / Recent]** C. McLarty. *The large structures of Grothendieck founded on finite-order arithmetic.* Review of Symbolic Logic 13 (2020), 296–325. [DOI](https://doi.org/10.1017/s1755020319000340)
 - **[SOTA / Recent]** J. Bagaria. *$C^{(n)}$-cardinals.* Archive for Mathematical Logic 51 (2012), 213–240.
-- **[SOTA / Recent]** J. D. Hamkins. *The set-theoretic multiverse.* Review of Symbolic Logic 5 (2012), 416–449.
+- **[SOTA / Recent]** J. D. Hamkins. *The set-theoretic multiverse.* Review of Symbolic Logic 5 (2012), 416–449. [DOI](https://doi.org/10.1017/s1755020311000359)
 - **[Survey]** A. Kanamori. *The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings.* 2nd ed., Springer, 2003.
 - **[Survey]** T. Jech. *Set Theory: The Third Millennium Edition.* Springer, 2003.
-- **[Survey]** F. R. Drake. *Set Theory: An Introduction to Large Cardinals.* North-Holland, 1974.
-- **[Survey]** P. Maddy. *Believing the Axioms, I.* Journal of Symbolic Logic 53 (1988), 481–511.
-- **[Survey]** M. Foreman, A. Kanamori (eds.). *Handbook of Set Theory.* Springer, 2010.
+- **[Survey]** F. R. Drake. *Set Theory: An Introduction to Large Cardinals.* North-Holland, 1974. [DOI](https://doi.org/10.1016/s0049-237x(08)x7091-0)
+- **[Survey]** P. Maddy. *Believing the Axioms, I.* Journal of Symbolic Logic 53 (1988), 481–511. [DOI](https://doi.org/10.2307/2274520)
+- **[Survey]** M. Foreman, A. Kanamori (eds.). *Handbook of Set Theory.* Springer, 2010. [DOI](https://doi.org/10.1007/978-1-4020-5764-9)
 - **[Context]** M. Artin, A. Grothendieck, J.-L. Verdier. *Théorie des topos et cohomologie étale des schémas (SGA 4), Tome 1*, Appendix "Univers" by N. Bourbaki. Lecture Notes in Mathematics 269, Springer, 1972.
+- **[SOTA]** Neil Alexander Barton. *Iterative Conceptions of Set.* 2024. — [DOI](https://doi.org/10.1017/9781009227223)
 
 ## 10. Worked Example / Concrete Special Case
 

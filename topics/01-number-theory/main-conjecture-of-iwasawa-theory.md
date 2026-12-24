@@ -4,10 +4,11 @@ title: "Main Conjecture of Iwasawa Theory"
 topic: 01-number-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Main Conjecture of Iwasawa Theory
@@ -76,13 +77,15 @@ The precise mathematical boundary defining the "open" parts of Iwasawa theory li
 
 While the $GL_1$ (Dirichlet characters) and $GL_2$ (elliptic curves, modular forms) cases are largely considered solved for ordinary primes, the gap remains for higher-dimensional representations (e.g., Abelian surfaces not isogenous to products of elliptic curves, higher-weight Siegel modular forms) and for non-ordinary (supersingular) settings across these higher-rank groups. To fully resolve the generalized conjecture, mathematics requires the construction of "higher rank Euler systems" or a novel application of the $p$-adic Langlands correspondence that bypasses Euler systems entirely.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Current research is heavily focused on the construction of **Higher Rank Euler Systems** and **Euler bipartite systems**. Groups centered around Loeffler, Zerbes, and their collaborators are systematically building Euler systems for $GSp(4)$ and $U(2,2)$ by utilizing the geometry of Shimura varieties and Beilinson-Flach elements.
 
 Another major school of thought is attempting to fuse the $p$-adic Langlands program with Iwasawa theory. Researchers are using local-global compatibility in the $p$-adic Langlands program to deduce divisibilities in the Iwasawa Main Conjecture for $U(n)$ without having to construct explicit global Euler systems.
 
 Additionally, the frontier involves proving the ETNC for arbitrary motives. Recent preprints are exploring the usage of perfectoid spaces and prismatization (Bhatt-Scholze) to construct integral models of $p$-adic $L$-functions that could bridge the characteristic ideal gap for wildly ramified motives. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Fukaya et al. (2024) on *On conjectures of Sharifi* ([DOI](https://doi.org/10.1215/21562261-2023-0018)); and Jacinto et al. (2025) on *An introduction to p-adic L-functions* ([DOI](https://doi.org/10.2140/ent.2025.4.101)).
 
 ## 8. Future Work
 
@@ -98,7 +101,9 @@ Leading mathematicians suggest the following pathways:
 - **[SOTA / Recent]** Kakde, M. *The main conjecture of Iwasawa theory for totally real fields.* Inventiones mathematicae, 2013. [DOI](https://doi.org/10.1007/s00222-012-0436-x)
 - **[SOTA / Recent]** Skinner, C., & Urban, E. *The Iwasawa main conjectures for $GL_2$.* Inventiones mathematicae, 2014.
 - **[Survey]** Coates, J., & Sujatha, R. *Cyclotomic Fields and Zeta Values.* Springer Monographs in Mathematics, 2006. [DOI](https://doi.org/10.1007/978-3-540-33069-1)
-- **[Survey]** Greenberg, R. *Iwasawa Theory - Past and Present.* Advanced Studies in Pure Mathematics, 2000.
+- **[Survey]** Greenberg, R. *Iwasawa Theory - Past and Present.* Advanced Studies in Pure Mathematics, 2000. [DOI](https://doi.org/10.2969/aspm/03010335)
+- **[SOTA]** Takako Fukaya, Kazuya Katô. *On conjectures of Sharifi.* 2024. — [DOI](https://doi.org/10.1215/21562261-2023-0018)
+- **[SOTA]** Joaquín Rodrigues Jacinto, Chris Williams. *An introduction to p-adic L-functions.* 2025. — [DOI](https://doi.org/10.2140/ent.2025.4.101)
 
 ## 10. Worked Example / Concrete Special Case
 

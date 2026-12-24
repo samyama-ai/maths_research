@@ -4,10 +4,11 @@ title: "Gelfond Conjecture"
 topic: 05-analysis
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Gelfond's Sum of Digits Conjecture
@@ -85,12 +86,14 @@ The mathematical barrier was crossed by Mauduit and Rivat via the invention of t
 
 This truncation acted as a powerful algebraic smoothing operator. By applying a double large sieve inequality and expressing the truncated digital functions via discrete Fourier transforms on the cyclic group $\mathbb{Z}/q^\lambda\mathbb{Z}$, they successfully decoupled the bilinear variables, achieving the required exponential decay.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 With the primary conjectures solved, current research centers on multidimensional generalizations, structural bounds, and related sequences:
 - **Möbius Disjointness:** Peter Sarnak's conjecture states that the Möbius function $\mu(n)$ is disjoint from zero-entropy dynamical systems. Modulo 2, $e(s_2(n)/2) = (-1)^{s_2(n)}$, which is the classic Thue-Morse sequence. The fact that $\sum_{n \le x} \mu(n) (-1)^{s_2(n)} = o(x)$ is a direct corollary of the Mauduit-Rivat machinery. Modern research focuses on pushing the error term to a polynomial power saving $O(x^{1-\delta})$. *(frontier — verify)*
 - **Zeckendorf Expansions:** Expanding the theorems beyond fixed-integer bases to linear recurrent numeration systems, such as Ostrowski numeration and Zeckendorf (Fibonacci) expansions. Recent work by S. Müllner has successfully imported Type II sum techniques into these non-standard digital frameworks.
 - **Missing Digits:** While Gelfond focused on the sum of digits, James Maynard's recent breakthrough on primes with restricted digits (e.g., primes containing no '7' in base 10) utilizes different methods (Markov chains and geometry of numbers). Synthesizing Maynard's geometric sieve with Mauduit and Rivat's harmonic analysis remains highly active.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Swaenepoel (2025) on *Squares with a positive proportion of preassigned digits* ([DOI](https://doi.org/10.1007/s00208-025-03253-z)).
 
 ## 8. Future Work
 
@@ -105,6 +108,7 @@ Leading mathematicians have outlined several immediate pathways to extend the Ge
 - **[SOTA / Recent]** Mauduit, C., & Rivat, J. *La somme des chiffres des carrés.* Acta Mathematica, 2009. [DOI](https://doi.org/10.1007/s11511-009-0040-0)
 - **[SOTA / Recent]** Mauduit, C., & Rivat, J. *Sur les chiffres des nombres premiers.* Annals of Mathematics, 2010.
 - **[SOTA / Recent]** Drmota, M., Mauduit, C., & Rivat, J. *The sum-of-digits function of polynomial sequences.* Journal of the European Mathematical Society, 2012. [DOI](https://doi.org/10.1112/jlms/jdr003)
+- **[SOTA]** Cathy Swaenepoel. *Squares with a positive proportion of preassigned digits.* 2025. — [DOI](https://doi.org/10.1007/s00208-025-03253-z)
 
 ## 10. Worked Example / Concrete Special Case
 

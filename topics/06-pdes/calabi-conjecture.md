@@ -4,10 +4,11 @@ title: "Calabi Conjecture"
 topic: 06-pdes
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Calabi Conjecture
@@ -96,13 +97,15 @@ For the original conjecture there is no gap: Yau's estimates close the continuit
 - **Regularity gap in degenerate classes.** Solutions in big classes are smooth off a proper analytic subset; the exact structure of the singular set, and whether such singular spaces are always Gromov–Hausdorff limits of smooth Calabi–Yau metrics, is only partly settled.
 - **Torsion gap.** No analogue of the $C^2$ estimate exists for the full Strominger system with general anomaly-cancellation data. Existence for general non-Kähler threefolds with holomorphic $(3,0)$-form is open.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Pluripotential-free $L^\infty$ estimates** — Guo, Phong, Song, Sturm, Tong: an auxiliary-Monge–Ampère comparison technique giving uniform bounds for wide families of fully nonlinear equations, including Hessian equations and degenerating families. Now a standard tool; parabolic and Hermitian extensions active. *(frontier — verify current scope of the parabolic case.)*
 - **Collapsing and metric limits** — Tosatti, Zhang, Hein, Sun, Székelyhidi: behavior of Ricci-flat metrics as the Kähler class degenerates to a fibration class (SYZ collapse), semiflat approximations, non-collapsed singularity models.
 - **Non-Kähler geometry** — Fu, Yau, Phong, Picard, Zhang: the Anomaly flow, whose stationary points solve the Strominger system.
 - **Singular Calabi–Yau spaces** — Eyssidieux–Guedj–Zeriahi framework combined with the minimal model program; klt pairs, orbifold and conical Kähler–Einstein metrics.
 - **Groups** — Harvard / Tsinghua YMSC (Yau), Columbia (Phong), Northwestern (Tosatti, Weinkove), Stony Brook and the Simons Center (Sun, Donaldson), Grenoble–Toulouse (Guedj, Zeriahi), Northwestern/Chicago (Székelyhidi).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Guo et al. (2024) on *On L^\infty estimates for fully non-linear partial differential equations* ([DOI](https://doi.org/10.4007/annals.2024.200.1.6)); and Guedj et al. (2025) on *Kähler families of Green’s functions* ([DOI](https://doi.org/10.5802/jep.291)).
 
 ## 8. Future Work
 
@@ -123,9 +126,11 @@ For the original conjecture there is no gap: Yau's estimates close the continuit
 - **[SOTA]** V. Tosatti, B. Weinkove. *The complex Monge–Ampère equation on compact Hermitian manifolds.* Journal of the American Mathematical Society **23** (2010), 1187–1195.
 - **[SOTA / Recent]** B. Guo, D. H. Phong, F. Tong. *On $L^\infty$ estimates for complex Monge–Ampère equations.* Annals of Mathematics **198** (2023), 393–418. [DOI](https://doi.org/10.4007/annals.2023.198.1.4)
 - **[Recent]** J.-X. Fu, S.-T. Yau. *The theory of superstring with flux on non-Kähler manifolds and the complex Monge–Ampère equation.* Journal of Differential Geometry **78** (2008), 369–428. [DOI](https://doi.org/10.4310/jdg/1207834550)
-- **[Survey]** D. D. Joyce. *Compact Manifolds with Special Holonomy.* Oxford University Press, 2000.
+- **[Survey]** D. D. Joyce. *Compact Manifolds with Special Holonomy.* Oxford University Press, 2000. [DOI](https://doi.org/10.1093/oso/9780198506010.001.0001)
 - **[Survey]** V. Guedj, A. Zeriahi. *Degenerate Complex Monge–Ampère Equations.* EMS Tracts in Mathematics 26, European Mathematical Society, 2017. [DOI](https://doi.org/10.4171/167)
 - **[Survey]** G. Székelyhidi. *An Introduction to Extremal Kähler Metrics.* Graduate Studies in Mathematics 152, American Mathematical Society, 2014.
+- **[SOTA]** Bin Guo, D. H. Phong. *On L^\infty estimates for fully non-linear partial differential equations.* 2024. — [DOI](https://doi.org/10.4007/annals.2024.200.1.6)
+- **[SOTA]** Vincent Guedj, Tat Dat Tô. *Kähler families of Green’s functions.* 2025. — [DOI](https://doi.org/10.5802/jep.291)
 
 ## 10. Worked Example / Concrete Special Case
 

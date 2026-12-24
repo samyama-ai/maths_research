@@ -4,10 +4,11 @@ title: "Faithfulness of the Burau Representation for Braid Groups"
 topic: 04-topology
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Faithfulness of the Burau Representation for Braid Groups
@@ -96,13 +97,15 @@ The exact barrier is a rank/geometry mismatch. All unfaithfulness proofs need at
 1. constructing a curve configuration in $D_4$ with vanishing fork–noodle pairing that is not homotopically trivial, or
 2. proving that vanishing pairing in $D_4$ forces triviality — i.e. that the Burau intersection pairing is a complete invariant of mapping classes on $4$ punctures.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Homological / categorified approaches.** Groups working on homological braid representations (Bigelow-style fork–noodle calculus, Ito's work relating kernels to knot polynomials in Japan, and the quantum-topology community around $\mathcal{L}_n$ and its specializations) study how faithfulness degenerates as the Lawrence–Krammer parameter $q\to 1$. The hope is an exact criterion for what $\mathcal{L}_4$ sees and $\beta_4$ does not *(frontier — verify)*.
 - **Jones-unknotting connection.** Because Bigelow's implication makes $\ker\beta_4\neq1$ a source of a nontrivial knot with trivial Jones polynomial, and because extensive computation (millions of knots) has found none, the community's working expectation has shifted toward **$\beta_4$ being faithful** *(frontier — verify; this is a heuristic, not a theorem)*.
 - **Computational certification.** Enumeration in $B_4$ using Garside normal form plus matrix filtering over $\mathbb{F}_p[t]/(f)$ to reject non-kernel candidates cheaply; reported searches now cover all Garside-normal-form words up to modest canonical length with no kernel element *(frontier — verify exact bound)*.
 - **Structure of the image.** Follow-ups to Cooper–Long attempt presentations of $\beta_4(B_4)$ over $\mathbb{Z}[t^{\pm1}]$ or over $\mathbb{Z}/4$, $\mathbb{Z}/3$ reductions.
 - **Related specializations.** Faithfulness and image-arithmeticity for the Burau representation at roots of unity (Squier form signature, Deligne–Mostow lattices) remains an active adjacent industry, feeding techniques back to the generic-$t$ question.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Morier-Genoud et al. (2024) on *Burau Representation of Braid Groups andq-Rationals* ([DOI](https://doi.org/10.1093/imrn/rnad318)); and Dlugie (2024) on *The Burau representation and shapes of polyhedra* ([DOI](https://doi.org/10.2140/agt.2024.24.2787)).
 
 ## 8. Future Work
 
@@ -117,17 +120,19 @@ The exact barrier is a rank/geometry mismatch. All unfaithfulness proofs need at
 - **[Foundational]** W. Burau. *Über Zopfgruppen und gleichsinnig verdrillte Verkettungen.* Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg, 11:179–186, 1935.
 - **[Foundational]** W. Magnus and A. Peluso. *On a theorem of V. I. Arnol'd.* Communications on Pure and Applied Mathematics, 22:683–692, 1969.
 - **[Foundational]** J. S. Birman. *Braids, Links, and Mapping Class Groups.* Annals of Mathematics Studies 82, Princeton University Press, 1974.
-- **[Structure]** C. C. Squier. *The Burau representation is unitary.* Proceedings of the American Mathematical Society, 90(2):199–202, 1984.
+- **[Structure]** C. C. Squier. *The Burau representation is unitary.* Proceedings of the American Mathematical Society, 90(2):199–202, 1984. [DOI](https://doi.org/10.1090/s0002-9939-1984-0727232-8)
 - **[SOTA]** J. A. Moody. *The Burau representation of the braid group $B_n$ is unfaithful for large $n$.* Bulletin of the American Mathematical Society, 25(2):379–384, 1991.
 - **[SOTA]** D. D. Long and M. Paton. *The Burau representation is not faithful for $n\ge 6$.* Topology, 32(2):439–447, 1993.
-- **[SOTA]** S. Bigelow. *The Burau representation is not faithful for $n=5$.* Geometry & Topology, 3:397–404, 1999.
+- **[SOTA]** S. Bigelow. *The Burau representation is not faithful for $n=5$.* Geometry & Topology, 3:397–404, 1999. [DOI](https://doi.org/10.2140/gt.1999.3.397)
 - **[Structure]** D. Cooper and D. D. Long. *A presentation for the image of Burau(4)$\otimes\mathbb{Z}_2$.* Inventiones Mathematicae, 127(3):535–570, 1997.
-- **[Linearity]** S. Bigelow. *Braid groups are linear.* Journal of the American Mathematical Society, 14(2):471–486, 2001.
-- **[Linearity]** D. Krammer. *Braid groups are linear.* Annals of Mathematics, 155(1):131–156, 2002.
+- **[Linearity]** S. Bigelow. *Braid groups are linear.* Journal of the American Mathematical Society, 14(2):471–486, 2001. [DOI](https://doi.org/10.2307/3062152)
+- **[Linearity]** D. Krammer. *Braid groups are linear.* Annals of Mathematics, 155(1):131–156, 2002. [DOI](https://doi.org/10.2307/3062152)
 - **[Consequence]** S. Bigelow. *Does the Jones polynomial detect unknottedness?* Experimental Mathematics, 11(4):493–505, 2002.
 - **[Recent]** T. Ito. *A kernel of a braid group representation yields a knot with trivial knot polynomials.* Mathematische Zeitschrift, 280:347–353, 2015.
-- **[Recent]** A. Beridze and P. Traczyk. *Burau representation for $n=4$.* Journal of Knot Theory and Its Ramifications, 2019.
+- **[Recent]** A. Beridze and P. Traczyk. *Burau representation for $n=4$.* Journal of Knot Theory and Its Ramifications, 2019. [DOI](https://doi.org/10.1142/s0218216518400023)
 - **[Survey]** J. S. Birman and T. E. Brendle. *Braids: a survey.* In: Handbook of Knot Theory (W. Menasco, M. Thistlethwaite, eds.), Elsevier, 2005, pp. 19–103.
+- **[SOTA]** Sophie Morier-Genoud, Valentin Ovsienko, А. П. Веселов. *Burau Representation of Braid Groups andq-Rationals.* 2024. — [DOI](https://doi.org/10.1093/imrn/rnad318)
+- **[SOTA]** Ethan Dlugie. *The Burau representation and shapes of polyhedra.* 2024. — [DOI](https://doi.org/10.2140/agt.2024.24.2787)
 
 ## 10. Worked Example / Concrete Special Case
 

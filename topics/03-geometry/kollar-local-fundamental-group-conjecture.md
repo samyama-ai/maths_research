@@ -4,10 +4,11 @@ title: "Kollar's Conjecture on Local Fundamental Groups"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kollár's Conjecture on Local Fundamental Groups
@@ -81,12 +82,14 @@ Proven: the klt case in all dimensions, and the full lc case only in dimension $
 
 The obstruction is that the extension is not known to split, and the strata monodromy acting on $H_1$ of the $\mathbb{Z}^{2k}$-parts is only known to be quasi-unipotent up to finite index in dimension $\le 3$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 * **Braun, Filipazzi, Moraga, Svaldi** and collaborators (Freiburg, EPFL, UCLA/Utah, Milano) continue the boundedness-of-complements approach; the effective Jordan constant $c(n)$ and the lc case are their stated targets. *(frontier — verify)* Recent work of Braun–Greb–Langlois–Moraga on reductive quotients of klt singularities gives structure theorems for klt germs with large automorphism groups.
 * **K-stability school** (Li, Liu, Xu, Zhuang): local volumes $\widehat{\mathrm{vol}}(x,X)$ satisfy $|\pi_1^{\mathrm{loc}}| \le n^n/\widehat{\mathrm{vol}}(x,X)$ for klt germs — a quantitative form of (C) whenever local volume is bounded below. Effective lower bounds on $\widehat{\mathrm{vol}}$ in terms of mld are the current bottleneck.
 * **Mixed and positive characteristic**: $F$-signature and perfectoid methods extending CST-type bounds to lc/log terminal singularities in char $p>0$ and to arithmetic families.
 * **Topology of links**: computation of dual complexes of lc degenerations, connecting to non-archimedean/Berkovich skeleta.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Braun et al. (2024) on *Reductive quotients of klt singularities* ([DOI](https://doi.org/10.1007/s00222-024-01280-2)); and Cai et al. (2025) on *Perfectoid signature, perfectoid Hilbert-Kunz multiplicity, and an application to local fundamental groups* ([DOI](https://doi.org/10.1007/s00222-025-01399-w)).
 
 ## 8. Future Work
 
@@ -101,15 +104,17 @@ The obstruction is that the extension is not known to split, and the strata mono
 - **[Foundational]** D. Mumford. *The topology of normal singularities of an algebraic surface and a criterion for simplicity.* Publ. Math. IHÉS 9 (1961), 5–22. [DOI](https://doi.org/10.1007/bf02698717)
 - **[Foundational]** E. Brieskorn. *Rationale Singularitäten komplexer Flächen.* Inventiones Mathematicae 4 (1968), 336–358.
 - **[Foundational]** J. Kollár. *Shafarevich maps and plurigenera of algebraic varieties.* Inventiones Mathematicae 113 (1993), 177–215. [DOI](https://doi.org/10.1007/bf01244307)
-- **[Foundational]** J. Kollár, S. Mori. *Birational Geometry of Algebraic Varieties.* Cambridge Tracts in Mathematics 134, Cambridge University Press, 1998.
+- **[Foundational]** J. Kollár, S. Mori. *Birational Geometry of Algebraic Varieties.* Cambridge Tracts in Mathematics 134, Cambridge University Press, 1998. [DOI](https://doi.org/10.1017/cbo9780511662560)
 - **[Survey]** J. Kollár. *Links of complex analytic singularities.* Surveys in Differential Geometry 18 (2013), 157–193. [DOI](https://doi.org/10.4310/sdg.2013.v18.n1.a4)
-- **[Survey]** J. Kollár. *Singularities of the Minimal Model Program.* Cambridge Tracts in Mathematics 200, Cambridge University Press, 2013.
+- **[Survey]** J. Kollár. *Singularities of the Minimal Model Program.* Cambridge Tracts in Mathematics 200, Cambridge University Press, 2013. [DOI](https://doi.org/10.1017/cbo9781139547895)
 - **[SOTA]** C. Xu. *Finiteness of algebraic fundamental groups.* Compositio Mathematica 150 (2014), 409–414. [DOI](https://doi.org/10.1112/s0010437x13007562)
 - **[SOTA]** D. Greb, S. Kebekus, T. Peternell. *Étale fundamental groups of Kawamata log terminal spaces, flat sheaves, and quotients of abelian varieties.* Duke Mathematical Journal 165 (2016), 1965–2004. [DOI](https://doi.org/10.1215/00127094-3450859)
 - **[SOTA]** G. Tian, C. Xu. *Finiteness of fundamental groups.* Compositio Mathematica 153 (2017), 257–273. [DOI](https://doi.org/10.1112/s0010437x16007867)
 - **[SOTA]** J. Carvajal-Rojas, K. Schwede, K. Tucker. *Fundamental groups of $F$-regular singularities via $F$-signature.* Annales Scientifiques de l'ENS 51 (2018), 993–1016. [DOI](https://doi.org/10.24033/asens.2370)
 - **[SOTA / Recent]** L. Braun. *The local fundamental group of a Kawamata log terminal singularity is finite.* Inventiones Mathematicae 226 (2021), 845–896. [DOI](https://doi.org/10.1007/s00222-021-01062-0)
 - **[SOTA / Recent]** L. Braun, S. Filipazzi, J. Moraga, R. Svaldi. *The Jordan property for local fundamental groups.* Geometry & Topology 26 (2022), 3819–3872. [DOI](https://doi.org/10.2140/gt.2022.26.283)
+- **[SOTA]** Lukas Braun, Daniel Greb, et al.. *Reductive quotients of klt singularities.* 2024. — [DOI](https://doi.org/10.1007/s00222-024-01280-2)
+- **[SOTA]** Hanlin Cai, Seungsu Lee, et al.. *Perfectoid signature, perfectoid Hilbert-Kunz multiplicity, and an application to local fundamental groups.* 2025. — [DOI](https://doi.org/10.1007/s00222-025-01399-w)
 
 ## 10. Worked Example / Concrete Special Case
 

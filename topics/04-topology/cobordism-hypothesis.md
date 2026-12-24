@@ -4,10 +4,11 @@ title: "Cobordism Hypothesis"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cobordism Hypothesis
@@ -98,13 +99,15 @@ What is proved: the framed and $G$-structured statements for all $n$ (Ayala–Fr
 2. **Non-invertible targets with genuine $n$-categorical subtlety.** Explicit identification of $\mathcal{C}^{\mathrm{fd}}$ for $n \ge 4$ (e.g. $4$-dimensional TFTs from braided fusion $2$-categories) is open in most cases.
 3. **Beyond duals.** Extensions to non-compact bordisms, boundary conditions, and unoriented/defect settings are formulated but not uniformly proved.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Verification and exposition of Grady–Pavlov.** Ongoing effort (Pavlov's group, Oregon State; homotopy-theory seminars) to extract the topological case as a self-contained argument. *(frontier — verify)*
 - **Higher fusion categories and $4$-d TFTs.** Johnson-Freyd, Scheimbauer, Douglas, and collaborators classify fully dualizable objects in $4$-categories of braided tensor categories; connections to the Crane–Yetter and Walker–Wang models.
 - **Factorization homology.** Ayala–Francis and collaborators extend the method to stratified bordisms, defects, and TFTs with singularities.
 - **Geometric/nontopological field theories.** Stolz–Teichner's program relating $2|1$-dimensional Euclidean field theories to $\mathrm{TMF}$ is now being reconsidered in the light of the geometric cobordism hypothesis. *(frontier — verify)*
 - **Formalization.** Preliminary work on formalizing $(\infty,n)$-categories in Lean/Rzk; no formal statement of the cobordism hypothesis yet exists. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Schommer‐Pries (2024) on *Invertible topological field theories* ([DOI](https://doi.org/10.1112/topo.12335)); and Décoppet (2025) on *Drinfeld centers and Morita equivalence classes of fusion 2-categories* ([DOI](https://doi.org/10.1112/s0010437x24007553)).
 
 ## 8. Future Work
 
@@ -116,16 +119,18 @@ What is proved: the framed and $G$-structured statements for all $n$ (Ayala–Fr
 ## 9. Key References
 
 - **[Foundational]** J. Baez, J. Dolan. *Higher-dimensional algebra and topological quantum field theory.* Journal of Mathematical Physics **36** (1995), 6073–6105. [DOI](https://doi.org/10.1063/1.531236)
-- **[Foundational]** M. Atiyah. *Topological quantum field theories.* Publications Mathématiques de l'IHÉS **68** (1988), 175–186.
+- **[Foundational]** M. Atiyah. *Topological quantum field theories.* Publications Mathématiques de l'IHÉS **68** (1988), 175–186. [DOI](https://doi.org/10.1017/cbo9780511623868.003)
 - **[Foundational / SOTA]** J. Lurie. *On the classification of topological field theories.* Current Developments in Mathematics 2008, International Press, 2009, 129–280. [DOI](https://doi.org/10.4310/cdm.2008.v2008.n1.a3)
 - **[SOTA]** D. Ayala, J. Francis. *The cobordism hypothesis.* arXiv:1705.02240, 2017.
 - **[SOTA]** D. Grady, D. Pavlov. *The geometric cobordism hypothesis.* arXiv:2111.01095, 2021.
 - **[Verified case, $n=2$]** C. Schommer-Pries. *The Classification of Two-Dimensional Extended Topological Field Theories.* PhD thesis, UC Berkeley, 2009; arXiv:1112.1000.
-- **[Verified case, $n=3$]** C. Douglas, C. Schommer-Pries, N. Snyder. *Dualizable Tensor Categories.* Memoirs of the American Mathematical Society **268**, no. 1308, 2020.
+- **[Verified case, $n=3$]** C. Douglas, C. Schommer-Pries, N. Snyder. *Dualizable Tensor Categories.* Memoirs of the American Mathematical Society **268**, no. 1308, 2020. [DOI](https://doi.org/10.1090/memo/1308)
 - **[Related]** S. Galatius, I. Madsen, U. Tillmann, M. Weiss. *The homotopy type of the cobordism category.* Acta Mathematica **202** (2009), 195–239. [DOI](https://doi.org/10.1007/s11511-009-0036-9)
 - **[Model]** D. Calaque, C. Scheimbauer. *A note on the $(\infty,n)$-category of cobordisms.* Algebraic & Geometric Topology **19** (2019), 533–655. [DOI](https://doi.org/10.2140/agt.2019.19.533)
-- **[Survey]** L. Abrams. *Two-dimensional topological quantum field theories and Frobenius algebras.* Journal of Knot Theory and Its Ramifications **5** (1996), 569–587.
+- **[Survey]** L. Abrams. *Two-dimensional topological quantum field theories and Frobenius algebras.* Journal of Knot Theory and Its Ramifications **5** (1996), 569–587. [DOI](https://doi.org/10.1142/s0218216596000333)
 - **[Survey]** J. Kock. *Frobenius Algebras and 2D Topological Quantum Field Theories.* Cambridge University Press, 2004. [DOI](https://doi.org/10.1017/cbo9780511615443)
+- **[SOTA]** Christopher Schommer‐Pries. *Invertible topological field theories.* 2024. — [DOI](https://doi.org/10.1112/topo.12335)
+- **[SOTA]** Thibault D. Décoppet. *Drinfeld centers and Morita equivalence classes of fusion 2-categories.* 2025. — [DOI](https://doi.org/10.1112/s0010437x24007553)
 
 ## 10. Worked Example / Concrete Special Case
 

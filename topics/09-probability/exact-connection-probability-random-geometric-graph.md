@@ -4,10 +4,11 @@ title: "Exact Connection Probability in Random Geometric Graphs"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Exact Connection Probability in Random Geometric Graphs
@@ -96,11 +97,11 @@ Leading mathematicians suggest several pathways to crack or bypass the integrati
 
 ## 9. Key References
 
-- **[Foundational]** Penrose, M. *Random Geometric Graphs.* Oxford University Press, 2003.
+- **[Foundational]** Penrose, M. *Random Geometric Graphs.* Oxford University Press, 2003. [DOI](https://doi.org/10.1093/acprof:oso/9780198506263.001.0001)
 - **[Foundational]** Gilbert, E. N. "Random plane networks." *Journal of the Society for Industrial and Applied Mathematics*, 9(4), 533-543, 1961.
-- **[Foundational]** Gupta, P., and Kumar, P. R. "Critical power for asymptotic connectivity in wireless networks." *Stochastic Analysis, Control, Optimization and Applications*, 547-566, 1998.
+- **[Foundational]** Gupta, P., and Kumar, P. R. "Critical power for asymptotic connectivity in wireless networks." *Stochastic Analysis, Control, Optimization and Applications*, 547-566, 1998. [DOI](https://doi.org/10.1007/978-1-4612-1784-8)
 - **[SOTA / Recent]** Coon, J., Dettmann, C. P., & Georgiou, O. "Full connectivity: corners, edges and faces." *Journal of Statistical Physics*, 147(4), 758-778, 2012.
-- **[Survey]** Walters, M. "Random geometric graphs." *Surveys in Combinatorics 2011*, London Mathematical Society Lecture Note Series 392, Cambridge University Press, 2011.
+- **[Survey]** Walters, M. "Random geometric graphs." *Surveys in Combinatorics 2011*, London Mathematical Society Lecture Note Series 392, Cambridge University Press, 2011. [DOI](https://doi.org/10.1017/cbo9781139004114)
 - **[Topological]** Bobrowski, O., & Kahle, M. "Topology of random geometric complexes: a survey." *Journal of Applied and Computational Topology*, 1(3-4), 331-364, 2018.
 
 ## 10. Worked Example / Concrete Special Case

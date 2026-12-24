@@ -4,10 +4,11 @@ title: "Thurston Ending Lamination"
 topic: 05-analysis
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Thurston Ending Lamination Conjecture
@@ -122,7 +123,7 @@ For the classical statement of §1 there is **no gap**: the theorem is proved. T
 - **[Consequence]** H. Namazi, J. Souto. *Non-realizability and ending laminations: proof of the density conjecture.* Acta Mathematica 209 (2012), 323–395. [DOI](https://doi.org/10.1007/s11511-012-0088-0)
 - **[Consequence]** K. Ohshika. *Realising end invariants by limits of minimally parabolic, geometrically finite groups.* Geometry & Topology 15 (2011), 827–890. [DOI](https://doi.org/10.2140/gt.2011.15.827)
 - **[Survey]** A. Marden. *Hyperbolic Manifolds: An Introduction in 2 and 3 Dimensions.* Cambridge University Press, 2016.
-- **[Survey]** R. D. Canary. *Marden's tameness conjecture: history and applications.* In *Geometry, Analysis and Topology of Discrete Groups*, Higher Education Press / International Press, 2008.
+- **[Survey]** R. D. Canary. *Marden's tameness conjecture: history and applications.* In *Geometry, Analysis and Topology of Discrete Groups*, Higher Education Press / International Press, 2008. [arXiv:1008.0118](https://arxiv.org/abs/1008.0118)
 
 ## 10. Worked Example / Concrete Special Case
 

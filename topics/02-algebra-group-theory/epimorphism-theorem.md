@@ -4,10 +4,11 @@ title: "Epimorphism Theorem"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Epimorphism Theorem
@@ -94,13 +95,15 @@ Wanted: the case $n=3$, char $0$, $f$ arbitrary, given only that the single fibr
 
 The precise barrier: given $A = \mathbb{C}[X,Y,Z]$ and $f$ with $A/(f)\cong\mathbb{C}^{[2]}$, show that the generic fibre $A\otimes_{\mathbb{C}[f]}\mathbb{C}(f)$ is a polynomial ring in two variables over $\mathbb{C}(f)$ — i.e. that no exotic $\mathbb{C}(f)$-form of the affine plane occurs — and then descend from $\mathbb{C}(f)$ to $\mathbb{C}[f]$ using a DVR/patching criterion. Both halves are unsolved in general: the first is a $\mathbb{A}^2$-form recognition problem over a non-algebraically-closed field, the second is exactly where Sathaye's criterion's flatness hypotheses fail.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **ISI Kolkata (Gupta, Dutta, Das, and students).** Commutative-algebra attack on $\mathbb{A}^2$-fibrations over two-dimensional noetherian bases; results on families $b(X,Y)Z^n - a(X,Y)$ and on residual variables. This is the most systematic ongoing $n=3$ program.
 - **Western Michigan / Ottawa (Freudenburg, Daigle).** Locally nilpotent derivations and $\mathbb{G}_a$-actions: classify $f$ for which the kernel of some derivation contains $f$, and study Vénéreau-type polynomials as stable-but-perhaps-not variables.
 - **Dijon / Grenoble (Dubouloz and collaborators).** Affine-geometric side: $\mathbb{A}^1$- and $\mathbb{A}^2$-fibrations, Zariski cancellation, and exotic affine spaces; the same techniques that produced non-cancellative threefolds.
 - **Kaliman (Miami) and the topological school.** Extending fibre-wise criteria in $\mathbb{C}^3$ to cases where only generic fibres are controlled.
 - *(frontier — verify)* Periodic preprints claim rectification for new families in $\mathbb{A}^3$ or a determination of the status of $v_1$; none has been confirmed to settle the general $n=3$ case.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ghosh et al. (2026) on *On Embedding of Linear Hypersurfaces* ([DOI](https://doi.org/10.1007/s00031-026-09998-4)); and Kraft et al. (2025) on *Automorphism groups of affine varieties and their Lie algebras* ([DOI](https://doi.org/10.1090/conm/830/16564)).
 
 ## 8. Future Work
 
@@ -117,7 +120,7 @@ The precise barrier: given $A = \mathbb{C}[X,Y,Z]$ and $f$ with $A/(f)\cong\math
 - **[Foundational]** H. W. E. Jung. *Über ganze birationale Transformationen der Ebene.* J. reine angew. Math. **184** (1942), 161–174. [DOI](https://doi.org/10.1515/crll.1942.184.161)
 - **[Foundational]** W. van der Kulk. *On polynomial rings in two variables.* Nieuw Archief voor Wiskunde (3) **1** (1953), 33–41.
 - **[Foundational]** M. Nagata. *On Automorphism Group of $k[x,y]$.* Lectures in Mathematics 5, Kinokuniya, Tokyo, 1972.
-- **[Structural]** A. Sathaye. *On linear planes.* Proceedings of the American Mathematical Society **56** (1976), 1–7.
+- **[Structural]** A. Sathaye. *On linear planes.* Proceedings of the American Mathematical Society **56** (1976), 1–7. [DOI](https://doi.org/10.1090/s0002-9939-1976-0409472-6)
 - **[Structural]** P. Russell. *Simple birational extensions of two dimensional affine rational domains.* Compositio Mathematica **33** (1976), 197–208.
 - **[Structural]** A. Sathaye. *Polynomial ring in two variables over a DVR: a criterion.* Inventiones Mathematicae **74** (1983), 159–168.
 - **[Structural]** S. M. Bhatwadekar and A. K. Dutta. *Linear planes over a discrete valuation ring.* Journal of Algebra **166** (1994), 393–405. [DOI](https://doi.org/10.1006/jabr.1994.1159)
@@ -128,7 +131,9 @@ The precise barrier: given $A = \mathbb{C}[X,Y,Z]$ and $f$ with $A/(f)\cong\math
 - **[SOTA]** G. Freudenburg. *The Vénéreau polynomials relative to $\mathbb{C}^*$-fibrations and stable coordinates.* In *Affine Algebraic Geometry*, Contemporary Mathematics, AMS, 2005.
 - **[Survey]** H. Kraft. *Challenging problems on affine $n$-space.* Séminaire Bourbaki 1994/95, Exp. 802, Astérisque **237** (1996), 295–317.
 - **[Survey]** A. van den Essen. *Polynomial Automorphisms and the Jacobian Conjecture.* Progress in Mathematics 190, Birkhäuser, 2000. [DOI](https://doi.org/10.2307/3621827)
-- **[Survey]** G. Freudenburg. *Algebraic Theory of Locally Nilpotent Derivations.* 2nd ed., Encyclopaedia of Mathematical Sciences 136, Springer, 2017.
+- **[Survey]** G. Freudenburg. *Algebraic Theory of Locally Nilpotent Derivations.* 2nd ed., Encyclopaedia of Mathematical Sciences 136, Springer, 2017. [DOI](https://doi.org/10.1007/978-3-662-55350-3)
+- **[SOTA]** Parnashree Ghosh, Neena Gupta, Ananya Pal. *On Embedding of Linear Hypersurfaces.* 2026. — [DOI](https://doi.org/10.1007/s00031-026-09998-4)
+- **[SOTA]** Hanspeter Kraft, Mikhail Grigor'evich Zaidenberg. *Automorphism groups of affine varieties and their Lie algebras.* 2025. — [DOI](https://doi.org/10.1090/conm/830/16564)
 
 ## 10. Worked Example / Concrete Special Case
 

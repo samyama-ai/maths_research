@@ -4,10 +4,11 @@ title: "Moonshine Conjecture"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Moonshine Conjecture
@@ -87,13 +88,15 @@ Proven: for each $g\in\mathbb{M}$, $T_g$ *coincides with* a specified genus-zero
 
 The precise missing step is a proof that the orbifold $V/\langle g\rangle$ is again isomorphic to $V^\natural$ (or has controlled character), for all $g$, without invoking the classification table. That in turn requires the FLM uniqueness conjecture, whose own gap is the classification of holomorphic $c=24$ VOAs with vanishing weight-one space.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Uniqueness of $V^\natural$.** Programs of Höhn, Möller, Scheithauer and collaborators extend orbifold and lattice-genus methods to the $V_1 = 0$ case; partial reductions to controlling $\mathbb{Z}_p$-orbifolds for small $p$ *(frontier — verify)*.
 - **Rademacher sums and 3d gravity.** Duncan–Frenkel's proposal that $T_g$ is a regularized Poincaré series over $\Gamma_g$ recasts genus zero as convergence/optimal-growth; connected to Witten's extremal CFT and to the modular bootstrap.
 - **Umbral/K3 geometry.** Cheng, Duncan, Harvey, Taormina, Wendland: symmetry-surfing constructions aiming at an $M_{24}$-module from K3 sigma-model moduli.
 - **Moonshine beyond the Monster.** O'Nan and Thompson moonshine linked to arithmetic of quadratic fields and class numbers (Duncan–Mertens–Ono); active work on divisibility of class numbers via moonshine coefficients.
 - **Groups:** Rutgers/Emory (Ono, Griffin), Imperial/Academia Sinica (Cheng), Case Western (Duncan), Kyoto/IPMU, TU Darmstadt (Scheithauer), and the Tsukuba/Carnahan program on generalized moonshine.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Calegari et al. (2025) on *The unbounded denominators conjecture* ([DOI](https://doi.org/10.1090/jams/1053)).
 
 ## 8. Future Work
 
@@ -105,18 +108,19 @@ The precise missing step is a proof that the orbifold $V/\langle g\rangle$ is ag
 
 ## 9. Key References
 
-- **[Foundational]** J. H. Conway and S. P. Norton. *Monstrous Moonshine.* Bulletin of the London Mathematical Society, 11(3):308–339, 1979.
+- **[Foundational]** J. H. Conway and S. P. Norton. *Monstrous Moonshine.* Bulletin of the London Mathematical Society, 11(3):308–339, 1979. [DOI](https://doi.org/10.1112/blms/11.3.308)
 - **[Foundational]** J. G. Thompson. *Some numerology between the Fischer–Griess Monster and the elliptic modular function.* Bulletin of the London Mathematical Society, 11(3):352–353, 1979. [DOI](https://doi.org/10.1112/blms/11.3.352)
 - **[Foundational]** I. Frenkel, J. Lepowsky, A. Meurman. *Vertex Operator Algebras and the Monster.* Academic Press, Pure and Applied Mathematics 134, 1988. [DOI](https://doi.org/10.1016/s0079-8169(08)x6136-7)
 - **[Foundational]** R. E. Borcherds. *Monstrous moonshine and monstrous Lie superalgebras.* Inventiones Mathematicae, 109:405–444, 1992. [DOI](https://doi.org/10.1007/bf01232032)
-- **[Foundational]** R. L. Griess Jr. *The Friendly Giant.* Inventiones Mathematicae, 69:1–102, 1982.
+- **[Foundational]** R. L. Griess Jr. *The Friendly Giant.* Inventiones Mathematicae, 69:1–102, 1982. [DOI](https://doi.org/10.1007/bf01389186)
 - **[SOTA / Recent]** J. F. R. Duncan, M. J. Griffin, K. Ono. *Proof of the Umbral Moonshine Conjecture.* Research in the Mathematical Sciences, 2:26, 2015. [DOI](https://doi.org/10.1186/s40687-015-0044-7)
 - **[SOTA / Recent]** T. Gannon. *Much ado about Mathieu.* Advances in Mathematics, 301:322–358, 2016. [DOI](https://doi.org/10.1016/j.aim.2016.06.014)
 - **[SOTA / Recent]** J. van Ekeren, S. Möller, N. R. Scheithauer. *Construction and classification of holomorphic vertex operator algebras.* Journal für die reine und angewandte Mathematik (Crelle), 759:61–99, 2020.
 - **[SOTA / Recent]** J. F. R. Duncan, M. H. Mertens, K. Ono. *O'Nan moonshine and arithmetic.* American Journal of Mathematics, 143(4):1115–1159, 2021. [DOI](https://doi.org/10.1353/ajm.2021.0029)
-- **[Survey]** T. Gannon. *Moonshine Beyond the Monster: The Bridge Connecting Algebra, Modular Forms and Physics.* Cambridge University Press, 2006.
-- **[Survey]** R. E. Borcherds. *What is moonshine?* Proceedings of the ICM, Berlin, Documenta Mathematica, Extra Volume ICM I:607–615, 1998.
+- **[Survey]** T. Gannon. *Moonshine Beyond the Monster: The Bridge Connecting Algebra, Modular Forms and Physics.* Cambridge University Press, 2006. [DOI](https://doi.org/10.1017/cbo9780511535116)
+- **[Survey]** R. E. Borcherds. *What is moonshine?* Proceedings of the ICM, Berlin, Documenta Mathematica, Extra Volume ICM I:607–615, 1998. [DOI](https://doi.org/10.4171/dms/1-1/22)
 - **[Survey]** M. C. N. Cheng, J. F. R. Duncan, J. A. Harvey. *Umbral Moonshine.* Communications in Number Theory and Physics, 8(2):101–242, 2014. [DOI](https://doi.org/10.4310/cntp.2014.v8.n2.a1)
+- **[SOTA]** Frank Calegari, Vesselin Dimitrov, Yunqing Tang. *The unbounded denominators conjecture.* 2025. — [DOI](https://doi.org/10.1090/jams/1053)
 
 ## 10. Worked Example / Concrete Special Case
 

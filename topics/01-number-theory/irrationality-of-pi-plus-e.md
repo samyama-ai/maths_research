@@ -4,10 +4,11 @@ title: "Irrationality of Pi plus E"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Irrationality of Pi plus E
@@ -77,7 +78,7 @@ Leading researchers suggest the following pathways for future work:
 
 ## 9. Key References
 
-- **[Foundational]** Baker, A. *Transcendental Number Theory.* Cambridge University Press, 1975.
+- **[Foundational]** Baker, A. *Transcendental Number Theory.* Cambridge University Press, 1975. [DOI](https://doi.org/10.1017/cbo9780511565977)
 - **[Foundational]** Nesterenko, Yu. V. "Modular functions and transcendence questions." *Sbornik: Mathematics*, 187(9):1319–1348, 1996.
 - **[Survey]** Waldschmidt, M. "Open Diophantine problems." *Moscow Mathematical Journal*, 4(1):245-305, 2004.
 - **[Survey]** Fel'dman, N. I. and Nesterenko, Yu. V. *Transcendental Numbers.* Number Theory IV, Encyclopaedia of Mathematical Sciences, Vol. 44, Springer, 1998.

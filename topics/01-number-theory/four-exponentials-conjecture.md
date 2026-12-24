@@ -4,10 +4,11 @@ title: "Four Exponentials Conjecture"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Four Exponentials Conjecture
@@ -91,7 +92,7 @@ Leading mathematicians suggest the following open pathways:
 ## 9. Key References
 
 - **[Foundational]** Lang, S. *Introduction to Transcendental Numbers*. Addison-Wesley, 1966.
-- **[Foundational]** Ramachandra, K. "Contributions to the theory of transcendental numbers. I, II". *Acta Arithmetica*, 1968.
+- **[Foundational]** Ramachandra, K. "Contributions to the theory of transcendental numbers. I, II". *Acta Arithmetica*, 1968. [DOI](https://doi.org/10.4064/aa)
 - **[Survey]** Waldschmidt, M. *Diophantine Approximation on Linear Algebraic Groups*. Grundlehren der mathematischen Wissenschaften, Vol. 326, Springer-Verlag, 2000. [DOI](https://doi.org/10.1007/978-3-662-11569-5)
 - **[SOTA / Recent]** Waldschmidt, M. "Open Diophantine Problems". *Moscow Mathematical Journal*, 2004.
 

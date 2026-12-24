@@ -4,10 +4,11 @@ title: "Chromatic Number of the Plane for Higher Dimensions"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Chromatic Number of the Plane for Higher Dimensions
@@ -96,13 +97,15 @@ For $n=2$ the gap is the two-element set $\{6,7\}$: either build a 6-colouring o
 
 Asymptotically the gap is the interval $[1.239, 3]$ for the exponential base $c$, and even the *existence* of $\lim_n \chi(\mathbb{R}^n)^{1/n}$ is unproven — it is not known that the sequence is submultiplicative in a usable way (the product construction gives $\chi(\mathbb{R}^{m+n}) \le \chi(\mathbb{R}^m)\chi(\mathbb{R}^n)$ only under extra care with the cross terms, since a unit in $\mathbb{R}^{m+n}$ need not project to a unit in either factor). Closing the gap requires either a new independent-set upper bound valid for arbitrary (non-measurable) colour classes, or a genuinely new colouring scheme beating tilings.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Polymath16 legacy and SAT.** Marijn Heule's group (Carnegie Mellon) continues to push automated search for unit-distance graphs with high chromatic number, including verified DRAT proofs of 5-chromaticity. Work on 6-chromatic candidates in the plane and on 7-chromatic graphs in $\mathbb{R}^3$ is ongoing. *(frontier — verify)*
 - **Moscow school (Raigorodskii and students).** Distance graphs, graphs of diameters, and random-graph-flavoured lower bounds for $\chi(\mathbb{R}^n)$ and $\chi(\mathbb{Q}^n)$; incremental improvements to small-dimensional lower bounds.
 - **Fourier/SDP programme.** Bachoc, Oliveira Filho, Vallentin and collaborators refine hierarchies bounding $m_1(\mathbb{R}^n)$ and $\chi_m(\mathbb{R}^n)$; the 2023 Ambrus et al. bound $m_1(\mathbb{R}^2)\le 0.2470$ is the current benchmark, with the natural target being $<1/5$, which would give $\chi_m(\mathbb{R}^2)\ge 6$. *(frontier — verify)*
 - **Set-theoretic side.** Continued study, following Shelah–Soifer, of how $\chi(\mathbb{R}^n)$ depends on the axiom system — including models where measurable and general chromatic numbers provably differ.
 - **Exoo–Ismailescu style geometric search** for higher-dimensional spindles, aiming at $\chi(\mathbb{R}^4)\ge 10$ and improved bounds for $n=5,6$. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Raigorodskii et al. (2025) on *Johnson graphs, their random subgraphs, and some of their extremal characteristics* ([DOI](https://doi.org/10.4213/rm10233e)); and Bucić et al. (2025) on *Geometric Graphs with Exponential Chromatic Number and Arbitrary Girth* ([DOI](https://doi.org/10.1080/00029890.2025.2541528)).
 
 ## 8. Future Work
 
@@ -114,20 +117,22 @@ Asymptotically the gap is the interval $[1.239, 3]$ for the exponential base $c$
 
 ## 9. Key References
 
-- **[Foundational]** D. G. Larman and C. A. Rogers. *The realization of distances within sets in Euclidean space.* Mathematika 19 (1972), 1–24.
-- **[Foundational]** P. Frankl and R. M. Wilson. *Intersection theorems with geometric consequences.* Combinatorica 1 (1981), 357–368.
+- **[Foundational]** D. G. Larman and C. A. Rogers. *The realization of distances within sets in Euclidean space.* Mathematika 19 (1972), 1–24. [DOI](https://doi.org/10.1112/s0025579300004903)
+- **[Foundational]** P. Frankl and R. M. Wilson. *Intersection theorems with geometric consequences.* Combinatorica 1 (1981), 357–368. [DOI](https://doi.org/10.1007/bf02579457)
 - **[Foundational]** K. J. Falconer. *The realization of distances in measurable subsets covering $\mathbb{R}^n$.* Journal of Combinatorial Theory, Series A 31 (1981), 184–189.
 - **[Foundational]** N. G. de Bruijn and P. Erdős. *A colour problem for infinite graphs and a problem in the theory of relations.* Indagationes Mathematicae 13 (1951), 369–373.
-- **[SOTA]** A. D. N. J. de Grey. *The chromatic number of the plane is at least 5.* Geombinatorics 28 (2018), 18–31.
+- **[SOTA]** A. D. N. J. de Grey. *The chromatic number of the plane is at least 5.* Geombinatorics 28 (2018), 18–31. [arXiv:1804.02385](https://arxiv.org/abs/1804.02385)
 - **[SOTA]** G. Exoo and D. Ismailescu. *The chromatic number of the plane is at least 5: a new proof.* Discrete & Computational Geometry 64 (2020), 216–226.
 - **[SOTA]** D. Coulson. *A 15-colouring of 3-space omitting distance one.* Discrete Mathematics 256 (2002), 83–90.
-- **[SOTA]** O. Nechushtan. *On the space chromatic number.* Discrete Mathematics 256 (2002), 499–507.
+- **[SOTA]** O. Nechushtan. *On the space chromatic number.* Discrete Mathematics 256 (2002), 499–507. [DOI](https://doi.org/10.1016/s0012-365x(00)00406-4)
 - **[SOTA]** A. M. Raigorodskii. *On the chromatic number of a space.* Russian Mathematical Surveys 55 (2000), 351–352.
-- **[SOTA]** D. Cherkashin, A. Kulikov and A. Raigorodskii. *On the chromatic numbers of small-dimensional Euclidean spaces.* Discrete Applied Mathematics 243 (2018), 125–131.
-- **[SOTA]** G. Ambrus, A. Csiszárik, M. Matolcsi, D. Varga and P. Zsámboki. *The density of planar sets avoiding unit distances.* Mathematical Programming (2023).
+- **[SOTA]** D. Cherkashin, A. Kulikov and A. Raigorodskii. *On the chromatic numbers of small-dimensional Euclidean spaces.* Discrete Applied Mathematics 243 (2018), 125–131. [DOI](https://doi.org/10.1016/j.dam.2018.02.005)
+- **[SOTA]** G. Ambrus, A. Csiszárik, M. Matolcsi, D. Varga and P. Zsámboki. *The density of planar sets avoiding unit distances.* Mathematical Programming (2023). [DOI](https://doi.org/10.1007/s10107-023-02012-9)
 - **[Survey]** A. Soifer. *The Mathematical Coloring Book.* Springer, 2009.
-- **[Survey]** A. M. Raigorodskii. *Coloring Distance Graphs and Graphs of Diameters.* In: Thirty Essays on Geometric Graph Theory, Springer, 2013, 429–460.
+- **[Survey]** A. M. Raigorodskii. *Coloring Distance Graphs and Graphs of Diameters.* In: Thirty Essays on Geometric Graph Theory, Springer, 2013, 429–460. [DOI](https://doi.org/10.1007/978-1-4614-0110-0_23)
 - **[Survey]** C. Bachoc, F. M. de Oliveira Filho and A. Vallentin. *The independence number of graphs on Euclidean spaces.* (Delsarte-LP framework; see also Bachoc–Passuello–Thiery, Discrete & Computational Geometry 53 (2015), 783–808.)
+- **[SOTA]** Andrei Mikhailovich Raigorodskii, Petr Sergeevich Sinelnikov-Murylev. *Johnson graphs, their random subgraphs, and some of their extremal characteristics.* 2025. — [DOI](https://doi.org/10.4213/rm10233e)
+- **[SOTA]** Matija Bucić, James Davies. *Geometric Graphs with Exponential Chromatic Number and Arbitrary Girth.* 2025. — [DOI](https://doi.org/10.1080/00029890.2025.2541528)
 
 ## 10. Worked Example / Concrete Special Case
 

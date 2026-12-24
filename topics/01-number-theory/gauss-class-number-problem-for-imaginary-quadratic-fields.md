@@ -4,10 +4,11 @@ title: "Gauss Class Number Problem for Imaginary Quadratic Fields"
 topic: 01-number-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Gauss Class Number Problem for Imaginary Quadratic Fields
@@ -92,7 +93,7 @@ Open pathways and research strategies heavily discussed by algebraic number theo
 
 ## 9. Key References
 
-- **[Foundational]** Gauss, C. F. *Disquisitiones Arithmeticae*. Gerhard Fleischer, 1801.
+- **[Foundational]** Gauss, C. F. *Disquisitiones Arithmeticae*. Gerhard Fleischer, 1801. [DOI](https://doi.org/10.5479/sil.324926.39088000932822)
 - **[Foundational]** Baker, A. "Linear forms in the logarithms of algebraic numbers." *Mathematika*, 1966.
 - **[Foundational]** Stark, H. M. "A complete determination of the complex quadratic fields of class-number one." *Michigan Mathematical Journal*, 1967.
 - **[SOTA / Recent]** Goldfeld, D. "The class number of quadratic fields and the conjectures of Birch and Swinnerton-Dyer." *Annali della Scuola Normale Superiore di Pisa - Classe di Scienze*, 1976.

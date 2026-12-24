@@ -4,10 +4,11 @@ title: "Lake Equations Global Regularity"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Lake Equations Global Regularity
@@ -121,16 +122,16 @@ valid for $b$ merely bounded measurable with an interior zero, or for $b\in BV$ 
 
 ## 9. Key References
 
-- **[Foundational]** R. Camassa, D. D. Holm, C. D. Levermore. *Long-time effects of bottom topography in shallow water.* Physica D **98** (1996), 258–286.
+- **[Foundational]** R. Camassa, D. D. Holm, C. D. Levermore. *Long-time effects of bottom topography in shallow water.* Physica D **98** (1996), 258–286. [DOI](https://doi.org/10.1016/0167-2789(96)00117-0)
 - **[Foundational]** R. Camassa, D. D. Holm, C. D. Levermore. *Long-time shallow-water equations with a varying bottom.* Journal of Fluid Mechanics **349** (1997), 173–189.
 - **[Foundational]** C. D. Levermore, M. Oliver, E. S. Titi. *Global well-posedness for models of shallow water in a basin with a varying bottom.* Indiana University Mathematics Journal **45** (1996), 479–510.
-- **[Foundational]** C. D. Levermore, M. Oliver, E. S. Titi. *Global well-posedness for the lake equations.* Physica D **98** (1996), 492–509.
-- **[SOTA]** D. Bresch, G. Métivier. *Global existence and uniqueness for the lake equations with vanishing topography: elliptic estimates for degenerate equations.* Nonlinearity **19** (2006), 591–610.
-- **[SOTA]** C. Lacave, T. T. Nguyen, B. Pausader. *Topography influence on the lake equations in bounded domains.* Journal of Mathematical Fluid Mechanics **16** (2014), 375–406.
-- **[SOTA]** J. Dekeyser, J. Van Schaftingen. *Vortex motion for the lake equations.* Communications in Mathematical Physics **375** (2020), 1459–1501.
-- **[Technique]** E. Fabes, C. Kenig, R. Serapioni. *The local regularity of solutions of degenerate elliptic equations.* Communications in Partial Differential Equations **7** (1982), 77–116.
-- **[Classical]** V. I. Yudovich. *Non-stationary flow of an ideal incompressible liquid.* Zhurnal Vychislitel'noi Matematiki i Matematicheskoi Fiziki **3** (1963), 1032–1066.
-- **[Survey]** D. Bresch. *Shallow-water equations and related topics.* In: Handbook of Differential Equations: Evolutionary Equations, Vol. 5, Elsevier, 2009, 1–104.
+- **[Foundational]** C. D. Levermore, M. Oliver, E. S. Titi. *Global well-posedness for the lake equations.* Physica D **98** (1996), 492–509. [DOI](https://doi.org/10.1016/0167-2789(96)00108-x)
+- **[SOTA]** D. Bresch, G. Métivier. *Global existence and uniqueness for the lake equations with vanishing topography: elliptic estimates for degenerate equations.* Nonlinearity **19** (2006), 591–610. [DOI](https://doi.org/10.1088/0951-7715/19/3/004)
+- **[SOTA]** C. Lacave, T. T. Nguyen, B. Pausader. *Topography influence on the lake equations in bounded domains.* Journal of Mathematical Fluid Mechanics **16** (2014), 375–406. [DOI](https://doi.org/10.1007/s00021-013-0158-x)
+- **[SOTA]** J. Dekeyser, J. Van Schaftingen. *Vortex motion for the lake equations.* Communications in Mathematical Physics **375** (2020), 1459–1501. [DOI](https://doi.org/10.1007/s00220-020-03742-z)
+- **[Technique]** E. Fabes, C. Kenig, R. Serapioni. *The local regularity of solutions of degenerate elliptic equations.* Communications in Partial Differential Equations **7** (1982), 77–116. [DOI](https://doi.org/10.1080/03605308208820218)
+- **[Classical]** V. I. Yudovich. *Non-stationary flow of an ideal incompressible liquid.* Zhurnal Vychislitel'noi Matematiki i Matematicheskoi Fiziki **3** (1963), 1032–1066. [DOI](https://doi.org/10.1016/0041-5553(63)90247-7)
+- **[Survey]** D. Bresch. *Shallow-water equations and related topics.* In: Handbook of Differential Equations: Evolutionary Equations, Vol. 5, Elsevier, 2009, 1–104. [DOI](https://doi.org/10.1016/s1874-5717(08)00208-9)
 - **[Related]** M. Oliver. *Justification of the shallow-water limit for a rigid-lid flow with bottom topography.* Theoretical and Computational Fluid Dynamics **9** (1997), 311–324.
 
 ## 10. Worked Example / Concrete Special Case

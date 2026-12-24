@@ -4,10 +4,11 @@ title: "Small Set Expansion Hypothesis"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Small Set Expansion Hypothesis
@@ -93,10 +94,10 @@ Leading theoretical computer scientists articulate the following strategic pathw
 
 ## 9. Key References
 
-- **[Foundational]** Raghavendra, P., & Steurer, D. *Graph Expansion and the Unique Games Conjecture.* Proceedings of the 42nd ACM Symposium on Theory of Computing (STOC), 2010.
-- **[SOTA / Recent]** Arora, S., Barak, B., & Steurer, D. *Subexponential Algorithms for Unique Games and Related Problems.* Proceedings of the 51st Annual IEEE Symposium on Foundations of Computer Science (FOCS), 2010.
+- **[Foundational]** Raghavendra, P., & Steurer, D. *Graph Expansion and the Unique Games Conjecture.* Proceedings of the 42nd ACM Symposium on Theory of Computing (STOC), 2010. [DOI](https://doi.org/10.1145/1806689.1806792)
+- **[SOTA / Recent]** Arora, S., Barak, B., & Steurer, D. *Subexponential Algorithms for Unique Games and Related Problems.* Proceedings of the 51st Annual IEEE Symposium on Foundations of Computer Science (FOCS), 2010. [DOI](https://doi.org/10.1109/focs.2010.59)
 - **[SOTA / Recent]** Dinur, I., Khot, S., Kindler, G., Minzer, D., & Safra, S. *Towards a proof of the 2-to-1 games conjecture?* Proceedings of the 50th Annual ACM SIGACT Symposium on Theory of Computing (STOC), 2018.
-- **[Survey]** Barak, B., & Steurer, D. *Sum-of-squares proofs and the quest toward optimal algorithms.* Proceedings of the International Congress of Mathematicians (ICM), 2014.
+- **[Survey]** Barak, B., & Steurer, D. *Sum-of-squares proofs and the quest toward optimal algorithms.* Proceedings of the International Congress of Mathematicians (ICM), 2014. [arXiv:1404.5236](https://arxiv.org/abs/1404.5236)
 
 ## 10. Worked Example / Concrete Special Case
 

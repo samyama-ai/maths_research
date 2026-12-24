@@ -4,10 +4,11 @@ title: "Antimagic Labeling Conjecture (Hartsfield–Ringel)"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Antimagic Labeling Conjecture (Hartsfield–Ringel)
@@ -106,20 +107,20 @@ Concretely, the step to cross: prove that for a tree $T$ with $k$ vertices of de
 ## 9. Key References
 
 - **[Foundational]** N. Hartsfield and G. Ringel. *Pearls in Graph Theory: A Comprehensive Introduction.* Academic Press, 1990 (revised Dover edition, 2003).
-- **[Foundational]** N. Alon, G. Kaplan, A. Lev, Y. Roditty, R. Yuster. *Dense graphs are antimagic.* Journal of Graph Theory, 47(4):297–309, 2004.
-- **[Foundational]** N. Alon. *Combinatorial Nullstellensatz.* Combinatorics, Probability and Computing, 8(1–2):7–29, 1999.
-- **[SOTA / Recent]** T. Eccles. *Graphs of large linear size are antimagic.* Journal of Graph Theory, 81(3):236–261, 2016.
-- **[SOTA / Recent]** D. W. Cranston. *Regular bipartite graphs are antimagic.* Journal of Graph Theory, 60(3):173–182, 2009.
-- **[SOTA / Recent]** D. W. Cranston, Y.-C. Liang, X. Zhu. *Regular graphs of odd degree are antimagic.* Journal of Graph Theory, 80(1):28–33, 2015.
-- **[SOTA / Recent]** K. Bérczi, A. Bernáth, M. Vizer. *Regular graphs are antimagic.* Electronic Journal of Combinatorics, 22(3):\#P3.34, 2015.
-- **[SOTA / Recent]** F. Chang, Y.-C. Liang, Z. Pan, X. Zhu. *Antimagic labeling of regular graphs.* Journal of Graph Theory, 82(4):339–349, 2016.
-- **[SOTA / Recent]** D. Hefetz. *Anti-magic graphs via the Combinatorial NullStellenSatz.* Journal of Graph Theory, 50(4):263–272, 2005.
-- **[SOTA / Recent]** G. Kaplan, A. Lev, Y. Roditty. *On zero-sum partitions and anti-magic trees.* Discrete Mathematics, 309(8):2010–2014, 2009.
-- **[SOTA / Recent]** Y.-C. Liang, T.-L. Wong, X. Zhu. *Anti-magic labeling of trees.* Discrete Mathematics, 331:9–14, 2014.
-- **[SOTA / Recent]** Z. Yilma. *Antimagic properties of graphs with large maximum degree.* Journal of Graph Theory, 72(4):367–373, 2013.
-- **[SOTA / Recent]** D. Hefetz, T. Mütze, J. Schwartz. *On antimagic directed graphs.* Journal of Graph Theory, 64(3):219–232, 2010.
-- **[SOTA / Recent]** A. Lozano, M. Mora, C. Seara. *Antimagic labelings of caterpillars.* Applied Mathematics and Computation, 347:734–740, 2019.
-- **[Survey]** J. A. Gallian. *A Dynamic Survey of Graph Labeling.* Electronic Journal of Combinatorics, Dynamic Survey DS6 (updated annually).
+- **[Foundational]** N. Alon, G. Kaplan, A. Lev, Y. Roditty, R. Yuster. *Dense graphs are antimagic.* Journal of Graph Theory, 47(4):297–309, 2004. [DOI](https://doi.org/10.1002/jgt.20027)
+- **[Foundational]** N. Alon. *Combinatorial Nullstellensatz.* Combinatorics, Probability and Computing, 8(1–2):7–29, 1999. [DOI](https://doi.org/10.1017/s0963548398003411)
+- **[SOTA / Recent]** T. Eccles. *Graphs of large linear size are antimagic.* Journal of Graph Theory, 81(3):236–261, 2016. [DOI](https://doi.org/10.1002/jgt.21872)
+- **[SOTA / Recent]** D. W. Cranston. *Regular bipartite graphs are antimagic.* Journal of Graph Theory, 60(3):173–182, 2009. [DOI](https://doi.org/10.1002/jgt.20347)
+- **[SOTA / Recent]** D. W. Cranston, Y.-C. Liang, X. Zhu. *Regular graphs of odd degree are antimagic.* Journal of Graph Theory, 80(1):28–33, 2015. [DOI](https://doi.org/10.1002/jgt.21836)
+- **[SOTA / Recent]** K. Bérczi, A. Bernáth, M. Vizer. *Regular graphs are antimagic.* Electronic Journal of Combinatorics, 22(3):\#P3.34, 2015. [DOI](https://doi.org/10.37236/5465)
+- **[SOTA / Recent]** F. Chang, Y.-C. Liang, Z. Pan, X. Zhu. *Antimagic labeling of regular graphs.* Journal of Graph Theory, 82(4):339–349, 2016. [DOI](https://doi.org/10.1002/jgt.21905)
+- **[SOTA / Recent]** D. Hefetz. *Anti-magic graphs via the Combinatorial NullStellenSatz.* Journal of Graph Theory, 50(4):263–272, 2005. [DOI](https://doi.org/10.1002/jgt.20112)
+- **[SOTA / Recent]** G. Kaplan, A. Lev, Y. Roditty. *On zero-sum partitions and anti-magic trees.* Discrete Mathematics, 309(8):2010–2014, 2009. [DOI](https://doi.org/10.1016/j.disc.2008.04.012)
+- **[SOTA / Recent]** Y.-C. Liang, T.-L. Wong, X. Zhu. *Anti-magic labeling of trees.* Discrete Mathematics, 331:9–14, 2014. [DOI](https://doi.org/10.1016/j.disc.2014.04.021)
+- **[SOTA / Recent]** Z. Yilma. *Antimagic properties of graphs with large maximum degree.* Journal of Graph Theory, 72(4):367–373, 2013. [DOI](https://doi.org/10.1002/jgt.21664)
+- **[SOTA / Recent]** D. Hefetz, T. Mütze, J. Schwartz. *On antimagic directed graphs.* Journal of Graph Theory, 64(3):219–232, 2010. [DOI](https://doi.org/10.1002/jgt.20451)
+- **[SOTA / Recent]** A. Lozano, M. Mora, C. Seara. *Antimagic labelings of caterpillars.* Applied Mathematics and Computation, 347:734–740, 2019. [DOI](https://doi.org/10.1016/j.amc.2018.11.043)
+- **[Survey]** J. A. Gallian. *A Dynamic Survey of Graph Labeling.* Electronic Journal of Combinatorics, Dynamic Survey DS6 (updated annually). [DOI](https://doi.org/10.37236/11668)
 
 ## 10. Worked Example / Concrete Special Case
 

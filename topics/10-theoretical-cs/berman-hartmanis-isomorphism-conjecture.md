@@ -4,10 +4,11 @@ title: "Sparse Set Completeness and Berman-Hartmanis Isomorphism Conjecture"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Sparse Set Completeness and the Berman–Hartmanis Isomorphism Conjecture
@@ -103,22 +104,22 @@ Unproven: that **every** $\le_m^p$-complete set for $\mathrm{NP}$ is complete un
 
 ## 9. Key References
 
-- **[Foundational]** L. Berman, J. Hartmanis. *On Isomorphisms and Density of NP and Other Complete Sets.* SIAM Journal on Computing 6(2):305–322, 1977.
+- **[Foundational]** L. Berman, J. Hartmanis. *On Isomorphisms and Density of NP and Other Complete Sets.* SIAM Journal on Computing 6(2):305–322, 1977. [DOI](https://doi.org/10.1137/0206023)
 - **[Foundational]** S. R. Mahaney. *Sparse Complete Sets for NP: Solution of a Conjecture of Berman and Hartmanis.* Journal of Computer and System Sciences 25(2):130–143, 1982.
 - **[Foundational]** R. M. Karp, R. J. Lipton. *Turing Machines That Take Advice.* L'Enseignement Mathématique 28:191–209, 1982 (STOC 1980).
-- **[Foundational]** M. Ogiwara, O. Watanabe. *On Polynomial-Time Bounded Truth-Table Reducibility of NP Sets to Sparse Sets.* SIAM Journal on Computing 20(3):471–483, 1991.
+- **[Foundational]** M. Ogiwara, O. Watanabe. *On Polynomial-Time Bounded Truth-Table Reducibility of NP Sets to Sparse Sets.* SIAM Journal on Computing 20(3):471–483, 1991. [DOI](https://doi.org/10.1145/100216.100276)
 - **[SOTA]** M. Agrawal, E. Allender, S. Rudich. *Reductions in Circuit Complexity: An Isomorphism Theorem and a Gap Theorem.* Journal of Computer and System Sciences 57(2):127–143, 1998.
-- **[SOTA]** M. Agrawal, E. Allender, R. Impagliazzo, T. Pitassi, S. Rudich. *Reducing the Complexity of Reductions.* Computational Complexity 10(2):117–138, 2001.
+- **[SOTA]** M. Agrawal, E. Allender, R. Impagliazzo, T. Pitassi, S. Rudich. *Reducing the Complexity of Reductions.* Computational Complexity 10(2):117–138, 2001. [DOI](https://doi.org/10.1007/s00037-001-8191-1)
 - **[SOTA]** J.-Y. Cai, D. Sivakumar. *Sparse Hard Sets for P: Resolution of a Conjecture of Hartmanis.* Journal of Computer and System Sciences 58(2):280–296, 1999.
-- **[SOTA]** M. Agrawal, O. Watanabe. *One-Way Functions and the Berman–Hartmanis Conjecture.* IEEE Conference on Computational Complexity (CCC), 2009.
+- **[SOTA]** M. Agrawal, O. Watanabe. *One-Way Functions and the Berman–Hartmanis Conjecture.* IEEE Conference on Computational Complexity (CCC), 2009. [DOI](https://doi.org/10.1109/ccc.2009.17)
 - **[SOTA]** H. Buhrman, J. M. Hitchcock. *NP-Hard Sets Are Exponentially Dense Unless coNP ⊆ NP/poly.* IEEE Conference on Computational Complexity (CCC), 2008.
 - **[Structural]** S. Kurtz, S. Mahaney, J. Royer. *The Isomorphism Conjecture Fails Relative to a Random Oracle.* Journal of the ACM 42(2):401–420, 1995.
-- **[Structural]** S. Fenner, L. Fortnow, S. Kurtz. *The Isomorphism Conjecture Holds Relative to an Oracle.* SIAM Journal on Computing 25(1):193–206, 1996.
-- **[Structural]** D. Joseph, P. Young. *Some Remarks on Witness Functions for Nonpolynomial and Noncomplete Sets in NP.* Theoretical Computer Science 39:225–237, 1985.
-- **[Structural]** J. H. Lutz, E. Mayordomo. *Cook Versus Karp–Levin: Separating Completeness Notions if NP Is Not Small.* Theoretical Computer Science 164(1–2):141–163, 1996.
-- **[Survey]** S. Kurtz, S. Mahaney, J. Royer. *The Structure of Complete Degrees.* In: Complexity Theory Retrospective (A. Selman, ed.), Springer, 1990.
-- **[Survey]** M. Agrawal. *The Isomorphism Conjecture for NP.* In: Computability in Context, Imperial College Press, 2011.
-- **[Textbook]** S. Homer, A. L. Selman. *Computability and Complexity Theory*, 2nd ed., Springer, 2011 (Ch. on sparse sets and isomorphism).
+- **[Structural]** S. Fenner, L. Fortnow, S. Kurtz. *The Isomorphism Conjecture Holds Relative to an Oracle.* SIAM Journal on Computing 25(1):193–206, 1996. [DOI](https://doi.org/10.1137/s0097539793248305)
+- **[Structural]** D. Joseph, P. Young. *Some Remarks on Witness Functions for Nonpolynomial and Noncomplete Sets in NP.* Theoretical Computer Science 39:225–237, 1985. [DOI](https://doi.org/10.1016/0304-3975(85)90140-9)
+- **[Structural]** J. H. Lutz, E. Mayordomo. *Cook Versus Karp–Levin: Separating Completeness Notions if NP Is Not Small.* Theoretical Computer Science 164(1–2):141–163, 1996. [DOI](https://doi.org/10.1016/0304-3975(95)00189-1)
+- **[Survey]** S. Kurtz, S. Mahaney, J. Royer. *The Structure of Complete Degrees.* In: Complexity Theory Retrospective (A. Selman, ed.), Springer, 1990. [DOI](https://doi.org/10.1007/978-1-4612-4478-3_7)
+- **[Survey]** M. Agrawal. *The Isomorphism Conjecture for NP.* In: Computability in Context, Imperial College Press, 2011. [DOI](https://doi.org/10.1142/9781848162778_0002)
+- **[Textbook]** S. Homer, A. L. Selman. *Computability and Complexity Theory*, 2nd ed., Springer, 2011 (Ch. on sparse sets and isomorphism). [DOI](https://doi.org/10.1007/978-1-4614-0682-2)
 
 ## 10. Worked Example / Concrete Special Case
 

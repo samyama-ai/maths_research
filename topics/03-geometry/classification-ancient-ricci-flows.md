@@ -4,10 +4,11 @@ title: "Cartan-Hadamard Conjecture for Ricci Flow Singularities: Uniqueness of A
 topic: 03-geometry
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cartan-Hadamard Conjecture for Ricci Flow Singularities: Uniqueness of Ancient Solutions
@@ -99,13 +100,15 @@ The precise barrier has two links:
 
 Crossing link 1 for $n = 4$ under nonnegative curvature operator would already close the 4-dimensional case, since neck improvement and the rotational-symmetry machinery are dimension-independent once the neck model is known.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Columbia/Rutgers school (Brendle, Daskalopoulos, Sesum, Naff, Angenent).** Continues the $\mathrm{PIC}$ program; the open target is removing "uniformly" from uniformly $\mathrm{PIC}$ and handling $\mathrm{PIC1}$ in $n=4$.
 - **Berkeley/NYU (Bamler, Kleiner).** Partial regularity and $\mathbb{F}$-convergence theory for Ricci flows; codimension-4 structure of singular sets in noncollapsed limits, and applications to spaces of metrics. A metric-measure formulation of ancient solutions ("metric flows") is being used to attack compactness without curvature bounds. *(frontier — verify)*
 - **Soliton constructions (Conlon, Deruelle, Cifarelli, Sun).** New shrinking and steady Kähler–Ricci solitons; each new example constrains any conjectural classification list in $n\ge4$.
 - **4-dimensional ancient flows with symmetry.** Cohomogeneity-one and $\mathrm{U}(2)$-invariant ancient solutions are being classified numerically and by ODE shooting arguments. *(frontier — verify)*
 - **Mean curvature flow transfer.** The Angenent–Daskalopoulos–Sesum classification of compact ancient MCF ovals and the Brendle–Choi noncompact result supply the template; the analogies (bowl $\leftrightarrow$ Bryant, oval $\leftrightarrow$ oval) are being transported in both directions.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chodosh et al. (2024) on *Mean curvature flow with generic initial data* ([DOI](https://doi.org/10.1007/s00222-024-01258-0)); and Lai (2024) on *A family of 3d steady gradient solitons that are flying wings* ([DOI](https://doi.org/10.4310/jdg/1707767339)).
 
 ## 8. Future Work
 
@@ -120,19 +123,21 @@ Crossing link 1 for $n = 4$ under nonnegative curvature operator would already c
 - **[Foundational]** G. Perelman. *The entropy formula for the Ricci flow and its geometric applications.* arXiv:math/0211159, 2002.
 - **[Foundational]** R. S. Hamilton. *The formation of singularities in the Ricci flow.* Surveys in Differential Geometry, Vol. II, International Press, 1995, 7–136.
 - **[Foundational]** R. Bryant. *Ricci flow solitons in dimension three with SO(3)-symmetries.* Preprint, Duke University, 2005.
-- **[Partial result]** P. Daskalopoulos, R. Hamilton, N. Sesum. *Classification of ancient compact solutions to the Ricci flow on surfaces.* Journal of Differential Geometry 91 (2012), 171–214.
-- **[Partial result]** S. Brendle. *Rotational symmetry of self-similar solutions to the Ricci flow.* Inventiones Mathematicae 194 (2013), 731–764.
-- **[SOTA]** S. Brendle. *Ancient solutions to the Ricci flow in dimension 3.* Acta Mathematica 225 (2020), 1–102.
-- **[SOTA]** S. Brendle, P. Daskalopoulos, N. Sesum. *Uniqueness of compact ancient solutions to three-dimensional Ricci flow.* Inventiones Mathematicae 226 (2021), 579–651.
-- **[SOTA]** S. Angenent, S. Brendle, P. Daskalopoulos, N. Sesum. *Unique asymptotics of compact ancient solutions to three-dimensional Ricci flow.* Communications on Pure and Applied Mathematics 75 (2022), 1032–1073.
-- **[SOTA]** S. Brendle, P. Daskalopoulos, K. Naff, N. Sesum. *Uniqueness of compact ancient solutions to the higher-dimensional Ricci flow.* Journal für die reine und angewandte Mathematik (Crelle) 795 (2023), 85–138.
+- **[Partial result]** P. Daskalopoulos, R. Hamilton, N. Sesum. *Classification of ancient compact solutions to the Ricci flow on surfaces.* Journal of Differential Geometry 91 (2012), 171–214. [DOI](https://doi.org/10.4310/jdg/1344430821)
+- **[Partial result]** S. Brendle. *Rotational symmetry of self-similar solutions to the Ricci flow.* Inventiones Mathematicae 194 (2013), 731–764. [DOI](https://doi.org/10.1007/s00222-013-0457-0)
+- **[SOTA]** S. Brendle. *Ancient solutions to the Ricci flow in dimension 3.* Acta Mathematica 225 (2020), 1–102. [DOI](https://doi.org/10.4310/acta.2020.v225.n1.a1)
+- **[SOTA]** S. Brendle, P. Daskalopoulos, N. Sesum. *Uniqueness of compact ancient solutions to three-dimensional Ricci flow.* Inventiones Mathematicae 226 (2021), 579–651. [DOI](https://doi.org/10.1007/s00222-021-01054-0)
+- **[SOTA]** S. Angenent, S. Brendle, P. Daskalopoulos, N. Sesum. *Unique asymptotics of compact ancient solutions to three-dimensional Ricci flow.* Communications on Pure and Applied Mathematics 75 (2022), 1032–1073. [DOI](https://doi.org/10.1002/cpa.21955)
+- **[SOTA]** S. Brendle, P. Daskalopoulos, K. Naff, N. Sesum. *Uniqueness of compact ancient solutions to the higher-dimensional Ricci flow.* Journal für die reine und angewandte Mathematik (Crelle) 795 (2023), 85–138. [DOI](https://doi.org/10.1515/crelle-2022-0075)
 - **[SOTA]** R. Bamler, B. Kleiner. *On the rotational symmetry of 3-dimensional $\kappa$-solutions.* Journal für die reine und angewandte Mathematik (Crelle) 764 (2020), 287–304.
-- **[SOTA]** R. Bamler, B. Kleiner. *Uniqueness and stability of Ricci flow through singularities.* Acta Mathematica 228 (2022), 1–215.
-- **[SOTA]** R. Bamler. *Compactness theory of the space of super Ricci flows.* Inventiones Mathematicae 233 (2023), 1121–1277.
+- **[SOTA]** R. Bamler, B. Kleiner. *Uniqueness and stability of Ricci flow through singularities.* Acta Mathematica 228 (2022), 1–215. [DOI](https://doi.org/10.4310/acta.2022.v228.n1.a1)
+- **[SOTA]** R. Bamler. *Compactness theory of the space of super Ricci flows.* Inventiones Mathematicae 233 (2023), 1121–1277. [DOI](https://doi.org/10.1007/s00222-023-01196-3)
 - **[SOTA]** R. Bamler, C. Cifarelli, R. Conlon, A. Deruelle. *A new complete two-dimensional shrinking gradient Kähler–Ricci soliton.* Geometric and Functional Analysis 34 (2024), 377–406.
-- **[Related]** B. Kleiner, J. Lott. *Singular Ricci flows I.* Acta Mathematica 219 (2017), 65–134.
+- **[Related]** B. Kleiner, J. Lott. *Singular Ricci flows I.* Acta Mathematica 219 (2017), 65–134. [DOI](https://doi.org/10.4310/acta.2017.v219.n1.a4)
 - **[Survey]** H.-D. Cao, B.-L. Chen, X.-P. Zhu. *Recent developments on Hamilton's Ricci flow.* Surveys in Differential Geometry, Vol. XII, International Press, 2008, 47–112.
 - **[Book]** B. Chow et al. *The Ricci Flow: Techniques and Applications, Parts I–IV.* Mathematical Surveys and Monographs, American Mathematical Society, 2007–2015.
+- **[SOTA]** Otis Chodosh, Kyeongsu Choi, et al.. *Mean curvature flow with generic initial data.* 2024. — [DOI](https://doi.org/10.1007/s00222-024-01258-0)
+- **[SOTA]** Yi Lai. *A family of 3d steady gradient solitons that are flying wings.* 2024. — [DOI](https://doi.org/10.4310/jdg/1707767339)
 
 ## 10. Worked Example / Concrete Special Case
 

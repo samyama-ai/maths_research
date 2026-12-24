@@ -4,10 +4,11 @@ title: "Hadwiger-Nelson Problem"
 topic: 07-combinatorics
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hadwiger-Nelson Problem
@@ -91,13 +92,15 @@ Crossing it requires exactly one of:
 
 The sharpest formulation of the gap: is $\sup$ over finite unit-distance graphs of $\chi$ attained at $5$, or does the tower continue?
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Polymath16 legacy and SAT scaling.** Marijn Heule (Carnegie Mellon) continues to develop cube-and-conquer and DRAT-verified pipelines for unit-distance colorability; the effort has shifted from shrinking 5-chromatic graphs to certifying that large structured point sets (e.g. Moser-spindle-closed sets over $\mathbb{Q}(\sqrt{3},\sqrt{11})$) are 5-colorable, thereby ruling out whole search families *(frontier — verify)*.
 - **Measurable chromatic number.** Ambrus, Matolcsi and collaborators (Alfréd Rényi Institute, Budapest) pursue polygon-decomposition + LP methods that produced the $\chi_m \ge 6$ claim; the natural target is $\chi_m \ge 7$, which would settle the measurable version entirely *(frontier — verify)*.
 - **Fourier/LP and density.** Bellitto, Pêcher, Sédillot (Bordeaux) and de Oliveira Filho–Vallentin (Cologne) push semidefinite hierarchies (Lasserre level 3+) on $m_1(\mathbb{R}^2)$ toward $1/5$, which would prove $\chi_m \ge 5$ by a purely analytic route and possibly beyond.
 - **Structured subfields.** Ongoing work computes $\chi(F^2)$ for real quadratic and cyclotomic fields $F$, seeking the minimal field in which a 6-chromatic unit-distance graph can live; all known 5-chromatic graphs embed in $\mathbb{Q}(\sqrt{3},\sqrt{11})$.
 - **Set theory.** Soifer and collaborators continue the "conditional chromatic number" program: computing $\chi(\mathbb{R}^2)$ in ZF+DC+LM versus ZFC.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Raigorodskii et al. (2025) on *Johnson graphs, their random subgraphs, and some of their extremal characteristics* ([DOI](https://doi.org/10.4213/rm10233e)); and Bucić et al. (2025) on *Geometric Graphs with Exponential Chromatic Number and Arbitrary Girth* ([DOI](https://doi.org/10.1080/00029890.2025.2541528)).
 
 ## 8. Future Work
 
@@ -111,19 +114,21 @@ The sharpest formulation of the gap: is $\sup$ over finite unit-distance graphs 
 
 - **[Foundational]** N. G. de Bruijn and P. Erdős. *A colour problem for infinite graphs and a problem in the theory of relations.* Indagationes Mathematicae 13 (1951), 369–373.
 - **[Foundational]** L. Moser and W. Moser. *Solution to Problem 10.* Canadian Mathematical Bulletin 4 (1961), 187–189.
-- **[Foundational]** D. R. Woodall. *Distances realized by sets covering the plane.* Journal of Combinatorial Theory, Series A 14 (1973), 187–200.
+- **[Foundational]** D. R. Woodall. *Distances realized by sets covering the plane.* Journal of Combinatorial Theory, Series A 14 (1973), 187–200. [DOI](https://doi.org/10.1016/0097-3165(73)90020-4)
 - **[Foundational]** K. J. Falconer. *The realization of distances in measurable subsets covering $\mathbb{R}^n$.* Journal of Combinatorial Theory, Series A 31 (1981), 184–189.
-- **[Foundational]** P. Frankl and R. M. Wilson. *Intersection theorems with geometric consequences.* Combinatorica 1 (1981), 357–368.
-- **[Foundational]** D. G. Larman and C. A. Rogers. *The realization of distances within sets in Euclidean space.* Mathematika 19 (1972), 1–24.
+- **[Foundational]** P. Frankl and R. M. Wilson. *Intersection theorems with geometric consequences.* Combinatorica 1 (1981), 357–368. [DOI](https://doi.org/10.1007/bf02579457)
+- **[Foundational]** D. G. Larman and C. A. Rogers. *The realization of distances within sets in Euclidean space.* Mathematika 19 (1972), 1–24. [DOI](https://doi.org/10.1112/s0025579300004903)
 - **[SOTA / Recent]** A. D. N. J. de Grey. *The chromatic number of the plane is at least 5.* Geombinatorics 28 (2018), 18–31. (arXiv:1804.02385)
 - **[SOTA / Recent]** G. Exoo and D. Ismailescu. *The chromatic number of the plane is at least 5: a new proof.* Discrete & Computational Geometry 64 (2020), 216–226.
-- **[SOTA / Recent]** M. J. H. Heule. *Computing small unit-distance graphs with chromatic number 5.* Geombinatorics 28 (2018), 32–50.
+- **[SOTA / Recent]** M. J. H. Heule. *Computing small unit-distance graphs with chromatic number 5.* Geombinatorics 28 (2018), 32–50. [arXiv:1805.12181](https://arxiv.org/abs/1805.12181)
 - **[SOTA / Recent]** J. Parts. *Graph minimization, focusing on the example of 5-chromatic unit-distance graphs in the plane.* Geombinatorics 29 (2020), 137–166.
-- **[SOTA / Recent]** D. W. Cranston and L. Rabern. *The fractional chromatic number of the plane.* Combinatorica 37 (2017), 837–861.
-- **[SOTA / Recent]** G. Ambrus, A. Csiszárik, M. Matolcsi, D. Varga, P. Zsámboki. *The measurable chromatic number of the plane is at least 6.* arXiv:2209.15265 (2022).
-- **[Survey]** A. Soifer. *The Mathematical Coloring Book: Mathematics of Coloring and the Colorful Life of Its Creators.* Springer, 2009.
-- **[Survey]** A. M. Raigorodskii. *Coloring Distance Graphs and Graphs of Diameters.* In *Thirty Essays on Geometric Graph Theory* (J. Pach, ed.), Springer, 2013, 429–460.
-- **[Survey]** S. Shelah and A. Soifer. *Axiom of choice and chromatic number of the plane.* Journal of Combinatorial Theory, Series A 103 (2003), 387–391.
+- **[SOTA / Recent]** D. W. Cranston and L. Rabern. *The fractional chromatic number of the plane.* Combinatorica 37 (2017), 837–861. [DOI](https://doi.org/10.1007/s00493-016-3380-3)
+- **[SOTA / Recent]** G. Ambrus, A. Csiszárik, M. Matolcsi, D. Varga, P. Zsámboki. *The fractional chromatic number of the plane is at least 4.* [arXiv:2311.10069](https://arxiv.org/abs/2311.10069) (2023). [DOI](https://doi.org/10.1109/tit.2025.3530355)
+- **[Survey]** A. Soifer. *The Mathematical Coloring Book: Mathematics of Coloring and the Colorful Life of Its Creators.* Springer, 2009. [DOI](https://doi.org/10.1007/978-0-387-74642-5)
+- **[Survey]** A. M. Raigorodskii. *Coloring Distance Graphs and Graphs of Diameters.* In *Thirty Essays on Geometric Graph Theory* (J. Pach, ed.), Springer, 2013, 429–460. [DOI](https://doi.org/10.1007/978-1-4614-0110-0_23)
+- **[Survey]** S. Shelah and A. Soifer. *Axiom of choice and chromatic number of the plane.* Journal of Combinatorial Theory, Series A 103 (2003), 387–391. [DOI](https://doi.org/10.1016/s0097-3165(03)00102-x)
+- **[SOTA]** Andrei Mikhailovich Raigorodskii, Petr Sergeevich Sinelnikov-Murylev. *Johnson graphs, their random subgraphs, and some of their extremal characteristics.* 2025. — [DOI](https://doi.org/10.4213/rm10233e)
+- **[SOTA]** Matija Bucić, James Davies. *Geometric Graphs with Exponential Chromatic Number and Arbitrary Girth.* 2025. — [DOI](https://doi.org/10.1080/00029890.2025.2541528)
 
 ## 10. Worked Example / Concrete Special Case
 

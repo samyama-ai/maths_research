@@ -4,10 +4,11 @@ title: "AJ Conjecture"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # AJ Conjecture
@@ -90,13 +91,15 @@ The proven statements are all of the form: *for knots in family $\mathcal{F}$, t
 
 The precise missing step is a **uniform degree/irreducibility theorem**: a bound on the $L$-degree of the minimal recurrence for $J_K$ in terms of a classical invariant (e.g. the $L$-degree of $A_K$, or the number of ideal points of the character variety), together with reducedness of the universal character ring. Given both, Lê's skein-module argument closes the conjecture. Without them, each new knot family requires a bespoke computation, and the general case is untouched.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Skein algebras at roots of unity.** The Frohman–Kania-Bartoszynska–Lê program on the Azumaya locus and unicity for Kauffman bracket skein algebras gives new algebraic control over $\mathcal{S}_\zeta$; extending it to knot exteriors to force reducedness is an active line (Georgia Tech, Paris-Saclay, Michigan State).
 - **Certified holonomic computation.** Koutschan's `HolonomicFunctions` and successors continue to push computations to higher crossing number, with irreducibility certificates; the bottleneck is memory, not method.
 - **Quantization / resurgence.** Gukov–Dimofte-style quantization of the A-polynomial, and more recently resurgent analysis of the asymptotic series of $J_K(n)$, predict $\alpha_K$ from the geometry of the $A$-curve. A resurgence-based derivation of AJ for hyperbolic knots is a stated aim *(frontier — verify)*.
 - **AJ for cables and satellites.** Following Lê–Tran, incremental extensions to general $(r,s)$-cables and Whitehead doubles are appearing; several such results are announced but not all refereed *(frontier — verify)*.
 - **Adjoint and higher-rank analogues.** AJ-type statements for $SL_N$ character varieties and for the adjoint Reidemeister torsion (the "AJ conjecture with torsion") are being formulated; these are conjecturally strictly stronger.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Andersen et al. (2025) on *A geometric quantisation view on the AJ-conjecture for the Teichmüller TQFT* ([DOI](https://doi.org/10.1007/s40687-025-00585-9)); and Garoufalidis et al. (2024) on *Knots, Perturbative Series and Quantum Modularity* ([DOI](https://doi.org/10.3842/sigma.2024.055)).
 
 ## 8. Future Work
 
@@ -123,6 +126,8 @@ The precise missing step is a **uniform degree/irreducibility theorem**: a bound
 - **[Physics]** S. Gukov. *Three-dimensional quantum gravity, Chern–Simons theory, and the A-polynomial.* Communications in Mathematical Physics 255 (2005), 577–627. [DOI](https://doi.org/10.1007/s00220-005-1312-y)
 - **[Survey]** T. T. Q. Lê. *The colored Jones polynomial and the AJ conjecture*, in *Lectures on Quantum Topology in Dimension Three*, Panoramas et Synthèses 48, Société Mathématique de France, 2016.
 - **[Tool]** C. Koutschan. *HolonomicFunctions (User's Guide).* RISC Report Series 10-01, Johannes Kepler University Linz, 2010.
+- **[SOTA]** Jørgen Ellegaard Andersen, Alessandro Malusà. *A geometric quantisation view on the AJ-conjecture for the Teichmüller TQFT.* 2025. — [DOI](https://doi.org/10.1007/s40687-025-00585-9)
+- **[SOTA]** Stavros Garoufalidis, Don Bernard Zagier. *Knots, Perturbative Series and Quantum Modularity.* 2024. — [DOI](https://doi.org/10.3842/sigma.2024.055)
 
 ## 10. Worked Example / Concrete Special Case
 

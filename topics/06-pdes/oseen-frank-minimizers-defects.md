@@ -4,10 +4,11 @@ title: "Oseen-Frank Minimizers Point Defect Structure"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Oseen–Frank Minimizers: Point Defect Structure
@@ -84,13 +85,15 @@ Proven: $\dim_{\mathcal H}\mathrm{Sing}<1$ for all Ericksen constants (Section 4
 
 The exact missing step is a **Liouville theorem for the anisotropic energy in two dimensions**: show that any $0$-homogeneous, energy-minimizing $n:\mathbb{R}^2\to S^2$ of finite $\mathcal E$-energy on $B^2$, or any minimizing cylindrical tangent map $n(x_1,x_2)$ on $\mathbb{R}^3$, is constant. With it, dimension reduction gives $\dim\mathrm{Sing}=0$ and (by monotonicity plus $\varepsilon$-regularity) finiteness. Without it, a $K$-dependent line defect of Hausdorff dimension, say, $1-\delta(K)$ cannot be excluded. Separately, even granting discreteness, the classification (B) needs a replacement for the conformal calibration that yields the $8\pi$ threshold.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Anisotropic $\varepsilon$-regularity and quantization.** Groups working on harmonic-map regularity with anisotropic energies (Rivière-school techniques: Coulomb frames, conservation laws, Lorentz-space estimates) are attempting a substitute for Wente-type compensation adapted to $W$. Partial energy-quantization statements for anisotropic 2D problems are the target *(frontier — verify)*.
 - **Landau–de Gennes as a selection mechanism.** The $\Gamma$-limit programme (Majumdar–Zarnescu; Nguyen–Zarnescu; Canevari) computes limits of $Q$-tensor minimizers as the elastic constant $L\to0$, showing convergence to Oseen–Frank minimizers away from defects and identifying the core profile. Extending this to the *unequal-constant* $Q$-tensor energy, where cubic elastic terms lose coercivity, is active *(frontier — verify)*.
 - **Stability analysis beyond Cohen–Taylor.** Sharp second-variation computations for $K$-deformed hedgehogs, including $K_4$, and identification of the bifurcating branch (split core vs. Saturn ring) in the unstable regime.
 - **Numerics.** High-accuracy finite-element and spectral minimization on the Ericksen region, mapping where computed minimizers are hedgehog-like, ring-like, or exhibit escaped structures; used to generate conjectures about the tangent-map family.
 - **Groups.** Oxford (Ball and successors), Bath/SISSA (Zarnescu, Canevari), Paris (Ignat and coauthors), Chinese Academy of Sciences and Peking University (Q-tensor and Ericksen–Leslie analysis), plus US harmonic-map analysts continuing the HKL line.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Mazowiecka et al. (2024) on *On the Size of the Singular Set of Minimizing Harmonic Maps* ([DOI](https://doi.org/10.1090/memo/1519)).
 
 ## 8. Future Work
 
@@ -103,25 +106,26 @@ The exact missing step is a **Liouville theorem for the anisotropic energy in tw
 
 ## 9. Key References
 
-- **[Foundational]** C. W. Oseen. *The theory of liquid crystals.* Transactions of the Faraday Society **29** (1933), 883–899.
-- **[Foundational]** F. C. Frank. *I. Liquid crystals. On the theory of liquid crystals.* Discussions of the Faraday Society **25** (1958), 19–28.
-- **[Foundational]** J. L. Ericksen. *Inequalities in liquid crystal theory.* Physics of Fluids **9** (1966), 1205–1207.
-- **[Foundational]** R. Hardt, D. Kinderlehrer, F.-H. Lin. *Existence and partial regularity of static liquid crystal configurations.* Communications in Mathematical Physics **105** (1986), 547–570.
-- **[Foundational]** R. Schoen, K. Uhlenbeck. *A regularity theory for harmonic maps.* Journal of Differential Geometry **17** (1982), 307–335.
-- **[Foundational]** H. Brezis, J.-M. Coron, E. H. Lieb. *Harmonic maps with defects.* Communications in Mathematical Physics **107** (1986), 649–705.
-- **[Foundational]** F. J. Almgren, E. H. Lieb. *Singularities of energy minimizing maps from the ball to the sphere: examples, counterexamples, and bounds.* Annals of Mathematics **128** (1988), 483–530.
+- **[Foundational]** C. W. Oseen. *The theory of liquid crystals.* Transactions of the Faraday Society **29** (1933), 883–899. [DOI](https://doi.org/10.1039/tf9332900883)
+- **[Foundational]** F. C. Frank. *I. Liquid crystals. On the theory of liquid crystals.* Discussions of the Faraday Society **25** (1958), 19–28. [DOI](https://doi.org/10.1039/df9582500019)
+- **[Foundational]** J. L. Ericksen. *Inequalities in liquid crystal theory.* Physics of Fluids **9** (1966), 1205–1207. [DOI](https://doi.org/10.1063/1.1761821)
+- **[Foundational]** R. Hardt, D. Kinderlehrer, F.-H. Lin. *Existence and partial regularity of static liquid crystal configurations.* Communications in Mathematical Physics **105** (1986), 547–570. [DOI](https://doi.org/10.1007/bf01238933)
+- **[Foundational]** R. Schoen, K. Uhlenbeck. *A regularity theory for harmonic maps.* Journal of Differential Geometry **17** (1982), 307–335. [DOI](https://doi.org/10.4310/jdg/1214436923)
+- **[Foundational]** H. Brezis, J.-M. Coron, E. H. Lieb. *Harmonic maps with defects.* Communications in Mathematical Physics **107** (1986), 649–705. [DOI](https://doi.org/10.1007/bf01205490)
+- **[Foundational]** F. J. Almgren, E. H. Lieb. *Singularities of energy minimizing maps from the ball to the sphere: examples, counterexamples, and bounds.* Annals of Mathematics **128** (1988), 483–530. [DOI](https://doi.org/10.2307/1971434)
 - **[Foundational]** F. Hélein. *Minima de la fonctionnelle énergie libre des cristaux liquides.* Comptes Rendus de l'Académie des Sciences Paris, Série I **305** (1987), 565–568.
 - **[Foundational]** F.-H. Lin. *Une remarque sur l'application $x/|x|$.* Comptes Rendus de l'Académie des Sciences Paris, Série I **305** (1987), 529–531.
 - **[SOTA]** R. Cohen, M. Taylor. *Weak stability of the map $x/|x|$ for liquid crystal functionals.* Communications in Partial Differential Equations **15** (1990), 675–692.
-- **[SOTA]** R. Hardt, D. Kinderlehrer, F.-H. Lin. *Stable defects of minimizers of constrained variational principles.* Annales de l'IHP, Analyse Non Linéaire **5** (1988), 297–322.
-- **[SOTA]** R. Hardt, F.-H. Lin. *Stability of singularities of minimizing harmonic maps.* Journal of Differential Geometry **29** (1989), 113–123.
-- **[SOTA]** J. M. Ball, A. Zarnescu. *Orientability and energy minimization in liquid crystal models.* Archive for Rational Mechanics and Analysis **202** (2011), 493–535.
-- **[SOTA]** R. Ignat, L. Nguyen, V. Slastikov, A. Zarnescu. *Stability of the melting hedgehog in the Landau–de Gennes theory of nematic liquid crystals.* Archive for Rational Mechanics and Analysis **215** (2015), 633–673.
+- **[SOTA]** R. Hardt, D. Kinderlehrer, F.-H. Lin. *Stable defects of minimizers of constrained variational principles.* Annales de l'IHP, Analyse Non Linéaire **5** (1988), 297–322. [DOI](https://doi.org/10.1016/s0294-1449(16)30340-7)
+- **[SOTA]** R. Hardt, F.-H. Lin. *Stability of singularities of minimizing harmonic maps.* Journal of Differential Geometry **29** (1989), 113–123. [DOI](https://doi.org/10.4310/jdg/1214442637)
+- **[SOTA]** J. M. Ball, A. Zarnescu. *Orientability and energy minimization in liquid crystal models.* Archive for Rational Mechanics and Analysis **202** (2011), 493–535. [DOI](https://doi.org/10.1007/s00205-011-0421-3)
+- **[SOTA]** R. Ignat, L. Nguyen, V. Slastikov, A. Zarnescu. *Stability of the melting hedgehog in the Landau–de Gennes theory of nematic liquid crystals.* Archive for Rational Mechanics and Analysis **215** (2015), 633–673. [DOI](https://doi.org/10.1007/s00205-014-0791-4)
 - **[Computational]** F. Alouges, J.-M. Ghidaglia. *Minimizing Oseen–Frank energy for nematic liquid crystals: algorithms and numerical results.* Annales de l'IHP, Physique Théorique **66** (1997), 411–447.
-- **[Survey]** J. M. Ball. *Mathematics and liquid crystals.* Molecular Crystals and Liquid Crystals **647** (2017), 1–27.
-- **[Survey]** J. M. Ball. *Liquid crystals and their defects.* In *Mathematical Thermodynamics of Complex Fluids*, Lecture Notes in Mathematics **2200**, Springer, 2017.
-- **[Survey / Book]** E. G. Virga. *Variational Theories for Liquid Crystals.* Chapman & Hall, 1994.
+- **[Survey]** J. M. Ball. *Mathematics and liquid crystals.* Molecular Crystals and Liquid Crystals **647** (2017), 1–27. [DOI](https://doi.org/10.1080/15421406.2017.1289425)
+- **[Survey]** J. M. Ball. *Liquid crystals and their defects.* In *Mathematical Thermodynamics of Complex Fluids*, Lecture Notes in Mathematics **2200**, Springer, 2017. [DOI](https://doi.org/10.1007/978-3-319-67600-5_1)
+- **[Survey / Book]** E. G. Virga. *Variational Theories for Liquid Crystals.* Chapman & Hall, 1994. [DOI](https://doi.org/10.1007/978-1-4899-2867-2)
 - **[Technique]** L. Simon. *Asymptotics for a class of nonlinear evolution equations, with applications to geometric problems.* Annals of Mathematics **118** (1983), 525–571.
+- **[SOTA]** Katarzyna Mazowiecka, Michał Miśkiewicz, Armin Schikorra. *On the Size of the Singular Set of Minimizing Harmonic Maps.* 2024. — [DOI](https://doi.org/10.1090/memo/1519)
 
 ## 10. Worked Example / Concrete Special Case
 

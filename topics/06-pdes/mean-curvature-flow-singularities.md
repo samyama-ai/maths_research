@@ -4,10 +4,11 @@ title: "Mean Curvature Flow Singularities"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Mean Curvature Flow Singularities
@@ -92,7 +93,7 @@ Proven: complete classification for $n=1$; for $n=2$ in $\mathbb{R}^3$, generic 
 
 Missing: for $n\ge3$ and general (non-mean-convex) initial data, (i) multiplicity one, (ii) a proof that every non-cylindrical shrinker — including compact ones of positive genus, non-compact ones with conical ends, and singular shrinkers — is dynamically unstable in a sense strong enough to be perturbed away through the singular time, and (iii) uniqueness of blowups at non-cylindrical singularities. The single sharpest step is: **rule out multiplicity-$\ge2$ tangent flows for flows of closed embedded hypersurfaces in $\mathbb{R}^{n+1}$, $n\ge3$**, since almost all subsequent machinery (local regularity, sheeting, one-sided perturbation) is unlocked by it.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Bamler–Kleiner program** (NYU/Berkeley): extending multiplicity-one and the structure theory of singular sets beyond surfaces; their $\mathbb{R}^3$ results give a canonical weak flow through singularities that is unique for generic data. *(frontier — verify: claimed extensions to $n\ge3$ under entropy bounds.)*
 - **Chodosh–Choi–Mantoulidis–Schulze** (Stanford/Cornell/UCL and collaborators): generic flows in $\mathbb{R}^4$ under low-entropy hypotheses; ancient one-sided flows as the technical engine.
@@ -100,6 +101,8 @@ Missing: for $n\ge3$ and general (non-mean-convex) initial data, (i) multiplicit
 - **Shrinker classification**: Brendle-style Codazzi/Simons arguments, Bernstein–Wang's topological approach in low entropy, and numerical constructions (Chopp; Kapouleas–Kleene–Møller desingularization).
 - **Łojasiewicz methods**: Colding–Minicozzi's rate-of-convergence machinery being adapted to conical and asymptotically conical shrinkers (Chodosh–Schulze; Zhu).
 - **Networks and higher codimension**: analogous singularity questions for MCF of networks (Mantegazza–Novaga–Tortorelli) and Lagrangian MCF (Neves; Joyce's conjecture) are active parallel tracks.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chodosh et al. (2024) on *Mean curvature flow with generic low-entropy initial data* ([DOI](https://doi.org/10.1215/00127094-2023-0034)); and Chodosh et al. (2024) on *Mean curvature flow from conical singularities* ([DOI](https://doi.org/10.1007/s00222-024-01296-8)).
 
 ## 8. Future Work
 
@@ -111,22 +114,24 @@ Missing: for $n\ge3$ and general (non-mean-convex) initial data, (i) multiplicit
 
 ## 9. Key References
 
-- **[Foundational]** G. Huisken. *Flow by mean curvature of convex surfaces into spheres.* Journal of Differential Geometry 20 (1984), 237–266.
-- **[Foundational]** G. Huisken. *Asymptotic behavior for singularities of the mean curvature flow.* Journal of Differential Geometry 31 (1990), 285–299.
+- **[Foundational]** G. Huisken. *Flow by mean curvature of convex surfaces into spheres.* Journal of Differential Geometry 20 (1984), 237–266. [DOI](https://doi.org/10.4310/jdg/1214438998)
+- **[Foundational]** G. Huisken. *Asymptotic behavior for singularities of the mean curvature flow.* Journal of Differential Geometry 31 (1990), 285–299. [DOI](https://doi.org/10.4310/jdg/1214444099)
 - **[Foundational]** K. Brakke. *The Motion of a Surface by its Mean Curvature.* Princeton University Press, 1978.
-- **[Foundational]** M. Grayson. *The heat equation shrinks embedded plane curves to round points.* Journal of Differential Geometry 26 (1987), 285–314.
+- **[Foundational]** M. Grayson. *The heat equation shrinks embedded plane curves to round points.* Journal of Differential Geometry 26 (1987), 285–314. [DOI](https://doi.org/10.4310/jdg/1214441371)
 - **[Foundational]** T. Ilmanen. *Singularities of Mean Curvature Flow of Surfaces.* Preprint, 1995.
-- **[Foundational]** B. White. *A local regularity theorem for mean curvature flow.* Annals of Mathematics 161 (2005), 1487–1519.
+- **[Foundational]** B. White. *A local regularity theorem for mean curvature flow.* Annals of Mathematics 161 (2005), 1487–1519. [DOI](https://doi.org/10.4007/annals.2005.161.1487)
 - **[SOTA]** T. H. Colding, W. P. Minicozzi II. *Generic mean curvature flow I: generic singularities.* Annals of Mathematics 175 (2012), 755–833.
 - **[SOTA]** T. H. Colding, W. P. Minicozzi II. *Uniqueness of blowups and Łojasiewicz inequalities.* Annals of Mathematics 182 (2015), 221–285.
-- **[SOTA]** S. Brendle. *Embedded self-similar shrinkers of genus 0.* Annals of Mathematics 183 (2016), 715–728.
-- **[SOTA]** J. Bernstein, L. Wang. *A sharp lower bound for the entropy of closed hypersurfaces up to dimension six.* Inventiones Mathematicae 206 (2016), 601–627.
-- **[SOTA]** K. Choi, R. Haslhofer, O. Hershkovits. *Ancient low entropy flows, mean-convex neighborhoods, and uniqueness.* Acta Mathematica 228 (2022), 217–301.
+- **[SOTA]** S. Brendle. *Embedded self-similar shrinkers of genus 0.* Annals of Mathematics 183 (2016), 715–728. [DOI](https://doi.org/10.4007/annals.2016.183.2.6)
+- **[SOTA]** J. Bernstein, L. Wang. *A sharp lower bound for the entropy of closed hypersurfaces up to dimension six.* Inventiones Mathematicae 206 (2016), 601–627. [DOI](https://doi.org/10.1007/s00222-016-0659-3)
+- **[SOTA]** K. Choi, R. Haslhofer, O. Hershkovits. *Ancient low entropy flows, mean-convex neighborhoods, and uniqueness.* Acta Mathematica 228 (2022), 217–301. [DOI](https://doi.org/10.4310/acta.2022.v228.n2.a1)
 - **[SOTA]** R. Bamler, B. Kleiner. *On the multiplicity one conjecture for mean curvature flows of surfaces.* arXiv:2312.02106, 2023.
-- **[SOTA]** O. Chodosh, K. Choi, C. Mantoulidis, F. Schulze. *Mean curvature flow with generic initial data.* Inventiones Mathematicae 237 (2024), 121–220.
-- **[Survey]** C. Mantegazza. *Lecture Notes on Mean Curvature Flow.* Progress in Mathematics 290, Birkhäuser, 2011.
-- **[Survey]** T. H. Colding, W. P. Minicozzi II, E. K. Pedersen. *Mean curvature flow.* Bulletin of the AMS 52 (2015), 297–333.
+- **[SOTA]** O. Chodosh, K. Choi, C. Mantoulidis, F. Schulze. *Mean curvature flow with generic initial data.* Inventiones Mathematicae 237 (2024), 121–220. [DOI](https://doi.org/10.1007/s00222-024-01258-0)
+- **[Survey]** C. Mantegazza. *Lecture Notes on Mean Curvature Flow.* Progress in Mathematics 290, Birkhäuser, 2011. [DOI](https://doi.org/10.1007/978-3-0348-0145-4)
+- **[Survey]** T. H. Colding, W. P. Minicozzi II, E. K. Pedersen. *Mean curvature flow.* Bulletin of the AMS 52 (2015), 297–333. [DOI](https://doi.org/10.1090/s0273-0979-2015-01468-0)
 - **[Survey]** R. Haslhofer. *Lectures on curve shortening flow / mean curvature flow.* Lecture notes, University of Toronto.
+- **[SOTA]** Otis Chodosh, Kyeongsu Choi, et al.. *Mean curvature flow with generic low-entropy initial data.* 2024. — [DOI](https://doi.org/10.1215/00127094-2023-0034)
+- **[SOTA]** Otis Chodosh, J. M. Daniels-Holgate, Felix Schulze. *Mean curvature flow from conical singularities.* 2024. — [DOI](https://doi.org/10.1007/s00222-024-01296-8)
 
 ## 10. Worked Example / Concrete Special Case
 

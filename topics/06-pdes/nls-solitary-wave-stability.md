@@ -4,10 +4,11 @@ title: "NLS Solitary Wave Stability"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # NLS Solitary Wave Stability
@@ -108,10 +109,10 @@ The exact step to be crossed: **remove (b) and (c) for the physical operators $L
 - **[Foundational]** T. Cazenave, P.-L. Lions. *Orbital stability of standing waves for some nonlinear Schrödinger equations.* Communications in Mathematical Physics 85 (1982), 549–561.
 - **[Foundational]** M. I. Weinstein. *Nonlinear Schrödinger equations and sharp interpolation estimates.* Communications in Mathematical Physics 87 (1983), 567–576.
 - **[Foundational]** M. I. Weinstein. *Modulational stability of ground states of nonlinear Schrödinger equations.* SIAM Journal on Mathematical Analysis 16 (1985), 472–491.
-- **[Foundational]** M. Grillakis, J. Shatah, W. Strauss. *Stability theory of solitary waves in the presence of symmetry, I & II.* Journal of Functional Analysis 74 (1987), 160–197; 94 (1990), 308–348.
+- **[Foundational]** M. Grillakis, J. Shatah, W. Strauss. *Stability theory of solitary waves in the presence of symmetry, I & II.* Journal of Functional Analysis 74 (1987), 160–197; 94 (1990), 308–348. [DOI](https://doi.org/10.1016/0022-1236(90)90016-e)
 - **[Foundational]** H. Berestycki, P.-L. Lions. *Nonlinear scalar field equations, I: Existence of a ground state.* Archive for Rational Mechanics and Analysis 82 (1983), 313–345.
 - **[Foundational]** M. K. Kwong. *Uniqueness of positive solutions of $\Delta u-u+u^p=0$ in $\mathbb{R}^n$.* Archive for Rational Mechanics and Analysis 105 (1989), 243–266.
-- **[SOTA]** A. Soffer, M. I. Weinstein. *Multichannel nonlinear scattering for nonintegrable equations.* Communications in Mathematical Physics 133 (1990), 119–146.
+- **[SOTA]** A. Soffer, M. I. Weinstein. *Multichannel nonlinear scattering for nonintegrable equations.* Communications in Mathematical Physics 133 (1990), 119–146. [DOI](https://doi.org/10.1007/bf02096557)
 - **[SOTA]** S. Cuccagna. *Stabilization of solutions to nonlinear Schrödinger equations.* Communications on Pure and Applied Mathematics 54 (2001), 1110–1145.
 - **[SOTA]** F. Merle, P. Raphaël. *The blow-up dynamic and upper bound on the blow-up rate for critical NLS.* Annals of Mathematics 161 (2005), 157–222.
 - **[SOTA]** T. Duyckaerts, S. Roudenko. *Threshold solutions for the focusing 3d cubic Schrödinger equation.* Revista Matemática Iberoamericana 26 (2010), 1–56.

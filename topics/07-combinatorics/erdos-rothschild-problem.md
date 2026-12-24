@@ -4,10 +4,11 @@ title: "Erdős-Rothschild Problem"
 topic: 07-combinatorics
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Erdős-Rothschild Problem
@@ -88,13 +89,15 @@ The precise missing step has two layers:
 
 A structural conjecture that would close the gap: for every $k,r$ and large $n$ the extremal graph is *complete multipartite* (with possibly unbalanced parts). This is proved only in the settled cases.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Warwick / Oxford / Illinois school** (Pikhurko, Staden, Balogh and coauthors): pushing the container-plus-stability machinery to general $(k,r)$ and to unbalanced multipartite optima; also to "few monochromatic copies" relaxations where $\le t$ monochromatic $K_k$'s are permitted.
 - **São Paulo / LSE group** (Hàn, Jiménez, Skokan, Botler and coauthors): explicit optimisation for $k=3$ and $r=7,8$, where the candidate optima come from bipartition systems on $8$ or more parts *(frontier — verify)*.
 - **Arithmetic analogues**: maximum number of sum-free or solution-free $r$-colourings of $[n]$ and of abelian groups (Liu, Sharifzadeh, Staden and successors), where container methods for arithmetic structures replace graph regularity.
 - **Hypergraph Erdős–Rothschild**: colourings of $K_n^{(3)}$ avoiding monochromatic tetrahedra remain open even for $r=2$, obstructed by the unresolved Turán density $\pi(K_4^{(3)})$.
 - **Algorithmic/computational**: semidefinite (flag algebra) relaxations of the pattern optimisation, used to certify upper bounds on $\kappa_{3,r}$ for small $r$ *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Fox et al. (2026) on *Combinatorics* ([DOI](https://doi.org/10.4171/owr/2026/1)); and Hoppen et al. (2024) on *Edge-colorings avoiding patterns in a triangle* ([DOI](https://doi.org/10.1016/j.disc.2024.113896)).
 
 ## 8. Future Work
 
@@ -107,15 +110,17 @@ A structural conjecture that would close the gap: for every $k,r$ and large $n$ 
 ## 9. Key References
 
 - **[Foundational]** P. Erdős. *Some new applications of probability methods to combinatorial analysis and graph theory.* Proc. 5th Southeastern Conf. on Combinatorics, Graph Theory and Computing, Congressus Numerantium, 1974. (Statement of the Erdős–Rothschild question.)
-- **[Foundational]** R. Yuster. *The number of edge colorings with no monochromatic triangle.* Journal of Graph Theory 21 (1996), 441–452.
-- **[Foundational]** N. Alon, J. Balogh, P. Keevash, B. Sudakov. *The number of edge colorings with no monochromatic cliques.* Journal of the London Mathematical Society 70 (2004), 273–288.
+- **[Foundational]** R. Yuster. *The number of edge colorings with no monochromatic triangle.* Journal of Graph Theory 21 (1996), 441–452. [DOI](https://doi.org/10.1002/(sici)1097-0118(199604)21:4<441::aid-jgt10>3.0.co;2-i)
+- **[Foundational]** N. Alon, J. Balogh, P. Keevash, B. Sudakov. *The number of edge colorings with no monochromatic cliques.* Journal of the London Mathematical Society 70 (2004), 273–288. [DOI](https://doi.org/10.1112/s0024610704005563)
 - **[SOTA]** O. Pikhurko, Z. B. Yilma. *The maximum number of $K_3$-free and $K_4$-free edge 4-colourings.* Journal of the London Mathematical Society 85 (2012), 593–615.
 - **[SOTA]** O. Pikhurko, K. Staden, Z. B. Yilma. *The Erdős–Rothschild problem on edge-colourings with forbidden monochromatic cliques.* Mathematical Proceedings of the Cambridge Philosophical Society 163 (2017), 341–356.
 - **[SOTA]** O. Pikhurko, K. Staden. *Stability for the Erdős–Rothschild problem.* Forum of Mathematics, Sigma 11 (2023), e23.
 - **[SOTA]** F. Botler, J. Corsten, A. Dankovics, N. Frankl, H. Hàn, A. Jiménez, J. Skokan. *Maximum number of triangle-free edge colourings with five and six colours.* Acta Mathematica Universitatis Comenianae 88 (2019), 495–499 (extended abstract; full version in journal form).
-- **[Related]** H. Lefmann, Y. Person, M. Schacht. *A structural result for hypergraphs with many restricted edge colorings.* Journal of Combinatorics 1 (2010), 441–475.
-- **[Related]** H. Liu, M. Sharifzadeh, K. Staden. *On the maximum number of integer colourings with forbidden monochromatic sums.* Electronic Journal of Combinatorics 28 (2021), \#P1.59.
-- **[Survey]** J. Balogh, R. Morris, W. Samotij. *The method of hypergraph containers.* Proc. International Congress of Mathematicians 2018, Vol. IV, 3059–3092.
+- **[Related]** H. Lefmann, Y. Person, M. Schacht. *A structural result for hypergraphs with many restricted edge colorings.* Journal of Combinatorics 1 (2010), 441–475. [DOI](https://doi.org/10.4310/joc.2010.v1.n4.a4)
+- **[Related]** H. Liu, M. Sharifzadeh, K. Staden. *On the maximum number of integer colourings with forbidden monochromatic sums.* Electronic Journal of Combinatorics 28 (2021), \#P1.59. [DOI](https://doi.org/10.37236/8824)
+- **[Survey]** J. Balogh, R. Morris, W. Samotij. *The method of hypergraph containers.* Proc. International Congress of Mathematicians 2018, Vol. IV, 3059–3092. [DOI](https://doi.org/10.1142/9789813272880_0172)
+- **[SOTA]** Jacob Fox, Peter Keevash, Wojciech Samotij. *Combinatorics.* 2026. — [DOI](https://doi.org/10.4171/owr/2026/1)
+- **[SOTA]** Carlos Hoppen, Hanno Lefmann, Dionatan Ricardo Schmidt. *Edge-colorings avoiding patterns in a triangle.* 2024. — [DOI](https://doi.org/10.1016/j.disc.2024.113896)
 
 ## 10. Worked Example / Concrete Special Case
 

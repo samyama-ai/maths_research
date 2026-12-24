@@ -4,10 +4,11 @@ title: "Generalized Star Height"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Generalized Star Height Problem
@@ -100,10 +101,10 @@ Leading theoreticians suggest the following open pathways:
 ## 9. Key References
 
 - **[Foundational]** Brzozowski, J. A. *Open problems about regular languages.* Formal language theory: Perspectives and open problems, Academic Press, 1980.
-- **[Foundational]** Schützenberger, M. P. *On finite monoids having only trivial subgroups.* Information and Control, 1965. (Link: 10.1016/S0019-9958(65)90108-7)
+- **[Foundational]** Schützenberger, M. P. *On finite monoids having only trivial subgroups.* Information and Control, 1965. (Link: 10.1016/S0019-9958(65)90108-7). [DOI](https://doi.org/10.1016/s0019-9958(65)90108-7)
 - **[Foundational]** Dejean, F., & Schützenberger, M. P. *On a question of Eggan.* Information and Control, 1966.
-- **[Survey]** Pin, J.-É. *Varieties of Formal Languages.* North-Oxford, London and Plenum, New-York, 1986.
-- **[Survey]** Thomas, W. *Languages, Automata, and Logic.* Handbook of Formal Languages, Vol. 3, Springer, 1997.
+- **[Survey]** Pin, J.-É. *Varieties of Formal Languages.* North-Oxford, London and Plenum, New-York, 1986. [DOI](https://doi.org/10.1007/978-1-4613-2215-3)
+- **[Survey]** Thomas, W. *Languages, Automata, and Logic.* Handbook of Formal Languages, Vol. 3, Springer, 1997. [DOI](https://doi.org/10.1007/978-3-642-59126-6_7)
 
 ## 10. Worked Example / Concrete Special Case
 

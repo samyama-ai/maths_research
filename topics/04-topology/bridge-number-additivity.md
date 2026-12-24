@@ -4,10 +4,11 @@ title: "Bridge Number Additivity under Connected Sum"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bridge Number Additivity under Connected Sum
@@ -106,18 +107,18 @@ holds for $g_1+g_2 \ge 1$, i.e. whether the whole bridge spectrum is determined 
 
 ## 9. Key References
 
-- **[Foundational]** Horst Schubert. *Über eine numerische Knoteninvariante.* Mathematische Zeitschrift 61 (1954), 245–288.
-- **[Foundational]** Horst Schubert. *Die eindeutige Zerlegbarkeit eines Knotens in Primknoten.* Sitzungsberichte der Heidelberger Akademie der Wissenschaften, Math.-Nat. Kl. (1949), 57–104.
-- **[Foundational]** David Gabai. *Foliations and the topology of 3-manifolds III.* Journal of Differential Geometry 26 (1987), 479–536.
-- **[Key proof]** Jennifer Schultens. *Additivity of bridge numbers of knots.* Mathematical Proceedings of the Cambridge Philosophical Society 135 (2003), 539–544.
+- **[Foundational]** Horst Schubert. *Über eine numerische Knoteninvariante.* Mathematische Zeitschrift 61 (1954), 245–288. [DOI](https://doi.org/10.1007/bf01181346)
+- **[Foundational]** Horst Schubert. *Die eindeutige Zerlegbarkeit eines Knotens in Primknoten.* Sitzungsberichte der Heidelberger Akademie der Wissenschaften, Math.-Nat. Kl. (1949), 57–104. [DOI](https://doi.org/10.1007/978-3-642-45813-2)
+- **[Foundational]** David Gabai. *Foliations and the topology of 3-manifolds III.* Journal of Differential Geometry 26 (1987), 479–536. [DOI](https://doi.org/10.4310/jdg/1214441488)
+- **[Key proof]** Jennifer Schultens. *Additivity of bridge numbers of knots.* Mathematical Proceedings of the Cambridge Philosophical Society 135 (2003), 539–544. [DOI](https://doi.org/10.1017/s0305004103006832)
 - **[SOTA / Recent]** Scott A. Taylor and Maggy Tomova. *Additive invariants for knots, links and graphs in 3-manifolds.* Geometry & Topology 22 (2018), 3235–3286.
-- **[SOTA / Recent]** Ryan Blair and Maggy Tomova. *Width is not additive.* Geometry & Topology 17 (2013), 93–156.
+- **[SOTA / Recent]** Ryan Blair and Maggy Tomova. *Width is not additive.* Geometry & Topology 17 (2013), 93–156. [DOI](https://doi.org/10.2140/gt.2013.17.93)
 - **[Structural]** Helmut Doll. *A generalized bridge number for links in 3-manifolds.* Mathematische Annalen 294 (1992), 701–717.
-- **[Structural]** Kanji Morimoto. *There are knots whose tunnel numbers go down under connected sum.* Proceedings of the American Mathematical Society 123 (1995), 3527–3532.
-- **[Structural]** Martin Scharlemann and Jennifer Schultens. *Annuli in generalized Heegaard splittings and degeneration of tunnel number.* Mathematische Annalen 317 (2000), 783–820.
-- **[Computation]** Alexander Zupan. *Bridge spectra of iterated torus knots.* Communications in Analysis and Geometry 22 (2014), 931–963.
-- **[Related]** Jennifer Schultens. *Bridge numbers of torus knots.* Mathematical Proceedings of the Cambridge Philosophical Society 143 (2007), 621–625.
-- **[Survey / Textbook]** Peter Cromwell. *Knots and Links.* Cambridge University Press, 2004.
+- **[Structural]** Kanji Morimoto. *There are knots whose tunnel numbers go down under connected sum.* Proceedings of the American Mathematical Society 123 (1995), 3527–3532. [DOI](https://doi.org/10.1090/s0002-9939-1995-1317043-4)
+- **[Structural]** Martin Scharlemann and Jennifer Schultens. *Annuli in generalized Heegaard splittings and degeneration of tunnel number.* Mathematische Annalen 317 (2000), 783–820. [DOI](https://doi.org/10.1007/pl00004423)
+- **[Computation]** Alexander Zupan. *Bridge spectra of iterated torus knots.* Communications in Analysis and Geometry 22 (2014), 931–963. [DOI](https://doi.org/10.4310/cag.2014.v22.n5.a7)
+- **[Related]** Jennifer Schultens. *Bridge numbers of torus knots.* Mathematical Proceedings of the Cambridge Philosophical Society 143 (2007), 621–625. [DOI](https://doi.org/10.1017/s0305004107000448)
+- **[Survey / Textbook]** Peter Cromwell. *Knots and Links.* Cambridge University Press, 2004. [DOI](https://doi.org/10.1090/chel/346)
 - **[Survey / Textbook]** Jennifer Schultens. *Introduction to 3-Manifolds.* Graduate Studies in Mathematics 151, American Mathematical Society, 2014.
 
 ## 10. Worked Example / Concrete Special Case

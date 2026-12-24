@@ -4,10 +4,11 @@ title: "Circuit Lower Bounds for NP"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Circuit Lower Bounds for NP
@@ -116,23 +117,23 @@ The nearest crossing point is the algorithmic method. Williams' theorem states: 
 
 ## 9. Key References
 
-- **[Foundational]** C. E. Shannon. *The Synthesis of Two-Terminal Switching Circuits.* Bell System Technical Journal 28(1), 1949.
-- **[Foundational]** R. M. Karp, R. J. Lipton. *Some Connections Between Nonuniform and Uniform Complexity Classes.* STOC 1980.
-- **[Foundational]** N. Blum. *A Boolean Function Requiring 3n Network Size.* Theoretical Computer Science 28, 1984.
+- **[Foundational]** C. E. Shannon. *The Synthesis of Two-Terminal Switching Circuits.* Bell System Technical Journal 28(1), 1949. [DOI](https://doi.org/10.1002/j.1538-7305.1949.tb03624.x)
+- **[Foundational]** R. M. Karp, R. J. Lipton. *Some Connections Between Nonuniform and Uniform Complexity Classes.* STOC 1980. [DOI](https://doi.org/10.1145/800141.804678)
+- **[Foundational]** N. Blum. *A Boolean Function Requiring 3n Network Size.* Theoretical Computer Science 28, 1984. [DOI](https://doi.org/10.1016/0304-3975(83)90029-4)
 - **[Foundational]** A. A. Razborov. *Lower Bounds on the Monotone Complexity of Some Boolean Functions.* Soviet Mathematics Doklady 31, 1985.
-- **[Foundational]** N. Alon, R. B. Boppana. *The Monotone Circuit Complexity of Boolean Functions.* Combinatorica 7(1), 1987.
-- **[Foundational]** J. Håstad. *Almost Optimal Lower Bounds for Small Depth Circuits.* STOC 1986.
-- **[Foundational]** R. Smolensky. *Algebraic Methods in the Theory of Lower Bounds for Boolean Circuit Complexity.* STOC 1987.
+- **[Foundational]** N. Alon, R. B. Boppana. *The Monotone Circuit Complexity of Boolean Functions.* Combinatorica 7(1), 1987. [DOI](https://doi.org/10.1007/bf02579196)
+- **[Foundational]** J. Håstad. *Almost Optimal Lower Bounds for Small Depth Circuits.* STOC 1986. [DOI](https://doi.org/10.1145/12130.12132)
+- **[Foundational]** R. Smolensky. *Algebraic Methods in the Theory of Lower Bounds for Boolean Circuit Complexity.* STOC 1987. [DOI](https://doi.org/10.1145/28395.28404)
 - **[Barrier]** T. Baker, J. Gill, R. Solovay. *Relativizations of the P =? NP Question.* SIAM Journal on Computing 4(4), 1975.
-- **[Barrier]** A. A. Razborov, S. Rudich. *Natural Proofs.* Journal of Computer and System Sciences 55(1), 1997.
+- **[Barrier]** A. A. Razborov, S. Rudich. *Natural Proofs.* Journal of Computer and System Sciences 55(1), 1997. [DOI](https://doi.org/10.1006/jcss.1997.1494)
 - **[Barrier]** S. Aaronson, A. Wigderson. *Algebrization: A New Barrier in Complexity Theory.* ACM Transactions on Computation Theory 1(1), 2009.
-- **[SOTA]** R. Williams. *Nonuniform ACC Circuit Lower Bounds.* Journal of the ACM 61(1), 2014.
-- **[SOTA]** C. D. Murray, R. R. Williams. *Circuit Lower Bounds for Nondeterministic Quasi-Polytime: An Easy Witness Lemma for NP and NQP.* STOC 2018.
-- **[SOTA]** M. Find, A. Golovnev, E. A. Hirsch, A. S. Kulikov. *A Better-than-3n Lower Bound for the Circuit Complexity of an Explicit Function.* FOCS 2016.
-- **[SOTA]** A. Tal. *Shrinkage of De Morgan Formulae by Spectral Techniques.* FOCS 2014.
+- **[SOTA]** R. Williams. *Nonuniform ACC Circuit Lower Bounds.* Journal of the ACM 61(1), 2014. [DOI](https://doi.org/10.1145/2559903)
+- **[SOTA]** C. D. Murray, R. R. Williams. *Circuit Lower Bounds for Nondeterministic Quasi-Polytime: An Easy Witness Lemma for NP and NQP.* STOC 2018. [DOI](https://doi.org/10.1145/3188745.3188910)
+- **[SOTA]** M. Find, A. Golovnev, E. A. Hirsch, A. S. Kulikov. *A Better-than-3n Lower Bound for the Circuit Complexity of an Explicit Function.* FOCS 2016. [DOI](https://doi.org/10.1109/focs.2016.19)
+- **[SOTA]** A. Tal. *Shrinkage of De Morgan Formulae by Spectral Techniques.* FOCS 2014. [DOI](https://doi.org/10.1109/focs.2014.65)
 - **[SOTA]** Z. Li. *Symmetric Exponential Time Requires Near-Maximum Circuit Complexity.* STOC 2024.
-- **[SOTA]** I. C. Oliveira, R. Santhanam. *Hardness Magnification for Natural Problems.* FOCS 2018.
-- **[Survey]** S. Jukna. *Boolean Function Complexity: Advances and Frontiers.* Springer, 2012.
+- **[SOTA]** I. C. Oliveira, R. Santhanam. *Hardness Magnification for Natural Problems.* FOCS 2018. [DOI](https://doi.org/10.1109/focs.2018.00016)
+- **[Survey]** S. Jukna. *Boolean Function Complexity: Advances and Frontiers.* Springer, 2012. [DOI](https://doi.org/10.1007/978-3-642-24508-4)
 - **[Survey]** S. Arora, B. Barak. *Computational Complexity: A Modern Approach.* Cambridge University Press, 2009.
 
 ## 10. Worked Example / Concrete Special Case

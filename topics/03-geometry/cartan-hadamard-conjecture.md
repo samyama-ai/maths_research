@@ -4,10 +4,11 @@ title: "Cartan-Hadamard Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cartan-Hadamard Conjecture
@@ -113,7 +114,7 @@ Given this, the Gauss equation plus AM–GM upgrades a mean-curvature bound to t
 - **[SOTA / Recent]** S. Brendle. *Sobolev inequalities in manifolds with nonnegative curvature.* Communications on Pure and Applied Mathematics **76** (2023), 2192–2218. [DOI](https://doi.org/10.1002/cpa.22070)
 - **[Related]** F. Morgan and D. L. Johnson. *Some sharp isoperimetric theorems for Riemannian manifolds.* Indiana University Mathematics Journal **49** (2000), 1017–1041. [DOI](https://doi.org/10.1512/iumj.2000.49.1929)
 - **[Related]** O. Druet. *Sharp local isoperimetric inequalities involving the scalar curvature.* Proceedings of the American Mathematical Society **130** (2002), 2351–2361. [DOI](https://doi.org/10.1090/s0002-9939-02-06355-4)
-- **[Survey]** Yu. D. Burago and V. A. Zalgaller. *Geometric Inequalities.* Grundlehren der mathematischen Wissenschaften 285, Springer, 1988.
+- **[Survey]** Yu. D. Burago and V. A. Zalgaller. *Geometric Inequalities.* Grundlehren der mathematischen Wissenschaften 285, Springer, 1988. [DOI](https://doi.org/10.1007/978-3-662-07441-1)
 - **[Survey]** M. Ritoré and C. Sinestrari. *Mean Curvature Flow and Isoperimetric Inequalities.* Advanced Courses in Mathematics CRM Barcelona, Birkhäuser, 2010. [DOI](https://doi.org/10.1007/978-3-0346-0213-6)
 
 ## 10. Worked Example / Concrete Special Case

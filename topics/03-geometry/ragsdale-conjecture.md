@@ -4,10 +4,11 @@ title: "Ragsdale Conjecture"
 topic: 03-geometry
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Ragsdale Conjecture
@@ -88,12 +89,14 @@ The residual gap is the linear term. Define $P(k) = \max\{p(C) : C$ nonsingular 
 $$\tfrac{3k^2-3k+2}{2} + \left\lfloor \tfrac{(k-3)^2}{4}\right\rfloor \le P(k) \le \tfrac{7}{4}k^2 - \tfrac94 k + \tfrac32 .$$
 At $k = 5$ this reads $32 \le P(5) \le 34$. Closing it requires either (i) a patchwork or tropical construction whose even-oval count matches the Petrovskii–Harnack bound term by term, or (ii) a non-realizability theorem for the schemes between the two values — an obstruction stronger than Petrovskii's, sensitive to $p$ rather than $p-n$. The analogous question for $n$ is wider still: no counterexample of comparable strength to the $n$-inequality is known.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Tropical/patchworking school** (Itenberg, Mikhalkin, Shustin, Brugallé, Bertrand; Paris–Jussieu, Genève, Tel Aviv). Extends combinatorial patchworking to hypersurfaces in toric varieties and to real enumerative invariants; asymptotically maximal families are the main output.
 - **"Rokhlin's way"** (Degtyarev, Kharlamov, Orevkov; Bilkent, Strasbourg, Steklov St. Petersburg). Complex-orientation formulas, Hodge-theoretic congruences, and braid-monodromy non-realizability arguments — the source of any future improvement on the upper side. Orevkov's braid techniques give the sharpest degree-8 and degree-9 prohibitions.
 - **Computational realizability.** Enumeration of convex primitive triangulations of $T_{2k}$ for $k \le 7$, and SAT/SMT-assisted searches over sign distributions, to test whether $P(5) = 33$ or $34$ *(frontier — verify; no published resolution known)*.
 - **Higher dimensions.** Ragsdale-type bounds for $\dim \ge 3$ real hypersurfaces, where Viro-style constructions again beat naive expectations.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Brugallé et al. (2024) on *Combinatorial patchworking: Back from tropical geometry* ([DOI](https://doi.org/10.1090/tran/9054)); and Blomme et al. (2025) on *Bitangents of real algebraic curves: Signed count and constructions* ([DOI](https://doi.org/10.4171/jems/1716)).
 
 ## 8. Future Work
 
@@ -106,17 +109,19 @@ At $k = 5$ this reads $32 \le P(5) \le 34$. Closing it requires either (i) a pat
 ## 9. Key References
 
 - **[Foundational]** V. Ragsdale. *On the arrangement of the real branches of plane algebraic curves.* American Journal of Mathematics **28** (1906), 377–404. [DOI](https://doi.org/10.2307/2370070)
-- **[Foundational]** I. G. Petrovskii. *On the topology of real plane algebraic curves.* Annals of Mathematics **39** (1938), 189–209.
+- **[Foundational]** I. G. Petrovskii. *On the topology of real plane algebraic curves.* Annals of Mathematics **39** (1938), 189–209. [DOI](https://doi.org/10.2307/1968723)
 - **[Foundational]** D. Hilbert. *Mathematische Probleme.* Nachrichten der Gesellschaft der Wissenschaften zu Göttingen, 1900 (Problem 16).
-- **[Key construction]** O. Ya. Viro. *Gluing of plane real algebraic curves and constructions of curves of degrees 6 and 7.* In *Topology (Leningrad 1982)*, Lecture Notes in Mathematics **1060**, Springer, 1984, 187–200.
+- **[Key construction]** O. Ya. Viro. *Gluing of plane real algebraic curves and constructions of curves of degrees 6 and 7.* In *Topology (Leningrad 1982)*, Lecture Notes in Mathematics **1060**, Springer, 1984, 187–200. [DOI](https://doi.org/10.1007/bfb0099934)
 - **[Disproof]** I. Itenberg. *Contre-exemples à la conjecture de Ragsdale.* Comptes Rendus de l'Académie des Sciences Paris, Série I **317** (1993), 277–282.
 - **[SOTA]** I. Itenberg. *Counter-examples to Ragsdale conjecture and T-curves.* Contemporary Mathematics **182**, American Mathematical Society, 1995, 55–72. [DOI](https://doi.org/10.1090/conm/182/02087)
 - **[SOTA]** B. Haas. *Les multilucarnes: nouveaux contre-exemples à la conjecture de Ragsdale.* Comptes Rendus de l'Académie des Sciences Paris, Série I **320** (1995), 1507–1512.
 - **[Survey]** I. Itenberg and O. Viro. *Patchworking algebraic curves disproves the Ragsdale conjecture.* The Mathematical Intelligencer **18** (1996), no. 4, 19–28. [DOI](https://doi.org/10.1007/bf03026748)
-- **[Survey]** G. Wilson. *Hilbert's sixteenth problem.* Topology **17** (1978), 53–73.
+- **[Survey]** G. Wilson. *Hilbert's sixteenth problem.* Topology **17** (1978), 53–73. [DOI](https://doi.org/10.1016/0040-9383(78)90012-5)
 - **[Survey]** A. Degtyarev and V. Kharlamov. *Topological properties of real algebraic varieties: Rokhlin's way.* Russian Mathematical Surveys **55** (2000), 735–814.
 - **[Survey]** O. Ya. Viro. *Progress in the topology of real algebraic varieties over the last six years.* Russian Mathematical Surveys **41** (1986), 55–82. [DOI](https://doi.org/10.1070/rm1986v041n03abeh003317)
-- **[Book]** I. Itenberg, G. Mikhalkin, E. Shustin. *Tropical Algebraic Geometry.* Oberwolfach Seminars **35**, Birkhäuser, 2007.
+- **[Book]** I. Itenberg, G. Mikhalkin, E. Shustin. *Tropical Algebraic Geometry.* Oberwolfach Seminars **35**, Birkhäuser, 2007. [DOI](https://doi.org/10.1007/978-3-0346-0048-4)
+- **[SOTA]** Erwan Brugallé, Lucía López de Medrano, Johannes Rau. *Combinatorial patchworking: Back from tropical geometry.* 2024. — [DOI](https://doi.org/10.1090/tran/9054)
+- **[SOTA]** Thomas Blomme, Erwan Brugallé, Cristhian Garay. *Bitangents of real algebraic curves: Signed count and constructions.* 2025. — [DOI](https://doi.org/10.4171/jems/1716)
 
 ## 10. Worked Example / Concrete Special Case
 

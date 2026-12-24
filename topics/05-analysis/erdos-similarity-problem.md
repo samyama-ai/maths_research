@@ -4,10 +4,11 @@ title: "Erdos Similarity Problem"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Erdős Similarity Problem
@@ -76,7 +77,7 @@ The non-universality is rigorously proven for sequences where the minimum gap $\
 
 To fully resolve the conjecture, the field requires a novel structural theorem regarding the microscopic "porosity" of Lebesgue measurable sets. Specifically, researchers must cross the barrier of proving that for *any* arbitrarily constructed positive measure set $E$, its microscopic gaps (the regions of density 0) are distributed in such a disorganized or pervasive manner that absolutely no choice of continuous scaling factor $t$ can perfectly synchronize the points of $\{t \cdot 2^{-n}\}$ to evade these gaps across infinite spatial scales.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Active research continues at the intersection of harmonic analysis, fractal geometry, and additive combinatorics. 
 
@@ -84,6 +85,8 @@ Active research continues at the intersection of harmonic analysis, fractal geom
 - **Non-Linear Similarity:** Researchers are actively investigating whether sets of positive measure must contain polynomial patterns, such as $x + t A^2 = \{x + t a^2 : a \in A\}$. These non-linear variants sometimes offer better Fourier analytic properties because the non-linear map introduces a "curvature" that enhances the decay of the associated exponential sums.
 - **Similarity in the Large:** A recent parallel track of research investigates the "similarity problem in the large," analyzing whether sets of positive density in $\mathbb{R}$ or $\mathbb{Z}$ must contain scaled copies of infinite discrete sets growing to infinity, reversing the topological scale of the problem.
 - *(frontier — verify)*: Recent preprints from leading institutes suggest that employing higher-order Fourier analysis—specifically Gowers norms adapted for continuous measure spaces—might provide the necessary analytic bounds to control the intersection of $E$ with exponentially decaying sequences, though a definitive, universally accepted proof for the $\{2^{-n}\}$ case remains elusive.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Jung et al. (2025) on *Fifty years of the Erdős similarity conjecture* ([DOI](https://doi.org/10.1007/s40687-025-00495-w)); and Feng et al. (2024) on *Erdős Similarity Problem via Bi-Lipschitz Embedding* ([DOI](https://doi.org/10.1093/imrn/rnae167)).
 
 ## 8. Future Work
 
@@ -98,6 +101,8 @@ Leading mathematicians have outlined several strategic pathways for future break
 - **[Foundational]** K. J. Falconer. *On a problem of Erdős on sequences and measurable sets.* Proceedings of the American Mathematical Society, 1984. [DOI](https://doi.org/10.1090/s0002-9939-1984-0722418-0)
 - **[SOTA / Recent]** M. N. Kolountzakis. *Infinite patterns that can be avoided by measure.* Bulletin of the London Mathematical Society, 1997. [DOI](https://doi.org/10.1112/s0024609397003056)
 - **[Survey]** I. Łaba, M. Pramanik. *Arithmetic progressions in sets of fractional dimension.* Geometric and Functional Analysis, 2009. [DOI](https://doi.org/10.1007/s00039-009-0003-9)
+- **[SOTA]** Yeonwook Jung, Chun‐Kit Lai, Yuveshen Mooroogen. *Fifty years of the Erdős similarity conjecture.* 2025. — [DOI](https://doi.org/10.1007/s40687-025-00495-w)
+- **[SOTA]** De‐Jun Feng, Chun‐Kit Lai, Ying Xiong. *Erdős Similarity Problem via Bi-Lipschitz Embedding.* 2024. — [DOI](https://doi.org/10.1093/imrn/rnae167)
 
 ## 10. Worked Example / Concrete Special Case
 

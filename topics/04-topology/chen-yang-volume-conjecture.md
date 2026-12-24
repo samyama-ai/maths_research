@@ -4,10 +4,11 @@ title: "Volume Conjecture for Turaev–Viro Invariants of Links in 3-Manifolds"
 topic: 04-topology
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Volume Conjecture for Turaev–Viro Invariants of Links in 3-Manifolds
@@ -93,13 +94,15 @@ Proved cases share one structural feature: the exterior decomposes into **regula
 
 The precise missing step: a **uniform asymptotic expansion of the quantum $6j$-symbol at $q=e^{2\pi i /r}$ whose leading term is $\exp\!\big(\tfrac{r}{2\pi}\mathrm{Vol}(\text{hyperbolic tetrahedron})\big)$, valid with error terms uniform over all admissible colorings**, plus a proof that the resulting sum over colorings is dominated by colorings near the geometric one. Costantino's and Belletti's results give the tetrahedral asymptotics in wide ranges (and Belletti's maximum-volume theorem for hyperbolic polyhedra supplies the matching upper bound for the *maximal* term), but the uniformity across the full coloring set, and the exclusion of destructive interference between exponentially many near-maximal terms, is exactly what remains unproven.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Michigan State / Kalfagianni school** (Kalfagianni, Detcherry, Kumar, Belletti): extending the fundamental-shadow-link method by Dehn filling, and proving stability of $lTV$ under filling to reach closed hyperbolic manifolds. *(frontier — verify)*
 - **Texas A&M / Yang school** (T. Yang, K. H. Wong): relative Reshetikhin–Turaev invariants of links in closed manifolds, where growth rates yield volumes of hyperbolic cone metrics; discrete Fourier transform techniques convert the state sum into an integral with a controlled potential.
 - **Ohtsuki's asymptotic-expansion program** (Tokyo Institute of Technology / RIMS): full asymptotic series with the expected $r^{3/2}$ prefactor and the $1$-loop (Reidemeister torsion) correction, established for explicit surgery families.
 - **Skein-theoretic and $AJ$-type approaches**: using the Kauffman bracket skein module at $q=e^{2\pi i /r}$ and its relation to $SL_2(\mathbb C)$ character varieties (Bonahon–Wong–Yang quantum trace and representation theory of skein algebras at roots of unity) to explain why the geometric representation dominates. *(frontier — verify)*
 - **Complex Chern–Simons / resurgence**: physics-side derivations (Gukov, Mariño, Putrov, Gang) predicting the exponentially large behavior from the resurgent structure of the $\hat Z$-invariants; these give the expected constants but are not rigorous.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Creutzig et al. (2024) on *A QFT for non-semisimple TQFT* ([DOI](https://doi.org/10.4310/atmp.2024.v28.n1.a4)); and Garoufalidis et al. (2024) on *Knots, Perturbative Series and Quantum Modularity* ([DOI](https://doi.org/10.3842/sigma.2024.055)).
 
 ## 8. Future Work
 
@@ -111,19 +114,21 @@ The precise missing step: a **uniform asymptotic expansion of the quantum $6j$-s
 
 ## 9. Key References
 
-- **[Foundational]** V. G. Turaev, O. Y. Viro. *State sum invariants of 3-manifolds and quantum 6j-symbols.* Topology 31 (1992), 865–902.
-- **[Foundational]** R. Kashaev. *The hyperbolic volume of knots from the quantum dilogarithm.* Letters in Mathematical Physics 39 (1997), 269–275.
-- **[Foundational]** H. Murakami, J. Murakami. *The colored Jones polynomials and the simplicial volume of a knot.* Acta Mathematica 186 (2001), 85–104.
-- **[Foundational]** Q. Chen, T. Yang. *Volume conjectures for the Reshetikhin–Turaev and the Turaev–Viro invariants.* Quantum Topology 9 (2018), 419–460.
-- **[SOTA]** R. Detcherry, E. Kalfagianni, T. Yang. *Turaev–Viro invariants, colored Jones polynomials and volume.* Quantum Topology 9 (2018), 775–813.
-- **[SOTA]** G. Belletti, R. Detcherry, E. Kalfagianni, T. Yang. *Growth of Turaev–Viro invariants and cabling.* Journal of Topology 13 (2020), 1–20.
-- **[SOTA]** R. Detcherry, E. Kalfagianni. *Gromov norm and Turaev–Viro invariants of 3-manifolds.* Annales Scientifiques de l'École Normale Supérieure 53 (2020), 1363–1391.
-- **[SOTA]** T. Ohtsuki. *On the asymptotic expansion of the quantum SU(2) invariant at $q=\exp(4\pi\sqrt{-1}/N)$ for closed hyperbolic 3-manifolds obtained by integral surgery along the figure-eight knot.* Algebraic & Geometric Topology 18 (2018), 4187–4274.
-- **[SOTA]** G. Belletti. *The maximum volume of hyperbolic polyhedra.* Transactions of the American Mathematical Society 374 (2021), 1125–1153.
+- **[Foundational]** V. G. Turaev, O. Y. Viro. *State sum invariants of 3-manifolds and quantum 6j-symbols.* Topology 31 (1992), 865–902. [DOI](https://doi.org/10.1016/0040-9383(92)90015-a)
+- **[Foundational]** R. Kashaev. *The hyperbolic volume of knots from the quantum dilogarithm.* Letters in Mathematical Physics 39 (1997), 269–275. [DOI](https://doi.org/10.1023/a:1007364912784)
+- **[Foundational]** H. Murakami, J. Murakami. *The colored Jones polynomials and the simplicial volume of a knot.* Acta Mathematica 186 (2001), 85–104. [DOI](https://doi.org/10.1007/bf02392716)
+- **[Foundational]** Q. Chen, T. Yang. *Volume conjectures for the Reshetikhin–Turaev and the Turaev–Viro invariants.* Quantum Topology 9 (2018), 419–460. [DOI](https://doi.org/10.4171/qt/111)
+- **[SOTA]** R. Detcherry, E. Kalfagianni, T. Yang. *Turaev–Viro invariants, colored Jones polynomials and volume.* Quantum Topology 9 (2018), 775–813. [DOI](https://doi.org/10.4171/qt/120)
+- **[SOTA]** G. Belletti, R. Detcherry, E. Kalfagianni, T. Yang. *Growth of Turaev–Viro invariants and cabling.* Journal of Topology 13 (2020), 1–20. [DOI](https://doi.org/10.1142/s021821651950041x)
+- **[SOTA]** R. Detcherry, E. Kalfagianni. *Gromov norm and Turaev–Viro invariants of 3-manifolds.* Annales Scientifiques de l'École Normale Supérieure 53 (2020), 1363–1391. [DOI](https://doi.org/10.24033/asens.2449)
+- **[SOTA]** T. Ohtsuki. *On the asymptotic expansion of the quantum SU(2) invariant at $q=\exp(4\pi\sqrt{-1}/N)$ for closed hyperbolic 3-manifolds obtained by integral surgery along the figure-eight knot.* Algebraic & Geometric Topology 18 (2018), 4187–4274. [DOI](https://doi.org/10.2140/agt.2018.18.4187)
+- **[SOTA]** G. Belletti. *The maximum volume of hyperbolic polyhedra.* Transactions of the American Mathematical Society 374 (2021), 1125–1153. [DOI](https://doi.org/10.1090/tran/8215)
 - **[SOTA]** S. Kumar. *Fundamental shadow links realized as links in $S^3$.* Algebraic & Geometric Topology 21 (2021), 3153–3198.
 - **[Related]** F. Costantino, D. Thurston. *3-manifolds efficiently bound 4-manifolds.* Journal of Topology 1 (2008), 703–745.
-- **[Survey]** H. Murakami. *An introduction to the volume conjecture.* Contemporary Mathematics 541 (2011), 1–40.
-- **[Survey]** S. Garoufalidis, T. T. Q. Le. *The colored Jones function is $q$-holonomic.* Geometry & Topology 9 (2005), 1253–1293.
+- **[Survey]** H. Murakami. *An introduction to the volume conjecture.* Contemporary Mathematics 541 (2011), 1–40. [DOI](https://doi.org/10.1090/conm/541/10677)
+- **[Survey]** S. Garoufalidis, T. T. Q. Le. *The colored Jones function is $q$-holonomic.* Geometry & Topology 9 (2005), 1253–1293. [DOI](https://doi.org/10.2140/gt.2005.9.1253)
+- **[SOTA]** Thomas Creutzig, Tudor Dimofte, et al.. *A QFT for non-semisimple TQFT.* 2024. — [DOI](https://doi.org/10.4310/atmp.2024.v28.n1.a4)
+- **[SOTA]** Stavros Garoufalidis, Don Bernard Zagier. *Knots, Perturbative Series and Quantum Modularity.* 2024. — [DOI](https://doi.org/10.3842/sigma.2024.055)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Khovanov Homology Detects the Unknot"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Khovanov Homology Detects the Unknot
@@ -90,13 +91,15 @@ $$\widetilde{\mathrm{Kh}}(K) \xrightarrow{\ \text{s.s.}\ } I^\natural(K) \xright
 
 The gap is that each arrow is analytic. The precise missing step for (1) is a **combinatorial genus bound**: a function $\gamma$ of the Khovanov complex with $\gamma(K)\ge 1$ for all $K$ with $g(K)\ge 1$, proved without Floer theory. For (2), the gap is that no map $\mathrm{Kh}\to V$ statement survives: one needs either a "no-cancellation" theorem showing $\operatorname{rk}\mathrm{Kh}(K) = 2 \iff V_K = 1$ for knots, or a construction — e.g. via untwisted Whitehead doubles or Brunnian satellites in the style of the trivial-Jones links — of a knot with $V_K = 1$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Boston College / Princeton (Baldwin, Sivek, Hu, Li).** The detection programme: extending $\mathrm{Kh}$ and instanton-Floer detection from $T(2,5)$ to $T(2,7)$ and to $5_2$, $6_1$. Techniques: instanton $L$-space knots, rank bounds for $KHI$, and $SU(2)$-representation obstructions. *(frontier — verify)*
 - **Columbia / UCLA (Khovanov, Lipshitz, Sarkar).** Khovanov stable homotopy type and its Steenrod operations; refinements strictly stronger than $\mathrm{Kh}$ as rank invariants, with the hope that stable-homotopy-level detection is combinatorially provable.
 - **Skein lasagna modules (Morrison–Walker–Wedrich, Manolescu–Neithalath, Sullivan).** $\mathcal{S}_0(X;K)$ for 4-manifolds; computations show nonvanishing detects exotica-relevant data, and give a 4-dimensional reformulation of detection. *(frontier — verify)*
 - **Combinatorial Floer replacements.** Efforts to give a bordered/combinatorial model for the $\mathrm{Kh}\to\widehat{\mathrm{HFK}}$ spectral sequence (Dowlin's cube of resolutions for $\mathrm{HFK}$ is already algebraic — making the whole chain algebraic is the most concrete path to a combinatorial proof).
 - **Computational.** Large-scale reduced Khovanov computations (Schütz's `khoca`, Regina/SnapPy pipelines) verifying rank $\ge 3$ for nontrivial knots into the high-crossing range, and Tuzun–Sikora-style searches for trivial Jones polynomial knots.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Baldwin et al. (2025) on *Floer homology and non-fibered knot detection* ([DOI](https://doi.org/10.1017/fmp.2024.28)); and Xie et al. (2025) on *Instanton Floer homology for sutured manifolds with tangles* ([DOI](https://doi.org/10.4310/jdg/1749496718)).
 
 ## 8. Future Work
 
@@ -114,8 +117,8 @@ The gap is that each arrow is analytic. The precise missing step for (1) is a **
 - **[SOTA]** P. B. Kronheimer, T. S. Mrowka. *Knots, sutures, and excision.* J. Topology 3 (2010), 835–921. [DOI](https://doi.org/10.4310/jdg/1274707316)
 - **[SOTA]** J. A. Baldwin, S. Sivek. *Khovanov homology detects the trefoils.* Duke Math. J. 171 (2022), 885–956. [DOI](https://doi.org/10.1215/00127094-2021-0034)
 - **[SOTA]** J. A. Baldwin, N. Dowlin, A. S. Levine, T. Lidman, R. Sazdanović. *Khovanov homology detects the figure-eight knot.* Bull. London Math. Soc. 53 (2021), 871–876. [DOI](https://doi.org/10.1112/blms.12467)
-- **[SOTA]** J. A. Baldwin, Y. Hu, S. Sivek. *Khovanov homology and the cinquefoil.* arXiv:2105.12102 (2021); J. Eur. Math. Soc.
-- **[Recent]** N. Dowlin. *A spectral sequence from Khovanov homology to knot Floer homology.* arXiv:1811.07848 (2018).
+- **[SOTA]** J. A. Baldwin, Y. Hu, S. Sivek. *Khovanov homology and the cinquefoil.* arXiv:2105.12102 (2021); J. Eur. Math. Soc. [DOI](https://doi.org/10.4171/jems/1415)
+- **[Recent]** N. Dowlin. *A spectral sequence from Khovanov homology to knot Floer homology.* arXiv:1811.07848 (2018). [DOI](https://doi.org/10.1090/jams/1039)
 - **[Recent]** M. Hedden, Y. Ni. *Khovanov module and the detection of unlinks.* Geom. Topol. 17 (2013), 3027–3076. [DOI](https://doi.org/10.2140/gt.2013.17.3027)
 - **[Recent]** J. Batson, C. Seed. *A link-splitting spectral sequence in Khovanov homology.* Duke Math. J. 164 (2015), 801–841. [DOI](https://doi.org/10.1215/00127094-2881374)
 - **[Related]** E. S. Lee. *An endomorphism of the Khovanov invariant.* Adv. Math. 197 (2005), 554–586. [DOI](https://doi.org/10.1016/j.aim.2004.10.015)
@@ -124,6 +127,8 @@ The gap is that each arrow is analytic. The precise missing step for (1) is a **
 - **[Related]** S. Eliahou, L. Kauffman, M. Thistlethwaite. *Infinite families of links with trivial Jones polynomial.* Topology 42 (2003), 155–169. [DOI](https://doi.org/10.1016/s0040-9383(02)00012-5)
 - **[Related]** S. Bigelow. *Does the Jones polynomial detect unknottedness?* J. Knot Theory Ramifications 11 (2002), 493–505.
 - **[Survey]** P. Turner. *Five lectures on Khovanov homology.* J. Knot Theory Ramifications 26 (2017), 1741009. [DOI](https://doi.org/10.1142/s0218216517410097)
+- **[SOTA]** John A. Baldwin, Steven Sivek. *Floer homology and non-fibered knot detection.* 2025. — [DOI](https://doi.org/10.1017/fmp.2024.28)
+- **[SOTA]** Yi Xie, Boyu Zhang. *Instanton Floer homology for sutured manifolds with tangles.* 2025. — [DOI](https://doi.org/10.4310/jdg/1749496718)
 
 ## 10. Worked Example / Concrete Special Case
 

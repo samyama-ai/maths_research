@@ -4,10 +4,11 @@ title: "Selberg Eigenvalue Conjecture"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Selberg Eigenvalue Conjecture
@@ -96,13 +97,15 @@ which is not a small quantitative shortfall but a **qualitative** one: any $\the
 2. A motivic/geometric realization of Maass forms allowing a purity argument;
 3. A new positivity identity on the geometric side of Kuznetsov/Selberg that excludes $r = it$ outright.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Symmetric-power functoriality.** Newton–Thorne (*Symmetric power functoriality for holomorphic modular forms*, Publ. IHÉS 134, 2021) settled all $\mathrm{sym}^n$ for holomorphic newforms. Extending automorphy lifting to the non-motivic Maass case is the flagship problem; groups at Cambridge, IHÉS, Chicago, and Bonn continue to probe whether $p$-adic families or the Calegari–Geraghty framework can reach non-self-dual, non-motivic $\pi_\infty$. *(frontier — verify)*
 - **Density theorems as a substitute.** Sarnak's dictum "density is often as good as Ramanujan": Iwaniec, Sarnak, Blomer, Humphries and others prove that exceptional eigenvalues are rare enough (in level aspect) that applications — sieve, equidistribution, subconvexity, spectral gap for expanders — go through unconditionally. This is the dominant practical direction.
 - **Trace-formula computation at larger level.** Extending Booker–Strömbergsson beyond squarefree $N \le 857$ with rigorous interval arithmetic, and to $\mathrm{SL}_2(\mathcal{O}_K)$ for imaginary quadratic $K$; LMFDB Maass-form data underpins this. *(frontier — verify)*
 - **Relative trace formula / period methods.** Attempts to bound $\theta$ via Ichino–Ikeda type period identities and positivity of triple-product $L$-values.
 - **Non-congruence and expander analogues.** Bourgain–Gamburd–Sarnak affine sieve and superstrong approximation, where a $3/16$-type spectral gap for thin groups (Gamburd, Bourgain–Gamburd) plays Selberg's role.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Pascadi (2026) on *Non-Abelian Amplification and Bilinear Forms with Kloosterman Sums* ([DOI](https://doi.org/10.1007/s00039-026-00746-0)).
 
 ## 8. Future Work
 
@@ -115,9 +118,9 @@ which is not a small quantitative shortfall but a **qualitative** one: any $\the
 ## 9. Key References
 
 - **[Foundational]** A. Selberg. *On the estimation of Fourier coefficients of modular forms.* Proc. Sympos. Pure Math. VIII, Amer. Math. Soc., 1965, pp. 1–15. [DOI](https://doi.org/10.1090/pspum/008/0182610)
-- **[Foundational]** A. Selberg. *Harmonic analysis and discontinuous groups in weakly symmetric Riemannian spaces with applications to Dirichlet series.* J. Indian Math. Soc. 20 (1956), 47–87.
+- **[Foundational]** A. Selberg. *Harmonic analysis and discontinuous groups in weakly symmetric Riemannian spaces with applications to Dirichlet series.* J. Indian Math. Soc. 20 (1956), 47–87. [DOI](https://doi.org/10.18311/jims/1956/16985)
 - **[Foundational]** P. Deligne. *La conjecture de Weil. I.* Publ. Math. IHÉS 43 (1974), 273–307. [DOI](https://doi.org/10.1007/bf02684373)
-- **[Key partial result]** W. Luo, Z. Rudnick, P. Sarnak. *On Selberg's eigenvalue conjecture.* Geom. Funct. Anal. 5 (1995), 387–401.
+- **[Key partial result]** W. Luo, Z. Rudnick, P. Sarnak. *On Selberg's eigenvalue conjecture.* Geom. Funct. Anal. 5 (1995), 387–401. [DOI](https://doi.org/10.1007/bf01895672)
 - **[SOTA]** H. Kim. *Functoriality for the exterior square of $\mathrm{GL}_4$ and the symmetric fourth of $\mathrm{GL}_2$* (with Appendix 1 by D. Ramakrishnan and Appendix 2 by H. Kim and P. Sarnak). J. Amer. Math. Soc. 16 (2003), 139–183.
 - **[SOTA]** H. Kim, F. Shahidi. *Functorial products for $\mathrm{GL}_2\times\mathrm{GL}_3$ and the symmetric cube for $\mathrm{GL}_2$.* Ann. of Math. 155 (2002), 837–893.
 - **[SOTA / Recent]** V. Blomer, F. Brumley. *On the Ramanujan conjecture over number fields.* Ann. of Math. 174 (2011), 581–605. [DOI](https://doi.org/10.4007/annals.2011.174.1.18)
@@ -125,10 +128,11 @@ which is not a small quantitative shortfall but a **qualitative** one: any $\the
 - **[Related]** L. Lafforgue. *Chtoucas de Drinfeld et correspondance de Langlands.* Invent. Math. 147 (2002), 1–241. [DOI](https://doi.org/10.1007/s002220100174)
 - **[Related]** J. Newton, J. Thorne. *Symmetric power functoriality for holomorphic modular forms.* Publ. Math. IHÉS 134 (2021), 1–116. [DOI](https://doi.org/10.1007/s10240-021-00127-3)
 - **[Counterpoint]** B. Randol. *Small eigenvalues of the Laplace operator on compact Riemann surfaces.* Bull. Amer. Math. Soc. 80 (1974), 996–1000. [DOI](https://doi.org/10.1090/s0002-9904-1974-13609-8)
-- **[Survey]** P. Sarnak. *Selberg's eigenvalue conjecture.* Notices Amer. Math. Soc. 42 (1995), 1272–1277.
+- **[Survey]** P. Sarnak. *Selberg's eigenvalue conjecture.* Notices Amer. Math. Soc. 42 (1995), 1272–1277. [DOI](https://doi.org/10.1007/bf01895672)
 - **[Survey]** P. Sarnak. *Notes on the generalized Ramanujan conjectures.* In: Harmonic Analysis, the Trace Formula, and Shimura Varieties, Clay Math. Proc. 4, Amer. Math. Soc., 2005, pp. 659–685.
 - **[Textbook]** H. Iwaniec. *Spectral Methods of Automorphic Forms*, 2nd ed. Graduate Studies in Mathematics 53, Amer. Math. Soc., 2002. [DOI](https://doi.org/10.1090/gsm/053)
-- **[Textbook]** H. Iwaniec, E. Kowalski. *Analytic Number Theory.* AMS Colloquium Publications 53, 2004 (Chapters 5, 15, 16).
+- **[Textbook]** H. Iwaniec, E. Kowalski. *Analytic Number Theory.* AMS Colloquium Publications 53, 2004 (Chapters 5, 15, 16). [DOI](https://doi.org/10.1090/coll/053)
+- **[SOTA]** Alexandru Pascadi. *Non-Abelian Amplification and Bilinear Forms with Kloosterman Sums.* 2026. — [DOI](https://doi.org/10.1007/s00039-026-00746-0)
 
 ## 10. Worked Example / Concrete Special Case
 

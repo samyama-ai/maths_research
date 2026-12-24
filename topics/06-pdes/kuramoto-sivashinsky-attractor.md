@@ -4,10 +4,11 @@ title: "Kuramoto Sivashinsky Attractor"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kuramoto–Sivashinsky Attractor: Extensivity of the Global Attractor
@@ -115,23 +116,23 @@ transports the large-scale energy input $\langle\|u_x\|^2\rangle$ into the dissi
 
 ## 9. Key References
 
-- **[Foundational]** Y. Kuramoto, T. Tsuzuki. *Persistent Propagation of Concentration Waves in Dissipative Media Far from Thermal Equilibrium.* Progress of Theoretical Physics 55(2), 356–369, 1976.
+- **[Foundational]** Y. Kuramoto, T. Tsuzuki. *Persistent Propagation of Concentration Waves in Dissipative Media Far from Thermal Equilibrium.* Progress of Theoretical Physics 55(2), 356–369, 1976. [DOI](https://doi.org/10.1143/ptp.55.356)
 - **[Foundational]** G. I. Sivashinsky. *Nonlinear analysis of hydrodynamic instability in laminar flames — I. Derivation of basic equations.* Acta Astronautica 4, 1177–1206, 1977.
-- **[Foundational]** B. Nicolaenko, B. Scheurer, R. Temam. *Some global dynamical properties of the Kuramoto–Sivashinsky equations: nonlinear stability and attractors.* Physica D 16(2), 155–183, 1985.
+- **[Foundational]** B. Nicolaenko, B. Scheurer, R. Temam. *Some global dynamical properties of the Kuramoto–Sivashinsky equations: nonlinear stability and attractors.* Physica D 16(2), 155–183, 1985. [DOI](https://doi.org/10.1016/0167-2789(85)90056-9)
 - **[Foundational]** C. Foias, B. Nicolaenko, G. R. Sell, R. Temam. *Inertial manifolds for the Kuramoto–Sivashinsky equation and an estimate of their lowest dimension.* Journal de Mathématiques Pures et Appliquées 67, 197–226, 1988.
-- **[Structural]** P. Collet, J.-P. Eckmann, H. Epstein, J. Stubbe. *A global attracting set for the Kuramoto–Sivashinsky equation.* Communications in Mathematical Physics 152, 203–214, 1993.
-- **[Structural]** P. Collet, J.-P. Eckmann, H. Epstein, J. Stubbe. *Analyticity for the Kuramoto–Sivashinsky equation.* Physica D 67, 321–326, 1993.
-- **[Method]** J. Goodman. *Stability of the Kuramoto–Sivashinsky and related systems.* Communications on Pure and Applied Mathematics 47(3), 293–306, 1994.
-- **[Dimension]** R. Temam, X. Wang. *Estimates on the lowest dimension of inertial manifolds for the Kuramoto–Sivashinsky equation in the general case.* Differential and Integral Equations 7(3–4), 1095–1108, 1994.
+- **[Structural]** P. Collet, J.-P. Eckmann, H. Epstein, J. Stubbe. *A global attracting set for the Kuramoto–Sivashinsky equation.* Communications in Mathematical Physics 152, 203–214, 1993. [DOI](https://doi.org/10.1007/bf02097064)
+- **[Structural]** P. Collet, J.-P. Eckmann, H. Epstein, J. Stubbe. *Analyticity for the Kuramoto–Sivashinsky equation.* Physica D 67, 321–326, 1993. [DOI](https://doi.org/10.1016/0167-2789(93)90168-z)
+- **[Method]** J. Goodman. *Stability of the Kuramoto–Sivashinsky and related systems.* Communications on Pure and Applied Mathematics 47(3), 293–306, 1994. [DOI](https://doi.org/10.1002/cpa.3160470304)
+- **[Dimension]** R. Temam, X. Wang. *Estimates on the lowest dimension of inertial manifolds for the Kuramoto–Sivashinsky equation in the general case.* Differential and Integral Equations 7(3–4), 1095–1108, 1994. [DOI](https://doi.org/10.57262/die/1370267723)
 - **[SOTA]** J. C. Bronski, T. N. Gambill. *Uncertainty estimates and $L_2$ bounds for the Kuramoto–Sivashinsky equation.* Nonlinearity 19(9), 2023–2039, 2006.
-- **[SOTA]** L. Giacomelli, F. Otto. *New bounds for the Kuramoto–Sivashinsky equation.* Communications on Pure and Applied Mathematics 58(3), 297–318, 2005.
-- **[SOTA]** F. Otto. *Optimal bounds on the Kuramoto–Sivashinsky equation.* Journal of Functional Analysis 257(7), 2188–2245, 2009.
+- **[SOTA]** L. Giacomelli, F. Otto. *New bounds for the Kuramoto–Sivashinsky equation.* Communications on Pure and Applied Mathematics 58(3), 297–318, 2005. [DOI](https://doi.org/10.1002/cpa.20031)
+- **[SOTA]** F. Otto. *Optimal bounds on the Kuramoto–Sivashinsky equation.* Journal of Functional Analysis 257(7), 2188–2245, 2009. [DOI](https://doi.org/10.1016/j.jfa.2009.01.034)
 - **[SOTA]** M. Goldman, M. Josien, F. Otto. *New bounds for the inhomogeneous Burgers and the Kuramoto–Sivashinsky equations.* Communications in Partial Differential Equations 40(12), 2237–2265, 2015.
 - **[Recent]** D. M. Ambrose, A. L. Mazzucato. *Global solutions of the two-dimensional Kuramoto–Sivashinsky equation with a linearly growing mode in each direction.* Journal of Nonlinear Science 31, 96, 2021.
-- **[Recent]** Y. Feng, A. L. Mazzucato. *Global existence for the two-dimensional Kuramoto–Sivashinsky equation with advection.* Communications in Partial Differential Equations 47(2), 279–306, 2022.
-- **[Computational]** F. Christiansen, P. Cvitanović, V. Putkaradze. *Spatiotemporal chaos in terms of unstable recurrent patterns.* Nonlinearity 10(1), 55–70, 1997.
+- **[Recent]** Y. Feng, A. L. Mazzucato. *Global existence for the two-dimensional Kuramoto–Sivashinsky equation with advection.* Communications in Partial Differential Equations 47(2), 279–306, 2022. [DOI](https://doi.org/10.1080/03605302.2021.1975131)
+- **[Computational]** F. Christiansen, P. Cvitanović, V. Putkaradze. *Spatiotemporal chaos in terms of unstable recurrent patterns.* Nonlinearity 10(1), 55–70, 1997. [DOI](https://doi.org/10.1088/0951-7715/10/1/004)
 - **[Computational]** P. Cvitanović, R. L. Davidchack, E. Siminos. *On the state space geometry of the Kuramoto–Sivashinsky flow in a periodic domain.* SIAM Journal on Applied Dynamical Systems 9(1), 1–33, 2010.
-- **[Survey / Book]** R. Temam. *Infinite-Dimensional Dynamical Systems in Mechanics and Physics.* 2nd ed., Springer Applied Mathematical Sciences 68, 1997.
+- **[Survey / Book]** R. Temam. *Infinite-Dimensional Dynamical Systems in Mechanics and Physics.* 2nd ed., Springer Applied Mathematical Sciences 68, 1997. [DOI](https://doi.org/10.1007/978-1-4612-0645-3)
 - **[Survey / Book]** J. C. Robinson. *Infinite-Dimensional Dynamical Systems.* Cambridge University Press, 2001.
 
 ## 10. Worked Example / Concrete Special Case

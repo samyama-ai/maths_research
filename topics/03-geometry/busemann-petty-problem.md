@@ -4,10 +4,11 @@ title: "Busemann-Petty Problem"
 topic: 03-geometry
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Busemann–Petty Problem
@@ -99,12 +100,14 @@ For the original question there is no gap: the answer is complete. The live boun
 1. **Lower-dimensional BP for $k = 2, 3$.** Precisely: if $\operatorname{vol}_k(K\cap H) \le \operatorname{vol}_k(L\cap H)$ for all $k$-dimensional central subspaces $H$, does $\operatorname{vol}_n(K)\le\operatorname{vol}_n(L)$? Equivalent to: is every origin-symmetric convex body in $\mathbb{R}^n$ a $k$-intersection body for $k=2,3$? Known false for $k\ge4$, known true for $n\le4$.
 2. **Sharp constant in the isomorphic problem.** The best $C$ with $\operatorname{vol}_n(K)\le C\operatorname{vol}_n(L)$ is conjectured to be $\sqrt{2}$-like (attained near cube/ball); current bounds via slicing constants are far larger.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Fourier/harmonic-analytic school** (Koldobsky, Yaskin, Zvavitch, Zymonopoulou; Missouri–Columbia, Oklahoma, Kent State): positive-definiteness criteria, $k$-intersection bodies, comparison problems for general measures and for the $L_p$-Brunn–Minkowski framework.
 - **Slicing-constant program** (Klartag, Lehec, Guan; Weizmann, Paris, and the localization/stochastic-flow community): the affirmative resolution of Bourgain's slicing problem gives dimension-free isomorphic section–volume comparison and is being pushed toward explicit constants. *(frontier — verify)*
 - **Geometric tomography** (Gardner and collaborators): dual Brunn–Minkowski theory, stability versions — if sections of $K$ exceed those of $L$ by at most $\varepsilon$, how much can volumes invert.
 - **Discrete analogues**: lattice-point versions of Busemann–Petty (counting $|K\cap\xi^\perp\cap\mathbb{Z}^n|$) studied by Alexander, Henk, Zvavitch, with a mostly negative picture already for small $n$. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cai et al. (2025) on *Affine dual Minkowski problems* ([DOI](https://doi.org/10.1016/j.aim.2025.110184)); and Huang et al. (2025) on *Minkowski problems for geometric measures* ([DOI](https://doi.org/10.1090/bull/1858)).
 
 ## 8. Future Work
 
@@ -115,7 +118,7 @@ For the original question there is no gap: the answer is complete. The live boun
 
 ## 9. Key References
 
-- **[Foundational]** H. Busemann, C. M. Petty. *Problems on convex bodies.* Mathematica Scandinavica 4 (1956), 88–94.
+- **[Foundational]** H. Busemann, C. M. Petty. *Problems on convex bodies.* Mathematica Scandinavica 4 (1956), 88–94. [DOI](https://doi.org/10.7146/math.scand.a-10457)
 - **[Foundational]** D. G. Larman, C. A. Rogers. *The existence of a centrally symmetric convex body with central sections that are unexpectedly small.* Mathematika 22 (1975), 164–175. [DOI](https://doi.org/10.1112/s0025579300006033)
 - **[Foundational]** K. Ball. *Cube slicing in $\mathbb{R}^n$.* Proceedings of the AMS 97 (1986), 465–473.
 - **[Foundational]** E. Lutwak. *Intersection bodies and dual mixed volumes.* Advances in Mathematics 71 (1988), 232–261. [DOI](https://doi.org/10.1016/0001-8708(88)90077-1)
@@ -130,9 +133,11 @@ For the original question there is no gap: the answer is complete. The live boun
 - **[Extension]** B. Rubin, G. Zhang. *Generalizations of the Busemann–Petty problem for sections of convex bodies.* Journal of Functional Analysis 213 (2004), 473–501. [DOI](https://doi.org/10.1016/j.jfa.2003.10.008)
 - **[Extension]** A. Zvavitch. *The Busemann–Petty problem for arbitrary measures.* Mathematische Annalen 331 (2005), 867–887. [DOI](https://doi.org/10.1007/s00208-004-0611-5)
 - **[Extension]** A. Koldobsky, H. König, M. Zymonopoulou. *The complex Busemann–Petty problem on sections of convex bodies.* Advances in Mathematics 218 (2008), 352–367. [DOI](https://doi.org/10.1016/j.aim.2007.12.006)
-- **[Survey]** R. J. Gardner. *Geometric Tomography.* 2nd edition, Cambridge University Press, 2006.
+- **[Survey]** R. J. Gardner. *Geometric Tomography.* 2nd edition, Cambridge University Press, 2006. [DOI](https://doi.org/10.1017/cbo9781107341029)
 - **[Survey]** A. Koldobsky. *Fourier Analysis in Convex Geometry.* Mathematical Surveys and Monographs 116, AMS, 2005. [DOI](https://doi.org/10.1090/surv/116)
 - **[Survey]** A. Koldobsky, V. Yaskin. *The Interface between Convex Geometry and Harmonic Analysis.* CBMS Regional Conference Series 108, AMS, 2008. [DOI](https://doi.org/10.1090/cbms/108)
+- **[SOTA]** Xiaxing Cai, Gangsong Leng, et al.. *Affine dual Minkowski problems.* 2025. — [DOI](https://doi.org/10.1016/j.aim.2025.110184)
+- **[SOTA]** Yong Huang, Deane Yang, Gaoyong Zhang. *Minkowski problems for geometric measures.* 2025. — [DOI](https://doi.org/10.1090/bull/1858)
 
 ## 10. Worked Example / Concrete Special Case
 

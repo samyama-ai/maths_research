@@ -4,10 +4,11 @@ title: "Katětov's Order Problem for Ideals"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Katětov's Order Problem for Ideals
@@ -81,13 +82,15 @@ Proven: the order is understood on $F_\sigma$ ideals, analytic P-ideals, closed-
 
 Missing: a transfer principle from bounded Borel rank to all Borel ideals. Every known dichotomy proof runs an induction on a submeasure or a tree representation of the ideal and consumes one level of the Borel hierarchy per step, so it stalls at $\Pi^0_4$. Crossing the gap requires either (i) a canonization theorem making arbitrary reductions between Borel ideals equivalent to continuous or finite-to-one ones on a positive set, or (ii) a $\Sigma^1_2$-level dichotomy theorem for quasi-orders. Neither exists.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Mexico (UNAM/CCM Morelia): Hrušák, Guzmán, Meza-Alcántara** — critical-ideal classification, destructibility of MAD families, dichotomies at higher Borel rank.
 - **Gdańsk/Wrocław: Kwela, Filipów, Kowitz, Tryba** — Katětov positions of ideals from Ramsey theory (Hindman, van der Waerden, Schur ideals) and of ideal convergence classes; several 2023–2025 papers settle previously open comparisons. *(frontier — verify)*
 - **Prague/Warsaw: Zapletal, Sabok circle** — forcing-theoretic reformulations, $\sigma$-ideal quotients, idealized forcing as a source of non-reduction proofs.
 - **Bogotá/Mérida: Uzcátegui Aylwin** — topological representations of ideals; his 2019 survey drives much of the current question list.
 - Active frontier claims: partial absoluteness of $\leq_K$ under large cardinals, and $\Sigma^1_2$-completeness of the order restricted to Borel ideals. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Brendle et al. (2025) on *Combinatorial properties of MAD families* ([DOI](https://doi.org/10.4153/s0008414x25101879)); and Filipów et al. (2024) on *Katětov order between Hindman, Ramsey and summable ideals* ([DOI](https://doi.org/10.1007/s00153-024-00924-7)).
 
 ## 8. Future Work
 
@@ -102,16 +105,18 @@ Missing: a transfer principle from bounded Borel rank to all Borel ideals. Every
 - **[Foundational]** M. Katětov. *Products of filters.* Commentationes Mathematicae Universitatis Carolinae 9 (1968), 173–189.
 - **[Foundational]** M. Katětov. *On descriptive classification of functions.* In: General Topology and its Relations to Modern Analysis and Algebra III (Proc. Third Prague Topological Symposium, 1971), Academia, 1972.
 - **[Foundational]** K. Mazur. *$F_\sigma$-ideals and $\omega_1\omega_1^*$-gaps in Boolean algebras $P(\omega)/I$.* Fundamenta Mathematicae 138 (1991), 103–111.
-- **[Foundational]** S. Solecki. *Analytic ideals and their applications.* Annals of Pure and Applied Logic 99 (1999), 51–72.
+- **[Foundational]** S. Solecki. *Analytic ideals and their applications.* Annals of Pure and Applied Logic 99 (1999), 51–72. [DOI](https://doi.org/10.1016/s0168-0072(98)00051-7)
 - **[SOTA / Recent]** M. Hrušák. *Katětov order on Borel ideals.* Archive for Mathematical Logic 56 (2017), 831–847.
 - **[SOTA / Recent]** J. Grebík, M. Hrušák. *No minimal tall Borel ideal in the Katětov order.* Fundamenta Mathematicae 248 (2020), 135–145.
 - **[SOTA / Recent]** R. Filipów, K. Kowitz, A. Kwela. *Katětov order between Hindman, Ramsey and summable ideals.* Archive for Mathematical Logic 62 (2023).
 - **[SOTA / Recent]** M. Hrušák, D. Meza-Alcántara, E. Thümmel, C. Uzcátegui. *Ramsey type properties of ideals.* Annals of Pure and Applied Logic 168 (2017), 2022–2049.
 - **[Related]** M. Hrušák, S. García Ferreira. *Ordering MAD families a la Katětov.* Journal of Symbolic Logic 68 (2003), 1337–1353.
-- **[Related]** M. Sabok, J. Zapletal. *Forcing properties of ideals of closed sets.* Journal of Symbolic Logic 76 (2011), 1075–1095.
-- **[Survey]** M. Hrušák. *Combinatorics of filters and ideals.* Contemporary Mathematics 533 (2011), 29–69.
+- **[Related]** M. Sabok, J. Zapletal. *Forcing properties of ideals of closed sets.* Journal of Symbolic Logic 76 (2011), 1075–1095. [DOI](https://doi.org/10.2178/jsl/1309952535)
+- **[Survey]** M. Hrušák. *Combinatorics of filters and ideals.* Contemporary Mathematics 533 (2011), 29–69. [DOI](https://doi.org/10.1090/conm/533/10503)
 - **[Survey]** C. Uzcátegui Aylwin. *Ideals on countable sets: a survey with questions.* Revista Integración 37 (2019), 167–198.
 - **[Survey]** D. Meza-Alcántara. *Ideals and filters on countable sets.* PhD thesis, Universidad Nacional Autónoma de México, 2009.
+- **[SOTA]** Jörg Brendle, Osvaldo Guzmán, et al.. *Combinatorial properties of MAD families.* 2025. — [DOI](https://doi.org/10.4153/s0008414x25101879)
+- **[SOTA]** Rafał Filipów, Krzysztof Kowitz, Adam Kwela. *Katětov order between Hindman, Ramsey and summable ideals.* 2024. — [DOI](https://doi.org/10.1007/s00153-024-00924-7)
 
 ## 10. Worked Example / Concrete Special Case
 

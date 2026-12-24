@@ -4,10 +4,11 @@ title: "Generalized Calabi Conjecture"
 topic: 03-geometry
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Generalized Calabi Conjecture
@@ -93,13 +94,15 @@ Precisely: Yau's method needs (i) a closed reference form so that potentials are
 - **(G3) Sharp regularity.** Bridging weak (pluripotential) solutions in big classes to metric-space statements — bounded diameter, Gromov–Hausdorff limits identified with the algebraic singular model — remains partial despite Guo–Phong–Song–Sturm's diameter bounds.
 - **(G4) Asymptotics.** No classification of admissible ends for complete Ricci-flat Kähler metrics.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **PDE-first $L^\infty$ estimates.** The Guo–Phong–Tong auxiliary-Monge–Ampère technique (Annals 2023) replaced pluripotential theory with a comparison-function argument, and has been pushed to Hermitian, parabolic, and $(n-1)$-form equations. Groups: Columbia (Phong), Rutgers, Northwestern (Tosatti, Weinkove). *(frontier — verify)* extensions to fully non-integrable settings are being attempted.
 - **Symplectic Calabi–Yau.** Continued work on $T^2$-invariant and torus-fibred cases, and on Taubes' related "$SW\Rightarrow$Gr" circle of ideas linking $J$-holomorphic curve counts to the equation.
 - **Non-Kähler Calabi–Yau and the Strominger system.** Fu–Yau equation generalizations, anomaly flow (Phong–Picard–Zhang), and hypersymplectic structures (Donaldson's hypersymplectic flow programme, Fine–Yao).
 - **Stability side.** Post-CDS refinements: valuative stability, delta-invariants (Fujita–Odaka), and K-moduli constructions of Fano varieties; extension of YTD to cscK and extremal metrics after Chen–Cheng.
 - **Metric geometry of degenerations.** Non-archimedean pluripotential theory (Boucksom–Jonsson) describing collapsing Calabi–Yau families and the SYZ picture.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Guo et al. (2024) on *On L^\infty estimates for fully non-linear partial differential equations* ([DOI](https://doi.org/10.4007/annals.2024.200.1.6)); and Guedj et al. (2025) on *Kähler families of Green’s functions* ([DOI](https://doi.org/10.5802/jep.291)).
 
 ## 8. Future Work
 
@@ -129,6 +132,8 @@ Precisely: Yau's method needs (i) a closed reference form so that potentials are
 - **[Survey]** D. H. Phong, J. Song, J. Sturm. *Complex Monge–Ampère equations.* Surveys in Differential Geometry 17 (2012), 327–411. [DOI](https://doi.org/10.1016/b978-0-12-415826-9.00011-0)
 - **[Survey/Book]** V. Guedj, A. Zeriahi. *Degenerate Complex Monge–Ampère Equations.* EMS Tracts in Mathematics 26, 2017. [DOI](https://doi.org/10.4171/167)
 - **[Book]** G. Székelyhidi. *An Introduction to Extremal Kähler Metrics.* Graduate Studies in Mathematics 152, AMS, 2014.
+- **[SOTA]** Bin Guo, D. H. Phong. *On L^\infty estimates for fully non-linear partial differential equations.* 2024. — [DOI](https://doi.org/10.4007/annals.2024.200.1.6)
+- **[SOTA]** Vincent Guedj, Tat Dat Tô. *Kähler families of Green’s functions.* 2025. — [DOI](https://doi.org/10.5802/jep.291)
 
 ## 10. Worked Example / Concrete Special Case
 

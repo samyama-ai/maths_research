@@ -4,10 +4,11 @@ title: "Optimal Transport MTW Conditions"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Transport MTW Conditions
@@ -114,18 +115,18 @@ Not proved:
 
 ## 9. Key References
 
-- **[Foundational]** X.-N. Ma, N. S. Trudinger, X.-J. Wang. *Regularity of potential functions of the optimal transportation problem.* Archive for Rational Mechanics and Analysis 177 (2005), 151–183.
-- **[Foundational]** G. Loeper. *On the regularity of solutions of optimal transportation problems.* Acta Mathematica 202 (2009), 241–283.
+- **[Foundational]** X.-N. Ma, N. S. Trudinger, X.-J. Wang. *Regularity of potential functions of the optimal transportation problem.* Archive for Rational Mechanics and Analysis 177 (2005), 151–183. [DOI](https://doi.org/10.1007/s00205-005-0362-9)
+- **[Foundational]** G. Loeper. *On the regularity of solutions of optimal transportation problems.* Acta Mathematica 202 (2009), 241–283. [DOI](https://doi.org/10.1007/s11511-009-0037-8)
 - **[Foundational]** L. A. Caffarelli. *The regularity of mappings with a convex potential.* Journal of the AMS 5 (1992), 99–104.
-- **[Structural]** Y.-H. Kim, R. J. McCann. *Continuity, curvature, and the general covariance of optimal transportation.* Journal of the European Mathematical Society 12 (2010), 1009–1040.
+- **[Structural]** Y.-H. Kim, R. J. McCann. *Continuity, curvature, and the general covariance of optimal transportation.* Journal of the European Mathematical Society 12 (2010), 1009–1040. [DOI](https://doi.org/10.4171/jems/221)
 - **[Counterexample]** Y.-H. Kim. *Counterexamples to continuity of optimal transportation on positively curved Riemannian manifolds.* International Mathematics Research Notices 2008, art. rnn120.
-- **[SOTA]** G. Loeper, C. Villani. *Regularity of optimal transport in curved geometry: the nonfocal case.* Duke Mathematical Journal 151 (2010), 431–485.
-- **[SOTA]** A. Figalli, L. Rifford, C. Villani. *Nearly round spheres look convex.* American Journal of Mathematics 134 (2012), 109–139.
-- **[SOTA]** A. Figalli, Y.-H. Kim, R. J. McCann. *Regularity of optimal transport maps on multiple products of spheres.* Journal of the European Mathematical Society 15 (2013), 1131–1166.
+- **[SOTA]** G. Loeper, C. Villani. *Regularity of optimal transport in curved geometry: the nonfocal case.* Duke Mathematical Journal 151 (2010), 431–485. [DOI](https://doi.org/10.1215/00127094-2010-003)
+- **[SOTA]** A. Figalli, L. Rifford, C. Villani. *Nearly round spheres look convex.* American Journal of Mathematics 134 (2012), 109–139. [DOI](https://doi.org/10.1353/ajm.2012.0000)
+- **[SOTA]** A. Figalli, Y.-H. Kim, R. J. McCann. *Regularity of optimal transport maps on multiple products of spheres.* Journal of the European Mathematical Society 15 (2013), 1131–1166. [DOI](https://doi.org/10.4171/jems/388)
 - **[SOTA]** A. Figalli, Y.-H. Kim, R. J. McCann. *Hölder continuity and injectivity of optimal maps.* Archive for Rational Mechanics and Analysis 209 (2013), 747–795.
-- **[SOTA]** N. Guillen, J. Kitagawa. *Pointwise estimates and regularity in geometric optics and other generated Jacobian equations.* Communications on Pure and Applied Mathematics 70 (2017), 1146–1220.
+- **[SOTA]** N. Guillen, J. Kitagawa. *Pointwise estimates and regularity in geometric optics and other generated Jacobian equations.* Communications on Pure and Applied Mathematics 70 (2017), 1146–1220. [DOI](https://doi.org/10.1002/cpa.21691)
 - **[Survey]** G. De Philippis, A. Figalli. *The Monge–Ampère equation and its link to optimal transportation.* Bulletin of the AMS 51 (2014), 527–580.
-- **[Survey/Book]** C. Villani. *Optimal Transport: Old and New.* Grundlehren der mathematischen Wissenschaften 338, Springer, 2009 (Chapter 12).
+- **[Survey/Book]** C. Villani. *Optimal Transport: Old and New.* Grundlehren der mathematischen Wissenschaften 338, Springer, 2009 (Chapter 12). [DOI](https://doi.org/10.1007/978-3-540-71050-9)
 - **[Book]** A. Figalli. *The Monge–Ampère Equation and Its Applications.* Zurich Lectures in Advanced Mathematics, EMS, 2017.
 
 ## 10. Worked Example / Concrete Special Case

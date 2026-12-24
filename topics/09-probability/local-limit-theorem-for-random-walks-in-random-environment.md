@@ -4,10 +4,11 @@ title: "Local Limit Theorem for Random Walks in Random Environment"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Local Limit Theorem for Random Walks in Random Environment
@@ -111,20 +112,20 @@ summable in $n$ for Borel–Cantelli. Current variance estimates for $P_\omega(X
 - **[Foundational]** H. Kesten, M. V. Kozlov, F. Spitzer. *A limit law for random walk in a random environment.* Compositio Mathematica 30(2):145–168, 1975.
 - **[Foundational]** Ya. G. Sinai. *The limiting behavior of a one-dimensional random walk in a random medium.* Theory of Probability and Its Applications 27(2):256–268, 1982.
 - **[Foundational]** G. F. Lawler. *Weak convergence of a random walk in a random environment.* Communications in Mathematical Physics 87(1):81–87, 1982.
-- **[Foundational]** A.-S. Sznitman, M. Zerner. *A law of large numbers for random walks in random environment.* Annals of Probability 27(4):1851–1869, 1999.
-- **[SOTA / Recent]** N. Berger, M. Cohen, R. Rosenthal. *Local limit theorem and equivalence of dynamic and static points of view for certain ballistic random walks in i.i.d. environments.* Annals of Probability 44(4):2889–2979, 2016.
-- **[SOTA / Recent]** D. Dolgopyat, I. Goldsheid. *Quenched limit theorems for nearest neighbour random walks in 1D random environment.* Communications in Mathematical Physics 315(1):241–277, 2012.
+- **[Foundational]** A.-S. Sznitman, M. Zerner. *A law of large numbers for random walks in random environment.* Annals of Probability 27(4):1851–1869, 1999. [DOI](https://doi.org/10.1214/aop/1022874818)
+- **[SOTA / Recent]** N. Berger, M. Cohen, R. Rosenthal. *Local limit theorem and equivalence of dynamic and static points of view for certain ballistic random walks in i.i.d. environments.* Annals of Probability 44(4):2889–2979, 2016. [DOI](https://doi.org/10.1214/15-aop1038)
+- **[SOTA / Recent]** D. Dolgopyat, I. Goldsheid. *Quenched limit theorems for nearest neighbour random walks in 1D random environment.* Communications in Mathematical Physics 315(1):241–277, 2012. [DOI](https://doi.org/10.1007/s00220-012-1539-3)
 - **[SOTA / Recent]** D. Dolgopyat, I. Goldsheid. *Limit theorems for random walks on a strip in subdiffusive regimes.* Nonlinearity 26(6):1743–1782, 2013.
-- **[SOTA / Recent]** X. Guo, O. Zeitouni. *Quenched invariance principle for random walks in balanced random environment.* Probability Theory and Related Fields 152(1–2):207–230, 2012.
+- **[SOTA / Recent]** X. Guo, O. Zeitouni. *Quenched invariance principle for random walks in balanced random environment.* Probability Theory and Related Fields 152(1–2):207–230, 2012. [DOI](https://doi.org/10.1007/s00440-010-0320-9)
 - **[SOTA / Recent]** N. Berger, J.-D. Deuschel. *A quenched invariance principle for non-elliptic random walk in i.i.d. balanced random environment.* Probability Theory and Related Fields 158(1–2):91–126, 2014.
-- **[SOTA / Recent]** M. T. Barlow, B. M. Hambly. *Parabolic Harnack inequality and local limit theorem for percolation clusters.* Electronic Journal of Probability 14:1–27, 2009.
-- **[SOTA / Recent]** S. Andres, J.-D. Deuschel, M. Slowik. *Harnack inequalities on weighted graphs and some applications to the random conductance model.* Probability Theory and Related Fields 164(3–4):931–977, 2016.
+- **[SOTA / Recent]** M. T. Barlow, B. M. Hambly. *Parabolic Harnack inequality and local limit theorem for percolation clusters.* Electronic Journal of Probability 14:1–27, 2009. [DOI](https://doi.org/10.1214/ejp.v14-587)
+- **[SOTA / Recent]** S. Andres, J.-D. Deuschel, M. Slowik. *Harnack inequalities on weighted graphs and some applications to the random conductance model.* Probability Theory and Related Fields 164(3–4):931–977, 2016. [DOI](https://doi.org/10.1007/s00440-015-0623-y)
 - **[SOTA / Recent]** F. Rassoul-Agha, T. Seppäläinen. *An almost sure invariance principle for random walks in a space-time random environment.* Probability Theory and Related Fields 133(3):299–314, 2005.
 - **[SOTA / Recent]** N. Berger, O. Zeitouni. *A quenched invariance principle for certain ballistic random walks in i.i.d. environments.* In *In and Out of Equilibrium 2*, Progress in Probability 60, Birkhäuser, 2008, pp. 137–160.
 - **[SOTA / Recent]** N. Enriquez, C. Sabot, O. Zindy. *Limit laws for transient random walks in random environment on $\mathbb{Z}$.* Annales de l'Institut Fourier 59(6):2469–2508, 2009.
 - **[Survey]** O. Zeitouni. *Random walks in random environment.* Lectures on Probability Theory and Statistics, École d'Été de Saint-Flour XXXI, Lecture Notes in Mathematics 1837, Springer, 2004, pp. 189–312.
 - **[Survey]** A.-S. Sznitman. *Topics in random walks in random environment.* ICTP Lecture Notes Series 17, School and Conference on Probability Theory, 2004, pp. 203–266.
-- **[Survey]** M. T. Barlow. *Random Walks and Heat Kernels on Graphs.* London Mathematical Society Lecture Note Series 438, Cambridge University Press, 2017.
+- **[Survey]** M. T. Barlow. *Random Walks and Heat Kernels on Graphs.* London Mathematical Society Lecture Note Series 438, Cambridge University Press, 2017. [DOI](https://doi.org/10.1017/9781107415690)
 
 ## 10. Worked Example / Concrete Special Case
 

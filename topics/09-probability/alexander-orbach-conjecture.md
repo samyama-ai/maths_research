@@ -4,10 +4,11 @@ title: "Random Walk on the Incipient Infinite Cluster: Alexander–Orbach Conjec
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Random Walk on the Incipient Infinite Cluster: Alexander–Orbach Conjecture
@@ -86,13 +87,15 @@ The gap is the interval $2 \le d \le 10$, of which two sub-gaps are qualitativel
 
 The single sharpest concrete step: prove two-sided bounds $R_{\mathrm{eff}}(0, B(0,R)^c) = R^{\zeta + o(1)}$ for the 2D IIC with an identified $\zeta$, and show $\zeta \ne 1$ or $d_f \ne 2$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Dimension reduction via lace expansion.** The Fitzner–van der Hofstad "non-backtracking lace expansion" (NoBLE) programme aims at $d \ge 7$; pushing the AO threshold below $d=11$ is an explicit target of the Eindhoven/Delft group. *(frontier — verify)*
 - **Two-dimensional resistance and chemical distance.** Damron, Hanson, and collaborators have developed subsequential-limit and resistance techniques for 2D critical percolation and the IIC; the goal is a rigorous $\zeta$ in $d=2$. *(frontier — verify)*
 - **Scaling limits rather than exponents.** Croydon's resistance-form framework (Gromov–Hausdorff–vague convergence of metric measure resistance spaces) converts convergence of the cluster to convergence of the walk. This has given full Brownian-motion-on-CRT limits in the mean-field case and is the most promising route to a *statement* stronger than $d_s = 4/3$.
 - **Related critical models.** Random walk on critical branching random walk traces, on the 2D and high-dimensional uniform spanning tree, on invasion percolation clusters, and on random interlacements at criticality — each tests which structural features force $4/3$.
 - **Groups.** Kyoto (Kumagai school), Tel Aviv (Nachmias), Bath/Warwick (Croydon), Eindhoven (van der Hofstad), UBC/Geneva.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cai et al. (2024) on *One-arm exponent of critical level-set for metric graph Gaussian free field in high dimensions* ([DOI](https://doi.org/10.1007/s00440-024-01295-z)).
 
 ## 8. Future Work
 
@@ -105,20 +108,21 @@ The single sharpest concrete step: prove two-sided bounds $R_{\mathrm{eff}}(0, B
 
 ## 9. Key References
 
-- **[Foundational]** S. Alexander and R. Orbach. *Density of states on fractals: "fractons".* Journal de Physique Lettres **43** (1982), L625–L631.
-- **[Foundational]** H. Kesten. *The incipient infinite cluster in two-dimensional percolation.* Probability Theory and Related Fields **73** (1986), 369–394.
+- **[Foundational]** S. Alexander and R. Orbach. *Density of states on fractals: "fractons".* Journal de Physique Lettres **43** (1982), L625–L631. [DOI](https://doi.org/10.1051/jphyslet:019820043017062500)
+- **[Foundational]** H. Kesten. *The incipient infinite cluster in two-dimensional percolation.* Probability Theory and Related Fields **73** (1986), 369–394. [DOI](https://doi.org/10.1007/bf00776239)
 - **[Foundational]** H. Kesten. *Subdiffusive behavior of random walk on a random cluster.* Annales de l'IHP Probabilités et Statistiques **22** (1986), 425–487.
-- **[SOTA]** G. Kozma and A. Nachmias. *The Alexander–Orbach conjecture holds in high dimensions.* Inventiones Mathematicae **178** (2009), 635–654.
-- **[SOTA]** M. T. Barlow, A. A. Járai, T. Kumagai, G. Slade. *Random walk on the incipient infinite cluster for oriented percolation in high dimensions.* Communications in Mathematical Physics **278** (2008), 385–431.
-- **[SOTA]** M. T. Barlow and T. Kumagai. *Random walk on the incipient infinite cluster on trees.* Illinois Journal of Mathematics **50** (2006), 33–65.
-- **[SOTA]** M. Heydenreich, R. van der Hofstad, T. Hulshof. *Random walk on the high-dimensional IIC.* Communications in Mathematical Physics **329** (2014), 57–115.
+- **[SOTA]** G. Kozma and A. Nachmias. *The Alexander–Orbach conjecture holds in high dimensions.* Inventiones Mathematicae **178** (2009), 635–654. [DOI](https://doi.org/10.1007/s00222-009-0208-4)
+- **[SOTA]** M. T. Barlow, A. A. Járai, T. Kumagai, G. Slade. *Random walk on the incipient infinite cluster for oriented percolation in high dimensions.* Communications in Mathematical Physics **278** (2008), 385–431. [DOI](https://doi.org/10.1007/s00220-007-0410-4)
+- **[SOTA]** M. T. Barlow and T. Kumagai. *Random walk on the incipient infinite cluster on trees.* Illinois Journal of Mathematics **50** (2006), 33–65. [DOI](https://doi.org/10.1215/ijm/1258059469)
+- **[SOTA]** M. Heydenreich, R. van der Hofstad, T. Hulshof. *Random walk on the high-dimensional IIC.* Communications in Mathematical Physics **329** (2014), 57–115. [DOI](https://doi.org/10.1007/s00220-014-1931-2)
 - **[SOTA]** R. Fitzner and R. van der Hofstad. *Mean-field behavior for nearest-neighbor percolation in $d>10$.* Electronic Journal of Probability **22** (2017), paper 43.
-- **[Recent]** M. T. Barlow, D. A. Croydon, T. Kumagai. *Subsequential scaling limits of simple random walk on the two-dimensional uniform spanning tree.* Annals of Probability **45** (2017), 4-58.
-- **[Recent]** D. A. Croydon and T. Kumagai. *Random walks on Galton–Watson trees with infinite variance offspring distribution conditioned to survive.* Electronic Journal of Probability **13** (2008), 1419–1441.
-- **[Survey]** T. Kumagai. *Random Walks on Disordered Media and their Scaling Limits.* Lecture Notes in Mathematics **2101**, Springer, 2014.
-- **[Survey]** G. Slade. *The Lace Expansion and its Applications.* Lecture Notes in Mathematics **1879**, Springer, 2006.
-- **[Survey]** D. Ben-Avraham and S. Havlin. *Diffusion and Reactions in Fractal and Disordered Systems.* Cambridge University Press, 2000.
-- **[Context]** R. van der Hofstad and A. A. Járai. *The incipient infinite cluster for high-dimensional unoriented percolation.* Journal of Statistical Physics **114** (2004), 625–663.
+- **[Recent]** M. T. Barlow, D. A. Croydon, T. Kumagai. *Subsequential scaling limits of simple random walk on the two-dimensional uniform spanning tree.* Annals of Probability **45** (2017), 4-58. [DOI](https://doi.org/10.1214/15-aop1030)
+- **[Recent]** D. A. Croydon and T. Kumagai. *Random walks on Galton–Watson trees with infinite variance offspring distribution conditioned to survive.* Electronic Journal of Probability **13** (2008), 1419–1441. [DOI](https://doi.org/10.1214/ejp.v13-536)
+- **[Survey]** T. Kumagai. *Random Walks on Disordered Media and their Scaling Limits.* Lecture Notes in Mathematics **2101**, Springer, 2014. [DOI](https://doi.org/10.1007/978-3-319-03152-1)
+- **[Survey]** G. Slade. *The Lace Expansion and its Applications.* Lecture Notes in Mathematics **1879**, Springer, 2006. [DOI](https://doi.org/10.1007/b128444)
+- **[Survey]** D. Ben-Avraham and S. Havlin. *Diffusion and Reactions in Fractal and Disordered Systems.* Cambridge University Press, 2000. [DOI](https://doi.org/10.1017/cbo9780511605826)
+- **[Context]** R. van der Hofstad and A. A. Járai. *The incipient infinite cluster for high-dimensional unoriented percolation.* Journal of Statistical Physics **114** (2004), 625–663. [DOI](https://doi.org/10.1023/b:joss.0000012505.39213.6a)
+- **[SOTA]** Zhenhao Cai, Jian Ding. *One-arm exponent of critical level-set for metric graph Gaussian free field in high dimensions.* 2024. — [DOI](https://doi.org/10.1007/s00440-024-01295-z)
 
 ## 10. Worked Example / Concrete Special Case
 

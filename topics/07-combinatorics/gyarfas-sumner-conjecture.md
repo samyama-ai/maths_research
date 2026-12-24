@@ -4,10 +4,11 @@ title: "Gyárfás-Sumner Conjecture"
 topic: 07-combinatorics
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Gyárfás–Sumner Conjecture
@@ -100,13 +101,15 @@ Open: the inductive step
 $$\mathrm{rad}(T) = r \ \text{solved} \ \Longrightarrow \ \mathrm{rad}(T) = r+1 \ \text{solved},$$
 starting at $r = 2$. Concretely, one needs: given a graph $G$ with $\omega(G) < k$ and $\chi(G)$ large, and a tree $T$ with root $v$ whose branches are subtrees of radius $2$ hanging at distance $1$, locate a vertex $u \in V(G)$ and pairwise non-adjacent, pairwise "far" sets $A_1,\dots,A_d \subseteq N(u)$ each still of large chromatic number, so the branches can be embedded independently. Current techniques produce such sets with unbounded interference between the $A_i$: edges between them create unwanted chords and destroy inducedness. Closing this gap — controlling attachment between many high-$\chi$ neighbourhood pieces — is the single missing step.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Oxford / Princeton / Warwick school (Scott, Seymour, Chudnovsky, Spirkl).** The "Induced subgraphs of graphs with large chromatic number" and "Polynomial bounds for chromatic number" series continue to isolate tree families and to determine which trees admit polynomial binding functions.
 - **Kraków / discrete geometry group (Micek, Walczak, Krawczyk).** Continues to produce triangle-free constructions with large $\chi$ and to test them against candidate trees; their constructions are the primary source of potential counterexamples.
 - **Sparse-host reductions.** Proving the conjecture under an added hypothesis (bounded twin-width, bounded VC dimension, no $K_{t,t}$ subgraph) is a growing programme; degeneracy bounds for $K_{t,t}$-free hosts are established. *(frontier — verify)* Extensions to hosts of bounded twin-width are reported but not uniformly refereed.
 - **Radius-3 attack.** Several groups target the full radius-3 case as the decisive test; partial announcements for spiders with three legs of length 3 circulate. *(frontier — verify)*
 - **Directed and ordered analogues.** The tournament "hero" classification and ordered-graph variants are used as tractable models for what a general proof must look like.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Du et al. (2024) on *A survey of degree-boundedness* ([DOI](https://doi.org/10.1016/j.ejc.2024.104092)); and Hunter et al. (2025) on *Kővári-Sós-Turán theorem for hereditary families* ([DOI](https://doi.org/10.1016/j.jctb.2024.12.009)).
 
 ## 8. Future Work
 
@@ -121,18 +124,20 @@ starting at $r = 2$. Concretely, one needs: given a graph $G$ with $\omega(G) < 
 
 - **[Foundational]** A. Gyárfás. *On Ramsey covering-numbers.* In: Infinite and Finite Sets (Colloq. Math. Soc. János Bolyai, vol. 10), North-Holland, 1975, pp. 801–816.
 - **[Foundational]** D. P. Sumner. *Subtrees of a graph and chromatic number.* In: The Theory and Applications of Graphs (G. Chartrand, ed.), Wiley, 1981, pp. 557–576.
-- **[Foundational]** A. Gyárfás. *Problems from the world surrounding perfect graphs.* Zastosowania Matematyki (Applicationes Mathematicae) 19 (1987), 413–441.
-- **[Foundational]** A. Gyárfás, E. Szemerédi, Zs. Tuza. *Induced subtrees in graphs of large chromatic number.* Discrete Mathematics 30 (1980), 235–244.
+- **[Foundational]** A. Gyárfás. *Problems from the world surrounding perfect graphs.* Zastosowania Matematyki (Applicationes Mathematicae) 19 (1987), 413–441. [DOI](https://doi.org/10.4064/am-19-3-4-413-441)
+- **[Foundational]** A. Gyárfás, E. Szemerédi, Zs. Tuza. *Induced subtrees in graphs of large chromatic number.* Discrete Mathematics 30 (1980), 235–244. [DOI](https://doi.org/10.1016/0012-365x(80)90230-7)
 - **[Key partial result]** H. A. Kierstead, S. G. Penrice. *Radius two trees specify $\chi$-bounded classes.* Journal of Graph Theory 18 (1994), 119–129.
-- **[Key partial result]** H. A. Kierstead, Y. Zhu. *Radius three trees in graphs with large chromatic number.* SIAM Journal on Discrete Mathematics 17 (2004), 571–581.
-- **[Key partial result]** A. D. Scott. *Induced trees in graphs of large chromatic number.* Journal of Graph Theory 24 (1997), 297–311.
-- **[SOTA / Recent]** M. Chudnovsky, A. Scott, P. Seymour. *Induced subgraphs of graphs with large chromatic number. XII. Distant stars.* Journal of Graph Theory 92 (2019), 237–254.
+- **[Key partial result]** H. A. Kierstead, Y. Zhu. *Radius three trees in graphs with large chromatic number.* SIAM Journal on Discrete Mathematics 17 (2004), 571–581. [DOI](https://doi.org/10.1137/s0895480198339869)
+- **[Key partial result]** A. D. Scott. *Induced trees in graphs of large chromatic number.* Journal of Graph Theory 24 (1997), 297–311. [DOI](https://doi.org/10.1002/(sici)1097-0118(199704)24:4<297::aid-jgt2>3.0.co;2-j)
+- **[SOTA / Recent]** M. Chudnovsky, A. Scott, P. Seymour. *Induced subgraphs of graphs with large chromatic number. XII. Distant stars.* Journal of Graph Theory 92 (2019), 237–254. [DOI](https://doi.org/10.1002/jgt.22450)
 - **[SOTA / Recent]** A. Scott, P. Seymour, S. Spirkl. *Polynomial bounds for chromatic number. II. Excluding a star-forest.* Journal of Graph Theory 101 (2022), 318–322.
 - **[SOTA / Recent]** A. Scott, P. Seymour, S. Spirkl. *Polynomial bounds for chromatic number. IV. A near-polynomial bound for excluding the five-vertex path.* Combinatorica 43 (2023), 845–852.
-- **[SOTA / Recent]** M. Briański, J. Davies, B. Walczak. *Separating polynomial $\chi$-boundedness from $\chi$-boundedness.* Combinatorica 44 (2024), 1–8.
-- **[Counterexample context]** A. Pawlik, J. Kozik, T. Krawczyk, M. Lasoń, P. Micek, W. T. Trotter, B. Walczak. *Triangle-free intersection graphs of line segments with large chromatic number.* Journal of Combinatorial Theory, Series B 105 (2014), 6–10.
-- **[Directed analogue]** E. Berger, K. Choromanski, M. Chudnovsky, J. Fox, M. Loebl, A. Scott, P. Seymour, S. Thomassé. *Tournaments and colouring.* Journal of Combinatorial Theory, Series B 103 (2013), 1–20.
+- **[SOTA / Recent]** M. Briański, J. Davies, B. Walczak. *Separating polynomial $\chi$-boundedness from $\chi$-boundedness.* Combinatorica 44 (2024), 1–8. [DOI](https://doi.org/10.1007/s00493-023-00054-3)
+- **[Counterexample context]** A. Pawlik, J. Kozik, T. Krawczyk, M. Lasoń, P. Micek, W. T. Trotter, B. Walczak. *Triangle-free intersection graphs of line segments with large chromatic number.* Journal of Combinatorial Theory, Series B 105 (2014), 6–10. [DOI](https://doi.org/10.1016/j.jctb.2013.11.001)
+- **[Directed analogue]** E. Berger, K. Choromanski, M. Chudnovsky, J. Fox, M. Loebl, A. Scott, P. Seymour, S. Thomassé. *Tournaments and colouring.* Journal of Combinatorial Theory, Series B 103 (2013), 1–20. [DOI](https://doi.org/10.1016/j.jctb.2012.08.003)
 - **[Survey]** A. Scott, P. Seymour. *A survey of $\chi$-boundedness.* Journal of Graph Theory 95 (2020), 473–504.
+- **[SOTA]** Xiying Du, Rose McCarty. *A survey of degree-boundedness.* 2024. — [DOI](https://doi.org/10.1016/j.ejc.2024.104092)
+- **[SOTA]** Zach Hunter, Aleksa Milojević, et al.. *Kővári-Sós-Turán theorem for hereditary families.* 2025. — [DOI](https://doi.org/10.1016/j.jctb.2024.12.009)
 
 ## 10. Worked Example / Concrete Special Case
 

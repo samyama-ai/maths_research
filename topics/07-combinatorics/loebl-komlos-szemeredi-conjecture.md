@@ -4,10 +4,11 @@ title: "Loebl-Komlós-Szemerédi Conjecture"
 topic: 07-combinatorics
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Loebl-Komlós-Szemerédi Conjecture
@@ -99,12 +100,14 @@ Precisely two steps are missing.
 1. **Kill the $\alpha$'s.** Convert the approximate theorem into the exact one for large $k$. This is a stability problem: assume $G$ is an LKS graph missing some $T \in \mathcal{T}_k$, deduce $G$ is $\alpha$-close to one of the two extremal configurations of Section 2, then embed by hand in each. Cooley's and Zhao's proofs do exactly this in the dense regime, where regularity supplies the closeness; the sparse regime has no such supply.
 2. **Kill $k_0$.** Handle all small $k$ uniformly. Every existing proof is asymptotic, so even a full stability argument leaves an ineffective — and in the 2017 series astronomically large — threshold $k_0(\alpha)$ untouched. No finite-check reduction is known.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **The Chilean school (Maya Stein, Universidad de Chile, CMM).** Systematic study of degree conditions for tree embedding: minimum/maximum-degree variants (Besomi–Pavez-Signé–Stein), the Erdős–Sós conjecture for bounded-degree trees, and spanning-tree analogues with Reed. The declared goal is a unified "degree condition ⟹ tree containment" framework of which LKS and Erdős–Sós are instances.
 - **Prague / Czech Academy of Sciences (Hladký, Piguet).** Continuation of the sparse-decomposition programme, with graph limits (graphons and their sparse counterparts) as the intended replacement for regularity in the $k = o(n)$ range. *(frontier — verify: an exact LKS theorem for large $k$ has been announced in talks by members of the 2017 team but no complete manuscript is public.)*
 - **Erdős–Sós interface.** Ajtai, Komlós, Simonovits and Szemerédi have long announced a proof of the Erdős–Sós conjecture for large $k$; a published version would supply techniques directly transferable to exact LKS. *(frontier — verify: still unpublished as of this review.)*
 - **Randomised/absorption approaches.** Absorption methods that resolved many spanning-structure problems (Hamiltonicity, $F$-factors) are being tested on tree containment; the obstacle is that LKS is non-spanning and its host has no expansion guarantee.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Stein et al. (2024) on *Antidirected subgraphs of oriented graphs* ([DOI](https://doi.org/10.1017/s0963548324000038)).
 
 ## 8. Future Work
 
@@ -118,16 +121,17 @@ Precisely two steps are missing.
 
 - **[Foundational]** P. Erdős, Z. Füredi, M. Loebl, V. T. Sós. *Discrepancy of trees.* Studia Scientiarum Mathematicarum Hungarica, 30 (1995), 47–57.
 - **[Foundational]** M. Ajtai, J. Komlós, E. Szemerédi. *On a conjecture of Loebl.* In: Graph Theory, Combinatorics, and Algorithms, Vol. 1–2 (Kalamazoo, MI, 1992), Wiley, 1995, pp. 1135–1146.
-- **[Foundational]** P. Erdős, T. Gallai. *On maximal paths and circuits of graphs.* Acta Mathematica Academiae Scientiarum Hungaricae, 10 (1959), 337–356.
-- **[Technique]** J. Komlós, G. N. Sárközy, E. Szemerédi. *Blow-up lemma.* Combinatorica, 17 (1997), 109–123.
+- **[Foundational]** P. Erdős, T. Gallai. *On maximal paths and circuits of graphs.* Acta Mathematica Academiae Scientiarum Hungaricae, 10 (1959), 337–356. [DOI](https://doi.org/10.1007/bf02024498)
+- **[Technique]** J. Komlós, G. N. Sárközy, E. Szemerédi. *Blow-up lemma.* Combinatorica, 17 (1997), 109–123. [DOI](https://doi.org/10.1007/bf01196135)
 - **[Partial]** D. Piguet, M. J. Stein. *Loebl–Komlós–Szemerédi conjecture for trees of diameter 5.* Electronic Journal of Combinatorics, 15 (2008), #R106.
 - **[Partial]** O. Cooley. *Proof of the Loebl–Komlós–Szemerédi conjecture for large, dense graphs.* Discrete Mathematics, 309 (2009), 6190–6228.
 - **[Partial]** Y. Zhao. *Proof of the $(n/2 - n/2 - n/2)$ conjecture for large $n$.* Electronic Journal of Combinatorics, 18 (2011), #P27.
 - **[Partial]** D. Piguet, M. J. Stein. *An approximate version of the Loebl–Komlós–Szemerédi conjecture for trees of bounded degree.* Journal of Combinatorial Theory Series B, 102 (2012), 102–125.
 - **[SOTA]** J. Hladký, J. Komlós, D. Piguet, M. Simonovits, M. J. Stein, E. Szemerédi. *The approximate Loebl–Komlós–Szemerédi conjecture I: The sparse decomposition.* SIAM Journal on Discrete Mathematics, 31 (2017), 945–982. (Parts II, III, IV in the same volume: 983–1016; 1017–1071; 1072–1148.)
 - **[Announcement]** J. Hladký, D. Piguet, M. Simonovits, M. J. Stein, E. Szemerédi. *The approximate Loebl–Komlós–Szemerédi conjecture and the bandwidth theorem.* Electronic Notes in Discrete Mathematics, 34 (2009), 175–179.
-- **[Related]** J. Besomi, M. Pavez-Signé, M. Stein. *Maximum and minimum degree conditions for embedding trees.* SIAM Journal on Discrete Mathematics, 33 (2019), 1521–1555.
-- **[Survey]** M. Stein. *Tree containment and degree conditions.* In: Discrete Mathematics and Applications (Springer Optimization and Its Applications, vol. 165), Springer, 2020, pp. 459–486.
+- **[Related]** J. Besomi, M. Pavez-Signé, M. Stein. *Maximum and minimum degree conditions for embedding trees.* SIAM Journal on Discrete Mathematics, 33 (2019), 1521–1555. [DOI](https://doi.org/10.1137/19m1277667)
+- **[Survey]** M. Stein. *Tree containment and degree conditions.* In: Discrete Mathematics and Applications (Springer Optimization and Its Applications, vol. 165), Springer, 2020, pp. 459–486. [DOI](https://doi.org/10.1007/978-3-030-55857-4_19)
+- **[SOTA]** Maya Jakobine Stein, Camila Zárate-Guerén. *Antidirected subgraphs of oriented graphs.* 2024. — [DOI](https://doi.org/10.1017/s0963548324000038)
 
 ## 10. Worked Example / Concrete Special Case
 

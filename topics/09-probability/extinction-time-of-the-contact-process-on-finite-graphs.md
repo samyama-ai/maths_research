@@ -4,10 +4,11 @@ title: "Extinction Time of the Contact Process on Finite Graphs"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Extinction Time of the Contact Process on Finite Graphs
@@ -95,13 +96,15 @@ Missing:
 2. **The critical exponent.** Prove $\tau_n = n^{\alpha+o(1)}$ at $\lambda_c$ on $[1,n]$ and identify $\alpha$ in terms of the directed-percolation exponents $(\nu_\parallel, \nu_\perp, \delta)$; the conjectured relation $\alpha = \nu_\parallel/\nu_\perp \approx 1.58$ *(frontier — verify)* is unproven in both directions.
 3. **Universal upper bound.** MMVY's universal lower bound $e^{cn}$ has no companion: no geometric condition is known that is *necessary and sufficient* for $\log \mathbb{E}[\tau_n] = O(n)$ rather than $\omega(n)$ (e.g. $\log \mathbb{E}[\tau_n] \asymp n^d$ on boxes shows the exponent can exceed the vertex count only via volume-vs-diameter mismatch — a full classification is absent).
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Sly's group (Berkeley/Princeton) and coauthors (Nam, Nguyen, Bhamidi).** Sharp asymptotics of $\lambda_c$ for sparse random graphs and Galton–Watson trees; the small-$\lambda$ expansion $\lambda_c(\mathbb{T}_d)$ as $d\to\infty$ and its transfer to finite graphs.
 - **Valesin (Groningen) with Mountford, Mourrat, Can, Schapira.** Metastable densities, contact process in random environment (random rates), and extinction times on evolving/dynamic graphs where edges refresh at rate $\kappa$ — the interplay of $\kappa$ and $\lambda$ produces a two-parameter phase diagram whose extinction-time exponent is largely open *(frontier — verify)*.
 - **Contact process on preferential-attachment and inhomogeneous graphs** (Jacob, Mörters, Linker, Remenik): quantifying how a power-law tail exponent $\beta$ controls $\log \mathbb{E}[\tau_n]$ and the density of infection at hubs.
 - **Critical-case analysis** via lace-expansion and mean-field results above the upper critical dimension $d_c = 4$: for $d>4$ one expects $\alpha=2$ at criticality, and partial results exist for the spread-out/long-range contact process, which is the most likely place a rigorous critical extinction exponent lands first *(frontier — verify)*.
 - **Computational.** High-precision Monte Carlo and transfer-matrix estimates of $c(\lambda)$ on $[1,n]$ for $n\le 40$, and DP-exponent estimates $\nu_\parallel = 1.7338$, $\nu_\perp = 1.0968$ in $d=1$ from the statistical-physics literature.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Schapira et al. (2025) on *The contact process on dynamic regular graphs: Subcritical phase and monotonicity* ([DOI](https://doi.org/10.1214/24-aop1721)); and Valesin (2024) on *The contact process on random graphs* ([DOI](https://doi.org/10.21711/217504322024/em401)).
 
 ## 8. Future Work
 
@@ -113,26 +116,28 @@ Missing:
 ## 9. Key References
 
 - **[Foundational]** T. E. Harris. *Contact interactions on a lattice.* Annals of Probability 2(6):969–988, 1974.
-- **[Foundational]** T. M. Liggett. *Stochastic Interacting Systems: Contact, Voter and Exclusion Processes.* Springer, Grundlehren 324, 1999.
+- **[Foundational]** T. M. Liggett. *Stochastic Interacting Systems: Contact, Voter and Exclusion Processes.* Springer, Grundlehren 324, 1999. [DOI](https://doi.org/10.1007/978-3-662-03990-8)
 - **[Foundational]** R. Durrett, X.-F. Liu. *The contact process on a finite set.* Annals of Probability 16(3):1158–1173, 1988.
 - **[Foundational]** R. Durrett, R. H. Schonmann. *The contact process on a finite set II.* Annals of Probability 16(4):1570–1583, 1988.
 - **[Foundational]** R. Durrett, R. H. Schonmann, N. Tanaka. *The contact process on a finite set III: The critical case.* Annals of Probability 17(4):1303–1321, 1989.
 - **[Foundational]** M. Cassandro, A. Galves, E. Olivieri, M. E. Vares. *Metastable behavior of stochastic dynamics: a pathwise approach.* Journal of Statistical Physics 35:603–634, 1984.
-- **[Foundational]** R. H. Schonmann. *Metastability for the contact process.* Journal of Statistical Physics 41:445–464, 1985.
-- **[Foundational]** T. Mountford. *A metastable result for the finite multidimensional contact process.* Canadian Mathematical Bulletin 36(2):216–226, 1993.
+- **[Foundational]** R. H. Schonmann. *Metastability for the contact process.* Journal of Statistical Physics 41:445–464, 1985. [DOI](https://doi.org/10.1007/bf01009017)
+- **[Foundational]** T. Mountford. *A metastable result for the finite multidimensional contact process.* Canadian Mathematical Bulletin 36(2):216–226, 1993. [DOI](https://doi.org/10.4153/cmb-1993-031-3)
 - **[Foundational]** T. Mountford. *Existence of a constant for finite system extinction.* Journal of Statistical Physics 96:1331–1341, 1999.
-- **[Foundational]** R. Pemantle. *The contact process on trees.* Annals of Probability 20(4):2089–2116, 1992.
+- **[Foundational]** R. Pemantle. *The contact process on trees.* Annals of Probability 20(4):2089–2116, 1992. [DOI](https://doi.org/10.1214/aop/1176989541)
 - **[SOTA / Recent]** N. Berger, C. Borgs, J. T. Chayes, A. Saberi. *On the spread of viruses on the internet.* Proc. 16th ACM–SIAM Symposium on Discrete Algorithms (SODA), 301–310, 2005.
-- **[SOTA / Recent]** S. Chatterjee, R. Durrett. *Contact processes on random graphs with power law degree distributions have critical value 0.* Annals of Probability 37(6):2332–2356, 2009.
-- **[SOTA / Recent]** T. Mountford, D. Valesin, Q. Yao. *Metastable densities for the contact process on power law random graphs.* Electronic Journal of Probability 18, paper 103, 2013.
-- **[SOTA / Recent]** T. Mountford, J.-C. Mourrat, D. Valesin, Q. Yao. *Exponential extinction time of the contact process on finite graphs.* Stochastic Processes and their Applications 126(7):1974–2013, 2016.
-- **[SOTA / Recent]** J.-C. Mourrat, D. Valesin. *Phase transition of the contact process on random regular graphs.* Electronic Journal of Probability 21, paper 31, 2016.
-- **[SOTA / Recent]** S. Lalley, W. Su. *Contact processes on random regular graphs.* Annals of Applied Probability 27(4):2061–2097, 2017.
-- **[SOTA / Recent]** V. H. Can, B. Schapira. *Metastability for the contact process on the configuration model with infinite mean degree.* Electronic Journal of Probability 20, paper 26, 2015.
-- **[SOTA / Recent]** S. Bhamidi, D. Nam, O. Nguyen, A. Sly. *Survival and extinction of epidemics on random graphs with general degree.* Annals of Probability 49(1):244–286, 2021.
-- **[SOTA / Recent]** D. Nam, O. Nguyen, A. Sly. *Critical value asymptotics for the contact process on random graphs.* Transactions of the American Mathematical Society 375:3565–3602, 2022.
+- **[SOTA / Recent]** S. Chatterjee, R. Durrett. *Contact processes on random graphs with power law degree distributions have critical value 0.* Annals of Probability 37(6):2332–2356, 2009. [DOI](https://doi.org/10.1214/09-aop471)
+- **[SOTA / Recent]** T. Mountford, D. Valesin, Q. Yao. *Metastable densities for the contact process on power law random graphs.* Electronic Journal of Probability 18, paper 103, 2013. [DOI](https://doi.org/10.1214/ejp.v18-2512)
+- **[SOTA / Recent]** T. Mountford, J.-C. Mourrat, D. Valesin, Q. Yao. *Exponential extinction time of the contact process on finite graphs.* Stochastic Processes and their Applications 126(7):1974–2013, 2016. [DOI](https://doi.org/10.1016/j.spa.2016.01.001)
+- **[SOTA / Recent]** J.-C. Mourrat, D. Valesin. *Phase transition of the contact process on random regular graphs.* Electronic Journal of Probability 21, paper 31, 2016. [DOI](https://doi.org/10.1214/16-ejp4476)
+- **[SOTA / Recent]** S. Lalley, W. Su. *Contact processes on random regular graphs.* Annals of Applied Probability 27(4):2061–2097, 2017. [DOI](https://doi.org/10.1214/16-aap1249)
+- **[SOTA / Recent]** V. H. Can, B. Schapira. *Metastability for the contact process on the configuration model with infinite mean degree.* Electronic Journal of Probability 20, paper 26, 2015. [DOI](https://doi.org/10.1214/ejp.v20-3859)
+- **[SOTA / Recent]** S. Bhamidi, D. Nam, O. Nguyen, A. Sly. *Survival and extinction of epidemics on random graphs with general degree.* Annals of Probability 49(1):244–286, 2021. [DOI](https://doi.org/10.1214/20-aop1451)
+- **[SOTA / Recent]** D. Nam, O. Nguyen, A. Sly. *Critical value asymptotics for the contact process on random graphs.* Transactions of the American Mathematical Society 375:3565–3602, 2022. [DOI](https://doi.org/10.1090/tran/8399)
 - **[Survey]** R. Durrett. *Some features of the spread of epidemics and information on a random graph.* PNAS 107(10):4491–4498, 2010.
-- **[Survey]** X. Huang, R. Durrett. *The contact process on random graphs and Galton–Watson trees.* ALEA, Latin American Journal of Probability and Mathematical Statistics 17:159–182, 2020.
+- **[Survey]** X. Huang, R. Durrett. *The contact process on random graphs and Galton–Watson trees.* ALEA, Latin American Journal of Probability and Mathematical Statistics 17:159–182, 2020. [DOI](https://doi.org/10.30757/alea.v17-07)
+- **[SOTA]** Bruno Schapira, Daniel Valesin. *The contact process on dynamic regular graphs: Subcritical phase and monotonicity.* 2025. — [DOI](https://doi.org/10.1214/24-aop1721)
+- **[SOTA]** Daniel Valesin. *The contact process on random graphs.* 2024. — [DOI](https://doi.org/10.21711/217504322024/em401)
 
 ## 10. Worked Example / Concrete Special Case
 

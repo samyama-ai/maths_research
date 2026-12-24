@@ -4,10 +4,11 @@ title: "Gelfand-Kirillov Conjecture"
 topic: 02-algebra-group-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Gelfand-Kirillov Conjecture
@@ -100,7 +101,7 @@ Crossing it requires either (i) an explicit chain of subalgebras of $\mathfrak{s
 ## 9. Key References
 
 - **[Foundational]** I. M. Gelfand, A. A. Kirillov. *Sur les corps liés aux algèbres enveloppantes des algèbres de Lie.* Publications Mathématiques de l'IHÉS, no. 31, 5–19, 1966. [DOI](https://doi.org/10.1007/bf02684800)
-- **[Foundational]** J. Dixmier. *Enveloping Algebras.* North-Holland, 1977; reprinted AMS Graduate Studies in Mathematics 11, 1996.
+- **[Foundational]** J. Dixmier. *Enveloping Algebras.* North-Holland, 1977; reprinted AMS Graduate Studies in Mathematics 11, 1996. [DOI](https://doi.org/10.1090/gsm/011/02)
 - **[Foundational]** W. Borho, P. Gabriel, R. Rentschler. *Primideale in Einhüllenden auflösbarer Lie-Algebren.* Lecture Notes in Mathematics 357, Springer, 1973. [DOI](https://doi.org/10.1007/bfb0069765)
 - **[Foundational]** A. Joseph. *Proof of the Gelfand–Kirillov conjecture for solvable Lie algebras.* Proceedings of the American Mathematical Society 45, 1–10, 1974. [DOI](https://doi.org/10.1090/s0002-9939-1974-0379617-3)
 - **[Foundational]** J. C. McConnell. *Representations of solvable Lie algebras and the Gelfand–Kirillov conjecture.* Proceedings of the London Mathematical Society (3) 29, 453–484, 1974. [DOI](https://doi.org/10.1112/plms/s3-29.3.453)
@@ -110,7 +111,7 @@ Crossing it requires either (i) an explicit chain of subalgebras of $\mathfrak{s
 - **[SOTA]** V. Futorny, A. Molev, S. Ovsienko. *The Gelfand–Kirillov conjecture and Gelfand–Tsetlin modules for finite W-algebras.* Advances in Mathematics 223, 773–796, 2010. [DOI](https://doi.org/10.1016/j.aim.2009.08.018)
 - **[Quantum]** A. Joseph. *Quantum Groups and Their Primitive Ideals.* Ergebnisse der Mathematik 29, Springer, 1995. [DOI](https://doi.org/10.1007/978-3-642-78400-2)
 - **[Quantum]** J. Alev, F. Dumas. *Sur le corps des fractions de certaines algèbres quantiques.* Journal of Algebra 170, 229–265, 1994.
-- **[Survey / background]** J. C. McConnell, J. C. Robson. *Noncommutative Noetherian Rings.* Revised edition, AMS Graduate Studies in Mathematics 30, 2001.
+- **[Survey / background]** J. C. McConnell, J. C. Robson. *Noncommutative Noetherian Rings.* Revised edition, AMS Graduate Studies in Mathematics 30, 2001. [DOI](https://doi.org/10.1090/gsm/030)
 
 ## 10. Worked Example / Concrete Special Case
 

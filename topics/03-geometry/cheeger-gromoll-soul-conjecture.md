@@ -4,10 +4,11 @@ title: "Cheeger-Gromoll Soul Conjecture"
 topic: 03-geometry
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cheeger-Gromoll Soul Conjecture
@@ -78,7 +79,7 @@ If one could prove that $P$ is a **Riemannian submersion**—a smooth map whose 
 
 The gap was proving the existence of these flat strips without assuming $P$ is globally smooth. Perelman bridged this gap by proving the "Flat Strip Theorem". By analyzing the Jacobi equation $J''(t) + R(J, \dot{\gamma})\dot{\gamma} = 0$ along geodesics orthogonal to the sublevel sets of the Busemann function, he showed that the norm $|J(t)|$ is convex and non-decreasing. If the field does not diverge, it must be parallel, yielding zero curvature and explicitly constructing the flat strip without requiring $P$ to be a smooth submersion a priori.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 With the conjecture affirmatively closed, contemporary geometric research *(as of June 2026)* orbits around generalized, singular, and less rigid environments:
 
@@ -86,6 +87,8 @@ With the conjecture affirmatively closed, contemporary geometric research *(as o
 - **Non-negative Ricci Curvature ($\text{Ric} \ge 0$):** The soul theorem fails profoundly for $\text{Ric} \ge 0$. Sha and Yang, and later Meng and Wang, constructed complete non-compact manifolds with $\text{Ric} > 0$ that possess infinite topological type. Current research aims to establish bounds on the Betti numbers or find "virtual" souls for manifolds with $\text{Ric} \ge 0$.
 - **Moduli Space of Non-negatively Curved Metrics:** Understanding the topology of the space of all complete metrics with $K \ge 0$ on $\mathbb{R}^n$. Researchers at the Max Planck Institute and SUNY Stony Brook are exploring whether this moduli space is contractible or if it possesses infinitely many connected components.
 - **Positive Scalar Curvature:** Examining analogies of the soul theorem for manifolds with positive scalar curvature, integrating index theory and the Dirac operator to find topological obstructions on open spin manifolds.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Sweeney (2026) on *Positive curvature conditions on contractible manifolds* ([DOI](https://doi.org/10.1007/s00208-026-03333-8)); and Tiwari (2025) on *A comparative overview of Riemannian and Finsler geometry* ([DOI](https://doi.org/10.1090/conm/811/16249)).
 
 ## 8. Future Work
 
@@ -103,6 +106,8 @@ Future mathematical pathways articulated by leaders in differential geometry inc
 - **[SOTA / Recent]** G. Perelman. *Proof of the soul conjecture of Cheeger and Gromoll.* Journal of Differential Geometry, 40(1), 1994. [DOI](https://doi.org/10.4310/jdg/1214455292)
 - **[Survey]** P. Petersen. *Riemannian Geometry* (3rd Edition). Graduate Texts in Mathematics, Springer, 2016.
 - **[Survey]** I. Belegradek. *Vector bundles with nonnegative sectional curvature.* Mathematische Annalen, 327(4), 2003.
+- **[SOTA]** Paul Sweeney. *Positive curvature conditions on contractible manifolds.* 2026. — [DOI](https://doi.org/10.1007/s00208-026-03333-8)
+- **[SOTA]** Bankteshwar Tiwari. *A comparative overview of Riemannian and Finsler geometry.* 2025. — [DOI](https://doi.org/10.1090/conm/811/16249)
 
 ## 10. Worked Example / Concrete Special Case
 

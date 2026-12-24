@@ -4,10 +4,11 @@ title: "Gromov's Filling Area Conjecture"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Gromov's Filling Area Conjecture
@@ -95,13 +96,15 @@ The precise missing step is a genus-independent mechanism converting the boundar
 
 Even a proof of $\operatorname{area}\ge 2\pi - \varepsilon$ uniform in genus, for some explicit $\varepsilon>0$, would be a major advance; currently no unconditional bound close to $2\pi$ is known for unrestricted genus.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Integral geometry / Finsler route.** The Finsler formulation with Holmes–Thompson area is more flexible than the Riemannian one: Crofton formulas convert area into a measure on the space of geodesics. Ivanov's disc theorem is proved this way, and the programme is to extend it to positive genus. Groups at St. Petersburg (Ivanov), Paris-Est/Créteil (Sabourau), and Bar-Ilan (Katz) drive this line.
 - **Discretization.** Cossarini's square-celled surfaces reduce filling area to a combinatorial minimization over weighted curve systems, making finite-genus cases computer-checkable in principle. *(frontier — verify)*
 - **Minimal surfaces / calibration.** Attempts to calibrate the hemisphere by a differential form pulled back from $L^\infty(S^1)$, in the spirit of Burago–Ivanov's proof of minimality of flat metrics in the class of Finsler metrics.
 - **Metric-geometry limits.** Sormani-style intrinsic-flat convergence is used to control degenerating minimizing sequences and to make "the infimum is attained" precise in a weak category. *(frontier — verify)*
 - **Systolic side.** Sharper stable systolic and Loewner-type inequalities on higher-genus surfaces (Katz–Sabourau and successors) feed back into the higher-genus filling problem.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Züst (2025) on *The Riemannian hemisphere is almost calibrated in the injective hull of its boundary* ([DOI](https://doi.org/10.1007/s00526-025-03133-z)).
 
 ## 8. Future Work
 
@@ -120,9 +123,10 @@ Even a proof of $\operatorname{area}\ge 2\pi - \varepsilon$ uniform in genus, fo
 - **[SOTA]** S. Ivanov. *Filling minimality of Finslerian 2-discs.* Proceedings of the Steklov Institute of Mathematics, 273:176–190, 2011. [DOI](https://doi.org/10.1134/s0081543811040079)
 - **[SOTA]** V. Bangert, C. Croke, S. Ivanov, M. Katz. *Boundary case of equality in optimal Loewner-type inequalities.* Transactions of the American Mathematical Society, 359(1):1–17, 2007. [DOI](https://doi.org/10.1090/s0002-9947-06-03836-0)
 - **[Related]** D. Burago, S. Ivanov. *Riemannian tori without conjugate points are flat.* Geometric and Functional Analysis, 4(3):259–269, 1994. [DOI](https://doi.org/10.1007/bf01896241)
-- **[Survey]** M. Katz. *Systolic Geometry and Topology.* Mathematical Surveys and Monographs 137, American Mathematical Society, 2007.
+- **[Survey]** M. Katz. *Systolic Geometry and Topology.* Mathematical Surveys and Monographs 137, American Mathematical Society, 2007. [DOI](https://doi.org/10.1090/surv/137)
 - **[Survey]** C. Croke, M. Katz. *Universal volume bounds in Riemannian manifolds.* Surveys in Differential Geometry VIII, International Press, 2003, pp. 109–137. [DOI](https://doi.org/10.4310/sdg.2003.v8.n1.a4)
 - **[Survey]** M. Gromov. *Systoles and intersystolic inequalities.* Actes de la Table Ronde de Géométrie Différentielle (Luminy, 1992), Séminaires et Congrès 1, Société Mathématique de France, 1996, pp. 291–362.
+- **[SOTA]** Roger Züst. *The Riemannian hemisphere is almost calibrated in the injective hull of its boundary.* 2025. — [DOI](https://doi.org/10.1007/s00526-025-03133-z)
 
 ## 10. Worked Example / Concrete Special Case
 

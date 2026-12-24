@@ -4,10 +4,11 @@ title: "Matrix Rigidity Conjecture"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Matrix Rigidity Conjecture
@@ -86,13 +87,15 @@ At $r = \varepsilon n$ the proven bound reads $\Omega(n\log(1/\varepsilon))$ —
 
 A third, increasingly credible possibility: prove a general non-rigidity theorem showing that no matrix computable by a $\mathrm{poly}(n)$-time algorithm can be Valiant-rigid, refuting the programme.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Non-rigidity as a positive theory.** Alman, Dvir, Liu and collaborators continue mapping which structured families collapse. The working slogan is that "fast Fourier-type structure $\Rightarrow$ non-rigid", and there is active work on whether *all* matrices with $O(n\,\mathrm{polylog}\,n)$-size circuits are non-rigid — which would make the rigidity method self-defeating for its intended targets. *(frontier — verify)*
 - **Semi-explicit constructions.** Following Alman–Chen and Bhangale–Harsha–Paradise–Tal, work continues on improving the rank parameter of $\mathsf{E}^{\mathsf{NP}}$-constructible rigid matrices and on derandomising the PCP machinery. Groups at Tel Aviv, TIFR, Princeton/IAS and MIT are central here.
 - **Algebraic-geometry route.** Kumar–Volk-style equations for the non-rigid locus, and attempts to bound the degree or defining ideal of that locus from below, remain a live line at ITCS/CCC.
 - **Alternative rigidity notions.** Rigidity for restricted perturbation patterns, $\ell_p$-rigidity, tensor rigidity, and rigidity over rings are studied as possibly more tractable proxies with retained circuit consequences.
 - **Consensus shift.** A visible fraction of the community now expects the specific Valiant programme to fail for all natural explicit candidates, while the *existence* of $\mathsf{E}^{\mathsf{NP}}$-rigid matrices at growing rank is seen as the achievable frontier. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Alman et al. (2025) on *Kronecker Powers, Orthogonal Vectors, and the Asymptotic Spectrum* ([DOI](https://doi.org/10.1109/focs63196.2025.00074)); and Williams (2024) on *The Orthogonal Vectors Conjecture and Non-Uniform Circuit Lower Bounds* ([DOI](https://doi.org/10.1109/focs61266.2024.00088)).
 
 ## 8. Future Work
 
@@ -104,24 +107,26 @@ A third, increasingly credible possibility: prove a general non-rigidity theorem
 
 ## 9. Key References
 
-- **[Foundational]** L. G. Valiant. *Graph-theoretic arguments in low-level complexity.* Mathematical Foundations of Computer Science (MFCS), Lecture Notes in Computer Science 53, Springer, 1977, pp. 162–176.
+- **[Foundational]** L. G. Valiant. *Graph-theoretic arguments in low-level complexity.* Mathematical Foundations of Computer Science (MFCS), Lecture Notes in Computer Science 53, Springer, 1977, pp. 162–176. [DOI](https://doi.org/10.1007/3-540-08353-7_135)
 - **[Foundational]** A. A. Razborov. *On rigid matrices.* Technical report (in Russian), Steklov Mathematical Institute, 1989.
-- **[Foundational]** J. Friedman. *A note on matrix rigidity.* Combinatorica 13(2), 1993, pp. 235–239.
-- **[Foundational]** M. A. Shokrollahi, D. A. Spielman, V. Stemann. *A remark on matrix rigidity.* Information Processing Letters 64(6), 1997, pp. 283–285.
-- **[Foundational]** B. S. Kashin, A. A. Razborov. *Improved lower bounds on the rigidity of Hadamard matrices.* Matematicheskie Zametki 63(4), 1998, pp. 535–540.
-- **[Theory]** S. V. Lokam. *Spectral methods for matrix rigidity with applications to size–depth trade-offs and communication complexity.* Journal of Computer and System Sciences 63(3), 2001, pp. 449–473.
+- **[Foundational]** J. Friedman. *A note on matrix rigidity.* Combinatorica 13(2), 1993, pp. 235–239. [DOI](https://doi.org/10.1007/bf01303207)
+- **[Foundational]** M. A. Shokrollahi, D. A. Spielman, V. Stemann. *A remark on matrix rigidity.* Information Processing Letters 64(6), 1997, pp. 283–285. [DOI](https://doi.org/10.1016/s0020-0190(97)00190-7)
+- **[Foundational]** B. S. Kashin, A. A. Razborov. *Improved lower bounds on the rigidity of Hadamard matrices.* Matematicheskie Zametki 63(4), 1998, pp. 535–540. [DOI](https://doi.org/10.1007/bf02311250)
+- **[Theory]** S. V. Lokam. *Spectral methods for matrix rigidity with applications to size–depth trade-offs and communication complexity.* Journal of Computer and System Sciences 63(3), 2001, pp. 449–473. [DOI](https://doi.org/10.1006/jcss.2001.1786)
 - **[Theory]** R. de Wolf. *Lower bounds on matrix rigidity via a quantum argument.* ICALP 2006, LNCS 4051, pp. 62–71.
-- **[Theory]** S. V. Lokam. *Quadratic lower bounds on matrix rigidity.* Theory and Applications of Models of Computation (TAMC) 2006, LNCS 3959, pp. 295–307.
-- **[SOTA / Recent]** J. Alman, R. Williams. *Probabilistic rank and matrix rigidity.* STOC 2017, pp. 641–652.
-- **[SOTA / Recent]** Z. Dvir, A. Liu. *Fourier and circulant matrices are not rigid.* Theory of Computing 16(20), 2020 (conference version CCC 2019).
-- **[SOTA / Recent]** Z. Dvir, B. Edelman. *Matrix rigidity and the Croot–Lev–Pach lemma.* Theory of Computing 15(8), 2019.
-- **[SOTA / Recent]** O. Goldreich, A. Tal. *Matrix rigidity of random Toeplitz matrices.* Computational Complexity 27(2), 2018, pp. 305–350.
-- **[SOTA / Recent]** J. Alman, L. Chen. *Efficient construction of rigid matrices using an NP oracle.* FOCS 2019, pp. 1034–1055.
+- **[Theory]** S. V. Lokam. *Quadratic lower bounds on matrix rigidity.* Theory and Applications of Models of Computation (TAMC) 2006, LNCS 3959, pp. 295–307. [DOI](https://doi.org/10.1007/11750321_28)
+- **[SOTA / Recent]** J. Alman, R. Williams. *Probabilistic rank and matrix rigidity.* STOC 2017, pp. 641–652. [DOI](https://doi.org/10.1145/3055399.3055484)
+- **[SOTA / Recent]** Z. Dvir, A. Liu. *Fourier and circulant matrices are not rigid.* Theory of Computing 16(20), 2020 (conference version CCC 2019). [DOI](https://doi.org/10.4230/lipics.ccc.2019.17)
+- **[SOTA / Recent]** Z. Dvir, B. Edelman. *Matrix rigidity and the Croot–Lev–Pach lemma.* Theory of Computing 15(8), 2019. [arXiv:1708.01646](https://arxiv.org/abs/1708.01646)
+- **[SOTA / Recent]** O. Goldreich, A. Tal. *Matrix rigidity of random Toeplitz matrices.* Computational Complexity 27(2), 2018, pp. 305–350. [DOI](https://doi.org/10.1007/s00037-016-0144-9)
+- **[SOTA / Recent]** J. Alman, L. Chen. *Efficient construction of rigid matrices using an NP oracle.* FOCS 2019, pp. 1034–1055. [DOI](https://doi.org/10.1109/focs.2019.00067)
 - **[SOTA / Recent]** A. Bhangale, P. Harsha, O. Paradise, A. Tal. *Rigid matrices from rectangular PCPs.* FOCS 2020, pp. 1063–1073.
-- **[SOTA / Recent]** J. Alman. *Kronecker products, low-depth circuits, and matrix rigidity.* STOC 2021, pp. 772–785.
-- **[SOTA / Recent]** M. Kumar, B. L. Volk. *A polynomial degree bound on equations for non-rigid matrices and small linear circuits.* ITCS 2021.
-- **[Survey]** S. V. Lokam. *Complexity lower bounds using linear algebra.* Foundations and Trends in Theoretical Computer Science 4(1–2), 2009, pp. 1–155.
-- **[Survey]** P. Bürgisser, M. Clausen, M. A. Shokrollahi. *Algebraic Complexity Theory.* Springer, Grundlehren der mathematischen Wissenschaften 315, 1997 (Chapter 13 covers rigidity).
+- **[SOTA / Recent]** J. Alman. *Kronecker products, low-depth circuits, and matrix rigidity.* STOC 2021, pp. 772–785. [DOI](https://doi.org/10.1145/3406325.3451008)
+- **[SOTA / Recent]** M. Kumar, B. L. Volk. *A polynomial degree bound on equations for non-rigid matrices and small linear circuits.* ITCS 2021. [DOI](https://doi.org/10.4230/lipics.itcs.2021.9)
+- **[Survey]** S. V. Lokam. *Complexity lower bounds using linear algebra.* Foundations and Trends in Theoretical Computer Science 4(1–2), 2009, pp. 1–155. [DOI](https://doi.org/10.1561/0400000011)
+- **[Survey]** P. Bürgisser, M. Clausen, M. A. Shokrollahi. *Algebraic Complexity Theory.* Springer, Grundlehren der mathematischen Wissenschaften 315, 1997 (Chapter 13 covers rigidity). [DOI](https://doi.org/10.1007/978-3-662-03338-8)
+- **[SOTA]** Josh Alman, Baitian Li. *Kronecker Powers, Orthogonal Vectors, and the Asymptotic Spectrum.* 2025. — [DOI](https://doi.org/10.1109/focs63196.2025.00074)
+- **[SOTA]** Ryan Williams. *The Orthogonal Vectors Conjecture and Non-Uniform Circuit Lower Bounds.* 2024. — [DOI](https://doi.org/10.1109/focs61266.2024.00088)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Quantum State Tomography Complexity"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Quantum State Tomography Complexity
@@ -89,13 +90,15 @@ For (2): the $\log(d/\varepsilon)$ excess comes from a union bound over eigenvec
 
 For (3): $\varepsilon^{-4}$ vs. $\varepsilon^{-2}$, and $\log^2 M$ vs. $\log M$. Even the *sign* of the truth is unclear — no lower bound rules out $O(\varepsilon^{-2}\log M \log d)$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Memory-bounded interpolation.** Groups at Caltech/Berkeley (Huang, Chen, Cotler, Li, Preskill) and MIT continue the "learning with vs. without quantum memory" program; partial interpolations of the form $\tilde\Theta(d^3/(\varepsilon^2 2^{k}))$ for restricted algorithm classes have been announced *(frontier — verify)*.
 - **Tomography under structure.** Learning shallow circuits, Gibbs states, and bounded-depth output distributions with $\mathrm{poly}(n)$ copies; Hamiltonian learning at Heisenberg-limited scaling $O(1/\varepsilon)$ in total evolution time.
 - **Classical shadows beyond Cliffords.** Fermionic and matchgate shadows, locally-scrambled ensembles, and shadows robust to gate noise; derandomized and biased-basis variants.
 - **Online / adaptive settings.** Regret-minimization formulations of shadow tomography (Aaronson–Chen–Hazan–Kale–Nayak) and mistake-bounded online learning of states.
 - **Certification and property testing** as a cheaper substitute for tomography — testing purity, entanglement, and closeness to a stabilizer state with $o(d^2)$ copies.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhao et al. (2024) on *Learning Quantum States and Unitaries of Bounded Gate Complexity* ([DOI](https://doi.org/10.1103/prxquantum.5.040306)); and Dalzell et al. (2025) on *Quantum Algorithms: A Survey of Applications and End-to-end Complexities* ([DOI](https://doi.org/10.1017/9781009639651)).
 
 ## 8. Future Work
 
@@ -108,18 +111,20 @@ For (3): $\varepsilon^{-4}$ vs. $\varepsilon^{-2}$, and $\log^2 M$ vs. $\log M$.
 ## 9. Key References
 
 - **[Foundational]** M. Keyl, R. F. Werner. *Estimating the spectrum of a density operator.* Physical Review A 64, 052311, 2001.
-- **[Foundational]** D. Gross, Y.-K. Liu, S. T. Flammia, S. Becker, J. Eisert. *Quantum state tomography via compressed sensing.* Physical Review Letters 105, 150401, 2010.
-- **[Foundational]** R. O'Donnell, J. Wright. *Efficient quantum tomography.* STOC 2016, pp. 899–912.
-- **[Foundational]** J. Haah, A. W. Harrow, Z. Ji, X. Wu, N. Yu. *Sample-optimal tomography of quantum states.* IEEE Transactions on Information Theory 63(9), 5628–5641, 2017 (STOC 2016).
-- **[SOTA / Recent]** S. Aaronson. *Shadow tomography of quantum states.* STOC 2018, pp. 325–338; SIAM Journal on Computing 49(5), 2020.
+- **[Foundational]** D. Gross, Y.-K. Liu, S. T. Flammia, S. Becker, J. Eisert. *Quantum state tomography via compressed sensing.* Physical Review Letters 105, 150401, 2010. [DOI](https://doi.org/10.1103/physrevlett.105.150401)
+- **[Foundational]** R. O'Donnell, J. Wright. *Efficient quantum tomography.* STOC 2016, pp. 899–912. [DOI](https://doi.org/10.1145/2897518.2897544)
+- **[Foundational]** J. Haah, A. W. Harrow, Z. Ji, X. Wu, N. Yu. *Sample-optimal tomography of quantum states.* IEEE Transactions on Information Theory 63(9), 5628–5641, 2017 (STOC 2016). [DOI](https://doi.org/10.1109/tit.2017.2719044)
+- **[SOTA / Recent]** S. Aaronson. *Shadow tomography of quantum states.* STOC 2018, pp. 325–338; SIAM Journal on Computing 49(5), 2020. [DOI](https://doi.org/10.1137/18m120275x)
 - **[SOTA / Recent]** H.-Y. Huang, R. Kueng, J. Preskill. *Predicting many properties of a quantum system from very few measurements.* Nature Physics 16, 1050–1057, 2020.
-- **[SOTA / Recent]** C. Bădescu, R. O'Donnell. *Improved quantum data analysis.* STOC 2021, pp. 1398–1411.
-- **[SOTA / Recent]** S. Chen, J. Cotler, H.-Y. Huang, J. Li. *Exponential separations between learning with and without quantum memory.* FOCS 2021, pp. 574–585.
-- **[SOTA / Recent]** S. Chen, B. Huang, J. Li, A. Liu, M. Sellke. *When does adaptivity help for quantum state learning?* FOCS 2023.
-- **[SOTA / Recent]** H. Yuen. *An improved sample complexity lower bound for (fidelity) quantum state tomography.* Quantum 7, 890, 2023.
-- **[Survey]** M. Cramer, M. B. Plenio, S. T. Flammia, R. Somma, D. Gross, S. D. Bartlett, O. Landon-Cardinal, D. Poulin, Y.-K. Liu. *Efficient quantum state tomography.* Nature Communications 1, 149, 2010.
+- **[SOTA / Recent]** C. Bădescu, R. O'Donnell. *Improved quantum data analysis.* STOC 2021, pp. 1398–1411. [DOI](https://doi.org/10.1145/3406325.3451109)
+- **[SOTA / Recent]** S. Chen, J. Cotler, H.-Y. Huang, J. Li. *Exponential separations between learning with and without quantum memory.* FOCS 2021, pp. 574–585. [DOI](https://doi.org/10.1109/focs52979.2021.00063)
+- **[SOTA / Recent]** S. Chen, B. Huang, J. Li, A. Liu, M. Sellke. *When does adaptivity help for quantum state learning?* FOCS 2023. [DOI](https://doi.org/10.1109/focs57990.2023.00029)
+- **[SOTA / Recent]** H. Yuen. *An improved sample complexity lower bound for (fidelity) quantum state tomography.* Quantum 7, 890, 2023. [DOI](https://doi.org/10.22331/q-2023-01-03-890)
+- **[Survey]** M. Cramer, M. B. Plenio, S. T. Flammia, R. Somma, D. Gross, S. D. Bartlett, O. Landon-Cardinal, D. Poulin, Y.-K. Liu. *Efficient quantum state tomography.* Nature Communications 1, 149, 2010. [DOI](https://doi.org/10.1038/ncomms1147)
 - **[Survey]** M. A. Nielsen, I. L. Chuang. *Quantum Computation and Quantum Information.* Cambridge University Press, 10th anniversary edition, 2010 (Ch. 8–9).
-- **[Survey]** A. Anshu, S. Arunachalam. *A survey on the complexity of learning quantum states.* Nature Reviews Physics 6, 59–69, 2024.
+- **[Survey]** A. Anshu, S. Arunachalam. *A survey on the complexity of learning quantum states.* Nature Reviews Physics 6, 59–69, 2024. [DOI](https://doi.org/10.1038/s42254-023-00662-4)
+- **[SOTA]** Haimeng Zhao, Laura Lewis, et al.. *Learning Quantum States and Unitaries of Bounded Gate Complexity.* 2024. — [DOI](https://doi.org/10.1103/prxquantum.5.040306)
+- **[SOTA]** Alexander M. Dalzell, Sam McArdle, et al.. *Quantum Algorithms: A Survey of Applications and End-to-end Complexities.* 2025. — [DOI](https://doi.org/10.1017/9781009639651)
 
 ## 10. Worked Example / Concrete Special Case
 

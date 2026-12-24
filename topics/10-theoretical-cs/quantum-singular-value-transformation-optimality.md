@@ -4,10 +4,11 @@ title: "Quantum Singular Value Transformation Optimality"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Quantum Singular Value Transformation Optimality
@@ -82,13 +83,15 @@ Proven: a complete characterization for one variable, and degree-optimality on a
 
 The gap is one implication: **from a $T$-query quantum algorithm to a degree-$O(T)$ bounded polynomial with $O(1)$ ancillas.** The polynomial method gives the converse (algorithm $\Rightarrow$ polynomial of degree $2T$ in oracle *bits*), but that polynomial lives in $\{0,1\}^N$-variables, not in the single spectral variable $x$ that QSP manipulates. Crossing the gap requires either (i) a *spectral* polynomial method — showing every oracle algorithm's output amplitude is a bounded univariate polynomial in the block-encoded singular values, or (ii) an explicit oracle problem where quantum query complexity is $T$ but every realizable QSP polynomial needs degree $\omega(T)$. The linear-systems $\log(1/\varepsilon)$ versus $\log^2(1/\varepsilon)$ discrepancy is the sharpest known candidate for (ii), but it is not yet a proven separation — no lower bound rules out a cleverer degree-$O(\kappa\log(1/\varepsilon))$ QSVT construction.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Berkeley/LBNL (Lin Lin, and collaborators Dong, Ni, Wang, Tong):** analytic theory of phase factors — "infinite QSP", Lipschitz continuity of the $\Phi \mapsto P$ map, and provably stable $O(d\log d)$ solvers. Focus is on making optimality claims numerically realizable.
 - **Alfréd Rényi Institute (Gilyén) and collaborators:** classification of QSP variants and the multivariate landscape; the 2023–2024 refutations of M-QSP conjectures, plus search for the correct replacement characterization via matrix-valued Nevanlinna–Pick interpolation. *(frontier — verify)*
 - **MIT (Chuang, Martyn, Rossi):** generalized and non-unitary QSP, Laurent/infinite-dimensional lifts, and $\mathrm{SU}(N)$ signal-processing generalizations aimed at (O2).
 - **Google/Sydney (Berry, Babbush, Su, Costa):** the adiabatic-versus-QSVT question for linear systems and eigenvalue problems; whether $\Theta(\kappa\log(1/\varepsilon))$ is QSVT-achievable is treated as the key test case for (O1). *(frontier — verify)*
 - **Quantum eigenvalue processing (Low–Su, FOCS 2024) follow-ups:** extending optimality analysis to non-normal $A$ and to Jordan-block-degenerate spectra, where singular values and eigenvalues decouple.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dalzell et al. (2025) on *Quantum Algorithms: A Survey of Applications and End-to-end Complexities* ([DOI](https://doi.org/10.1017/9781009639651)); and Camps et al. (2024) on *Explicit Quantum Circuits for Block Encodings of Certain Sparse Matrices* ([DOI](https://doi.org/10.1137/22m1484298)).
 
 ## 8. Future Work
 
@@ -100,22 +103,24 @@ The gap is one implication: **from a $T$-query quantum algorithm to a degree-$O(
 
 ## 9. Key References
 
-- **[Foundational]** A. Gilyén, Y. Su, G. H. Low, N. Wiebe. *Quantum singular value transformation and beyond: exponential improvements for quantum matrix arithmetics.* Proc. 51st ACM STOC, 193–204, 2019.
-- **[Foundational]** G. H. Low, I. L. Chuang. *Optimal Hamiltonian simulation by quantum signal processing.* Physical Review Letters 118, 010501, 2017.
-- **[Foundational]** G. H. Low, I. L. Chuang. *Hamiltonian simulation by qubitization.* Quantum 3, 163, 2019.
-- **[Foundational]** J. Haah. *Product decomposition of periodic functions in quantum signal processing.* Quantum 3, 190, 2019.
-- **[Foundational]** R. Beals, H. Buhrman, R. Cleve, M. Mosca, R. de Wolf. *Quantum lower bounds by polynomials.* Journal of the ACM 48(4), 778–797, 2001.
-- **[Survey]** J. M. Martyn, Z. M. Rossi, A. K. Tan, I. L. Chuang. *Grand unification of quantum algorithms.* PRX Quantum 2, 040203, 2021.
-- **[Survey]** E. Tang, K. Tian. *A CS guide to the quantum singular value transformation.* Proc. SIAM Symposium on Simplicity in Algorithms (SOSA), 2024.
-- **[SOTA / Recent]** D. Motlagh, N. Wiebe. *Generalized quantum signal processing.* PRX Quantum 5, 020368, 2024.
+- **[Foundational]** A. Gilyén, Y. Su, G. H. Low, N. Wiebe. *Quantum singular value transformation and beyond: exponential improvements for quantum matrix arithmetics.* Proc. 51st ACM STOC, 193–204, 2019. [DOI](https://doi.org/10.1145/3313276.3316366)
+- **[Foundational]** G. H. Low, I. L. Chuang. *Optimal Hamiltonian simulation by quantum signal processing.* Physical Review Letters 118, 010501, 2017. [DOI](https://doi.org/10.1103/physrevlett.118.010501)
+- **[Foundational]** G. H. Low, I. L. Chuang. *Hamiltonian simulation by qubitization.* Quantum 3, 163, 2019. [DOI](https://doi.org/10.22331/q-2019-07-12-163)
+- **[Foundational]** J. Haah. *Product decomposition of periodic functions in quantum signal processing.* Quantum 3, 190, 2019. [DOI](https://doi.org/10.22331/q-2019-10-07-190)
+- **[Foundational]** R. Beals, H. Buhrman, R. Cleve, M. Mosca, R. de Wolf. *Quantum lower bounds by polynomials.* Journal of the ACM 48(4), 778–797, 2001. [DOI](https://doi.org/10.1145/502090.502097)
+- **[Survey]** J. M. Martyn, Z. M. Rossi, A. K. Tan, I. L. Chuang. *Grand unification of quantum algorithms.* PRX Quantum 2, 040203, 2021. [DOI](https://doi.org/10.1103/prxquantum.2.040203)
+- **[Survey]** E. Tang, K. Tian. *A CS guide to the quantum singular value transformation.* Proc. SIAM Symposium on Simplicity in Algorithms (SOSA), 2024. [DOI](https://doi.org/10.1137/1.9781611977936.13)
+- **[SOTA / Recent]** D. Motlagh, N. Wiebe. *Generalized quantum signal processing.* PRX Quantum 5, 020368, 2024. [DOI](https://doi.org/10.1103/prxquantum.5.020368)
 - **[SOTA / Recent]** Z. M. Rossi, I. L. Chuang. *Multivariable quantum signal processing (M-QSP): prophecies of the two-headed oracle.* Quantum 6, 811, 2022.
 - **[SOTA / Recent]** B. Németh, B. Kövér, B. Kulcsár, R. B. Miklós, A. Gilyén. *On variants of multivariate quantum signal processing and their characterizations.* arXiv:2312.09072, 2023.
-- **[SOTA / Recent]** P. C. S. Costa, D. An, Y. R. Sanders, Y. Su, R. Babbush, D. W. Berry. *Optimal scaling quantum linear-systems solver via discrete adiabatic theorem.* PRX Quantum 3, 040303, 2022.
-- **[SOTA / Recent]** G. H. Low, Y. Su. *Quantum eigenvalue processing.* Proc. 65th IEEE FOCS, 2024.
-- **[SOTA / Recent]** L. Lin, Y. Tong. *Optimal polynomial based quantum eigenstate filtering with application to solving quantum linear systems.* Quantum 4, 361, 2020.
-- **[SOTA / Recent]** Y. Dong, X. Meng, K. B. Whaley, L. Lin. *Efficient phase-factor evaluation in quantum signal processing.* Physical Review A 103, 042419, 2021.
+- **[SOTA / Recent]** P. C. S. Costa, D. An, Y. R. Sanders, Y. Su, R. Babbush, D. W. Berry. *Optimal scaling quantum linear-systems solver via discrete adiabatic theorem.* PRX Quantum 3, 040303, 2022. [DOI](https://doi.org/10.1103/prxquantum.3.040303)
+- **[SOTA / Recent]** G. H. Low, Y. Su. *Quantum eigenvalue processing.* Proc. 65th IEEE FOCS, 2024. [DOI](https://doi.org/10.1137/24m1689363)
+- **[SOTA / Recent]** L. Lin, Y. Tong. *Optimal polynomial based quantum eigenstate filtering with application to solving quantum linear systems.* Quantum 4, 361, 2020. [DOI](https://doi.org/10.22331/q-2020-11-11-361)
+- **[SOTA / Recent]** Y. Dong, X. Meng, K. B. Whaley, L. Lin. *Efficient phase-factor evaluation in quantum signal processing.* Physical Review A 103, 042419, 2021. [DOI](https://doi.org/10.1103/physreva.103.042419)
 - **[Foundational]** A. Eremenko, P. Yuditskii. *Uniform approximation of $\mathrm{sgn}(x)$ by polynomials and entire functions.* Journal d'Analyse Mathématique 101, 313–324, 2007.
-- **[SOTA / Recent]** N.-H. Chia, A. Gilyén, T. Li, H.-H. Lin, E. Tang, C. Wang. *Sampling-based sublinear low-rank matrix arithmetic framework for dequantizing quantum machine learning.* Proc. 52nd ACM STOC, 387–400, 2020.
+- **[SOTA / Recent]** N.-H. Chia, A. Gilyén, T. Li, H.-H. Lin, E. Tang, C. Wang. *Sampling-based sublinear low-rank matrix arithmetic framework for dequantizing quantum machine learning.* Proc. 52nd ACM STOC, 387–400, 2020. [DOI](https://doi.org/10.1145/3357713.3384314)
+- **[SOTA]** Alexander M. Dalzell, Sam McArdle, et al.. *Quantum Algorithms: A Survey of Applications and End-to-end Complexities.* 2025. — [DOI](https://doi.org/10.1017/9781009639651)
+- **[SOTA]** Daan Camps, Lin Lin, et al.. *Explicit Quantum Circuits for Block Encodings of Certain Sparse Matrices.* 2024. — [DOI](https://doi.org/10.1137/22m1484298)
 
 ## 10. Worked Example / Concrete Special Case
 

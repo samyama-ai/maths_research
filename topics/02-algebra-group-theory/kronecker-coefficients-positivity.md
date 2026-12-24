@@ -4,10 +4,11 @@ title: "Kronecker Coefficients Positivity"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kronecker Coefficients Positivity
@@ -86,13 +87,15 @@ Proven (§4) is: rules for triples where at least one partition is combinatorial
 
 The precise barrier: convert the *asymptotic* positivity criterion (membership in the Kronecker polytope, decidable but only for the dilated family) into a *finite-level* criterion at $N=1$. Saturation is exactly the bridge that does this for LR coefficients and exactly what fails here. Absent saturation, one needs either (a) a new invariant certifying $g(\lambda,\mu,\nu)=0$ inside the polytope, or (b) a $\\#\mathrm{P}$ formula compatible with $\mathrm{NP}$-hard nonemptiness — a shape of answer with no precedent in algebraic combinatorics.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Complexity-first school (Panova, Pak, Ikenmeyer, Bürgisser).** Sharpening what "combinatorial interpretation" can mean: whether $g \in \\#\mathrm{P}$, whether differences of Kronecker coefficients lie in $\\#\mathrm{P}$, and hardness for restricted shape classes. Panova's survey *Complexity and asymptotics of structure constants* is the current reference frame. Institutions: USC, UCLA, Warwick, Paderborn.
 - **Algebraic-combinatorics school (Blasiak, Liu, Orellana, Zabrocki).** Extending the one-hook rule; the Orellana–Zabrocki basis of symmetric functions whose structure constants are Kronecker coefficients converts the problem into a manageable change-of-basis question and is an active line. *(frontier — verify)* claims of rules for "one shape with two rows plus arbitrary" continue to appear.
 - **Quantum information / moment polytopes (Christandl, Walter, Vergne).** Kronecker positivity as the three-party marginal problem; algorithms for membership in moment polytopes via scaling algorithms (operator/tensor scaling) give randomized decision procedures in the stretched regime.
 - **Saxl's conjecture and staircase products (Pak, Panova, Vallejo, Bessenrodt, Luo–Sellke).** Large explicit families of constituents proven; the full conjecture remains open and is a testbed for positivity techniques.
 - **Stability and $\mathrm{FI}$-module methods (Sam, Snowden).** Categorical explanations of Murnaghan stability, extended to secondary stability phenomena.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Panova (2024) on *Computational complexity in algebraic combinatorics* ([DOI](https://doi.org/10.4310/cdm.250429173831)); and Ikenmeyer et al. (2024) on *All Kronecker coefficients are reduced Kronecker coefficients* ([DOI](https://doi.org/10.1017/fmp.2024.23)).
 
 ## 8. Future Work
 
@@ -114,7 +117,7 @@ The precise barrier: convert the *asymptotic* positivity criterion (membership i
 - **[Stability]** E. Briand, R. Orellana, M. Rosas. *The stability of the Kronecker product of Schur functions.* Journal of Algebra 331 (2011), 11–27. [DOI](https://doi.org/10.46298/dmtcs.2872)
 - **[Stability]** S. Sam, A. Snowden. *Proof of Stembridge's conjecture on stability of Kronecker coefficients.* Journal of Algebraic Combinatorics 43 (2016), 1–10. [DOI](https://doi.org/10.1007/s10801-015-0622-1)
 - **[Complexity]** E. Briand, R. Orellana, M. Rosas. *Reduced Kronecker coefficients and counter-examples to Mulmuley's strong saturation conjecture SH.* Computational Complexity 18 (2009), 577–600. [DOI](https://doi.org/10.1007/s00037-009-0279-z)
-- **[Complexity]** I. Pak, G. Panova. *On the complexity of computing Kronecker coefficients.* Computational Complexity 26 (2017), 1–36.
+- **[Complexity]** I. Pak, G. Panova. *On the complexity of computing Kronecker coefficients.* Computational Complexity 26 (2017), 1–36. [DOI](https://doi.org/10.1007/s00037-015-0109-4)
 - **[Complexity / SOTA]** C. Ikenmeyer, K. D. Mulmuley, M. Walter. *On vanishing of Kronecker coefficients.* Computational Complexity 26 (2017), 949–992. [DOI](https://doi.org/10.1007/s00037-017-0158-y)
 - **[GCT]** K. D. Mulmuley, M. Sohoni. *Geometric Complexity Theory II: Towards explicit obstructions for embeddings among class varieties.* SIAM Journal on Computing 38 (2008), 1175–1206. [DOI](https://doi.org/10.1137/080718115)
 - **[SOTA]** P. Bürgisser, C. Ikenmeyer, G. Panova. *No occurrence obstructions in geometric complexity theory.* Journal of the American Mathematical Society 32 (2019), 163–193. [DOI](https://doi.org/10.1090/jams/908)
@@ -122,6 +125,8 @@ The precise barrier: convert the *asymptotic* positivity criterion (membership i
 - **[Rectangles]** P. Bürgisser, M. Christandl, C. Ikenmeyer. *Nonvanishing of Kronecker coefficients for rectangular shapes.* Advances in Mathematics 227 (2011), 2082–2091. [DOI](https://doi.org/10.1016/j.aim.2011.04.012)
 - **[Asymptotics]** L. Manivel. *On the asymptotics of Kronecker coefficients.* Journal of Algebraic Combinatorics 42 (2015), 999–1025. [DOI](https://doi.org/10.1007/s10801-015-0614-1)
 - **[Survey]** G. Panova. *Complexity and asymptotics of structure constants.* arXiv:2305.02553, 2023. [DOI](https://doi.org/10.1090/pspum/110/02016)
+- **[SOTA]** Greta Panova. *Computational complexity in algebraic combinatorics.* 2024. — [DOI](https://doi.org/10.4310/cdm.250429173831)
+- **[SOTA]** Christian Ikenmeyer, Greta Panova. *All Kronecker coefficients are reduced Kronecker coefficients.* 2024. — [DOI](https://doi.org/10.1017/fmp.2024.23)
 
 ## 10. Worked Example / Concrete Special Case
 

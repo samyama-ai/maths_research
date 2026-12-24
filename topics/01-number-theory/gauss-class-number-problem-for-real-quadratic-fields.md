@@ -4,10 +4,11 @@ title: "Gauss Class Number Problem for Real Quadratic Fields"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Gauss Class Number Problem for Real Quadratic Fields
@@ -89,9 +90,9 @@ Leading mathematicians suggest the following pathways for future breakthroughs:
 
 ## 9. Key References
 
-- **[Foundational]** Gauss, C.F. *Disquisitiones Arithmeticae.* Fleischer, Leipzig, 1801.
+- **[Foundational]** Gauss, C.F. *Disquisitiones Arithmeticae.* Fleischer, Leipzig, 1801. [DOI](https://doi.org/10.5479/sil.324926.39088000932822)
 - **[SOTA / Recent]** Smith, A. *The $2^\infty$-Selmer groups, $2^\infty$-class groups, and heuristics for real quadratic fields.* Inventiones mathematicae, 2021.
-- **[Foundational]** Cohen, H., and Lenstra, H.W. *Heuristics on class groups of number fields.* Lecture Notes in Mathematics, vol 1068, Springer, 1984.
+- **[Foundational]** Cohen, H., and Lenstra, H.W. *Heuristics on class groups of number fields.* Lecture Notes in Mathematics, vol 1068, Springer, 1984. [DOI](https://doi.org/10.1007/bfb0099440)
 - **[Survey]** Hooley, C. *On the Pellian equation and the class number of indefinite binary quadratic forms.* Journal für die reine und angewandte Mathematik, 1984. [DOI](https://doi.org/10.1515/crll.1984.353.98)
 
 ## 10. Worked Example / Concrete Special Case

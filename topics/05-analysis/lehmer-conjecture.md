@@ -4,10 +4,11 @@ title: "Lehmer Conjecture"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Lehmer Conjecture
@@ -99,13 +100,15 @@ Wanted: the same constant uniformly in $d$ for *reciprocal* polynomials with no 
 
 The precise missing step: an auxiliary construction that, for a reciprocal $f$ of large degree $d$ with $M(f)$ close to $1$, produces a nonzero integer of absolute value $<1$ — i.e. an unconditional non-vanishing/resultant argument that survives the symmetry $f(x)=x^df(1/x)$. Equivalently, one needs $\Omega(d)$ independent arithmetic constraints on the conjugates rather than the $\Theta(d/\log d)$ prime-power constraints the Frobenius method supplies.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Slope/Arakelov methods after Dimitrov.** Groups around Dimitrov, Habegger, and Bost's school are testing whether the Bost slope inequality plus the Chudnovsky–Dubinin capacity transfer can be pushed from the house to the full Mahler measure. Partial transfer results for Salem numbers with bounded numbers of conjugates off the circle exist *(frontier — verify)*.
 - **Dynamical and $p$-adic equidistribution.** Fili, Pottmeyer, Petsche and collaborators pursue Lehmer-type gaps for heights attached to non-archimedean dynamical systems and for fields with small ramification (e.g. $\mathbb{Q}^{tr}$, totally $p$-adic fields), where sharp constants are sometimes obtainable.
 - **Computation.** Extensions of Mossinghoff–Rhin–Wu integer-transfinite-diameter and LLL-based searches now certify the $M<1.3$ window for degrees somewhat beyond 44 *(frontier — verify)*; the constant $\lambda_L$ remains unbeaten in searches over $\sim 10^{11}$ candidate polynomials.
 - **Geometric shadows.** Because $\lambda_L$ is the smallest known Salem number, it appears as the conjectural minimum of: dilatations of pseudo-Anosov maps on small-genus surfaces (Hironaka, Lanneau–Thiffeault), growth rates of hyperbolic Coxeter groups, and lengths of short geodesics on arithmetic hyperbolic 2- and 3-orbifolds (Neumann–Reid; Chinburg–Friedman). Progress in these areas is a testing ground for the conjecture's plausibility.
 - **Higher-dimensional analogues.** Elliptic and abelian Lehmer problems (Laurent for CM curves; Masser; David–Hindry; Galateau–Mahé) continue to yield Dobrowolski-strength bounds, and are the setting where the strongest recent structural theorems appear.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dixit et al. (2026) on *On points of small height in infinite extensions* ([DOI](https://doi.org/10.2422/2036-2145.202511_008)).
 
 ## 8. Future Work
 
@@ -130,6 +133,7 @@ The precise missing step: an auxiliary construction that, for a reciprocal $f$ o
 - **[Survey]** C. J. Smyth. *The Mahler measure of algebraic numbers: a survey.* In *Number Theory and Polynomials*, LMS Lecture Note Series 352, Cambridge University Press, 2008, 322–349. [DOI](https://doi.org/10.1017/cbo9780511721274.021)
 - **[Survey]** E. Ghate, E. Hironaka. *The arithmetic and geometry of Salem numbers.* Bulletin of the American Mathematical Society **38** (2001), 293–314. [DOI](https://doi.org/10.1090/s0273-0979-01-00902-8)
 - **[Book]** P. Borwein. *Computational Excursions in Analysis and Number Theory.* CMS Books in Mathematics, Springer, 2002. [DOI](https://doi.org/10.1007/978-0-387-21652-2)
+- **[SOTA]** Anup Biswanath Dixit, Sushant Kala. *On points of small height in infinite extensions.* 2026. — [DOI](https://doi.org/10.2422/2036-2145.202511_008)
 
 ## 10. Worked Example / Concrete Special Case
 

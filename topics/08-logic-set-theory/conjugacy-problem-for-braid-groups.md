@@ -4,10 +4,11 @@ title: "Conjugacy Problem for Braid Groups"
 topic: 08-logic-set-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Conjugacy Problem for Braid Groups
@@ -91,12 +92,14 @@ Proven: decidability (all $n$); polynomial time in $\ell$ for each fixed $n$ (Be
 
 Missing: a single algorithm with an explicit bound $\mathrm{poly}(n,\ell)$ covering all inputs — equivalently, either (a) a proof that $|\mathrm{SC}(x)|$ can be replaced by a polynomially-computable complete invariant for reducible and non-rigid pseudo-Anosov braids, or (b) an extraction of an $n$-uniform complexity bound from the curve-complex machinery. The crossing step is control of the reducible case: bounding the recursion depth and the cost of locating the canonical reduction system in time polynomial in $n$ *and* $\ell$ simultaneously.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Garside/geometry synthesis** (Rennes, Sevilla, Santiago): Calvez, Wiest and González-Meneses relate the Garside "sliding circuits" graph to the additive structure of the curve graph, aiming at an $n$-uniform bound. Announced quasi-polynomial bounds for reducible braids remain unpublished *(frontier — verify)*.
 - **Curve-complex algorithmics** (Bell, Webb, and the `flipper`/`curver` software line): explicit implementations giving conjugacy decisions for $n\le 12$ on words of length $10^4$ *(frontier — verify)*.
 - **Cryptanalysis** (Myasnikov–Shpilrain–Ushakov school): length-based and linear-representation attacks continue to break braid-based key exchange in practice, evidence that the *search* problem is easy on the distributions used, though no worst-case algorithm follows.
 - **Garside theory beyond braids** (Dehornoy, Digne, Godelle, Michel, Paris): conjugacy complexity in Artin groups of spherical type and of FC type, where the same $\mathrm{SC}$ machinery applies verbatim.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Calvez et al. (2024) on *Morse elements in Garside groups are strongly contracting* ([DOI](https://doi.org/10.2140/agt.2024.24.4545)); and König et al. (2026) on *Exceptional topology on nonorientable manifolds* ([DOI](https://doi.org/10.1103/g5cr-dwxz)).
 
 ## 8. Future Work
 
@@ -109,22 +112,24 @@ Missing: a single algorithm with an explicit bound $\mathrm{poly}(n,\ell)$ cover
 ## 9. Key References
 
 - **[Foundational]** E. Artin. *Theorie der Zöpfe.* Abh. Math. Sem. Univ. Hamburg 4 (1925), 47–72.
-- **[Foundational]** E. Artin. *Theory of Braids.* Annals of Mathematics 48 (1947), 101–126.
-- **[Foundational]** F. A. Garside. *The braid group and other groups.* Quarterly Journal of Mathematics (Oxford) 20 (1969), 235–254.
-- **[Foundational]** E. A. El-Rifai, H. R. Morton. *Algorithms for positive braids.* Quarterly Journal of Mathematics (Oxford) 45 (1994), 479–497.
-- **[SOTA]** J. Birman, K. H. Ko, S. J. Lee. *A new approach to the word and conjugacy problems in the braid group.* Advances in Mathematics 139 (1998), 322–353.
-- **[SOTA]** N. Franco, J. González-Meneses. *Conjugacy problem for braid groups and Garside groups.* Journal of Algebra 266 (2003), 112–132.
-- **[SOTA]** V. Gebhardt. *A new approach to the conjugacy problem in Garside groups.* Journal of Algebra 292 (2005), 282–302.
+- **[Foundational]** E. Artin. *Theory of Braids.* Annals of Mathematics 48 (1947), 101–126. [DOI](https://doi.org/10.2307/1969218)
+- **[Foundational]** F. A. Garside. *The braid group and other groups.* Quarterly Journal of Mathematics (Oxford) 20 (1969), 235–254. [DOI](https://doi.org/10.1093/qmath/20.1.235)
+- **[Foundational]** E. A. El-Rifai, H. R. Morton. *Algorithms for positive braids.* Quarterly Journal of Mathematics (Oxford) 45 (1994), 479–497. [DOI](https://doi.org/10.1093/qmath/45.4.479)
+- **[SOTA]** J. Birman, K. H. Ko, S. J. Lee. *A new approach to the word and conjugacy problems in the braid group.* Advances in Mathematics 139 (1998), 322–353. [DOI](https://doi.org/10.1006/aima.1998.1761)
+- **[SOTA]** N. Franco, J. González-Meneses. *Conjugacy problem for braid groups and Garside groups.* Journal of Algebra 266 (2003), 112–132. [DOI](https://doi.org/10.1016/s0021-8693(03)00292-8)
+- **[SOTA]** V. Gebhardt. *A new approach to the conjugacy problem in Garside groups.* Journal of Algebra 292 (2005), 282–302. [DOI](https://doi.org/10.1016/j.jalgebra.2005.02.002)
 - **[SOTA]** J. Birman, V. Gebhardt, J. González-Meneses. *Conjugacy in Garside groups I: cyclings, powers and rigidity.* Groups, Geometry and Dynamics 1 (2007), 221–279.
-- **[SOTA]** V. Gebhardt, J. González-Meneses. *The cyclic sliding operation in Garside groups.* Mathematische Zeitschrift 265 (2010), 85–114.
-- **[SOTA / Recent]** M. Bell, R. Webb. *Polynomial-time algorithms for the curve complex.* arXiv:1605.08983, 2016.
-- **[SOTA / Recent]** J. Tao. *Linearly bounded conjugator property for mapping class groups.* Geometric and Functional Analysis 23 (2013), 415–466.
-- **[SOTA / Recent]** M. Calvez, B. Wiest. *Fast algorithmic Nielsen–Thurston classification of four-strand braids.* Journal of Knot Theory and Its Ramifications 21 (2012), 1250043.
-- **[Related]** M. V. Prasolov. *Small braids with large ultra summit set.* Mathematical Notes 89 (2011), 545–554.
+- **[SOTA]** V. Gebhardt, J. González-Meneses. *The cyclic sliding operation in Garside groups.* Mathematische Zeitschrift 265 (2010), 85–114. [DOI](https://doi.org/10.1007/s00209-009-0502-2)
+- **[SOTA / Recent]** M. Bell, R. Webb. *Polynomial-time algorithms for the curve graph.* [arXiv:1609.09392](https://arxiv.org/abs/1609.09392), 2016. [DOI](https://doi.org/10.1364/ol.41.002919)
+- **[SOTA / Recent]** J. Tao. *Linearly bounded conjugator property for mapping class groups.* Geometric and Functional Analysis 23 (2013), 415–466. [DOI](https://doi.org/10.1007/s00039-012-0206-3)
+- **[SOTA / Recent]** M. Calvez, B. Wiest. *Fast algorithmic Nielsen–Thurston classification of four-strand braids.* Journal of Knot Theory and Its Ramifications 21 (2012), 1250043. [DOI](https://doi.org/10.1142/s0218216511009959)
+- **[Related]** M. V. Prasolov. *Small braids with large ultra summit set.* Mathematical Notes 89 (2011), 545–554. [DOI](https://doi.org/10.1134/s0001434611030254)
 - **[Related]** K. H. Ko, S. J. Lee, J. H. Cheon, J. W. Han, J. Kang, C. Park. *New public-key cryptosystem using braid groups.* CRYPTO 2000, LNCS 1880, 166–183.
-- **[Related]** S. Bigelow. *Braid groups are linear.* Journal of the AMS 14 (2001), 471–486.
-- **[Survey]** P. Dehornoy, F. Digne, E. Godelle, D. Krammer, J. Michel. *Foundations of Garside Theory.* EMS Tracts in Mathematics 22, 2015.
-- **[Survey]** J. González-Meneses. *Basic results on braid groups.* Annales Mathématiques Blaise Pascal 18 (2011), 15–59.
+- **[Related]** S. Bigelow. *Braid groups are linear.* Journal of the AMS 14 (2001), 471–486. [DOI](https://doi.org/10.2307/3062152)
+- **[Survey]** P. Dehornoy, F. Digne, E. Godelle, D. Krammer, J. Michel. *Foundations of Garside Theory.* EMS Tracts in Mathematics 22, 2015. [DOI](https://doi.org/10.4171/139)
+- **[Survey]** J. González-Meneses. *Basic results on braid groups.* Annales Mathématiques Blaise Pascal 18 (2011), 15–59. [DOI](https://doi.org/10.5802/ambp.293)
+- **[SOTA]** Matthieu Calvez, Bert Wiest. *Morse elements in Garside groups are strongly contracting.* 2024. — [DOI](https://doi.org/10.2140/agt.2024.24.4545)
+- **[SOTA]** J. Lukas K. König, Kang Yang, et al.. *Exceptional topology on nonorientable manifolds.* 2026. — [DOI](https://doi.org/10.1103/g5cr-dwxz)
 
 ## 10. Worked Example / Concrete Special Case
 

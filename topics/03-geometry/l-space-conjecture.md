@@ -4,10 +4,11 @@ title: "L-space Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # L-space Conjecture
@@ -85,13 +86,15 @@ Missing: **every implication for hyperbolic $Y$**. Concretely, the three open st
 
 The sharpest formulation of the barrier: for a hyperbolic $M$ with torus boundary, prove $\mathcal{L}^\circ(M)=\mathrm{Sl}(\partial M)\setminus\mathcal{CTF}(M)$. All known proofs of this identity use a Seifert or graph structure to enumerate slopes; no argument survives when the JSJ decomposition is trivial and the piece is hyperbolic.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Immersed-curve program** (Hanselman, J. Rasmussen, Watson; Princeton/Cambridge/Sherbrooke–Glasgow): extend the L-space gluing theorem to a "foliation gluing theorem" and a "LO gluing theorem", making all three slope sets computable from curve data.
 - **Foliation construction from Heegaard splittings** — building CTFs on manifolds of Heegaard genus $2$ and on branched covers, e.g. work of Krishna and collaborators on taut foliations of surgeries on knots. *(frontier — verify)*
 - **Instanton/SU(2) route** (Kronheimer–Mrowka circle, Baldwin–Sivek, Zentner): $SU(2)$-abelian and $\widetilde{PSL_2\mathbb{R}}$ representation varieties as a bridge, using $I^\natural$ and the conjectural $\widehat{HF}\cong I^\\#$ isomorphism.
 - **Computational frontier**: extending Dunfield-style census verification into the $\ge 10$-tetrahedron range and to non-census surgeries; ongoing SnapPy/Regina work. *(frontier — verify)*
 - **Skepticism**: several researchers publicly regard the LO clause as the likeliest to fail, and search programs targeting non-LO non-L-spaces among $2$-bridge and branched-cover families are active. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Boyer et al. (2026) on *Slope detection and toroidal 3-manifolds* ([DOI](https://doi.org/10.1016/j.aim.2026.110956)); and Boyer et al. (2024) on *Order-detection of slopes on the boundaries of knot manifolds* ([DOI](https://doi.org/10.4171/ggd/784)).
 
 ## 8. Future Work
 
@@ -117,7 +120,9 @@ The sharpest formulation of the barrier: for a hyperbolic $M$ with torus boundar
 - **[Regularity]** J. Bowden. *Approximating $C^0$-foliations by contact structures.* Geometric and Functional Analysis 26 (2016), 1255–1296. [DOI](https://doi.org/10.1007/s00039-016-0387-2)
 - **[Regularity]** W. Kazez, R. Roberts. *$C^0$ approximations of foliations.* Geometry & Topology 21 (2017), 3601–3657.
 - **[Survey]** A. Juhász. *A survey of Heegaard Floer homology.* In *New Ideas in Low Dimensional Topology*, World Scientific, 2015, 237–296. [DOI](https://doi.org/10.1142/9789814630627_0007)
-- **[Survey]** A. Clay, D. Rolfsen. *Ordered Groups and Topology.* Graduate Studies in Mathematics 176, American Mathematical Society, 2016.
+- **[Survey]** A. Clay, D. Rolfsen. *Ordered Groups and Topology.* Graduate Studies in Mathematics 176, American Mathematical Society, 2016. [DOI](https://doi.org/10.1090/gsm/176)
+- **[SOTA]** Steven Boyer, C. McA. Gordon, Ying Hu. *Slope detection and toroidal 3-manifolds.* 2026. — [DOI](https://doi.org/10.1016/j.aim.2026.110956)
+- **[SOTA]** Steven Boyer, Adam Clay. *Order-detection of slopes on the boundaries of knot manifolds.* 2024. — [DOI](https://doi.org/10.4171/ggd/784)
 
 ## 10. Worked Example / Concrete Special Case
 

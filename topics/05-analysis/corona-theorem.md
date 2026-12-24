@@ -4,10 +4,11 @@ title: "Corona Theorem"
 topic: 05-analysis
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Corona Theorem
@@ -132,7 +133,7 @@ Equivalently: is the Toeplitz-corona (positivity of the operator matrix $[\,(\su
 - **[SOTA / Several variables]** Ş. Costea, E. T. Sawyer and B. D. Wick. *The corona theorem for the Drury–Arveson Hardy space and other holomorphic Besov–Sobolev spaces on the unit ball in $\mathbb{C}^n$.* Analysis & PDE **4** (2011), 499–550. [DOI](https://doi.org/10.2140/apde.2011.4.499)
 - **[Constants / Ideals]** S. Treil. *Estimates in the corona theorem and ideals of $H^\infty$: a problem of T. Wolff.* Journal d'Analyse Mathématique **87** (2002), 481–495.
 - **[Operator corona]** S. Treil. *Angles between co-invariant subspaces, and the operator corona problem. The Szőkefalvi-Nagy problem.* Soviet Math. Doklady **38** (1989).
-- **[Survey]** R. G. Douglas, S. G. Krantz, E. T. Sawyer, S. Treil, B. D. Wick (eds.). *The Corona Problem: Connections Between Operator Theory, Function Theory, and Geometry.* Fields Institute Communications 72, Springer, 2014.
+- **[Survey]** R. G. Douglas, S. G. Krantz, E. T. Sawyer, S. Treil, B. D. Wick (eds.). *The Corona Problem: Connections Between Operator Theory, Function Theory, and Geometry.* Fields Institute Communications 72, Springer, 2014. [DOI](https://doi.org/10.1007/978-1-4939-1255-1)
 
 ## 10. Worked Example / Concrete Special Case
 

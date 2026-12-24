@@ -4,10 +4,11 @@ title: "Bernstein Problem for Minimal Graphs in Higher Codimension"
 topic: 03-geometry
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bernstein Problem for Minimal Graphs in Higher Codimension
@@ -97,12 +98,14 @@ Everything in $3 \le \beta_0 < 9$ is unknown. The sharp threshold $\beta^\ast \i
 
 Additionally, all counterexamples are only Lipschitz. Whether a **smooth** entire non-affine minimal graph exists for any $m \ge 2$ is open — a positive answer would need a genuinely new construction, since cones are the only known source.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **MPI Leipzig (J. Jost, R. Assimos and collaborators).** Geometry of maximum principles on Grassmannians; the goal is a sharp description of the largest subset of $\mathbf{G}_{n,m}$ supporting a Liouville theorem, with codimension 2 as the target case.
 - **Fudan University (Y. L. Xin, L. Yang, Q. Ding).** Slope-threshold improvements, curvature estimates for minimal submanifolds of higher codimension, and structure of Lawson–Osserman-type cones and their smoothing by minimal graphs. *(frontier — verify)* Work extending Lawson–Osserman cones to broader classes of $(n,m)$ and analysing which cones bound entire graphs.
 - **Mean curvature flow school (M.-T. Wang, Columbia; K. Smoczyk, Hannover; M.-P. Tsui).** Preservation of area-decreasing and related two-convexity conditions along graphical MCF; curvature decay estimates yielding Bernstein statements under conditions weaker than $\lambda_i\lambda_j<1$.
 - **Special holonomy / calibrated geometry.** Special Lagrangian graphs ($m=n$) form a tractable sub-case: entire special Lagrangian graphs with convex potential are governed by the Hessian equation $\sum \arctan\lambda_i = c$, where Yuan's Bernstein theorem applies. Transferring these convexity mechanisms to general codimension is an active line. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chodosh et al. (2024) on *Stable minimal hypersurfaces in \mathbf{R}^4* ([DOI](https://doi.org/10.4310/acta.2024.v233.n1.a1)); and Chodosh et al. (2026) on *Stable minimal hypersurfaces in \mathbf{R}^5* ([DOI](https://doi.org/10.4007/annals.2026.204.1.5)).
 
 ## 8. Future Work
 
@@ -116,21 +119,23 @@ Additionally, all counterexamples are only Lipschitz. Whether a **smooth** entir
 
 - **[Foundational]** S. Bernstein. *Sur un théorème de géométrie et ses applications aux équations aux dérivées partielles du type elliptique.* Comm. Soc. Math. Kharkov, 15 (1915–17), 38–45.
 - **[Foundational]** E. De Giorgi. *Una estensione del teorema di Bernstein.* Ann. Scuola Norm. Sup. Pisa, 19 (1965), 79–85.
-- **[Foundational]** J. Simons. *Minimal varieties in Riemannian manifolds.* Annals of Mathematics, 88 (1968), 62–105.
-- **[Foundational]** E. Bombieri, E. De Giorgi, E. Giusti. *Minimal cones and the Bernstein problem.* Inventiones Mathematicae, 7 (1969), 243–268.
-- **[Foundational]** H. B. Lawson, R. Osserman. *Non-existence, non-uniqueness and irregularity of solutions to the minimal surface system.* Acta Mathematica, 139 (1977), 1–17.
+- **[Foundational]** J. Simons. *Minimal varieties in Riemannian manifolds.* Annals of Mathematics, 88 (1968), 62–105. [DOI](https://doi.org/10.2307/1970556)
+- **[Foundational]** E. Bombieri, E. De Giorgi, E. Giusti. *Minimal cones and the Bernstein problem.* Inventiones Mathematicae, 7 (1969), 243–268. [DOI](https://doi.org/10.1007/bf01404309)
+- **[Foundational]** H. B. Lawson, R. Osserman. *Non-existence, non-uniqueness and irregularity of solutions to the minimal surface system.* Acta Mathematica, 139 (1977), 1–17. [DOI](https://doi.org/10.1007/bf02392232)
 - **[Foundational]** S. S. Chern, R. Osserman. *Complete minimal surfaces in Euclidean $n$-space.* Journal d'Analyse Mathématique, 19 (1967), 15–34.
-- **[Foundational]** S. Hildebrandt, J. Jost, K.-O. Widman. *Harmonic mappings and minimal submanifolds.* Inventiones Mathematicae, 62 (1980), 269–298.
-- **[SOTA]** J. Jost, Y. L. Xin. *Bernstein type theorems for higher codimension.* Calculus of Variations and PDE, 9 (1999), 277–296.
-- **[SOTA]** M.-T. Wang. *On graphic Bernstein type results in higher codimension.* Transactions of the AMS, 355 (2003), 265–271.
-- **[SOTA]** M.-T. Wang. *Long-time existence and convergence of graphic mean curvature flow in arbitrary codimension.* Inventiones Mathematicae, 148 (2002), 525–543.
+- **[Foundational]** S. Hildebrandt, J. Jost, K.-O. Widman. *Harmonic mappings and minimal submanifolds.* Inventiones Mathematicae, 62 (1980), 269–298. [DOI](https://doi.org/10.1007/bf01389161)
+- **[SOTA]** J. Jost, Y. L. Xin. *Bernstein type theorems for higher codimension.* Calculus of Variations and PDE, 9 (1999), 277–296. [DOI](https://doi.org/10.1007/s005260050142)
+- **[SOTA]** M.-T. Wang. *On graphic Bernstein type results in higher codimension.* Transactions of the AMS, 355 (2003), 265–271. [DOI](https://doi.org/10.1090/s0002-9947-02-03108-2)
+- **[SOTA]** M.-T. Wang. *Long-time existence and convergence of graphic mean curvature flow in arbitrary codimension.* Inventiones Mathematicae, 148 (2002), 525–543. [DOI](https://doi.org/10.1007/s002220100201)
 - **[SOTA]** J. Jost, Y. L. Xin, L. Yang. *The regularity of harmonic maps into spheres and applications to Bernstein problems.* Journal of Differential Geometry, 90 (2012), 131–176.
-- **[SOTA / Recent]** J. Jost, Y. L. Xin, L. Yang. *The Gauss image of entire graphs of higher codimension and Bernstein type theorems.* Calculus of Variations and PDE, 47 (2013), 711–737.
+- **[SOTA / Recent]** J. Jost, Y. L. Xin, L. Yang. *The Gauss image of entire graphs of higher codimension and Bernstein type theorems.* Calculus of Variations and PDE, 47 (2013), 711–737. [DOI](https://doi.org/10.1007/s00526-012-0533-0)
 - **[Recent]** R. Assimos, J. Jost. *The geometry of maximum principles and a Bernstein theorem in codimension 2.* arXiv:1811.09869.
-- **[Related]** D. Fischer-Colbrie. *Some rigidity theorems for minimal submanifolds of the sphere.* Acta Mathematica, 145 (1980), 29–46.
-- **[Related]** K. Ecker, G. Huisken. *A Bernstein result for minimal graphs of controlled growth.* Journal of Differential Geometry, 31 (1990), 397–400.
-- **[Survey]** Y. L. Xin. *Minimal Submanifolds and Related Topics.* World Scientific, 2003 (2nd ed. 2018).
+- **[Related]** D. Fischer-Colbrie. *Some rigidity theorems for minimal submanifolds of the sphere.* Acta Mathematica, 145 (1980), 29–46. [DOI](https://doi.org/10.1007/bf02414184)
+- **[Related]** K. Ecker, G. Huisken. *A Bernstein result for minimal graphs of controlled growth.* Journal of Differential Geometry, 31 (1990), 397–400. [DOI](https://doi.org/10.4310/jdg/1214444320)
+- **[Survey]** Y. L. Xin. *Minimal Submanifolds and Related Topics.* World Scientific, 2003 (2nd ed. 2018). [DOI](https://doi.org/10.1142/10880)
 - **[Survey]** R. Osserman. *A Survey of Minimal Surfaces.* Dover, 1986.
+- **[SOTA]** Otis Chodosh, Chao Li. *Stable minimal hypersurfaces in \mathbf{R}^4.* 2024. — [DOI](https://doi.org/10.4310/acta.2024.v233.n1.a1)
+- **[SOTA]** Otis Chodosh, Chao Li, et al.. *Stable minimal hypersurfaces in \mathbf{R}^5.* 2026. — [DOI](https://doi.org/10.4007/annals.2026.204.1.5)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Charney-Davis Conjecture"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Charney-Davis Conjecture
@@ -96,13 +97,15 @@ The precise missing step is a **certificate for $\gamma_e \ge 0$ intrinsic to th
 
 Neither has been produced in any dimension $\ge 5$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Gal's conjecture as the working target.** Most current activity aims at $\gamma_i \ge 0$ rather than the single inequality $\gamma_e \ge 0$, on the grounds that the stronger statement has better inductive behaviour under joins, edge subdivisions and connected sums.
 - **Anisotropy / characteristic-$p$ methods.** Following Adiprasito's Lefschetz machinery and the Papadakis–Petrotou anisotropy results for spheres, several groups have tried to adapt biased-pairing arguments to flag complexes. No published derivation of Charney–Davis from anisotropy exists. *(frontier — verify)*
 - **Extremal/enumerative attacks.** Work on lower-bound theorems for flag spheres (Nevo–Petersen, Adamaszek, Zheng and collaborators) narrows the shape of a hypothetical counterexample by bounding $\gamma_1,\gamma_2$ and by Kruskal–Katona-type constraints among $\gamma_i$.
 - **Geometric group theory.** Davis's school (Ohio State) continues the $\ell^2$-cohomology programme for right-angled Coxeter and Artin groups; the Singer conjecture in dimension 6 is the recognised blocking sub-problem.
 - **Computational search.** Flag-sphere generation with symmetry reduction has been used to scan dimension 5 with small vertex counts; all scans so far are consistent with $\gamma\ge0$. *(frontier — verify; no exhaustive certified census published)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ferroni et al. (2024) on *Examples and counterexamples in Ehrhart theory* ([DOI](https://doi.org/10.4171/emss/86)); and Ferroni et al. (2024) on *Hilbert–Poincaré series of matroid Chow rings and intersection cohomology* ([DOI](https://doi.org/10.1016/j.aim.2024.109733)).
 
 ## 8. Future Work
 
@@ -128,6 +131,8 @@ Neither has been produced in any dimension $\ge 5$.
 - **[Related]** A. Frohmader. *Face vectors of flag complexes.* Israel Journal of Mathematics **164** (2008), 153–164. [DOI](https://doi.org/10.1007/s11856-008-0024-3)
 - **[Related]** N. Aisbett. *Frankl–Füredi–Kalai inequalities on the $\gamma$-vectors of flag nestohedra.* Discrete & Computational Geometry **51** (2014), 323–336. [DOI](https://doi.org/10.1007/s00454-013-9567-0)
 - **[Related]** A. Postnikov, V. Reiner, L. Williams. *Faces of generalized permutohedra.* Documenta Mathematica **13** (2008), 207–273. [DOI](https://doi.org/10.4171/dm/248)
+- **[SOTA]** Luis Ferroni, Akihiro Higashitani. *Examples and counterexamples in Ehrhart theory.* 2024. — [DOI](https://doi.org/10.4171/emss/86)
+- **[SOTA]** Luis Ferroni, Jacob P. Matherne, et al.. *Hilbert–Poincaré series of matroid Chow rings and intersection cohomology.* 2024. — [DOI](https://doi.org/10.1016/j.aim.2024.109733)
 
 ## 10. Worked Example / Concrete Special Case
 

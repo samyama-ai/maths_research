@@ -4,10 +4,11 @@ title: "Normal Moore Space Conjecture"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Normal Moore Space Conjecture
@@ -101,18 +102,18 @@ The lower bound (Fleissner 1982) is "an inner model with a measurable". Everythi
 
 ## 9. Key References
 
-- **[Foundational]** F. B. Jones. *Concerning normal and completely normal spaces.* Bulletin of the American Mathematical Society **43** (1937), 671–677.
-- **[Foundational]** R. H. Bing. *Metrization of topological spaces.* Canadian Journal of Mathematics **3** (1951), 175–186.
-- **[Foundational]** R. W. Heath. *Screenability, pointwise paracompactness, and metrization of Moore spaces.* Canadian Journal of Mathematics **16** (1964), 763–770.
-- **[Key]** W. G. Fleissner. *Normal Moore spaces in the constructible universe.* Proceedings of the American Mathematical Society **46** (1974), 294–298.
+- **[Foundational]** F. B. Jones. *Concerning normal and completely normal spaces.* Bulletin of the American Mathematical Society **43** (1937), 671–677. [DOI](https://doi.org/10.1090/s0002-9904-1937-06622-5)
+- **[Foundational]** R. H. Bing. *Metrization of topological spaces.* Canadian Journal of Mathematics **3** (1951), 175–186. [DOI](https://doi.org/10.4153/cjm-1951-022-3)
+- **[Foundational]** R. W. Heath. *Screenability, pointwise paracompactness, and metrization of Moore spaces.* Canadian Journal of Mathematics **16** (1964), 763–770. [DOI](https://doi.org/10.4153/cjm-1964-073-3)
+- **[Key]** W. G. Fleissner. *Normal Moore spaces in the constructible universe.* Proceedings of the American Mathematical Society **46** (1974), 294–298. [DOI](https://doi.org/10.1090/s0002-9939-1974-0362240-4)
 - **[Key]** F. D. Tall. *Set-theoretic consistency results and topological theorems concerning the normal Moore space conjecture and related problems.* Dissertationes Mathematicae **148** (1977).
-- **[SOTA]** P. J. Nyikos. *A provisional solution to the normal Moore space problem.* Proceedings of the American Mathematical Society **78** (1980), 429–435.
-- **[SOTA]** W. G. Fleissner. *If all normal Moore spaces are metrizable, then there is an inner model with a measurable cardinal.* Transactions of the American Mathematical Society **273** (1982), 365–373.
-- **[SOTA]** W. G. Fleissner. *Normal nonmetrizable Moore space from continuum hypothesis or nonexistence of inner models with measurable cardinals.* Proceedings of the National Academy of Sciences USA **79** (1982), 1371–1372.
-- **[SOTA]** A. Dow, F. D. Tall, W. A. R. Weiss. *New proofs of the consistency of the normal Moore space conjecture I, II.* Topology and its Applications **37** (1990), 33–51 and 115–129.
-- **[Related]** Z. Balogh. *On collectionwise normality of locally compact, normal spaces.* Transactions of the American Mathematical Society **323** (1991), 389–411.
-- **[Survey]** W. G. Fleissner. *The normal Moore space conjecture and large cardinals*, and F. D. Tall, *Normality versus collectionwise normality*, in K. Kunen and J. E. Vaughan (eds.), *Handbook of Set-Theoretic Topology*, North-Holland, 1984.
-- **[Survey]** P. J. Nyikos. *A history of the normal Moore space problem*, in C. E. Aull and R. Lowen (eds.), *Handbook of the History of General Topology*, Vol. 3, Kluwer, 2001.
+- **[SOTA]** P. J. Nyikos. *A provisional solution to the normal Moore space problem.* Proceedings of the American Mathematical Society **78** (1980), 429–435. [DOI](https://doi.org/10.1090/s0002-9939-1980-0553389-4)
+- **[SOTA]** W. G. Fleissner. *If all normal Moore spaces are metrizable, then there is an inner model with a measurable cardinal.* Transactions of the American Mathematical Society **273** (1982), 365–373. [DOI](https://doi.org/10.1090/s0002-9947-1982-0664048-8)
+- **[SOTA]** W. G. Fleissner. *Normal nonmetrizable Moore space from continuum hypothesis or nonexistence of inner models with measurable cardinals.* Proceedings of the National Academy of Sciences USA **79** (1982), 1371–1372. [DOI](https://doi.org/10.1073/pnas.79.4.1371)
+- **[SOTA]** A. Dow, F. D. Tall, W. A. R. Weiss. *New proofs of the consistency of the normal Moore space conjecture I, II.* Topology and its Applications **37** (1990), 33–51 and 115–129. [DOI](https://doi.org/10.1016/0166-8641(90)90056-8)
+- **[Related]** Z. Balogh. *On collectionwise normality of locally compact, normal spaces.* Transactions of the American Mathematical Society **323** (1991), 389–411. [DOI](https://doi.org/10.1090/s0002-9947-1991-0989571-3)
+- **[Survey]** W. G. Fleissner. *The normal Moore space conjecture and large cardinals*, and F. D. Tall, *Normality versus collectionwise normality*, in K. Kunen and J. E. Vaughan (eds.), *Handbook of Set-Theoretic Topology*, North-Holland, 1984. [DOI](https://doi.org/10.1016/b978-0-444-86580-9.50019-7)
+- **[Survey]** P. J. Nyikos. *A history of the normal Moore space problem*, in C. E. Aull and R. Lowen (eds.), *Handbook of the History of General Topology*, Vol. 3, Kluwer, 2001. [DOI](https://doi.org/10.1007/978-94-017-0470-0_7)
 
 ## 10. Worked Example / Concrete Special Case
 

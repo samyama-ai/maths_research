@@ -4,10 +4,11 @@ title: "Reconstruction Conjecture"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Reconstruction Conjecture
@@ -99,13 +100,15 @@ Section 4 gives reconstruction for graphs that are sparse-and-structured (trees,
 
 The precise missing step is a bridge from *all proper induced subgraph counts* to *the isomorphism type*. Formally: given $\mathcal{D}(G)$, Kelly's lemma yields the vector $\bigl(s(F,G)\bigr)_{|V(F)| < n}$; one must show this vector, together with $n$, determines $G$. Equivalently, that no two non-isomorphic $n$-vertex graphs have identical induced-subgraph profiles on all $\le n-1$ vertices. Every known route to that statement either (a) requires knowing one card's embedding into $G$, which the deck does not supply, or (b) requires a counting identity whose coefficient degenerates at $|V(F)| = n$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **$\ell$-deck reconstruction.** Kostochka and West (Illinois) and coauthors ask for the least $\ell$ such that $\mathcal{D}_\ell(G)$ determines $G$ for a class. Known: trees on $n$ vertices are reconstructible from $\mathcal{D}_\ell$ for $\ell \ge (1+o(1))\sqrt{n\log n}$-type thresholds; graphs of maximum degree $k$ from $\mathcal{D}_\ell$ with $\ell$ polynomial in $k$ and $\log n$. *(frontier — verify constants)*
 - **Size reconstruction from small decks.** Groenland, Guggiari and Scott proved the number of edges is determined by $\mathcal{D}_\ell$ for $\ell \ge c\sqrt{n\log n}$ (JGT, 2021), tightening Kelly-type counting well below $n-1$.
 - **Information-theoretic transfer.** Cross-pollination with *trace reconstruction* (reconstructing a string from random subsequences) has imported concentration and complex-analytic tools; groups at Oxford, Cambridge, Illinois and the Rényi Institute pursue this.
 - **Algorithmic/complexity angle.** Refinements of the Kratsch–Hemaspaandra placement of legitimate-deck and preimage-counting problems relative to GI, informed by Babai's quasipolynomial isomorphism algorithm.
 - **Structural sub-classes.** Ongoing work on reconstructibility of chordal graphs, claw-free graphs, and graphs of bounded treewidth. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Johnston et al. (2025) on *Shotgun assembly of random graphs* ([DOI](https://doi.org/10.1007/s00440-025-01380-x)).
 
 ## 8. Future Work
 
@@ -118,23 +121,24 @@ The precise missing step is a bridge from *all proper induced subgraph counts* t
 
 ## 9. Key References
 
-- **[Foundational]** P. J. Kelly. *A congruence theorem for trees.* Pacific Journal of Mathematics, 7 (1957), 961–968.
+- **[Foundational]** P. J. Kelly. *A congruence theorem for trees.* Pacific Journal of Mathematics, 7 (1957), 961–968. [DOI](https://doi.org/10.2140/pjm.1957.7.961)
 - **[Foundational]** S. M. Ulam. *A Collection of Mathematical Problems.* Interscience Publishers, New York, 1960.
 - **[Foundational]** F. Harary. *On the reconstruction of a graph from a collection of subgraphs.* In *Theory of Graphs and its Applications* (M. Fiedler, ed.), Academic Press, 1964, 47–52.
-- **[Foundational]** L. Lovász. *A note on the line reconstruction problem.* Journal of Combinatorial Theory, Series B, 13 (1972), 309–310.
+- **[Foundational]** L. Lovász. *A note on the line reconstruction problem.* Journal of Combinatorial Theory, Series B, 13 (1972), 309–310. [DOI](https://doi.org/10.1016/0095-8956(72)90068-8)
 - **[Foundational]** V. Müller. *The edge reconstruction hypothesis is true for graphs with more than $n\log_2 n$ edges.* Journal of Combinatorial Theory, Series B, 22 (1977), 281–283.
-- **[Counterexamples]** P. K. Stockmeyer. *The falsity of the reconstruction conjecture for tournaments.* Journal of Graph Theory, 1 (1977), 19–25.
+- **[Counterexamples]** P. K. Stockmeyer. *The falsity of the reconstruction conjecture for tournaments.* Journal of Graph Theory, 1 (1977), 19–25. [DOI](https://doi.org/10.1002/jgt.3190010108)
 - **[Counterexamples]** J. Fisher. *A counterexample to the countable version of a conjecture of Ulam.* Journal of Combinatorial Theory, 7 (1969), 364–365.
-- **[SOTA]** B. Bollobás. *Almost every graph has reconstruction number three.* Journal of Graph Theory, 14 (1990), 1–4.
+- **[SOTA]** B. Bollobás. *Almost every graph has reconstruction number three.* Journal of Graph Theory, 14 (1990), 1–4. [DOI](https://doi.org/10.1002/jgt.3190140102)
 - **[SOTA]** B. D. McKay. *Small graphs are reconstructible.* Australasian Journal of Combinatorics, 15 (1997), 123–126.
-- **[SOTA / Recent]** C. Groenland, H. Guggiari, A. Scott. *Size reconstructibility of graphs.* Journal of Graph Theory, 96 (2021), 326–337.
+- **[SOTA / Recent]** C. Groenland, H. Guggiari, A. Scott. *Size reconstructibility of graphs.* Journal of Graph Theory, 96 (2021), 326–337. [DOI](https://doi.org/10.1002/jgt.22616)
 - **[SOTA / Recent]** A. V. Kostochka, D. B. West. *On reconstruction of graphs from the multiset of subgraphs obtained by deleting $\ell$ vertices.* IEEE Transactions on Information Theory, 67 (2021), 3278–3286.
-- **[SOTA / Recent]** H. Spinoza, D. B. West. *Reconstruction from the deck of $k$-vertex induced subgraphs.* Journal of Graph Theory, 90 (2019), 497–522.
-- **[Complexity]** D. Kratsch, L. A. Hemachandra. *On the complexity of graph reconstruction.* Mathematical Systems Theory, 27 (1994), 257–273.
-- **[Complexity]** A. Mansfield. *The relationship between the computational complexities of the legitimate deck and isomorphism problems.* Quarterly Journal of Mathematics, 33 (1982), 345–347.
-- **[Survey]** J. A. Bondy. *A graph reconstructor's manual.* In *Surveys in Combinatorics 1991*, London Math. Soc. Lecture Note Series 166, Cambridge University Press, 1991, 221–252.
+- **[SOTA / Recent]** H. Spinoza, D. B. West. *Reconstruction from the deck of $k$-vertex induced subgraphs.* Journal of Graph Theory, 90 (2019), 497–522. [DOI](https://doi.org/10.1002/jgt.22409)
+- **[Complexity]** D. Kratsch, L. A. Hemachandra. *On the complexity of graph reconstruction.* Mathematical Systems Theory, 27 (1994), 257–273. [DOI](https://doi.org/10.1007/bf01578845)
+- **[Complexity]** A. Mansfield. *The relationship between the computational complexities of the legitimate deck and isomorphism problems.* Quarterly Journal of Mathematics, 33 (1982), 345–347. [DOI](https://doi.org/10.1093/qmath/33.3.345)
+- **[Survey]** J. A. Bondy. *A graph reconstructor's manual.* In *Surveys in Combinatorics 1991*, London Math. Soc. Lecture Note Series 166, Cambridge University Press, 1991, 221–252. [DOI](https://doi.org/10.1017/cbo9780511666216.009)
 - **[Survey]** C. St. J. A. Nash-Williams. *The reconstruction problem.* In *Selected Topics in Graph Theory* (L. W. Beineke, R. J. Wilson, eds.), Academic Press, 1978, 205–236.
 - **[Survey]** J. A. Bondy, R. L. Hemminger. *Graph reconstruction — a survey.* Journal of Graph Theory, 1 (1977), 227–268.
+- **[SOTA]** Tom Johnston, Gal Kronenberg, et al.. *Shotgun assembly of random graphs.* 2025. — [DOI](https://doi.org/10.1007/s00440-025-01380-x)
 
 ## 10. Worked Example / Concrete Special Case
 

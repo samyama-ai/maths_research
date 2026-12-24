@@ -4,10 +4,11 @@ title: "Infinitude of Woodall Primes"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Infinitude of Woodall Primes
@@ -88,7 +89,7 @@ Leading mathematicians suggest that attacking the infinitude of Woodall primes d
 - **[Foundational]** Cunningham, A. J. C., & Woodall, H. J. "Factorisation of $Q = (2^q \mp q)$ and $(q \cdot 2^q \mp 1)$." *Messenger of Mathematics*, 47, 1-38, 1917.
 - **[Foundational]** Riesel, H. "Lucasian Criteria for the Primality of $N=h \cdot 2^n - 1$." *Mathematics of Computation*, 23(108), 869-875, 1969.
 - **[SOTA / Recent]** Keller, W. "New Cullen Primes." *Mathematics of Computation*, 64(212), 1733-1741, 1995.
-- **[Survey]** Guy, R. K. *Unsolved Problems in Number Theory* (3rd ed.). Springer, 2004. (Section A3 covers Mersenne, Fermat, Cullen, and Woodall numbers).
+- **[Survey]** Guy, R. K. *Unsolved Problems in Number Theory* (3rd ed.). Springer, 2004. (Section A3 covers Mersenne, Fermat, Cullen, and Woodall numbers). [DOI](https://doi.org/10.1017/s0025557200178817)
 
 ## 10. Worked Example / Concrete Special Case
 

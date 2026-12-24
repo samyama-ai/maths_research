@@ -4,10 +4,11 @@ title: "Lonely Runner Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Lonely Runner Conjecture
@@ -84,13 +85,15 @@ Proven: the statement for $n \le 6$, plus the universal bound $\delta(V) \ge \fr
 
 Required: closing the **factor-of-two gap** between the trivial threshold $\frac{1}{2n}$ and the conjectured $\frac{1}{n+1}$, uniformly in $n$ and over all speed sets — in particular for the worst-case sets where the $n$ danger arcs are nearly disjoint on average yet the arithmetic structure is not restrictive enough to force a large gap. Concretely: no known method yields a bound of the form $\delta(V) \ge \frac{c}{n}$ with $c > \tfrac12$, for any $c$, for all $n$. Even $c = 0.51$ would be a landmark.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Polyhedral and computational attacks.** The lonely-runner-polyhedra programme of Beck, Hoşten and Schymura recasts $\delta(V) \ge 1/(n+1)$ as feasibility of an explicit polyhedron; groups in Berlin/Magdeburg and San Francisco State continue to push the $n = 7$ case with integer-programming and lattice-reduction certificates. *(frontier — verify)*
 - **Structural/extremal school.** Following Kravitz, work on "barely lonely" and "very lonely" runners aims to classify all $V$ with $\delta(V)$ below $1/n$, in the hope that the hard cases form a thin, describable family (Princeton/Stanford-affiliated combinatorialists).
 - **Analytic school.** Refinements of Tao's approach, seeking a genuine constant-factor improvement over $1/(2n)$ via second-moment methods, sieve-type inclusion–exclusion on correlations, and Bohr-set decompositions of the speed set. No published constant-factor improvement exists. *(frontier — verify)*
 - **Graph-theoretic school.** Barajas–Serra–Perarnau's regular chromatic number of distance graphs, and Goddyn's flow-conjecture connections, remain active in Barcelona (UPC) and Vancouver (SFU).
 - **Variants.** Shifted lonely runner (runners with distinct starting positions), where counterexamples to the naive $1/k$ bound are known, sharpening what is special about the common start; and $\mathbb{F}_p$/function-field analogues.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Perarnau et al. (2025) on *The Lonely Runner Conjecture turns 60* ([DOI](https://doi.org/10.1016/j.cosrev.2025.100798)); and Silver (2026) on *The lonely runner conjecture holds for up to twenty runners: manuscript, Lean 4 verification, and unified archive (v3.0.0)* ([DOI](https://doi.org/10.5281/zenodo.25305946)).
 
 ## 8. Future Work
 
@@ -103,21 +106,23 @@ Required: closing the **factor-of-two gap** between the trivial threshold $\frac
 ## 9. Key References
 
 - **[Foundational]** J. M. Wills. *Zwei Sätze über inhomogene diophantische Approximation von Irrationalzahlen.* Monatshefte für Mathematik 71 (1967), 263–269.
-- **[Foundational]** T. W. Cusick. *View-obstruction problems.* Aequationes Mathematicae 9 (1973), 165–170.
+- **[Foundational]** T. W. Cusick. *View-obstruction problems.* Aequationes Mathematicae 9 (1973), 165–170. [DOI](https://doi.org/10.1007/bf01832623)
 - **[Foundational]** U. Betke, J. M. Wills. *Untere Schranken für zwei diophantische Approximations-Funktionen.* Monatshefte für Mathematik 76 (1972), 214–217.
-- **[Case $n=4$]** T. W. Cusick, C. Pomerance. *View-obstruction problems, III.* Journal of Number Theory 19 (1984), 131–139.
-- **[Naming / flows]** W. Bienia, L. Goddyn, P. Gvozdjak, A. Sebő, M. Tarsi. *Flows, view obstructions, and the lonely runner.* Journal of Combinatorial Theory, Series B 72 (1998), 1–9.
-- **[Case $n=5$]** T. Bohman, R. Holzman, D. Kleitman. *Six lonely runners.* Electronic Journal of Combinatorics 8 (2001), \#R3.
+- **[Case $n=4$]** T. W. Cusick, C. Pomerance. *View-obstruction problems, III.* Journal of Number Theory 19 (1984), 131–139. [DOI](https://doi.org/10.1016/0022-314x(84)90097-0)
+- **[Naming / flows]** W. Bienia, L. Goddyn, P. Gvozdjak, A. Sebő, M. Tarsi. *Flows, view obstructions, and the lonely runner.* Journal of Combinatorial Theory, Series B 72 (1998), 1–9. [DOI](https://doi.org/10.1006/jctb.1997.1770)
+- **[Case $n=5$]** T. Bohman, R. Holzman, D. Kleitman. *Six lonely runners.* Electronic Journal of Combinatorics 8 (2001), \#R3. [DOI](https://doi.org/10.37236/1602)
 - **[Simplification]** J. Renault. *View-obstruction: a shorter proof for 6 lonely runners.* Discrete Mathematics 287 (2004), 93–101.
-- **[Case $n=6$]** J. Barajas, O. Serra. *The lonely runner with seven runners.* Electronic Journal of Combinatorics 15 (2008), \#R48.
-- **[SOTA]** T. Tao. *Some remarks on the lonely runner conjecture.* Contributions to Discrete Mathematics 13 (2018), 1–31.
-- **[SOTA / probabilistic]** S. Czerwiński. *Random runners are very lonely.* Journal of Combinatorial Theory, Series A 119 (2012), 1194–1199.
-- **[Related]** S. Czerwiński, J. Grytczuk. *Invisible runners in finite fields.* Information Processing Letters 108 (2008), 64–67.
-- **[Many runners]** A. Dubickas. *The lonely runner problem for many runners.* Glasnik Matematicki 46 (2011), 25–30.
-- **[Correlations]** G. Perarnau, O. Serra. *Correlation among runners and some results on the lonely runner conjecture.* Electronic Journal of Combinatorics 23 (2016), \#P1.50.
+- **[Case $n=6$]** J. Barajas, O. Serra. *The lonely runner with seven runners.* Electronic Journal of Combinatorics 15 (2008), \#R48. [DOI](https://doi.org/10.37236/772)
+- **[SOTA]** T. Tao. *Some remarks on the lonely runner conjecture.* Contributions to Discrete Mathematics 13 (2018), 1–31. [DOI](https://doi.org/10.55016/ojs/cdm.v13i2.62728)
+- **[SOTA / probabilistic]** S. Czerwiński. *Random runners are very lonely.* Journal of Combinatorial Theory, Series A 119 (2012), 1194–1199. [DOI](https://doi.org/10.1016/j.jcta.2012.02.002)
+- **[Related]** S. Czerwiński, J. Grytczuk. *Invisible runners in finite fields.* Information Processing Letters 108 (2008), 64–67. [DOI](https://doi.org/10.1016/j.ipl.2008.03.019)
+- **[Many runners]** A. Dubickas. *The lonely runner problem for many runners.* Glasnik Matematicki 46 (2011), 25–30. [DOI](https://doi.org/10.3336/gm.46.1.05)
+- **[Correlations]** G. Perarnau, O. Serra. *Correlation among runners and some results on the lonely runner conjecture.* Electronic Journal of Combinatorics 23 (2016), \#P1.50. [DOI](https://doi.org/10.37236/5123)
 - **[Polyhedral]** M. Beck, S. Hoşten, M. Schymura. *Lonely Runner Polyhedra.* Experimental Mathematics 30 (2021), 296–304.
 - **[Structural]** N. Kravitz. *Barely lonely runners and very lonely runners: a refined approach to the Lonely Runner Conjecture.* Combinatorial Theory 1 (2021).
 - **[Related, cubes]** Y. G. Chen, T. W. Cusick. *The view-obstruction problem for $n$-dimensional cubes.* Journal of Number Theory 74 (1999), 126–133.
+- **[SOTA]** Guillem Perarnau, Oriol Serra. *The Lonely Runner Conjecture turns 60.* 2025. — [DOI](https://doi.org/10.1016/j.cosrev.2025.100798)
+- **[SOTA]** David H. Silver. *The lonely runner conjecture holds for up to twenty runners: manuscript, Lean 4 verification, and unified archive (v3.0.0).* 2026. — [DOI](https://doi.org/10.5281/zenodo.25305946)
 
 ## 10. Worked Example / Concrete Special Case
 

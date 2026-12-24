@@ -4,10 +4,11 @@ title: "HOMFLYPT Skein Module Finite Generation"
 topic: 04-topology
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # HOMFLYPT Skein Module Finite Generation
@@ -93,12 +94,14 @@ Proven: finiteness for each $SL_N$-specialisation at generic $q$, plus complete 
 
 The precise missing step is a **generic-$v$ holonomicity theorem**: an interpretation of the HOMFLYPT skein module as the global sections of a holonomic module over a quantisation of a "$GL_\infty$" or Hecke-type character stack, valid with $v$ transcendental rather than $v=q^N$. Equivalently, one needs either (i) a uniform bound $\dim \mathcal{S}_{SL_N}(M)\le C(M)$ independent of $N$ plus a base-change argument, or (ii) a purely skein-theoretic finite spanning set for closed $M$ obtained from a surgery presentation. Neither exists even for a single closed hyperbolic $3$-manifold.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Factorization-homology school** (Edinburgh/Jordan, Hamburg, Zurich, Melbourne): extending the GJS argument beyond $\mathrm{Rep}_q(G)$ to skein categories of Hecke type, using Ben-Zvi–Brochier–Jordan quantum character stacks. The target is a HOMFLYPT-level statement with $v$ generic. *(frontier — verify)*
 - **Elliptic Hall algebra methods** (Morton, Samuelson, and successors): the torus skein algebra structure gives explicit action-of-$SL_2(\mathbb{Z})$ tools for Dehn fillings and torus bundles, the most promising route to explicit finite bases for infinite families. *(frontier — verify)*
 - **Explicit computation programme** (Przytycki school; Bakshi, Ibarra, Montoya-Vega, Mroczkowski; Detcherry, Kalfagianni, Sikora): bases and torsion for Kauffman bracket and Dubrovnik modules of Seifert fibered spaces, with HOMFLYPT analogues attempted for lens spaces $L(p,1)$.
 - **Dimension formulas.** Beyond mere finiteness, the expectation that $\dim \mathcal{S}(M)$ at generic $q$ equals a count attached to the character variety (e.g. the number of irreducible components / an Euler characteristic) is actively tested. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Detcherry et al. (2025) on *Kauffman bracket skein modules of small 3-manifolds* ([DOI](https://doi.org/10.1016/j.aim.2025.110169)); and Costantino et al. (2025) on *STATED SKEIN MODULES OF 3-MANIFOLDS AND TQFT* ([DOI](https://doi.org/10.1017/s1474748024000550)).
 
 ## 8. Future Work
 
@@ -112,7 +115,7 @@ The precise missing step is a **generic-$v$ holonomicity theorem**: an interpret
 
 - **[Foundational]** P. Freyd, D. Yetter, J. Hoste, W. B. R. Lickorish, K. Millett, A. Ocneanu. *A new polynomial invariant of knots and links.* Bull. Amer. Math. Soc. 12 (1985), 239–246. [DOI](https://doi.org/10.2140/pjm.1986.124.295)
 - **[Foundational]** J. H. Przytycki, P. Traczyk. *Invariants of links of Conway type.* Kobe J. Math. 4 (1987), 115–139.
-- **[Foundational]** V. G. Turaev. *The Conway and Kauffman modules of a solid torus.* Zap. Nauchn. Sem. LOMI 167 (1988), 79–89; English transl. J. Soviet Math. 52 (1990), 2799–2805.
+- **[Foundational]** V. G. Turaev. *The Conway and Kauffman modules of a solid torus.* Zap. Nauchn. Sem. LOMI 167 (1988), 79–89; English transl. J. Soviet Math. 52 (1990), 2799–2805. [DOI](https://doi.org/10.1007/bf01099241)
 - **[Foundational]** J. H. Przytycki. *Skein modules of 3-manifolds.* Bull. Polish Acad. Sci. Math. 39 (1991), 91–100.
 - **[Foundational]** J. H. Przytycki. *Skein module of links in a handlebody.* In: Topology '90, de Gruyter, 1992, 315–342. [DOI](https://doi.org/10.1515/9783110857726.315)
 - **[Structural]** J. Hoste, J. H. Przytycki. *The Kauffman bracket skein module of $S^1\times S^2$.* Math. Z. 220 (1995), 65–73.
@@ -123,9 +126,11 @@ The precise missing step is a **generic-$v$ holonomicity theorem**: an interpret
 - **[SOTA]** S. Gunningham, D. Jordan, P. Safronov. *The finiteness conjecture for skein modules.* Invent. Math. 223 (2021), 301–545. [DOI](https://doi.org/10.1007/s00222-022-01167-0)
 - **[SOTA]** H. Morton, P. Samuelson. *The HOMFLYPT skein algebra of the torus and the elliptic Hall algebra.* Duke Math. J. 166 (2017), 801–854. [DOI](https://doi.org/10.1215/00127094-3718881)
 - **[SOTA]** R. Detcherry, M. Wolff. *A basis for the Kauffman bracket skein module of the product of a surface and a circle.* Algebr. Geom. Topol. 21 (2021), 2649–2676. [DOI](https://doi.org/10.2140/agt.2021.21.2959)
-- **[Survey]** J. H. Przytycki. *Fundamentals of Kauffman bracket skein modules.* Kobe J. Math. 16 (1999), 45–66.
+- **[Survey]** J. H. Przytycki. *Fundamentals of Kauffman bracket skein modules.* Kobe J. Math. 16 (1999), 45–66. [arXiv:math/9809113](https://arxiv.org/abs/math/9809113)
 - **[Survey]** T. Ohtsuki (ed.). *Problems on invariants of knots and 3-manifolds.* Geom. Topol. Monogr. 4 (2002).
-- **[Survey]** J. H. Przytycki, R. P. Bakshi, D. Ibarra, G. Montoya-Vega, D. Weeks. *Lectures in Knot Theory: An Exploration of Contemporary Topics.* Springer Universitext, 2024.
+- **[Survey]** J. H. Przytycki, R. P. Bakshi, D. Ibarra, G. Montoya-Vega, D. Weeks. *Lectures in Knot Theory: An Exploration of Contemporary Topics.* Springer Universitext, 2024. [DOI](https://doi.org/10.1007/978-3-031-40044-5)
+- **[SOTA]** Renaud Detcherry, Efstratia Kalfagianni, Adam S. Sikora. *Kauffman bracket skein modules of small 3-manifolds.* 2025. — [DOI](https://doi.org/10.1016/j.aim.2025.110169)
+- **[SOTA]** Francesco Costantino, Thang T. Q. Lê. *STATED SKEIN MODULES OF 3-MANIFOLDS AND TQFT.* 2025. — [DOI](https://doi.org/10.1017/s1474748024000550)
 
 ## 10. Worked Example / Concrete Special Case
 

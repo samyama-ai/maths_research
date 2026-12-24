@@ -4,10 +4,11 @@ title: "Cardinality of the Continuum under Martin's Axiom"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cardinality of the Continuum under Martin's Axiom
@@ -83,13 +84,15 @@ Proven: $\mathrm{MA}$ constrains $\mathfrak c$ to $\{\kappa \text{ regular} : \k
 
 The precise unresolved step for $\mathrm{OCA}$: build a proper (or semi-proper, or finitely-proper-with-side-conditions) forcing iteration $\langle \mathbb{P}_\alpha : \alpha \le \omega_3 \rangle$ that (i) adds $\aleph_3$ reals, (ii) is $\aleph_2$-preserving, and (iii) at every limit stage preserves the "$K_0$-homogeneous uncountable set or countable $K_1$-decomposition" dichotomy for colorings appearing earlier. Requirement (iii) is where every known construction fails: preservation of $\mathrm{OCA}$ under limits is not known to follow from any iterable preservation property. Conversely, a $\mathrm{ZFC}$ proof of $\mathrm{OCA} \Rightarrow \mathfrak{c} = \aleph_2$ would need a coloring on a set of size $\aleph_2$ whose dichotomy encodes a surjection $\omega_2 \to \mathbb{R}$ — no candidate coloring is known.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Side-condition iterations** (Asperó, Mota, and collaborators, Universitat de Barcelona / East Anglia / UNAM): symmetric systems of countable elementary submodels used as finite side conditions, producing fragments of $\mathrm{PFA}$ with $\mathfrak{c} = \aleph_3$ or larger. The programme's stated target is exactly whether $\mathrm{OCA}$ or $\mathrm{BA}$ can be added. *(frontier — verify)*
 - **Todorcevic school** (Toronto / Paris / Belgrade): walks on ordinals, oscillation mappings, and $\rho$-functions used to derive $\aleph_2$-bounds from partition hypotheses; the search continues for a coloring that bounds $\mathfrak{c}$ rather than $\mathfrak{b}$.
 - **Farah, Vignati and collaborators** on $\mathrm{OCA}$-consequences in operator algebras (rigidity of corona algebras) — these results are $\mathfrak c$-agnostic, which is itself evidence that $\mathrm{OCA}$ may not decide $\mathfrak c$.
 - **Forcing axioms and $(*)$** post-Asperó–Schindler: work on whether $(*)$-fragments have ccc analogues; consensus is that they do not, sharpening the ccc/proper divide.
 - **Cardinal-characteristic models** (Goldstern, Kellner, Mejía, Shelah): creature and ultrafilter-limit techniques giving many simultaneously-distinct characteristics with $\mathfrak{c}$ large, which map the outer boundary of what ccc-style axioms can control. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bondt (2024) on *Stationary set preserving forcing, side conditions and games* ([DOI](https://doi.org/10.70675/96e48302z41c0z4326zb5acz52938e06ed0f)); and Guzmán et al. (2024) on *The P-ideal dichotomy, Martin’s axiom and entangled sets* ([DOI](https://doi.org/10.1007/s11856-024-2651-8)).
 
 ## 8. Future Work
 
@@ -101,24 +104,26 @@ The precise unresolved step for $\mathrm{OCA}$: build a proper (or semi-proper, 
 
 ## 9. Key References
 
-- **[Foundational]** D. A. Martin and R. M. Solovay. *Internal Cohen extensions.* Annals of Mathematical Logic 2 (1970), 143–178.
-- **[Foundational]** R. M. Solovay and S. Tennenbaum. *Iterated Cohen extensions and Souslin's problem.* Annals of Mathematics 94 (1971), 201–245.
+- **[Foundational]** D. A. Martin and R. M. Solovay. *Internal Cohen extensions.* Annals of Mathematical Logic 2 (1970), 143–178. [DOI](https://doi.org/10.1016/0003-4843(70)90009-4)
+- **[Foundational]** R. M. Solovay and S. Tennenbaum. *Iterated Cohen extensions and Souslin's problem.* Annals of Mathematics 94 (1971), 201–245. [DOI](https://doi.org/10.2307/1970860)
 - **[Foundational]** J. E. Baumgartner. *All $\aleph_1$-dense sets of reals can be isomorphic.* Fundamenta Mathematicae 79 (1973), 101–106.
 - **[Survey]** D. H. Fremlin. *Consequences of Martin's Axiom.* Cambridge Tracts in Mathematics 84, Cambridge University Press, 1984.
 - **[Textbook]** K. Kunen. *Set Theory.* Studies in Logic 34, College Publications, 2011.
 - **[Foundational]** M. Bell. *On the combinatorial principle $P(\mathfrak c)$.* Fundamenta Mathematicae 114 (1981), 149–157.
 - **[Foundational]** U. Abraham and S. Shelah. *Martin's axiom does not imply that every two $\aleph_1$-dense sets of reals are isomorphic.* Israel Journal of Mathematics 38 (1981), 161–176.
-- **[Foundational]** U. Abraham, M. Rubin, S. Shelah. *On the consistency of some partition theorems for continuous colorings, and the structure of $\aleph_1$-dense real order types.* Annals of Pure and Applied Logic 29 (1985), 123–206.
-- **[Foundational]** S. Todorcevic. *Partition Problems in Topology.* Contemporary Mathematics 84, American Mathematical Society, 1989.
+- **[Foundational]** U. Abraham, M. Rubin, S. Shelah. *On the consistency of some partition theorems for continuous colorings, and the structure of $\aleph_1$-dense real order types.* Annals of Pure and Applied Logic 29 (1985), 123–206. [DOI](https://doi.org/10.1016/0168-0072(84)90024-1)
+- **[Foundational]** S. Todorcevic. *Partition Problems in Topology.* Contemporary Mathematics 84, American Mathematical Society, 1989. [DOI](https://doi.org/10.1090/conm/084)
 - **[Foundational]** S. Todorcevic and B. Veličković. *Martin's axiom and partitions.* Compositio Mathematica 63 (1987), 391–408.
-- **[Foundational]** M. Foreman, M. Magidor, S. Shelah. *Martin's Maximum, saturated ideals, and non-regular ultrafilters. Part I.* Annals of Mathematics 127 (1988), 1–47.
-- **[SOTA]** B. Veličković. *Forcing axioms and stationary sets.* Advances in Mathematics 94 (1992), 256–284.
-- **[SOTA]** J. T. Moore. *Open colorings, the continuum and the second uncountable cardinal.* Proceedings of the American Mathematical Society 130 (2002), 2753–2759.
-- **[SOTA]** J. T. Moore. *Set mapping reflection.* Journal of Mathematical Logic 5 (2005), 87–97.
-- **[SOTA]** D. Asperó and M. A. Mota. *Forcing consequences of PFA together with the continuum large.* Transactions of the American Mathematical Society 367 (2015), 6103–6129.
-- **[SOTA]** D. Asperó and R. Schindler. *Martin's Maximum$^{++}$ implies Woodin's Axiom $(*)$.* Annals of Mathematics 193 (2021), 793–835.
-- **[Survey]** A. Blass. *Combinatorial cardinal characteristics of the continuum.* In: Handbook of Set Theory, Springer, 2010, 395–489.
+- **[Foundational]** M. Foreman, M. Magidor, S. Shelah. *Martin's Maximum, saturated ideals, and non-regular ultrafilters. Part I.* Annals of Mathematics 127 (1988), 1–47. [DOI](https://doi.org/10.2307/1971415)
+- **[SOTA]** B. Veličković. *Forcing axioms and stationary sets.* Advances in Mathematics 94 (1992), 256–284. [DOI](https://doi.org/10.1016/0001-8708(92)90038-m)
+- **[SOTA]** J. T. Moore. *Open colorings, the continuum and the second uncountable cardinal.* Proceedings of the American Mathematical Society 130 (2002), 2753–2759. [DOI](https://doi.org/10.1090/s0002-9939-02-06376-1)
+- **[SOTA]** J. T. Moore. *Set mapping reflection.* Journal of Mathematical Logic 5 (2005), 87–97. [DOI](https://doi.org/10.1142/s0219061305000407)
+- **[SOTA]** D. Asperó and M. A. Mota. *Forcing consequences of PFA together with the continuum large.* Transactions of the American Mathematical Society 367 (2015), 6103–6129. [DOI](https://doi.org/10.1090/s0002-9947-2015-06205-9)
+- **[SOTA]** D. Asperó and R. Schindler. *Martin's Maximum$^{++}$ implies Woodin's Axiom $(*)$.* Annals of Mathematics 193 (2021), 793–835. [DOI](https://doi.org/10.4007/annals.2021.193.3.3)
+- **[Survey]** A. Blass. *Combinatorial cardinal characteristics of the continuum.* In: Handbook of Set Theory, Springer, 2010, 395–489. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_7)
 - **[Survey]** T. Bartoszyński and H. Judah. *Set Theory: On the Structure of the Real Line.* A K Peters, 1995.
+- **[SOTA]** Ben de Bondt. *Stationary set preserving forcing, side conditions and games.* 2024. — [DOI](https://doi.org/10.70675/96e48302z41c0z4326zb5acz52938e06ed0f)
+- **[SOTA]** Osvaldo Guzmán, Stevo B. Todorčević. *The P-ideal dichotomy, Martin’s axiom and entangled sets.* 2024. — [DOI](https://doi.org/10.1007/s11856-024-2651-8)
 
 ## 10. Worked Example / Concrete Special Case
 

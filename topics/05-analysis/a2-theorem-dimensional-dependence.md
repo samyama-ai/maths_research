@@ -4,10 +4,11 @@ title: "Muckenhoupt Weight A-infinity Dimensional Dependence"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Muckenhoupt Weight A-infinity Dimensional Dependence
@@ -90,12 +91,14 @@ The precise missing step is a **dimension-free domination principle**: a decompo
 
 No partial progress exists on either side beyond $n\le 2$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Bellman/martingale school (Toulouse, Purdue, Michigan State, Kent State).** Domelevo–Petermichl and Bañuelos–Osękowski pursue continuous-time sparse domination and dimensionless Bellman functions for the Riesz vector; the martingale model already gives dimension-free weighted estimates, and the open step is transference back to $\mathbb{R}^n$ *(frontier — verify)*.
 - **Matrix and convex-body weights.** Domelevo–Petermichl–Treil–Volberg (2024) showed the *matrix* $A_2$ conjecture fails — the sharp power for matrix weights is $[W]_{A_2}^{3/2}\log[W]_{A_2}$-type rather than linear. This reshaped expectations about how robust linear $A_2$ scaling is, and prompted renewed scrutiny of the scalar dimensional constants.
 - **Sparse-form optimisation.** Groups around Lerner, Lacey, Conde-Alonso and Ombrosi are computing explicit dimensional constants in sparse domination, asking whether the $3^n$ lattice count can be replaced by an $O(n)$ or $O(1)$ family.
 - **Dimension-free harmonic analysis programme.** Bourgain–Mirek–Stein–Wróbel work on dimension-free estimates for maximal functions over convex bodies; the weighted analogue (dimension-free $\|M\|_{L^p(w)}\lesssim [w]_{A_p}^{1/(p-1)}$) is being tested for balls and $\ell^q$ balls *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bu et al. (2026) on *Matrix Weights, Maximal Operators, Calderón–Zygmund Operators, and Besov–Triebel–Lizorkin-Type Spaces — A Survey* ([DOI](https://doi.org/10.4208/ata.2025.deng90.08)); and Domelevo et al. (2026) on *The matrix \mathbf{A}_{2} conjecture fails* ([DOI](https://doi.org/10.1007/s00222-026-01466-w)).
 
 ## 8. Future Work
 
@@ -106,20 +109,22 @@ No partial progress exists on either side beyond $n\le 2$.
 
 ## 9. Key References
 
-- **[Foundational]** B. Muckenhoupt. *Weighted norm inequalities for the Hardy maximal function.* Transactions of the American Mathematical Society **165** (1972), 207–226.
-- **[Foundational]** R. Coifman, C. Fefferman. *Weighted norm inequalities for maximal functions and singular integrals.* Studia Mathematica **51** (1974), 241–250.
-- **[Foundational]** S. M. Buckley. *Estimates for operator norms on weighted spaces and reverse Jensen inequalities.* Transactions of the AMS **340** (1993), 253–272.
+- **[Foundational]** B. Muckenhoupt. *Weighted norm inequalities for the Hardy maximal function.* Transactions of the American Mathematical Society **165** (1972), 207–226. [DOI](https://doi.org/10.1090/s0002-9947-1972-0293384-6)
+- **[Foundational]** R. Coifman, C. Fefferman. *Weighted norm inequalities for maximal functions and singular integrals.* Studia Mathematica **51** (1974), 241–250. [DOI](https://doi.org/10.4064/sm-51-3-241-250)
+- **[Foundational]** S. M. Buckley. *Estimates for operator norms on weighted spaces and reverse Jensen inequalities.* Transactions of the AMS **340** (1993), 253–272. [DOI](https://doi.org/10.1090/s0002-9947-1993-1124164-0)
 - **[Foundational]** E. M. Stein. *Some results in harmonic analysis in $\mathbb{R}^n$ for $n\to\infty$.* Bulletin of the AMS (N.S.) **9** (1983), 71–73.
-- **[SOTA]** T. Hytönen. *The sharp weighted bound for general Calderón–Zygmund operators.* Annals of Mathematics **175** (2012), 1473–1506.
-- **[SOTA]** S. Petermichl. *The sharp bound for the Hilbert transform on weighted Lebesgue spaces in terms of the classical $A_p$ characteristic.* American Journal of Mathematics **129** (2007), 1355–1375.
-- **[SOTA]** S. Petermichl, A. Volberg. *Heating of the Ahlfors–Beurling operator: weakly quasiregular maps on the plane are quasiregular.* Duke Mathematical Journal **112** (2002), 281–305.
+- **[SOTA]** T. Hytönen. *The sharp weighted bound for general Calderón–Zygmund operators.* Annals of Mathematics **175** (2012), 1473–1506. [DOI](https://doi.org/10.4007/annals.2012.175.3.9)
+- **[SOTA]** S. Petermichl. *The sharp bound for the Hilbert transform on weighted Lebesgue spaces in terms of the classical $A_p$ characteristic.* American Journal of Mathematics **129** (2007), 1355–1375. [DOI](https://doi.org/10.1353/ajm.2007.0036)
+- **[SOTA]** S. Petermichl, A. Volberg. *Heating of the Ahlfors–Beurling operator: weakly quasiregular maps on the plane are quasiregular.* Duke Mathematical Journal **112** (2002), 281–305. [DOI](https://doi.org/10.1215/s0012-9074-02-11223-x)
 - **[SOTA]** T. Hytönen, C. Pérez. *Sharp weighted bounds involving $A_\infty$.* Analysis & PDE **6** (2013), 777–818.
 - **[SOTA]** T. Hytönen, C. Pérez, E. Rela. *Sharp reverse Hölder property for $A_\infty$ weights on spaces of homogeneous type.* Journal of Functional Analysis **263** (2012), 3883–3899.
 - **[SOTA]** A. K. Lerner. *A simple proof of the $A_2$ conjecture.* International Mathematics Research Notices **2013**, 3159–3170.
 - **[SOTA]** M. T. Lacey. *An elementary proof of the $A_2$ bound.* Israel Journal of Mathematics **217** (2017), 181–195.
 - **[SOTA / Recent]** K. Domelevo, S. Petermichl, S. Treil, A. Volberg. *The matrix $A_2$ conjecture fails, i.e. $3/2>1$.* Preprint, 2024.
-- **[Survey]** A. K. Lerner, F. Nazarov. *Intuitive dyadic calculus: the basics.* Expositiones Mathematicae **37** (2019), 225–265.
-- **[Survey]** J. Duoandikoetxea. *Fourier Analysis.* Graduate Studies in Mathematics **29**, American Mathematical Society, 2001.
+- **[Survey]** A. K. Lerner, F. Nazarov. *Intuitive dyadic calculus: the basics.* Expositiones Mathematicae **37** (2019), 225–265. [DOI](https://doi.org/10.1016/j.exmath.2018.01.001)
+- **[Survey]** J. Duoandikoetxea. *Fourier Analysis.* Graduate Studies in Mathematics **29**, American Mathematical Society, 2001. [DOI](https://doi.org/10.1090/gsm/029)
+- **[SOTA]** Fan Bu, Dachun Yang, et al.. *Matrix Weights, Maximal Operators, Calderón–Zygmund Operators, and Besov–Triebel–Lizorkin-Type Spaces — A Survey.* 2026. — [DOI](https://doi.org/10.4208/ata.2025.deng90.08)
+- **[SOTA]** Komla Domelevo, Stefanie Petermichl, et al.. *The matrix \mathbf{A}_{2} conjecture fails.* 2026. — [DOI](https://doi.org/10.1007/s00222-026-01466-w)
 
 ## 10. Worked Example / Concrete Special Case
 

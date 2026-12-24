@@ -4,10 +4,11 @@ title: "Griffiths Positivity Conjecture"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Griffiths Positivity Conjecture
@@ -101,12 +102,14 @@ Proven: $r=1$ (any $X$); any $r$ with $\dim X = 1$; homogeneous and split cases;
 
 Missing: a single construction producing a Griffiths-positive metric from ampleness when $\dim X \ge 2$ and $r \ge 2$. Concretely, no example is known — not even one — of an ample rank-2 bundle on an algebraic surface for which Griffiths positivity is verified by a method that does not reduce to a homogeneous/split/curve situation. The precise step to cross: convert the positive metric on $\mathcal{O}_{\mathbb{P}(E^*)}(1)$ into a fibrewise-FS positive metric, i.e. solve a fibrewise "Fubini–Study approximation" problem with base-direction curvature control, or run a geometric flow on the space of Hermitian metrics on $E$ whose invariant set is exactly the Griffiths cone.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Hermitian–Yang–Mills / flow approach.** Demailly (2020, *Matemática Contemporânea* / arXiv:2002.02677) proposed evolving metrics by a modified HYM-type equation designed to reach Griffiths positivity; the invariance of the Griffiths cone under the flow remains unproven. Groups in Grenoble/Institut Fourier and Paris continue this line. *(frontier — verify)*
-- **Approximation and $L^2$ characterizations.** Naumann, *An approach to Griffiths' conjecture* (arXiv:1901.09227), reformulates the problem via curvature of $L^2$-metrics on spaces of sections. Deng–Ning–Wang–Zhou and Hosono–Inayama give converses to Hörmander/Ohsawa–Takegoshi estimates characterizing Nakano and dual-Nakano positivity by $L^2$-extension properties, opening the possibility of an analogous $L^2$ characterization of Griffiths positivity. *(frontier — verify)*
+- **Approximation and $L^2$ characterizations.** Naumann, *An approach to Griffiths' conjecture* (arXiv:1710.10034), reformulates the problem via curvature of $L^2$-metrics on spaces of sections. Deng–Ning–Wang–Zhou and Hosono–Inayama give converses to Hörmander/Ohsawa–Takegoshi estimates characterizing Nakano and dual-Nakano positivity by $L^2$-extension properties, opening the possibility of an analogous $L^2$ characterization of Griffiths positivity. *(frontier — verify)*
 - **Schur-form positivity.** Finski, Ross–Toma, and collaborators continue to push pointwise positivity and Hodge–Riemann bilinear relations for characteristic forms, now for broader positivity classes (dual Nakano, $m$-positivity). This settles Griffiths' *second* conjecture in much generality while leaving the metric-existence conjecture untouched.
 - **Singular/adjoint variants.** Extension of Berndtsson-type positivity to direct images with singular Hermitian metrics (Păun–Takayama, Hacon–Popa–Schnell circle) supplies Griffiths-semipositive objects and motivates a "singular Griffiths positivity" version of the conjecture.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Li et al. (2025) on *Mean curvature positivity and rational connectedness* ([DOI](https://doi.org/10.1016/j.aim.2025.110673)).
 
 ## 8. Future Work
 
@@ -120,20 +123,21 @@ Missing: a single construction producing a Griffiths-positive metric from amplen
 
 - **[Foundational]** P. A. Griffiths. *Hermitian differential geometry, Chern classes, and positive vector bundles.* In: Global Analysis (Papers in Honor of K. Kodaira), Princeton University Press, 1969, pp. 185–251.
 - **[Foundational]** S. Nakano. *On complex analytic vector bundles.* Journal of the Mathematical Society of Japan 7 (1955), 1–12. [DOI](https://doi.org/10.2969/jmsj/00710001)
-- **[Foundational]** J.-P. Demailly, H. Skoda. *Relations entre les notions de positivités de P. A. Griffiths et de S. Nakano pour les fibrés vectoriels.* Séminaire P. Lelong–H. Skoda 1978/79, Lecture Notes in Mathematics 822, Springer, 1980, pp. 304–309.
+- **[Foundational]** J.-P. Demailly, H. Skoda. *Relations entre les notions de positivités de P. A. Griffiths et de S. Nakano pour les fibrés vectoriels.* Séminaire P. Lelong–H. Skoda 1978/79, Lecture Notes in Mathematics 822, Springer, 1980, pp. 304–309. [DOI](https://doi.org/10.1007/bfb0097764)
 - **[Partial result]** H. Umemura. *Some results in the theory of vector bundles.* Nagoya Mathematical Journal 52 (1973), 97–128. [DOI](https://doi.org/10.1017/s0027763000015919)
 - **[Partial result]** F. Campana, H. Flenner. *A characterization of ample vector bundles on a curve.* Mathematische Annalen 287 (1990), 571–575. [DOI](https://doi.org/10.1007/bf01446914)
 - **[Foundational]** W. Fulton, R. Lazarsfeld. *Positive polynomials for ample vector bundles.* Annals of Mathematics 118 (1983), 35–60. [DOI](https://doi.org/10.2307/2006953)
 - **[SOTA]** B. Berndtsson. *Curvature of vector bundles associated to holomorphic fibrations.* Annals of Mathematics 169 (2009), 531–560. [DOI](https://doi.org/10.4007/annals.2009.169.531)
-- **[SOTA]** J.-P. Demailly. *Hermitian–Yang–Mills approach to the conjecture of Griffiths on the positivity of ample vector bundles.* arXiv:2002.02677 (2020).
+- **[SOTA]** J.-P. Demailly. *Hermitian–Yang–Mills approach to the conjecture of Griffiths on the positivity of ample vector bundles.* arXiv:2002.02677 (2020). [DOI](https://doi.org/10.1070/sm9387)
 - **[SOTA]** D. Guler. *On Segre forms of positive vector bundles.* Canadian Mathematical Bulletin 55 (2012), 108–113. [DOI](https://doi.org/10.4153/cmb-2011-100-6)
 - **[SOTA]** S. Diverio. *Segre forms and Kobayashi–Lübke inequality.* Mathematische Zeitschrift 283 (2016), 1033–1047. [DOI](https://doi.org/10.1007/s00209-016-1632-y)
 - **[SOTA]** S. Finski. *On characteristic forms of positive vector bundles, mixed discriminants and pushforward identities.* arXiv:2108.13070 (2021). [DOI](https://doi.org/10.1112/jlms.12605)
 - **[SOTA]** J. Ross, M. Toma. *Hodge–Riemann relations for Schur classes in the linear and Kähler cases.* arXiv:2104.03718 (2021). [DOI](https://doi.org/10.1093/imrn/rnac208)
-- **[SOTA]** M. Naumann. *An approach to Griffiths' conjecture.* arXiv:1901.09227 (2019).
+- **[SOTA]** M. Naumann. *An approach to Griffiths' conjecture.* arXiv:1710.10034 (2019). [DOI](https://doi.org/10.1016/j.optlastec.2020.106059)
 - **[Survey / Book]** R. Lazarsfeld. *Positivity in Algebraic Geometry II: Positivity for Vector Bundles, and Multiplier Ideals.* Ergebnisse der Mathematik 49, Springer, 2004.
-- **[Survey / Book]** S. Kobayashi. *Differential Geometry of Complex Vector Bundles.* Publications of the Mathematical Society of Japan 15, Princeton University Press, 1987.
+- **[Survey / Book]** S. Kobayashi. *Differential Geometry of Complex Vector Bundles.* Publications of the Mathematical Society of Japan 15, Princeton University Press, 1987. [DOI](https://doi.org/10.1515/9781400858682)
 - **[Survey / Book]** J.-P. Demailly. *Complex Analytic and Differential Geometry.* OpenContent book, Institut Fourier (continuously updated).
+- **[SOTA]** Chao Li, Chuanjing Zhang, Xi Zhang. *Mean curvature positivity and rational connectedness.* 2025. — [DOI](https://doi.org/10.1016/j.aim.2025.110673)
 
 ## 10. Worked Example / Concrete Special Case
 

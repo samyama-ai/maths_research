@@ -4,10 +4,11 @@ title: "Nisan–Wigderson Derandomization of AM"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Nisan–Wigderson Derandomization of AM
@@ -106,17 +107,17 @@ which would need a reconstruction procedure that never complements the distingui
 
 ## 9. Key References
 
-- **[Foundational]** N. Nisan and A. Wigderson. *Hardness vs. Randomness.* Journal of Computer and System Sciences, 49(2):149–167, 1994.
+- **[Foundational]** N. Nisan and A. Wigderson. *Hardness vs. Randomness.* Journal of Computer and System Sciences, 49(2):149–167, 1994. [DOI](https://doi.org/10.1016/s0022-0000(05)80043-1)
 - **[Foundational]** L. Babai and S. Moran. *Arthur–Merlin Games: A Randomized Proof System, and a Hierarchy of Complexity Classes.* Journal of Computer and System Sciences, 36(2):254–276, 1988.
-- **[Foundational]** S. Goldwasser and M. Sipser. *Private Coins versus Public Coins in Interactive Proof Systems.* STOC 1986, pp. 59–68.
+- **[Foundational]** S. Goldwasser and M. Sipser. *Private Coins versus Public Coins in Interactive Proof Systems.* STOC 1986, pp. 59–68. [DOI](https://doi.org/10.1145/12130.12137)
 - **[Foundational]** R. Impagliazzo and A. Wigderson. *P = BPP if E Requires Exponential Circuits: Derandomizing the XOR Lemma.* STOC 1997, pp. 220–229.
 - **[SOTA]** A. Klivans and D. van Melkebeek. *Graph Nonisomorphism Has Subexponential Size Proofs Unless the Polynomial-Time Hierarchy Collapses.* SIAM Journal on Computing, 31(5):1501–1526, 2002.
-- **[SOTA]** P. B. Miltersen and N. V. Vinodchandran. *Derandomizing Arthur–Merlin Games Using Hitting Sets.* Computational Complexity, 14(3):256–279, 2005.
-- **[SOTA]** R. Shaltiel and C. Umans. *Pseudorandomness for Approximate Counting and Sampling.* Computational Complexity, 15(4):298–341, 2006.
-- **[SOTA]** R. Shaltiel and C. Umans. *Low-End Uniform Hardness versus Randomness Tradeoffs for AM.* SIAM Journal on Computing, 39(3):1006–1037, 2009.
-- **[SOTA]** D. Gutfreund, R. Shaltiel, A. Ta-Shma. *Uniform Hardness versus Randomness Tradeoffs for Arthur–Merlin Games.* Computational Complexity, 12(3–4):85–130, 2003.
+- **[SOTA]** P. B. Miltersen and N. V. Vinodchandran. *Derandomizing Arthur–Merlin Games Using Hitting Sets.* Computational Complexity, 14(3):256–279, 2005. [DOI](https://doi.org/10.1007/s00037-005-0197-7)
+- **[SOTA]** R. Shaltiel and C. Umans. *Pseudorandomness for Approximate Counting and Sampling.* Computational Complexity, 15(4):298–341, 2006. [DOI](https://doi.org/10.1007/s00037-007-0218-9)
+- **[SOTA]** R. Shaltiel and C. Umans. *Low-End Uniform Hardness versus Randomness Tradeoffs for AM.* SIAM Journal on Computing, 39(3):1006–1037, 2009. [DOI](https://doi.org/10.1137/070698348)
+- **[SOTA]** D. Gutfreund, R. Shaltiel, A. Ta-Shma. *Uniform Hardness versus Randomness Tradeoffs for Arthur–Merlin Games.* Computational Complexity, 12(3–4):85–130, 2003. [DOI](https://doi.org/10.1007/s00037-003-0178-7)
 - **[SOTA]** B. Aydınlıoğlu and D. van Melkebeek. *Nondeterministic Circuit Lower Bounds from Mildly Derandomizing Arthur–Merlin Games.* Computational Complexity, 26(1):79–118, 2017.
-- **[SOTA]** V. Kabanets, R. Impagliazzo, A. Wigderson. *In Search of an Easy Witness: Exponential Time vs. Probabilistic Polynomial Time.* Journal of Computer and System Sciences, 65(4):672–694, 2002.
+- **[SOTA]** V. Kabanets, R. Impagliazzo, A. Wigderson. *In Search of an Easy Witness: Exponential Time vs. Probabilistic Polynomial Time.* Journal of Computer and System Sciences, 65(4):672–694, 2002. [DOI](https://doi.org/10.1016/s0022-0000(02)00024-7)
 - **[Recent]** L. Chen and R. Tell. *Hardness vs Randomness, Revisited: Uniform, Non-Black-Box, and Instance-Wise.* FOCS 2021, pp. 125–136.
 - **[Recent]** D. van Melkebeek and N. Sdroievski. *Instance-Wise Hardness versus Randomness Tradeoffs for Arthur–Merlin Protocols.* CCC 2023, LIPIcs vol. 264.
 - **[Survey]** S. Arora and B. Barak. *Computational Complexity: A Modern Approach.* Cambridge University Press, 2009 (Chapters 8, 20).

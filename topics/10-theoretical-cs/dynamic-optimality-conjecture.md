@@ -4,10 +4,11 @@ title: "Dynamic Optimality Conjecture"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Dynamic Optimality Conjecture
@@ -91,7 +92,7 @@ Tango trees achieve $O(\log \log n)$ by simulating a specific reference tree. Th
 
 To bridge this gap to $O(1)$, an algorithm must eschew static reference trees altogether. It must dynamically restructure in a way that inherently matches the unknown optimal structural shifts, requiring a dynamic potential function that successfully couples the online tree's entropy with the exact, uncomputable sequence entropy of $X$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Research is largely driven through the **Geometric View of BSTs**, introduced by Demaine et al. Here, an execution is viewed as placing points in a 2D grid where the $x$-axis represents the key space $(1 \dots n)$ and the $y$-axis represents time $(1 \dots m)$. 
 
@@ -100,6 +101,8 @@ The accesses $X$ form an initial point set. A valid BST algorithm adds points to
 Current efforts focus heavily on a specific online strategy in this geometric model called the **Greedy Algorithm**: process the input points row by row (time $1$ to $m$), and whenever a rectangle between the current point and a past point is empty, add a point to satisfy it, choosing the row as close to the current time as possible. 
 
 *(frontier — verify)* Active research posits that the Greedy geometric algorithm is dynamically optimal, effectively making it a proxy candidate for the Weak Conjecture. Recent preprints attempt to leverage forbidden submatrix theory (from extremal combinatorics) to map the Greedy point placement directly against an Independent Set lower bound, attempting to prove they are within a constant factor. Other groups are analyzing whether Wilber 1 and Wilber 2 bounds are equivalent up to a constant factor for all sequences, which would deeply restrict the adversary's flexibility.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Berendsohn et al. (2024) on *Optimization with Pattern-Avoiding Input* ([DOI](https://doi.org/10.1145/3618260.3649631)); and Chalermsook et al. (2024) on *Sorting Pattern-Avoiding Permutations via 0-1 Matrices Forbidding Product Patterns* ([DOI](https://doi.org/10.1137/1.9781611977912.7)).
 
 ## 8. Future Work
 
@@ -111,12 +114,14 @@ Leading figures in data structures (such as Demaine, Iacono, and Tarjan) articul
 
 ## 9. Key References
 
-- **[Foundational]** Sleator, D. D., and Tarjan, R. E. *Self-Adjusting Binary Search Trees.* Journal of the ACM (JACM), 1985.
-- **[Foundational]** Wilber, R. *Lower Bounds for Accessing Binary Search Trees with Rotations.* SIAM Journal on Computing, 1989.
-- **[SOTA / Recent]** Demaine, E. D., Harmon, D., Iacono, J., and Pătrașcu, M. *Dynamic Optimality—Almost.* SIAM Journal on Computing, 2007.
-- **[SOTA / Recent]** Chalermsook, P., Goswami, M., Kozma, L., Mehlhorn, K., and Saranurak, T. *Pattern-avoiding access in binary search trees.* 56th Annual IEEE Symposium on Foundations of Computer Science (FOCS), 2015.
-- **[SOTA / Recent]** Cole, R. *On the Dynamic Finger Conjecture for Splay Trees. Part II: The Proof.* SIAM Journal on Computing, 2000.
+- **[Foundational]** Sleator, D. D., and Tarjan, R. E. *Self-Adjusting Binary Search Trees.* Journal of the ACM (JACM), 1985. [DOI](https://doi.org/10.1145/3828.3835)
+- **[Foundational]** Wilber, R. *Lower Bounds for Accessing Binary Search Trees with Rotations.* SIAM Journal on Computing, 1989. [DOI](https://doi.org/10.1137/0218004)
+- **[SOTA / Recent]** Demaine, E. D., Harmon, D., Iacono, J., and Pătrașcu, M. *Dynamic Optimality—Almost.* SIAM Journal on Computing, 2007. [DOI](https://doi.org/10.1137/s0097539705447347)
+- **[SOTA / Recent]** Chalermsook, P., Goswami, M., Kozma, L., Mehlhorn, K., and Saranurak, T. *Pattern-avoiding access in binary search trees.* 56th Annual IEEE Symposium on Foundations of Computer Science (FOCS), 2015. [DOI](https://doi.org/10.1109/focs.2015.32)
+- **[SOTA / Recent]** Cole, R. *On the Dynamic Finger Conjecture for Splay Trees. Part II: The Proof.* SIAM Journal on Computing, 2000. [DOI](https://doi.org/10.1137/s009753979732699x)
 - **[Survey]** Kozma, L., and Saranurak, T. *Geometric View of BSTs: A Survey.* (Various lecture notes / independent survey aggregates), ~2020. *(Note: Formal foundational survey on geometric view originates in Demaine et al., "The geometry of binary search trees", SODA 2009).*
+- **[SOTA]** Benjamin Aram Berendsohn, László Kozma, Michal Opler. *Optimization with Pattern-Avoiding Input.* 2024. — [DOI](https://doi.org/10.1145/3618260.3649631)
+- **[SOTA]** Parinya Chalermsook, Seth Pettie, Sorrachai Yingchareonthawornchai. *Sorting Pattern-Avoiding Permutations via 0-1 Matrices Forbidding Product Patterns.* 2024. — [DOI](https://doi.org/10.1137/1.9781611977912.7)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Oblivious RAM Lower Bound"
 topic: 10-theoretical-cs
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Oblivious RAM Lower Bound
@@ -111,19 +112,19 @@ Proven: $\mathrm{ovh} = \Theta(\log n)$ for online, single-server, passive-serve
 
 ## 9. Key References
 
-- **[Foundational]** Oded Goldreich, Rafail Ostrovsky. *Software Protection and Simulation on Oblivious RAMs.* Journal of the ACM 43(3):431–473, 1996.
+- **[Foundational]** Oded Goldreich, Rafail Ostrovsky. *Software Protection and Simulation on Oblivious RAMs.* Journal of the ACM 43(3):431–473, 1996. [DOI](https://doi.org/10.1145/233551.233553)
 - **[Foundational]** Oded Goldreich. *Towards a Theory of Software Protection and Simulation by Oblivious RAMs.* STOC 1987.
-- **[Barrier]** Elette Boyle, Moni Naor. *Is There an Oblivious RAM Lower Bound?* ITCS 2016.
-- **[SOTA / Lower bound]** Kasper Green Larsen, Jesper Buus Nielsen. *Yes, There is an Oblivious RAM Lower Bound!* CRYPTO 2018.
-- **[SOTA / Lower bound]** Ilan Komargodski, Wei-Kai Lin. *A Logarithmic Lower Bound for Oblivious RAM (for All Parameters).* CRYPTO 2021.
-- **[SOTA / Upper bound]** Gilad Asharov, Ilan Komargodski, Wei-Kai Lin, Kartik Nayak, Enoch Peserico, Elaine Shi. *OptORAMa: Optimal Oblivious RAM.* EUROCRYPT 2020; Journal of the ACM, 2023.
-- **[Upper bound]** Emil Stefanov, Marten van Dijk, Elaine Shi, Christopher Fletcher, Ling Ren, Xiangyao Yu, Srinivas Devadas. *Path ORAM: An Extremely Simple Oblivious RAM Protocol.* CCS 2013; JACM 65(4), 2018.
-- **[Barrier]** Mor Weiss, Daniel Wichs. *Is There an Oblivious RAM Lower Bound for Online Reads?* TCC 2018; Journal of Cryptology, 2021.
-- **[Extension]** Riko Jacob, Kasper Green Larsen, Jesper Buus Nielsen. *Lower Bounds for Oblivious Data Structures.* SODA 2019.
-- **[Extension]** Pavel Hubáček, Michal Koucký, Karel Král, Veronika Slívová. *Stronger Lower Bounds for Online ORAM.* TCC 2019.
-- **[Extension]** Giuseppe Persiano, Kevin Yeo. *Lower Bounds for Differentially Private RAMs.* EUROCRYPT 2019.
+- **[Barrier]** Elette Boyle, Moni Naor. *Is There an Oblivious RAM Lower Bound?* ITCS 2016. [DOI](https://doi.org/10.1145/2840728.2840761)
+- **[SOTA / Lower bound]** Kasper Green Larsen, Jesper Buus Nielsen. *Yes, There is an Oblivious RAM Lower Bound!* CRYPTO 2018. [DOI](https://doi.org/10.1007/978-3-319-96881-0_18)
+- **[SOTA / Lower bound]** Ilan Komargodski, Wei-Kai Lin. *A Logarithmic Lower Bound for Oblivious RAM (for All Parameters).* CRYPTO 2021. [DOI](https://doi.org/10.1007/978-3-030-84259-8_20)
+- **[SOTA / Upper bound]** Gilad Asharov, Ilan Komargodski, Wei-Kai Lin, Kartik Nayak, Enoch Peserico, Elaine Shi. *OptORAMa: Optimal Oblivious RAM.* EUROCRYPT 2020; Journal of the ACM, 2023. [DOI](https://doi.org/10.1145/3566049)
+- **[Upper bound]** Emil Stefanov, Marten van Dijk, Elaine Shi, Christopher Fletcher, Ling Ren, Xiangyao Yu, Srinivas Devadas. *Path ORAM: An Extremely Simple Oblivious RAM Protocol.* CCS 2013; JACM 65(4), 2018. [DOI](https://doi.org/10.1145/3177872)
+- **[Barrier]** Mor Weiss, Daniel Wichs. *Is There an Oblivious RAM Lower Bound for Online Reads?* TCC 2018; Journal of Cryptology, 2021. [DOI](https://doi.org/10.1007/s00145-021-09392-1)
+- **[Extension]** Riko Jacob, Kasper Green Larsen, Jesper Buus Nielsen. *Lower Bounds for Oblivious Data Structures.* SODA 2019. [DOI](https://doi.org/10.1137/1.9781611975482.149)
+- **[Extension]** Pavel Hubáček, Michal Koucký, Karel Král, Veronika Slívová. *Stronger Lower Bounds for Online ORAM.* TCC 2019. [DOI](https://doi.org/10.1007/978-3-030-36033-7_10)
+- **[Extension]** Giuseppe Persiano, Kevin Yeo. *Lower Bounds for Differentially Private RAMs.* EUROCRYPT 2019. [DOI](https://doi.org/10.1007/978-3-030-17653-2_14)
 - **[Model separation]** Srinivas Devadas, Marten van Dijk, Christopher Fletcher, Ling Ren, Elaine Shi, Daniel Wichs. *Onion ORAM: A Constant Bandwidth Blowup Oblivious RAM.* TCC 2016-A.
-- **[Technique]** Mihai Pătraşcu, Erik D. Demaine. *Logarithmic Lower Bounds in the Cell-Probe Model.* SIAM Journal on Computing 35(4):932–963, 2006.
+- **[Technique]** Mihai Pătraşcu, Erik D. Demaine. *Logarithmic Lower Bounds in the Cell-Probe Model.* SIAM Journal on Computing 35(4):932–963, 2006. [DOI](https://doi.org/10.1137/s0097539705447256)
 - **[Survey]** Kevin Yeo. *Lower Bounds for Oblivious Data Structures and Cryptographic Primitives* (thesis / survey material), Columbia University, 2020.
 
 ## 10. Worked Example / Concrete Special Case

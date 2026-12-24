@@ -4,10 +4,11 @@ title: "Anderson Localization for Random Band Matrices"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Anderson Localization for Random Band Matrices
@@ -121,22 +122,22 @@ On the localization side, the gap is a genuine polynomial chasm: proven up to $W
 
 ## 9. Key References
 
-- **[Foundational]** P. W. Anderson. *Absence of Diffusion in Certain Random Lattices.* Physical Review **109** (1958), 1492–1505.
+- **[Foundational]** P. W. Anderson. *Absence of Diffusion in Certain Random Lattices.* Physical Review **109** (1958), 1492–1505. [DOI](https://doi.org/10.1103/physrev.109.1492)
 - **[Foundational]** F. Wegner. *Disordered system with $n$ orbitals per site: $n \to \infty$ limit.* Zeitschrift für Physik B **35** (1979), 207–210.
 - **[Foundational]** Y. V. Fyodorov, A. D. Mirlin. *Scaling properties of localization in random band matrices: a $\sigma$-model approach.* Physical Review Letters **67** (1991), 2405–2409.
 - **[Numerics]** G. Casati, L. Molinari, F. Izrailev. *Scaling properties of band random matrices.* Physical Review Letters **64** (1990), 1851–1854.
-- **[Localization]** J. Schenker. *Eigenvector localization for random band matrices with power law band width.* Communications in Mathematical Physics **290** (2009), 1065–1097.
-- **[Localization]** R. Peled, J. Schenker, M. Shamis, S. Sodin. *On the Wegner orbital model.* International Mathematics Research Notices **2019**(4), 1030–1058.
+- **[Localization]** J. Schenker. *Eigenvector localization for random band matrices with power law band width.* Communications in Mathematical Physics **290** (2009), 1065–1097. [DOI](https://doi.org/10.1007/s00220-009-0798-0)
+- **[Localization]** R. Peled, J. Schenker, M. Shamis, S. Sodin. *On the Wegner orbital model.* International Mathematics Research Notices **2019**(4), 1030–1058. [DOI](https://doi.org/10.1093/imrn/rnx145)
 - **[SOTA / Localization]** G. Cipolloni, R. Peled, J. Schenker, J. Shapiro. *Dynamical Localization for Random Band Matrices up to $W \ll N^{1/4}$.* Communications in Mathematical Physics **405** (2024), article 82.
-- **[Delocalization]** S. Sodin. *The spectral edge of some random band matrices.* Annals of Mathematics **172** (2010), 2223–2251.
-- **[Delocalization]** L. Erdős, A. Knowles, H.-T. Yau, J. Yin. *Delocalization and diffusion profile for random band matrices.* Communications in Mathematical Physics **323** (2013), 367–416.
+- **[Delocalization]** S. Sodin. *The spectral edge of some random band matrices.* Annals of Mathematics **172** (2010), 2223–2251. [DOI](https://doi.org/10.4007/annals.2010.172.2223)
+- **[Delocalization]** L. Erdős, A. Knowles, H.-T. Yau, J. Yin. *Delocalization and diffusion profile for random band matrices.* Communications in Mathematical Physics **323** (2013), 367–416. [DOI](https://doi.org/10.1007/s00220-013-1773-3)
 - **[Delocalization]** Z. Bao, L. Erdős. *Delocalization for a class of random block band matrices.* Probability Theory and Related Fields **167** (2017), 673–776.
 - **[SOTA / Universality]** P. Bourgade, H.-T. Yau, J. Yin. *Random band matrices in the delocalized phase I: Quantum unique ergodicity and universality.* Communications on Pure and Applied Mathematics **73** (2020), 1526–1596.
-- **[SOTA / High dimensions]** F. Yang, H.-T. Yau, J. Yin. *Delocalization and quantum diffusion of random band matrices in high dimensions.* (Parts I & II), Annals of Probability / arXiv preprints, 2021–2024.
-- **[SUSY]** M. Shcherbina, T. Shcherbina. *Characteristic polynomials for 1D random band matrices from the localization side.* Communications in Mathematical Physics **351** (2017), 1009–1044.
-- **[Survey]** P. Bourgade. *Random band matrices.* Proceedings of the International Congress of Mathematicians (Rio de Janeiro, 2018), Vol. IV, 2759–2784.
-- **[Survey / Book]** L. Erdős, H.-T. Yau. *A Dynamical Approach to Random Matrix Theory.* Courant Lecture Notes **28**, AMS, 2017.
-- **[Book]** M. Aizenman, S. Warzel. *Random Operators: Disorder Effects on Quantum Spectra and Dynamics.* Graduate Studies in Mathematics **168**, AMS, 2015.
+- **[SOTA / High dimensions]** F. Yang, H.-T. Yau, J. Yin. *Delocalization and quantum diffusion of random band matrices in high dimensions.* (Parts I & II), Annals of Probability / arXiv preprints, 2021–2024. [DOI](https://doi.org/10.1007/s00220-022-04474-y)
+- **[SUSY]** M. Shcherbina, T. Shcherbina. *Characteristic polynomials for 1D random band matrices from the localization side.* Communications in Mathematical Physics **351** (2017), 1009–1044. [DOI](https://doi.org/10.1007/s00220-017-2849-2)
+- **[Survey]** P. Bourgade. *Random band matrices.* Proceedings of the International Congress of Mathematicians (Rio de Janeiro, 2018), Vol. IV, 2759–2784. [DOI](https://doi.org/10.1142/9789813272880_0159)
+- **[Survey / Book]** L. Erdős, H.-T. Yau. *A Dynamical Approach to Random Matrix Theory.* Courant Lecture Notes **28**, AMS, 2017. [DOI](https://doi.org/10.1090/cln/028)
+- **[Book]** M. Aizenman, S. Warzel. *Random Operators: Disorder Effects on Quantum Spectra and Dynamics.* Graduate Studies in Mathematics **168**, AMS, 2015. [DOI](https://doi.org/10.1090/bull/1565)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "High Frequency Helmholtz Resolvent Estimates"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # High Frequency Helmholtz Resolvent Estimates
@@ -98,12 +99,14 @@ The proven ceiling and the conjectural truth diverge at three explicit points.
 2. **Obstacle trapping.** Proven: $e^{Ck}$ upper, $e^{ck}$ lower for *penetrable* media. Unknown: whether any impenetrable obstacle in $\mathbb{R}^d$ forces exponential growth. The crossing step is either an exponentially accurate quasimode for a Dirichlet geometry, or a proof that boundary-trapped rays always leak at a polynomial rate.
 3. **Generic frequency sets.** Proven: exceptional set of arbitrarily small measure. Unknown: finite measure, or a description of the exceptional set as a neighbourhood of resonance real parts with quantitative width.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Bath / UCL / Northwestern axis** (Spence, Galkowski, Wunsch, Lafontaine): wavenumber-explicit constants feeding numerical analysis. The line "does the $hp$-FEM with PML truncation suffer from the pollution effect?" is settled negatively for nontrapping media, with the resolvent bound as the sole analytic input. *(frontier — verify)* Extensions to $L^\infty$ media using only Morawetz identities and no unique continuation are under active development.
 - **Semiclassical school** (Zworski, Dyatlov, Datchev, Christianson): fractal uncertainty principles now give resonance-free strips in cases where the pressure condition fails, notably for hyperbolic surfaces and open quantum maps; transferring these gains to Euclidean obstacle scattering is the stated target.
 - **Random/UQ Helmholtz** (Graham, Pembery, Sloan): resolvent bounds uniform over random coefficient fields, where realisations are only $L^\infty$ almost surely — this is the applied driver of sub-problem 1.
 - **Transmission and metamaterials** (Vodev, Moiola, Cassier): sharp resonance widths for penetrable obstacles with contrast, including sign-changing coefficients where ellipticity itself degenerates.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hintz (2024) on *Semiclassical propagation through cone points* ([DOI](https://doi.org/10.2140/apde.2024.17.3477)); and Vacossin (2024) on *Spectral gap for obstacle scattering in dimension 2* ([DOI](https://doi.org/10.2140/apde.2024.17.1019)).
 
 ## 8. Future Work
 
@@ -115,21 +118,23 @@ The proven ceiling and the conjectural truth diverge at three explicit points.
 
 ## 9. Key References
 
-- **[Foundational]** C. S. Morawetz. *Decay for solutions of the exterior problem for the wave equation.* Communications on Pure and Applied Mathematics 28 (1975), 229–264.
-- **[Foundational]** B. R. Vainberg. *On the short wave asymptotic behaviour of solutions of stationary problems and the asymptotic behaviour as $t\to\infty$ of solutions of non-stationary problems.* Russian Mathematical Surveys 30 (1975), 1–58.
-- **[Foundational]** R. B. Melrose, J. Sjöstrand. *Singularities of boundary value problems I.* Communications on Pure and Applied Mathematics 31 (1978), 593–617.
+- **[Foundational]** C. S. Morawetz. *Decay for solutions of the exterior problem for the wave equation.* Communications on Pure and Applied Mathematics 28 (1975), 229–264. [DOI](https://doi.org/10.1002/cpa.3160280204)
+- **[Foundational]** B. R. Vainberg. *On the short wave asymptotic behaviour of solutions of stationary problems and the asymptotic behaviour as $t\to\infty$ of solutions of non-stationary problems.* Russian Mathematical Surveys 30 (1975), 1–58. [DOI](https://doi.org/10.1070/rm1975v030n02abeh001406)
+- **[Foundational]** R. B. Melrose, J. Sjöstrand. *Singularities of boundary value problems I.* Communications on Pure and Applied Mathematics 31 (1978), 593–617. [DOI](https://doi.org/10.1002/cpa.3160310504)
 - **[Foundational]** N. Burq. *Décroissance de l'énergie locale de l'équation des ondes pour le problème extérieur et absence de résonance au voisinage du réel.* Acta Mathematica 180 (1998), 1–29.
-- **[SOTA]** F. Cardoso, G. Vodev. *Uniform estimates of the resolvent of the Laplace–Beltrami operator on infinite volume Riemannian manifolds II.* Annales Henri Poincaré 3 (2002), 673–691.
-- **[SOTA]** S. Nonnenmacher, M. Zworski. *Quantum decay rates in chaotic scattering.* Acta Mathematica 203 (2009), 149–233.
-- **[SOTA]** N. Burq, C. Guillarmou, A. Hassell. *Strichartz estimates without loss on manifolds with hyperbolic trapped geodesics.* Geometric and Functional Analysis 20 (2010), 627–656.
-- **[SOTA]** K. Datchev, A. Vasy. *Gluing semiclassical resolvent estimates via propagation of singularities.* International Mathematics Research Notices 2012, 5409–5443.
-- **[SOTA]** D. Baskin, E. A. Spence, J. Wunsch. *Sharp high-frequency estimates for the Helmholtz equation and applications to boundary integral equations.* SIAM Journal on Mathematical Analysis 48 (2016), 229–267.
+- **[SOTA]** F. Cardoso, G. Vodev. *Uniform estimates of the resolvent of the Laplace–Beltrami operator on infinite volume Riemannian manifolds II.* Annales Henri Poincaré 3 (2002), 673–691. [DOI](https://doi.org/10.1007/s00023-002-8631-8)
+- **[SOTA]** S. Nonnenmacher, M. Zworski. *Quantum decay rates in chaotic scattering.* Acta Mathematica 203 (2009), 149–233. [DOI](https://doi.org/10.1007/s11511-009-0041-z)
+- **[SOTA]** N. Burq, C. Guillarmou, A. Hassell. *Strichartz estimates without loss on manifolds with hyperbolic trapped geodesics.* Geometric and Functional Analysis 20 (2010), 627–656. [DOI](https://doi.org/10.1007/s00039-010-0076-5)
+- **[SOTA]** K. Datchev, A. Vasy. *Gluing semiclassical resolvent estimates via propagation of singularities.* International Mathematics Research Notices 2012, 5409–5443. [DOI](https://doi.org/10.1093/imrn/rnr255)
+- **[SOTA]** D. Baskin, E. A. Spence, J. Wunsch. *Sharp high-frequency estimates for the Helmholtz equation and applications to boundary integral equations.* SIAM Journal on Mathematical Analysis 48 (2016), 229–267. [DOI](https://doi.org/10.1137/15m102530x)
 - **[SOTA]** I. G. Graham, O. R. Pembery, E. A. Spence. *The Helmholtz equation in heterogeneous media: a priori bounds, well-posedness, and resonances.* Journal of Differential Equations 266 (2019), 2869–2923.
-- **[SOTA]** J. Galkowski, E. A. Spence, J. Wunsch. *Optimal constants in nontrapping resolvent estimates and applications in numerical analysis.* Pure and Applied Analysis 2 (2020), 157–202.
+- **[SOTA]** J. Galkowski, E. A. Spence, J. Wunsch. *Optimal constants in nontrapping resolvent estimates and applications in numerical analysis.* Pure and Applied Analysis 2 (2020), 157–202. [DOI](https://doi.org/10.2140/paa.2020.2.157)
 - **[SOTA]** D. Lafontaine, E. A. Spence, J. Wunsch. *For most frequencies, strong trapping has a weak effect in frequency-domain scattering.* Communications on Pure and Applied Mathematics 74 (2021), 2025–2063.
-- **[Lower bounds]** G. Popov, G. Vodev. *Resonances near the real axis for transparent obstacles.* Communications in Mathematical Physics 207 (1999), 411–438.
-- **[Survey]** E. A. Spence. *Wavenumber-explicit bounds in time-harmonic acoustic scattering.* SIAM Journal on Mathematical Analysis 46 (2014), 2987–3024.
-- **[Survey]** M. Zworski. *Semiclassical Analysis.* Graduate Studies in Mathematics 138, American Mathematical Society, 2012.
+- **[Lower bounds]** G. Popov, G. Vodev. *Resonances near the real axis for transparent obstacles.* Communications in Mathematical Physics 207 (1999), 411–438. [DOI](https://doi.org/10.1007/s002200050731)
+- **[Survey]** E. A. Spence. *Wavenumber-explicit bounds in time-harmonic acoustic scattering.* SIAM Journal on Mathematical Analysis 46 (2014), 2987–3024. [DOI](https://doi.org/10.1137/130932855)
+- **[Survey]** M. Zworski. *Semiclassical Analysis.* Graduate Studies in Mathematics 138, American Mathematical Society, 2012. [DOI](https://doi.org/10.1090/gsm/138)
+- **[SOTA]** Peter Hintz. *Semiclassical propagation through cone points.* 2024. — [DOI](https://doi.org/10.2140/apde.2024.17.3477)
+- **[SOTA]** Lucas Vacossin. *Spectral gap for obstacle scattering in dimension 2.* 2024. — [DOI](https://doi.org/10.2140/apde.2024.17.1019)
 
 ## 10. Worked Example / Concrete Special Case
 

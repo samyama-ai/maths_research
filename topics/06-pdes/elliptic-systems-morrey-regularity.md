@@ -4,10 +4,11 @@ title: "Regularity of Elliptic Systems in Morrey Spaces"
 topic: 06-pdes
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Regularity of Elliptic Systems in Morrey Spaces
@@ -99,13 +100,15 @@ Proven (Section 4) is an $\varepsilon$-regularity statement: continuity **on bal
 $$\Sigma_\varepsilon(u)=\Big\{x_0 : \liminf_{r\to0}\ r^{2-n}\!\!\int_{B_r(x_0)}\!\!(|\nabla u|^2+|\Omega|^2)\,dx \;\ge\;\varepsilon\Big\}.$$
 Without a monotonicity formula there is no proof that $\Sigma_\varepsilon$ is $\mathcal H^{n-2}$-null: a covering argument with the Morrey bound alone gives only $\mathcal{H}^{n-2}(\Sigma_\varepsilon)\le C\Lambda/\varepsilon$ — *finiteness*, not vanishing, and no rectifiability. Crossing the gap requires either (i) a gauge construction valid for large $\Omega$, or (ii) an almost-monotonicity formula derived from antisymmetry alone rather than from stationarity.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Quantitative stratification.** Naber–Valtorta's Reifenberg machinery is being pushed from stationary harmonic maps to general antisymmetric-potential systems, using Jones' $\beta$-numbers on the energy density. Groups at Northwestern, EPFL and SISSA.
 - **Nonlinear potential theory.** Kuusi–Mingione pointwise Wolff-potential estimates give a Morrey-scale continuity criterion $\int_0^1 \big(r^{\lambda-n}\int_{B_r}|f|\big)^{1/(p-1)}\frac{dr}{r}<\infty$; extension of this Riesz-potential criterion to systems with antisymmetric structure is active *(frontier — verify)*.
 - **Fractional and nonlocal analogues.** Schikorra and coauthors treat $(-\Delta)^{s}u = \Omega\cdot\nabla u$-type systems, where the Morrey scale $L^{2,n-2s}$ replaces $L^{2,n-2}$; the nonlocal gauge is built by commutator estimates rather than Uhlenbeck's theorem.
 - **Sharp coefficient regularity.** Determining the exact Dini-type modulus for $A(x)$ separating continuity of $\nabla u$ from Meyers-only integrability, in Morrey norms, on Reifenberg-flat domains.
 - **Numerical/computational.** Adaptive FEM producing solutions with prescribed large local density, searching for a counterexample to Conjecture A by exhibiting $\Sigma_\varepsilon$ of positive $\mathcal H^{n-2}$-measure *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Naber et al. (2026) on *Energy Identity for Stationary Harmonic Maps* ([DOI](https://doi.org/10.1007/s42543-026-00126-5)); and Karpukhin et al. (2024) on *Existence of harmonic maps and eigenvalue optimization in higher dimensions* ([DOI](https://doi.org/10.1007/s00222-024-01247-3)).
 
 ## 8. Future Work
 
@@ -117,15 +120,15 @@ Without a monotonicity formula there is no proof that $\Sigma_\varepsilon$ is $\
 
 ## 9. Key References
 
-- **[Foundational]** C. B. Morrey. *On the solutions of quasi-linear elliptic partial differential equations.* Transactions of the AMS **43** (1938), 126–166.
+- **[Foundational]** C. B. Morrey. *On the solutions of quasi-linear elliptic partial differential equations.* Transactions of the AMS **43** (1938), 126–166. [DOI](https://doi.org/10.1090/s0002-9947-1938-1501936-8)
 - **[Foundational]** S. Campanato. *Proprietà di hölderianità di alcune classi di funzioni.* Annali della Scuola Normale Superiore di Pisa **17** (1963), 175–188.
 - **[Foundational]** E. De Giorgi. *Un esempio di estremali discontinue per un problema variazionale di tipo ellittico.* Bollettino UMI **1** (1968), 135–137.
 - **[Foundational]** D. R. Adams. *A note on Riesz potentials.* Duke Mathematical Journal **42** (1975), 765–778. [DOI](https://doi.org/10.1215/s0012-7094-75-04265-9)
 - **[Book]** M. Giaquinta. *Multiple Integrals in the Calculus of Variations and Nonlinear Elliptic Systems.* Annals of Mathematics Studies 105, Princeton University Press, 1983. [DOI](https://doi.org/10.1515/9781400881628-002)
-- **[Foundational]** R. Schoen, K. Uhlenbeck. *A regularity theory for harmonic maps.* Journal of Differential Geometry **17** (1982), 307–335.
+- **[Foundational]** R. Schoen, K. Uhlenbeck. *A regularity theory for harmonic maps.* Journal of Differential Geometry **17** (1982), 307–335. [DOI](https://doi.org/10.4310/jdg/1214436923)
 - **[Foundational]** F. Bethuel. *On the singular set of stationary harmonic maps.* Manuscripta Mathematica **78** (1993), 417–443. [DOI](https://doi.org/10.1007/bf02599324)
 - **[SOTA]** T. Rivière. *Conservation laws for conformally invariant variational problems.* Inventiones Mathematicae **168** (2007), 1–22. [DOI](https://doi.org/10.1007/s00222-006-0023-0)
-- **[SOTA]** T. Rivière, M. Struwe. *Partial regularity for harmonic maps and related problems.* Communications on Pure and Applied Mathematics **61** (2008), 451–463.
+- **[SOTA]** T. Rivière, M. Struwe. *Partial regularity for harmonic maps and related problems.* Communications on Pure and Applied Mathematics **61** (2008), 451–463. [DOI](https://doi.org/10.1002/cpa.20205)
 - **[SOTA]** B. Sharp, P. Topping. *Decay estimates for Rivière's equation, with applications to regularity and compactness.* Transactions of the AMS **365** (2013), 2317–2339. [DOI](https://doi.org/10.1090/s0002-9947-2012-05671-6)
 - **[SOTA]** A. Naber, D. Valtorta. *Rectifiable-Reifenberg and the regularity of stationary and minimizing harmonic maps.* Annals of Mathematics **185** (2017), 131–227. [DOI](https://doi.org/10.4007/annals.2017.185.1.3)
 - **[SOTA]** F.-H. Lin. *Gradient estimates and blow-up analysis for stationary harmonic maps.* Annals of Mathematics **149** (1999), 785–829. [DOI](https://doi.org/10.2307/121073)
@@ -134,8 +137,10 @@ Without a monotonicity formula there is no proof that $\Sigma_\varepsilon$ is $\
 - **[Linear theory]** S.-S. Byun, L. Wang. *Elliptic equations with BMO coefficients in Reifenberg domains.* Communications on Pure and Applied Mathematics **57** (2004), 1283–1310. [DOI](https://doi.org/10.1002/cpa.20037)
 - **[Counterexample]** V. Šverák, X. Yan. *Non-Lipschitz minimizers of smooth uniformly convex functionals.* Proceedings of the National Academy of Sciences USA **99** (2002), 15269–15276. [DOI](https://doi.org/10.1073/pnas.222494699)
 - **[Survey]** T. Kuusi, G. Mingione. *Guide to nonlinear potential estimates.* Bulletin of Mathematical Sciences **4** (2014), 1–82. [DOI](https://doi.org/10.1007/s13373-013-0048-9)
-- **[Survey]** D. R. Adams, J. Xiao. *Morrey spaces in harmonic analysis.* Arkiv för Matematik **50** (2012), 201–230.
+- **[Survey]** D. R. Adams, J. Xiao. *Morrey spaces in harmonic analysis.* Arkiv för Matematik **50** (2012), 201–230. [DOI](https://doi.org/10.1007/s11512-010-0134-0)
 - **[Technique]** A. Schikorra. *A remark on gauge transformations and the moving frame method.* Annales de l'IHP – Analyse Non Linéaire **27** (2010), 503–515. [DOI](https://doi.org/10.1016/j.anihpc.2009.09.004)
+- **[SOTA]** Aaron Naber, Daniele Valtorta. *Energy Identity for Stationary Harmonic Maps.* 2026. — [DOI](https://doi.org/10.1007/s42543-026-00126-5)
+- **[SOTA]** Mikhail Karpukhin, Daniel L. Stern. *Existence of harmonic maps and eigenvalue optimization in higher dimensions.* 2024. — [DOI](https://doi.org/10.1007/s00222-024-01247-3)
 
 ## 10. Worked Example / Concrete Special Case
 

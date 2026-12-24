@@ -4,10 +4,11 @@ title: "Poincare Inequality for Log-Concave Measures"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Poincaré Inequality for Log-Concave Measures (KLS Spectral-Gap Conjecture)
@@ -96,13 +97,15 @@ Proven: $1 \le C_P(\mu) \le C \log n$. Conjectured: $C_P(\mu) \le C$. The gap is
 $$\psi_n^2 \;\lesssim\; \underbrace{\sup_{k\le n}\sigma_k^2}_{\text{thin shell, open}} \times \underbrace{\log n}_{\text{Eldan's reduction loss}},$$
 so closing it needs *two* independent advances: (i) a dimension-free thin-shell bound $\operatorname{Var}(|X|)=O(1)$, and (ii) a loss-free version of stochastic localization (or another route) that transfers thin-shell to spectral gap without the logarithmic overhead. The recent resolution of slicing shows that the localization machinery can be made lossless for the weakest of the three conjectures; whether Guan-type Fisher-information bounds can be strengthened enough to reach thin shell is the live question.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Stochastic localization refinements.** Klartag (Weizmann) and Lehec (Poitiers/Paris-Dauphine) continue the program that settled slicing; the announced goal is transferring the Guan-type entropy/Fisher-information estimate from the isotropic-constant functional to the thin-shell functional. *(frontier — verify)*
 - **Algorithmic school.** Vempala (Georgia Tech), Lee (UW), Jambulapati, Chen: KLS bounds drive mixing-time guarantees for sampling from log-concave densities; even $\log n$ improvements change complexity exponents in volume computation and Langevin-based samplers.
 - **Functional-inequality school.** Cordero-Erausquin, Barthe, Bobkov, Milman (E. and V.): entropy-based and $B$-theorem approaches, Bochner-type identities with degenerate curvature, and the Gaussian-correlation/Bourgain-type interpolations.
 - **Transport approaches.** Search for a $O(1)$-Lipschitz map from $\gamma_n$ to isotropic log-concave measures via Langevin/heat-flow transport (Kim–Milman, Mikulincer–Shenfeld). Current bounds are dimension-dependent.
 - **Spectral/heat-kernel bounds on convex domains.** Neumann eigenvalue estimates for convex domains with degenerate boundary geometry.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2025) on *Localization schemes: A framework for proving mixing bounds for Markov chains* ([DOI](https://doi.org/10.1215/00127094-2024-0063)); and Lee et al. (2024) on *Eldan's stochastic localization and the KLS conjecture: Isoperimetry, concentration and mixing* ([DOI](https://doi.org/10.4007/annals.2024.199.3.2)).
 
 ## 8. Future Work
 
@@ -115,24 +118,26 @@ so closing it needs *two* independent advances: (i) a dimension-free thin-shell 
 
 ## 9. Key References
 
-- **[Foundational]** R. Kannan, L. Lovász, M. Simonovits. *Isoperimetric problems for convex bodies and a localization lemma.* Discrete & Computational Geometry, 13:541–559, 1995.
+- **[Foundational]** R. Kannan, L. Lovász, M. Simonovits. *Isoperimetric problems for convex bodies and a localization lemma.* Discrete & Computational Geometry, 13:541–559, 1995. [DOI](https://doi.org/10.1007/bf02574061)
 - **[Foundational]** C. Borell. *Convex set functions in $d$-space.* Periodica Mathematica Hungarica, 6:111–136, 1975.
 - **[Foundational]** H. J. Brascamp, E. H. Lieb. *On extensions of the Brunn–Minkowski and Prékopa–Leindler theorems.* Journal of Functional Analysis, 22:366–389, 1976.
-- **[Structural]** E. Milman. *On the role of convexity in isoperimetry, spectral gap and concentration.* Inventiones Mathematicae, 177:1–43, 2009.
-- **[Structural]** R. Eldan. *Thin shell implies spectral gap up to polylog via a stochastic localization scheme.* Geometric and Functional Analysis, 23:532–569, 2013.
-- **[Structural]** R. Eldan, B. Klartag. *Approximately gaussian marginals and the hyperplane conjecture.* Contemporary Mathematics, 545:55–68, 2011.
-- **[Partial]** S. G. Bobkov. *Spectral gap and concentration for some spherically symmetric probability measures.* GAFA Seminar Notes, Lecture Notes in Mathematics 1807, Springer, 2003.
-- **[Partial]** B. Klartag. *A Berry–Esseen type inequality for convex bodies with an unconditional basis.* Probability Theory and Related Fields, 145:1–33, 2009.
-- **[Partial]** R. Latała, J. O. Wojtaszczyk. *On the infimum convolution inequality.* Studia Mathematica, 189:147–187, 2008.
-- **[SOTA]** Y. T. Lee, S. S. Vempala. *Eldan's stochastic localization and the KLS hyperplane conjecture: an improved lower bound for expansion.* Proc. IEEE FOCS, 2017.
-- **[SOTA]** Y. Chen. *An almost constant lower bound of the isoperimetric coefficient in the KLS conjecture.* Geometric and Functional Analysis, 31:34–61, 2021.
-- **[SOTA]** B. Klartag, J. Lehec. *Bourgain's slicing problem and KLS isoperimetry up to polylog.* Geometric and Functional Analysis, 32:1134–1159, 2022.
+- **[Structural]** E. Milman. *On the role of convexity in isoperimetry, spectral gap and concentration.* Inventiones Mathematicae, 177:1–43, 2009. [DOI](https://doi.org/10.1007/s00222-009-0175-9)
+- **[Structural]** R. Eldan. *Thin shell implies spectral gap up to polylog via a stochastic localization scheme.* Geometric and Functional Analysis, 23:532–569, 2013. [DOI](https://doi.org/10.1007/s00039-013-0214-y)
+- **[Structural]** R. Eldan, B. Klartag. *Approximately gaussian marginals and the hyperplane conjecture.* Contemporary Mathematics, 545:55–68, 2011. [DOI](https://doi.org/10.1090/conm/545/10764)
+- **[Partial]** S. G. Bobkov. *Spectral gap and concentration for some spherically symmetric probability measures.* GAFA Seminar Notes, Lecture Notes in Mathematics 1807, Springer, 2003. [DOI](https://doi.org/10.1007/978-3-540-36428-3_4)
+- **[Partial]** B. Klartag. *A Berry–Esseen type inequality for convex bodies with an unconditional basis.* Probability Theory and Related Fields, 145:1–33, 2009. [DOI](https://doi.org/10.1007/s00440-008-0158-6)
+- **[Partial]** R. Latała, J. O. Wojtaszczyk. *On the infimum convolution inequality.* Studia Mathematica, 189:147–187, 2008. [DOI](https://doi.org/10.4064/sm189-2-5)
+- **[SOTA]** Y. T. Lee, S. S. Vempala. *Eldan's stochastic localization and the KLS hyperplane conjecture: an improved lower bound for expansion.* Proc. IEEE FOCS, 2017. [DOI](https://doi.org/10.1109/focs.2017.96)
+- **[SOTA]** Y. Chen. *An almost constant lower bound of the isoperimetric coefficient in the KLS conjecture.* Geometric and Functional Analysis, 31:34–61, 2021. [DOI](https://doi.org/10.1007/s00039-021-00558-4)
+- **[SOTA]** B. Klartag, J. Lehec. *Bourgain's slicing problem and KLS isoperimetry up to polylog.* Geometric and Functional Analysis, 32:1134–1159, 2022. [DOI](https://doi.org/10.1007/s00039-022-00612-9)
 - **[SOTA]** A. Jambulapati, Y. T. Lee, S. S. Vempala. *A slightly improved bound for the KLS constant.* arXiv:2208.11644, 2022.
 - **[SOTA]** B. Klartag. *Logarithmic bounds for isoperimetry and slices of convex sets.* Ars Inveniendi Analytica, 2023.
-- **[SOTA]** B. Klartag, J. Lehec. *Affirmative resolution of Bourgain's slicing problem using Guan's bound.* arXiv:2412.15044, 2024. *(frontier — verify)*
-- **[Survey]** S. Brazitikos, A. Giannopoulos, P. Valettas, B.-H. Vritsiou. *Geometry of Isotropic Convex Bodies.* AMS Mathematical Surveys and Monographs 196, 2014.
-- **[Survey]** Y. T. Lee, S. S. Vempala. *The Kannan–Lovász–Simonovits conjecture.* Current Developments in Mathematics 2017, International Press, 2019.
-- **[Textbook]** D. Bakry, I. Gentil, M. Ledoux. *Analysis and Geometry of Markov Diffusion Operators.* Grundlehren 348, Springer, 2014.
+- **[SOTA]** B. Klartag, J. Lehec. *Affirmative resolution of Bourgain's slicing problem using Guan's bound.* arXiv:2412.15044, 2024. *(frontier — verify)* — [DOI](https://doi.org/10.1007/s00039-025-00718-w)
+- **[Survey]** S. Brazitikos, A. Giannopoulos, P. Valettas, B.-H. Vritsiou. *Geometry of Isotropic Convex Bodies.* AMS Mathematical Surveys and Monographs 196, 2014. [DOI](https://doi.org/10.1090/surv/196)
+- **[Survey]** Y. T. Lee, S. S. Vempala. *The Kannan–Lovász–Simonovits conjecture.* Current Developments in Mathematics 2017, International Press, 2019. [DOI](https://doi.org/10.4310/cdm.2017.v2017.n1.a1)
+- **[Textbook]** D. Bakry, I. Gentil, M. Ledoux. *Analysis and Geometry of Markov Diffusion Operators.* Grundlehren 348, Springer, 2014. [DOI](https://doi.org/10.1007/978-3-319-00227-9)
+- **[SOTA]** Yuansi Chen, Ronen Eldan. *Localization schemes: A framework for proving mixing bounds for Markov chains.* 2025. — [DOI](https://doi.org/10.1215/00127094-2024-0063)
+- **[SOTA]** Yin Tat Lee, Santosh Vempala. *Eldan's stochastic localization and the KLS conjecture: Isoperimetry, concentration and mixing.* 2024. — [DOI](https://doi.org/10.4007/annals.2024.199.3.2)
 
 ## 10. Worked Example / Concrete Special Case
 

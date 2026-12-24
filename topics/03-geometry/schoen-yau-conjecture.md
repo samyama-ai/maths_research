@@ -4,10 +4,11 @@ title: "Schoen-Yau Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Schoen-Yau Conjecture
@@ -85,13 +86,15 @@ Proven: aspherical $\Rightarrow$ no PSC for $n\le 5$; and for all $n$ when eithe
 
 The precise missing step: find a *homotopy-invariant* quantity, defined for all closed aspherical $M$ and stable under codimension-one minimal descent, which is nonzero for $[M]\in H_n(B\pi)$ and vanishes under PSC. Equivalently — construct a slicing $\Sigma^{n-1}\subset M^n$ for which the inherited structure still forbids PSC, without assuming $\Sigma$ aspherical. Every current proof supplies such a quantity only under one of the two extra hypotheses.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **$\mu$-bubbles and warped slicings** (Gromov; Chodosh, Li, Liokumovich at Stanford/MIT/UCSB): pushing the $n=5$ argument to $n=6$ by replacing "aspherical" with a filling-radius or macroscopic-dimension hypothesis. Gromov's conjecture that PSC $\Rightarrow$ macroscopic dimension $\le n-2$ is the natural intermediate target *(frontier — verify)*.
 - **Stable Bernstein theorems.** Chodosh–Li–Minter–Stryker's classification of stable minimal hypersurfaces in $\mathbb{R}^5$ (2024) is the type of input needed for blowup control at $n=6$ *(frontier — verify)*.
 - **Spacetime harmonic functions / level-set methods** (Bray, Hirsch, Kazaras, Khuri): substitutes for minimal surfaces avoiding regularity issues, successful in $n=3,4$.
 - **Coarse index theory** (Schick, Cecchini, Zeidler, Göttingen/Münster): quantitative index and band-width estimates, and non-spin transfer via Schoen–Yau slicing.
 - **Brendle–Hirsch–Johne torical band/Geroch generalizations**, and Brendle's work on scalar curvature rigidity, extending the $n\le 7$ range.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Wang et al. (2024) on *A proof of Gromov's cube inequality on scalar curvature* ([DOI](https://doi.org/10.4310/jdg/1729092460)); and Chen et al. (2025) on *Incompressible hypersurface, positive scalar curvature and positive mass theorem* ([DOI](https://doi.org/10.1007/s00208-025-03276-6)).
 
 ## 8. Future Work
 
@@ -103,7 +106,7 @@ The precise missing step: find a *homotopy-invariant* quantity, defined for all 
 
 ## 9. Key References
 
-- **[Foundational]** R. Schoen, S.-T. Yau. *On the structure of manifolds with positive scalar curvature.* Manuscripta Mathematica 28 (1979), 159–183.
+- **[Foundational]** R. Schoen, S.-T. Yau. *On the structure of manifolds with positive scalar curvature.* Manuscripta Mathematica 28 (1979), 159–183. [DOI](https://doi.org/10.1007/bf01647970)
 - **[Foundational]** R. Schoen, S.-T. Yau. *Existence of incompressible minimal surfaces and the topology of three dimensional manifolds with non-negative scalar curvature.* Annals of Mathematics 110 (1979), 127–142. [DOI](https://doi.org/10.2307/1971247)
 - **[Foundational]** M. Gromov, H. B. Lawson Jr. *Positive scalar curvature and the Dirac operator on complete Riemannian manifolds.* Publ. Math. IHÉS 58 (1983), 83–196. [DOI](https://doi.org/10.1007/bf02953774)
 - **[Foundational]** J. Rosenberg. *$C^*$-algebras, positive scalar curvature, and the Novikov conjecture.* Publ. Math. IHÉS 58 (1983), 197–212.
@@ -116,6 +119,8 @@ The precise missing step: find a *homotopy-invariant* quantity, defined for all 
 - **[Survey]** M. Gromov. *Four lectures on scalar curvature.* arXiv:1908.10612; in *Perspectives in Scalar Curvature*, World Scientific, 2023.
 - **[Survey]** J. Rosenberg, S. Stolz. *Metrics of positive scalar curvature and connections with surgery.* In *Surveys on Surgery Theory* vol. 2, Annals of Math. Studies 149, Princeton, 2001. [DOI](https://doi.org/10.1515/9781400865215-010)
 - **[Disambiguation]** P. Collin, H. Rosenberg. *Construction of harmonic diffeomorphisms and minimal graphs.* Annals of Mathematics 172 (2010), 1879–1906. [DOI](https://doi.org/10.4007/annals.2010.172.1879)
+- **[SOTA]** Jinmin Wang, Zhizhang Xie, Guoliang Yu. *A proof of Gromov's cube inequality on scalar curvature.* 2024. — [DOI](https://doi.org/10.4310/jdg/1729092460)
+- **[SOTA]** Jie Chen, Peng Liu, et al.. *Incompressible hypersurface, positive scalar curvature and positive mass theorem.* 2025. — [DOI](https://doi.org/10.1007/s00208-025-03276-6)
 
 ## 10. Worked Example / Concrete Special Case
 

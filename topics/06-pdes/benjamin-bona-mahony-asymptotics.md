@@ -4,10 +4,11 @@ title: "Benjamin-Bona-Mahony Long Time Asymptotics"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Benjamin-Bona-Mahony Long Time Asymptotics
@@ -115,11 +116,11 @@ for the non-soliton part $\eta$, **uniformly over frequency**, i.e. without a $\
 
 ## 9. Key References
 
-- **[Foundational]** T. B. Benjamin, J. L. Bona, J. J. Mahony. *Model equations for long waves in nonlinear dispersive systems.* Philosophical Transactions of the Royal Society of London A **272** (1972), 47–78.
+- **[Foundational]** T. B. Benjamin, J. L. Bona, J. J. Mahony. *Model equations for long waves in nonlinear dispersive systems.* Philosophical Transactions of the Royal Society of London A **272** (1972), 47–78. [DOI](https://doi.org/10.1098/rsta.1972.0032)
 - **[Foundational]** D. H. Peregrine. *Calculations of the development of an undular bore.* Journal of Fluid Mechanics **25** (1966), 321–330. [DOI](https://doi.org/10.1017/s0022112066001678)
 - **[Structure]** P. J. Olver. *Euler operators and conservation laws of the BBM equation.* Mathematical Proceedings of the Cambridge Philosophical Society **85** (1979), 143–160. [DOI](https://doi.org/10.1017/s0305004100055572)
-- **[Stability]** T. B. Benjamin. *The stability of solitary waves.* Proceedings of the Royal Society of London A **328** (1972), 153–183.
-- **[Stability]** J. L. Bona. *On the stability theory of solitary waves.* Proceedings of the Royal Society of London A **344** (1975), 363–374.
+- **[Stability]** T. B. Benjamin. *The stability of solitary waves.* Proceedings of the Royal Society of London A **328** (1972), 153–183. [DOI](https://doi.org/10.1098/rspa.1972.0074)
+- **[Stability]** J. L. Bona. *On the stability theory of solitary waves.* Proceedings of the Royal Society of London A **344** (1975), 363–374. [DOI](https://doi.org/10.1098/rspa.1975.0106)
 - **[SOTA]** J. R. Miller, M. I. Weinstein. *Asymptotic stability of solitary waves for the regularized long-wave equation.* Communications on Pure and Applied Mathematics **49** (1996), 399–441. [DOI](https://doi.org/10.1002/(sici)1097-0312(199604)49:4<399::aid-cpa4>3.0.co;2-7)
 - **[SOTA]** K. El Dika. *Asymptotic stability of solitary waves for the Benjamin–Bona–Mahony equation.* Discrete and Continuous Dynamical Systems **13** (2005), 583–622. [DOI](https://doi.org/10.3934/dcds.2005.13.583)
 - **[SOTA]** K. El Dika, Y. Martel. *Stability of N solitary waves for the generalized BBM equations.* Dynamics of PDE **1** (2004), 401–437. [DOI](https://doi.org/10.4310/dpde.2004.v1.n4.a3)

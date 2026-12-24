@@ -4,10 +4,11 @@ title: "Eilenberg-Zilber Theorem"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Eilenberg-Zilber Theorem
@@ -102,8 +103,8 @@ Leading algebraic topologists suggest several pathways forward:
 
 ## 9. Key References
 
-- **[Foundational]** Eilenberg, S., & Zilber, J. A. *On Products of Complexes*. American Journal of Mathematics, 1953. 
-- **[Foundational]** Mac Lane, S. *Homology*. Springer-Verlag (Classics in Mathematics), 1963.
+- **[Foundational]** Eilenberg, S., & Zilber, J. A. *On Products of Complexes*. American Journal of Mathematics, 1953. [DOI](https://doi.org/10.2307/2372629)
+- **[Foundational]** Mac Lane, S. *Homology*. Springer-Verlag (Classics in Mathematics), 1963. [DOI](https://doi.org/10.1007/978-3-642-62029-4)
 - **[SOTA / Recent]** Rubio, J., & Sergeraert, F. *Constructive Algebraic Topology*. Bulletin des Sciences Mathématiques, 2006.
 - **[SOTA / Recent]** Domínguez, C., & Rubio, J. *A formalized proof of the Eilenberg-Zilber theorem*. Logical Methods in Computer Science, 2011.
 - **[Survey]** May, J. P. *Simplicial Objects in Algebraic Topology*. University of Chicago Press, 1967.

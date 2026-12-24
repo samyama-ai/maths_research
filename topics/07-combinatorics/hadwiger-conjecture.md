@@ -4,10 +4,11 @@ title: "Hadwiger Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hadwiger Conjecture
@@ -94,13 +95,15 @@ Two distinct gaps:
 
 The next concrete milestone is $t=7$: proving every $K_7$-minor-free graph is 6-colorable. Kawarabayashi–Toft reduces it to handling graphs with a $K_{4,4}$ minor but no $K_7$ minor; the missing ingredient is a Wagner-type decomposition for $K_7$, which does not exist (Jørgensen's conjecture on 6-connected $K_6$-minor-free graphs — every such graph is apex — is itself open and is a prerequisite-flavored problem).
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Density-increment / small-graph reduction** (Postle, Delcourt, Waterloo/Illinois). The $O(t\log\log t)$ bound of Delcourt–Postle, announced for *J. Amer. Math. Soc.*, is the active frontier; effort is on removing $\log\log t$ entirely. *(frontier — verify publication details)*
 - **Norin–Song–Postle school** (McGill, Georgia Tech): refining $K_t$-minor extraction from graphs of average degree slightly above $t$, using rooted-minor and "well-linked set" machinery.
 - **Odd Hadwiger** (Gerards–Seymour conjecture: $\chi(G)\le t$ if $G$ has no odd $K_{t+1}$ minor). Steiner and collaborators (ETH Zürich) have pushed bounds to $O(t\log\log t)$ matching the ordinary case *(frontier — verify)*, and proved several relaxations for $\alpha(G)=2$.
 - **Independence number 2** (Seymour, Chudnovsky, Bosse): the case $\alpha(G)=2$ reduces to showing every graph on $n$ vertices whose complement is triangle-free has a $K_{\lceil n/2\rceil}$ minor — a Ramsey-flavored statement, partially resolved.
 - **Clustered and fractional relaxations** (Wood, Dvořák, Norin): "every $K_t$-minor-free graph is $(t-1)$-colorable with bounded monochromatic components" — proved in strong forms and viewed as evidence.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Illingworth et al. (2025) on *Dominating Kt‐Models* ([DOI](https://doi.org/10.1002/jgt.23272)); and Liu et al. (2026) on *Clustered coloring of graphs excluding a subgraph and a minor* ([DOI](https://doi.org/10.1016/j.jctb.2026.08.001)).
 
 ## 8. Future Work
 
@@ -117,18 +120,20 @@ The next concrete milestone is $t=7$: proving every $K_7$-minor-free graph is 6-
 - **[Foundational]** G. A. Dirac. *A property of 4-chromatic graphs and some remarks on critical graphs.* Journal of the London Mathematical Society **27** (1952), 85–92.
 - **[Foundational]** W. Mader. *Homomorphiesätze für Graphen.* Mathematische Annalen **178** (1968), 154–168.
 - **[Milestone]** N. Robertson, P. Seymour, R. Thomas. *Hadwiger's conjecture for $K_6$-free graphs.* Combinatorica **13** (1993), 279–361.
-- **[Bounds]** A. V. Kostochka. *Lower bound of the Hadwiger number of graphs by their average degree.* Combinatorica **4** (1984), 307–316.
-- **[Bounds]** A. Thomason. *An extremal function for contractions of graphs.* Mathematical Proceedings of the Cambridge Philosophical Society **95** (1984), 261–265.
-- **[Bounds]** A. Thomason. *The extremal function for complete minors.* Journal of Combinatorial Theory Series B **81** (2001), 318–338.
+- **[Bounds]** A. V. Kostochka. *Lower bound of the Hadwiger number of graphs by their average degree.* Combinatorica **4** (1984), 307–316. [DOI](https://doi.org/10.1007/bf02579141)
+- **[Bounds]** A. Thomason. *An extremal function for contractions of graphs.* Mathematical Proceedings of the Cambridge Philosophical Society **95** (1984), 261–265. [DOI](https://doi.org/10.1017/s0305004100061521)
+- **[Bounds]** A. Thomason. *The extremal function for complete minors.* Journal of Combinatorial Theory Series B **81** (2001), 318–338. [DOI](https://doi.org/10.1006/jctb.2000.2013)
 - **[SOTA]** S. Norin, L. Postle, Z.-X. Song. *Breaking the degeneracy barrier for coloring graphs with no $K_t$ minor.* Advances in Mathematics **422** (2023), 109020.
-- **[SOTA]** M. Delcourt, L. Postle. *Reducing linear Hadwiger's conjecture to coloring small graphs.* arXiv:2108.01633 (2021); Journal of the American Mathematical Society (2025).
+- **[SOTA]** M. Delcourt, L. Postle. *Reducing linear Hadwiger's conjecture to coloring small graphs.* arXiv:2108.01633 (2021); Journal of the American Mathematical Society (2025). [DOI](https://doi.org/10.1090/jams/1047)
 - **[Relaxation]** B. Reed, P. Seymour. *Fractional colouring and Hadwiger's conjecture.* Journal of Combinatorial Theory Series B **74** (1998), 147–152.
-- **[Negative]** J. Barát, G. Joret, D. R. Wood. *Disproof of the list Hadwiger conjecture.* Electronic Journal of Combinatorics **18** (2011), #P232.
+- **[Negative]** J. Barát, G. Joret, D. R. Wood. *Disproof of the list Hadwiger conjecture.* Electronic Journal of Combinatorics **18** (2011), #P232. [DOI](https://doi.org/10.37236/719)
 - **[Partial]** K. Kawarabayashi, B. Toft. *Any 7-chromatic graph has $K_7$ or $K_{4,4}$ as a minor.* Combinatorica **25** (2005), 327–353.
-- **[Partial]** B. Albar, D. Gonçalves. *On triangles in $K_r$-minor free graphs.* Journal of Graph Theory **88** (2018), 154–173.
-- **[Random]** B. Bollobás, P. A. Catlin, P. Erdős. *Hadwiger's conjecture is true for almost every graph.* European Journal of Combinatorics **1** (1980), 195–199.
-- **[Survey]** P. Seymour. *Hadwiger's conjecture.* In *Open Problems in Mathematics* (J. F. Nash Jr., M. Th. Rassias, eds.), Springer, 2016, 417–437.
-- **[Survey/Book]** T. R. Jensen, B. Toft. *Graph Coloring Problems.* Wiley-Interscience, 1995.
+- **[Partial]** B. Albar, D. Gonçalves. *On triangles in $K_r$-minor free graphs.* Journal of Graph Theory **88** (2018), 154–173. [DOI](https://doi.org/10.1002/jgt.22203)
+- **[Random]** B. Bollobás, P. A. Catlin, P. Erdős. *Hadwiger's conjecture is true for almost every graph.* European Journal of Combinatorics **1** (1980), 195–199. [DOI](https://doi.org/10.1016/s0195-6698(80)80001-1)
+- **[Survey]** P. Seymour. *Hadwiger's conjecture.* In *Open Problems in Mathematics* (J. F. Nash Jr., M. Th. Rassias, eds.), Springer, 2016, 417–437. [DOI](https://doi.org/10.1007/978-3-319-32162-2_13)
+- **[Survey/Book]** T. R. Jensen, B. Toft. *Graph Coloring Problems.* Wiley-Interscience, 1995. [DOI](https://doi.org/10.1002/9781118032497)
+- **[SOTA]** Freddie Illingworth, David R. Wood. *Dominating Kt‐Models.* 2025. — [DOI](https://doi.org/10.1002/jgt.23272)
+- **[SOTA]** Chun‐Hung Liu, David R. Wood. *Clustered coloring of graphs excluding a subgraph and a minor.* 2026. — [DOI](https://doi.org/10.1016/j.jctb.2026.08.001)
 
 ## 10. Worked Example / Concrete Special Case
 

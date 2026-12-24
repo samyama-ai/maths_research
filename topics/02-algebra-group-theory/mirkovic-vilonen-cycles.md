@@ -4,10 +4,11 @@ title: "Mirkovic-Vilonen Cycles"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Mirkovic-Vilonen Cycles
@@ -101,13 +102,15 @@ and that polytopes so defined ("MV polytopes", equivalently BZ data) carry a cry
 
 Section 4 settles comparison of bases in ranks $\le 4$ and refutes it at rank 5. The residual gap is structural: **there is no invariant known to be complete for MV cycles.** DH measures separate strictly more cycles than polytopes but are not proved to be a complete invariant; the exact statement "$\mathrm{DH}(Z) = \mathrm{DH}(Z') \Rightarrow Z = Z'$" is open even in type $A_5$. Crossing the gap requires either (i) a moduli-theoretic description of $\{Z : P(Z) = P\}$ for arbitrary $P$, or (ii) a characterisation of the MV basis by intrinsic axioms (positivity, integrality, a bar-type involution) strong enough to prove or disprove independence of the pinning.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Measure-theoretic refinements.** Extending BKK's DH-measure crystal to affine and Kac–Moody types; computing measures via equivariant multiplicities of quiver-variety components. Groups at Toronto/Perimeter, IMJ-PRG (Paris), and Cornell.
 - **Computation of fusion.** Dranowski–Kamnitzer–Morton-Ferguson compute products of MV cycles by degeneration in the Beilinson–Drinfeld Grassmannian, giving structure constants in low rank; positivity holds in every computed case. *(frontier — verify: no general positivity proof.)*
 - **Symplectic duality.** MV cycles as components of Lagrangians in Coulomb-branch/BFN presentations, aiming at a categorification where cycles with equal polytopes become distinguishable objects. *(frontier — verify.)*
 - **Cluster comparison.** Relating the MV basis to the theta / generic bases of $\mathbb{C}[N]$ arising from cluster structures (Gross–Hacking–Keel–Kontsevich, Geiß–Leclerc–Schröer); the $A_5$ discrepancy suggests MV sits with the generic basis rather than the dual canonical one. *(frontier — verify.)*
 - **$p$-adic and integral aspects.** MV cycles over $\mathbb{Z}$ and mod-$p$ Satake, where the polytope-to-cycle failure interacts with torsion in IC stalks.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cass et al. (2025) on *The geometric Satake equivalence for integral motives* ([DOI](https://doi.org/10.1112/s0010437x25102480)).
 
 ## 8. Future Work
 
@@ -132,6 +135,7 @@ Section 4 settles comparison of bases in ranks $\le 4$ and refutes it at rank 5.
 - **[SOTA / Recent]** P. Baumann, J. Kamnitzer, P. Tingley. *Affine Mirković–Vilonen polytopes.* Publications mathématiques de l'IHÉS **120** (2014), 113–205. [DOI](https://doi.org/10.1007/s10240-013-0057-y)
 - **[Related]** M. Kashiwara, Y. Saito. *Geometric construction of crystal bases.* Duke Mathematical Journal **89** (1997), 9–36. [DOI](https://doi.org/10.1215/s0012-7094-97-08902-x)
 - **[Survey]** X. Zhu. *An introduction to affine Grassmannians and the geometric Satake equivalence.* In *Geometry of Moduli Spaces and Representation Theory*, IAS/Park City Mathematics Series 24, AMS, 2017. [DOI](https://doi.org/10.1090/pcms/024/02)
+- **[SOTA]** Robert Cass, Thibaud van den Hove, Jakob Scholbach. *The geometric Satake equivalence for integral motives.* 2025. — [DOI](https://doi.org/10.1112/s0010437x25102480)
 
 ## 10. Worked Example / Concrete Special Case
 

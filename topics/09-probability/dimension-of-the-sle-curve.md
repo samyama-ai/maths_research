@@ -4,10 +4,11 @@ title: "Dimension of the SLE Curve"
 topic: 09-probability
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Dimension of the SLE Curve
@@ -72,13 +73,15 @@ While the dimension (the exponent in the power law) is definitively established,
 
 The exact mathematical step remaining was to identify the correct gauge function $\phi(r) = r^d L(r)$, where $L(r)$ is a slowly varying function (e.g., logarithmic corrections), such that the exact Hausdorff measure $\mathcal{H}^\phi(\gamma)$ is non-trivial ($0 < \mathcal{H}^\phi(\gamma) < \infty$). For standard Brownian motion ($\kappa \ge 8$), the precise gauge function is $r^2 \log(1/r) \log \log(1/r)$. For $\text{SLE}_\kappa$ with $\kappa < 8$, bridging this gap requires elevating the two-point Green's function bounds from asymptotic inequalities up to exact limiting constants, constructing a natural parameterization (the Minkowski content) on the curve, and establishing the uniform integrability of the associated local martingales.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Active research has pivoted from the raw dimension to precise parameterizations and generalizations across varying topologies:
 - **Minkowski Content and Natural Parameterization:** Led by schools following Lawler and Rezaei, researchers are constructing the exact $d$-dimensional measure on SLE curves and proving it agrees with the limit of the discrete lengths of lattice models.
 - **Liouville Quantum Gravity (LQG):** Work by the Cambridge and MIT probability groups (including Miller, Sheffield, and Gwynne) involves mapping SLE onto random surfaces defined by the Gaussian Free Field. This establishes the Knizhnik-Polyakov-Zamolodchikov (KPZ) formula, relating the Euclidean dimension of SLE to its "quantum dimension" on an LQG surface.
 - **Exact Gauge Functions:** *(frontier — verify)* Recent preprints from leading stochastic analysis groups claim to have established the exact logarithmic corrections to the gauge function for the optimal Hausdorff measure of $\text{SLE}_\kappa$ in the simple regime ($\kappa \le 4$), asserting that no macroscopic logarithmic corrections are needed for certain natural parameterizations.
 - **Conformal Loop Ensembles (CLE):** Evaluating the macroscopic fractal dimension of the "carpets" and "gaskets" formed by infinite collections of non-crossing SLE loops.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Miller et al. (2024) on *Existence and uniqueness of the conformally covariant volume measure on conformal loop ensembles* ([DOI](https://doi.org/10.1214/23-aihp1396)); and Kavvadias et al. (2026) on *Conformal removability of non-simple Schramm-Loewner evolutions* ([DOI](https://doi.org/10.1007/s00222-026-01427-3)).
 
 ## 8. Future Work
 
@@ -89,11 +92,13 @@ Leading mathematicians in the field articulate several open pathways and future 
 
 ## 9. Key References
 
-- **[Foundational]** O. Schramm. *Scaling limits of loop-erased random walks and uniform spanning trees.* Israel Journal of Mathematics, 118, 221-288, 2000.
-- **[Foundational]** S. Rohde, O. Schramm. *Basic properties of SLE.* Annals of Mathematics, 161(2), 883-924, 2005.
-- **[SOTA / Recent]** V. Beffara. *The dimension of the SLE curves.* The Annals of Probability, 36(4), 1421-1452, 2008.
-- **[SOTA / Recent]** G. F. Lawler, M. A. Rezaei. *Minkowski content and natural parameterization for the Schramm-Loewner evolution.* The Annals of Probability, 43(3), 1082-1120, 2015.
+- **[Foundational]** O. Schramm. *Scaling limits of loop-erased random walks and uniform spanning trees.* Israel Journal of Mathematics, 118, 221-288, 2000. [DOI](https://doi.org/10.1007/bf02803524)
+- **[Foundational]** S. Rohde, O. Schramm. *Basic properties of SLE.* Annals of Mathematics, 161(2), 883-924, 2005. [DOI](https://doi.org/10.4007/annals.2005.161.883)
+- **[SOTA / Recent]** V. Beffara. *The dimension of the SLE curves.* The Annals of Probability, 36(4), 1421-1452, 2008. [DOI](https://doi.org/10.1214/07-aop364)
+- **[SOTA / Recent]** G. F. Lawler, M. A. Rezaei. *Minkowski content and natural parameterization for the Schramm-Loewner evolution.* The Annals of Probability, 43(3), 1082-1120, 2015. [DOI](https://doi.org/10.1214/13-aop874)
 - **[Survey]** G. F. Lawler. *Conformally Invariant Processes in the Plane.* Mathematical Surveys and Monographs, Vol. 114, American Mathematical Society, 2005.
+- **[SOTA]** Jason Miller, Lukas Schoug. *Existence and uniqueness of the conformally covariant volume measure on conformal loop ensembles.* 2024. — [DOI](https://doi.org/10.1214/23-aihp1396)
+- **[SOTA]** Konstantinos Kavvadias, Jason Miller, Lukas Schoug. *Conformal removability of non-simple Schramm-Loewner evolutions.* 2026. — [DOI](https://doi.org/10.1007/s00222-026-01427-3)
 
 ## 10. Worked Example / Concrete Special Case
 

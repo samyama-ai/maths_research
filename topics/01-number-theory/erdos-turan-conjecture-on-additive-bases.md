@@ -4,10 +4,11 @@ title: "Erdos-Turan Conjecture on Additive Bases"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Erdős–Turán Conjecture on Additive Bases
@@ -112,18 +113,18 @@ No candidate for either is known.
 
 ## 9. Key References
 
-- **[Foundational]** P. Erdős, P. Turán. *On a problem of Sidon in additive number theory, and on some related problems.* Journal of the London Mathematical Society **16** (1941), 212–215.
+- **[Foundational]** P. Erdős, P. Turán. *On a problem of Sidon in additive number theory, and on some related problems.* Journal of the London Mathematical Society **16** (1941), 212–215. [DOI](https://doi.org/10.1112/jlms/s1-16.4.212)
 - **[Foundational]** P. Erdős, W. H. J. Fuchs. *On a problem of additive number theory.* Journal of the London Mathematical Society **31** (1956), 67–73.
 - **[Foundational]** P. Erdős. *Problems and results in additive number theory.* Colloque sur la Théorie des Nombres, Bruxelles, 1955; Georges Thone / Masson, 1956, 127–137.
-- **[Structural]** I. Z. Ruzsa. *A just basis.* Monatshefte für Mathematik **109** (1990), 145–151.
-- **[Counterexample / $\mathbb{Z}$]** M. B. Nathanson. *Unique representation bases for the integers.* Acta Arithmetica **108** (2003), 1–8.
+- **[Structural]** I. Z. Ruzsa. *A just basis.* Monatshefte für Mathematik **109** (1990), 145–151. [DOI](https://doi.org/10.1007/bf01302934)
+- **[Counterexample / $\mathbb{Z}$]** M. B. Nathanson. *Unique representation bases for the integers.* Acta Arithmetica **108** (2003), 1–8. [DOI](https://doi.org/10.4064/aa108-1-1)
 - **[Counterexample / $\mathbb{Z}_m$]** Y.-G. Chen. *The analogue of Erdős–Turán conjecture in $\mathbb{Z}_m$.* Journal of Number Theory **128** (2008), 2573–2581.
 - **[SOTA]** G. Grekos, L. Haddad, C. Helou, J. Pihko. *On the Erdős–Turán conjecture.* Journal of Number Theory **102** (2003), 339–352.
 - **[SOTA]** P. Borwein, S. Choi, F. Chu. *An old conjecture of Erdős–Turán on additive bases.* Mathematics of Computation **75** (2006), 475–484.
-- **[Survey]** A. Sárközy, V. T. Sós. *On additive representation functions.* In: *The Mathematics of Paul Erdős I*, Springer, 1997, 129–150.
+- **[Survey]** A. Sárközy, V. T. Sós. *On additive representation functions.* In: *The Mathematics of Paul Erdős I*, Springer, 1997, 129–150. [DOI](https://doi.org/10.1007/978-3-642-60408-9_11)
 - **[Book]** H. Halberstam, K. F. Roth. *Sequences.* Oxford University Press, 1966.
-- **[Book]** M. B. Nathanson. *Additive Number Theory: The Classical Bases.* Graduate Texts in Mathematics 164, Springer, 1996.
-- **[Book]** T. Tao, V. H. Vu. *Additive Combinatorics.* Cambridge Studies in Advanced Mathematics 105, Cambridge University Press, 2006.
+- **[Book]** M. B. Nathanson. *Additive Number Theory: The Classical Bases.* Graduate Texts in Mathematics 164, Springer, 1996. [DOI](https://doi.org/10.5860/choice.35-0343)
+- **[Book]** T. Tao, V. H. Vu. *Additive Combinatorics.* Cambridge Studies in Advanced Mathematics 105, Cambridge University Press, 2006. [DOI](https://doi.org/10.1017/cbo9780511755149)
 
 ## 10. Worked Example / Concrete Special Case
 

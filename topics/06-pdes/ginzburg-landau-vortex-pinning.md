@@ -4,10 +4,11 @@ title: "Ginzburg Landau Vortex Pinning"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Ginzburg-Landau Vortex Pinning
@@ -102,10 +103,10 @@ Leading mathematicians in the field articulate several clear open pathways for f
 
 ## 9. Key References
 
-- **[Foundational]** Bethuel, F., Brezis, H., & Hélein, F. *Ginzburg-Landau Vortices.* Birkhäuser, 1994.
+- **[Foundational]** Bethuel, F., Brezis, H., & Hélein, F. *Ginzburg-Landau Vortices.* Birkhäuser, 1994. [DOI](https://doi.org/10.1007/978-1-4612-0287-5)
 - **[Foundational]** Lassoued, L., & Mironescu, P. "Ginzburg-Landau type energy with weight." *Annales de l'Institut Henri Poincaré C, Analyse Non Linéaire*, 1999.
 - **[Foundational]** Andre, N., Bauman, P., & Phillips, D. "Vortex pinning with bounded fields for the Ginzburg-Landau equation." *Annales de l'Institut Henri Poincaré C, Analyse Non Linéaire*, 2003.
-- **[SOTA / Recent]** Sandier, E., & Serfaty, S. *Vortices in the Magnetic Ginzburg-Landau Model.* Birkhäuser, 2007.
+- **[SOTA / Recent]** Sandier, E., & Serfaty, S. *Vortices in the Magnetic Ginzburg-Landau Model.* Birkhäuser, 2007. [DOI](https://doi.org/10.1007/978-0-8176-4550-2)
 - **[SOTA / Recent]** Kachmar, A. "Magnetic Ginzburg-Landau functional with discontinuous pinning." *Calculus of Variations and Partial Differential Equations*, 2014.
 - **[Survey]** Serfaty, S. "Ginzburg-Landau vortices, Coulomb gases, and renormalized energies." *Journal of Statistical Physics*, 2014.
 

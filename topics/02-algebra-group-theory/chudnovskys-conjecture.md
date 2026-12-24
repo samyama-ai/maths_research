@@ -4,10 +4,11 @@ title: "Chudnovsky's Conjecture"
 topic: 02-algebra-group-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Chudnovsky's Conjecture
@@ -96,13 +97,15 @@ The gap between the ELS lower bound $\left(\frac{\alpha(I)}{N}\right)$ and Chudn
 
 To cross this gap, mathematicians must bypass the failure of the Harbourne-Huneke uniform containment. The obstacle requires constructing specific polynomial witnesses of low degree inside $I^{(m)}$ without relying on $I^m$. Furthermore, there is a technical characteristic gap: methods in characteristic $p > 0$ utilizing tight closure, the Frobenius endomorphism, and Hasse derivatives often yield powerful local vanishing theorems. However, "lifting" these exact numerical bounds from positive characteristic back to characteristic zero without degrading the inequality bounds is notoriously difficult, as the limit processes often introduce error terms that erase the delicate $\frac{N-1}{N}$ advantage.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Active research continues to bridge algebraic geometry, characteristic $p$ methods, and commutative algebra to resolve these symbolic power bounds. 
 
 Recently, there has been immense traction involving the use of Hasse derivatives and differential operators over algebraically closed fields of positive characteristic, combined with sophisticated specialization techniques to characteristic zero. 
 
 `*(frontier — verify)*` In a preprint posted in August 2026 (arXiv:2608.16040), researchers Tài Huy Hà and Aniketh Sivakumar announced a full proof of both Chudnovsky's and Demailly's conjectures for *any* finite set of points in $\mathbb{P}^N_k$ over an algebraically closed field of characteristic 0. Their methodology heavily relies on passing the problem to positive characteristic $p$, utilizing properties of the Frobenius map to accurately track the asymptotic order of vanishing, and carefully descending the results back to characteristic 0 without losing the strict lower bounds. The mathematics community is actively reviewing these claims, marking a potential resolution to a forty-five-year-old open problem.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kumar et al. (2026) on *Symbolic powers of classical varieties* ([DOI](https://doi.org/10.1007/s11856-026-2931-6)).
 
 ## 8. Future Work
 
@@ -119,6 +122,7 @@ If the current frontier claims hold up to rigorous peer review, the pathways for
 - **[Foundational]** Ein, L., Lazarsfeld, R., Smith, K. E. *Uniform bounds and symbolic powers on smooth varieties.* Inventiones mathematicae, 2001. [DOI](https://doi.org/10.1007/s002220100121)
 - **[Survey]** Bocci, C., Harbourne, B. *Comparing Powers and Symbolic Powers of Ideals.* Journal of Algebraic Geometry, 2010. [DOI](https://doi.org/10.1090/s1056-3911-09-00530-x)
 - **[SOTA / Recent]** Hà, T. H., Sivakumar, A. *Chudnovsky's and Demailly's Conjectures for Points in Projective Space.* arXiv:2608.16040, 2026.
+- **[SOTA]** Arvind Kumar, Vivek Mukundan. *Symbolic powers of classical varieties.* 2026. — [DOI](https://doi.org/10.1007/s11856-026-2931-6)
 
 ## 10. Worked Example / Concrete Special Case
 

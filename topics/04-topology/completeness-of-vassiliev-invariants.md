@@ -4,10 +4,11 @@ title: "Completeness of Vassiliev Invariants"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Completeness of Vassiliev Invariants
@@ -92,13 +93,15 @@ The precise barrier: $C_n$-equivalence classes of knots are computable and finit
 $$\bigcap_{n\ge 1}\ \{K' : K' \text{ is } C_n\text{-equivalent to } K\}$$
 from containing more than $K$. Completeness is exactly the statement that this intersection is a singleton for every $K$ — i.e. that the Goussarov–Habiro filtration of the knot monoid is *separating*, the analogue of residual nilpotence. Proving that requires either (a) a geometric inverse to $Z$, or (b) a residual-nilpotence theorem for a group-like object whose "abelianized layers" are $\mathcal{A}_n$. Neither exists. A single non-invertible knot proven indistinguishable from its reverse by all finite type invariants would settle the problem negatively.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Clasper/claspers-and-quantum-groups school** (Habiro and successors, Kyoto; Massuyeau, Strasbourg): unified functorial and universal invariants of bottom tangles, refining $Z$ integrally and studying torsion in the Goussarov–Habiro groups.
 - **Weight-system computation via combinatorics and machine assistance**: Chmutov, Kazarian, Lando and collaborators have pushed $\mathfrak{gl}_N$ and $\mathfrak{sl}_2$ weight-system evaluation to previously intractable diagram families through recursion relations on chord diagrams. *(frontier — verify)* Reported extensions of $\dim\mathcal{A}_n$ tables beyond $n=12$ remain unconfirmed.
 - **Orientation-detection programme**: renewed attempts to build a weight system sensitive to reversal, typically via non-Lie sources (Vogel's $\Lambda$, planar-algebra methods) or via cabling of the Kontsevich integral.
 - **Homological knot theory bridge**: attempts to relate perturbative expansions of Khovanov/HOMFLY homology or knot Floer to finite type data; a positive link would import the unknot-detection theorem into $\mathcal{V}$.
 - **Configuration-space integrals** (Bott–Taubes, Volić, Koytcheff): the Goodwillie–Weiss embedding calculus tower for $\mathrm{Emb}(S^1,\mathbb{R}^3)$ is conjecturally the finite type filtration; convergence of that tower for $1$-dimensional knots would be a form of completeness. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kosanović (2024) on *Embedding calculus and grope cobordism of knots* ([DOI](https://doi.org/10.1016/j.aim.2024.109779)); and Khudoteplov et al. (2025) on *Can Yang-Baxter imply Lie algebra?* ([DOI](https://doi.org/10.1016/j.physletb.2025.139586)).
 
 ## 8. Future Work
 
@@ -112,8 +115,8 @@ from containing more than $K$. Completeness is exactly the statement that this i
 ## 9. Key References
 
 - **[Foundational]** V. A. Vassiliev. *Cohomology of knot spaces.* In *Theory of Singularities and its Applications* (V. I. Arnold, ed.), Advances in Soviet Mathematics 1, AMS, 1990, 23–69. [DOI](https://doi.org/10.1090/advsov/001/03)
-- **[Foundational]** M. Kontsevich. *Vassiliev's knot invariants.* Advances in Soviet Mathematics 16 (Part 2), AMS, 1993, 137–150.
-- **[Foundational]** D. Bar-Natan. *On the Vassiliev knot invariants.* Topology 34 (1995), 423–472.
+- **[Foundational]** M. Kontsevich. *Vassiliev's knot invariants.* Advances in Soviet Mathematics 16 (Part 2), AMS, 1993, 137–150. [DOI](https://doi.org/10.1090/advsov/016.2/04)
+- **[Foundational]** D. Bar-Natan. *On the Vassiliev knot invariants.* Topology 34 (1995), 423–472. [DOI](https://doi.org/10.1016/0040-9383(95)93237-2)
 - **[Foundational]** J. S. Birman, X.-S. Lin. *Knot polynomials and Vassiliev's invariants.* Inventiones Mathematicae 111 (1993), 225–270.
 - **[Structural]** K. Habiro. *Claspers and finite type invariants of links.* Geometry & Topology 4 (2000), 1–83. [DOI](https://doi.org/10.2140/gt.2000.4.1)
 - **[Structural]** M. Goussarov. *Finite type invariants and n-equivalence of 3-manifolds.* C. R. Acad. Sci. Paris Sér. I Math. 329 (1999), 517–522. [DOI](https://doi.org/10.1016/s0764-4442(00)80053-1)
@@ -123,9 +126,11 @@ from containing more than $K$. Completeness is exactly the statement that this i
 - **[Related]** T. Stanford. *Braid commutators and Vassiliev invariants.* Pacific Journal of Mathematics 174 (1996), 269–276. [DOI](https://doi.org/10.2140/pjm.1996.174.269)
 - **[Related]** H. R. Morton, P. R. Cromwell. *Distinguishing mutants by knot polynomials.* Journal of Knot Theory and Its Ramifications 5 (1996), 225–238. [DOI](https://doi.org/10.1142/s0218216596000163)
 - **[Related]** N. Habegger, X.-S. Lin. *The classification of links up to link-homotopy.* Journal of the AMS 3 (1990), 389–419. [DOI](https://doi.org/10.2307/1990959)
-- **[Survey]** S. Chmutov, S. Duzhin, J. Mostovoy. *Introduction to Vassiliev Knot Invariants.* Cambridge University Press, 2012.
+- **[Survey]** S. Chmutov, S. Duzhin, J. Mostovoy. *Introduction to Vassiliev Knot Invariants.* Cambridge University Press, 2012. [DOI](https://doi.org/10.1017/cbo9781139107846)
 - **[Survey]** S. Chmutov, S. Duzhin. *The Kontsevich integral.* Acta Applicandae Mathematicae 66 (2001), 155–190.
 - **[Survey]** P. M. Kronheimer, T. S. Mrowka. *Khovanov homology is an unknot-detector.* Publications Mathématiques de l'IHÉS 113 (2011), 97–208. [DOI](https://doi.org/10.1007/s10240-010-0030-y)
+- **[SOTA]** Danica Kosanović. *Embedding calculus and grope cobordism of knots.* 2024. — [DOI](https://doi.org/10.1016/j.aim.2024.109779)
+- **[SOTA]** Dmitry Khudoteplov, A. A. Morozov, A. V. Sleptsov. *Can Yang-Baxter imply Lie algebra?.* 2025. — [DOI](https://doi.org/10.1016/j.physletb.2025.139586)
 
 ## 10. Worked Example / Concrete Special Case
 

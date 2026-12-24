@@ -4,10 +4,11 @@ title: "Random Walk on the Giant Component of Erdos-Renyi Graphs"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Random Walk on the Giant Component of Erdős–Rényi Graphs
@@ -103,21 +104,21 @@ Proven: **order** of the mixing time everywhere in $1<\lambda$, $\varepsilon^3n\
 ## 9. Key References
 
 - **[Foundational]** P. Erdős, A. Rényi. *On the evolution of random graphs.* Publ. Math. Inst. Hungar. Acad. Sci. 5 (1960), 17–61.
-- **[Foundational]** R. Lyons, R. Pemantle, Y. Peres. *Ergodic theory on Galton–Watson trees: speed of random walk and dimension of harmonic measure.* Ergodic Theory Dynam. Systems 15 (1995), 593–619.
+- **[Foundational]** R. Lyons, R. Pemantle, Y. Peres. *Ergodic theory on Galton–Watson trees: speed of random walk and dimension of harmonic measure.* Ergodic Theory Dynam. Systems 15 (1995), 593–619. [DOI](https://doi.org/10.1017/s0143385700008543)
 - **[Foundational]** N. Fountoulakis, B. Reed. *The evolution of the mixing rate of a simple random walk on the giant component of a random graph.* Random Structures & Algorithms 33 (2008), 68–86.
 - **[Foundational]** I. Benjamini, G. Kozma, N. Wormald. *The mixing time of the giant component of a random graph.* Random Structures & Algorithms 45 (2014), 383–407.
-- **[SOTA]** A. Nachmias, Y. Peres. *Critical random graphs: diameter and mixing time.* Annals of Probability 36 (2008), 1267–1286.
+- **[SOTA]** A. Nachmias, Y. Peres. *Critical random graphs: diameter and mixing time.* Annals of Probability 36 (2008), 1267–1286. [DOI](https://doi.org/10.1214/07-aop358)
 - **[SOTA]** J. Ding, J. H. Kim, E. Lubetzky, Y. Peres. *Anatomy of a young giant component in the random graph.* Random Structures & Algorithms 39 (2011), 139–178.
-- **[SOTA]** J. Ding, E. Lubetzky, Y. Peres. *Mixing time of near-critical random graphs.* Annals of Probability 40 (2012), 979–1008.
-- **[SOTA]** N. Berestycki, E. Lubetzky, Y. Peres, A. Sly. *Random walks on the random graph.* Annals of Probability 46 (2018), 456–490.
-- **[SOTA]** A. Ben-Hamou, J. Salez. *Cutoff for nonbacktracking random walks on sparse random graphs.* Annals of Probability 45 (2017), 1752–1770.
-- **[SOTA]** C. Bordenave, P. Caputo, J. Salez. *Random walk on sparse random digraphs.* Probability Theory and Related Fields 170 (2018), 933–960.
+- **[SOTA]** J. Ding, E. Lubetzky, Y. Peres. *Mixing time of near-critical random graphs.* Annals of Probability 40 (2012), 979–1008. [DOI](https://doi.org/10.1214/11-aop647)
+- **[SOTA]** N. Berestycki, E. Lubetzky, Y. Peres, A. Sly. *Random walks on the random graph.* Annals of Probability 46 (2018), 456–490. [DOI](https://doi.org/10.1214/17-aop1189)
+- **[SOTA]** A. Ben-Hamou, J. Salez. *Cutoff for nonbacktracking random walks on sparse random graphs.* Annals of Probability 45 (2017), 1752–1770. [DOI](https://doi.org/10.1214/16-aop1100)
+- **[SOTA]** C. Bordenave, P. Caputo, J. Salez. *Random walk on sparse random digraphs.* Probability Theory and Related Fields 170 (2018), 933–960. [DOI](https://doi.org/10.1007/s00440-017-0796-7)
 - **[SOTA]** C. Cooper, A. Frieze. *The cover time of the giant component of a random graph.* Random Structures & Algorithms 32 (2008), 401–439.
-- **[SOTA]** M. Barlow, J. Ding, A. Nachmias, Y. Peres. *The evolution of the cover time.* Combinatorics, Probability and Computing 20 (2011), 331–345.
-- **[SOTA]** D. Croydon. *Scaling limit for the random walk on the largest connected component of the critical random graph.* Publications of RIMS 48 (2012), 279–338.
-- **[SOTA]** L. Addario-Berry, N. Broutin, C. Goldschmidt. *The continuum limit of critical random graphs.* Probability Theory and Related Fields 152 (2012), 367–406.
-- **[Survey]** D. A. Levin, Y. Peres. *Markov Chains and Mixing Times*, 2nd ed. American Mathematical Society, 2017.
-- **[Survey]** R. van der Hofstad. *Random Graphs and Complex Networks, Vol. 1.* Cambridge University Press, 2017.
+- **[SOTA]** M. Barlow, J. Ding, A. Nachmias, Y. Peres. *The evolution of the cover time.* Combinatorics, Probability and Computing 20 (2011), 331–345. [DOI](https://doi.org/10.1017/s0963548310000489)
+- **[SOTA]** D. Croydon. *Scaling limit for the random walk on the largest connected component of the critical random graph.* Publications of RIMS 48 (2012), 279–338. [DOI](https://doi.org/10.2977/prims/70)
+- **[SOTA]** L. Addario-Berry, N. Broutin, C. Goldschmidt. *The continuum limit of critical random graphs.* Probability Theory and Related Fields 152 (2012), 367–406. [DOI](https://doi.org/10.1007/s00440-010-0325-4)
+- **[Survey]** D. A. Levin, Y. Peres. *Markov Chains and Mixing Times*, 2nd ed. American Mathematical Society, 2017. [DOI](https://doi.org/10.1090/mbk/107)
+- **[Survey]** R. van der Hofstad. *Random Graphs and Complex Networks, Vol. 1.* Cambridge University Press, 2017. [DOI](https://doi.org/10.1017/9781316779422)
 
 ## 10. Worked Example / Concrete Special Case
 

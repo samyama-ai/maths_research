@@ -4,10 +4,11 @@ title: "KLS Conjecture"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # KLS Conjecture
@@ -119,13 +120,15 @@ Two equivalent formulations of the crossing point:
 
 Neither reduction is known to be reversible without loss; closing the gap means producing a bound that is simultaneously sharp in the shell width and in the localization time.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Klartag (Weizmann) and Lehec (Poitiers/Paris-Dauphine)** continue the heat-flow line that resolved slicing. The key input, Guan's bound on a complex/real Monge–Ampère-type quantity, is being tested for whether it also controls the thin-shell width. *(frontier — verify)*
 - **Y. Chen, Y. T. Lee, S. Vempala, A. Jambulapati (Washington / Georgia Tech / Stanford)** pursue algorithmically-motivated refinements, where any improvement to $\psi_n$ transfers immediately to sampling and volume-computation complexity.
 - **Bizeul** and collaborators have developed small-ball and negative-moment estimates for log-concave measures that give an independent route to slicing-type bounds; extending these to isoperimetry is active. *(frontier — verify)*
 - **Eldan school (Weizmann):** refinements of stochastic localization with non-Gaussian tilts, and connections to spin-glass free-energy methods and to sampling from non-log-concave measures.
 - Applications continue to drive interest: mixing of Hamiltonian Monte Carlo and Riemannian samplers, differential privacy, and matrix-concentration analogues all consume KLS-type bounds.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Klartag et al. (2025) on *Isoperimetric inequalities in high-dimensional convex sets* ([DOI](https://doi.org/10.1090/bull/1869)); and Lee et al. (2024) on *Eldan's stochastic localization and the KLS conjecture: Isoperimetry, concentration and mixing* ([DOI](https://doi.org/10.4007/annals.2024.199.3.2)).
 
 ## 8. Future Work
 
@@ -139,7 +142,7 @@ Neither reduction is known to be reversible without loss; closing the gap means 
 
 - **[Foundational]** R. Kannan, L. Lovász, M. Simonovits. *Isoperimetric problems for convex bodies and a localization lemma.* Discrete & Computational Geometry, 13 (1995), 541–559. [DOI](https://doi.org/10.1007/bf02574061)
 - **[Foundational]** C. Borell. *Convex set functions in $d$-space.* Periodica Mathematica Hungarica, 6 (1975), 111–136.
-- **[Foundational]** S. G. Bobkov. *On isoperimetric constants for log-concave probability distributions.* Geometric Aspects of Functional Analysis (GAFA Seminar Notes), Lecture Notes in Math. 1910, Springer, 2007.
+- **[Foundational]** S. G. Bobkov. *On isoperimetric constants for log-concave probability distributions.* Geometric Aspects of Functional Analysis (GAFA Seminar Notes), Lecture Notes in Math. 1910, Springer, 2007. [DOI](https://doi.org/10.1007/978-3-540-72053-9_4)
 - **[Key technique]** R. Eldan. *Thin shell implies spectral gap up to polylog via a stochastic localization scheme.* Geometric and Functional Analysis, 23 (2013), 532–569. [DOI](https://doi.org/10.1007/s00039-013-0214-y)
 - **[Key technique]** R. Eldan, B. Klartag. *Approximately gaussian marginals and the hyperplane conjecture.* Contemporary Mathematics 545, AMS, 2011, 55–68. [DOI](https://doi.org/10.1090/conm/545/10764)
 - **[Structural]** E. Milman. *On the role of convexity in isoperimetry, spectral gap and concentration.* Inventiones Mathematicae, 177 (2009), 1–43. [DOI](https://doi.org/10.1007/s00222-009-0175-9)
@@ -153,6 +156,8 @@ Neither reduction is known to be reversible without loss; closing the gap means 
 - **[SOTA / Recent]** B. Klartag, J. Lehec. *Affirmative resolution of Bourgain's slicing problem using Guan's bound.* arXiv:2412.15044, 2024. [DOI](https://doi.org/10.1007/s00039-025-00718-w)
 - **[Survey]** S. Brazitikos, A. Giannopoulos, P. Valettas, B.-H. Vritsiou. *Geometry of Isotropic Convex Bodies.* Mathematical Surveys and Monographs 196, AMS, 2014. [DOI](https://doi.org/10.1090/surv/196)
 - **[Survey]** Y. T. Lee, S. S. Vempala. *The Kannan–Lovász–Simonovits conjecture.* Current Developments in Mathematics 2017, International Press, 2019. [DOI](https://doi.org/10.4310/cdm.2017.v2017.n1.a1)
+- **[SOTA]** Bo’az Klartag, Joseph Lehec. *Isoperimetric inequalities in high-dimensional convex sets.* 2025. — [DOI](https://doi.org/10.1090/bull/1869)
+- **[SOTA]** Yin Tat Lee, Santosh Vempala. *Eldan's stochastic localization and the KLS conjecture: Isoperimetry, concentration and mixing.* 2024. — [DOI](https://doi.org/10.4007/annals.2024.199.3.2)
 
 ## 10. Worked Example / Concrete Special Case
 

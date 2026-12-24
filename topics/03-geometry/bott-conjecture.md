@@ -4,10 +4,11 @@ title: "Bott Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bott Conjecture (Rational Ellipticity of Nonnegatively Curved Manifolds)
@@ -110,7 +111,7 @@ The precise missing step is a mechanism transferring a *lower sectional curvatur
 - **[SOTA / Recent]** G. P. Paternain, J. Petean. *Minimal entropy and collapsing with curvature bounded from below.* Inventiones Mathematicae **151** (2003), 415–450. [DOI](https://doi.org/10.1007/s00222-002-0262-7)
 - **[Survey]** B. Wilking. *Nonnegatively and positively curved manifolds.* Surveys in Differential Geometry **XI** (2007), 25–62. [DOI](https://doi.org/10.4310/sdg.2006.v11.n1.a3)
 - **[Survey]** W. Ziller. *Examples of Riemannian manifolds with non-negative sectional curvature.* Surveys in Differential Geometry **XI** (2007), 63–102. [DOI](https://doi.org/10.4310/sdg.2006.v11.n1.a4)
-- **[Survey / Textbook]** Y. Félix, S. Halperin, J.-C. Thomas. *Rational Homotopy Theory.* Graduate Texts in Mathematics 205, Springer, 2001.
+- **[Survey / Textbook]** Y. Félix, S. Halperin, J.-C. Thomas. *Rational Homotopy Theory.* Graduate Texts in Mathematics 205, Springer, 2001. [DOI](https://doi.org/10.11606/d.45.2025.tde-23062025-163248)
 
 ## 10. Worked Example / Concrete Special Case
 

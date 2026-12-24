@@ -4,10 +4,11 @@ title: "Iwahori-Hecke Algebra Isomorphism"
 topic: 02-algebra-group-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Iwahori-Hecke Algebra Isomorphism
@@ -90,12 +91,14 @@ Proven: the semisimple regime is a single isomorphism class per $W$ (Section 4),
 
 The precise missing step: **a parameter-detecting invariant valid outside the semisimple range and outside type $A$.** Concretely, one needs a functorial invariant $I(\mathcal{H})$ — candidates are the centre $Z(\mathcal{H})$ as a graded ring, the Hochschild cohomology $HH^\bullet(\mathcal{H})$, or the two-sided cell decomposition with its $\mathbf{a}$-function — that (i) is computable for all finite types, and (ii) reconstructs $|S|$, the Coxeter matrix $m(s,t)$, and the orbit of $\mathbf{q}$. At present the KL cell structure is *defined* via $W$ and no proof exists that it is intrinsic to the algebra.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Asymptotic algebras beyond equal parameters.** Extending P1–P15 to unequal parameters, notably for type $B_n$ with asymptotic parameter regimes; work in the Lusztig–Bonnafé–Geck lineage (Aberdeen, Kaiserslautern, Besançon). *(frontier — verify)*
 - **Categorification.** KLR/quiver Hecke algebras (Khovanov–Lauda, Rouquier) are graded and isomorphic to blocks of cyclotomic Hecke algebras via Brundan–Kleshchev; grading gives finer invariants than the ungraded ring, and there is active work on whether graded isomorphism forces parameter equality. *(frontier — verify)*
 - **Affine and $p$-adic side.** Solleveld and collaborators (Nijmegen) compare affine Hecke algebras with different parameters via Morita equivalence and topological $K$-theory, motivated by the local Langlands correspondence for Bernstein blocks.
 - **Homological invariants.** Computation of $HH^\bullet$ and of the Calabi–Yau / symmetric-algebra structure for small-rank Hecke algebras as candidate parameter detectors.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Tubbenhauer (2024) on *SANDWICH CELLULARITY AND A VERSION OF CELL THEORY* ([DOI](https://doi.org/10.1216/rmj.2024.54.1733)).
 
 ## 8. Future Work
 
@@ -115,13 +118,14 @@ The precise missing step: **a parameter-detecting invariant valid outside the se
 - **[Foundational]** R. Dipper, G. James. *Representations of Hecke algebras of general linear groups.* Proc. London Math. Soc. (3) 52 (1986), 20–52. [DOI](https://doi.org/10.1112/plms/s3-52.1.20)
 - **[SOTA / Recent]** G. Lusztig. *Hecke Algebras with Unequal Parameters.* CRM Monograph Series 18, AMS, 2003. [DOI](https://doi.org/10.1090/crmm/018)
 - **[SOTA / Recent]** M. Geck. *Hecke algebras of finite type are cellular.* Invent. Math. 169 (2007), 501–517. [DOI](https://doi.org/10.1007/s00222-007-0053-2)
-- **[SOTA / Recent]** J. Graham, G. Lehrer. *Cellular algebras.* Invent. Math. 123 (1996), 1–34.
+- **[SOTA / Recent]** J. Graham, G. Lehrer. *Cellular algebras.* Invent. Math. 123 (1996), 1–34. [DOI](https://doi.org/10.1007/bf01232365)
 - **[SOTA / Recent]** M. Solleveld. *On the classification of irreducible representations of affine Hecke algebras with unequal parameters.* Represent. Theory 16 (2012), 1–87. [DOI](https://doi.org/10.1090/s1088-4165-2012-00406-x)
 - **[SOTA / Recent]** S. Ariki. *On the semi-simplicity of the Hecke algebra of $(\mathbb{Z}/r\mathbb{Z})\wr\mathfrak{S}_n$.* J. Algebra 169 (1994), 216–225.
 - **[Survey]** M. Geck, G. Pfeiffer. *Characters of Finite Coxeter Groups and Iwahori–Hecke Algebras.* LMS Monographs 21, Oxford Univ. Press, 2000. [DOI](https://doi.org/10.1093/oso/9780198502500.001.0001)
 - **[Survey]** M. Geck, N. Jacon. *Representations of Hecke Algebras at Roots of Unity.* Algebra and Applications 15, Springer, 2011. [DOI](https://doi.org/10.1007/978-0-85729-716-7)
 - **[Survey]** A. Mathas. *Iwahori–Hecke Algebras and Schur Algebras of the Symmetric Group.* AMS University Lecture Series 15, 1999. [DOI](https://doi.org/10.1090/ulect/015)
 - **[Survey]** N. Brady, J. McCammond, B. Mühlherr, W. Neumann. *Rigidity of Coxeter groups and Artin groups.* Geom. Dedicata 94 (2002), 91–109. [DOI](https://doi.org/10.1023/a:1020948811381)
+- **[SOTA]** Daniel Tubbenhauer. *SANDWICH CELLULARITY AND A VERSION OF CELL THEORY.* 2024. — [DOI](https://doi.org/10.1216/rmj.2024.54.1733)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Harborth's Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Harborth's Conjecture
@@ -105,15 +106,15 @@ The precise step to be crossed is one of the following two, either would suffice
 ## 9. Key References
 
 - **[Foundational]** H. Harborth, A. Kemnitz, M. Möller, A. Süssenbach. *Ganzzahlige planare Darstellungen der platonischen Körper.* Elemente der Mathematik, 42 (1987), 118–122.
-- **[Foundational]** A. Kemnitz, H. Harborth. *Plane integral drawings of planar graphs.* Discrete Mathematics, 236 (2001), 191–195.
-- **[Foundational]** J. H. J. Almering. *Rational quadrilaterals.* Indagationes Mathematicae, 25 (1963), 192–199.
+- **[Foundational]** A. Kemnitz, H. Harborth. *Plane integral drawings of planar graphs.* Discrete Mathematics, 236 (2001), 191–195. [DOI](https://doi.org/10.1016/s0012-365x(00)00442-8)
+- **[Foundational]** J. H. J. Almering. *Rational quadrilaterals.* Indagationes Mathematicae, 25 (1963), 192–199. [DOI](https://doi.org/10.1016/s1385-7258(63)50020-1)
 - **[Foundational]** T. G. Berry. *Points at rational distance from the vertices of a triangle.* Acta Arithmetica, 62 (1992), 391–398.
-- **[Foundational]** P. Erdős, N. H. Anning. *Integral distances.* Bulletin of the American Mathematical Society, 51 (1945), 598–600.
-- **[SOTA]** J. Geelen, A. Guo, D. McKinnon. *Straight line embeddings of cubic planar graphs with integer edge lengths.* Journal of Graph Theory, 58 (2008), 270–274.
+- **[Foundational]** P. Erdős, N. H. Anning. *Integral distances.* Bulletin of the American Mathematical Society, 51 (1945), 598–600. [DOI](https://doi.org/10.1090/s0002-9904-1945-08490-0)
+- **[SOTA]** J. Geelen, A. Guo, D. McKinnon. *Straight line embeddings of cubic planar graphs with integer edge lengths.* Journal of Graph Theory, 58 (2008), 270–274. [DOI](https://doi.org/10.1002/jgt.20304)
 - **[SOTA]** T. Sun. *Rigidity-theoretic constructions of integral Fáry embeddings.* Proceedings of the 25th Canadian Conference on Computational Geometry (CCCG), 2013.
-- **[SOTA]** J. Solymosi, F. de Zeeuw. *On a question of Erdős and Ulam.* Discrete & Computational Geometry, 43 (2010), 393–401.
+- **[SOTA]** J. Solymosi, F. de Zeeuw. *On a question of Erdős and Ulam.* Discrete & Computational Geometry, 43 (2010), 393–401. [DOI](https://doi.org/10.1007/s00454-009-9179-x)
 - **[SOTA]** K. Ascher, L. Braune, A. Turchet. *The Erdős–Ulam problem, Lang's conjecture and uniformity.* Bulletin of the London Mathematical Society, 52 (2020), 1053–1063.
-- **[Survey]** P. Brass, W. Moser, J. Pach. *Research Problems in Discrete Geometry.* Springer, 2005 (integral distances and integral drawings).
+- **[Survey]** P. Brass, W. Moser, J. Pach. *Research Problems in Discrete Geometry.* Springer, 2005 (integral distances and integral drawings). [DOI](https://doi.org/10.1007/0-387-29929-7)
 - **[Survey]** S. Kurz, A. Wassermann. *On the minimum diameter of plane integral point sets.* Ars Combinatoria, 101 (2011), 265–287.
 - **[Context]** I. Fáry. *On straight line representation of planar graphs.* Acta Scientiarum Mathematicarum (Szeged), 11 (1948), 229–233.
 

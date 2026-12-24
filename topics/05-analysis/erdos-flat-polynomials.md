@@ -4,10 +4,11 @@ title: "Erdös Flat Polynomials Problem"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Erdös Flat Polynomials Problem
@@ -112,7 +113,7 @@ Leading mathematicians emphasize that resolving the Erdős conjecture requires a
 
 ## 9. Key References
 
-- **[Foundational]** Erdős, P. *Some unsolved problems*. Michigan Mathematical Journal, 1957. 
+- **[Foundational]** Erdős, P. *Some unsolved problems*. Michigan Mathematical Journal, 1957. [DOI](https://doi.org/10.1307/mmj/1028997963)
 - **[Foundational]** Littlewood, J. E. *On polynomials $\sum^n \pm z^m$, $\sum^n e^{\alpha_m i}z^m$, $z = e^{\theta i}$*. Journal of the London Mathematical Society, 1966.
 - **[SOTA / Recent]** Balister, P., Bollobás, B., Morris, R., Sahasrabudhe, J., & Tiba, M. *Flat Littlewood Polynomials Exist*. Annals of Mathematics, 2020. [DOI](https://doi.org/10.4007/annals.2020.192.3.6)
 - **[Survey]** Erdélyi, T. *Polynomials with Littlewood-type coefficient constraints*. Approximation Theory X: Abstract and Classical Analysis, 2001.

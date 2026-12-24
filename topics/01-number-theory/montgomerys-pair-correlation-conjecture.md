@@ -4,10 +4,11 @@ title: "Montgomery's Pair Correlation Conjecture"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Montgomery's Pair Correlation Conjecture
@@ -81,13 +82,15 @@ The exact boundary of human knowledge is the transition across $|\alpha| = 1$.
 
 Bridging this gap requires proving a strong form of the Hardy-Littlewood prime tuples conjecture for short intervals. Daniel Goldston and Hugh Montgomery formally proved that the Pair Correlation Conjecture is strictly equivalent to an asymptotic formula for the variance of the number of primes in short intervals of length $h < X$. Moving past $|\alpha| = 1$ is thus equivalent to breaking major barriers in sieve theory and prime gaps.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Current active research focuses on sidestepping the barrier at $|\alpha| = 1$ using auxiliary methods:
 - **The Ratios Conjecture:** Formulated by Conrey, Farmer, and Zirnbauer, this conjecture uses a heuristic recipe from random matrix theory to predict all lower-order terms in the correlation functions perfectly, bypassing the limitations of Fourier analysis. *(frontier — verify)*
 - **Families of L-functions:** Work spearheaded by Katz and Sarnak studies the "Montgomery-Odlyzko law" not just in the vertical aspect (as $t \to \infty$ for $\zeta(s)$) but in horizontal families of L-functions (e.g., Dirichlet L-functions, elliptic curves) as the conductor goes to infinity. 
 - **Multiple Dirichlet Series:** Groups at Stanford and Brown are investigating moments of L-functions and zero correlations using the algebraic structure of multiple Dirichlet series, which sometimes allows for analytic continuation beyond standard boundaries.
 - **Bounding simple zeros:** Improving unconditional and conditional lower bounds on the proportion of simple zeros of $\zeta(s)$ by optimizing the test functions used against the known $F(\alpha)$ bounds.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Čech (2024) on *The ratios conjecture for real Dirichlet characters and multiple Dirichlet series* ([DOI](https://doi.org/10.1090/tran/9113)).
 
 ## 8. Future Work
 
@@ -98,11 +101,12 @@ Leading number theorists have identified several pathways for future exploration
 
 ## 9. Key References
 
-- **[Foundational]** Montgomery, H. L. *The pair correlation of zeros of the zeta function.* Analytic Number Theory, Proc. Sympos. Pure Math., Vol. XXIV, 181–193. American Mathematical Society, 1973.
+- **[Foundational]** Montgomery, H. L. *The pair correlation of zeros of the zeta function.* Analytic Number Theory, Proc. Sympos. Pure Math., Vol. XXIV, 181–193. American Mathematical Society, 1973. [DOI](https://doi.org/10.1090/pspum/024/9944)
 - **[Foundational]** Odlyzko, A. M. *On the distribution of spacings between zeros of the zeta function.* Mathematics of Computation, 48(177), 273-308. 1987. [DOI](https://doi.org/10.1090/s0025-5718-1987-0866115-0)
 - **[Foundational]** Rudnick, Z., & Sarnak, P. *Zeros of principal L-functions and random matrix theory.* Duke Mathematical Journal, 81(2), 269-322. 1996. [DOI](https://doi.org/10.1215/s0012-7094-96-08115-6)
 - **[SOTA / Recent]** Conrey, J. B., Farmer, D. W., & Zirnbauer, M. R. *Autocorrelation of ratios of L-functions.* Communications in Number Theory and Physics, 2(3), 593-636. 2008. [DOI](https://doi.org/10.4310/cntp.2008.v2.n3.a4)
 - **[Survey]** Katz, N. M., & Sarnak, P. *Zeroes of zeta functions and symmetry.* Bulletin of the American Mathematical Society, 36(1), 1-26. 1999. [DOI](https://doi.org/10.1090/s0273-0979-99-00766-1)
+- **[SOTA]** Martin Čech. *The ratios conjecture for real Dirichlet characters and multiple Dirichlet series.* 2024. — [DOI](https://doi.org/10.1090/tran/9113)
 
 ## 10. Worked Example / Concrete Special Case
 

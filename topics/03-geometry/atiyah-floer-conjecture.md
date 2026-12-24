@@ -4,10 +4,11 @@ title: "Atiyah-Floer Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Atiyah-Floer Conjecture
@@ -85,13 +86,15 @@ The precise missing steps are:
 2. A proof that the intermediate invariants (Salamon–Wehrheim, $HSI$, quilted) agree with $HF^{\mathrm{inst}}_*(Y)$; presently only maps in one direction, or isomorphisms after twisting, are available.
 3. Naturality: compatibility with cobordism maps and hence with the $4$-manifold Donaldson theory that motivated the conjecture.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Daemi–Fukaya–Lipyanskiy programme.** The mixed equation $\;\bar\partial_J u + \text{(ASD on the neck)}\;$ is now equipped with compactness and gluing in the $SO(3)$ setting; ongoing work targets removal of the admissibility hypothesis by inserting singular Lagrangians into Fukaya $A_\infty$-categories with Kuranishi structures. *(frontier — verify)*
 - **Fukaya's $SO(3)$-Floer homology of $3$-manifolds with boundary**, an $A_\infty$-category-valued invariant of surfaces, is being used to reformulate Atiyah–Floer as a statement about a functor from a $3$-cobordism category to Fukaya categories. *(frontier — verify)*
 - **Pillowcase / traceless character variety school** (Herald, Kirk, Hedden, Cazassus, Kotelskiy): computes the symplectic side for tangle decompositions and matches it against Kronheimer–Mrowka instanton knot homology; this is the most computationally productive strand.
 - **Sheaf-theoretic and complexified models** (Abouzaid, Manolescu, and successors) test the conjecture in the $SL(2,\mathbb{C})$ and $\mathcal{P}$-framed settings, where singularities can be handled by perverse-sheaf technology.
 - Active groups: Washington University in St. Louis (Daemi), Simons Center/Stony Brook and Tsinghua (Fukaya), Rutgers (Woodward), UCLA/Stanford (Manolescu), Indiana (Kirk), ETH Zürich (Salamon's school).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cazassus (2024) on *Equivariant Lagrangian Floer homology via cotangent bundles of EGNEG_N* ([DOI](https://doi.org/10.1112/topo.12328)); and Zhou (2024) on *Morse–Bott cohomology from homological perturbation theory* ([DOI](https://doi.org/10.2140/agt.2024.24.1321)).
 
 ## 8. Future Work
 
@@ -116,7 +119,9 @@ The precise missing steps are:
 - **[SOTA / Recent]** A. Daemi, K. Fukaya, M. Lipyanskiy. *Lagrangians, SO(3)-instantons and mixed equation.* arXiv preprint, 2021.
 - **[SOTA / Recent]** M. Abouzaid, C. Manolescu. *A sheaf-theoretic model for $SL(2,\mathbb{C})$ Floer homology.* Journal of the European Mathematical Society 22 (2020), 3641–3695. [DOI](https://doi.org/10.4171/jems/994)
 - **[Computation]** R. Fintushel, R. J. Stern. *Instanton homology of Seifert fibered homology three spheres.* Proceedings of the London Mathematical Society (3) 61 (1990), 109–137.
-- **[Survey / Book]** S. K. Donaldson. *Floer Homology Groups in Yang–Mills Theory.* Cambridge Tracts in Mathematics 147, Cambridge University Press, 2002.
+- **[Survey / Book]** S. K. Donaldson. *Floer Homology Groups in Yang–Mills Theory.* Cambridge Tracts in Mathematics 147, Cambridge University Press, 2002. [DOI](https://doi.org/10.1017/cbo9780511543098)
+- **[SOTA]** Guillem Cazassus. *Equivariant Lagrangian Floer homology via cotangent bundles of EGNEG_N.* 2024. — [DOI](https://doi.org/10.1112/topo.12328)
+- **[SOTA]** Zhengyi Zhou. *Morse–Bott cohomology from homological perturbation theory.* 2024. — [DOI](https://doi.org/10.2140/agt.2024.24.1321)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Jaeger's Circular Flow Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Jaeger's Circular Flow Conjecture
@@ -96,13 +97,15 @@ Let $f(p)$ be the least $k$ with "$k$-edge-connected $\Rightarrow$ mod $(2p+1)$-
 
 The gap is the interval $[4p+1, 6p]$ (respectively $[4,6]$ and $[8,12]$). Crossing it requires either (i) an induction that does not lose $2p$ units of edge-connectivity — i.e. a proof that avoids passing through full $\mathbb{Z}_{2p+1}$-connectivity — or (ii) counterexamples of connectivity strictly above $4p+1$, which would locate $f(p)$ from below. No technique currently yields either.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Refining $f(p)$.** Work by Y. Wu, C.-Q. Zhang, J. Li, M. Han and collaborators (West Virginia University and Chinese partner groups) on pushing the HLWZ construction to higher connectivity, and on conjecturing $f(p) = 4p+1$ or $\Theta(p)$ with an explicit constant. *(frontier — verify)*
 - **$\mathbb{Z}_3$-connectivity of $5$-edge-connected graphs.** Attempts to replace the LTWZ contraction lemma with a "shifting" argument to reach connectivity $5$ for $p=1$; this would not settle Tutte but would halve the remaining gap. *(frontier — verify)*
 - **Sparse/planar side.** Continued work on $5/2$-critical and $(2+\frac1p)$-critical graph density (Dvořák, Postle, Postle–Smith-Roberge), aiming to close girth $10 \to 8$ for homomorphisms to $C_5$.
 - **Algorithmic and SAT-assisted search** for small counterexamples to the $p=1,2$ cases among $4$- and $8$-edge-connected graphs; no counterexample found to date.
 - **Signed and group-valued generalizations** (nowhere-zero flows on signed graphs, $\mathbb{Z}_k$-connectivity for even $k$) as sources of transferable techniques.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Li et al. (2024) on *Circular flows in mono‐directed signed graphs* ([DOI](https://doi.org/10.1002/jgt.23092)); and Cornuéjols et al. (2024) on *Approximately Packing Dijoins via Nowhere-Zero Flows* ([DOI](https://doi.org/10.1007/978-3-031-59835-7_6)).
 
 ## 8. Future Work
 
@@ -114,19 +117,21 @@ The gap is the interval $[4p+1, 6p]$ (respectively $[4,6]$ and $[8,12]$). Crossi
 
 ## 9. Key References
 
-- **[Foundational]** F. Jaeger. *On circular flows in graphs.* In: Finite and Infinite Sets (Eger, 1981), Colloq. Math. Soc. János Bolyai 37, North-Holland, 1984, pp. 391–402.
-- **[Foundational]** W. T. Tutte. *A contribution to the theory of chromatic polynomials.* Canadian Journal of Mathematics 6 (1954), 80–91.
+- **[Foundational]** F. Jaeger. *On circular flows in graphs.* In: Finite and Infinite Sets (Eger, 1981), Colloq. Math. Soc. János Bolyai 37, North-Holland, 1984, pp. 391–402. [DOI](https://doi.org/10.1016/b978-0-444-86893-0.50031-0)
+- **[Foundational]** W. T. Tutte. *A contribution to the theory of chromatic polynomials.* Canadian Journal of Mathematics 6 (1954), 80–91. [DOI](https://doi.org/10.4153/cjm-1954-010-9)
 - **[Foundational]** P. D. Seymour. *Nowhere-zero 6-flows.* Journal of Combinatorial Theory Series B 30 (1981), 130–135.
 - **[SOTA]** L. M. Lovász, C. Thomassen, Y. Wu, C.-Q. Zhang. *Nowhere-zero 3-flows and modulo k-orientations.* Journal of Combinatorial Theory Series B 103 (2013), 587–598.
-- **[SOTA / Recent]** M. Han, J. Li, Y. Wu, C.-Q. Zhang. *Counterexamples to Jaeger's circular flow conjecture.* Journal of Combinatorial Theory Series B 131 (2018), 1–11.
+- **[SOTA / Recent]** M. Han, J. Li, Y. Wu, C.-Q. Zhang. *Counterexamples to Jaeger's circular flow conjecture.* Journal of Combinatorial Theory Series B 131 (2018), 1–11. [DOI](https://doi.org/10.1016/j.jctb.2018.01.002)
 - **[Milestone]** C. Thomassen. *The weak 3-flow conjecture and the weak circular flow conjecture.* Journal of Combinatorial Theory Series B 102 (2012), 521–529.
-- **[Related]** L. A. Goddyn, M. Tarsi, C.-Q. Zhang. *On $(k,d)$-colorings and fractional nowhere-zero flows.* Journal of Graph Theory 28 (1998), 155–161.
+- **[Related]** L. A. Goddyn, M. Tarsi, C.-Q. Zhang. *On $(k,d)$-colorings and fractional nowhere-zero flows.* Journal of Graph Theory 28 (1998), 155–161. [DOI](https://doi.org/10.1002/(sici)1097-0118(199807)28:3<155::aid-jgt5>3.0.co;2-j)
 - **[Related]** H.-J. Lai. *Mod $(2p+1)$-orientations and $K_{1,2p+1}$-decompositions.* SIAM Journal on Discrete Mathematics 21 (2007), 844–850.
 - **[Planar dual]** Z. Dvořák, L. Postle. *Density of 5/2-critical graphs.* Combinatorica 37 (2017), 863–886.
-- **[Planar dual]** O. V. Borodin, S.-J. Kim, A. V. Kostochka, D. B. West. *Homomorphisms from sparse graphs with large girth.* Journal of Combinatorial Theory Series B 90 (2004), 147–159.
+- **[Planar dual]** O. V. Borodin, S.-J. Kim, A. V. Kostochka, D. B. West. *Homomorphisms from sparse graphs with large girth.* Journal of Combinatorial Theory Series B 90 (2004), 147–159. [DOI](https://doi.org/10.1016/s0095-8956(03)00081-9)
 - **[Survey / Book]** C.-Q. Zhang. *Integer Flows and Cycle Covers of Graphs.* Marcel Dekker, 1997.
-- **[Survey / Book]** C.-Q. Zhang. *Circuit Double Cover of Graphs.* London Mathematical Society Lecture Note Series 399, Cambridge University Press, 2012.
+- **[Survey / Book]** C.-Q. Zhang. *Circuit Double Cover of Graphs.* London Mathematical Society Lecture Note Series 399, Cambridge University Press, 2012. [DOI](https://doi.org/10.1017/cbo9780511863158)
 - **[Survey]** F. Jaeger. *Nowhere-zero flow problems.* In: Selected Topics in Graph Theory 3, Academic Press, 1988, pp. 71–95.
+- **[SOTA]** Jiaao Li, Reza Naserasr, et al.. *Circular flows in mono‐directed signed graphs.* 2024. — [DOI](https://doi.org/10.1002/jgt.23092)
+- **[SOTA]** Gérard Cornuéjols, Siyue Liu, R. Ravi. *Approximately Packing Dijoins via Nowhere-Zero Flows.* 2024. — [DOI](https://doi.org/10.1007/978-3-031-59835-7_6)
 
 ## 10. Worked Example / Concrete Special Case
 

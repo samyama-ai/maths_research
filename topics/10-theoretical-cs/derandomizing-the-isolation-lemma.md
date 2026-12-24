@@ -4,10 +4,11 @@ title: "Derandomizing the Isolation Lemma"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Derandomizing the Isolation Lemma
@@ -94,13 +95,15 @@ The gap is one quantifier of depth: the FGT induction spends a fresh independent
 
 Equivalently: exhibit a $\mathrm{poly}(n)$-size hitting set for the (exponentially many) linear forms $\mathrm{circ}_{\cdot}(C)$ indexed by cycles $C$, exploiting that these forms are the $\pm 1$ vectors of the cycle space of $G$, a lattice of dimension $m-n+1$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Lattice and TU methods.** The Gurjar–Thierauf–Vishnoi program recasts isolation as finding a vector not orthogonal to any short lattice vector of the face lattice; active groups at IIT Bombay (Gurjar), Aalen/Ulm (Thierauf), and EPFL (Svensson) push toward polytopes beyond total unimodularity — in particular the matroid *union* and $b$-matching polytopes. *(frontier — verify)*
 - **Isolation and PIT.** The Saxena school (IIT Kanpur) continues to trade isolation for hitting sets: isolating a monomial in a sparse/ROABP setting yields quasi-polynomial blackbox PIT, and any polynomial-size improvement in one direction transfers to the other.
 - **Planar to bounded genus to general.** Following Anari–Vazirani, work on extending the matching-polytope-based $\mathrm{NC}$ algorithm to one-crossing-minor-free and bounded-genus classes continues; the obstacle is that planarity supplies a $\mathrm{poly}$-size cycle basis with a canonical orientation, absent in general.
 - **Barrier refinement.** Whether *non-black-box* derandomization (algorithms allowed to read $G$) escapes the Arvind–Mukhopadhyay lower-bound implication is an open meta-question actively discussed; the matching case is non-black-box, which is why quasi-$\mathrm{NC}$ was achievable at all.
 - **Pseudo-determinism.** Extending Goldwasser–Grossman to general graphs and to $\mathrm{NC}$ search problems more broadly. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Agarwala et al. (2025) on *Bipartite Matching is in Catalytic Logspace* ([DOI](https://doi.org/10.1109/focs63196.2025.00022)); and Li et al. (2024) on *Distinguishing, Predicting, and Certifying: On the Long Reach of Partial Notions of Pseudorandomness* ([DOI](https://doi.org/10.1109/focs61266.2024.00095)).
 
 ## 8. Future Work
 
@@ -112,22 +115,24 @@ Equivalently: exhibit a $\mathrm{poly}(n)$-size hitting set for the (exponential
 
 ## 9. Key References
 
-- **[Foundational]** K. Mulmuley, U. V. Vazirani, V. V. Vazirani. *Matching is as easy as matrix inversion.* Combinatorica 7(1):105–113, 1987.
+- **[Foundational]** K. Mulmuley, U. V. Vazirani, V. V. Vazirani. *Matching is as easy as matrix inversion.* Combinatorica 7(1):105–113, 1987. [DOI](https://doi.org/10.1007/bf02579206)
 - **[Foundational]** R. M. Karp, E. Upfal, A. Wigderson. *Constructing a perfect matching is in random NC.* Combinatorica 6(1):35–48, 1986.
-- **[Foundational]** S. Chari, P. Rohatgi, A. Srinivasan. *Randomness-optimal unique element isolation with applications to perfect matching and related problems.* SIAM Journal on Computing 24(5):1036–1050, 1995.
-- **[SOTA]** S. Fenner, R. Gurjar, T. Thierauf. *Bipartite perfect matching is in quasi-NC.* STOC 2016, pp. 754–763; SIAM Journal on Computing (STOC 2016 special issue), 2019.
-- **[SOTA]** O. Svensson, J. Tarnawski. *The matching problem in general graphs is in quasi-NC.* FOCS 2017, pp. 696–707.
-- **[SOTA]** R. Gurjar, T. Thierauf. *Linear matroid intersection is in quasi-NC.* STOC 2017, pp. 821–830.
+- **[Foundational]** S. Chari, P. Rohatgi, A. Srinivasan. *Randomness-optimal unique element isolation with applications to perfect matching and related problems.* SIAM Journal on Computing 24(5):1036–1050, 1995. [DOI](https://doi.org/10.1137/s0097539793250330)
+- **[SOTA]** S. Fenner, R. Gurjar, T. Thierauf. *Bipartite perfect matching is in quasi-NC.* STOC 2016, pp. 754–763; SIAM Journal on Computing (STOC 2016 special issue), 2019. [DOI](https://doi.org/10.1137/16m1097870)
+- **[SOTA]** O. Svensson, J. Tarnawski. *The matching problem in general graphs is in quasi-NC.* FOCS 2017, pp. 696–707. [DOI](https://doi.org/10.1109/focs.2017.70)
+- **[SOTA]** R. Gurjar, T. Thierauf. *Linear matroid intersection is in quasi-NC.* STOC 2017, pp. 821–830. [DOI](https://doi.org/10.1007/s00037-020-00200-z)
 - **[SOTA]** R. Gurjar, T. Thierauf, N. K. Vishnoi. *Isolating a vertex via lattices: polytopes with totally unimodular faces.* SIAM Journal on Computing 50(2):636–661, 2021 (conf. version ICALP 2018).
-- **[SOTA]** N. Anari, V. V. Vazirani. *Planar graph perfect matching is in NC.* Journal of the ACM 67(4), Article 21, 2020.
-- **[Barrier]** V. Arvind, P. Mukhopadhyay. *Derandomizing the isolation lemma and lower bounds for circuit size.* APPROX-RANDOM 2008, LNCS 5171, pp. 276–289.
-- **[Related]** K. Reinhardt, E. Allender. *Making nondeterminism unambiguous.* SIAM Journal on Computing 29(4):1118–1131, 2000.
-- **[Related]** E. Allender, K. Reinhardt, S. Zhou. *Isolation, matching, and counting uniform and nonuniform upper bounds.* Journal of Computer and System Sciences 59(2):164–181, 1999.
-- **[Related]** M. Agrawal, T. M. Hoang, T. Thierauf. *The polynomially bounded perfect matching problem is in NC².* STACS 2007, LNCS 4393, pp. 489–499.
+- **[SOTA]** N. Anari, V. V. Vazirani. *Planar graph perfect matching is in NC.* Journal of the ACM 67(4), Article 21, 2020. [DOI](https://doi.org/10.1145/3397504)
+- **[Barrier]** V. Arvind, P. Mukhopadhyay. *Derandomizing the isolation lemma and lower bounds for circuit size.* APPROX-RANDOM 2008, LNCS 5171, pp. 276–289. [DOI](https://doi.org/10.1007/978-3-540-85363-3_23)
+- **[Related]** K. Reinhardt, E. Allender. *Making nondeterminism unambiguous.* SIAM Journal on Computing 29(4):1118–1131, 2000. [DOI](https://doi.org/10.1137/s0097539798339041)
+- **[Related]** E. Allender, K. Reinhardt, S. Zhou. *Isolation, matching, and counting uniform and nonuniform upper bounds.* Journal of Computer and System Sciences 59(2):164–181, 1999. [DOI](https://doi.org/10.1006/jcss.1999.1646)
+- **[Related]** M. Agrawal, T. M. Hoang, T. Thierauf. *The polynomially bounded perfect matching problem is in NC².* STACS 2007, LNCS 4393, pp. 489–499. [DOI](https://doi.org/10.1007/978-3-540-70918-3_42)
 - **[Related]** M. Agrawal, R. Gurjar, A. Korwar, N. Saxena. *Hitting-sets for ROABP and sum of set-multilinear polynomials.* SIAM Journal on Computing 44(3):669–697, 2015.
-- **[Related]** S. Goldwasser, O. Grossman. *Bipartite perfect matching in pseudo-deterministic NC.* ICALP 2017, LIPIcs 80, Article 87.
+- **[Related]** S. Goldwasser, O. Grossman. *Bipartite perfect matching in pseudo-deterministic NC.* ICALP 2017, LIPIcs 80, Article 87. [DOI](https://doi.org/10.4230/lipics.icalp.2017.87)
 - **[Survey/Thesis]** R. Gurjar. *Derandomizing PIT for ROABP and Isolation Lemma for Special Graphs.* PhD thesis, IIT Kanpur, 2015.
 - **[Exposition]** A. Ta-Shma. *A simple proof of the isolation lemma.* ECCC Technical Report TR15-080, 2015.
+- **[SOTA]** Aryan Agarwala, Ian Mertz. *Bipartite Matching is in Catalytic Logspace.* 2025. — [DOI](https://doi.org/10.1109/focs63196.2025.00022)
+- **[SOTA]** Jiatu Li, Edward Pyne, Roei Tell. *Distinguishing, Predicting, and Certifying: On the Long Reach of Partial Notions of Pseudorandomness.* 2024. — [DOI](https://doi.org/10.1109/focs61266.2024.00095)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Aharoni–Berger Rainbow Matching Conjecture"
 topic: 07-combinatorics
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Aharoni–Berger Rainbow Matching Conjecture
@@ -86,12 +87,14 @@ Proven: $f(n) \le n + C\log n/\log\log n$ for large $n$. Conjectured: $f(n) = n+
 
 Concretely, the missing step is: given $n$ matchings of size exactly $n+1$ and a maximum rainbow matching $R$ with $|R| = n-1$ (one colour $c$ unused), produce an augmentation using $M_c$. All $n+1$ edges of $M_c$ must meet $V(R)$, a set of $2n-2$ vertices, so a counting argument forces heavy overlap; the difficulty is that the alternating structure needed to swap $R$ around this overlap can be blocked by parity obstructions of exactly the kind that make even-order Latin squares transversal-free. Current proofs buy their way past this with slack; an exact proof must exploit that the *only* obstruction at threshold $n+1$ is the even Latin square, and no known invariant isolates it.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Sudakov's group (ETH Zürich)** and collaborators (Munhá Correia, Pokrovskiy at UCL) continue to drive the additive error down; the technique is iterative absorption combined with "colour-switching" augmenting walks. *(frontier — verify)*
 - **Montgomery (Warwick)** and the Latin-square community have shifted attention to full transversals and to counting transversals, following the resolution of Ryser–Brualdi–Stein for large $n$; the transfer of those methods to arbitrary matching families (where no Latin structure is available) is an active question. *(frontier — verify)*
 - **Aharoni, Berger, Briggs, Holzman (Technion)** pursue the topological line, extending $\eta$-bounds to rainbow odd cycles, rainbow independent sets and rainbow cycle covers, seeking a connectivity notion that beats the $2/3$ barrier.
 - **Small-case computation.** Exhaustive or SAT-based verification for $n = 4,5,6$ with matchings of size $n+1$ is feasible in principle but no published certificate exists; this is a low-hanging, unclaimed contribution.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Delcourt et al. (2026) on *Finding an almost perfect matching in a hypergraph avoiding forbidden submatchings* ([DOI](https://doi.org/10.1112/jlms.70660)); and Wdowinski (2025) on *Bounded degree graphs and hypergraphs with no full rainbow matchings* ([DOI](https://doi.org/10.1016/j.ejc.2025.104316)).
 
 ## 8. Future Work
 
@@ -104,16 +107,18 @@ Concretely, the missing step is: given $n$ matchings of size exactly $n+1$ and a
 ## 9. Key References
 
 - **[Foundational]** R. Aharoni and E. Berger. *Rainbow matchings in $r$-partite $r$-graphs.* Electronic Journal of Combinatorics 16 (2009), \#R119.
-- **[Foundational]** A. A. Drisko. *Transversals in row-Latin rectangles.* Journal of Combinatorial Theory, Series A 84 (1998), 181–195.
-- **[Foundational]** R. Aharoni, E. Berger and R. Ziv. *Independent systems of representatives in weighted graphs.* Combinatorica 27 (2007), 253–267.
+- **[Foundational]** A. A. Drisko. *Transversals in row-Latin rectangles.* Journal of Combinatorial Theory, Series A 84 (1998), 181–195. [DOI](https://doi.org/10.1006/jcta.1998.2894)
+- **[Foundational]** R. Aharoni, E. Berger and R. Ziv. *Independent systems of representatives in weighted graphs.* Combinatorica 27 (2007), 253–267. [DOI](https://doi.org/10.1007/s00493-007-2086-y)
 - **[SOTA]** A. Pokrovskiy. *An approximate version of a conjecture of Aharoni and Berger.* Advances in Mathematics 333 (2018), 1197–1241.
-- **[SOTA]** D. Munhá Correia, A. Pokrovskiy and B. Sudakov. *Short proofs of rainbow matchings results.* International Mathematics Research Notices, 2023.
-- **[SOTA]** R. Aharoni, E. Berger, M. Chudnovsky, D. Howard and P. Seymour. *Large rainbow matchings in general graphs.* European Journal of Combinatorics 79 (2019), 222–227.
-- **[Partial]** R. Aharoni, P. Charbit and D. Howard. *On a generalization of the Ryser–Brualdi–Stein conjecture.* Journal of Graph Theory 78 (2015), 143–156.
+- **[SOTA]** D. Munhá Correia, A. Pokrovskiy and B. Sudakov. *Short proofs of rainbow matchings results.* International Mathematics Research Notices, 2023. [DOI](https://doi.org/10.1093/imrn/rnac180)
+- **[SOTA]** R. Aharoni, E. Berger, M. Chudnovsky, D. Howard and P. Seymour. *Large rainbow matchings in general graphs.* European Journal of Combinatorics 79 (2019), 222–227. [DOI](https://doi.org/10.1016/j.ejc.2019.01.012)
+- **[Partial]** R. Aharoni, P. Charbit and D. Howard. *On a generalization of the Ryser–Brualdi–Stein conjecture.* Journal of Graph Theory 78 (2015), 143–156. [DOI](https://doi.org/10.1002/jgt.21796)
 - **[Partial]** D. Clemens and J. Ehrenmüller. *An improved bound on the sizes of matchings guaranteeing a rainbow matching.* Electronic Journal of Combinatorics 23 (2016), \#P2.11.
-- **[Recent]** R. Montgomery. *A proof of the Ryser–Brualdi–Stein conjecture for large even $n$.* arXiv preprint, 2023.
+- **[Recent]** R. Montgomery. *A proof of the Ryser–Brualdi–Stein conjecture for large even $n$.* arXiv preprint, 2023. [arXiv:2310.19779](https://arxiv.org/abs/2310.19779)
 - **[Survey]** I. M. Wanless. *Transversals in Latin squares: a survey.* In *Surveys in Combinatorics 2011*, London Math. Soc. Lecture Note Series 392, Cambridge University Press, 2011, 403–437.
-- **[Survey]** A. Gyárfás and G. N. Sárközy. *Rainbow matchings and cycle-free partial transversals of Latin squares.* Discrete Mathematics 327 (2014), 96–102.
+- **[Survey]** A. Gyárfás and G. N. Sárközy. *Rainbow matchings and cycle-free partial transversals of Latin squares.* Discrete Mathematics 327 (2014), 96–102. [DOI](https://doi.org/10.1016/j.disc.2014.03.010)
+- **[SOTA]** Michelle Delcourt, Luke Postle. *Finding an almost perfect matching in a hypergraph avoiding forbidden submatchings.* 2026. — [DOI](https://doi.org/10.1112/jlms.70660)
+- **[SOTA]** Ronen Wdowinski. *Bounded degree graphs and hypergraphs with no full rainbow matchings.* 2025. — [DOI](https://doi.org/10.1016/j.ejc.2025.104316)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Quantum Modularity Conjecture"
 topic: 04-topology
 status: empirically-supported
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Quantum Modularity Conjecture
@@ -86,13 +87,15 @@ Proved: an all-orders, all-$\gamma$ statement for one knot ($4_1$), and the $\ga
 
 The precise barrier is the passage from *one* asymptotic direction (integer $N\to\infty$) to *all* rational directions with denominators $c>1$. Ohtsuki's saddle-point analysis is intrinsically a $c=1$ argument: for $c>1$ the invariant at $q=e^{2\pi i a/c}$ involves a different, smaller root of unity, and the Kashaev sum splits into $c$ interleaved subsums whose relative phases are governed by Gauss-sum data not present in the $c=1$ case. Bridging that gap for $4_1$ required Bettin–Drappeau's number-theoretic machinery; the missing step is a *geometric* mechanism — presumably a cocycle for the Chern–Simons line bundle over $\mathrm{SL}_2(\mathbb{Z})$-orbits, or a rigorous resurgent-Stokes structure — that produces the $c>1$ behaviour from the triangulation directly.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Garoufalidis–Zagier programme (MPIM Bonn, SUSTech).** Matrix-valued quantum modularity: a $r\times r$ matrix $\mathbf{W}_K(x)$ of $q$-series and $\tilde q$-series whose cocycle property under $\mathrm{SL}_2(\mathbb{Z})$ encodes QMC for all Galois-conjugate geometric structures at once. Numerically confirmed for $4_1$, $5_2$, $(-2,3,7)$-pretzel.
 - **Resurgence and Stokes matrices.** Gu–Mariño and collaborators (Geneva) compute Borel-plane singularities and Stokes constants of $\Phi_K^{(\sigma)}$ and argue they are integers counting BPS states; the Stokes matrix conjecturally *equals* the quantum-modularity cocycle. *(frontier — verify)*
 - **Analytic number theory route.** Bettin–Drappeau and successors extend $q$-Pochhammer modularity to more general Nahm-type sums; extension to $5_2$ is reported in preprint form. *(frontier — verify)*
 - **Closed 3-manifolds.** Wheeler, Ohtsuki: quantum modularity for WRT invariants of closed hyperbolic manifolds obtained by Dehn filling.
 - **$\hat{Z}$ invariants.** Gukov–Manolescu–Park's $q$-series homological blocks give candidate holomorphic functions on $|q|<1$ whose radial limits are Kashaev invariants; making that limit rigorous would give QMC a genuine modular-forms proof. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Garoufalidis et al. (2024) on *Resurgence of Chern–Simons Theory at the Trivial Flat Connection* ([DOI](https://doi.org/10.1007/s00220-024-05149-6)); and Wheeler (2025) on *Quantum Modularity for a Closed Hyperbolic 3-Manifold* ([DOI](https://doi.org/10.3842/sigma.2025.004)).
 
 ## 8. Future Work
 
@@ -115,7 +118,9 @@ The precise barrier is the passage from *one* asymptotic direction (integer $N\t
 - **[SOTA / Recent]** S. Garoufalidis, D. Zagier. *Knots and their related $q$-series.* SIGMA 19 (2023), paper 082.
 - **[SOTA / Recent]** S. Garoufalidis, J. Gu, M. Mariño. *The resurgent structure of quantum knot invariants.* Communications in Mathematical Physics 386 (2021), 469–493. [DOI](https://doi.org/10.1007/s00220-021-04076-0)
 - **[Survey]** J. E. Andersen, S. K. Hansen. *Asymptotics of the quantum invariants for surgeries on the figure 8 knot.* Journal of Knot Theory and Its Ramifications 15 (2006), 479–548. [DOI](https://doi.org/10.1142/s0218216506004555)
-- **[Survey]** H. Murakami. *An introduction to the volume conjecture.* In *Interactions between Hyperbolic Geometry, Quantum Topology and Number Theory*, Contemporary Mathematics 541, AMS (2011), 1–40.
+- **[Survey]** H. Murakami. *An introduction to the volume conjecture.* In *Interactions between Hyperbolic Geometry, Quantum Topology and Number Theory*, Contemporary Mathematics 541, AMS (2011), 1–40. [DOI](https://doi.org/10.1090/conm/541/10677)
+- **[SOTA]** Stavros Garoufalidis, Jie Gu, et al.. *Resurgence of Chern–Simons Theory at the Trivial Flat Connection.* 2024. — [DOI](https://doi.org/10.1007/s00220-024-05149-6)
+- **[SOTA]** Campbell Wheeler. *Quantum Modularity for a Closed Hyperbolic 3-Manifold.* 2025. — [DOI](https://doi.org/10.3842/sigma.2025.004)
 
 ## 10. Worked Example / Concrete Special Case
 

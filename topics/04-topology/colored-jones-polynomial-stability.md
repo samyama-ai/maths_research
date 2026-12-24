@@ -4,10 +4,11 @@ title: "Colored Jones Polynomial Stability"
 topic: 04-topology
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Colored Jones Polynomial Stability
@@ -116,10 +117,10 @@ The precise missing step is a $q$-adic convergence criterion for the colored Kau
 - **[Recent]** S. Garoufalidis, T. Vuong. *Alternating knots, planar graphs, and q-series.* The Ramanujan Journal 36 (2015), 501–527. [DOI](https://doi.org/10.1007/s11139-014-9592-5)
 - **[Recent]** M. Hajij. *The tail of a quantum spin network.* The Ramanujan Journal 40 (2016), 135–176. [DOI](https://doi.org/10.1007/s11139-015-9705-9)
 - **[Recent]** A. Keilthy, R. Osburn. *Rogers–Ramanujan type identities for alternating knots.* Journal of Number Theory 161 (2016), 255–280. [DOI](https://doi.org/10.1016/j.jnt.2015.02.002)
-- **[Recent]** P. Beirne, R. Osburn. *q-series and tails of colored Jones polynomials.* Indagationes Mathematicae 28 (2017), 647–660.
+- **[Recent]** P. Beirne, R. Osburn. *q-series and tails of colored Jones polynomials.* Indagationes Mathematicae 28 (2017), 647–660. [DOI](https://doi.org/10.1016/j.indag.2016.11.016)
 - **[Context]** D. Zagier. *Vassiliev invariants and a strange identity related to the Dedekind eta-function.* Topology 40 (2001), 945–960. [DOI](https://doi.org/10.1016/s0040-9383(00)00005-7)
 - **[Context]** G. E. Andrews. *An analytic generalization of the Rogers–Ramanujan identities for odd moduli.* PNAS 71 (1974), 4082–4085. [DOI](https://doi.org/10.1073/pnas.71.10.4082)
-- **[Survey]** W. B. R. Lickorish. *An Introduction to Knot Theory.* Graduate Texts in Mathematics 175, Springer, 1997.
+- **[Survey]** W. B. R. Lickorish. *An Introduction to Knot Theory.* Graduate Texts in Mathematics 175, Springer, 1997. [DOI](https://doi.org/10.1007/978-1-4612-0691-0)
 - **[Survey]** S. Garoufalidis, D. Zagier. *Knots and their related $q$-series.* SIGMA 19 (2023), 082.
 
 ## 10. Worked Example / Concrete Special Case

@@ -4,10 +4,11 @@ title: "HITTING-SET Conjecture"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # HITTING-SET Conjecture
@@ -82,12 +83,14 @@ Proven: HS is subquadratic for each fixed $c$ ($n^{2-1/O(\log c)}$), and HSC fol
 
 The precise missing step is a **fine-grained reduction from a $\Sigma_2$-hard or $\Pi_1$-hard source problem to HS that does not require deterministic simulation of the universal quantifier**. Equivalently: either (i) derive HSC from SETH — which requires a *nondeterministic* or *randomized* reduction evading the NSETH barrier, or (ii) show HSC is strictly stronger than OVC by exhibiting an oracle/algebraic separation, or (iii) refute HSC by an algorithm computing $\min_{a} N(a)$ in $O(n^{2-\varepsilon})$ time for all $d = O(\log n)$ — which by the counting connection would also give faster OV counting and refute SETH.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Fine-grained hardness of centrality measures.** Groups at MIT (Vassilevska Williams and students), Weizmann/Tel Aviv (Roditty), and Bar-Ilan continue mapping which graph parameters are HS-hard rather than OV-hard; the working slogan is "min-max parameters need HS, max-max parameters need OV."
 - **Approximation thresholds.** Work following Backurs et al. (STOC 2018), Bonnet (STACS/ICALP 2021) and Dalirrooyfard–Wein (STOC 2021) pins exact approximation-ratio/time trade-offs for eccentricities and radius; several of the tight radius thresholds are known only under HSC. *(frontier — verify)*
 - **Barrier refinement.** Continued study of NSETH, its randomized/Merlin–Arthur analogues (MA-SETH), and what they forbid; the question "which conjectures in the fine-grained zoo are provably not SETH-reducible" is active at UCSD, IAS and Copenhagen (BARC). *(frontier — verify)*
 - **Algorithmic attacks.** Attempts to beat $n^{2-1/O(\log c)}$ for OV-counting via new low-degree representations or matrix-multiplication-based batching; no improvement past the Chan–Williams bound has been confirmed. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Williams (2024) on *The Orthogonal Vectors Conjecture and Non-Uniform Circuit Lower Bounds* ([DOI](https://doi.org/10.1109/focs61266.2024.00088)); and Johnson et al. (2025) on *Complexity Framework for Forbidden Subgraphs I: The Framework* ([DOI](https://doi.org/10.1007/s00453-024-01289-2)).
 
 ## 8. Future Work
 
@@ -99,16 +102,18 @@ The precise missing step is a **fine-grained reduction from a $\Sigma_2$-hard or
 
 ## 9. Key References
 
-- **[Foundational]** Amir Abboud, Virginia Vassilevska Williams, Joshua R. Wang. *Approximation and Fixed Parameter Subquadratic Algorithms for Radius and Diameter in Sparse Graphs.* Proceedings of SODA 2016, pp. 377–391. (Introduces the Hitting Set Conjecture.)
-- **[Foundational]** Ryan Williams. *A new algorithm for optimal 2-constraint satisfaction and its implications.* Theoretical Computer Science 348(2–3):357–365, 2005. (SETH $\Rightarrow$ OV hardness.)
+- **[Foundational]** Amir Abboud, Virginia Vassilevska Williams, Joshua R. Wang. *Approximation and Fixed Parameter Subquadratic Algorithms for Radius and Diameter in Sparse Graphs.* Proceedings of SODA 2016, pp. 377–391. (Introduces the Hitting Set Conjecture.). [DOI](https://doi.org/10.1137/1.9781611974331.ch28)
+- **[Foundational]** Ryan Williams. *A new algorithm for optimal 2-constraint satisfaction and its implications.* Theoretical Computer Science 348(2–3):357–365, 2005. (SETH $\Rightarrow$ OV hardness.). [DOI](https://doi.org/10.1016/j.tcs.2005.09.023)
 - **[Foundational]** Russell Impagliazzo, Ramamohan Paturi. *On the Complexity of k-SAT.* Journal of Computer and System Sciences 62(2):367–375, 2001.
-- **[SOTA / Recent]** Marco L. Carmosino, Jiawei Gao, Russell Impagliazzo, Ivan Mihajlin, Ramamohan Paturi, Stefan Schneider. *Nondeterministic Extensions of the Strong Exponential Time Hypothesis and Consequences for Non-reducibility.* Proceedings of ITCS 2016, pp. 261–270.
-- **[SOTA / Recent]** Timothy M. Chan, Ryan Williams. *Deterministic APSP, Orthogonal Vectors, and More: Quickly Derandomizing Razborov–Smolensky.* Proceedings of SODA 2016, pp. 1246–1255.
-- **[SOTA / Recent]** Amir Abboud, Ryan Williams, Huacheng Yu. *More Applications of the Polynomial Method to Algorithm Design.* Proceedings of SODA 2015, pp. 218–230.
-- **[SOTA / Recent]** Arturs Backurs, Liam Roditty, Gilad Segal, Virginia Vassilevska Williams, Nicole Wein. *Towards Tight Approximation Bounds for Graph Diameter and Eccentricities.* Proceedings of STOC 2018, pp. 267–280.
-- **[Related]** Marek Cygan, Holger Dell, Daniel Lokshtanov, Dániel Marx, Jesper Nederlof, Yoshio Okamoto, Ramamohan Paturi, Saket Saurabh, Magnus Wahlström. *On Problems as Hard as CNF-SAT.* ACM Transactions on Algorithms 12(3):41, 2016. (Set Cover Conjecture; contrasting covering hypothesis.)
-- **[Survey]** Virginia Vassilevska Williams. *On Some Fine-Grained Questions in Algorithms and Complexity.* Proceedings of the International Congress of Mathematicians (ICM) 2018, Vol. IV, pp. 3447–3487.
-- **[Survey]** Amir Abboud, Virginia Vassilevska Williams. *Popular Conjectures Imply Strong Lower Bounds for Dynamic Problems.* Proceedings of FOCS 2014, pp. 434–443.
+- **[SOTA / Recent]** Marco L. Carmosino, Jiawei Gao, Russell Impagliazzo, Ivan Mihajlin, Ramamohan Paturi, Stefan Schneider. *Nondeterministic Extensions of the Strong Exponential Time Hypothesis and Consequences for Non-reducibility.* Proceedings of ITCS 2016, pp. 261–270. [DOI](https://doi.org/10.1145/2840728.2840746)
+- **[SOTA / Recent]** Timothy M. Chan, Ryan Williams. *Deterministic APSP, Orthogonal Vectors, and More: Quickly Derandomizing Razborov–Smolensky.* Proceedings of SODA 2016, pp. 1246–1255. [DOI](https://doi.org/10.1137/1.9781611974331.ch87)
+- **[SOTA / Recent]** Amir Abboud, Ryan Williams, Huacheng Yu. *More Applications of the Polynomial Method to Algorithm Design.* Proceedings of SODA 2015, pp. 218–230. [DOI](https://doi.org/10.1137/1.9781611973730.17)
+- **[SOTA / Recent]** Arturs Backurs, Liam Roditty, Gilad Segal, Virginia Vassilevska Williams, Nicole Wein. *Towards Tight Approximation Bounds for Graph Diameter and Eccentricities.* Proceedings of STOC 2018, pp. 267–280. [DOI](https://doi.org/10.1145/3188745.3188950)
+- **[Related]** Marek Cygan, Holger Dell, Daniel Lokshtanov, Dániel Marx, Jesper Nederlof, Yoshio Okamoto, Ramamohan Paturi, Saket Saurabh, Magnus Wahlström. *On Problems as Hard as CNF-SAT.* ACM Transactions on Algorithms 12(3):41, 2016. (Set Cover Conjecture; contrasting covering hypothesis.). [DOI](https://doi.org/10.1145/2925416)
+- **[Survey]** Virginia Vassilevska Williams. *On Some Fine-Grained Questions in Algorithms and Complexity.* Proceedings of the International Congress of Mathematicians (ICM) 2018, Vol. IV, pp. 3447–3487. [DOI](https://doi.org/10.1142/9789813272880_0188)
+- **[Survey]** Amir Abboud, Virginia Vassilevska Williams. *Popular Conjectures Imply Strong Lower Bounds for Dynamic Problems.* Proceedings of FOCS 2014, pp. 434–443. [DOI](https://doi.org/10.1109/focs.2014.53)
+- **[SOTA]** Ryan Williams. *The Orthogonal Vectors Conjecture and Non-Uniform Circuit Lower Bounds.* 2024. — [DOI](https://doi.org/10.1109/focs61266.2024.00088)
+- **[SOTA]** Matthew Johnson, Barnaby D. Martin, et al.. *Complexity Framework for Forbidden Subgraphs I: The Framework.* 2025. — [DOI](https://doi.org/10.1007/s00453-024-01289-2)
 
 ## 10. Worked Example / Concrete Special Case
 

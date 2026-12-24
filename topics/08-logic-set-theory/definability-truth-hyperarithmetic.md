@@ -4,10 +4,11 @@ title: "Definability of Truth in the Hyperarithmetic Universe"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Definability of Truth in the Hyperarithmetic Universe
@@ -99,9 +100,9 @@ Suggested pathways by leading logicians focus on:
 ## 9. Key References
 
 - **[Foundational]** Kripke, S. *Outline of a Theory of Truth.* Journal of Philosophy, 1975.
-- **[Foundational]** Burgess, J. P. *The Truth is Never Simple.* Journal of Symbolic Logic, 1986.
-- **[SOTA / Recent]** Welch, P. D. *On Gupta-Belnap Revision Theories of Truth, Kripkean Fixed Points, and the Next Stable Set.* Bulletin of Symbolic Logic, 2001.
-- **[Survey]** Halbach, V. *Axiomatic Theories of Truth.* Cambridge University Press, 2011.
+- **[Foundational]** Burgess, J. P. *The Truth is Never Simple.* Journal of Symbolic Logic, 1986. [DOI](https://doi.org/10.2307/2274021)
+- **[SOTA / Recent]** Welch, P. D. *On Gupta-Belnap Revision Theories of Truth, Kripkean Fixed Points, and the Next Stable Set.* Bulletin of Symbolic Logic, 2001. [DOI](https://doi.org/10.2307/2687753)
+- **[Survey]** Halbach, V. *Axiomatic Theories of Truth.* Cambridge University Press, 2011. [DOI](https://doi.org/10.1017/cbo9780511921049)
 - **[SOTA / Recent]** Cantini, A. *Truth and Paradox in Context.* Oxford University Press, 2015.
 
 ## 10. Worked Example / Concrete Special Case

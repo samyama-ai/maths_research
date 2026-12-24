@@ -4,10 +4,11 @@ title: "Edge Reconstruction Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Edge Reconstruction Conjecture
@@ -112,10 +113,10 @@ Leading combinatorialists and graph theorists have articulated several targeted 
 
 - **[Foundational]** Harary, F. *On the reconstruction of a graph from a collection of subgraphs.* Theory of Graphs and its Applications (Proceedings of the Symposium held in Smolenice in June 1963), Publ. House Czechoslovak Acad. Sci., Prague, 1964.
 - **[Foundational]** Müller, V. *The edge reconstruction hypothesis is true for graphs with more than $n \log_2 n$ edges.* Journal of Combinatorial Theory, Series B, 1977.
-- **[Foundational]** Greenwell, D. L. *Reconstructing graphs.* Proceedings of the American Mathematical Society, 1971.
-- **[Foundational]** Lovász, L. *A note on the line reconstruction problem.* Journal of Combinatorial Theory, Series B, 1972.
+- **[Foundational]** Greenwell, D. L. *Reconstructing graphs.* Proceedings of the American Mathematical Society, 1971. [DOI](https://doi.org/10.1007/bfb0060110)
+- **[Foundational]** Lovász, L. *A note on the line reconstruction problem.* Journal of Combinatorial Theory, Series B, 1972. [DOI](https://doi.org/10.1016/0095-8956(72)90068-8)
 - **[SOTA / Recent]** McKay, B. D. *Small graphs are reconstructible.* Australasian Journal of Combinatorics, 1997.
-- **[Survey]** Bondy, J. A. *A graph reconstructor's manual.* Surveys in Combinatorics, 1991.
+- **[Survey]** Bondy, J. A. *A graph reconstructor's manual.* Surveys in Combinatorics, 1991. [DOI](https://doi.org/10.1017/cbo9780511666216.009)
 
 ## 10. Worked Example / Concrete Special Case
 

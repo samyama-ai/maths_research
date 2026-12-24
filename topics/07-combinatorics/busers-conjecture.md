@@ -4,10 +4,11 @@ title: "Buser's Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Buser's Conjecture
@@ -104,20 +105,20 @@ where $\mathcal{P}$ is the edge-boundary functional and $t$ ranges over $[1, \la
 
 ## 9. Key References
 
-- **[Foundational]** P. Buser. *A note on the isoperimetric constant.* Annales scientifiques de l'École Normale Supérieure (4) **15** (1982), 213–230.
+- **[Foundational]** P. Buser. *A note on the isoperimetric constant.* Annales scientifiques de l'École Normale Supérieure (4) **15** (1982), 213–230. [DOI](https://doi.org/10.24033/asens.1426)
 - **[Foundational]** P. Buser. *Cubic graphs and the first eigenvalue of a Riemann surface.* Mathematische Zeitschrift **162** (1978), 87–99.
 - **[Foundational]** J. Cheeger. *A lower bound for the smallest eigenvalue of the Laplacian.* In *Problems in Analysis*, Princeton University Press, 1970, 195–199.
-- **[Foundational]** D. Bakry, M. Émery. *Diffusions hypercontractives.* Séminaire de Probabilités XIX, Lecture Notes in Mathematics 1123, Springer, 1985, 177–206.
+- **[Foundational]** D. Bakry, M. Émery. *Diffusions hypercontractives.* Séminaire de Probabilités XIX, Lecture Notes in Mathematics 1123, Springer, 1985, 177–206. [DOI](https://doi.org/10.1007/bfb0075847)
 - **[Foundational]** N. Alon, V. D. Milman. *$\lambda_1$, isoperimetric inequalities for graphs, and superconcentrators.* Journal of Combinatorial Theory, Series B **38** (1985), 73–88.
 - **[Key technique]** M. Ledoux. *A simple analytic proof of an inequality by P. Buser.* Proceedings of the American Mathematical Society **121** (1994), 951–959.
-- **[SOTA]** B. Klartag, G. Kozma, P. Ralli, P. Tetali. *Discrete curvature and abelian groups.* Canadian Journal of Mathematics **68** (2016), 655–674.
-- **[SOTA]** S. Liu, F. Münch, N. Peyerimhoff. *Curvature and higher order Buser inequalities for the graph connection Laplacian.* SIAM Journal on Discrete Mathematics **33** (2019), 257–305.
-- **[Related]** Y. Lin, S.-T. Yau. *Ricci curvature and eigenvalue estimate on locally finite graphs.* Mathematical Research Letters **17** (2010), 343–356.
-- **[Related]** F. Chung, Y. Lin, S.-T. Yau. *Harnack inequalities for graphs with non-negative Ricci curvature.* Journal of Mathematical Analysis and Applications **415** (2014), 25–32.
-- **[Related]** F. Bauer, P. Horn, Y. Lin, G. Lippner, D. Mangoubi, S.-T. Yau. *Li-Yau inequality on graphs.* Journal of Differential Geometry **99** (2015), 359–405.
-- **[Related]** Y. Ollivier. *Ricci curvature of Markov chains on metric spaces.* Journal of Functional Analysis **256** (2009), 810–864.
-- **[Adjacent, resolved]** W. Hide, M. Magee. *Near optimal spectral gaps for hyperbolic surfaces.* Annals of Mathematics **198** (2023), 791–824.
-- **[Survey]** F. Chung. *Spectral Graph Theory.* CBMS Regional Conference Series in Mathematics 92, American Mathematical Society, 1997.
+- **[SOTA]** B. Klartag, G. Kozma, P. Ralli, P. Tetali. *Discrete curvature and abelian groups.* Canadian Journal of Mathematics **68** (2016), 655–674. [DOI](https://doi.org/10.4153/cjm-2015-046-8)
+- **[SOTA]** S. Liu, F. Münch, N. Peyerimhoff. *Curvature and higher order Buser inequalities for the graph connection Laplacian.* SIAM Journal on Discrete Mathematics **33** (2019), 257–305. [DOI](https://doi.org/10.1137/16m1056353)
+- **[Related]** Y. Lin, S.-T. Yau. *Ricci curvature and eigenvalue estimate on locally finite graphs.* Mathematical Research Letters **17** (2010), 343–356. [DOI](https://doi.org/10.4310/mrl.2010.v17.n2.a13)
+- **[Related]** F. Chung, Y. Lin, S.-T. Yau. *Harnack inequalities for graphs with non-negative Ricci curvature.* Journal of Mathematical Analysis and Applications **415** (2014), 25–32. [DOI](https://doi.org/10.1016/j.jmaa.2014.01.044)
+- **[Related]** F. Bauer, P. Horn, Y. Lin, G. Lippner, D. Mangoubi, S.-T. Yau. *Li-Yau inequality on graphs.* Journal of Differential Geometry **99** (2015), 359–405. [DOI](https://doi.org/10.4310/jdg/1424880980)
+- **[Related]** Y. Ollivier. *Ricci curvature of Markov chains on metric spaces.* Journal of Functional Analysis **256** (2009), 810–864. [DOI](https://doi.org/10.1016/j.jfa.2008.11.001)
+- **[Adjacent, resolved]** W. Hide, M. Magee. *Near optimal spectral gaps for hyperbolic surfaces.* Annals of Mathematics **198** (2023), 791–824. [DOI](https://doi.org/10.4007/annals.2023.198.2.6)
+- **[Survey]** F. Chung. *Spectral Graph Theory.* CBMS Regional Conference Series in Mathematics 92, American Mathematical Society, 1997. [DOI](https://doi.org/10.1090/cbms/092)
 
 ## 10. Worked Example / Concrete Special Case
 

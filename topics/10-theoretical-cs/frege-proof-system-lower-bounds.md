@@ -4,10 +4,11 @@ title: "Frege Proof System Lower Bounds"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Frege Proof System Lower Bounds
@@ -76,13 +77,15 @@ The most potent tool in circuit complexity is the Random Restriction (Switching 
 The precise mathematical boundary between verified results and the open conjecture lies between depth $d = O(1)$ and depth $d = O(\log n)$. 
 We possess exponential lower bounds for proofs where the formula depth is bounded by any constant $d$. We lack even super-linear bounds for proofs where formula depth is allowed to reach $c \log n$ (the standard Frege regime). To cross this gap, theorists must invent an entirely novel complexity measure for $NC^1$ formulas that decreases monotonically under applications of Modus Ponens, yet evaluates highly on specifically constructed tautologies (like random CNFs or specific combinatorial principles).
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Active research aiming at the Frege barrier is highly diversified, typically attacking from adjacent complexity disciplines:
 
 -   **Proof Complexity Generators:** Following the framework of Alekhnovich, Ben-Sasson, Razborov, and Wigderson, researchers construct tautologies asserting that a specific pseudo-random generator $G: \{0,1\}^n \to \{0,1\}^m$ (for $m > n$) cannot produce a specific string $b \in \{0,1\}^m$. Showing that these "generator tautologies" are hard for Frege is a major focus, as it bridges proof complexity with average-case circuit complexity.
 -   **Lifting Theorems:** A prominent modern technique translates lower bounds in communication complexity or decision trees directly into proof size lower bounds. While this has successfully generated bounds for Sum-of-Squares and Cutting Planes (e.g., Garg, Göös, Kamath, Sokolov), researchers are actively attempting to design gadgets that can "lift" to Frege *(frontier — verify)*.
 -   **Bounded Arithmetic:** The structural connection between proof systems and fragments of Peano Arithmetic is actively utilized. The class $VNC^1$ corresponds to Frege. Researchers attempt to construct models of bounded arithmetic where $VNC^1$ fails to prove certain combinatorial principles, which would unconditionally yield Frege lower bounds.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Arteche et al. (2025) on *The Proof Analysis Problem* ([DOI](https://doi.org/10.1109/focs63196.2025.00133)); and Mikša et al. (2024) on *A Generalized Method for Proving Polynomial Calculus Degree Lower Bounds* ([DOI](https://doi.org/10.1145/3675668)).
 
 ## 8. Future Work
 
@@ -94,12 +97,14 @@ Leading mathematicians have outlined specific, incremental milestones to progres
 
 ## 9. Key References
 
--   **[Foundational]** Cook, S. A., & Reckhow, R. A. *The Relative Efficiency of Propositional Proof Systems.* Journal of Symbolic Logic, 1979.
--   **[Foundational]** Haken, A. *The Intractability of Resolution.* Theoretical Computer Science, 1985.
--   **[SOTA / Historic]** Krajíček, J., Pudlák, P., & Woods, A. *An Exponential Lower Bound to the Size of Bounded Depth Frege Proofs of the Pigeonhole Principle.* Random Structures & Algorithms, 1995.
+-   **[Foundational]** Cook, S. A., & Reckhow, R. A. *The Relative Efficiency of Propositional Proof Systems.* Journal of Symbolic Logic, 1979. [DOI](https://doi.org/10.2307/2273702)
+-   **[Foundational]** Haken, A. *The Intractability of Resolution.* Theoretical Computer Science, 1985. [DOI](https://doi.org/10.1016/0304-3975(85)90144-6)
+-   **[SOTA / Historic]** Krajíček, J., Pudlák, P., & Woods, A. *An Exponential Lower Bound to the Size of Bounded Depth Frege Proofs of the Pigeonhole Principle.* Random Structures & Algorithms, 1995. [DOI](https://doi.org/10.1002/rsa.3240070103)
 -   **[SOTA / Recent]** Hrubeš, P., & Pudlák, P. *A Note on Monotone Interpolation in the Frege System.* Information Processing Letters, 2017.
 -   **[Survey]** Beame, P., & Pitassi, T. *Propositional Proof Complexity: Past, Present, and Future.* Bulletin of the EATCS, 2001.
--   **[Survey]** Krajíček, J. *Proof Complexity.* Encyclopedia of Mathematics and its Applications, Cambridge University Press, 2019.
+-   **[Survey]** Krajíček, J. *Proof Complexity.* Encyclopedia of Mathematics and its Applications, Cambridge University Press, 2019. [DOI](https://doi.org/10.1017/9781108242066)
+- **[SOTA]** Noel Arteche, Albert Atserias, et al.. *The Proof Analysis Problem.* 2025. — [DOI](https://doi.org/10.1109/focs63196.2025.00133)
+- **[SOTA]** Mladen Mikša, Jakob Nordström. *A Generalized Method for Proving Polynomial Calculus Degree Lower Bounds.* 2024. — [DOI](https://doi.org/10.1145/3675668)
 
 ## 10. Worked Example / Concrete Special Case
 

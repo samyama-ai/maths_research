@@ -4,10 +4,11 @@ title: "Chvátal–Erdős Hamiltonicity Threshold Refinements"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Chvátal–Erdős Hamiltonicity Threshold Refinements
@@ -86,13 +87,15 @@ Proven: pancyclicity for $\kappa \ge 600\alpha$, and for $\alpha \le 3$. Conject
 $$\alpha + 1 \ \le\ \kappa \ < \ 600\,\alpha,$$
 and in particular the single-slack case $\kappa = \alpha + 1$, where the graph is Hamiltonian (indeed Hamiltonian-connected by Chvátal–Erdős) but no method is known to extract short cycles. Concretely, the missing step is: **given a Hamiltonian cycle $v_1 \cdots v_n$ in a graph with $\kappa \ge \alpha+1$, produce for every $\ell \in [3,n-1]$ a cycle of length exactly $\ell$.** Even the weakest instance — producing a cycle of length $n-1$ — is open in general.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Expander-ratio reduction.** Efforts to push the Keevash–Sudakov constant $600$ down by replacing their sparse-regularity step with sublinear-expander machinery (Liu–Montgomery style) are active; constants in the low tens have been announced in preprint form *(frontier — verify)*.
 - **Cycle spectra.** Work quantifying $|\{\ell : G \text{ has an } \ell\text{-cycle}\}|$ under $\kappa \ge \alpha$, aiming to show the spectrum has density $1 - o(1)$ in $[3,n]$ even when full pancyclicity is not reached.
 - **Circumference beyond Fouquet–Jolivet.** Refinements of O–West–Wu incorporating minimum degree or forbidden subgraphs, pursued by groups in China (Huazhong UST, Nankai) and the US (Suil O and coauthors).
 - **Digraph side.** Chvátal–Erdős-type theorems for semicomplete and locally semicomplete digraphs continue to be extended (Bang-Jensen school, Odense); the general digraph question (C) is untouched.
 - **Computer search.** SAT/CP-based searches for a $\kappa = \alpha+1$ non-pancyclic graph, parameterized by $\alpha \le 6$, have found nothing *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Draganić et al. (2024) on *Pancyclicity of Hamiltonian graphs* ([DOI](https://doi.org/10.4171/jems/1546)).
 
 ## 8. Future Work
 
@@ -104,16 +107,17 @@ and in particular the single-slack case $\kappa = \alpha + 1$, where the graph i
 
 ## 9. Key References
 
-- **[Foundational]** V. Chvátal, P. Erdős. *A note on Hamiltonian circuits.* Discrete Mathematics 2 (1972), 111–113.
-- **[Foundational]** J. A. Bondy. *Pancyclic graphs I.* Journal of Combinatorial Theory, Series B 11 (1971), 80–84.
+- **[Foundational]** V. Chvátal, P. Erdős. *A note on Hamiltonian circuits.* Discrete Mathematics 2 (1972), 111–113. [DOI](https://doi.org/10.1016/0012-365x(72)90079-9)
+- **[Foundational]** J. A. Bondy. *Pancyclic graphs I.* Journal of Combinatorial Theory, Series B 11 (1971), 80–84. [DOI](https://doi.org/10.1016/0095-8956(71)90016-5)
 - **[Survey]** B. Jackson, O. Ordaz. *Chvátal–Erdős conditions for paths and cycles in graphs and digraphs. A survey.* Discrete Mathematics 84 (1990), 241–254.
 - **[Partial]** D. Amar, I. Fournier, A. Germa. *Pancyclism in Chvátal–Erdős graphs.* Graphs and Combinatorics 7 (1991), 101–112.
-- **[Partial]** M. Kouider. *Cycles in graphs with prescribed stability number and connectivity.* Journal of Combinatorial Theory, Series B 60 (1994), 315–318.
+- **[Partial]** M. Kouider. *Cycles in graphs with prescribed stability number and connectivity.* Journal of Combinatorial Theory, Series B 60 (1994), 315–318. [DOI](https://doi.org/10.1006/jctb.1994.1023)
 - **[Partial]** D. Lou. *The Chvátal–Erdős condition for cycles in triangle-free graphs.* Discrete Mathematics 152 (1996), 253–257.
-- **[SOTA]** P. Keevash, B. Sudakov. *Pancyclicity of Hamiltonian and highly connected graphs.* Journal of Combinatorial Theory, Series B 100 (2010), 456–467.
+- **[SOTA]** P. Keevash, B. Sudakov. *Pancyclicity of Hamiltonian and highly connected graphs.* Journal of Combinatorial Theory, Series B 100 (2010), 456–467. [DOI](https://doi.org/10.1016/j.jctb.2010.02.001)
 - **[SOTA]** Suil O, D. B. West, H. Wu. *Longest cycles in $k$-connected graphs with given independence number.* Journal of Combinatorial Theory, Series B 101 (2011), 480–485.
 - **[Reference]** J. Bang-Jensen, G. Gutin. *Digraphs: Theory, Algorithms and Applications.* 2nd ed., Springer, 2009.
-- **[Reference]** J. A. Bondy, U. S. R. Murty. *Graph Theory.* Springer GTM 244, 2008.
+- **[Reference]** J. A. Bondy, U. S. R. Murty. *Graph Theory.* Springer GTM 244, 2008. [DOI](https://doi.org/10.1007/978-1-84628-970-5)
+- **[SOTA]** Nemanja Draganić, David Munhá Correia, Benny Sudakov. *Pancyclicity of Hamiltonian graphs.* 2024. — [DOI](https://doi.org/10.4171/jems/1546)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Bermond-Thomassen Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bermond-Thomassen Conjecture
@@ -98,13 +99,15 @@ The precise barrier is the **per-cycle degree cost**. Every known general argume
 
 Neither is available even for $k=4$, which is the smallest open case.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Bounded independence number.** The most active thread extends the tournament proof to digraphs with $\alpha(D) \le 2$ or $\alpha(D) \le c$, where Ramsey-type arguments still supply many short cycles. Partial results of this type are the main recent additions to the literature *(frontier — verify)*.
 - **Improving the linear constant.** Refinements of Bucić's counting — combining the random-partition step with a semi-random "nibble" or with entropy compression — are pursued at Cambridge, ETH Zürich and the Rényi Institute; a constant below $10$ would be the first substantive movement since 2018 *(frontier — verify)*.
 - **Case $k=4$.** Computer-assisted analysis of minimal counterexamples with $\delta^+ = 7$, using SAT/ILP certification of local configurations, has been attempted; no complete resolution is reported *(frontier — verify)*.
 - **Prescribed-length and regular variants.** Lichiardopol-style conjectures (e.g. $k$ disjoint cycles of length $\ge g$ under $\delta^+ \ge k(g-1)-1$) are studied as testbeds, since they isolate the degree-accounting question from the girth question.
 - **Groups.** Bang-Jensen and collaborators (Southern Denmark), Bessy and Havet (Montpellier / Inria Sophia Antipolis), Thomassé (ENS Lyon), and Chinese groups working on cycle packing in digraphs are the recurring contributors.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Christoph et al. (2025) on *A note on digraph splitting* ([DOI](https://doi.org/10.1017/s0963548325000045)).
 
 ## 8. Future Work
 
@@ -117,14 +120,15 @@ Neither is available even for $k=4$, which is the smallest open case.
 ## 9. Key References
 
 - **[Foundational]** J.-C. Bermond, C. Thomassen. *Cycles in digraphs — a survey.* Journal of Graph Theory, 5(1):1–43, 1981.
-- **[Foundational]** C. Thomassen. *Disjoint cycles in digraphs.* Combinatorica, 3(3–4):393–396, 1983.
-- **[SOTA]** N. Alon. *Disjoint directed cycles.* Journal of Combinatorial Theory, Series B, 68(2):167–178, 1996.
-- **[SOTA]** M. Bucić. *An improved bound for disjoint directed cycles.* Discrete Mathematics, 341(1):227–233, 2018.
-- **[Partial]** N. Lichiardopol, A. Pór, J.-S. Sereni. *A step toward the Bermond–Thomassen conjecture about disjoint cycles in digraphs.* SIAM Journal on Discrete Mathematics, 23(2):979–992, 2009.
-- **[Partial]** S. Bessy, N. Lichiardopol, J.-S. Sereni. *Two proofs of the Bermond–Thomassen conjecture for tournaments with bounded minimum in-degree.* Discrete Mathematics, 310(3):557–560, 2010.
+- **[Foundational]** C. Thomassen. *Disjoint cycles in digraphs.* Combinatorica, 3(3–4):393–396, 1983. [DOI](https://doi.org/10.1007/bf02579195)
+- **[SOTA]** N. Alon. *Disjoint directed cycles.* Journal of Combinatorial Theory, Series B, 68(2):167–178, 1996. [DOI](https://doi.org/10.1006/jctb.1996.0062)
+- **[SOTA]** M. Bucić. *An improved bound for disjoint directed cycles.* Discrete Mathematics, 341(1):227–233, 2018. [DOI](https://doi.org/10.1016/j.disc.2018.04.027)
+- **[Partial]** N. Lichiardopol, A. Pór, J.-S. Sereni. *A step toward the Bermond–Thomassen conjecture about disjoint cycles in digraphs.* SIAM Journal on Discrete Mathematics, 23(2):979–992, 2009. [DOI](https://doi.org/10.1137/080715792)
+- **[Partial]** S. Bessy, N. Lichiardopol, J.-S. Sereni. *Two proofs of the Bermond–Thomassen conjecture for tournaments with bounded minimum in-degree.* Discrete Mathematics, 310(3):557–560, 2010. [DOI](https://doi.org/10.1016/j.disc.2009.03.039)
 - **[SOTA]** J. Bang-Jensen, S. Bessy, S. Thomassé. *Disjoint 3-cycles in tournaments: a proof of the Bermond–Thomassen conjecture for tournaments.* Journal of Graph Theory, 75(3):284–302, 2014.
 - **[Survey / Book]** J. Bang-Jensen, G. Gutin. *Digraphs: Theory, Algorithms and Applications.* 2nd edition, Springer Monographs in Mathematics, 2009.
-- **[Survey / Book]** J. Bang-Jensen, G. Gutin (eds.). *Classes of Directed Graphs.* Springer Monographs in Mathematics, 2018.
+- **[Survey / Book]** J. Bang-Jensen, G. Gutin (eds.). *Classes of Directed Graphs.* Springer Monographs in Mathematics, 2018. [DOI](https://doi.org/10.1007/978-3-319-71840-8)
+- **[SOTA]** Micha Christoph, Kalina Petrova, Raphael Steiner. *A note on digraph splitting.* 2025. — [DOI](https://doi.org/10.1017/s0963548325000045)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Chern Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Chern Conjecture
@@ -74,12 +75,14 @@ The precise mathematical boundary lies exactly at the intersection of **incomple
 
 The gap requires either the construction of a secondary invariant that proves the twisted coefficient system determined by $L(\rho): \pi_1(M) \to \operatorname{GL}(n, \mathbb{R})$ intrinsically forces $H^n(M; \mathbb{R}) = 0$, or a dynamical proof that uncovers a nowhere-vanishing global vector field regardless of the pathologies of the development map.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Active research heavily bridges ergodic theory, bounded cohomology, and geometric group theory to analyze the holonomy representation $\rho$.
 - **Anosov Representations and Rigidity:** Researchers are studying the dynamics of the linear part of the holonomy. *(frontier — verify)* Recent preprints assert that if the linear holonomy group is highly irreducible, bounded cohomology can construct a trivializing class for the Euler bundle, placing strict upper bounds on characteristic numbers.
 - **Affine Crystallography:** Research groups (expanding on the works of W. Goldman) are classifying domains of discontinuity for affine actions. By proving structural rigidity results about the boundary of the development image $\partial\operatorname{dev}(\widetilde{M})$, they aim to dynamically average local constant vector fields into a global nowhere-vanishing vector field.
 - **Symplectic Affine Geometry:** Exploring the conjecture for Fedosov manifolds (manifolds admitting a symplectic form compatible with the flat connection). The symplectic constraint provides a structural middle-ground between Klingler’s volume-preserving case and the completely general statement.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Abad et al. (2025) on *Lectures on the Euler Characteristic of Affine Manifolds* ([DOI](https://doi.org/10.1007/978-3-031-82319-0_2)).
 
 ## 8. Future Work
 
@@ -92,9 +95,10 @@ Leading geometric topologists suggest several pathways to attack the remaining c
 
 - **[Foundational]** Benzécri, J. P. *Sur les variétés affines et les espaces projectifs.* Bulletin de la Société Mathématique de France, 1955.
 - **[Foundational]** Kostant, B. and Sullivan, D. *The Euler characteristic of an affine space form is zero.* Bulletin of the American Mathematical Society, 1975. [DOI](https://doi.org/10.1090/s0002-9904-1975-13896-1)
-- **[Foundational]** Smillie, J. *Flat manifolds with non-zero Euler characteristic.* Commentarii Mathematici Helvetici, 1977.
+- **[Foundational]** Smillie, J. *Flat manifolds with non-zero Euler characteristic.* Commentarii Mathematici Helvetici, 1977. [DOI](https://doi.org/10.1007/bf02567378)
 - **[SOTA / Recent]** Klingler, B. *Chern's conjecture for special affine manifolds.* Annals of Mathematics, 2017. [DOI](https://doi.org/10.4007/annals.2017.186.1.2)
 - **[Survey]** Goldman, W. M. *Geometric structures on manifolds and varieties of representations.* Geometry and Topology, 2022.
+- **[SOTA]** Camilo Arias Abad, Sebastián Vélez Vásquez. *Lectures on the Euler Characteristic of Affine Manifolds.* 2025. — [DOI](https://doi.org/10.1007/978-3-031-82319-0_2)
 
 ## 10. Worked Example / Concrete Special Case
 

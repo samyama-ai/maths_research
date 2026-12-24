@@ -4,10 +4,11 @@ title: "Etingof-Kazhdan Quantization"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Etingof-Kazhdan Quantization
@@ -80,13 +81,15 @@ Section 4 delivers **existence** for all $\mathrm{char}\,0$ Lie bialgebras and s
 2. Does a QUE algebra exist over $\mathbb Z[[\hbar]]$ or over a field of characteristic $p$ for every Lie bialgebra defined there? No example is known to fail, and no construction is known to work.
 3. Is every Lie bialgebroid quantizable to a quantum groupoid? Only special cases (regular Poisson manifolds, dynamical $r$-matrices) are done.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Properadic/graph-complex school** (Willwacher, Merkulov, Ševera, and the Luxembourg/Zurich circle): compute the full deformation complex of the (involutive) Lie bialgebra properad to pin down the moduli of quantizations. *(frontier — verify)* Claims of a complete $\mathsf{GRT}_1$-simple-transitivity statement in the involutive case circulate as preprints.
 - **Categorical refinements** (Appel, Toledano Laredo, Sartori): 2-categorical and $\infty$-categorical EK quantization, including quantization of Kac–Moody algebras with symmetrizable but non-diagonalizable data, and $\hbar$-adic monodromy comparisons.
 - **Enriquez school (Strasbourg):** explicit quantization functors from associators with rational coefficients; quantization of coisotropic subalgebras and of Poisson homogeneous spaces beyond the formal case.
 - **Positive-characteristic quantum groups** (Lusztig-style integral forms vs. EK): attempts to define an integral quantization functor via Lusztig's divided powers, currently limited to Kac–Moody types. *(frontier — verify)*
 - **Bialgebroid quantization:** work relating Ševera's "quantization by cutting" and shifted Poisson geometry (Calaque, Pantev, Toën, Vaquié) to quantum groupoids.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Appel et al. (2024) on *Monodromy of the Casimir connection of a symmetrisable Kac–Moody algebra* ([DOI](https://doi.org/10.1007/s00222-024-01242-8)).
 
 ## 8. Future Work
 
@@ -98,10 +101,10 @@ Section 4 delivers **existence** for all $\mathrm{char}\,0$ Lie bialgebras and s
 
 ## 9. Key References
 
-- **[Foundational]** V. G. Drinfeld. *Quantum groups.* Proceedings of the ICM (Berkeley 1986), Amer. Math. Soc., 1987, 798–820.
-- **[Foundational]** V. G. Drinfeld. *On some unsolved problems in quantum group theory.* Quantum Groups (Leningrad 1990), Lecture Notes in Math. 1510, Springer, 1992, 1–8.
+- **[Foundational]** V. G. Drinfeld. *Quantum groups.* Proceedings of the ICM (Berkeley 1986), Amer. Math. Soc., 1987, 798–820. [DOI](https://doi.org/10.1007/bf01247086)
+- **[Foundational]** V. G. Drinfeld. *On some unsolved problems in quantum group theory.* Quantum Groups (Leningrad 1990), Lecture Notes in Math. 1510, Springer, 1992, 1–8. [DOI](https://doi.org/10.1007/bfb0101175)
 - **[Foundational]** V. G. Drinfeld. *On quasitriangular quasi-Hopf algebras and a group closely connected with $\mathrm{Gal}(\bar{\mathbb Q}/\mathbb Q)$.* Leningrad Math. J. 2 (1991), 829–860.
-- **[Foundational]** P. Etingof, D. Kazhdan. *Quantization of Lie bialgebras, I.* Selecta Math. (N.S.) 2 (1996), no. 1, 1–41.
+- **[Foundational]** P. Etingof, D. Kazhdan. *Quantization of Lie bialgebras, I.* Selecta Math. (N.S.) 2 (1996), no. 1, 1–41. [DOI](https://doi.org/10.1007/bf01587938)
 - **[Foundational]** P. Etingof, D. Kazhdan. *Quantization of Lie bialgebras, II, III.* Selecta Math. (N.S.) 4 (1998), 213–231 and 233–269. [DOI](https://doi.org/10.1007/s000290050031)
 - **[SOTA / Recent]** P. Etingof, D. Kazhdan. *Quantization of Lie bialgebras, VI: quantization of generalized Kac–Moody algebras.* Transformation Groups 13 (2008), 527–539. [DOI](https://doi.org/10.1007/s00031-008-9029-6)
 - **[SOTA / Recent]** B. Enriquez. *A cohomological construction of quantization functors of Lie bialgebras.* Advances in Mathematics 197 (2005), 430–479. [DOI](https://doi.org/10.1016/j.aim.2004.10.011)
@@ -113,6 +116,7 @@ Section 4 delivers **existence** for all $\mathrm{char}\,0$ Lie bialgebras and s
 - **[Survey]** P. Etingof, O. Schiffmann. *Lectures on Quantum Groups.* 2nd ed., International Press, 2002.
 - **[Survey]** S. Merkulov, T. Willwacher. *Deformation theory of Lie bialgebra properads.* In: Geometry and Physics: A Festschrift in honour of Nigel Hitchin, Oxford Univ. Press, 2018. [DOI](https://doi.org/10.1093/oso/9780198802013.003.0010)
 - **[Related]** M. Kontsevich. *Deformation quantization of Poisson manifolds.* Letters in Mathematical Physics 66 (2003), 157–216. [DOI](https://doi.org/10.1023/b:math.0000027508.00421.bf)
+- **[SOTA]** Andrea Appel, Valerio Toledano-Laredo. *Monodromy of the Casimir connection of a symmetrisable Kac–Moody algebra.* 2024. — [DOI](https://doi.org/10.1007/s00222-024-01242-8)
 
 ## 10. Worked Example / Concrete Special Case
 

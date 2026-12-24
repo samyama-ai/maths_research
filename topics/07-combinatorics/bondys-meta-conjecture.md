@@ -4,10 +4,11 @@ title: "Bondy's Meta-Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bondy's Meta-Conjecture
@@ -99,13 +100,15 @@ For the Chvátal–Erdős instance the gap is a **multiplicative constant**: pro
 
 For the program as a whole the gap is **definitional**: no one has produced a formal predicate $\Phi$ on graph properties such that "$\Phi(\mathcal{C})$ and $\mathcal{C} \Rightarrow$ Hamiltonian" entails "$\mathcal{C} \Rightarrow$ pancyclic modulo a finite union of parametrized families". Candidate formalizations — monotone properties, properties closed under the Bondy–Chvátal closure, properties invariant under edge addition — each admit bipartite counterexamples. Crossing the gap means either (i) finding such a $\Phi$, or (ii) accepting the meta-conjecture permanently as a heuristic and closing its instances one at a time.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Zurich (Sudakov and coauthors: Draganić, Munhá Correia).** Expander-based pancyclicity: transferring the "sublinear expander" and absorption technology from Hamiltonicity to the full cycle spectrum. Recent work reduces the Keevash–Sudakov constant substantially *(frontier — verify the published constant and whether the bound is $O(\alpha)$ with a small explicit factor)*.
 - **Cycle spectrum school.** Rather than all lengths, quantify $|\{\ell : C_\ell \subseteq G\}|$ under Hamiltonicity hypotheses; this weaker target is provable where full pancyclicity is not, and gives lower bounds approaching $n - o(n)$ under Chvátal–Erdős.
 - **Digraphs and oriented graphs.** Kühn–Osthus-style semi-degree conditions; the tournament case (Moon) is the cleanest confirmation of the principle and motivates conjectural analogues for $c$-partite tournaments.
 - **Hypergraphs.** Dirac-type thresholds for tight/loose Hamilton cycles are known; the corresponding "pancyclicity" question — all cycle lengths at the Hamiltonicity threshold — is largely open and is the most active new instance of the program.
 - **Forbidden-subgraph instances.** Claw-free and $\{K_{1,3}, N\}$-free Hamiltonicity theorems (Ryjáček closure) with pancyclic strengthenings; the Ryjáček closure does not preserve short cycles, mirroring the Bondy–Chvátal difficulty.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Draganić et al. (2024) on *Pancyclicity of Hamiltonian graphs* ([DOI](https://doi.org/10.4171/jems/1546)).
 
 ## 8. Future Work
 
@@ -118,21 +121,22 @@ For the program as a whole the gap is **definitional**: no one has produced a fo
 
 ## 9. Key References
 
-- **[Foundational]** J. A. Bondy. *Pancyclic graphs I.* Journal of Combinatorial Theory, Series B, 11 (1971), 80–84.
+- **[Foundational]** J. A. Bondy. *Pancyclic graphs I.* Journal of Combinatorial Theory, Series B, 11 (1971), 80–84. [DOI](https://doi.org/10.1016/0095-8956(71)90016-5)
 - **[Foundational]** J. A. Bondy. *Pancyclic graphs: recent results.* In *Infinite and Finite Sets*, Colloq. Math. Soc. János Bolyai 10, North-Holland, 1975, pp. 181–187.
-- **[Foundational]** V. Chvátal and P. Erdős. *A note on Hamiltonian circuits.* Discrete Mathematics, 2 (1972), 111–113.
-- **[Foundational]** J. A. Bondy and V. Chvátal. *A method in graph theory.* Discrete Mathematics, 15 (1976), 111–135.
+- **[Foundational]** V. Chvátal and P. Erdős. *A note on Hamiltonian circuits.* Discrete Mathematics, 2 (1972), 111–113. [DOI](https://doi.org/10.1016/0012-365x(72)90079-9)
+- **[Foundational]** J. A. Bondy and V. Chvátal. *A method in graph theory.* Discrete Mathematics, 15 (1976), 111–135. [DOI](https://doi.org/10.1016/0012-365x(76)90078-9)
 - **[Classical]** E. F. Schmeichel and S. L. Hakimi. *Pancyclic graphs and a conjecture of Bondy and Chvátal.* Journal of Combinatorial Theory, Series B, 17 (1974), 22–34.
 - **[Classical]** D. Bauer and E. Schmeichel. *Hamiltonian degree conditions which imply a graph is pancyclic.* Journal of Combinatorial Theory, Series B, 48 (1990), 111–116.
-- **[Classical]** A. Benhocine and A. P. Wojda. *The Geng-Hua Fan conditions for pancyclic or Hamilton-connected graphs.* Journal of Combinatorial Theory, Series B, 42 (1987), 167–180.
+- **[Classical]** A. Benhocine and A. P. Wojda. *The Geng-Hua Fan conditions for pancyclic or Hamilton-connected graphs.* Journal of Combinatorial Theory, Series B, 42 (1987), 167–180. [DOI](https://doi.org/10.1016/0095-8956(87)90038-4)
 - **[Classical]** J. W. Moon. *On subtournaments of a tournament.* Canadian Mathematical Bulletin, 9 (1966), 297–301.
-- **[Classical]** E. Schmeichel and J. Mitchem. *Bipartite graphs with cycles of all even lengths.* Journal of Graph Theory, 6 (1982), 429–439.
-- **[SOTA / Recent]** P. Keevash and B. Sudakov. *Pancyclicity of Hamiltonian and highly connected graphs.* Journal of Combinatorial Theory, Series B, 100 (2010), 456–467.
+- **[Classical]** E. Schmeichel and J. Mitchem. *Bipartite graphs with cycles of all even lengths.* Journal of Graph Theory, 6 (1982), 429–439. [DOI](https://doi.org/10.1002/jgt.3190060407)
+- **[SOTA / Recent]** P. Keevash and B. Sudakov. *Pancyclicity of Hamiltonian and highly connected graphs.* Journal of Combinatorial Theory, Series B, 100 (2010), 456–467. [DOI](https://doi.org/10.1016/j.jctb.2010.02.001)
 - **[SOTA / Recent]** D. Amar, I. Fournier and A. Germa. *Pancyclism in Chvátal–Erdős graphs.* Graphs and Combinatorics, 7 (1991), 101–112.
 - **[SOTA / Recent]** D. Bauer, H. J. Broersma and H. J. Veldman. *Not every 2-tough graph is Hamiltonian.* Discrete Applied Mathematics, 99 (2000), 317–321.
 - **[Survey]** R. J. Gould. *Advances on the Hamiltonian problem — a survey.* Graphs and Combinatorics, 19 (2003), 7–52.
-- **[Survey]** R. J. Gould. *Recent advances on the Hamiltonian problem: Survey III.* Graphs and Combinatorics, 30 (2014), 1–46.
-- **[Textbook]** J. A. Bondy and U. S. R. Murty. *Graph Theory.* Springer GTM 244, 2008.
+- **[Survey]** R. J. Gould. *Recent advances on the Hamiltonian problem: Survey III.* Graphs and Combinatorics, 30 (2014), 1–46. [DOI](https://doi.org/10.1007/s00373-013-1377-x)
+- **[Textbook]** J. A. Bondy and U. S. R. Murty. *Graph Theory.* Springer GTM 244, 2008. [DOI](https://doi.org/10.1007/978-1-84628-970-5)
+- **[SOTA]** Nemanja Draganić, David Munhá Correia, Benny Sudakov. *Pancyclicity of Hamiltonian graphs.* 2024. — [DOI](https://doi.org/10.4171/jems/1546)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Littlewood Conjecture"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Littlewood Conjecture
@@ -89,7 +90,7 @@ Leading mathematicians suggest the following pathways:
 
 - **[Foundational]** Cassels, J. W. S., & Swinnerton-Dyer, H. P. F. *On the product of three linear forms and a problem of Littlewood.* Philosophical Transactions of the Royal Society of London. Series A, Mathematical and Physical Sciences, 1955.
 - **[SOTA / Recent]** Einsiedler, M., Katok, A., & Lindenstrauss, E. *Invariant measures and the set of exceptions to Littlewood's conjecture.* Annals of Mathematics, 2006. [DOI](https://doi.org/10.4007/annals.2006.164.513)
-- **[Foundational]** Gallagher, P. X. *Metric simultaneous diophantine approximation.* Journal of the London Mathematical Society, 1962.
+- **[Foundational]** Gallagher, P. X. *Metric simultaneous diophantine approximation.* Journal of the London Mathematical Society, 1962. [DOI](https://doi.org/10.1112/jlms/s1-37.1.387)
 - **[Survey]** Einsiedler, M., & Lindenstrauss, E. *Diagonal actions on locally homogeneous spaces.* Homogeneous flows, moduli spaces and arithmetic, Clay Mathematics Proceedings, 2007.
 
 ## 10. Worked Example / Concrete Special Case

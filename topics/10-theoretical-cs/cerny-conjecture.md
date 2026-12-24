@@ -4,10 +4,11 @@ title: "Cerny Conjecture"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Černý Conjecture
@@ -95,13 +96,15 @@ The exact missing step is a **quadratic extension lemma**. Currently, growing a 
 
 Even removing the $\Theta(n)$ factor down to $O(n^{3-\varepsilon})$ for some fixed $\varepsilon > 0$ would be a landmark; nothing beyond constant-factor improvements is currently known.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Wrocław (Szykuła, Kisielewicz, Kowalski).** Computer-assisted improvement of the cubic constant via exhaustive analysis of "hard" subset configurations, plus large-scale enumeration of slowly synchronizing automata. Their branch-and-bound codebase is the source of the $n \le 12$ verification.
 - **Ural Federal University (Volkov, Gusev, Ananichev).** Structural classification of extremal and near-extremal automata; the working hypothesis is that automata with $\mathrm{rt} \ge n^2/2$ form a finite, describable list. Volkov's 2022 *Russian Mathematical Surveys* article is the current definitive survey.
 - **Berlinkov (probabilistic).** Sharpening "almost all automata synchronize quickly" toward explicit structural dichotomies — separating the generic quadratic-or-better regime from a hoped-for small exceptional family.
 - **Béal–Perrin (symbolic dynamics).** Reset thresholds via road colorings and constrained-channel coding; the one-cluster results came from this school.
 - **Frontier.** Attempts to bound $\mathrm{rt}$ by $O(n^2 \log n)$ using entropy-compression / Lovász-Local-Lemma-style arguments have been circulated but no such bound has been verified *(frontier — verify)*. Likewise, SAT/SMT-based verification pushing exhaustive checks to $n = 13$ with $|\Sigma| = 2$ is claimed but not independently confirmed *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Szykuła (2026) on *Synchronizing Automata: Open Problems* ([DOI](https://doi.org/10.4204/eptcs.451.3)); and Rodaro et al. (2026) on *The hereditariness problem for the Černý conjecture* ([DOI](https://doi.org/10.1016/j.ejc.2026.104388)).
 
 ## 8. Future Work
 
@@ -115,20 +118,22 @@ Even removing the $\Theta(n)$ factor down to $O(n^{3-\varepsilon})$ for some fix
 
 - **[Foundational]** J. Černý. *Poznámka k homogénnym experimentom s konečnými automatmi.* Matematicko-fyzikálny časopis SAV **14** (1964), 208–216.
 - **[Foundational]** J. Černý, A. Pirická, B. Rosenauerová. *On directable automata.* Kybernetika **7** (1971), 289–298.
-- **[Foundational]** P. Frankl. *An extremal problem for two families of sets.* European Journal of Combinatorics **3** (1982), 125–127.
-- **[Foundational]** J.-E. Pin. *On two combinatorial problems arising from automata theory.* Annals of Discrete Mathematics **17** (1983), 535–548.
-- **[Foundational]** D. Eppstein. *Reset sequences for monotonic automata.* SIAM Journal on Computing **19**(3) (1990), 500–510.
-- **[Structural]** J. Kari. *Synchronizing finite automata on Eulerian digraphs.* Theoretical Computer Science **295** (2003), 223–232.
+- **[Foundational]** P. Frankl. *An extremal problem for two families of sets.* European Journal of Combinatorics **3** (1982), 125–127. [DOI](https://doi.org/10.1016/s0195-6698(82)80025-5)
+- **[Foundational]** J.-E. Pin. *On two combinatorial problems arising from automata theory.* Annals of Discrete Mathematics **17** (1983), 535–548. [DOI](https://doi.org/10.1016/s0304-0208(08)73432-7)
+- **[Foundational]** D. Eppstein. *Reset sequences for monotonic automata.* SIAM Journal on Computing **19**(3) (1990), 500–510. [DOI](https://doi.org/10.1137/0219033)
+- **[Structural]** J. Kari. *Synchronizing finite automata on Eulerian digraphs.* Theoretical Computer Science **295** (2003), 223–232. [DOI](https://doi.org/10.1016/s0304-3975(02)00405-x)
 - **[Structural]** A. N. Trahtman. *The Černý conjecture for aperiodic automata.* Discrete Mathematics and Theoretical Computer Science **9**(2) (2007), 3–10.
 - **[Structural]** B. Steinberg. *The Černý conjecture for one-cluster automata with prime length cycle.* Theoretical Computer Science **412** (2011), 5487–5491.
 - **[Structural]** M.-P. Béal, M. V. Berlinkov, D. Perrin. *A quadratic upper bound on the size of a synchronizing word in one-cluster automata.* International Journal of Foundations of Computer Science **22**(2) (2011), 277–288.
-- **[SOTA]** M. Szykuła. *Improving the upper bound on the length of the shortest reset word.* STACS 2018, LIPIcs vol. 96, 56:1–56:13.
+- **[SOTA]** M. Szykuła. *Improving the upper bound on the length of the shortest reset word.* STACS 2018, LIPIcs vol. 96, 56:1–56:13. [DOI](https://doi.org/10.4230/lipics.stacs.2018.56)
 - **[SOTA]** Y. Shitov. *An improvement to a recent upper bound for synchronizing words of finite automata.* Journal of Automata, Languages and Combinatorics **24**(2–4) (2019), 367–373.
-- **[Computational]** A. Kisielewicz, J. Kowalski, M. Szykuła. *Computing the shortest reset words of synchronizing automata.* Journal of Combinatorial Optimization **29**(1) (2015), 88–124.
-- **[Computational]** M. de Bondt, H. Don, H. Zantema. *DFAs and PFAs with long shortest synchronizing word length.* International Journal of Foundations of Computer Science **30**(1) (2019), 29–60.
-- **[Probabilistic]** M. V. Berlinkov. *On the probability of being synchronizable.* CALDAM 2016, LNCS vol. 9602, 73–84.
+- **[Computational]** A. Kisielewicz, J. Kowalski, M. Szykuła. *Computing the shortest reset words of synchronizing automata.* Journal of Combinatorial Optimization **29**(1) (2015), 88–124. [DOI](https://doi.org/10.1007/s10878-013-9682-0)
+- **[Computational]** M. de Bondt, H. Don, H. Zantema. *DFAs and PFAs with long shortest synchronizing word length.* International Journal of Foundations of Computer Science **30**(1) (2019), 29–60. [DOI](https://doi.org/10.1007/978-3-319-62809-7_8)
+- **[Probabilistic]** M. V. Berlinkov. *On the probability of being synchronizable.* CALDAM 2016, LNCS vol. 9602, 73–84. [DOI](https://doi.org/10.1007/978-3-319-29221-2_7)
 - **[Survey]** M. V. Volkov. *Synchronizing automata and the Černý conjecture.* LATA 2008, LNCS vol. 5196, 11–27.
-- **[Survey]** M. V. Volkov. *Synchronization of finite automata.* Russian Mathematical Surveys **77**(5) (2022), 819–891.
+- **[Survey]** M. V. Volkov. *Synchronization of finite automata.* Russian Mathematical Surveys **77**(5) (2022), 819–891. [DOI](https://doi.org/10.4213/rm10005e)
+- **[SOTA]** Marek Szykuła. *Synchronizing Automata: Open Problems.* 2026. — [DOI](https://doi.org/10.4204/eptcs.451.3)
+- **[SOTA]** Emanuele Rodaro, Riccardo Venturi. *The hereditariness problem for the Černý conjecture.* 2026. — [DOI](https://doi.org/10.1016/j.ejc.2026.104388)
 
 ## 10. Worked Example / Concrete Special Case
 

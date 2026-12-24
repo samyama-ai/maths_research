@@ -4,10 +4,11 @@ title: "Fluctuations of the Airy Sheet and Directed Landscape Regularity"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Fluctuations of the Airy Sheet and Directed Landscape Regularity
@@ -86,13 +87,15 @@ Proven: two-sided moment bounds of the form $\mathbb{P}(|\mathcal{S}(x,y)-\mathc
 $$\limsup_{\varepsilon\downarrow 0}\ \sup_{|y-y'|\le\varepsilon}\frac{|\mathcal{S}(0,y)-\mathcal{S}(0,y')|}{\sqrt{\varepsilon\log(1/\varepsilon)}}=2\quad\text{a.s.}$$
 (the Brownian-rate-$2$ Lévy constant) and its two-parameter analogue. The precise missing step is a **second-moment / correlation decay estimate for the sheet across the $x$ direction**: one must show that near-extremal oscillations at $(x,y)$ and $(x',y)$ decorrelate fast enough as $|x-x'|$ grows to run a Paley–Zygmund lower bound. Equivalently, a Brownian-Gibbs-like resampling in $x$, or an exact formula for $(\mathcal{S}(x,y),\mathcal{S}(x',y'))$, would close the gap.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 * **Toronto / Virág–Dauvergne school.** Wiener-density estimates for the Airy line ensemble give sharp Radon–Nikodym control against Brownian motion, pushing toward exact spatial constants *(frontier — verify)*.
 * **Berkeley / Bangalore (Ganguly, Basu, Hegde, Hammond).** Fractal geometry programme: geodesic local time, exceptional-endpoint dimension spectra, space-time difference profiles.
 * **Columbia / Toronto (Corwin, Hammond, Zhang).** Coupling and colouring arguments for multi-point sheet laws; shift-invariance identities of Borodin–Gorin–Wheeler used to extract joint distributions.
 * **Universality frontier.** Extension of directed-landscape convergence beyond exactly solvable models (general LPP weight distributions) remains open and is the main obstacle to viewing the modulus problem as a statement about physical KPZ interfaces *(frontier — verify)*.
 * **Half-space and multi-species landscapes.** Construction of a half-space directed landscape and of coloured/multi-species analogues, whose regularity is expected to match the full-space case.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dauvergne et al. (2024) on *Disjoint Optimizers and the Directed Landscape* ([DOI](https://doi.org/10.1090/memo/1524)); and Aggarwal et al. (2025) on *Strong characterization for the Airy line ensemble* ([DOI](https://doi.org/10.1007/s00222-025-01381-6)).
 
 ## 8. Future Work
 
@@ -104,20 +107,22 @@ $$\limsup_{\varepsilon\downarrow 0}\ \sup_{|y-y'|\le\varepsilon}\frac{|\mathcal{
 
 ## 9. Key References
 
-- **[Foundational]** M. Prähofer, H. Spohn. *Scale invariance of the PNG droplet and the Airy process.* Journal of Statistical Physics 108 (2002), 1071–1106.
-- **[Foundational]** C. Tracy, H. Widom. *Level-spacing distributions and the Airy kernel.* Communications in Mathematical Physics 159 (1994), 151–174.
-- **[Foundational]** I. Corwin, A. Hammond. *Brownian Gibbs property for Airy line ensembles.* Inventiones Mathematicae 195 (2014), 441–508.
-- **[Foundational]** D. Dauvergne, J. Ortmann, B. Virág. *The directed landscape.* Acta Mathematica 229 (2022), 201–285.
-- **[SOTA / Recent]** K. Matetski, J. Quastel, D. Remenik. *The KPZ fixed point.* Acta Mathematica 227 (2021), 115–203.
-- **[SOTA / Recent]** A. Hammond. *Brownian regularity for the Airy line ensemble, and multi-polymer watermelons in Brownian last passage percolation.* Memoirs of the American Mathematical Society, 2022.
-- **[SOTA / Recent]** D. Dauvergne, S. Sarkar, B. Virág. *Three-halves variation of geodesics in the directed landscape.* Annals of Probability 49 (2021), 3006–3054.
+- **[Foundational]** M. Prähofer, H. Spohn. *Scale invariance of the PNG droplet and the Airy process.* Journal of Statistical Physics 108 (2002), 1071–1106. [DOI](https://doi.org/10.1023/a:1019791415147)
+- **[Foundational]** C. Tracy, H. Widom. *Level-spacing distributions and the Airy kernel.* Communications in Mathematical Physics 159 (1994), 151–174. [DOI](https://doi.org/10.1007/bf02100489)
+- **[Foundational]** I. Corwin, A. Hammond. *Brownian Gibbs property for Airy line ensembles.* Inventiones Mathematicae 195 (2014), 441–508. [DOI](https://doi.org/10.1007/s00222-013-0462-3)
+- **[Foundational]** D. Dauvergne, J. Ortmann, B. Virág. *The directed landscape.* Acta Mathematica 229 (2022), 201–285. [DOI](https://doi.org/10.4310/acta.2022.v229.n2.a1)
+- **[SOTA / Recent]** K. Matetski, J. Quastel, D. Remenik. *The KPZ fixed point.* Acta Mathematica 227 (2021), 115–203. [DOI](https://doi.org/10.4310/acta.2021.v227.n1.a3)
+- **[SOTA / Recent]** A. Hammond. *Brownian regularity for the Airy line ensemble, and multi-polymer watermelons in Brownian last passage percolation.* Memoirs of the American Mathematical Society, 2022. [DOI](https://doi.org/10.1090/memo/1363)
+- **[SOTA / Recent]** D. Dauvergne, S. Sarkar, B. Virág. *Three-halves variation of geodesics in the directed landscape.* Annals of Probability 49 (2021), 3006–3054. [DOI](https://doi.org/10.1214/22-aop1574)
 - **[SOTA / Recent]** R. Basu, S. Ganguly, A. Hammond. *Fractal geometry of Airy$_2$ processes coupled via the Airy sheet.* Annals of Probability 49 (2021), 485–505.
-- **[SOTA / Recent]** E. Bates, S. Ganguly, A. Hammond. *Hausdorff dimensions for shared endpoints of disjoint geodesics in the directed landscape.* Electronic Journal of Probability 27 (2022).
-- **[SOTA / Recent]** S. Ganguly, M. Hegde. *Local and global comparisons of the Airy difference profile to Brownian local time.* Annales de l'Institut Henri Poincaré (B) 59 (2023).
-- **[SOTA / Recent]** S. Sarkar, B. Virág. *Brownian absolute continuity of the KPZ fixed point with arbitrary initial condition.* Annals of Probability 49 (2021), 1718–1737.
-- **[SOTA / Recent]** J. Quastel, S. Sarkar. *Convergence of exclusion processes and the KPZ equation to the KPZ fixed point.* Journal of the American Mathematical Society 36 (2023), 251–289.
+- **[SOTA / Recent]** E. Bates, S. Ganguly, A. Hammond. *Hausdorff dimensions for shared endpoints of disjoint geodesics in the directed landscape.* Electronic Journal of Probability 27 (2022). [DOI](https://doi.org/10.1214/21-ejp706)
+- **[SOTA / Recent]** S. Ganguly, M. Hegde. *Local and global comparisons of the Airy difference profile to Brownian local time.* Annales de l'Institut Henri Poincaré (B) 59 (2023). [DOI](https://doi.org/10.1214/22-aihp1290)
+- **[SOTA / Recent]** S. Sarkar, B. Virág. *Brownian absolute continuity of the KPZ fixed point with arbitrary initial condition.* Annals of Probability 49 (2021), 1718–1737. [DOI](https://doi.org/10.1214/20-aop1491)
+- **[SOTA / Recent]** J. Quastel, S. Sarkar. *Convergence of exclusion processes and the KPZ equation to the KPZ fixed point.* Journal of the American Mathematical Society 36 (2023), 251–289. [DOI](https://doi.org/10.1090/jams/999)
 - **[Survey]** I. Corwin. *The Kardar–Parisi–Zhang equation and universal fluctuations.* Random Matrices: Theory and Applications 1 (2012).
-- **[Survey]** S. Ganguly. *Random metric geometries on the plane and Kardar–Parisi–Zhang universality.* Notices of the American Mathematical Society 69 (2022), 26–35.
+- **[Survey]** S. Ganguly. *Random metric geometries on the plane and Kardar–Parisi–Zhang universality.* Notices of the American Mathematical Society 69 (2022), 26–35. [DOI](https://doi.org/10.1090/noti2404)
+- **[SOTA]** Duncan Dauvergne, Lingfu Zhang. *Disjoint Optimizers and the Directed Landscape.* 2024. — [DOI](https://doi.org/10.1090/memo/1524)
+- **[SOTA]** Amol Aggarwal, Jiaoyang Huang. *Strong characterization for the Airy line ensemble.* 2025. — [DOI](https://doi.org/10.1007/s00222-025-01381-6)
 
 ## 10. Worked Example / Concrete Special Case
 

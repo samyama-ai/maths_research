@@ -4,10 +4,11 @@ title: "KP Equation Global Regularity"
 topic: 06-pdes
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # KP Equation Global Regularity
@@ -99,13 +100,15 @@ Three sharp boundaries.
 - **KP-II 3D:** proven only for small critical data; the gap is the entire large-data regime, with no subcritical conserved quantity to bootstrap.
 - **gKP-I, $p\ge4/3$:** proven that negative-energy solutions leave the weighted space; the gap is showing that the mechanism is genuine $H^1$-norm inflation in finite time rather than loss of decay, and constructing a stable blow-up profile. Numerics (Klein–Saut 2012) show self-similar blow-up but there is no proof.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Critical-space large-data theory for KP-II.** Groups around Herr (Bielefeld) and Koch (Bonn) continue developing $U^p/V^p$ adapted function spaces; the outstanding technical object is a profile decomposition for the KP-II propagator at $\dot H^{-1/2,0}$. *(frontier — verify)*
 - **Short-time function spaces for KP-I.** Extensions of the Ionescu–Kenig–Tataru framework to $d_y=2$ and to weighted/non-decaying backgrounds. *(frontier — verify)*
 - **Soliton and multi-soliton asymptotic stability.** Following Mizumachi, work on KP-II soliton resolution and on the interaction of line solitons (Y-shaped resonant webs); Saut and collaborators (Paris) on the KP approximation validity for water waves.
 - **Numerical analysis.** Klein and coauthors (Dijon) refine spectral computations of gKP-I blow-up rates and of the transition at $p=4/3$.
 - **Fractional/other transverse dispersions.** Global theory for "KP-type" equations with $|\partial_x|^\alpha$ dispersion is used as a laboratory for the same obstacle; results here often precede the KP case.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Méndez et al. (2024) on *Long time asymptotics of large data in the Kadomtsev–Petviashvili models* ([DOI](https://doi.org/10.1088/1361-6544/ad359e)).
 
 ## 8. Future Work
 
@@ -120,17 +123,18 @@ Three sharp boundaries.
 - **[Foundational]** J. Bourgain. *On the Cauchy problem for the Kadomtsev–Petviashvili equation.* Geometric and Functional Analysis 3 (1993), 315–341.
 - **[SOTA]** A. D. Ionescu, C. E. Kenig, D. Tataru. *Global well-posedness of the KP-I initial-value problem in the energy space.* Inventiones Mathematicae 173 (2008), 265–304.
 - **[SOTA]** M. Hadac, S. Herr, H. Koch. *Well-posedness and scattering for the KP-II equation in a critical space.* Annales de l'IHP – Analyse Non Linéaire 26 (2009), 917–941 (with Erratum, 2010).
-- **[SOTA]** M. Hadac. *Well-posedness for the Kadomtsev–Petviashvili II equation and generalisations.* Transactions of the AMS 360 (2008), 6555–6572.
+- **[SOTA]** M. Hadac. *Well-posedness for the Kadomtsev–Petviashvili II equation and generalisations.* Transactions of the AMS 360 (2008), 6555–6572. [DOI](https://doi.org/10.1090/s0002-9947-08-04515-7)
 - **[Key]** L. Molinet, J.-C. Saut, N. Tzvetkov. *Global well-posedness for the KP-I equation.* Mathematische Annalen 324 (2002), 255–275 (Erratum, Math. Ann. 328, 2004).
 - **[Key]** L. Molinet, J.-C. Saut, N. Tzvetkov. *Global well-posedness for the KP-I equation on the background of a non-localized solution.* Communications in Mathematical Physics 272 (2007), 775–810.
 - **[Key]** H. Takaoka, N. Tzvetkov. *On the local regularity of the Kadomtsev–Petviashvili-II equation.* International Mathematics Research Notices 2001, no. 2, 77–114.
-- **[Key]** P. Isaza, J. Mejía. *Local and global Cauchy problems for the Kadomtsev–Petviashvili (KP-II) equation in Sobolev spaces of negative indices.* Communications in PDE 26 (2001), 1027–1057.
+- **[Key]** P. Isaza, J. Mejía. *Local and global Cauchy problems for the Kadomtsev–Petviashvili (KP-II) equation in Sobolev spaces of negative indices.* Communications in PDE 26 (2001), 1027–1057. [DOI](https://doi.org/10.1081/pde-100002387)
 - **[Key]** Y. Liu. *Blow up and instability of solitary-wave solutions to a generalized Kadomtsev–Petviashvili equation.* Transactions of the AMS 353 (2001), 191–208.
 - **[Key]** T. Mizumachi. *Stability of line solitons for the KP-II equation in $\mathbb{R}^2$.* Memoirs of the AMS 238 (2015), no. 1125.
-- **[Key]** F. Rousset, N. Tzvetkov. *Transverse nonlinear instability for two-dimensional dispersive models.* Annales de l'IHP – Analyse Non Linéaire 26 (2009), 477–496.
-- **[Survey]** J.-C. Saut. *Recent results on the generalized Kadomtsev–Petviashvili equations.* Acta Applicandae Mathematicae 39 (1995), 477–487.
-- **[Survey/Book]** C. Klein, J.-C. Saut. *Nonlinear Dispersive Equations: Inverse Scattering and PDE Methods.* Applied Mathematical Sciences 209, Springer, 2021.
-- **[Computational]** C. Klein, J.-C. Saut. *Numerical study of blow up and stability of solutions of generalized Kadomtsev–Petviashvili equations.* Journal of Nonlinear Science 22 (2012), 763–811.
+- **[Key]** F. Rousset, N. Tzvetkov. *Transverse nonlinear instability for two-dimensional dispersive models.* Annales de l'IHP – Analyse Non Linéaire 26 (2009), 477–496. [DOI](https://doi.org/10.1016/j.anihpc.2007.09.006)
+- **[Survey]** J.-C. Saut. *Recent results on the generalized Kadomtsev–Petviashvili equations.* Acta Applicandae Mathematicae 39 (1995), 477–487. [DOI](https://doi.org/10.1007/bf00994650)
+- **[Survey/Book]** C. Klein, J.-C. Saut. *Nonlinear Dispersive Equations: Inverse Scattering and PDE Methods.* Applied Mathematical Sciences 209, Springer, 2021. [DOI](https://doi.org/10.1007/978-3-030-91427-1)
+- **[Computational]** C. Klein, J.-C. Saut. *Numerical study of blow up and stability of solutions of generalized Kadomtsev–Petviashvili equations.* Journal of Nonlinear Science 22 (2012), 763–811. [DOI](https://doi.org/10.1007/s00332-012-9127-4)
+- **[SOTA]** Argenis J. Méndez, Claudio Muñoz, et al.. *Long time asymptotics of large data in the Kadomtsev–Petviashvili models.* 2024. — [DOI](https://doi.org/10.1088/1361-6544/ad359e)
 
 ## 10. Worked Example / Concrete Special Case
 

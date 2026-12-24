@@ -4,10 +4,11 @@ title: "Lusin's Return Times Theorem"
 topic: 05-analysis
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Lusin's Return Times Theorem
@@ -101,13 +102,15 @@ containing e.g. $p=q=4/3$ and all pairs with $p$ close to $1$.
 
 The exact step to be crossed is a **tile-counting inequality below the $3/2$ threshold**: current arguments bound the number of trees carrying a given energy by a quantity that becomes summable only when $1/p+1/q<3/2$. One needs either (i) a sharper size/energy interpolation for bilinear tile sums with an outer supremum, or (ii) a counterexample showing $3/2$ is real. No candidate counterexample exists in the strip; the ABM construction is intrinsically an $L^1$ phenomenon.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Outer-measure time–frequency analysis.** The Do–Thiele outer $L^p$ framework repackages the DLTT tree estimates as embedding theorems into outer measure spaces; work continues on whether outer-Hölder can be run at exponents past $3/2$. *(frontier — verify)*
 - **Sparse domination.** Efforts to dominate the modulation-invariant return-times operator by sparse forms $\sum_Q \langle f\rangle_{p,Q}\langle g\rangle_{q,Q}|Q|$ have produced Carleson-operator sparse bounds (Culiuc–Di Plinio–Ou); extending these to the bilinear return-times form is active. *(frontier — verify)*
 - **Ergodic bilinear Hilbert transform.** Demeter's and Krause–Mirek–Tao's programme on non-conventional pointwise averages shares the modulation-invariance obstacle; techniques migrate between the two problems.
 - **Structural / nilsystem route.** Zorin-Kranich, Host–Kra-style cube-space methods give clean $L^\infty$ multi-term results; the question is whether structure theory can be made quantitative enough to reach $L^p$.
 - **Groups:** UCLA / Georgia Tech / Bonn (time–frequency school around Thiele's students), Indiana (Demeter), UNC (Assani, return times survey lineage), Rutgers/Bonn (Mirek).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Plinio et al. (2024) on *The weak-type Carleson theorem via wave packet estimates* ([DOI](https://doi.org/10.1090/tran/9303)); and Persson et al. (2024) on *A Note on Carleson-Hunt Type Theorems for Vilenkin-Fourier Series* ([DOI](https://doi.org/10.1007/978-3-031-48579-4_16)).
 
 ## 8. Future Work
 
@@ -119,7 +122,7 @@ The exact step to be crossed is a **tile-counting inequality below the $3/2$ thr
 
 ## 9. Key References
 
-- **[Foundational]** N. Wiener and A. Wintner. *Harmonic analysis and ergodic theory.* American Journal of Mathematics 63 (1941), 415–426.
+- **[Foundational]** N. Wiener and A. Wintner. *Harmonic analysis and ergodic theory.* American Journal of Mathematics 63 (1941), 415–426. [DOI](https://doi.org/10.2307/2371534)
 - **[Foundational]** L. Carleson. *On convergence and growth of partial sums of Fourier series.* Acta Mathematica 116 (1966), 135–157. [DOI](https://doi.org/10.1007/bf02392815)
 - **[Foundational]** R. A. Hunt. *On the convergence of Fourier series.* In: Orthogonal Expansions and their Continuous Analogues, Southern Illinois Univ. Press, 1968, 235–255.
 - **[Foundational]** J. Bourgain. *Temps de retour pour les systèmes dynamiques.* C. R. Acad. Sci. Paris Sér. I Math. 306 (1988), 483–485.
@@ -132,6 +135,8 @@ The exact step to be crossed is a **tile-counting inequality below the $3/2$ thr
 - **[Survey]** I. Assani and K. Presser. *A survey of the return times theorem.* In: Ergodic Theory and Dynamical Systems, de Gruyter Proceedings in Mathematics, 2014. (arXiv:1209.0856). [DOI](https://doi.org/10.1515/9783110298208.19)
 - **[Monograph]** I. Assani. *Wiener Wintner Ergodic Theorems.* World Scientific, 2003. [DOI](https://doi.org/10.1142/4538)
 - **[Related]** E. Lesigne. *Spectre quasi-discret et théorème ergodique de Wiener–Wintner pour les polynômes.* Ergodic Theory and Dynamical Systems 13 (1993), 767–784.
+- **[SOTA]** Francesco Di Plinio, Anastasios Fragkos. *The weak-type Carleson theorem via wave packet estimates.* 2024. — [DOI](https://doi.org/10.1090/tran/9303)
+- **[SOTA]** Lars‐Erik Persson, Ferenc Schipp, et al.. *A Note on Carleson-Hunt Type Theorems for Vilenkin-Fourier Series.* 2024. — [DOI](https://doi.org/10.1007/978-3-031-48579-4_16)
 
 ## 10. Worked Example / Concrete Special Case
 

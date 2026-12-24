@@ -4,10 +4,11 @@ title: "Ax-Schanuel Conjecture"
 topic: 03-geometry
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Ax-Schanuel Conjecture
@@ -93,13 +94,15 @@ The exact barrier has two components:
 
 For the arithmetic Schanuel conjecture the gap is total: no case with $n \ge 2$ and $\lambda_i$ not covered by Baker's theorem is known.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Hodge loci and atypicality.** Baldi, Klingler, Ullmo (IMJ-PRG, Paris; HU Berlin) use Ax–Schanuel to prove that the Hodge locus of a $\mathbb{Z}$-VHS with large monodromy is algebraic unless the level is $\le 3$ (Invent. Math. 2024). Ongoing extensions to non-reduced and mixed settings. *(frontier — verify)*
 - **Mixed and derivative-enhanced Ax–Schanuel.** K. C. T. Chiu's Ax–Schanuel with derivatives for mixed period mappings is being applied to Zilber–Pink for mixed Shimura varieties. *(frontier — verify)*
 - **Differential-algebraic approach.** Blázquez-Sanz, Casale, Freitag, Nagloo (Universidad Nacional de Colombia; Rennes; UIC; CUNY) develop a proof strategy through the Malgrange groupoid and strong minimality of the generic fibres of the Schwarzian equation, aiming to remove o-minimality entirely.
 - **Model theory / existential closedness.** Aslanyan, Eterović, Kirby (Bristol, UEA, Santiago) study Ax–Schanuel-with-existential-closedness for $j$ and for the Weierstrass $\wp$-function; uniform versions in families are actively pursued.
 - **Effectivity.** Making Ax–Schanuel-driven Zilber–Pink bounds effective — via the Pila–Shankar–Tsimerman height machinery used for André–Oort — is a stated goal of several groups.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chiu (2026) on *Ax–Schanuel with derivatives for mixed period mappings* ([DOI](https://doi.org/10.1007/s00209-026-04167-5)); and Chiu (2024) on *Ax–Schanuel for variations of mixed Hodge structures* ([DOI](https://doi.org/10.1007/s00208-024-02958-x)).
 
 ## 8. Future Work
 
@@ -121,8 +124,10 @@ For the arithmetic Schanuel conjecture the gap is total: no case with $n \ge 2$ 
 - **[SOTA]** G. Casale, J. Freitag, J. Nagloo. *Ax–Lindemann–Weierstrass with derivatives and the genus 0 Fuchsian groups.* Annals of Mathematics **192** (2020), 721–765. [DOI](https://doi.org/10.4007/annals.2020.192.3.2)
 - **[Recent]** G. Baldi, B. Klingler, E. Ullmo. *On the distribution of the Hodge locus.* Inventiones mathematicae **235** (2024), 441–487. [DOI](https://doi.org/10.1007/s00222-023-01226-0)
 - **[Related]** J. Kirby. *The theory of the exponential differential equations of semiabelian varieties.* Selecta Mathematica **15** (2009), 445–486. [DOI](https://doi.org/10.1007/s00029-009-0001-7)
-- **[Survey]** B. Klingler, E. Ullmo, A. Yafaev. *Bi-algebraic geometry and the André–Oort conjecture.* In *Algebraic Geometry: Salt Lake City 2015*, Proc. Sympos. Pure Math. **97.2**, AMS, 2018.
-- **[Survey]** J. Pila. *Point-Counting and the Zilber–Pink Conjecture.* Cambridge Tracts in Mathematics 228, Cambridge University Press, 2022.
+- **[Survey]** B. Klingler, E. Ullmo, A. Yafaev. *Bi-algebraic geometry and the André–Oort conjecture.* In *Algebraic Geometry: Salt Lake City 2015*, Proc. Sympos. Pure Math. **97.2**, AMS, 2018. [DOI](https://doi.org/10.1090/pspum/097.2/01709)
+- **[Survey]** J. Pila. *Point-Counting and the Zilber–Pink Conjecture.* Cambridge Tracts in Mathematics 228, Cambridge University Press, 2022. [DOI](https://doi.org/10.1017/9781009170314)
+- **[SOTA]** Kenneth Chung Tak Chiu. *Ax–Schanuel with derivatives for mixed period mappings.* 2026. — [DOI](https://doi.org/10.1007/s00209-026-04167-5)
+- **[SOTA]** Kenneth Chung Tak Chiu. *Ax–Schanuel for variations of mixed Hodge structures.* 2024. — [DOI](https://doi.org/10.1007/s00208-024-02958-x)
 
 ## 10. Worked Example / Concrete Special Case
 

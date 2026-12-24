@@ -4,10 +4,11 @@ title: "Blackbox Identity Testing for Depth-Four Circuits"
 topic: 10-theoretical-cs
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Blackbox Identity Testing for Depth-Four Circuits
@@ -95,13 +96,15 @@ Wanted: quasipolynomial hitting sets when $k$ and $t$ are both polynomial in $s$
 
 The exact step: prove Gupta's conjecture, or a suitable robust generalization, with codimension bound $c(k,t)$ growing at most polylogarithmically rather than being merely finite, **and** with $k$ allowed to grow. Equivalently, exhibit a polynomial map $G$ of degree $\mathrm{poly}(s)$ in $O(\log s)$ variables preserving nonzeroness of all size-$s$ depth-four circuits. Every current proof produces $c(k,t)$ that is at best tower-type in $t$ and requires $k$ bounded; both dependencies must be broken simultaneously.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Sylvester–Gallai school** (Peleg, Shpilka, Oliveira, Sengupta, Garg): pushing radical SG theorems from degree $3$ to arbitrary constant degree, with the goal of unconditional polynomial-time PIT for $\Sigma\Pi\Sigma\Pi(k)$ at constant $k,t$. *(frontier — verify)* extensions to degree $\ge 4$ and to Edelstein–Kelly configurations of higher arity remain the announced target.
 - **IIT Kanpur / Saxena group** (Dutta, Dwivedi): incremental "paradigms" — logarithmic derivatives, DiDIL (divide-and-derive induction on top fan-in), and border PIT for depth three and four.
 - **Lower-bounds-to-PIT** (Limaye, Srinivasan, Tavenas; Andrews, Forbes; Kumar, Saptharishi): converting constant-depth and polynomial-ideal lower bounds into hitting sets; the open target is bringing the running time from subexponential down to quasipolynomial.
 - **Bootstrapping** (Agrawal, Ghosh, Saxena; Kumar, Saptharishi, Tengse): reducing the whole problem to hitting sets for $O(1)$-variate depth-four circuits — a formally sufficient and very narrow target.
 - **Border/approximative complexity**: characterizing $\overline{\Sigma\Pi\Sigma\Pi}$ and building hitting sets stable under degeneration.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Limaye et al. (2024) on *Superpolynomial Lower Bounds Against Low-Depth Algebraic Circuits* ([DOI](https://doi.org/10.1145/3734215)); and Bhattacharjee et al. (2026) on *Closure under Factorization from a Result of Furstenberg* ([DOI](https://doi.org/10.1145/3798129.3800738)).
 
 ## 8. Future Work
 
@@ -113,26 +116,28 @@ The exact step: prove Gupta's conjecture, or a suitable robust generalization, w
 
 ## 9. Key References
 
-- **[Foundational]** J. T. Schwartz. *Fast probabilistic algorithms for verification of polynomial identities.* JACM 27(4), 1980.
+- **[Foundational]** J. T. Schwartz. *Fast probabilistic algorithms for verification of polynomial identities.* JACM 27(4), 1980. [DOI](https://doi.org/10.1145/322217.322225)
 - **[Foundational]** M. Agrawal, V. Vinay. *Arithmetic circuits: A chasm at depth four.* FOCS 2008.
-- **[Foundational]** V. Kabanets, R. Impagliazzo. *Derandomizing polynomial identity tests means proving circuit lower bounds.* Computational Complexity 13, 2004.
+- **[Foundational]** V. Kabanets, R. Impagliazzo. *Derandomizing polynomial identity tests means proving circuit lower bounds.* Computational Complexity 13, 2004. [DOI](https://doi.org/10.1007/s00037-004-0182-6)
 - **[Foundational]** A. Gupta, P. Kamath, N. Kayal, R. Saptharishi. *Arithmetic circuits: A chasm at depth 3.* SIAM J. Computing 45(3), 2016 (FOCS 2013).
 - **[Depth three]** N. Saxena, C. Seshadhri. *From Sylvester–Gallai configurations to rank bounds: Improved blackbox identity test for depth-3 circuits.* JACM 60(5), 2013.
 - **[Depth four, structured]** Z. Karnin, P. Mukhopadhyay, A. Shpilka, I. Volkovich. *Deterministic identity testing of depth-4 multilinear circuits with bounded top fan-in.* SIAM J. Computing 42(6), 2013.
 - **[Depth four, structured]** S. Saraf, I. Volkovich. *Black-box identity testing of depth-4 multilinear circuits.* Combinatorica 38, 2018 (STOC 2011).
-- **[Duality]** N. Saxena. *Diagonal circuit identity testing and lower bounds.* ICALP 2008.
-- **[ROABP]** M. Forbes, A. Shpilka. *Quasipolynomial-time identity testing of non-commutative and read-once oblivious algebraic branching programs.* FOCS 2013.
-- **[Jacobian]** M. Beecken, J. Mittmann, N. Saxena. *Algebraic independence and blackbox identity testing.* Information and Computation 222, 2013.
+- **[Duality]** N. Saxena. *Diagonal circuit identity testing and lower bounds.* ICALP 2008. [DOI](https://doi.org/10.1007/978-3-540-70575-8_6)
+- **[ROABP]** M. Forbes, A. Shpilka. *Quasipolynomial-time identity testing of non-commutative and read-once oblivious algebraic branching programs.* FOCS 2013. [DOI](https://doi.org/10.1109/focs.2013.34)
+- **[Jacobian]** M. Beecken, J. Mittmann, N. Saxena. *Algebraic independence and blackbox identity testing.* Information and Computation 222, 2013. [DOI](https://doi.org/10.1016/j.ic.2012.10.004)
 - **[Conjecture]** A. Gupta. *Algebraic geometric techniques for depth-4 PIT & Sylvester–Gallai conjectures for varieties.* ECCC TR14-130, 2014.
 - **[SOTA]** S. Peleg, A. Shpilka. *Polynomial time deterministic identity testing algorithm for $\Sigma\Pi\Sigma\Pi(2)$ circuits via Edelstein–Kelly type theorem for quadratic polynomials.* STOC 2021.
 - **[SOTA]** P. Dutta, P. Dwivedi, N. Saxena. *Deterministic identity testing paradigms for bounded top-fanin depth-4 circuits.* CCC 2021.
-- **[SOTA]** R. Oliveira, A. Sengupta. *Radical Sylvester–Gallai theorem for cubics.* FOCS 2022.
-- **[SOTA]** N. Limaye, S. Srinivasan, S. Tavenas. *Superpolynomial lower bounds against low-depth algebraic circuits.* FOCS 2021.
-- **[SOTA]** R. Andrews, M. Forbes. *Ideals, determinants, and straightening: proving and using lower bounds for polynomial ideals.* STOC 2022.
-- **[Bootstrapping]** M. Agrawal, S. Ghosh, N. Saxena. *Bootstrapping variables in algebraic circuits.* PNAS 116(17), 2019 (STOC 2018).
-- **[Hardness–randomness]** Z. Guo, M. Kumar, R. Saptharishi, N. Solomon. *Derandomization from algebraic hardness.* SIAM J. Computing 51(2), 2022.
+- **[SOTA]** R. Oliveira, A. Sengupta. *Radical Sylvester–Gallai theorem for cubics.* FOCS 2022. [DOI](https://doi.org/10.1109/focs54457.2022.00027)
+- **[SOTA]** N. Limaye, S. Srinivasan, S. Tavenas. *Superpolynomial lower bounds against low-depth algebraic circuits.* FOCS 2021. [DOI](https://doi.org/10.1109/focs52979.2021.00083)
+- **[SOTA]** R. Andrews, M. Forbes. *Ideals, determinants, and straightening: proving and using lower bounds for polynomial ideals.* STOC 2022. [DOI](https://doi.org/10.1145/3519935.3520025)
+- **[Bootstrapping]** M. Agrawal, S. Ghosh, N. Saxena. *Bootstrapping variables in algebraic circuits.* PNAS 116(17), 2019 (STOC 2018). [DOI](https://doi.org/10.1073/pnas.1901272116)
+- **[Hardness–randomness]** Z. Guo, M. Kumar, R. Saptharishi, N. Solomon. *Derandomization from algebraic hardness.* SIAM J. Computing 51(2), 2022. [DOI](https://doi.org/10.1137/20m1347395)
 - **[Survey]** A. Shpilka, A. Yehudayoff. *Arithmetic circuits: A survey of recent results and open questions.* Foundations and Trends in TCS 5(3–4), 2010.
-- **[Survey]** N. Saxena. *Progress on polynomial identity testing — II.* In *Perspectives in Computational Complexity*, Birkhäuser, 2014.
+- **[Survey]** N. Saxena. *Progress on polynomial identity testing — II.* In *Perspectives in Computational Complexity*, Birkhäuser, 2014 — [DOI](https://doi.org/10.1007/978-3-319-05446-9_7)
+- **[SOTA]** Nutan Limaye, Srikanth Srinivasan, Sébastien Tavenas. *Superpolynomial Lower Bounds Against Low-Depth Algebraic Circuits.* 2024. — [DOI](https://doi.org/10.1145/3734215)
+- **[SOTA]** Somnath Bhattacharjee, Mrinal Kumar, et al.. *Closure under Factorization from a Result of Furstenberg.* 2026. — [DOI](https://doi.org/10.1145/3798129.3800738)
 
 ## 10. Worked Example / Concrete Special Case
 

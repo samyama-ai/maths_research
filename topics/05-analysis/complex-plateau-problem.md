@@ -4,10 +4,11 @@ title: "The Complex Plateau Problem for Strictly Pseudoconvex Boundaries"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # The Complex Plateau Problem for Strictly Pseudoconvex Boundaries
@@ -106,21 +107,21 @@ The exact missing step: **define a single CR invariant of an arbitrary compact s
 
 ## 9. Key References
 
-- **[Foundational]** R. Harvey, H. B. Lawson, Jr. *On boundaries of complex analytic varieties, I.* Annals of Mathematics (2) **102** (1975), 223–290.
-- **[Foundational]** R. Harvey, H. B. Lawson, Jr. *On boundaries of complex analytic varieties, II.* Annals of Mathematics (2) **106** (1977), 213–238.
+- **[Foundational]** R. Harvey, H. B. Lawson, Jr. *On boundaries of complex analytic varieties, I.* Annals of Mathematics (2) **102** (1975), 223–290. [DOI](https://doi.org/10.2307/1971032)
+- **[Foundational]** R. Harvey, H. B. Lawson, Jr. *On boundaries of complex analytic varieties, II.* Annals of Mathematics (2) **106** (1977), 213–238. [DOI](https://doi.org/10.2307/1971093)
 - **[Foundational]** J. J. Kohn, H. Rossi. *On the extension of holomorphic functions from the boundary of a complex manifold.* Annals of Mathematics **81** (1965), 451–472.
 - **[Foundational]** H. Rossi. *Attaching analytic spaces to an analytic space along a pseudoconcave boundary.* In *Proceedings of the Conference on Complex Analysis (Minneapolis, 1964)*, Springer, 1965.
 - **[Foundational]** L. Boutet de Monvel. *Intégration des équations de Cauchy–Riemann induites formelles.* Séminaire Goulaouic–Lions–Schwartz, École Polytechnique, 1974–1975.
-- **[SOTA]** S. S.-T. Yau. *Kohn–Rossi cohomology and its application to the complex Plateau problem, I.* Annals of Mathematics (2) **113** (1981), 67–110.
-- **[SOTA]** S. S.-T. Yau. *Kohn–Rossi cohomology and its application to the complex Plateau problem, II.* Journal of Differential Geometry **75** (2007), 133–170.
-- **[SOTA]** R. Du, S. S.-T. Yau. *Kohn–Rossi cohomology and its application to the complex Plateau problem, III.* Journal of Differential Geometry **90** (2012), 251–266.
+- **[SOTA]** S. S.-T. Yau. *Kohn–Rossi cohomology and its application to the complex Plateau problem, I.* Annals of Mathematics (2) **113** (1981), 67–110. [DOI](https://doi.org/10.2307/1971134)
+- **[SOTA]** S. S.-T. Yau. *Kohn–Rossi cohomology and its application to the complex Plateau problem, II.* Journal of Differential Geometry **75** (2007), 133–170. [DOI](https://doi.org/10.4310/jdg/1185550817)
+- **[SOTA]** R. Du, S. S.-T. Yau. *Kohn–Rossi cohomology and its application to the complex Plateau problem, III.* Journal of Differential Geometry **90** (2012), 251–266. [DOI](https://doi.org/10.4310/jdg/1335230846)
 - **[SOTA]** H.-S. Luk, S. S.-T. Yau. *Counterexample to boundary regularity of a strongly pseudoconvex CR submanifold: an addendum to the paper of Harvey–Lawson.* Annals of Mathematics (2) **148** (1998), 1153–1154.
-- **[Related]** D. Burns, C. L. Epstein. *A global invariant for three-dimensional CR-manifolds.* Inventiones Mathematicae **92** (1988), 333–348.
-- **[Related]** C. L. Epstein, G. M. Henkin. *Stability of embeddings for pseudoconcave surfaces and their boundaries.* Acta Mathematica **185** (2000), 161–237.
+- **[Related]** D. Burns, C. L. Epstein. *A global invariant for three-dimensional CR-manifolds.* Inventiones Mathematicae **92** (1988), 333–348. [DOI](https://doi.org/10.1007/bf01404456)
+- **[Related]** C. L. Epstein, G. M. Henkin. *Stability of embeddings for pseudoconcave surfaces and their boundaries.* Acta Mathematica **185** (2000), 161–237. [DOI](https://doi.org/10.1007/bf02392810)
 - **[Related]** P. Dolbeault, G. Henkin. *Chaînes holomorphes de bord donné dans $\mathbb{CP}^n$.* Bulletin de la Société Mathématique de France **125** (1997), 383–445.
-- **[Related]** H. Laufer. *On minimally elliptic singularities.* American Journal of Mathematics **99** (1977), 1257–1295.
-- **[Survey/Book]** A. Boggess. *CR Manifolds and the Tangential Cauchy–Riemann Complex.* CRC Press, 1991.
-- **[Survey/Book]** E. M. Chirka. *Complex Analytic Sets.* Kluwer, 1989.
+- **[Related]** H. Laufer. *On minimally elliptic singularities.* American Journal of Mathematics **99** (1977), 1257–1295. [DOI](https://doi.org/10.2307/2374025)
+- **[Survey/Book]** A. Boggess. *CR Manifolds and the Tangential Cauchy–Riemann Complex.* CRC Press, 1991. [DOI](https://doi.org/10.1201/9781315140445)
+- **[Survey/Book]** E. M. Chirka. *Complex Analytic Sets.* Kluwer, 1989. [DOI](https://doi.org/10.1007/978-3-642-61525-2_3)
 
 ## 10. Worked Example / Concrete Special Case
 

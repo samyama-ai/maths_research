@@ -4,10 +4,11 @@ title: "Lichtenbaum-Quillen Conjecture"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Lichtenbaum-Quillen Conjecture
@@ -92,13 +93,15 @@ The gaps that remain:
 2. **Effective bounds.** Converting the isomorphism into computable $K$-groups of $\mathbb{Z}$ at odd $\ell$ still requires Vandiver, i.e. $H^2(\mathbb{Z}[1/\ell];\mathbb{Z}_\ell(i)) = 0$ for $i$ even.
 3. **Redshift/chromatic LQC.** Whether $K(R)$ for $R$ of telescopic complexity $n$ has telescopic complexity $n+1$ with an étale-type descent statement one chromatic level up.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Descent via condensed and prismatic methods.** Clausen–Mathew (Invent. Math. 2021) prove étale hyperdescent for $K/\ell$ on qcqs schemes of finite valuative dimension, subsuming LQC; Bhatt–Clausen–Mathew (Selecta 2020) give a short $K(1)$-local proof. Groups at Copenhagen (Nikolaus), Bonn (Morrow, Scholze), Northwestern (Antieau) and Harvard/MIT (Mathew, Bhatt) drive this.
 - **New motivic cohomology for singular and mixed-characteristic schemes.** Elmanto–Morrow and Bachmann–Elmanto–Morrow construct motivic cohomology for arbitrary qcqs schemes with an Atiyah–Hirzebruch spectral sequence into $K$-theory, extending the Beilinson–Lichtenbaum comparison outside the smooth case *(frontier — verify)*.
 - **Syntomic cohomology at $\ell = p$.** Bhatt–Morrow–Scholze and Antieau–Mathew–Morrow–Nikolaus compute $K_*(\mathbb{Z}/p^n)$ and $p$-adic $K$-theory of $p$-adic rings, the characteristic-$p$-coefficient analogue of LQC.
 - **Redshift.** Hahn–Wilson (Annals 2022) prove the Ausoni–Rognes redshift for $\mathrm{BP}\langle n\rangle$; Burklund–Schlank–Yuan's chromatic Nullstellensatz (arXiv:2207.09929) supplies the Galois-descent input. This is the current "higher LQC" frontier *(frontier — verify)*.
 - **Trace methods.** Cyclotomic-trace comparisons ($K \to \mathrm{TC}$) of Dundas–Goodwillie–McCarthy type, refined by Clausen–Mathew–Morrow for henselian pairs, now give independent routes to the $\ell$-adic statements.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bachmann et al. (2024) on *Étale motivic spectra and Voevodsky’s convergence conjecture* ([DOI](https://doi.org/10.4171/jems/1421)); and Land et al. (2024) on *Purity in chromatically localized algebraic 𝐾-theory* ([DOI](https://doi.org/10.1090/jams/1043)).
 
 ## 8. Future Work
 
@@ -127,6 +130,8 @@ The gaps that remain:
 - **[Survey / Book]** C. Haesemeyer, C. Weibel. *The Norm Residue Theorem in Motivic Cohomology.* Annals of Mathematics Studies 200, Princeton Univ. Press, 2019. [DOI](https://doi.org/10.23943/princeton/9780691191041.001.0001)
 - **[Survey]** C. Weibel. *Algebraic $K$-theory of rings of integers in local and global fields.* Handbook of $K$-theory, Vol. 1, Springer, 2005, pp. 139–190. [DOI](https://doi.org/10.1007/978-3-540-27855-9_5)
 - **[Related]** B. Mazur, A. Wiles. *Class fields of abelian extensions of $\mathbb{Q}$.* Invent. Math. 76 (1984), 179–330. [DOI](https://doi.org/10.1007/bf01388599)
+- **[SOTA]** Tom Bachmann, Elden Elmanto, Paul Arne Østvær. *Étale motivic spectra and Voevodsky’s convergence conjecture.* 2024. — [DOI](https://doi.org/10.4171/jems/1421)
+- **[SOTA]** Markus Land, Akhil Mathew, et al.. *Purity in chromatically localized algebraic 𝐾-theory.* 2024. — [DOI](https://doi.org/10.1090/jams/1043)
 
 ## 10. Worked Example / Concrete Special Case
 

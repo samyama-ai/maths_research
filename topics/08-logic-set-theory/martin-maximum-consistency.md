@@ -4,10 +4,11 @@ title: "Martin Maximum Consistency"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Martin's Maximum: Consistency Strength and Maximality
@@ -76,12 +77,14 @@ Proven: $\mathrm{Con}(\text{supercompact}) \Rightarrow \mathrm{Con}(\mathrm{MM}^
 
 The gap is everything strictly between "determinacy-level" and "supercompact": Woodin limits of Woodins, superstrongs, subcompacts, extendibles. Crossing it from below requires a **core model induction that survives past the Solovay hierarchy** — a self-iterable hierarchy of hod mice at long-extender level. Crossing it from above requires an **anticipation device weaker than a Laver function**, i.e. a forcing construction of $\mathrm{MM}$ from, say, a Woodin limit of Woodins. Neither direction has a candidate proof; even the analogous, easier question for $\mathrm{PFA}$ is open after 40 years.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Hod mice and $\mathrm{LSA}$.** Sargsyan (Gdańsk/IMPAN) and Trang (North Texas) continue extending the core model induction beyond the Largest Suslin Axiom; the target is a lower bound for $\mathrm{PFA}$/$\mathrm{MM}$ at the level of "$\mathrm{AD}^+ + \Theta$ is a limit of Woodins in HOD" and past *Sealing*. *(frontier — verify)*
 - **Consequences of $(*)$-type axioms.** Post-Asperó–Schindler work (Schindler's Münster group, Asperó in East Anglia) studies $(*)^{++}$, $\mathrm{MM}^{+++}$ and whether $\mathrm{MM}$ itself implies $(*)$; also whether $(*)^{++}$ follows from $\mathrm{MM}^{++}$.
 - **Virtual and generic large cardinals.** Programs replacing supercompactness with generic/virtual embeddings (Gitman, Schindler, Bagaria) explore whether $\mathrm{MM}$-fragments can be forced from remarkable-cardinal-level hypotheses.
 - **Higher forcing axioms.** Neeman-style side-condition forcing and Asperá–Mota's finite-condition iterations give $\mathrm{MM}$-like axioms at $\aleph_2$ and above; their strengths sit in the same unresolved region. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Farah et al. (2025) on *CORONA RIGIDITY* ([DOI](https://doi.org/10.1017/bsl.2025.10084)); and Sargsyan et al. (2024) on *The exact consistency strength of the generic absoluteness for the universally Baire sets* ([DOI](https://doi.org/10.1017/fms.2023.127)).
 
 ## 8. Future Work
 
@@ -93,21 +96,23 @@ The gap is everything strictly between "determinacy-level" and "supercompact": W
 
 ## 9. Key References
 
-- **[Foundational]** M. Foreman, M. Magidor, S. Shelah. *Martin's Maximum, saturated ideals, and nonregular ultrafilters. Part I.* Annals of Mathematics 127 (1988), 1–47.
-- **[Foundational]** M. Foreman, M. Magidor, S. Shelah. *Martin's Maximum, saturated ideals, and nonregular ultrafilters. Part II.* Annals of Mathematics 127 (1988), 521–545.
-- **[Foundational]** S. Shelah. *Proper and Improper Forcing.* 2nd ed., Springer, 1998.
-- **[Foundational]** S. Todorcevic. *A note on the proper forcing axiom.* Contemporary Mathematics 31 (1984), 209–218.
-- **[SOTA / Recent]** D. Asperó, R. Schindler. *Martin's Maximum$^{++}$ implies Woodin's axiom $(*)$.* Annals of Mathematics 193 (2021), 793–835.
-- **[SOTA / Recent]** M. Viale. *Martin's maximum revisited.* Archive for Mathematical Logic 55 (2016), 295–317.
+- **[Foundational]** M. Foreman, M. Magidor, S. Shelah. *Martin's Maximum, saturated ideals, and nonregular ultrafilters. Part I.* Annals of Mathematics 127 (1988), 1–47. [DOI](https://doi.org/10.2307/1971415)
+- **[Foundational]** M. Foreman, M. Magidor, S. Shelah. *Martin's Maximum, saturated ideals, and nonregular ultrafilters. Part II.* Annals of Mathematics 127 (1988), 521–545. [DOI](https://doi.org/10.2307/1971415)
+- **[Foundational]** S. Shelah. *Proper and Improper Forcing.* 2nd ed., Springer, 1998. [DOI](https://doi.org/10.1007/978-3-662-12831-2)
+- **[Foundational]** S. Todorcevic. *A note on the proper forcing axiom.* Contemporary Mathematics 31 (1984), 209–218. [DOI](https://doi.org/10.1090/conm/031/763902)
+- **[SOTA / Recent]** D. Asperó, R. Schindler. *Martin's Maximum$^{++}$ implies Woodin's axiom $(*)$.* Annals of Mathematics 193 (2021), 793–835. [DOI](https://doi.org/10.4007/annals.2021.193.3.3)
+- **[SOTA / Recent]** M. Viale. *Martin's maximum revisited.* Archive for Mathematical Logic 55 (2016), 295–317. [DOI](https://doi.org/10.1007/s00153-015-0466-3)
 - **[SOTA / Recent]** J. R. Steel. *PFA implies $\mathrm{AD}^{L(\mathbb{R})}$.* Journal of Symbolic Logic 70 (2005), 1255–1296.
 - **[SOTA / Recent]** B. Claverie, R. Schindler. *Woodin's axiom $(*)$, bounded forcing axioms, and precipitous ideals on $\omega_1$.* Journal of Symbolic Logic 77 (2012), 475–498.
 - **[SOTA / Recent]** P. Larson. *Martin's Maximum and the $\mathbb{P}_{\max}$ axiom $(*)$.* Annals of Pure and Applied Logic 106 (2000), 135–149.
-- **[SOTA / Recent]** G. Sargsyan, N. Trang. *The Largest Suslin Axiom.* Lecture Notes in Logic, Cambridge University Press / ASL, 2024.
-- **[Survey]** W. H. Woodin. *The Axiom of Determinacy, Forcing Axioms, and the Nonstationary Ideal.* De Gruyter, 1999; 2nd revised ed. 2010.
-- **[Survey]** J. T. Moore. *The proper forcing axiom.* Proceedings of the ICM 2010, Vol. II, 3–29.
-- **[Survey]** M. Foreman. *Ideals and generic elementary embeddings.* In: Handbook of Set Theory, Springer, 2010, 885–1147.
+- **[SOTA / Recent]** G. Sargsyan, N. Trang. *The Largest Suslin Axiom.* Lecture Notes in Logic, Cambridge University Press / ASL, 2024. [DOI](https://doi.org/10.1017/9781009520683)
+- **[Survey]** W. H. Woodin. *The Axiom of Determinacy, Forcing Axioms, and the Nonstationary Ideal.* De Gruyter, 1999; 2nd revised ed. 2010. [DOI](https://doi.org/10.1515/9783110213171)
+- **[Survey]** J. T. Moore. *The proper forcing axiom.* Proceedings of the ICM 2010, Vol. II, 3–29. [DOI](https://doi.org/10.1142/9789814324359_0038)
+- **[Survey]** M. Foreman. *Ideals and generic elementary embeddings.* In: Handbook of Set Theory, Springer, 2010, 885–1147. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_14)
 - **[Survey]** P. Larson. *The Stationary Tower: Notes on a Course by W. Hugh Woodin.* AMS University Lecture Series 32, 2004.
-- **[Reference]** T. Jech. *Set Theory,* 3rd millennium edition. Springer, 2003.
+- **[Reference]** T. Jech. *Set Theory,* 3rd millennium edition. Springer, 2003. [DOI](https://doi.org/10.1007/3-540-44761-x)
+- **[SOTA]** Ilijas Farah, Saeed Ghasemi, et al.. *CORONA RIGIDITY.* 2025. — [DOI](https://doi.org/10.1017/bsl.2025.10084)
+- **[SOTA]** Grigor Sargsyan, Nam Trang. *The exact consistency strength of the generic absoluteness for the universally Baire sets.* 2024. — [DOI](https://doi.org/10.1017/fms.2023.127)
 
 ## 10. Worked Example / Concrete Special Case
 

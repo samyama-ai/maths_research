@@ -4,10 +4,11 @@ title: "Definability of Maximal Almost Disjoint Families"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Definability of Maximal Almost Disjoint Families
@@ -102,18 +103,18 @@ Proven: $\Sigma^1_1 \Rightarrow$ not MAD; $\Pi^1_1$ MAD consistent; Ramsey/Sacks
 
 ## 9. Key References
 
-- **[Foundational]** A. R. D. Mathias. *Happy families.* Annals of Mathematical Logic **12** (1977), 59–111.
-- **[Foundational]** A. W. Miller. *Infinite combinatorics and definability.* Annals of Pure and Applied Logic **41** (1989), 179–203.
+- **[Foundational]** A. R. D. Mathias. *Happy families.* Annals of Mathematical Logic **12** (1977), 59–111. [DOI](https://doi.org/10.1016/0003-4843(77)90006-7)
+- **[Foundational]** A. W. Miller. *Infinite combinatorics and definability.* Annals of Pure and Applied Logic **41** (1989), 179–203. [DOI](https://doi.org/10.1016/0168-0072(89)90013-4)
 - **[SOTA]** A. Törnquist. *$\Sigma^1_2$ and $\Pi^1_1$ mad families.* Archive for Mathematical Logic **52** (2013), 209–219.
-- **[SOTA]** J. Brendle, Y. Khomskii. *Mad families constructed from perfect almost disjoint families.* Journal of Symbolic Logic **78** (2013), 1164–1180.
+- **[SOTA]** J. Brendle, Y. Khomskii. *Mad families constructed from perfect almost disjoint families.* Journal of Symbolic Logic **78** (2013), 1164–1180. [DOI](https://doi.org/10.2178/jsl.7804070)
 - **[SOTA]** V. Fischer, D. Schrittesser, A. Törnquist. *A co-analytic Cohen-indestructible maximal almost disjoint family.* Journal of Symbolic Logic **82** (2017), 861–871.
-- **[SOTA]** A. Törnquist. *Definability and almost disjoint families.* Advances in Mathematics **330** (2018), 61–73.
+- **[SOTA]** A. Törnquist. *Definability and almost disjoint families.* Advances in Mathematics **330** (2018), 61–73. [DOI](https://doi.org/10.1016/j.aim.2018.03.005)
 - **[SOTA]** I. Neeman, Z. Norwood. *Happy and mad families in $L(\mathbb{R})$.* Journal of Symbolic Logic **83** (2018), 572–597.
-- **[SOTA / Recent]** D. Schrittesser, A. Törnquist. *The Ramsey property implies no mad families.* Proceedings of the National Academy of Sciences **116** (2019), 18883–18887.
-- **[SOTA / Recent]** K. Bakke Haga, D. Schrittesser, A. Törnquist. *Maximal almost disjoint families, determinacy, and forcing.* Journal of Mathematical Logic **22** (2022), no. 1.
+- **[SOTA / Recent]** D. Schrittesser, A. Törnquist. *The Ramsey property implies no mad families.* Proceedings of the National Academy of Sciences **116** (2019), 18883–18887. [DOI](https://doi.org/10.1073/pnas.1906183116)
+- **[SOTA / Recent]** K. Bakke Haga, D. Schrittesser, A. Törnquist. *Maximal almost disjoint families, determinacy, and forcing.* Journal of Mathematical Logic **22** (2022), no. 1. [DOI](https://doi.org/10.1142/s0219061321500264)
 - **[Related]** H. Horowitz, S. Shelah. *A Borel maximal eventually different family.* arXiv preprint, 2016.
-- **[Related]** Z. Vidnyánszky. *Transfinite inductions producing coanalytic sets.* Fundamenta Mathematicae **224** (2014), 155–174.
-- **[Survey]** A. Blass. *Combinatorial cardinal characteristics of the continuum.* In: Handbook of Set Theory (Foreman, Kanamori, eds.), Springer, 2010, 395–489.
+- **[Related]** Z. Vidnyánszky. *Transfinite inductions producing coanalytic sets.* Fundamenta Mathematicae **224** (2014), 155–174. [DOI](https://doi.org/10.4064/fm224-2-2)
+- **[Survey]** A. Blass. *Combinatorial cardinal characteristics of the continuum.* In: Handbook of Set Theory (Foreman, Kanamori, eds.), Springer, 2010, 395–489. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_7)
 
 ## 10. Worked Example / Concrete Special Case
 

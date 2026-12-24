@@ -4,10 +4,11 @@ title: "Novikov's Problem on Recognizing the Sphere in High Dimensions"
 topic: 04-topology
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Novikov's Problem on Recognizing the Sphere in High Dimensions
@@ -91,13 +92,15 @@ Everything hinges on a single reduction question:
 - **Direction B (decidability).** An effective Andrews–Curtis theorem — a computable bound $f(|P|)$ on the number of AC moves needed to trivialize a trivial balanced presentation — would give a decision procedure for the TOP case. The known counterexample candidates (e.g. the Akbulut–Kirby presentations $\langle x,y \mid x^n = y^{n+1},\ xyx=yxy\rangle$) remain unresolved.
 - Even Direction B leaves the **smooth/PL** case open, since a smooth homotopy 4-sphere might be exotic; there, SPHERE-RECOGNITION(4) subsumes the smooth 4-dimensional Poincaré conjecture.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Complexity of 3-manifold recognition.** Lackenby's programme on certifying knottedness and the Thurston norm in $\mathrm{co\text{-}NP}$ unconditionally, and on unknot recognition in quasi-polynomial time, continues at Oxford; extending the quasi-polynomial bound to 3-sphere recognition is an explicit target *(frontier — verify)*.
 - **Andrews–Curtis search.** Large-scale computational attacks — genetic algorithms and, since 2024, reinforcement-learning search over AC move sequences — have trivialized several long-standing candidate counterexamples, notably in the Miller–Schupp family, shrinking the pool of potential counterexamples *(frontier — verify)*.
 - **Effective bounds and quantitative topology.** Chambers, Dotterrer, Manin and Weinberger study effective nullhomotopy and Lipschitz-bounded extensions, giving computable bounds where classical obstruction theory gives none; these calibrate exactly which parts of high-dimensional recognition are effective.
 - **Practical 4-manifold algorithms.** Burton (Sydney/Melbourne) and collaborators extend `Regina` to 4-dimensional triangulations with heuristic $S^4$ simplification; these are heuristics, not decision procedures, and their failures give test cases for the AC question.
 - **Trisections.** Gay–Kirby trisection theory offers a normal form for 4-manifolds; deciding whether a genus-$g$ trisection diagram is standard is a candidate finite combinatorial reformulation of SPHERE-RECOGNITION(4) *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Jackson (2024) on *Recognition of Seifert fibered spaces with boundary is in NP* ([DOI](https://doi.org/10.1007/s00208-024-02920-x)); and Lackenby et al. (2025) on *Recognising elliptic manifolds* ([DOI](https://doi.org/10.4171/cmh/597)).
 
 ## 8. Future Work
 
@@ -110,23 +113,25 @@ Everything hinges on a single reduction question:
 ## 9. Key References
 
 - **[Foundational]** A. A. Markov. *Insolubility of the problem of homeomorphy.* Proceedings of the International Congress of Mathematicians 1958, Cambridge Univ. Press, 1960, pp. 300–306.
-- **[Foundational]** M. O. Rabin. *Recursive unsolvability of group theoretic problems.* Annals of Mathematics 67 (1958), 172–194.
-- **[Foundational]** I. A. Volodin, V. E. Kuznetsov, A. T. Fomenko. *The problem of discriminating algorithmically the standard three-dimensional sphere* (with an appendix by S. P. Novikov). Russian Mathematical Surveys 29:5 (1974), 71–172.
-- **[Foundational]** M. Kervaire. *Smooth homology spheres and their fundamental groups.* Transactions of the AMS 144 (1969), 67–72.
-- **[Foundational]** J. J. Andrews, M. L. Curtis. *Free groups and handlebodies.* Proceedings of the AMS 16 (1965), 192–195.
-- **[SOTA / Recent]** A. Thompson. *Thin position and the recognition problem for $S^3$.* Mathematical Research Letters 1 (1994), 613–630.
-- **[SOTA / Recent]** J. H. Rubinstein. *An algorithm to recognize the 3-sphere.* Proceedings of the ICM Zürich 1994, Birkhäuser, 1995, pp. 601–611.
+- **[Foundational]** M. O. Rabin. *Recursive unsolvability of group theoretic problems.* Annals of Mathematics 67 (1958), 172–194. [DOI](https://doi.org/10.2307/1969933)
+- **[Foundational]** I. A. Volodin, V. E. Kuznetsov, A. T. Fomenko. *The problem of discriminating algorithmically the standard three-dimensional sphere* (with an appendix by S. P. Novikov). Russian Mathematical Surveys 29:5 (1974), 71–172. [DOI](https://doi.org/10.1070/rm1974v029n05abeh001296)
+- **[Foundational]** M. Kervaire. *Smooth homology spheres and their fundamental groups.* Transactions of the AMS 144 (1969), 67–72. [DOI](https://doi.org/10.1090/s0002-9947-1969-0253347-3)
+- **[Foundational]** J. J. Andrews, M. L. Curtis. *Free groups and handlebodies.* Proceedings of the AMS 16 (1965), 192–195. [DOI](https://doi.org/10.1090/s0002-9939-1965-0173241-8)
+- **[SOTA / Recent]** A. Thompson. *Thin position and the recognition problem for $S^3$.* Mathematical Research Letters 1 (1994), 613–630. [DOI](https://doi.org/10.4310/mrl.1994.v1.n5.a9)
+- **[SOTA / Recent]** J. H. Rubinstein. *An algorithm to recognize the 3-sphere.* Proceedings of the ICM Zürich 1994, Birkhäuser, 1995, pp. 601–611. [DOI](https://doi.org/10.1007/978-3-0348-9078-6_54)
 - **[SOTA / Recent]** A. Mijatović. *Simplifying triangulations of $S^3$.* Pacific Journal of Mathematics 208 (2003), 291–324.
-- **[SOTA / Recent]** A. V. Chernavsky, V. P. Leksine. *Unrecognizability of manifolds.* Annals of Pure and Applied Logic 141 (2006), 325–335.
-- **[SOTA / Recent]** S. Schleimer. *Sphere recognition lies in NP.* In *Low-Dimensional and Symplectic Topology*, Proceedings of Symposia in Pure Mathematics 82, AMS, 2011, pp. 183–213.
-- **[SOTA / Recent]** G. Kuperberg. *Knottedness is in NP, modulo GRH.* Advances in Mathematics 256 (2014), 493–506.
-- **[SOTA / Recent]** R. Zentner. *Integer homology 3-spheres admit irreducible representations in $SL(2,\mathbb{C})$.* Duke Mathematical Journal 167 (2018), 1643–1712.
-- **[SOTA / Recent]** G. Kuperberg. *Algorithmic homeomorphism of 3-manifolds as a corollary of geometrization.* Pacific Journal of Mathematics 301 (2019), 189–241.
-- **[SOTA / Recent]** M. Lackenby. *The efficient certification of knottedness and Thurston norm.* Advances in Mathematics 387 (2021), 107796.
-- **[Survey]** S. Weinberger. *Computers, Rigidity, and Moduli: The Large-Scale Fractal Geometry of Riemannian Moduli Space.* Princeton University Press, 2005.
+- **[SOTA / Recent]** A. V. Chernavsky, V. P. Leksine. *Unrecognizability of manifolds.* Annals of Pure and Applied Logic 141 (2006), 325–335. [DOI](https://doi.org/10.1016/j.apal.2005.12.011)
+- **[SOTA / Recent]** S. Schleimer. *Sphere recognition lies in NP.* In *Low-Dimensional and Symplectic Topology*, Proceedings of Symposia in Pure Mathematics 82, AMS, 2011, pp. 183–213. [DOI](https://doi.org/10.1090/pspum/082/2768660)
+- **[SOTA / Recent]** G. Kuperberg. *Knottedness is in NP, modulo GRH.* Advances in Mathematics 256 (2014), 493–506. [DOI](https://doi.org/10.1016/j.aim.2014.01.007)
+- **[SOTA / Recent]** R. Zentner. *Integer homology 3-spheres admit irreducible representations in $SL(2,\mathbb{C})$.* Duke Mathematical Journal 167 (2018), 1643–1712. [DOI](https://doi.org/10.1215/00127094-2018-0004)
+- **[SOTA / Recent]** G. Kuperberg. *Algorithmic homeomorphism of 3-manifolds as a corollary of geometrization.* Pacific Journal of Mathematics 301 (2019), 189–241. [DOI](https://doi.org/10.2140/pjm.2019.301.189)
+- **[SOTA / Recent]** M. Lackenby. *The efficient certification of knottedness and Thurston norm.* Advances in Mathematics 387 (2021), 107796. [DOI](https://doi.org/10.1016/j.aim.2021.107796)
+- **[Survey]** S. Weinberger. *Computers, Rigidity, and Moduli: The Large-Scale Fractal Geometry of Riemannian Moduli Space.* Princeton University Press, 2005. [DOI](https://doi.org/10.1515/9780691222462)
 - **[Survey]** S. Matveev. *Algorithmic Topology and Classification of 3-Manifolds.* Algorithms and Computation in Mathematics 9, Springer, 2nd ed., 2007.
-- **[Survey]** A. Nabutovsky, S. Weinberger. *The fractal nature of Riem/Diff I.* Geometriae Dedicata 101 (2003), 1–54.
+- **[Survey]** A. Nabutovsky, S. Weinberger. *The fractal nature of Riem/Diff I.* Geometriae Dedicata 101 (2003), 1–54. [DOI](https://doi.org/10.1023/a:1026358815492)
 - **[Survey]** B. Poonen. *Undecidable problems: a sampler.* In *Interpreting Gödel*, Cambridge University Press, 2014, pp. 211–241.
+- **[SOTA]** Adele Jackson. *Recognition of Seifert fibered spaces with boundary is in NP.* 2024. — [DOI](https://doi.org/10.1007/s00208-024-02920-x)
+- **[SOTA]** Marc Lackenby, Saul Schleimer. *Recognising elliptic manifolds.* 2025. — [DOI](https://doi.org/10.4171/cmh/597)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "MacLane's Planarity Criterion Analogue"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # MacLane's Planarity Criterion Analogue
@@ -103,23 +104,23 @@ The precise step is a **realization theorem**: given a sparse independent family
 
 ## 9. Key References
 
-- **[Foundational]** MacLane, S. *A combinatorial condition for planar graphs.* Fundamenta Mathematicae 28 (1937), 22–32.
-- **[Foundational]** Whitney, H. *Non-separable and planar graphs.* Transactions of the AMS 34 (1932), 339–362.
+- **[Foundational]** MacLane, S. *A combinatorial condition for planar graphs.* Fundamenta Mathematicae 28 (1937), 22–32. [DOI](https://doi.org/10.4064/fm-28-1-22-32)
+- **[Foundational]** Whitney, H. *Non-separable and planar graphs.* Transactions of the AMS 34 (1932), 339–362. [DOI](https://doi.org/10.1090/s0002-9947-1932-1501641-2)
 - **[Foundational]** Youngs, J. W. T. *Minimal imbeddings and the genus of a graph.* Journal of Mathematics and Mechanics 12 (1963), 303–315.
 - **[Foundational]** Battle, J., Harary, F., Kodama, Y., Youngs, J. W. T. *Additivity of the genus of a graph.* Bulletin of the AMS 68 (1962), 565–568.
-- **[SOTA / Recent]** Bruhn, H., Stein, M. *MacLane's planarity criterion for locally finite graphs.* Journal of Combinatorial Theory Series B 96 (2006), 225–239.
+- **[SOTA / Recent]** Bruhn, H., Stein, M. *MacLane's planarity criterion for locally finite graphs.* Journal of Combinatorial Theory Series B 96 (2006), 225–239. [DOI](https://doi.org/10.1016/j.jctb.2005.07.005)
 - **[SOTA / Recent]** Bruhn, H., Diestel, R. *MacLane's theorem for arbitrary surfaces.* Journal of Combinatorial Theory Series B 99 (2009), 275–286.
-- **[SOTA / Recent]** Myrvold, W., Woodcock, J. *A large set of torus obstructions and how they were discovered.* Electronic Journal of Combinatorics 25(1) (2018), #P1.16.
-- **[SOTA / Recent]** Alspach, B., Goddyn, L., Zhang, C.-Q. *Graphs with the circuit cover property.* Transactions of the AMS 344 (1994), 131–154.
-- **[Complexity]** Thomassen, C. *The graph genus problem is NP-complete.* Journal of Algorithms 10 (1989), 568–576.
-- **[Complexity]** Mohar, B. *A linear time algorithm for embedding graphs in an arbitrary surface.* SIAM Journal on Discrete Mathematics 12 (1999), 6–26.
-- **[Complexity]** Hopcroft, J., Tarjan, R. *Efficient planarity testing.* Journal of the ACM 21 (1974), 549–568.
-- **[Survey]** Kavitha, T., Liebchen, C., Mehlhorn, K., Michail, D., Rizzi, R., Ueckerdt, T., Zweig, K. *Cycle bases in graphs: characterization, algorithms, complexity, and applications.* Computer Science Review 3 (2009), 199–243.
-- **[Survey]** Mohar, B., Thomassen, C. *Graphs on Surfaces.* Johns Hopkins University Press, 2001.
-- **[Survey]** Zhang, C.-Q. *Circuit Double Cover of Graphs.* Cambridge University Press, 2012.
-- **[Survey]** Archdeacon, D. *A Kuratowski theorem for the projective plane.* Journal of Graph Theory 5 (1981), 243–246.
-- **[Reference]** Oxley, J. *Matroid Theory*, 2nd ed. Oxford University Press, 2011.
-- **[Reference]** Diestel, R. *Graph Theory*, 5th ed. Springer GTM 173, 2017.
+- **[SOTA / Recent]** Myrvold, W., Woodcock, J. *A large set of torus obstructions and how they were discovered.* Electronic Journal of Combinatorics 25(1) (2018), #P1.16. [DOI](https://doi.org/10.37236/3797)
+- **[SOTA / Recent]** Alspach, B., Goddyn, L., Zhang, C.-Q. *Graphs with the circuit cover property.* Transactions of the AMS 344 (1994), 131–154. [DOI](https://doi.org/10.1090/s0002-9947-1994-1181180-1)
+- **[Complexity]** Thomassen, C. *The graph genus problem is NP-complete.* Journal of Algorithms 10 (1989), 568–576. [DOI](https://doi.org/10.1016/0196-6774(89)90006-0)
+- **[Complexity]** Mohar, B. *A linear time algorithm for embedding graphs in an arbitrary surface.* SIAM Journal on Discrete Mathematics 12 (1999), 6–26. [DOI](https://doi.org/10.1137/s089548019529248x)
+- **[Complexity]** Hopcroft, J., Tarjan, R. *Efficient planarity testing.* Journal of the ACM 21 (1974), 549–568. [DOI](https://doi.org/10.1145/321850.321852)
+- **[Survey]** Kavitha, T., Liebchen, C., Mehlhorn, K., Michail, D., Rizzi, R., Ueckerdt, T., Zweig, K. *Cycle bases in graphs: characterization, algorithms, complexity, and applications.* Computer Science Review 3 (2009), 199–243. [DOI](https://doi.org/10.1016/j.cosrev.2009.08.001)
+- **[Survey]** Mohar, B., Thomassen, C. *Graphs on Surfaces.* Johns Hopkins University Press, 2001. [DOI](https://doi.org/10.56021/9780801866890)
+- **[Survey]** Zhang, C.-Q. *Circuit Double Cover of Graphs.* Cambridge University Press, 2012. [DOI](https://doi.org/10.1017/cbo9780511863158)
+- **[Survey]** Archdeacon, D. *A Kuratowski theorem for the projective plane.* Journal of Graph Theory 5 (1981), 243–246. [DOI](https://doi.org/10.1002/jgt.3190050305)
+- **[Reference]** Oxley, J. *Matroid Theory*, 2nd ed. Oxford University Press, 2011. [DOI](https://doi.org/10.1093/acprof:oso/9780198566946.001.0001)
+- **[Reference]** Diestel, R. *Graph Theory*, 5th ed. Springer GTM 173, 2017. [DOI](https://doi.org/10.1007/978-3-662-53622-3)
 
 ## 10. Worked Example / Concrete Special Case
 

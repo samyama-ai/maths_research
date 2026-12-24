@@ -4,10 +4,11 @@ title: "Congruent Number Problem"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Congruent Number Problem
@@ -111,8 +112,8 @@ Open pathways and strategies articulated by experts aiming to resolve the proble
 - **[Foundational]** Tunnell, Jerrold B. *A classical Diophantine problem and modular forms of weight 3/2.* Inventiones Mathematicae, 72(2):323–334, 1983. [DOI](https://doi.org/10.1007/bf01389327)
 - **[Foundational]** Gross, Benedict H., and Zagier, Don B. *Heegner points and derivatives of L-series.* Inventiones Mathematicae, 84(2):225–320, 1986.
 - **[SOTA / Recent]** Smith, Alexander. *The distribution of $\ell^\infty$-Selmer groups in quadratic twist families.* Annals of Mathematics, 2024.
-- **[SOTA / Recent]** Tian, Ye. *Congruent numbers with many prime factors.* Proceedings of the National Academy of Sciences, 111(9):3177–3178, 2014.
-- **[Survey]** Koblitz, Neal. *Introduction to Elliptic Curves and Modular Forms.* Graduate Texts in Mathematics, Springer, 1993.
+- **[SOTA / Recent]** Tian, Ye. *Congruent numbers with many prime factors.* Proceedings of the National Academy of Sciences, 111(9):3177–3178, 2014. [DOI](https://doi.org/10.1073/pnas.1216991109)
+- **[Survey]** Koblitz, Neal. *Introduction to Elliptic Curves and Modular Forms.* Graduate Texts in Mathematics, Springer, 1993. [DOI](https://doi.org/10.1007/978-1-4612-0909-6)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Strong Exponential Time Hypothesis"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Strong Exponential Time Hypothesis
@@ -113,17 +114,17 @@ The gap is the *uniformity in $k$*. Every known upper bound has savings $\mu_k/k
 ## 9. Key References
 
 - **[Foundational]** Russell Impagliazzo and Ramamohan Paturi. *On the Complexity of $k$-SAT.* Journal of Computer and System Sciences, 62(2):367–375, 2001.
-- **[Foundational]** Russell Impagliazzo, Ramamohan Paturi, and Francis Zane. *Which Problems Have Strongly Exponential Complexity?* Journal of Computer and System Sciences, 63(4):512–530, 2001.
+- **[Foundational]** Russell Impagliazzo, Ramamohan Paturi, and Francis Zane. *Which Problems Have Strongly Exponential Complexity?* Journal of Computer and System Sciences, 63(4):512–530, 2001. [DOI](https://doi.org/10.1006/jcss.2001.1774)
 - **[Foundational]** Ramamohan Paturi, Pavel Pudlák, Michael E. Saks, and Francis Zane. *An Improved Exponential-Time Algorithm for $k$-SAT.* Journal of the ACM, 52(3):337–364, 2005.
 - **[Foundational]** Uwe Schöning. *A Probabilistic Algorithm for $k$-SAT and Constraint Satisfaction Problems.* FOCS 1999, pp. 410–414.
 - **[SOTA / Recent]** Thomas Dueholm Hansen, Haim Kaplan, Or Zamir, and Uri Zwick. *Faster $k$-SAT Algorithms Using Biased-PPSZ.* STOC 2019, pp. 578–589.
-- **[SOTA / Recent]** Dominik Scheder. *PPSZ is Better Than You Think.* FOCS 2021, pp. 205–216.
-- **[SOTA / Recent]** Ryan Williams. *A New Algorithm for Optimal 2-Constraint Satisfaction and Its Implications.* Theoretical Computer Science, 348(2–3):357–365, 2005.
-- **[SOTA / Recent]** Arturs Backurs and Piotr Indyk. *Edit Distance Cannot Be Computed in Strongly Subquadratic Time (Unless SETH is False).* STOC 2015, pp. 51–58.
+- **[SOTA / Recent]** Dominik Scheder. *PPSZ is Better Than You Think.* FOCS 2021, pp. 205–216. [DOI](https://doi.org/10.1109/focs52979.2021.00028)
+- **[SOTA / Recent]** Ryan Williams. *A New Algorithm for Optimal 2-Constraint Satisfaction and Its Implications.* Theoretical Computer Science, 348(2–3):357–365, 2005. [DOI](https://doi.org/10.1016/j.tcs.2005.09.023)
+- **[SOTA / Recent]** Arturs Backurs and Piotr Indyk. *Edit Distance Cannot Be Computed in Strongly Subquadratic Time (Unless SETH is False).* STOC 2015, pp. 51–58. [DOI](https://doi.org/10.1145/2746539.2746612)
 - **[SOTA / Recent]** Amir Abboud, Thomas Dueholm Hansen, Virginia Vassilevska Williams, and Ryan Williams. *Simulating Branching Programs with Edit Distance and Friends, or: A Polylog Shaved Is a Lower Bound Made.* STOC 2016, pp. 375–388.
-- **[SOTA / Recent]** Marek Cygan, Holger Dell, Daniel Lokshtanov, Dániel Marx, Jesper Nederlof, Yoshio Okamoto, Ramamohan Paturi, Saket Saurabh, and Magnus Wahlström. *On Problems as Hard as CNF-SAT.* ACM Transactions on Algorithms, 12(3):41, 2016.
-- **[Survey]** Virginia Vassilevska Williams. *On Some Fine-Grained Questions in Algorithms and Complexity.* Proceedings of the International Congress of Mathematicians (ICM 2018), Vol. IV, pp. 3447–3487.
-- **[Survey]** Marek Cygan, Fedor V. Fomin, Łukasz Kowalik, Daniel Lokshtanov, Dániel Marx, Marcin Pilipczuk, Michał Pilipczuk, and Saket Saurabh. *Parameterized Algorithms.* Springer, 2015 (Chapter 14, Lower Bounds Based on ETH/SETH).
+- **[SOTA / Recent]** Marek Cygan, Holger Dell, Daniel Lokshtanov, Dániel Marx, Jesper Nederlof, Yoshio Okamoto, Ramamohan Paturi, Saket Saurabh, and Magnus Wahlström. *On Problems as Hard as CNF-SAT.* ACM Transactions on Algorithms, 12(3):41, 2016. [DOI](https://doi.org/10.1145/2925416)
+- **[Survey]** Virginia Vassilevska Williams. *On Some Fine-Grained Questions in Algorithms and Complexity.* Proceedings of the International Congress of Mathematicians (ICM 2018), Vol. IV, pp. 3447–3487. [DOI](https://doi.org/10.1142/9789813272880_0188)
+- **[Survey]** Marek Cygan, Fedor V. Fomin, Łukasz Kowalik, Daniel Lokshtanov, Dániel Marx, Marcin Pilipczuk, Michał Pilipczuk, and Saket Saurabh. *Parameterized Algorithms.* Springer, 2015 (Chapter 14, Lower Bounds Based on ETH/SETH). [DOI](https://doi.org/10.1007/978-3-319-21275-3)
 
 ## 10. Worked Example / Concrete Special Case
 

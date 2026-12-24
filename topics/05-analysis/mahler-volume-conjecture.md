@@ -4,10 +4,11 @@ title: "Mahler Volume Conjecture"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Mahler Volume Conjecture
@@ -88,13 +89,15 @@ Proven: sharp bounds when the body has an abundance of linear symmetries (uncond
 
 The exact missing step: **an inductive or variational mechanism that reduces a general symmetric $K\subset\mathbb{R}^n$ to lower-dimensional data without assuming a symmetry that aligns with a coordinate decomposition.** The known proofs in $n\le 3$ split $K$ by hyperplanes/equipartitions and estimate slices; the resulting inequalities become false or unmanageable for $n\ge 4$ because the number of section-and-cone terms grows and no single hyperplane simultaneously bisects the needed measures. Closing the gap means either (i) a dimension-free multiplicative recursion respecting $\oplus_1/\oplus_\infty$ duality, or (ii) an analytic identity whose sharp case is exactly the Hanner class.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Complex-analytic route.** Berndtsson's Bergman-kernel refinements of Nazarov's argument, and Błocki's work on the Hörmander approach, aim at improving the constant $c$ and possibly reaching $4^n/n!$ for special classes. *(frontier — verify)* Sharp-constant claims in this line remain partial.
 - **Symplectic route disrupted.** Artstein-Avidan–Karasev–Ostrover (2014) showed Viterbo's capacity–volume conjecture implies symmetric Mahler, via $\mathrm{c}_{EHZ}(K\times K^\circ)=4$. Haim-Kislev and Ostrover's 2024 counterexample to Viterbo's conjecture in $\mathbb{R}^4$ removes this as a proof pathway; it does **not** disprove Mahler, and the identity $\mathrm{c}_{EHZ}(K\times K^\circ)=4$ survives. *(frontier — verify current scope of the counterexample.)*
 - **Dimension 4.** Groups around Kent State (Zvavitch), Université Gustave Eiffel (Fradelizi, Meyer), and Tokyo (Iriyeh, Shibata) are pushing equipartition/section methods toward $n=4$ and toward the non-symmetric three-dimensional simplex case. *(frontier — verify)*
 - **Computational.** Numerical searches over polytopes with bounded vertex counts (Alexander–Fradelizi–Zvavitch and successors) find no body below $4^n/n!$ through moderate $n$, supporting the conjecture and its equality set.
 - **Functional/entropic.** Reverse Blaschke–Santaló for log-concave functions, transport and Bianchi–Egnell-type stability, and $L_p$/Orlicz volume products.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Fradelizi et al. (2024) on *Transport-entropy and functional forms of Blaschke–Santaló inequalities* ([DOI](https://doi.org/10.4171/rmi/1490)); and Berndtsson et al. (2024) on *Lp-polarity, Mahler volumes, and the isotropic constant* ([DOI](https://doi.org/10.2140/apde.2024.17.2179)).
 
 ## 8. Future Work
 
@@ -121,10 +124,12 @@ The exact missing step: **an inductive or variational mechanism that reduces a g
 - **[SOTA]** J. Kim. *Minimal volume product near Hanner polytopes.* J. Functional Analysis 266 (2014), 2360–2402. [DOI](https://doi.org/10.1016/j.jfa.2013.08.008)
 - **[SOTA]** H. Iriyeh, M. Shibata. *Symmetric Mahler's conjecture for the volume product in the three-dimensional case.* Duke Math. J. 169 (2020), 1077–1134. [DOI](https://doi.org/10.1215/00127094-2019-0072)
 - **[SOTA]** M. Fradelizi, A. Hubard, M. Meyer, E. Roldán-Pensado, A. Zvavitch. *Equipartitions and Mahler volumes of symmetric convex bodies.* American J. Math. 144 (2022), 1201–1219. [DOI](https://doi.org/10.1353/ajm.2022.0027)
-- **[SOTA]** P. Haim-Kislev, Y. Ostrover. *A counterexample to Viterbo's conjecture.* arXiv:2405.16513 (2024).
-- **[Survey]** M. Fradelizi, M. Meyer, A. Zvavitch. *Volume product.* In: Harmonic Analysis and Convexity (A. Koldobsky, A. Volberg, eds.), De Gruyter, 2023.
+- **[SOTA]** P. Haim-Kislev, Y. Ostrover. *A counterexample to Viterbo's conjecture.* arXiv:2405.16513 (2024). [DOI](https://doi.org/10.4007/annals.2026.203.2.5)
+- **[Survey]** M. Fradelizi, M. Meyer, A. Zvavitch. *Volume product.* In: Harmonic Analysis and Convexity (A. Koldobsky, A. Volberg, eds.), De Gruyter, 2023. [DOI](https://doi.org/10.1515/9783110775389-005)
 - **[Survey]** M. A. Lopez, S. Reisner. *A special case of Mahler's conjecture.* Discrete & Computational Geometry 20 (1998), 163–177.
 - **[Survey]** R. Schneider. *Convex Bodies: The Brunn–Minkowski Theory,* 2nd ed., Cambridge University Press, 2014.
+- **[SOTA]** Matthieu Fradelizi, Nathaël Gozlan, et al.. *Transport-entropy and functional forms of Blaschke–Santaló inequalities.* 2024. — [DOI](https://doi.org/10.4171/rmi/1490)
+- **[SOTA]** Bo Berndtsson, Vlassis Mastrantonis, Yanir A. Rubinstein. *Lp-polarity, Mahler volumes, and the isotropic constant.* 2024. — [DOI](https://doi.org/10.2140/apde.2024.17.2179)
 
 ## 10. Worked Example / Concrete Special Case
 

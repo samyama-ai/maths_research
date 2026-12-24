@@ -4,10 +4,11 @@ title: "NP versus BQP"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # NP versus BQP
@@ -92,13 +93,15 @@ Wanted: the same conclusion for the *explicitly presented* language 3-SAT, where
 
 The gap is exactly the step from black-box to white-box. Every $\mathsf{NP}$ problem has a succinct description of its verifier; the quantum algorithm may read that description. Bridging requires a non-relativizing, non-algebrizing, non-naturalizing argument that succinct verifiers give no quantum leverage — precisely the kind of argument absent from all of complexity theory. Symmetrically, closing $\mathsf{BQP} \not\subseteq \mathsf{NP}$ requires showing some concrete $\mathsf{BQP}$ language has no short classical certificate, which would separate $\mathsf{BQP}$ from $\mathsf{NP}$ unconditionally and hence imply $\mathsf{P} \neq \mathsf{PSPACE}$-scale separations.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Structure conjectures.** The Aaronson–Ambainis conjecture ($\text{Var}[p] \le \varepsilon \Rightarrow$ some variable has influence $\ge \mathrm{poly}(\varepsilon/\deg)$) remains the main program for formalizing "no speedup without structure"; partial results exist for low-degree and symmetric cases. *(frontier — verify)*
 - **Structure-free advantage.** Follow-ups to Yamakawa–Zhandry seek to derandomize the oracle into a concrete hash function, which would give verifiable quantum advantage on an $\mathsf{NP}$ search problem in the standard model. Groups at NTT, Princeton and Weizmann are active. *(frontier — verify)*
 - **Lattices.** Yilei Chen's April 2024 preprint claimed a polynomial-time quantum algorithm for variants of LWE with small modulus/noise ratio; a bug was identified within days by Ducas, van Woerden and Chen himself, and the main claim was withdrawn. Repair attempts and the surrounding "complex Gaussian filtering" toolkit continue to be studied. *(frontier — verify)*
 - **Quantum walks and backtracking.** Sharper $\tilde O(\sqrt{T})$-style bounds for branch-and-bound and DPLL, plus tree-size estimation (Ambainis–Kokainis), give constant-factor-in-the-exponent improvements only; no candidate breaks $2^{cn}$ for $c$ near $0$.
 - **Fine-grained quantum complexity.** Quantum analogues of SETH: whether $\mathsf{QSETH}$ (quantum Strong Exponential Time Hypothesis, Buhrman–Patro–Speelman) holds, i.e. $k$-SAT needs $2^{n/2}$ quantum time. This is the operative working hypothesis in post-quantum parameter selection.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Abbas et al. (2024) on *Challenges and opportunities in quantum optimization* ([DOI](https://doi.org/10.1038/s42254-024-00770-9)); and Dalzell et al. (2025) on *Quantum Algorithms: A Survey of Applications and End-to-end Complexities* ([DOI](https://doi.org/10.1017/9781009639651)).
 
 ## 8. Future Work
 
@@ -110,23 +113,25 @@ The gap is exactly the step from black-box to white-box. Every $\mathsf{NP}$ pro
 
 ## 9. Key References
 
-- **[Foundational]** E. Bernstein, U. Vazirani. *Quantum Complexity Theory.* SIAM Journal on Computing 26(5):1411–1473, 1997.
-- **[Foundational]** C. Bennett, E. Bernstein, G. Brassard, U. Vazirani. *Strengths and Weaknesses of Quantum Computing.* SIAM Journal on Computing 26(5):1510–1523, 1997.
-- **[Foundational]** L. Grover. *A Fast Quantum Mechanical Algorithm for Database Search.* STOC 1996, pp. 212–219.
+- **[Foundational]** E. Bernstein, U. Vazirani. *Quantum Complexity Theory.* SIAM Journal on Computing 26(5):1411–1473, 1997. [DOI](https://doi.org/10.1137/s0097539796300921)
+- **[Foundational]** C. Bennett, E. Bernstein, G. Brassard, U. Vazirani. *Strengths and Weaknesses of Quantum Computing.* SIAM Journal on Computing 26(5):1510–1523, 1997. [DOI](https://doi.org/10.1137/s0097539796300933)
+- **[Foundational]** L. Grover. *A Fast Quantum Mechanical Algorithm for Database Search.* STOC 1996, pp. 212–219. [DOI](https://doi.org/10.1145/237814.237866)
 - **[Foundational]** P. Shor. *Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer.* SIAM Journal on Computing 26(5):1484–1509, 1997.
-- **[Foundational]** L. Adleman, J. DeMarrais, M.-D. Huang. *Quantum Computability.* SIAM Journal on Computing 26(5):1524–1540, 1997.
-- **[Foundational]** L. Fortnow, J. Rogers. *Complexity Limitations on Quantum Computation.* Journal of Computer and System Sciences 59(2):240–252, 1999.
-- **[Technique]** R. Beals, H. Buhrman, R. Cleve, M. Mosca, R. de Wolf. *Quantum Lower Bounds by Polynomials.* Journal of the ACM 48(4):778–797, 2001.
-- **[Technique]** A. Ambainis. *Quantum Lower Bounds by Quantum Arguments.* Journal of Computer and System Sciences 64(4):750–767, 2002.
+- **[Foundational]** L. Adleman, J. DeMarrais, M.-D. Huang. *Quantum Computability.* SIAM Journal on Computing 26(5):1524–1540, 1997. [DOI](https://doi.org/10.1137/s0097539795293639)
+- **[Foundational]** L. Fortnow, J. Rogers. *Complexity Limitations on Quantum Computation.* Journal of Computer and System Sciences 59(2):240–252, 1999. [DOI](https://doi.org/10.1109/ccc.1998.694606)
+- **[Technique]** R. Beals, H. Buhrman, R. Cleve, M. Mosca, R. de Wolf. *Quantum Lower Bounds by Polynomials.* Journal of the ACM 48(4):778–797, 2001. [DOI](https://doi.org/10.1145/502090.502097)
+- **[Technique]** A. Ambainis. *Quantum Lower Bounds by Quantum Arguments.* Journal of Computer and System Sciences 64(4):750–767, 2002. [DOI](https://doi.org/10.1006/jcss.2002.1826)
 - **[Barrier]** S. Aaronson, A. Wigderson. *Algebrization: A New Barrier in Complexity Theory.* ACM Transactions on Computation Theory 1(1), 2009.
-- **[SOTA / Recent]** R. Raz, A. Tal. *Oracle Separation of BQP and PH.* STOC 2019, pp. 13–23; Journal of the ACM 69(4), 2022.
-- **[SOTA / Recent]** T. Yamakawa, M. Zhandry. *Verifiable Quantum Advantage without Structure.* FOCS 2022; Journal of the ACM, 2024.
-- **[SOTA / Recent]** A. Ambainis, K. Balodis, J. Iraids, M. Kokainis, K. Prūsis, J. Vihrovs. *Quantum Speedups for Exponential-Time Dynamic Programming Algorithms.* SODA 2019, pp. 1783–1793.
-- **[SOTA / Recent]** A. Montanaro. *Quantum Walk Speedup of Backtracking Algorithms.* Theory of Computing 14(15):1–24, 2018.
+- **[SOTA / Recent]** R. Raz, A. Tal. *Oracle Separation of BQP and PH.* STOC 2019, pp. 13–23; Journal of the ACM 69(4), 2022. [DOI](https://doi.org/10.1145/3530258)
+- **[SOTA / Recent]** T. Yamakawa, M. Zhandry. *Verifiable Quantum Advantage without Structure.* FOCS 2022; Journal of the ACM, 2024. [DOI](https://doi.org/10.1145/3658665)
+- **[SOTA / Recent]** A. Ambainis, K. Balodis, J. Iraids, M. Kokainis, K. Prūsis, J. Vihrovs. *Quantum Speedups for Exponential-Time Dynamic Programming Algorithms.* SODA 2019, pp. 1783–1793. [DOI](https://doi.org/10.1137/1.9781611975482.107)
+- **[SOTA / Recent]** A. Montanaro. *Quantum Walk Speedup of Backtracking Algorithms.* Theory of Computing 14(15):1–24, 2018. [DOI](https://doi.org/10.4086/toc.2018.v014a015)
 - **[Survey]** S. Aaronson, A. Ambainis. *The Need for Structure in Quantum Speedups.* Theory of Computing 10(6):133–166, 2014.
-- **[Survey]** S. Aaronson. *BQP and the Polynomial Hierarchy.* STOC 2010, pp. 141–150.
+- **[Survey]** S. Aaronson. *BQP and the Polynomial Hierarchy.* STOC 2010, pp. 141–150. [DOI](https://doi.org/10.1145/1806689.1806711)
 - **[Textbook]** M. Nielsen, I. Chuang. *Quantum Computation and Quantum Information.* Cambridge University Press, 10th Anniversary Edition, 2010.
 - **[Textbook]** S. Arora, B. Barak. *Computational Complexity: A Modern Approach.* Cambridge University Press, 2009 (Chapter 10).
+- **[SOTA]** Amira Abbas, Andris Ambainis, et al.. *Challenges and opportunities in quantum optimization.* 2024. — [DOI](https://doi.org/10.1038/s42254-024-00770-9)
+- **[SOTA]** Alexander M. Dalzell, Sam McArdle, et al.. *Quantum Algorithms: A Survey of Applications and End-to-end Complexities.* 2025. — [DOI](https://doi.org/10.1017/9781009639651)
 
 ## 10. Worked Example / Concrete Special Case
 

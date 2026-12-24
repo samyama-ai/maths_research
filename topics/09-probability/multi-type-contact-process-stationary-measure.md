@@ -4,10 +4,11 @@ title: "Stationary Measure for the Multi-Type Contact Process"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Stationary Measure for the Multi-Type Contact Process
@@ -87,12 +88,14 @@ Proven: (i) the full asymmetric case, (ii) clustering in $d \le 2$, (iii) coexis
 
 The precise missing step is a **transience statement for a single ancestral lineage in the supercritical contact-process backbone at all $\lambda > \lambda_c$, uniform enough to give non-coalescence of two lineages in $d \ge 3$**. Equivalently: show that the Green function of the pair-difference lineage process on the backbone is finite for all supercritical $\lambda$ when $d\ge3$. Existing proofs supply this only when the backbone density is close to $1$, where block constructions turn the lineage into a perturbation of simple random walk.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Ancestral-lineage random walks in random environment.** Continuing programme (Birkner, Černý, Depperschmidt and collaborators) on directed random walks in the oriented-percolation cluster, proving CLTs and quenched invariance principles; extending these to *pairs* of lineages is the natural route to the $d \ge 3$ coexistence theorem. *(frontier — verify)*
 - **Interface geometry.** Brazilian and Swiss schools (IMPA, UFRJ, IME-USP, EPFL; Valesin, Mountford, Pimentel and coauthors) push the one-dimensional interface results toward $d = 2$, where a tight interface would give an independent proof of clustering with quantitative cluster-size exponents.
 - **Voter-model perturbation theory.** Cox–Durrett–Perkins machinery is being applied to weakly asymmetric multi-type contact processes, $\lambda_2 = \lambda_1(1 - \varepsilon)$, to determine the crossover scale $\varepsilon \sim L^{-\theta}$ at which "the stronger wins" and neutral clustering compete. *(frontier — verify)*
 - **Multi-type processes on random graphs and trees** (Galton–Watson trees, configuration model), where transience of lineages is generic and coexistence is expected to be the rule; and multi-type processes with mutation, which admit nontrivial stationary measures with all types present.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Swart (2026) on *A Course in Interacting Particle Systems* ([DOI](https://doi.org/10.1017/9781009843485)).
 
 ## 8. Future Work
 
@@ -104,19 +107,20 @@ The precise missing step is a **transience statement for a single ancestral line
 
 ## 9. Key References
 
-- **[Foundational]** C. Neuhauser. *Ergodic theorems for the multitype contact process.* Probability Theory and Related Fields, 91:467–506, 1992.
-- **[Foundational]** T. M. Liggett. *Interacting Particle Systems.* Springer, Grundlehren 276, 1985.
-- **[Foundational]** T. M. Liggett. *Stochastic Interacting Systems: Contact, Voter and Exclusion Processes.* Springer, Grundlehren 324, 1999.
-- **[Foundational]** C. Bezuidenhout and G. Grimmett. *The critical contact process dies out.* Annals of Probability, 18(4):1462–1482, 1990.
+- **[Foundational]** C. Neuhauser. *Ergodic theorems for the multitype contact process.* Probability Theory and Related Fields, 91:467–506, 1992. [DOI](https://doi.org/10.1007/bf01192067)
+- **[Foundational]** T. M. Liggett. *Interacting Particle Systems.* Springer, Grundlehren 276, 1985. [DOI](https://doi.org/10.1007/978-1-4613-8542-4)
+- **[Foundational]** T. M. Liggett. *Stochastic Interacting Systems: Contact, Voter and Exclusion Processes.* Springer, Grundlehren 324, 1999. [DOI](https://doi.org/10.1007/978-3-662-03990-8)
+- **[Foundational]** C. Bezuidenhout and G. Grimmett. *The critical contact process dies out.* Annals of Probability, 18(4):1462–1482, 1990. [DOI](https://doi.org/10.1214/aop/1176990627)
 - **[Foundational]** R. Durrett and A. M. Møller. *Complete convergence theorem for a competition model.* Probability Theory and Related Fields, 88:121–136, 1991.
-- **[SOTA / Recent]** E. Andjel, T. Mountford, L. P. R. Pimentel and D. Valesin. *Tightness for the interface of the one-dimensional contact process.* Bernoulli, 16(4):909–925, 2010.
+- **[SOTA / Recent]** E. Andjel, T. Mountford, L. P. R. Pimentel and D. Valesin. *Tightness for the interface of the one-dimensional contact process.* Bernoulli, 16(4):909–925, 2010. [DOI](https://doi.org/10.3150/09-bej236)
 - **[SOTA / Recent]** D. Valesin. *Multitype contact process on $\mathbb{Z}$: extinction and interface.* Electronic Journal of Probability, 15:2220–2260, 2010.
-- **[SOTA / Recent]** T. Mountford and D. Valesin. *Functional central limit theorem for the interface of the symmetric multitype contact process.* ALEA, Latin American Journal of Probability and Mathematical Statistics, 13:481–519, 2016.
-- **[SOTA / Recent]** N. Lanchier and C. Neuhauser. *Stochastic spatial models of host–pathogen and host–mutualist interactions I.* Annals of Applied Probability, 16(1):448–474, 2006.
+- **[SOTA / Recent]** T. Mountford and D. Valesin. *Functional central limit theorem for the interface of the symmetric multitype contact process.* ALEA, Latin American Journal of Probability and Mathematical Statistics, 13:481–519, 2016. [DOI](https://doi.org/10.30757/alea.v13-20)
+- **[SOTA / Recent]** N. Lanchier and C. Neuhauser. *Stochastic spatial models of host–pathogen and host–mutualist interactions I.* Annals of Applied Probability, 16(1):448–474, 2006. [DOI](https://doi.org/10.1214/105051605000000782)
 - **[SOTA / Recent]** Y. Chan, R. Durrett and N. Lanchier. *Coexistence for a multitype contact process with seasons.* Annals of Applied Probability, 19(5):1921–1943, 2009.
-- **[Survey]** R. Durrett and C. Neuhauser. *Coexistence results for some competition models.* Annals of Applied Probability, 7(1):10–45, 1997.
+- **[Survey]** R. Durrett and C. Neuhauser. *Coexistence results for some competition models.* Annals of Applied Probability, 7(1):10–45, 1997. [DOI](https://doi.org/10.1214/aoap/1034625251)
 - **[Survey]** J. T. Cox, R. Durrett and E. A. Perkins. *Voter model perturbations and reaction diffusion equations.* Astérisque 349, Société Mathématique de France, 2013.
-- **[Survey]** R. Durrett. *Ten Lectures on Particle Systems.* In: Lectures on Probability Theory (Saint-Flour XXIII), Lecture Notes in Math. 1608, Springer, 1995.
+- **[Survey]** R. Durrett. *Ten Lectures on Particle Systems.* In: Lectures on Probability Theory (Saint-Flour XXIII), Lecture Notes in Math. 1608, Springer, 1995. [DOI](https://doi.org/10.1007/bfb0095747)
+- **[SOTA]** Jan M. Swart. *A Course in Interacting Particle Systems.* 2026. — [DOI](https://doi.org/10.1017/9781009843485)
 
 ## 10. Worked Example / Concrete Special Case
 

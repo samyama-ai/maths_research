@@ -4,10 +4,11 @@ title: "Decidability of the Theory of the p-adic Numbers"
 topic: 08-logic-set-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Decidability of the Theory of the p-adic Numbers
@@ -129,18 +130,18 @@ Not proven, and this is the boundary:
 - **[Foundational]** P. J. Cohen. *Decision procedures for real and p-adic fields.* Communications on Pure and Applied Mathematics 22 (1969), 131–151.
 - **[Foundational]** A. Macintyre. *On definable subsets of p-adic fields.* Journal of Symbolic Logic 41 (1976), 605–610.
 - **[Foundational]** J. Denef. *The rationality of the Poincaré series associated to the p-adic points on a variety.* Inventiones Mathematicae 77 (1984), 1–23.
-- **[Foundational]** J. Denef. *p-adic semi-algebraic sets and cell decomposition.* Journal für die reine und angewandte Mathematik 369 (1986), 154–166.
-- **[Foundational]** J. Denef and L. van den Dries. *p-adic and real subanalytic sets.* Annals of Mathematics 128 (1988), 79–138.
+- **[Foundational]** J. Denef. *p-adic semi-algebraic sets and cell decomposition.* Journal für die reine und angewandte Mathematik 369 (1986), 154–166. [DOI](https://doi.org/10.1515/crll.1986.369.154)
+- **[Foundational]** J. Denef and L. van den Dries. *p-adic and real subanalytic sets.* Annals of Mathematics 128 (1988), 79–138. [DOI](https://doi.org/10.2307/1971463)
 - **[Book]** A. Prestel and P. Roquette. *Formally p-adic Fields.* Lecture Notes in Mathematics 1050, Springer, 1984.
-- **[Book]** L. van den Dries. *Lectures on the Model Theory of Valued Fields.* In: Model Theory in Algebra, Analysis and Arithmetic, Lecture Notes in Mathematics 2111, Springer, 2014.
-- **[Bounds]** S. S. Brown. *Bounds on Transfer Principles for Algebraically Closed and Complete Discretely Valued Fields.* Memoirs of the AMS 204, 1978.
+- **[Book]** L. van den Dries. *Lectures on the Model Theory of Valued Fields.* In: Model Theory in Algebra, Analysis and Arithmetic, Lecture Notes in Mathematics 2111, Springer, 2014. [DOI](https://doi.org/10.1007/978-3-642-54936-6_4)
+- **[Bounds]** S. S. Brown. *Bounds on Transfer Principles for Algebraically Closed and Complete Discretely Valued Fields.* Memoirs of the AMS 204, 1978. [DOI](https://doi.org/10.1090/memo/0204)
 - **[Counterexample]** G. Terjanian. *Un contre-exemple à une conjecture d'Artin.* C. R. Acad. Sci. Paris Sér. A 262 (1966), 612.
 - **[SOTA]** R. Cluckers. *Analytic p-adic cell decomposition and integrals.* Transactions of the AMS 356 (2004), 1489–1499.
-- **[SOTA]** R. Cluckers and F. Loeser. *Constructible motivic functions and motivic integration.* Inventiones Mathematicae 173 (2008), 23–121.
-- **[SOTA]** S. Anscombe and A. Fehm. *The existential theory of equicharacteristic henselian valued fields.* Algebra & Number Theory 10 (2016), 665–683.
+- **[SOTA]** R. Cluckers and F. Loeser. *Constructible motivic functions and motivic integration.* Inventiones Mathematicae 173 (2008), 23–121. [DOI](https://doi.org/10.1007/s00222-008-0114-1)
+- **[SOTA]** S. Anscombe and A. Fehm. *The existential theory of equicharacteristic henselian valued fields.* Algebra & Number Theory 10 (2016), 665–683. [DOI](https://doi.org/10.2140/ant.2016.10.665)
 - **[SOTA]** F. Guépin, C. Haase and J. Worrell. *On the Existential Theories of Büchi Arithmetic and Linear p-adic Fields.* Proceedings of LICS 2019, IEEE.
-- **[SOTA]** J. Derakhshan and A. Macintyre. *Model theory of adeles I.* Annals of Pure and Applied Logic 173 (2022), 103074.
-- **[Survey]** J. Denef. *Arithmetic and geometric applications of quantifier elimination for valued fields.* In: Model Theory, Algebra, and Geometry, MSRI Publications 39, Cambridge University Press, 2000, 173–198.
+- **[SOTA]** J. Derakhshan and A. Macintyre. *Model theory of adeles I.* Annals of Pure and Applied Logic 173 (2022), 103074. [DOI](https://doi.org/10.1016/j.apal.2021.103074)
+- **[Survey]** J. Denef. *Arithmetic and geometric applications of quantifier elimination for valued fields.* In: Model Theory, Algebra, and Geometry, MSRI Publications 39, Cambridge University Press, 2000, 173–198. [DOI](https://doi.org/10.1017/9781009701464.009)
 
 ## 10. Worked Example / Concrete Special Case
 

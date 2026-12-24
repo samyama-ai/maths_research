@@ -4,10 +4,11 @@ title: "NLS Blow Up Rate"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # NLS Blow Up Rate
@@ -94,13 +95,15 @@ Numerics confirm the log-log law only after adaptive mesh refinement down to $\l
 
 Proven: the dichotomy inside a small mass window above $\|Q\|_{L^2}$, plus rigidity at exactly $\|Q\|_{L^2}$. Conjectured: the same dichotomy for **all** $H^1$ blow-up solutions, at arbitrary mass. The concrete missing step is a classification of the possible limits of the rescaled profile $\lambda(t)^{d/2}u(t,\lambda(t)\cdot)$ without a smallness assumption — i.e. a soliton-resolution-type statement for blow-up in $H^1$, showing the profile converges to a finite sum of ground states plus radiation, and that each bubble carries one of the two rates. Also missing: exclusion of anomalous rates such as $\lambda(t)\sim (T-t)^{1/2}|\log(T-t)|^{-\gamma}$ with $\gamma\ne 1/2$ beyond the small-mass window, and a proof that the conformal set has exactly codimension one.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Modulation + monotonicity school** (Raphaël, Szeftel, Merle, Rodnianski; IHÉS, Cambridge, Courant, Princeton): pushing the log-log analysis to larger mass and to non-radial multi-bubble data; and building new type-II profiles by the "front renormalization" machinery.
 - **Integrable/inverse-scattering perspective** (Zakharov school; Biondini and collaborators): for $d=1$ cubic (non-critical) and near-critical perturbations, using Riemann–Hilbert analysis to describe near-collapse structure. *(frontier — verify)*
 - **Rigorous computer-assisted spectral verification** of the Merle–Raphaël spectral property in dimensions $d\le 5$ via interval arithmetic. *(frontier — verify)*
 - **Constructions with prescribed non-generic rates** (Martel, Raphaël, Bahouri–Marachli-type constructions; and work on the mass-critical gKdV analogue by Martel–Merle–Raphaël, which produced the exotic $(T-t)^{-1}$-type and "exit" regimes) — these gKdV results (Acta Math. 2014; JEMS 2015) are the template being transferred back to NLS. *(frontier — verify)*
 - **Multi-bubble and non-radial numerics** with adaptive rescaling to $10^{-30}$, testing whether log-log survives for masses well above $\|Q\|_{L^2}$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kim (2025) on *Rigidity of smooth finite-time blow-up for equivariant self-dual Chern–Simons–Schrödinger equation* ([DOI](https://doi.org/10.4171/jems/1569)); and Li et al. (2026) on *A slow blow-up solution for the four dimensional energy critical semilinear heat equation* ([DOI](https://doi.org/10.1007/s00526-026-03322-4)).
 
 ## 8. Future Work
 
@@ -117,17 +120,19 @@ Proven: the dichotomy inside a small mass window above $\|Q\|_{L^2}$, plus rigid
 - **[Foundational]** F. Merle. *Determination of blow-up solutions with minimal mass for nonlinear Schrödinger equations with critical power.* Duke Mathematical Journal **69** (1993), 427–454.
 - **[Foundational]** M. K. Kwong. *Uniqueness of positive solutions of $\Delta u-u+u^p=0$ in $\mathbb{R}^n$.* Archive for Rational Mechanics and Analysis **105** (1989), 243–266.
 - **[SOTA]** F. Merle, P. Raphaël. *On universality of blow-up profile for $L^2$ critical nonlinear Schrödinger equation.* Inventiones Mathematicae **156** (2004), 565–672.
-- **[SOTA]** F. Merle, P. Raphaël. *The blow-up dynamic and upper bound on the blow-up rate for critical nonlinear Schrödinger equation.* Annals of Mathematics **161** (2005), 157–222.
-- **[SOTA]** F. Merle, P. Raphaël. *Sharp upper bound on the blow-up rate for the critical nonlinear Schrödinger equation.* Geometric and Functional Analysis **13** (2003), 591–642.
-- **[SOTA]** F. Merle, P. Raphaël. *Profiles and quantization of the blow up mass for critical nonlinear Schrödinger equation.* Communications in Mathematical Physics **253** (2005), 675–704.
+- **[SOTA]** F. Merle, P. Raphaël. *The blow-up dynamic and upper bound on the blow-up rate for critical nonlinear Schrödinger equation.* Annals of Mathematics **161** (2005), 157–222. [DOI](https://doi.org/10.4007/annals.2005.161.157)
+- **[SOTA]** F. Merle, P. Raphaël. *Sharp upper bound on the blow-up rate for the critical nonlinear Schrödinger equation.* Geometric and Functional Analysis **13** (2003), 591–642. [DOI](https://doi.org/10.1007/s00039-003-0424-9)
+- **[SOTA]** F. Merle, P. Raphaël. *Profiles and quantization of the blow up mass for critical nonlinear Schrödinger equation.* Communications in Mathematical Physics **253** (2005), 675–704. [DOI](https://doi.org/10.1007/s00220-004-1198-0)
 - **[SOTA]** F. Merle, P. Raphaël, J. Szeftel. *On collapsing ring blow-up solutions to the mass supercritical NLS.* Duke Mathematical Journal **163** (2014), 369–431.
 - **[SOTA]** F. Merle, P. Raphaël, J. Szeftel. *The instability of Bourgain–Wang solutions for the $L^2$ critical NLS.* American Journal of Mathematics **135** (2013), 967–1017.
-- **[Recent]** F. Merle, P. Raphaël, I. Rodnianski. *Type II blow up for the energy supercritical NLS.* Cambridge Journal of Mathematics **3** (2015), 439–617.
+- **[Recent]** F. Merle, P. Raphaël, I. Rodnianski. *Type II blow up for the energy supercritical NLS.* Cambridge Journal of Mathematics **3** (2015), 439–617. [DOI](https://doi.org/10.4310/cjm.2015.v3.n4.a1)
 - **[Related]** G. Perelman. *On the formation of singularities in solutions of the critical nonlinear Schrödinger equation.* Annales Henri Poincaré **2** (2001), 605–673.
 - **[Related]** J. Bourgain, W. Wang. *Construction of blowup solutions for the nonlinear Schrödinger equation with critical nonlinearity.* Annali della Scuola Normale Superiore di Pisa **25** (1997), 197–215.
 - **[Survey]** C. Sulem, P.-L. Sulem. *The Nonlinear Schrödinger Equation: Self-Focusing and Wave Collapse.* Applied Mathematical Sciences 139, Springer, 1999.
 - **[Survey]** T. Cazenave. *Semilinear Schrödinger Equations.* Courant Lecture Notes 10, AMS, 2003.
 - **[Survey]** P. Raphaël. *On the singularity formation for the nonlinear Schrödinger equation.* Clay Mathematics Proceedings, Vol. 17 (Evolution Equations), AMS, 2013.
+- **[SOTA]** Kihyun Kim. *Rigidity of smooth finite-time blow-up for equivariant self-dual Chern–Simons–Schrödinger equation.* 2025. — [DOI](https://doi.org/10.4171/jems/1569)
+- **[SOTA]** Tongtong Li, Liming Sun, Shumao Wang. *A slow blow-up solution for the four dimensional energy critical semilinear heat equation.* 2026. — [DOI](https://doi.org/10.1007/s00526-026-03322-4)
 
 ## 10. Worked Example / Concrete Special Case
 

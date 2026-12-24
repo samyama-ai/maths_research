@@ -4,10 +4,11 @@ title: "Iwaniec Conjecture"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Iwaniec Conjecture
@@ -90,13 +91,15 @@ The precise missing step is one of the following equivalent statements:
 
 Closing the gap for even a single $p \ne 2$ (say $p = 4$, target $\|S\|_4 = 3$) would be a major advance; no method currently distinguishes one $p$ from another.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Bellman-function harmonic analysis** (Volberg and collaborators; Vasyunin–Volberg's 2020 monograph codifies the machinery): searching for the true Bellman function of the Beurling problem rather than reusing Burkholder's. Progress is incremental; the obstruction is that the natural domain is at least four-dimensional.
 - **Probabilistic sharp inequalities** (Bañuelos, Osękowski, Janakiraman): sharp constants for *orthogonal* martingales, weak-type and $\Phi$-inequalities, and for Fourier multipliers of Lévy type. These give the current best constants and are the most likely source of further decimal improvements.
 - **Calculus of variations / Morrey's problem** (Iwaniec, Prause, Saksman, Astala; Székelyhidi and the geometric-analysis school): quasiconvexity of $U_p$ on constrained classes; extending the JAMS 2012 range of $k$ toward $k \to 1$. Widening that range to all $k<1$ would give the conjecture on the quasiconformal class. *(frontier — verify)*
 - **Numerical/experimental probing:** discretized and dyadic-model versions of $S$ (Haar-shift approximants) tested for constants exceeding $p^*-1$; none found. *(frontier — verify)*
 - Groups: Purdue (Bañuelos), Michigan State (Volberg), Helsinki/Aalto (Astala, Saksman, Prause), Syracuse (Iwaniec), Warsaw (Osękowski).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bañuelos et al. (2026) on *Sharp ℓ inequalities for discrete singular integrals on the lattice Z d* ([DOI](https://doi.org/10.1016/j.jfa.2026.111359)); and Guerra et al. (2024) on *Compensation phenomena for concentration effects via nonlinear elliptic estimates* ([DOI](https://doi.org/10.15781/7187-xq59)).
 
 ## 8. Future Work
 
@@ -122,9 +125,11 @@ Closing the gap for even a single $p \ne 2$ (say $p = 4$, target $\|S\|_4 = 3$) 
 - **[Related]** S. Geiss, S. Montgomery-Smith, E. Saksman. *On singular integral and martingale transforms.* Trans. Amer. Math. Soc. 362 (2010), 553–575. [DOI](https://doi.org/10.1090/s0002-9947-09-04953-8)
 - **[Related]** A. Baernstein II, S. Montgomery-Smith. *Some conjectures about integral means of $\partial f$ and $\bar\partial f$.* In: Complex Analysis and Differential Equations (Uppsala, 1997), Acta Univ. Upsaliensis, 1999, 92–109.
 - **[Survey]** R. Bañuelos. *The foundational inequalities of D. L. Burkholder and some of their ramifications.* Illinois J. Math. 54 (2010), 789–868. [DOI](https://doi.org/10.1215/ijm/1336049979)
-- **[Book]** K. Astala, T. Iwaniec, G. Martin. *Elliptic Partial Differential Equations and Quasiconformal Mappings in the Plane.* Princeton University Press, 2009.
+- **[Book]** K. Astala, T. Iwaniec, G. Martin. *Elliptic Partial Differential Equations and Quasiconformal Mappings in the Plane.* Princeton University Press, 2009. [DOI](https://doi.org/10.1515/9781400830114)
 - **[Book]** A. Osękowski. *Sharp Martingale and Semimartingale Inequalities.* Monografie Matematyczne 72, Birkhäuser, 2012. [DOI](https://doi.org/10.1007/978-3-0348-0370-0)
-- **[Book]** V. Vasyunin, A. Volberg. *The Bellman Function Technique in Harmonic Analysis.* Cambridge Studies in Advanced Mathematics 186, Cambridge University Press, 2020.
+- **[Book]** V. Vasyunin, A. Volberg. *The Bellman Function Technique in Harmonic Analysis.* Cambridge Studies in Advanced Mathematics 186, Cambridge University Press, 2020. [DOI](https://doi.org/10.1017/9781108764469)
+- **[SOTA]** Rodrigo Bañuelos, Daesung Kim, Mateusz Kwaśnicki. *Sharp ℓ inequalities for discrete singular integrals on the lattice Z d.* 2026. — [DOI](https://doi.org/10.1016/j.jfa.2026.111359)
+- **[SOTA]** André Guerra, Bogdan Raiţă, Matthew R. I. Schrecker. *Compensation phenomena for concentration effects via nonlinear elliptic estimates.* 2024. — [DOI](https://doi.org/10.15781/7187-xq59)
 
 ## 10. Worked Example / Concrete Special Case
 

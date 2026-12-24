@@ -4,10 +4,11 @@ title: "Existence of One-Way Functions"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Existence of One-Way Functions
@@ -105,10 +106,10 @@ Leading theoretical computer scientists suggest the following pathways to bridge
 
 ## 9. Key References
 
-- **[Foundational]** Diffie, W., & Hellman, M. *New directions in cryptography.* IEEE Transactions on Information Theory, 1976.
-- **[Foundational]** Levin, L. A. *One-way functions and pseudorandom generators.* Combinatorica, 1987.
-- **[Foundational]** Håstad, J., Impagliazzo, R., Levin, L. A., & Luby, M. *A pseudorandom generator from any one-way function.* SIAM Journal on Computing, 1999.
-- **[SOTA / Recent]** Liu, Y., & Pass, R. *On One-way Functions and Kolmogorov Complexity.* IEEE 61st Annual Symposium on Foundations of Computer Science (FOCS), 2020.
+- **[Foundational]** Diffie, W., & Hellman, M. *New directions in cryptography.* IEEE Transactions on Information Theory, 1976. [DOI](https://doi.org/10.1109/tit.1976.1055638)
+- **[Foundational]** Levin, L. A. *One-way functions and pseudorandom generators.* Combinatorica, 1987. [DOI](https://doi.org/10.1007/bf02579323)
+- **[Foundational]** Håstad, J., Impagliazzo, R., Levin, L. A., & Luby, M. *A pseudorandom generator from any one-way function.* SIAM Journal on Computing, 1999. [DOI](https://doi.org/10.1137/s0097539793244708)
+- **[SOTA / Recent]** Liu, Y., & Pass, R. *On One-way Functions and Kolmogorov Complexity.* IEEE 61st Annual Symposium on Foundations of Computer Science (FOCS), 2020. [DOI](https://doi.org/10.1109/focs46700.2020.00118)
 - **[SOTA / Recent]** Hirahara, S. *Unexpected connections between routing algorithms and minimum circuit size problem.* Proceedings of the 53rd Annual ACM SIGACT Symposium on Theory of Computing (STOC), 2021.
 - **[Survey]** Goldreich, O. *Foundations of Cryptography: Volume 1, Basic Tools.* Cambridge University Press, 2001.
 - **[Survey]** Impagliazzo, R. *A Personal View of Average-Case Complexity.* Proceedings of the 10th Annual Structure in Complexity Theory Conference, 1995.

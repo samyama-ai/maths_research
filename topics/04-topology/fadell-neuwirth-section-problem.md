@@ -4,10 +4,11 @@ title: "Section Conjecture for Configuration Spaces and Fadell–Neuwirth Fibrat
 topic: 04-topology
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Section Conjecture for Configuration Spaces and Fadell–Neuwirth Fibrations
@@ -89,12 +90,14 @@ $$\boxed{\;M=\Sigma_g \text{ closed, } g\ge2 \text{ (or non-orientable genus} \g
 
 Here the topological problem is *equivalent* to the algebraic one — does (FN) split? — and neither a splitting homomorphism nor a non-splitting proof is known in general. The missing step is a computable invariant of the extension class in $H^2(P_m(\Sigma_g); Z(P_{n-m}(\Sigma_g\setminus Q_m)))$-type terms, or a rigidity theorem forcing every homomorphism $P_m(\Sigma_g)\to P_n(\Sigma_g)$ lifting the identity to be geometric. A second gap: closed manifolds of dimension $\ge3$ with $\chi\neq0$ beyond even spheres are essentially untouched.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Rigidity of homomorphisms between braid/mapping class groups.** Chen's method for $S^2$ — show any section induces a homomorphism forced to be "canonical" by Thurston-type rigidity — is being pushed to $\Sigma_g$, $g\ge2$. *(frontier — verify)*
 - **The Gonçalves–Guaschi program** (São Paulo / Caen) continues on non-orientable surfaces and on the generalized sequence for mixed braid groups $B_{n,m}$.
 - **Smooth and holomorphic variants.** Salter–Tshishiku-style non-realizability arguments are applied to ask whether sections of $p_{n,m}$ can be taken smooth in the fibre-preserving sense, and whether the algebraic/holomorphic section problem over $\mathcal{M}_{0,n}$ has extra obstructions.
 - **Arithmetic analogue.** $F_n(\mathbb{C})/\Sigma_n$ is $\mathcal{M}_{0,n+3}$-adjacent, so the topological question sits beside Grothendieck's anabelian section conjecture; techniques traffic in both directions. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Darné et al. (2025) on *When the Lower Central Series Stops: A Comprehensive Study for Braid Groups and Their Relatives* ([DOI](https://doi.org/10.1090/memo/1563)).
 
 ## 8. Future Work
 
@@ -106,18 +109,19 @@ Here the topological problem is *equivalent* to the algebraic one — does (FN) 
 
 ## 9. Key References
 
-- **[Foundational]** E. Fadell, L. Neuwirth. *Configuration spaces.* Mathematica Scandinavica 10 (1962), 111–118.
-- **[Foundational]** E. Fadell. *Homotopy groups of configuration spaces and the string problem of Dirac.* Duke Mathematical Journal 29 (1962), 231–242.
-- **[Foundational]** J. Birman. *On braid groups.* Communications on Pure and Applied Mathematics 22 (1969), 41–72.
-- **[Foundational]** C. H. Goldberg. *An exact sequence of braid groups.* Mathematica Scandinavica 33 (1973), 69–82.
-- **[Survey]** E. Fadell, S. Husseini. *Geometry and Topology of Configuration Spaces.* Springer Monographs in Mathematics, Springer, 2001.
-- **[SOTA]** D. L. Gonçalves, J. Guaschi. *On the structure of surface pure braid groups.* Journal of Pure and Applied Algebra, 2004.
-- **[SOTA]** D. L. Gonçalves, J. Guaschi. *The braid groups of the projective plane.* Algebraic & Geometric Topology 4 (2004), 757–780.
+- **[Foundational]** E. Fadell, L. Neuwirth. *Configuration spaces.* Mathematica Scandinavica 10 (1962), 111–118. [DOI](https://doi.org/10.7146/math.scand.a-10517)
+- **[Foundational]** E. Fadell. *Homotopy groups of configuration spaces and the string problem of Dirac.* Duke Mathematical Journal 29 (1962), 231–242. [DOI](https://doi.org/10.1215/s0012-7094-62-02924-1)
+- **[Foundational]** J. Birman. *On braid groups.* Communications on Pure and Applied Mathematics 22 (1969), 41–72. [DOI](https://doi.org/10.1002/cpa.3160220104)
+- **[Foundational]** C. H. Goldberg. *An exact sequence of braid groups.* Mathematica Scandinavica 33 (1973), 69–82. [DOI](https://doi.org/10.7146/math.scand.a-11472)
+- **[Survey]** E. Fadell, S. Husseini. *Geometry and Topology of Configuration Spaces.* Springer Monographs in Mathematics, Springer, 2001. [DOI](https://doi.org/10.1007/978-3-642-56446-8)
+- **[SOTA]** D. L. Gonçalves, J. Guaschi. *On the structure of surface pure braid groups.* Journal of Pure and Applied Algebra, 2004. [DOI](https://doi.org/10.1016/s0022-4049(02)00309-2)
+- **[SOTA]** D. L. Gonçalves, J. Guaschi. *The braid groups of the projective plane.* Algebraic & Geometric Topology 4 (2004), 757–780. [DOI](https://doi.org/10.2140/agt.2004.4.757)
 - **[SOTA]** D. L. Gonçalves, J. Guaschi. *The braid group $B_{n,m}(S^2)$ and the generalised Fadell–Neuwirth short exact sequence.* Journal of Knot Theory and Its Ramifications, 2005.
 - **[SOTA]** D. L. Gonçalves, J. Guaschi. *The Fadell–Neuwirth short exact sequence for non-orientable surfaces.* Journal of Pure and Applied Algebra 214 (2010), 667–677.
-- **[SOTA / Recent]** L. Chen. *Section problems for configurations of points on the Riemann sphere.* Algebraic & Geometric Topology 20 (2020), 3047–3082.
-- **[Recent]** N. Salter, B. Tshishiku. *On the non-realizability of braid groups by diffeomorphisms.* Geometry & Topology 20 (2016), 3057–3086.
-- **[Context]** J. Stix. *Rational Points and Arithmetic of Fundamental Groups.* Lecture Notes in Mathematics 2054, Springer, 2013.
+- **[SOTA / Recent]** L. Chen. *Section problems for configurations of points on the Riemann sphere.* Algebraic & Geometric Topology 20 (2020), 3047–3082. [DOI](https://doi.org/10.2140/agt.2020.20.3047)
+- **[Recent]** N. Salter, B. Tshishiku. *On the non-realizability of braid groups by diffeomorphisms.* Geometry & Topology 20 (2016), 3057–3086. [DOI](https://doi.org/10.1112/blms/bdw016)
+- **[Context]** J. Stix. *Rational Points and Arithmetic of Fundamental Groups.* Lecture Notes in Mathematics 2054, Springer, 2013. [DOI](https://doi.org/10.1007/978-3-642-30674-7)
+- **[SOTA]** Jacques Darné, Martin Palmer, Arthur Soulié. *When the Lower Central Series Stops: A Comprehensive Study for Braid Groups and Their Relatives.* 2025. — [DOI](https://doi.org/10.1090/memo/1563)
 
 ## 10. Worked Example / Concrete Special Case
 

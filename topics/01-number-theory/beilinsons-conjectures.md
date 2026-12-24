@@ -4,10 +4,11 @@ title: "Beilinson's Conjectures"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Beilinson's Conjectures
@@ -99,8 +100,8 @@ Leading experts suggest a few key strategies for the future:
 - **[Foundational]** Beilinson, A. A. *Higher regulators and values of L-functions*. Current Problems in Mathematics, Vol. 24, 181–238, Itogi Nauki i Tekhniki, Akad. Nauk SSSR, Moscow, 1984. [DOI](https://doi.org/10.1007/bf02105861)
 - **[Foundational]** Bloch, S. *Higher regulators, algebraic $K$-theory, and zeta functions of elliptic curves*. CRM Monograph Series, Vol. 11, American Mathematical Society, 2000.
 - **[Survey]** Rapoport, M., Schappacher, N., Schneider, P. (Eds.). *Beilinson's Conjectures on Special Values of L-Functions*. Perspectives in Mathematics, Vol. 4, Academic Press, 1988.
-- **[SOTA / Recent]** Goncharov, A. B. *Multiple polylogarithms and mixed Tate motives*. Annals of Mathematics, 154(2), 397-440, 2001.
-- **[SOTA / Recent]** Kings, G. *The Tamagawa number conjecture for CM elliptic curves*. Inventiones Mathematicae, 139, 103-142, 1999.
+- **[SOTA / Recent]** Goncharov, A. B. *Multiple polylogarithms and mixed Tate motives*. Annals of Mathematics, 154(2), 397-440, 2001. [arXiv:math/0103059](https://arxiv.org/abs/math/0103059)
+- **[SOTA / Recent]** Kings, G. *The Tamagawa number conjecture for CM elliptic curves*. Inventiones Mathematicae, 139, 103-142, 1999. [DOI](https://doi.org/10.1007/s002220000115)
 
 ## 10. Worked Example / Concrete Special Case
 

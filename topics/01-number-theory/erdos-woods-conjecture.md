@@ -4,10 +4,11 @@ title: "Erdos-Woods Conjecture"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Erdős–Woods Conjecture
@@ -103,8 +104,8 @@ for some fixed $k$. Everything else in the argument (§2) is elementary. Since $
 - **[SOTA / Recent]** D. L. Dowe. *On the existence of sequences of co-prime pairs of integers.* Journal of the Australian Mathematical Society (Series A) **47** (1989), 84–89. [DOI](https://doi.org/10.1017/s1446788700031220)
 - **[SOTA / Recent]** R. Balasubramanian, M. Langevin, T. N. Shorey, M. Waldschmidt. *On the maximal length of two sequences of integers in arithmetic progressions with the same prime divisors.* Monatshefte für Mathematik **121** (1996), 295–307. [DOI](https://doi.org/10.1007/bf01308722)
 - **[SOTA / Recent]** P. Cégielski, F. Heroult, D. Richard. *On the amplitude of intervals of natural numbers whose every element has a common prime divisor with at least an extremity.* Theoretical Computer Science **303** (2003), 53–62. [DOI](https://doi.org/10.1016/s0304-3975(02)00444-9)
-- **[Survey]** R. K. Guy. *Unsolved Problems in Number Theory*, 3rd edition, Springer, 2004 — problem **B29**.
-- **[Survey]** T. N. Shorey, R. Tijdeman. *Exponential Diophantine Equations.* Cambridge Tracts in Mathematics 87, Cambridge University Press, 1986.
+- **[Survey]** R. K. Guy. *Unsolved Problems in Number Theory*, 3rd edition, Springer, 2004 — problem **B29** — [DOI](https://doi.org/10.1017/s0025557200178817)
+- **[Survey]** T. N. Shorey, R. Tijdeman. *Exponential Diophantine Equations.* Cambridge Tracts in Mathematics 87, Cambridge University Press, 1986. [DOI](https://doi.org/10.1017/cbo9780511566042)
 
 ## 10. Worked Example / Concrete Special Case
 

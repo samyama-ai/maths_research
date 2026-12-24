@@ -4,10 +4,11 @@ title: "Rota Basis Conjecture"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Rota Basis Conjecture
@@ -106,22 +107,22 @@ Institutions with sustained activity: Waterloo (Geelen), Birkbeck/UCL (Pokrovski
 
 ## 9. Key References
 
-- **[Foundational]** Rosa Huang and Gian-Carlo Rota. *On the relations of various conjectures on Latin squares and straightening coefficients.* Discrete Mathematics, 128:225–236, 1994.
-- **[Foundational]** Noga Alon and Michael Tarsi. *Colorings and orientations of graphs.* Combinatorica, 12:125–134, 1992.
+- **[Foundational]** Rosa Huang and Gian-Carlo Rota. *On the relations of various conjectures on Latin squares and straightening coefficients.* Discrete Mathematics, 128:225–236, 1994. [DOI](https://doi.org/10.1016/0012-365x(94)90114-7)
+- **[Foundational]** Noga Alon and Michael Tarsi. *Colorings and orientations of graphs.* Combinatorica, 12:125–134, 1992. [DOI](https://doi.org/10.1007/bf01204715)
 - **[Foundational]** Marcel Wild. *On Rota's problem about $n$ bases in a rank $n$ matroid.* Advances in Mathematics, 108:336–345, 1994.
-- **[Partial]** Wendy Chan. *An exchange property of matroid.* Discrete Mathematics, 146:299–302, 1995.
+- **[Partial]** Wendy Chan. *An exchange property of matroid.* Discrete Mathematics, 146:299–302, 1995. [DOI](https://doi.org/10.1016/0012-365x(94)00071-3)
 - **[Partial]** Arthur A. Drisko. *On the number of even and odd Latin squares of order $p+1$.* Advances in Mathematics, 128:20–35, 1997.
 - **[Partial]** Shmuel Onn. *A colorful determinantal identity, a conjecture of Rota, and Latin squares.* American Mathematical Monthly, 104:156–159, 1997.
-- **[Partial]** David G. Glynn. *The conjectures of Alon–Tarsi and Rota in dimension prime minus one.* SIAM Journal on Discrete Mathematics, 24:394–399, 2010.
-- **[Partial]** Jim Geelen and Peter J. Humphries. *Rota's basis conjecture for paving matroids.* SIAM Journal on Discrete Mathematics, 20:1042–1045, 2006.
+- **[Partial]** David G. Glynn. *The conjectures of Alon–Tarsi and Rota in dimension prime minus one.* SIAM Journal on Discrete Mathematics, 24:394–399, 2010. [DOI](https://doi.org/10.1137/090773751)
+- **[Partial]** Jim Geelen and Peter J. Humphries. *Rota's basis conjecture for paving matroids.* SIAM Journal on Discrete Mathematics, 20:1042–1045, 2006. [DOI](https://doi.org/10.1137/060655596)
 - **[Partial]** Jim Geelen and Kerri Webb. *On Rota's basis conjecture.* SIAM Journal on Discrete Mathematics, 21:802–804, 2007.
-- **[SOTA]** Shuxing Dong and Jim Geelen. *Improved bounds for Rota's basis conjecture.* Combinatorica, 39:265–272, 2019.
+- **[SOTA]** Shuxing Dong and Jim Geelen. *Improved bounds for Rota's basis conjecture.* Combinatorica, 39:265–272, 2019. [DOI](https://doi.org/10.1007/s00493-018-3859-1)
 - **[SOTA]** Matija Bucić, Matthew Kwan, Alexey Pokrovskiy and Benny Sudakov. *Halfway to Rota's basis conjecture.* International Mathematics Research Notices, 2020.
-- **[SOTA]** Alexey Pokrovskiy. *Rota's basis conjecture holds asymptotically.* arXiv:2008.06045, 2020.
-- **[Related]** Guus P. Bollen and Jan Draisma. *An online version of Rota's basis conjecture.* Journal of Algebraic Combinatorics, 41:1001–1012, 2015.
-- **[Survey]** Douglas S. Stones and Ian M. Wanless. *How not to prove the Alon–Tarsi conjecture.* Nagoya Mathematical Journal, 205:1–24, 2012.
+- **[SOTA]** Alexey Pokrovskiy. *Rota's basis conjecture holds asymptotically.* arXiv:2008.06045, 2020. [DOI](https://doi.org/10.1090/proc/16581)
+- **[Related]** Guus P. Bollen and Jan Draisma. *An online version of Rota's basis conjecture.* Journal of Algebraic Combinatorics, 41:1001–1012, 2015. [DOI](https://doi.org/10.1007/s10801-014-0562-1)
+- **[Survey]** Douglas S. Stones and Ian M. Wanless. *How not to prove the Alon–Tarsi conjecture.* Nagoya Mathematical Journal, 205:1–24, 2012. [DOI](https://doi.org/10.1215/00277630-1543769)
 - **[Survey]** Timothy Y. Chow et al. *Polymath 12: Rota's Basis Conjecture.* Polymath project wiki and blog, 2017.
-- **[Textbook]** James Oxley. *Matroid Theory.* 2nd edition, Oxford University Press, 2011.
+- **[Textbook]** James Oxley. *Matroid Theory.* 2nd edition, Oxford University Press, 2011. [DOI](https://doi.org/10.1093/acprof:oso/9780198566946.001.0001)
 
 ## 10. Worked Example / Concrete Special Case
 

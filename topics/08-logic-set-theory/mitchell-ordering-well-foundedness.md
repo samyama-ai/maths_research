@@ -4,10 +4,11 @@ title: "Mitchell Ordering Well Foundedness"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Mitchell Ordering Well Foundedness
@@ -85,12 +86,14 @@ The exact missing step: given a putative chain $E_{n+1} \in \mathrm{Ult}(V,E_n)$
 
 Both require a notion of "seed rank" for long extenders that is not moved upward by the very embedding indexing the next step. At rank-to-rank, $j$ maps the critical sequence cofinally into $\lambda$, so every candidate rank is self-referentially unstable.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Ultrapower Axiom school (Goldberg and collaborators, Berkeley/UC Irvine circle).** The Ketonen order gives a *well-order* of countably complete ultrafilters under UA and yields linearity of $\lhd$ on normal measures. Extending Ketonen-style comparison to long extenders is an active line; the analysis of $I0$-level embeddings under UA is the natural test case. *(frontier — verify)*
 - **Structure theory of the order on measures (Ben-Neria, Hebrew University; Benhamou, Gitik and the Tel Aviv/Rutgers group).** Precise realizability results for $\lhd$ on normal and non-normal ultrafilters, and interaction with Prikry-type forcing and Tukey/Galvin properties. These settle what orders *can* occur below strong cardinals. *(frontier — verify)*
 - **Very large cardinal combinatorics (rank-into-rank groups in Torino, Vienna, Münster).** Study of the algebra of elementary embeddings $V_\lambda \to V_\lambda$ (Laver tables, critical-sequence structure) as a possible source of an explicit descending chain.
 - **Inner model theory past superstrongs (Münster/Steel/Schindler programmes).** Any comparison theory for long-extender models would immediately bear on well-foundedness; progress here is regarded as a prerequisite by many practitioners.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hayut et al. (2024) on *The gluing property* ([DOI](https://doi.org/10.1142/s0219061324500302)).
 
 ## 8. Future Work
 
@@ -102,16 +105,17 @@ Both require a notion of "seed rank" for long extenders that is not moved upward
 
 ## 9. Key References
 
-- **[Foundational]** William J. Mitchell. *Sets constructible from sequences of ultrafilters.* The Journal of Symbolic Logic, 39(1):57–66, 1974.
-- **[Foundational]** William J. Mitchell. *Sets constructed from sequences of measures: revisited.* The Journal of Symbolic Logic, 48(3):600–609, 1983.
+- **[Foundational]** William J. Mitchell. *Sets constructible from sequences of ultrafilters.* The Journal of Symbolic Logic, 39(1):57–66, 1974. [DOI](https://doi.org/10.2307/2272343)
+- **[Foundational]** William J. Mitchell. *Sets constructed from sequences of measures: revisited.* The Journal of Symbolic Logic, 48(3):600–609, 1983. [DOI](https://doi.org/10.2307/2273452)
 - **[Structure]** Stewart Baldwin. *The $\lhd$-ordering on normal ultrafilters.* The Journal of Symbolic Logic, 51(4):936–952, 1986.
-- **[SOTA]** John R. Steel. *The well-foundedness of the Mitchell order.* The Journal of Symbolic Logic, 58(3):931–940, 1993.
-- **[SOTA]** Itay Neeman. *The Mitchell order below rank-to-rank.* The Journal of Symbolic Logic, 69(4):1143–1162, 2004.
-- **[Recent]** Omer Ben-Neria. *The structure of the Mitchell order — II.* Annals of Pure and Applied Logic, 166(12):1407–1432, 2015.
-- **[Recent]** Omer Ben-Neria. *The structure of the Mitchell order — I.* Israel Journal of Mathematics, 214:945–982, 2016.
-- **[Recent]** Gabriel Goldberg. *The Ultrapower Axiom.* De Gruyter (Series in Logic and Its Applications), 2022.
+- **[SOTA]** John R. Steel. *The well-foundedness of the Mitchell order.* The Journal of Symbolic Logic, 58(3):931–940, 1993. [DOI](https://doi.org/10.2307/2275105)
+- **[SOTA]** Itay Neeman. *The Mitchell order below rank-to-rank.* The Journal of Symbolic Logic, 69(4):1143–1162, 2004. [DOI](https://doi.org/10.2178/jsl/1102022215)
+- **[Recent]** Omer Ben-Neria. *The structure of the Mitchell order — II.* Annals of Pure and Applied Logic, 166(12):1407–1432, 2015 — [DOI](https://doi.org/10.1016/j.apal.2015.08.003)
+- **[Recent]** Omer Ben-Neria. *The structure of the Mitchell order — I.* Israel Journal of Mathematics, 214:945–982, 2016 — [DOI](https://doi.org/10.1007/s11856-016-1368-8)
+- **[Recent]** Gabriel Goldberg. *The Ultrapower Axiom.* De Gruyter (Series in Logic and Its Applications), 2022. [DOI](https://doi.org/10.1515/9783110719734)
 - **[Survey / Text]** Akihiro Kanamori. *The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings.* Springer, 2nd edition, 2003.
-- **[Survey]** William J. Mitchell. *Beginning inner model theory.* In *Handbook of Set Theory* (Foreman, Kanamori, eds.), Springer, 2010, pp. 1449–1495.
+- **[Survey]** William J. Mitchell. *Beginning inner model theory.* In *Handbook of Set Theory* (Foreman, Kanamori, eds.), Springer, 2010, pp. 1449–1495. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_18)
+- **[SOTA]** Yair Hayut, Alejandro Poveda. *The gluing property.* 2024. — [DOI](https://doi.org/10.1142/s0219061324500302)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Fundamental Lemma of the Langlands Program"
 topic: 01-number-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Fundamental Lemma of the Langlands Program
@@ -78,12 +79,14 @@ Ngô closed this gap by moving from $\mathbb{Q}_p$ to the function field $\mathb
 
 Today, the "gap" in the broader field involves extending this geometric bridge to more singular trace formulas and varying types of spherical spaces that resist immediate globalization via the Hitchin fibration.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 With the classical Fundamental Lemma solved, modern research focuses on adapting Ngô's geometric machinery to generalizations required for further breakthroughs in the Langlands Program:
 - **Arithmetic Fundamental Lemma (AFL):** Proposed by Wei Zhang, it equates derivatives of orbital integrals to intersection numbers of algebraic cycles on Shimura varieties (crucial for the Gross-Zagier generalizations). Establishing the AFL for higher-dimensional unitary groups remains an active frontier. *(frontier — verify)*
 - **Relative Trace Formulas (RTF):** Establishing Fundamental Lemmas for symmetric spaces (e.g., Jacquet-Rallis, Guo-Jacquet) to prove functorialities extending beyond standard endoscopy.
 - **Categorical Fundamental Lemma:** Led by Bezrukavnikov, Yun, and Nadler, researchers are categorifying the lemma, lifting the numerical equality of integrals to an explicit equivalence of categories of perverse sheaves, fitting the result naturally into the Geometric Langlands correspondence.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Leslie (2025) on *The endoscopic fundamental lemma for unitary Friedberg--Jacquet periods* ([DOI](https://doi.org/10.4007/annals.2025.201.3.1)); and Adams et al. (2026) on *Discrete series L-packets for real reductive groups* ([DOI](https://doi.org/10.2140/ent.2026.5.141)).
 
 ## 8. Future Work
 
@@ -99,6 +102,8 @@ Leading specialists, including Arthur, Ngô, and Wei Zhang, identify several cri
 - **[SOTA / Recent]** Ngô, B. C. *Le lemme fondamental pour les algèbres de Lie.* Publications Mathématiques de l'IHÉS, 2010. [DOI](https://doi.org/10.1007/s10240-010-0026-7)
 - **[Survey]** Nadler, D. *The Geometric Nature of the Fundamental Lemma.* Bulletin of the American Mathematical Society, 2012. [DOI](https://doi.org/10.1090/s0273-0979-2011-01342-8)
 - **[Survey]** Hales, T. C. *On the fundamental lemma for standard endoscopy: reduction to unit elements.* Canadian Journal of Mathematics, 1995. [DOI](https://doi.org/10.4153/cjm-1995-051-5)
+- **[SOTA]** Spencer Leslie. *The endoscopic fundamental lemma for unitary Friedberg--Jacquet periods.* 2025. — [DOI](https://doi.org/10.4007/annals.2025.201.3.1)
+- **[SOTA]** Jeffrey Adams, Tasho Kaletha. *Discrete series L-packets for real reductive groups.* 2026. — [DOI](https://doi.org/10.2140/ent.2026.5.141)
 
 ## 10. Worked Example / Concrete Special Case
 

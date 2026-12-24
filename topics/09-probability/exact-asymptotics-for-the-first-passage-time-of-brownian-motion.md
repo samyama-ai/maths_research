@@ -4,10 +4,11 @@ title: "Exact Asymptotics for the First Passage Time of Brownian Motion"
 topic: 09-probability
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Exact Asymptotics for the First Passage Time of Brownian Motion
@@ -126,8 +127,8 @@ Leading mathematicians working in probability and stochastic analysis outline se
 ## 9. Key References
 
 - **[Foundational]** Novikov, A. A. *On stopping times of a Wiener process.* Theory of Probability & Its Applications, 1971.
-- **[Foundational]** Uchiyama, K. *Brownian first exit from and sojourn over one sided moving boundary.* Zeitschrift für Wahrscheinlichkeitstheorie und Verwandte Gebiete, 1980.
-- **[Survey]** Aurzada, F., and Simon, T. *Persistence probabilities and exponents.* Lévy Matters V, Springer, 2015.
+- **[Foundational]** Uchiyama, K. *Brownian first exit from and sojourn over one sided moving boundary.* Zeitschrift für Wahrscheinlichkeitstheorie und Verwandte Gebiete, 1980. [DOI](https://doi.org/10.1007/bf00535355)
+- **[Survey]** Aurzada, F., and Simon, T. *Persistence probabilities and exponents.* Lévy Matters V, Springer, 2015. [DOI](https://doi.org/10.1007/978-3-319-23138-9_3)
 - **[SOTA / Recent]** Denisov, D., and Wachtel, V. *Exact asymptotics for the first passage time of random walks and Brownian motion to a moving boundary.* Journal of the European Mathematical Society, 2021.
 
 ## 10. Worked Example / Concrete Special Case

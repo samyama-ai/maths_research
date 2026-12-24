@@ -4,10 +4,11 @@ title: "Invariant Subspace Problem"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Invariant Subspace Problem
@@ -97,7 +98,7 @@ The precise gap is a single residual class:
 $$\mathcal{R} = \{T \in \mathcal{B}(H) : T \text{ injective, dense range, } \sigma_p(T)=\sigma_p(T^*)=\emptyset,\ \sigma(T) \text{ connected and thin},\ \{T\}' \cap \mathcal{K}(H) = \{0\}\},$$
 with the quasinilpotent subfamily $\sigma(T)=\{0\}$ as its hard core. Crossing the gap means either (a) producing a Hilbert-space mechanism that manufactures a non-cyclic vector from boundedness alone — no such mechanism is known, and it must fail on $\ell^1$ — or (b) porting a Read-type orbit construction into $\ell^2$, which requires simultaneously controlling $\|T^n\|$ and the mutual angles of orbit vectors under a Euclidean norm.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Enflo's 2023 preprint** *On the invariant subspace problem in Hilbert spaces* (arXiv:2305.15442) claims every bounded operator on a separable Hilbert space has a nontrivial closed invariant subspace, via a minimal-vector / approximation argument. It remains unrefereed and unverified by the community; specialists have not endorsed it. *(frontier — verify)*
 - **Minimal / extremal vectors.** Ansari–Enflo (1998) introduced backward minimal vectors; Chalendar, Partington and collaborators (Lyon, Leeds) continue to develop them as a constructive route to invariant subspaces for classes of operators.
@@ -105,6 +106,8 @@ with the quasinilpotent subfamily $\sigma(T)=\{0\}$ as its hard core. Crossing t
 - **Hyperinvariant subspaces and free probability.** Haagerup–Schultz subspaces for operators in a $\mathrm{II}_1$ factor give invariant subspaces for every operator affiliated to a finite von Neumann algebra with non-degenerate Brown measure — a positive answer in a tracial, non-$\mathcal{B}(H)$ setting.
 - **Reflexive Banach spaces.** Whether a counterexample exists on a reflexive space (e.g. $\ell^p$, $1<p<\infty$) is actively pursued and widely considered strictly easier than the Hilbert case.
 - **Composition and Toeplitz operators.** Concrete classes on $H^2(\mathbb{D})$ (composition operators, Toeplitz operators with continuous symbol) continue to yield complete lattice descriptions, feeding intuition.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Sampat (2024) on *Shift-Cyclicity in Analytic Function Spaces* ([DOI](https://doi.org/10.1007/978-3-032-16356-1_74)); and Grivaux et al. (2026) on *Generic properties of ℓp-contractions and similar operator topologies* ([DOI](https://doi.org/10.1007/s11856-026-2901-z)).
 
 ## 8. Future Work
 
@@ -123,17 +126,19 @@ with the quasinilpotent subfamily $\sigma(T)=\{0\}$ as its hard core. Crossing t
 - **[Foundational]** Michaels, A. J. *Hilden's simple proof of Lomonosov's invariant subspace theorem.* Advances in Mathematics 25 (1977), 56–58. [DOI](https://doi.org/10.1016/0001-8708(77)90089-5)
 - **[Foundational]** Brown, S. W. *Some invariant subspaces for subnormal operators.* Integral Equations and Operator Theory 1 (1978), 310–333. [DOI](https://doi.org/10.1007/bf01682842)
 - **[Counterexample]** Enflo, P. *On the invariant subspace problem for Banach spaces.* Acta Mathematica 158 (1987), 213–313. [DOI](https://doi.org/10.1007/bf02392260)
-- **[Counterexample]** Read, C. J. *A solution to the invariant subspace problem.* Bulletin of the London Mathematical Society 16 (1984), 337–401.
+- **[Counterexample]** Read, C. J. *A solution to the invariant subspace problem.* Bulletin of the London Mathematical Society 16 (1984), 337–401. [DOI](https://doi.org/10.1112/blms/16.4.337)
 - **[Counterexample]** Read, C. J. *A solution to the invariant subspace problem on the space $l_1$.* Bulletin of the London Mathematical Society 17 (1985), 305–317. [DOI](https://doi.org/10.1112/blms/17.4.305)
 - **[Counterexample]** Read, C. J. *Quasinilpotent operators and the invariant subspace problem.* Journal of the London Mathematical Society 56 (1997), 595–606. [DOI](https://doi.org/10.1112/s0024610797005486)
 - **[SOTA]** Brown, S., Chevreau, B., Pearcy, C. *On the structure of contraction operators. I.* Journal of Functional Analysis 76 (1988), 30–55. [DOI](https://doi.org/10.1016/0022-1236(88)90046-8)
 - **[SOTA]** Argyros, S. A., Haydon, R. G. *A hereditarily indecomposable $\mathcal{L}_\infty$-space that solves the scalar-plus-compact problem.* Acta Mathematica 206 (2011), 1–54. [DOI](https://doi.org/10.1007/s11511-011-0058-y)
 - **[SOTA]** Ansari, S., Enflo, P. *Extremal vectors and invariant subspaces.* Transactions of the American Mathematical Society 350 (1998), 539–558. [DOI](https://doi.org/10.1090/s0002-9947-98-01865-0)
 - **[SOTA]** Grivaux, S., Roginskaya, M. *A general approach to Read's type constructions of operators without non-trivial invariant subspaces.* Proceedings of the London Mathematical Society 109 (2014), 596–652. [DOI](https://doi.org/10.1112/plms/pdu012)
-- **[Survey / Book]** Radjavi, H., Rosenthal, P. *Invariant Subspaces.* Springer-Verlag, 1973; 2nd ed. Dover, 2003.
+- **[Survey / Book]** Radjavi, H., Rosenthal, P. *Invariant Subspaces.* Springer-Verlag, 1973; 2nd ed. Dover, 2003. [DOI](https://doi.org/10.1007/978-1-4612-2064-0_1)
 - **[Survey / Book]** Beauzamy, B. *Introduction to Operator Theory and Invariant Subspaces.* North-Holland, 1988. [DOI](https://doi.org/10.1016/s0924-6509(08)x7031-x)
-- **[Survey / Book]** Chalendar, I., Partington, J. R. *Modern Approaches to the Invariant-Subspace Problem.* Cambridge University Press, 2011.
+- **[Survey / Book]** Chalendar, I., Partington, J. R. *Modern Approaches to the Invariant-Subspace Problem.* Cambridge University Press, 2011. [DOI](https://doi.org/10.1017/cbo9780511862434)
 - **[Frontier — verify]** Enflo, P. *On the invariant subspace problem in Hilbert spaces.* arXiv:2305.15442 (2023). Unrefereed.
+- **[SOTA]** Jeet Sampat. *Shift-Cyclicity in Analytic Function Spaces.* 2024. — [DOI](https://doi.org/10.1007/978-3-032-16356-1_74)
+- **[SOTA]** Sophie Grivaux, Étienne Matheron, Quentin Menet. *Generic properties of ℓp-contractions and similar operator topologies.* 2026. — [DOI](https://doi.org/10.1007/s11856-026-2901-z)
 
 ## 10. Worked Example / Concrete Special Case
 

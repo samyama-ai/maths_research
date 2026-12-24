@@ -4,10 +4,11 @@ title: "Prikry Forcing Generalization"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Prikry Forcing Generalization
@@ -78,13 +79,15 @@ $\mathbb{1}\Vdash\check\kappa=\check\nu^{+}$ for a fixed singular $\nu$, the tri
 
 Proven: an axiomatic class ($\Sigma$-Prikry) closed under $\kappa^{+}$-length iterations covering all known $\mathrm{cf}=\omega$ constructions, plus optimal consistency-strength calibrations for cofinality change. Sought: (a) an analogue where $\omega$ is replaced by an uncountable regular $\lambda$ — precisely, an axiom implying PP that is preserved at $\le^{*}$-limits of length $<\lambda$ and closed under iteration; and (b) a representation theorem replacing the consistency-strength lower bounds by an actual generic-extension decomposition. The exact step in (a) is a **limit-amalgamation lemma**: given a $\le^{*}$-decreasing sequence $\langle p_\alpha:\alpha<\delta\rangle$, $\delta<\lambda$, produce $p_\delta\le^{*}p_\alpha$ for all $\alpha$ using only the axioms — currently possible only via an externally supplied Mitchell tower. The exact step in (b) is to prove that the generic object of an arbitrary such extension satisfies a diagonalization criterion over a definable inner model.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Tel Aviv / Bar-Ilan / Jerusalem (Gitik, Rinot, Ben-Neria, Hayut).** Extending $\Sigma$-Prikry to non-$\omega$ cofinality and to $\kappa$ not a successor of a singular; combining with reflection and stationary-set-splitting principles. *(frontier — verify)*
 - **Poveda (Harvard/Hebrew University) and Sinapova (Rutgers).** Iteration schemes of length $>\kappa^{+}$ and "$\Sigma$-Prikry with collapses" applied to compactness at $\aleph_{\omega+1}$: tree property, failure of approachability, and stationary reflection simultaneously with $\neg$SCH. *(frontier — verify)*
 - **Merimovich and collaborators.** Extender-based Radin/Magidor hybrids as candidate uncountable-cofinality instances of a future framework.
 - **Inner-model side (Schindler, Steel school).** Covering-type theorems for extender models aimed at the converse direction.
 - **Set-theoretic geology / generic-multiverse reformulation.** Asking whether $V$ is a Prikry-type extension of a ground model is a mantle/ground-model definability question; the Fuchs–Hamkins–Reitz ground-model definability theorem makes the question first-order expressible. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Benhamou et al. (2026) on *Stationary reflection and the failure of SCH at ℵ_{𝜔₁}* ([DOI](https://doi.org/10.1090/tran/9801)); and Hayut (2026) on *Prikry type forcings and the Bukovský-Dehornoy phenomena* ([DOI](https://doi.org/10.1007/s00153-026-01042-2)).
 
 ## 8. Future Work
 
@@ -97,23 +100,25 @@ Proven: an axiomatic class ($\Sigma$-Prikry) closed under $\kappa^{+}$-length it
 ## 9. Key References
 
 - **[Foundational]** K. Prikry. *Changing measurable into accessible cardinals.* Dissertationes Mathematicae 68 (1970), 5–52.
-- **[Foundational]** M. Magidor. *Changing cofinality of cardinals.* Fundamenta Mathematicae 99 (1978), 61–71.
-- **[Foundational]** A. R. D. Mathias. *On sequences generic in the sense of Prikry.* Journal of the Australian Mathematical Society 15 (1973), 409–414.
-- **[Foundational]** L. B. Radin. *Adding closed cofinal sequences to large cardinals.* Annals of Mathematical Logic 22 (1982), 243–261.
-- **[Foundational]** P. Dehornoy. *Iterated ultrapowers and Prikry forcing.* Annals of Mathematical Logic 15 (1978), 109–160.
-- **[Survey]** M. Gitik. *Prikry-type forcings.* In: M. Foreman, A. Kanamori (eds.), *Handbook of Set Theory*, Springer, 2010, pp. 1351–1447.
-- **[Foundational]** M. Gitik, M. Magidor. *The singular cardinal hypothesis revisited.* In: *Set Theory of the Continuum*, MSRI Publications 26, Springer, 1992, pp. 243–279.
-- **[Foundational]** M. Gitik. *Changing cofinalities and the nonstationary ideal.* Israel Journal of Mathematics 56 (1986), 280–314.
+- **[Foundational]** M. Magidor. *Changing cofinality of cardinals.* Fundamenta Mathematicae 99 (1978), 61–71. [DOI](https://doi.org/10.4064/fm-99-1-61-71)
+- **[Foundational]** A. R. D. Mathias. *On sequences generic in the sense of Prikry.* Journal of the Australian Mathematical Society 15 (1973), 409–414. [DOI](https://doi.org/10.1017/s1446788700028755)
+- **[Foundational]** L. B. Radin. *Adding closed cofinal sequences to large cardinals.* Annals of Mathematical Logic 22 (1982), 243–261. [DOI](https://doi.org/10.1016/0003-4843(82)90023-7)
+- **[Foundational]** P. Dehornoy. *Iterated ultrapowers and Prikry forcing.* Annals of Mathematical Logic 15 (1978), 109–160. [DOI](https://doi.org/10.1016/0003-4843(78)90018-9)
+- **[Survey]** M. Gitik. *Prikry-type forcings.* In: M. Foreman, A. Kanamori (eds.), *Handbook of Set Theory*, Springer, 2010, pp. 1351–1447. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_17)
+- **[Foundational]** M. Gitik, M. Magidor. *The singular cardinal hypothesis revisited.* In: *Set Theory of the Continuum*, MSRI Publications 26, Springer, 1992, pp. 243–279. [DOI](https://doi.org/10.1007/978-1-4613-9754-0_16)
+- **[Foundational]** M. Gitik. *Changing cofinalities and the nonstationary ideal.* Israel Journal of Mathematics 56 (1986), 280–314. [DOI](https://doi.org/10.1007/bf02782938)
 - **[SOTA / Recent]** A. Poveda, A. Rinot, D. Sinapova. *Sigma-Prikry forcing I: The axioms.* Canadian Journal of Mathematics 73 (2021), 1205–1238.
-- **[SOTA / Recent]** A. Poveda, A. Rinot, D. Sinapova. *Sigma-Prikry forcing II: Iteration scheme.* Journal of Mathematical Logic 22 (2022), no. 3.
+- **[SOTA / Recent]** A. Poveda, A. Rinot, D. Sinapova. *Sigma-Prikry forcing II: Iteration scheme.* Journal of Mathematical Logic 22 (2022), no. 3. [DOI](https://doi.org/10.1142/s0219061321500197)
 - **[SOTA / Recent]** A. Poveda, A. Rinot, D. Sinapova. *Sigma-Prikry forcing III: Down to $\aleph_\omega$.* Preprint/article in the Sigma-Prikry series, 2020–2023.
-- **[SOTA / Recent]** J. Cummings, S.-D. Friedman, M. Magidor, A. Rinot, D. Sinapova. *A framework for forcing constructions at successors of singular cardinals.* Transactions of the American Mathematical Society 369 (2017), 7405–7441.
-- **[Recent]** M. Gitik, A. Sharon. *On SCH and the approachability property.* Proceedings of the American Mathematical Society 136 (2008), 311–320.
-- **[Recent]** I. Neeman. *Aronszajn trees and failure of the singular cardinal hypothesis.* Journal of Mathematical Logic 9 (2009), 139–157.
+- **[SOTA / Recent]** J. Cummings, S.-D. Friedman, M. Magidor, A. Rinot, D. Sinapova. *A framework for forcing constructions at successors of singular cardinals.* Transactions of the American Mathematical Society 369 (2017), 7405–7441. [DOI](https://doi.org/10.1090/tran/6974)
+- **[Recent]** M. Gitik, A. Sharon. *On SCH and the approachability property.* Proceedings of the American Mathematical Society 136 (2008), 311–320. [DOI](https://doi.org/10.1090/s0002-9939-07-08716-3)
+- **[Recent]** I. Neeman. *Aronszajn trees and failure of the singular cardinal hypothesis.* Journal of Mathematical Logic 9 (2009), 139–157. [DOI](https://doi.org/10.1142/s021906130900080x)
 - **[Recent]** D. Sinapova. *The tree property and the failure of the singular cardinal hypothesis at $\aleph_{\omega^2}$.* Journal of Symbolic Logic 77 (2012), 934–946.
-- **[Recent]** C. Merimovich. *Extender-based Radin forcing.* Transactions of the American Mathematical Society 355 (2003), 1729–1772.
+- **[Recent]** C. Merimovich. *Extender-based Radin forcing.* Transactions of the American Mathematical Society 355 (2003), 1729–1772. [DOI](https://doi.org/10.1090/s0002-9947-03-03202-1)
 - **[Structural]** G. Fuchs. *A characterization of generalized Příkrý sequences.* Archive for Mathematical Logic 44 (2005), 935–971.
-- **[Background]** A. Dodd, R. Jensen. *The core model.* Annals of Mathematical Logic 20 (1981), 43–75.
+- **[Background]** A. Dodd, R. Jensen. *The core model.* Annals of Mathematical Logic 20 (1981), 43–75. [DOI](https://doi.org/10.1017/cbo9780511600586)
+- **[SOTA]** Tom Benhamou, Dima Sinapova. *Stationary reflection and the failure of SCH at ℵ_{𝜔₁}.* 2026. — [DOI](https://doi.org/10.1090/tran/9801)
+- **[SOTA]** Yair Hayut. *Prikry type forcings and the Bukovský-Dehornoy phenomena.* 2026. — [DOI](https://doi.org/10.1007/s00153-026-01042-2)
 
 ## 10. Worked Example / Concrete Special Case
 

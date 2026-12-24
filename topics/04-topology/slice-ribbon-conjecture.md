@@ -4,10 +4,11 @@ title: "Slice-Ribbon Conjecture"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Slice-Ribbon Conjecture
@@ -91,7 +92,7 @@ Proven cases are exactly those where $\Sigma_2(K)$ bounds a plumbing tree, so th
 
 The precise missing step: given a slice disk $D \subset B^4$ with $k$ index-$2$ critical points, produce an ambient isotopy reducing $k$ to $0$ — or produce a computable invariant $\iota(K)$ with $\iota(\text{ribbon}) = 0$ and $\iota(K) \ne 0$ for some slice $K$. Neither the "geometric cancellation" nor the "new invariant" branch has a working prototype.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Involutive and knot Floer obstructions for satellites.** The Dai–Kang–Mallick–Park–Stoffregen technique that killed the $(2,1)$-cable of $4_1$ is being applied to other cables and Whitehead doubles; the hope is a family where sliceness holds but ribbonness provably fails. No success yet. *(frontier — verify)*
 - **Zero-surgery homeomorphism candidates.** Manolescu–Piccirillo's construction produces knots $K$ with $S^3_0(K) \cong S^3_0(K')$ where $K'$ is slice; each is a potential counterexample to slice-ribbon or a source of exotic definite $4$-manifolds. Nakamura's trace-embedding criterion has eliminated several. *(frontier — verify)*
@@ -99,6 +100,8 @@ The precise missing step: given a slice disk $D \subset B^4$ with $k$ index-$2$ 
 - **Alternating and quasi-alternating knots.** The conjecture is open beyond 2-bridge; Greene's lattice-theoretic characterization of alternating links is the natural tool.
 - **Fibered knots.** Casson–Gordon's handlebody-extension criterion combined with Meier–Zupan's Dehn-surgery methods; the generalized square knot case is settled, general fibered case open.
 - Active groups: Boston College (Greene), Georgia Tech, MPIM Bonn, Zaragoza (Lecuona), KIAS/Seoul (Park, Kang), Indiana/Brandeis (Livingston, Cha collaborations).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Prisa et al. (2026) on *Turk’s head knots and links: A survey* ([DOI](https://doi.org/10.1016/j.exmath.2026.125777)); and Aceto et al. (2026) on *Surgeries on torus knots, rational balls, and cabling* ([DOI](https://doi.org/10.5802/aif.3772)).
 
 ## 8. Future Work
 
@@ -118,15 +121,17 @@ The precise missing step: given a slice disk $D \subset B^4$ with $k$ index-$2$ 
 - **[SOTA]** J. Greene and S. Jabuka. *The slice-ribbon conjecture for 3-stranded pretzel knots.* American Journal of Mathematics 133 (2011), 555–580. [DOI](https://doi.org/10.1353/ajm.2011.0022)
 - **[SOTA]** A. G. Lecuona. *On the slice-ribbon conjecture for Montesinos knots.* Transactions of the AMS 364 (2012), 233–285. [DOI](https://doi.org/10.1090/s0002-9947-2011-05385-7)
 - **[SOTA]** A. G. Lecuona. *On the slice-ribbon conjecture for pretzel knots.* Algebraic & Geometric Topology 15 (2015), 2133–2173. [DOI](https://doi.org/10.2140/agt.2015.15.2133)
-- **[SOTA / Recent]** I. Dai, S. Kang, A. Mallick, J. Park, M. Stoffregen. *The $(2,1)$-cable of the figure-eight knot is not smoothly slice.* arXiv:2207.14196, 2022.
-- **[SOTA / Recent]** C. Manolescu and L. Piccirillo. *From zero surgeries to candidates for exotic definite four-manifolds.* arXiv:2102.04391, 2021.
-- **[SOTA / Recent]** J. Meier and A. Zupan. *Generalized square knots and homotopy 4-spheres.* arXiv:1904.08527, 2019.
+- **[SOTA / Recent]** I. Dai, S. Kang, A. Mallick, J. Park, M. Stoffregen. *The $(2,1)$-cable of the figure-eight knot is not smoothly slice.* arXiv:2207.14187, 2022. [DOI](https://doi.org/10.1103/physrevb.107.054409)
+- **[SOTA / Recent]** C. Manolescu and L. Piccirillo. *From zero surgeries to candidates for exotic definite four-manifolds.* arXiv:2102.04391, 2021. [DOI](https://doi.org/10.1112/jlms.12800)
+- **[SOTA / Recent]** J. Meier and A. Zupan. *Generalized square knots and homotopy 4-spheres.* arXiv:1904.08527, 2019. [DOI](https://doi.org/10.4310/jdg/1668186788)
 - **[Recent]** R. E. Gompf, M. Scharlemann, A. Thompson. *Fibered knots and potential counterexamples to the Property 2R and slice-ribbon conjectures.* Geometry & Topology 14 (2010), 2305–2347. [DOI](https://doi.org/10.2140/gt.2010.14.2305)
 - **[Recent]** T. Abe, I. D. Jong, J. Luecke, J. Osoinach. *Infinitely many knots admitting the same integer surgery and a four-dimensional extension.* International Mathematics Research Notices (2015), 4699–4728. [DOI](https://doi.org/10.1093/imrn/rnv008)
 - **[Recent]** C. Herald, P. Kirk, C. Livingston. *Metabelian representations, twisted Alexander polynomials, knot slicing, and mutation.* Mathematische Zeitschrift 265 (2010), 925–949. [DOI](https://doi.org/10.1007/s00209-009-0548-1)
 - **[Survey]** R. Kirby (ed.). *Problems in low-dimensional topology.* AMS/IP Stud. Adv. Math. 2.2, 1997 (Problem 1.33). [DOI](https://doi.org/10.1090/amsip/002.2/02)
 - **[Survey]** C. Livingston and A. H. Moore. *KnotInfo: Table of Knot Invariants.* knotinfo.math.indiana.edu, accessed 2026.
 - **[Book]** J. C. Cha and K. H. Ko / see also D. Rolfsen, *Knots and Links*, Publish or Perish, 1976 (Ch. 8, ribbon and slice knots).
+- **[SOTA]** Alessio Di Prisa, Oğuz Şavk. *Turk’s head knots and links: A survey.* 2026. — [DOI](https://doi.org/10.1016/j.exmath.2026.125777)
+- **[SOTA]** Paolo Aceto, Marco Golla, et al.. *Surgeries on torus knots, rational balls, and cabling.* 2026. — [DOI](https://doi.org/10.5802/aif.3772)
 
 ## 10. Worked Example / Concrete Special Case
 

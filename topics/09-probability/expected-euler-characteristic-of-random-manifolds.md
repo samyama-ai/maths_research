@@ -4,10 +4,11 @@ title: "Expected Euler Characteristic of Random Manifolds"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Expected Euler Characteristic of Random Manifolds
@@ -92,7 +93,7 @@ The exact formula (Section 4, GKF) and the general question (Section 1) diverge 
 2. **From $\chi$ to $(b_0,\dots,b_N)$.** Everything proven concerns the alternating sum. The gap is a method that separates the Morse indices, i.e. computes $\mathbb{E}[\\#\{\text{critical points of index } i,\ f\ge u\}]$ with error small enough to pin $\mathbb{E}[b_i]$ rather than bound it. Nicolaescu's index densities give $\mathbb{E}$ of critical counts, but Morse inequalities lose the sharp constants.
 3. **Constants versus orders.** Random algebraic and band-limited models are known to $\Theta(d^{n/2})$ or $\Theta(\ell^n)$ order with existence of the limiting constant; evaluating that constant — or even proving it is irrational/transcendental — is entirely open.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Stanford / Technion school (Taylor, Adler and collaborators).** Extensions of the GKF to non-constant-variance fields and to Gaussian fields on infinite-dimensional or shape spaces; applications to post-selection inference. *(frontier — verify)*
 - **Nodal geometry (Sarnak, Wigman, Canzani, Beliaev).** Sharpening the Nazarov–Sodin framework to obtain fluctuation results for numbers of components and for topology types of nodal sets of monochromatic waves; numerical estimation of $c_{NS}$.
@@ -100,6 +101,8 @@ The exact formula (Section 4, GKF) and the general question (Section 1) diverge 
 - **Random matrices and landscape complexity (Fyodorov, Auffinger, Ben Arous, Subag).** Kac–Rice with large-deviation asymptotics of $\mathbb{E}|\det(\text{GOE}-u)|$ to count critical points of spin-glass Hamiltonians on the sphere; $\mathbb{E}[\chi]$ appears as the signed (and hence far smaller) analogue of the complexity.
 - **Topological data analysis (Bobrowski, Kahle, Weinberger).** Expected Euler characteristic and Betti numbers of random Čech/Vietoris–Rips complexes and of sublevel sets of distance functions; persistent-homology versions of the Euler curve $u \mapsto \mathbb{E}[\chi(A_u)]$ as a statistical descriptor ("Euler characteristic transform").
 - **Non-Gaussian Euler characteristics.** Preprints extend GKF-type expansions to elliptic/Laplace-mixtures and to fields with heavy-tailed marginals via subordination. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Gass et al. (2024) on *The number of critical points of a Gaussian field: finiteness of moments* ([DOI](https://doi.org/10.1007/s00440-024-01273-5)).
 
 ## 8. Future Work
 
@@ -112,21 +115,22 @@ The exact formula (Section 4, GKF) and the general question (Section 1) diverge 
 
 ## 9. Key References
 
-- **[Foundational]** R. J. Adler. *The Geometry of Random Fields.* Wiley, 1981 (SIAM Classics reprint, 2010).
-- **[Foundational]** J. E. Taylor, R. J. Adler. *Euler characteristics for Gaussian fields on manifolds.* Annals of Probability 31(2):533–563, 2003.
-- **[Foundational]** J. E. Taylor. *A Gaussian kinematic formula.* Annals of Probability 34(1):122–158, 2006.
-- **[Foundational]** R. J. Adler, J. E. Taylor. *Random Fields and Geometry.* Springer Monographs in Mathematics, 2007.
-- **[SOTA / Recent]** J. E. Taylor, A. Takemura, R. J. Adler. *Validity of the expected Euler characteristic heuristic.* Annals of Probability 33(4):1362–1396, 2005.
+- **[Foundational]** R. J. Adler. *The Geometry of Random Fields.* Wiley, 1981 (SIAM Classics reprint, 2010). [DOI](https://doi.org/10.1137/1.9780898718980)
+- **[Foundational]** J. E. Taylor, R. J. Adler. *Euler characteristics for Gaussian fields on manifolds.* Annals of Probability 31(2):533–563, 2003. [DOI](https://doi.org/10.1214/aop/1048516527)
+- **[Foundational]** J. E. Taylor. *A Gaussian kinematic formula.* Annals of Probability 34(1):122–158, 2006. [DOI](https://doi.org/10.1214/009117905000000594)
+- **[Foundational]** R. J. Adler, J. E. Taylor. *Random Fields and Geometry.* Springer Monographs in Mathematics, 2007. [DOI](https://doi.org/10.1007/978-0-387-48116-6)
+- **[SOTA / Recent]** J. E. Taylor, A. Takemura, R. J. Adler. *Validity of the expected Euler characteristic heuristic.* Annals of Probability 33(4):1362–1396, 2005. [DOI](https://doi.org/10.1214/009117905000000099)
 - **[SOTA / Recent]** K. J. Worsley. *Local maxima and the expected Euler characteristic of excursion sets of $\chi^2$, $F$ and $t$ fields.* Advances in Applied Probability 26(1):13–42, 1994.
-- **[SOTA / Recent]** P. Bürgisser. *Average Euler characteristic of random real algebraic varieties.* Comptes Rendus Mathématique 345(9):507–512, 2007.
-- **[SOTA / Recent]** D. Gayet, J.-Y. Welschinger. *Lower estimates for the expected Betti numbers of random real hypersurfaces.* Journal of the London Mathematical Society 90(1):105–120, 2014.
-- **[SOTA / Recent]** D. Gayet, J.-Y. Welschinger. *Betti numbers of random real hypersurfaces and determinants of random symmetric matrices.* Journal of the European Mathematical Society 18(4):733–772, 2016.
-- **[SOTA / Recent]** T. Letendre. *Expected volume and Euler characteristic of random submanifolds.* Journal of Functional Analysis 270(8):3047–3110, 2016.
-- **[SOTA / Recent]** F. Nazarov, M. Sodin. *On the number of nodal domains of random spherical harmonics.* American Journal of Mathematics 131(5):1337–1357, 2009.
+- **[SOTA / Recent]** P. Bürgisser. *Average Euler characteristic of random real algebraic varieties.* Comptes Rendus Mathématique 345(9):507–512, 2007. [DOI](https://doi.org/10.1016/j.crma.2007.10.013)
+- **[SOTA / Recent]** D. Gayet, J.-Y. Welschinger. *Lower estimates for the expected Betti numbers of random real hypersurfaces.* Journal of the London Mathematical Society 90(1):105–120, 2014. [DOI](https://doi.org/10.1112/jlms/jdu018)
+- **[SOTA / Recent]** D. Gayet, J.-Y. Welschinger. *Betti numbers of random real hypersurfaces and determinants of random symmetric matrices.* Journal of the European Mathematical Society 18(4):733–772, 2016. [DOI](https://doi.org/10.4171/jems/601)
+- **[SOTA / Recent]** T. Letendre. *Expected volume and Euler characteristic of random submanifolds.* Journal of Functional Analysis 270(8):3047–3110, 2016. [DOI](https://doi.org/10.1016/j.jfa.2016.01.007)
+- **[SOTA / Recent]** F. Nazarov, M. Sodin. *On the number of nodal domains of random spherical harmonics.* American Journal of Mathematics 131(5):1337–1357, 2009. [DOI](https://doi.org/10.1353/ajm.0.0070)
 - **[SOTA / Recent]** P. Sarnak, I. Wigman. *Topologies of nodal sets of random band-limited functions.* Communications on Pure and Applied Mathematics 72(2):275–342, 2019.
-- **[SOTA / Recent]** L. I. Nicolaescu. *Critical sets of random smooth functions on compact manifolds.* Asian Journal of Mathematics 19(3):391–432, 2015.
+- **[SOTA / Recent]** L. I. Nicolaescu. *Critical sets of random smooth functions on compact manifolds.* Asian Journal of Mathematics 19(3):391–432, 2015. [DOI](https://doi.org/10.4310/ajm.2015.v19.n3.a2)
 - **[Survey]** R. J. Adler, J. E. Taylor, K. J. Worsley. *Applications of Random Fields and Geometry: Foundations and Case Studies.* Springer (in preparation / preprint editions circulated since 2009).
 - **[Survey]** O. Bobrowski, M. Kahle. *Topology of random geometric complexes: a survey.* Journal of Applied and Computational Topology 1:331–364, 2018.
+- **[SOTA]** Louis Gass, Michele Stecconi. *The number of critical points of a Gaussian field: finiteness of moments.* 2024. — [DOI](https://doi.org/10.1007/s00440-024-01273-5)
 
 ## 10. Worked Example / Concrete Special Case
 

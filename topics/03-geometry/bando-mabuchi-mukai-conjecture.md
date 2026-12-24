@@ -4,10 +4,11 @@ title: "Bando-Mabuchi-Mukai Conjecture"
 topic: 03-geometry
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bando-Mabuchi-Mukai Conjecture
@@ -85,13 +86,15 @@ The remaining gap is no longer existence-vs-uniqueness but **decidability and ex
 2. For Fano threefolds, $4$ of the $105$ families still lack a determination of the general member.
 3. Section 4's GIT description of the KE locus is proved only for small deformations of $X_{\mathrm{MU}}$; a global identification of the K-moduli of $V_{22}$'s with a GIT quotient of binary forms is known in outline but the wall-crossing structure for larger deformations is not fully described.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **K-moduli and wall-crossing.** Ascher–DeVleming–Liu compute K-moduli of low-degree Fano hypersurfaces and log Fano pairs by variation of stability; the programme aims at explicit projective compactifications of $V_{22}$-moduli.
 - **Valuative invariants.** The $\delta$-invariant (Fujita–Odaka; Blum–Jonsson) reduces K-stability to $\delta(X) > 1$; current work computes $\delta$ via Abban–Zhuang flag-type induction, which drove the Fano-threefold classification.
 - **Higher-dimensional Calabi problem.** Groups at Edinburgh, Nottingham, Princeton, MIT, Peking (BICMR) and Kyoto extend the threefold methods to Fano fourfolds and to $T$-varieties of low complexity. *(frontier — verify)*
 - **Non-Archimedean pluripotential theory.** Boucksom–Jonsson's framework recasts DF as an energy on the Berkovich analytification; ongoing work seeks a purely non-Archimedean proof of YTD avoiding Cheeger–Colding. *(frontier — verify)*
 - **Kähler–Ricci flow.** The Hamilton–Tian conjecture (Bamler; Chen–Wang) gives flow-based access to the polystable degeneration, with recent work on the algebraicity of the optimal degeneration. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Darvas et al. (2024) on *Twisted Kähler–Einstein metrics in big classes* ([DOI](https://doi.org/10.1002/cpa.22206)); and Liu et al. (2025) on *K-moduli of Fano threefolds and genus four curves* ([DOI](https://doi.org/10.1515/crelle-2025-0016)).
 
 ## 8. Future Work
 
@@ -102,7 +105,7 @@ The remaining gap is no longer existence-vs-uniqueness but **decidability and ex
 
 ## 9. Key References
 
-- **[Foundational]** S. Bando, T. Mabuchi. *Uniqueness of Einstein Kähler metrics modulo connected group actions.* Advanced Studies in Pure Mathematics 10 (Algebraic Geometry, Sendai 1985), 11–40, 1987.
+- **[Foundational]** S. Bando, T. Mabuchi. *Uniqueness of Einstein Kähler metrics modulo connected group actions.* Advanced Studies in Pure Mathematics 10 (Algebraic Geometry, Sendai 1985), 11–40, 1987. [DOI](https://doi.org/10.2969/aspm/01010011)
 - **[Foundational]** S. Mukai, H. Umemura. *Minimal rational threefolds.* In: Algebraic Geometry (Tokyo/Kyoto 1982), Lecture Notes in Mathematics 1016, Springer, 490–518, 1983. [DOI](https://doi.org/10.1007/bfb0099976)
 - **[Foundational]** G. Tian. *On Kähler–Einstein metrics on certain Kähler manifolds with $C_1(M)>0$.* Inventiones Mathematicae 89, 225–246, 1987.
 - **[Foundational]** A. Futaki. *An obstruction to the existence of Einstein Kähler metrics.* Inventiones Mathematicae 73, 437–443, 1983.
@@ -114,8 +117,10 @@ The remaining gap is no longer existence-vs-uniqueness but **decidability and ex
 - **[SOTA]** R. Berman, S. Boucksom, M. Jonsson. *A variational approach to the Yau–Tian–Donaldson conjecture.* Journal of the American Mathematical Society 34, 605–652, 2021. [DOI](https://doi.org/10.1090/jams/964)
 - **[SOTA]** Y. Liu, C. Xu, Z. Zhuang. *Finite generation for valuations computing stability thresholds and applications to K-stability.* Annals of Mathematics 196, 507–566, 2022. [DOI](https://doi.org/10.4007/annals.2022.196.2.2)
 - **[Survey]** C. Xu. *K-stability of Fano varieties.* Cambridge University Press (New Mathematical Monographs), 2025. [DOI](https://doi.org/10.1017/9781009538763)
-- **[Survey]** C. Araujo, A.-M. Castravet, I. Cheltsov, K. Fujita, A.-S. Kaloghiros, J. Martinez-Garcia, C. Shramov, H. Süß, N. Viswanathan. *The Calabi Problem for Fano Threefolds.* London Mathematical Society Lecture Note Series 485, Cambridge University Press, 2023.
+- **[Survey]** C. Araujo, A.-M. Castravet, I. Cheltsov, K. Fujita, A.-S. Kaloghiros, J. Martinez-Garcia, C. Shramov, H. Süß, N. Viswanathan. *The Calabi Problem for Fano Threefolds.* London Mathematical Society Lecture Note Series 485, Cambridge University Press, 2023. [DOI](https://doi.org/10.1017/9781009193382)
 - **[Survey]** Y. Odaka, C. Spotti, S. Sun. *Compact moduli spaces of del Pezzo surfaces and Kähler–Einstein metrics.* Journal of Differential Geometry 102, 127–172, 2016. [DOI](https://doi.org/10.4310/jdg/1452002879)
+- **[SOTA]** Tamás Darvas, Kewei Zhang. *Twisted Kähler–Einstein metrics in big classes.* 2024. — [DOI](https://doi.org/10.1002/cpa.22206)
+- **[SOTA]** Yuchen Liu, Junyan Zhao. *K-moduli of Fano threefolds and genus four curves.* 2025. — [DOI](https://doi.org/10.1515/crelle-2025-0016)
 
 ## 10. Worked Example / Concrete Special Case
 

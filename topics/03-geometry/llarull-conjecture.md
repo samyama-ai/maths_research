@@ -4,10 +4,11 @@ title: "Llarull Conjecture"
 topic: 03-geometry
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Llarull Conjecture
@@ -98,13 +99,15 @@ Everything proved lives in one of two regimes: **$M$ spin** (Dirac, all $n$, sha
 1. **Non-spin, $n\ge 8$.** Needed: either a spin-free sharp comparison principle for $S^n$, or a resolution of minimal-hypersurface singularities in dimension $\ge 8$ strong enough to preserve *sharp constants and equality cases*. Passing to a finite cover does not help — spin is not attainable by covers in general — nor does $M\times T^k$, which changes the degree pairing.
 2. **Area non-increasing, $n$ odd.** Needed: a twisting bundle $E\to M$ with $\mathrm{ind}\,D_E\neq 0$ tied to $\deg f$ whose curvature term obeys $\mathcal{R}^E\ge-\frac12\sum_{i<j}\lambda_i\lambda_j$ without using $\lambda_i\le1$. The $S^1$-suspension trick, which handles the Lipschitz case for odd $n$, adds a factor with singular value $1$ and therefore reintroduces the linear constraint.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Spin-free sharp comparison.** Brendle (Stanford), Hirsch (IAS/Duke), Johne, and Chao Li (NYU) develop weighted slicing ("spectral torical" and $\mu$-bubble) methods that reach $n\le 7$ for a growing list of Gromov's extremality conjectures. Extending the Llarull case to $n\ge 8$ is the stated target *(frontier — verify)*.
 - **Index theory on singular/corner spaces.** Wang, Xie and Yu (Texas A&M) push Dirac methods onto manifolds with corners and polyhedral boundary; the same technology is being applied to spherical caps and to $C^0$/$L^\infty$ metrics.
 - **Dirac comparison with boundary.** Cecchini (Regensburg/Fordham) and Zeidler (Münster) refine long-neck and mean-curvature comparison principles; these give quantitative, non-rigid versions of Llarull with explicit deficits.
 - **Low regularity and synthetic scalar curvature.** Groups in Vienna (Kunzinger, Sämann) and Fields/Toronto study whether Llarull rigidity holds for $C^0$ metrics or $\mathrm{RCD}$-type spaces, where the equality analysis must be re-founded.
 - **Singularity removal.** Lohkamp's smoothing program and Schoen–Yau's induction remain the two routes to $n\ge8$; neither is regarded as settled by the community *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hirsch et al. (2024) on *Rigid comparison geometry for Riemannian bands and open incomplete manifolds* ([DOI](https://doi.org/10.1007/s00208-024-02973-y)); and Wang et al. (2025) on *Scalar curvature rigidity of degenerate warped product spaces* ([DOI](https://doi.org/10.1090/btran/206)).
 
 ## 8. Future Work
 
@@ -125,9 +128,11 @@ Everything proved lives in one of two regimes: **$M$ spin** (Dirac, all $n$, sha
 - **[SOTA / Recent]** Simon Brendle. *Scalar curvature rigidity of convex polytopes.* Inventiones Mathematicae 235 (2024), 669–708. [DOI](https://doi.org/10.1007/s00222-023-01229-x)
 - **[SOTA / Recent]** Simone Cecchini, Rudolf Zeidler. *Scalar and mean curvature comparison via the Dirac operator.* Geometry & Topology 28 (2024), 1167–1212. [DOI](https://doi.org/10.2140/gt.2024.28.1167)
 - **[SOTA / Recent]** Jinmin Wang, Zhizhang Xie, Guoliang Yu. *On Gromov's dihedral extremality and rigidity conjectures.* Preprint, arXiv:2112.01510, 2021.
-- **[SOTA / Recent]** Richard Schoen, Shing-Tung Yau. *Positive scalar curvature and minimal hypersurface singularities.* Preprint, arXiv:1704.05490, 2017.
+- **[SOTA / Recent]** Richard Schoen, Shing-Tung Yau. *Positive scalar curvature and minimal hypersurface singularities.* Preprint, arXiv:1704.05490, 2017. [DOI](https://doi.org/10.4310/sdg.2019.v24.n1.a10)
 - **[Survey]** Mikhael Gromov. *Four Lectures on Scalar Curvature.* In: Perspectives in Scalar Curvature, Vol. 1, World Scientific, 2023; preprint arXiv:1908.10612. [DOI](https://doi.org/10.1142/9789811273223_0001)
 - **[Survey]** Simon Brendle. *Rigidity phenomena involving scalar curvature.* Surveys in Differential Geometry 17 (2012), 179–202. [DOI](https://doi.org/10.4310/sdg.2012.v17.n1.a4)
+- **[SOTA]** Sven Hirsch, Demetre P. Kazaras, et al.. *Rigid comparison geometry for Riemannian bands and open incomplete manifolds.* 2024. — [DOI](https://doi.org/10.1007/s00208-024-02973-y)
+- **[SOTA]** Jinmin Wang, Zhizhang Xie. *Scalar curvature rigidity of degenerate warped product spaces.* 2025. — [DOI](https://doi.org/10.1090/btran/206)
 
 ## 10. Worked Example / Concrete Special Case
 

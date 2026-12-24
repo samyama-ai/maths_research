@@ -4,10 +4,11 @@ title: "Monster Lie Algebra"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Monster Lie Algebra
@@ -81,13 +82,15 @@ Proven: existence, root multiplicities, all (twisted) denominator identities, re
 2. **Uniqueness.** The step from "$V^\natural$ exists and is a $\mathbb{Z}_2$-orbifold of the Leech VOA" to "any holomorphic, $C_2$-cofinite, $c=24$ VOA with $V_1=0$ is isomorphic to $V^\natural$". This is the last open entry in the $c=24$ classification.
 3. **Naturality.** Norton's question — is there a construction in which $\mathbb{M}$ is forced rather than found? — remains without even a candidate framework of proof.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **VOA classification.** Groups around Scheithauer (Darmstadt), Möller, van Ekeren, Höhn (Kansas State) and Lam (Academia Sinica) continue the orbifold/genus-theoretic attack on holomorphic VOAs; extension to central charge $32$ and to $c=24$ superalgebras is active. Uniqueness of $V^\natural$ is the flagship target. *(frontier — verify)*
 - **Generalized/modular moonshine.** Carnahan's program (Tsukuba) and work on modular moonshine (Borcherds–Ryba; Griess–Lam) study $\mathfrak{m}$ in characteristic $p$ and Brauer-character analogues.
 - **Umbral/Mathieu moonshine.** Cheng, Duncan, Harvey and successors produce families of Borcherds–Kac–Moody algebras attached to Niemeier lattices, testing which features of $\mathfrak{m}$ are generic.
 - **Physics side.** Chiral-gravity and $\mathrm{AdS}_3$ interpretations of the Monster CFT (Witten's extremal-CFT proposal) are re-examined with modern bootstrap/Rademacher tools; the status of extremal CFTs at $c=24k$, $k\ge 2$ trends negative. *(frontier — verify)*
 - **Automorphic products.** Borcherds-lift technology for $O(2,n)$ continues to generate new denominator identities and applications to Kodaira dimensions of modular varieties (Gritsenko, Hulek, Sankaran).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Möller et al. (2026) on *Equivalence Relations on Vertex Operator Algebras, II: Witt Equivalence and Orbifolds* ([DOI](https://doi.org/10.1007/s00023-026-01756-2)).
 
 ## 8. Future Work
 
@@ -98,9 +101,9 @@ Proven: existence, root multiplicities, all (twisted) denominator identities, re
 
 ## 9. Key References
 
-- **[Foundational]** J. H. Conway, S. P. Norton. *Monstrous Moonshine.* Bulletin of the London Mathematical Society 11 (1979), 308–339.
+- **[Foundational]** J. H. Conway, S. P. Norton. *Monstrous Moonshine.* Bulletin of the London Mathematical Society 11 (1979), 308–339. [DOI](https://doi.org/10.1112/blms/11.3.308)
 - **[Foundational]** I. Frenkel, J. Lepowsky, A. Meurman. *Vertex Operator Algebras and the Monster.* Pure and Applied Mathematics 134, Academic Press, 1988. [DOI](https://doi.org/10.1016/s0079-8169(08)x6136-7)
-- **[Foundational]** R. E. Borcherds. *Generalized Kac–Moody algebras.* Journal of Algebra 115 (1988), 501–512.
+- **[Foundational]** R. E. Borcherds. *Generalized Kac–Moody algebras.* Journal of Algebra 115 (1988), 501–512. [DOI](https://doi.org/10.1016/0021-8693(88)90275-x)
 - **[Foundational / SOTA]** R. E. Borcherds. *Monstrous moonshine and monstrous Lie superalgebras.* Inventiones Mathematicae 109 (1992), 405–444. [DOI](https://doi.org/10.1007/bf01232032)
 - **[Structure]** E. Jurisich, J. Lepowsky, R. L. Wilson. *Realizations of the Monster Lie algebra.* Selecta Mathematica (N.S.) 1 (1995), 129–161. [DOI](https://doi.org/10.1007/bf01614075)
 - **[Structure]** E. Jurisich. *Generalized Kac–Moody Lie algebras, free Lie algebras and the structure of the Monster Lie algebra.* Journal of Pure and Applied Algebra 126 (1998), 233–266. [DOI](https://doi.org/10.1016/s0022-4049(96)00142-9)
@@ -109,8 +112,9 @@ Proven: existence, root multiplicities, all (twisted) denominator identities, re
 - **[Recent]** J. F. R. Duncan, I. B. Frenkel. *Rademacher sums, moonshine and gravity.* Communications in Number Theory and Physics 5 (2011), 849–976. [DOI](https://doi.org/10.4310/cntp.2011.v5.n4.a4)
 - **[Survey]** T. Gannon. *Monstrous moonshine: the first twenty-five years.* Bulletin of the London Mathematical Society 38 (2006), 1–33. [DOI](https://doi.org/10.1017/s0024609305018217)
 - **[Survey / Book]** T. Gannon. *Moonshine Beyond the Monster.* Cambridge University Press, 2006.
-- **[Background]** V. G. Kac. *Infinite Dimensional Lie Algebras.* 3rd edition, Cambridge University Press, 1990.
+- **[Background]** V. G. Kac. *Infinite Dimensional Lie Algebras.* 3rd edition, Cambridge University Press, 1990. [DOI](https://doi.org/10.1017/cbo9780511626234)
 - **[Background]** P. Goddard, C. B. Thorn. *Compatibility of the dual Pomeron with unitarity and the absence of ghosts in the dual resonance model.* Physics Letters B 40 (1972), 235–238. [DOI](https://doi.org/10.1016/0370-2693(72)90420-0)
+- **[SOTA]** Sven Möller, Brandon C. Rayhaun. *Equivalence Relations on Vertex Operator Algebras, II: Witt Equivalence and Orbifolds.* 2026. — [DOI](https://doi.org/10.1007/s00023-026-01756-2)
 
 ## 10. Worked Example / Concrete Special Case
 

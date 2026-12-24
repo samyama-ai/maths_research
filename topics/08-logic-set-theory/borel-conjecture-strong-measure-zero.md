@@ -4,10 +4,11 @@ title: "Borel's Conjecture on Strong Measure Zero Sets"
 topic: 08-logic-set-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Borel's Conjecture on Strong Measure Zero Sets
@@ -87,12 +88,14 @@ Open boundary: **$\mathrm{Con}(\mathrm{BC} + \mathrm{dBC} + \mathfrak{c} > \alep
 
 Secondary gaps: BC for the Marczewski ideal $s_0$; a ZFC-provable characterisation of $\mathcal{SN}$ in non-locally-compact Polish groups; whether $\mathrm{BC} \Rightarrow \mathfrak{b} > \aleph_1$ (no known implication either way in full generality).
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Vienna / TU Wien school** (Goldstern, Kellner, Wohofsky, with Shelah): creature forcing and non-linear iteration templates aimed at BC-type statements with $\mathfrak{c} > \aleph_2$; the same technology drives the "many values in Cichoń's diagram" results.
 - **Mexico–Kobe axis** (Hrušák; Mejía, Cardona, Rivera-Madrid): cardinal invariants of $\mathcal{SN}$, Yorioka ideals $\mathcal{I}_f$, and the invariants of the meager-additive and null-additive ideals; the higher-dimensional/$\kappa$-analogue of $\mathcal{SN}$ on $2^\kappa$ *(frontier — verify)*.
 - **Prague geometric-measure school** (Zindulka): smz and meager-additivity recast through fractal/gauge measures and monotone metric-space maps, giving ZFC characterisations of $\mathcal{E}$-additive sets.
 - **Polish-group generalisations**: after Hrušák–Wohofsky–Zindulka (2016), the status of GMS in $\mathbb{Z}^\omega$, $S_\infty$ and non-locally-compact groups is an active line *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chapman et al. (2024) on *STRONG MEASURE ZERO SETS ON 2^\kappa FOR \kappa INACCESSIBLE* ([DOI](https://doi.org/10.1017/jsl.2023.100)); and Cardona et al. (2024) on *More about the cofinality and the covering of the ideal of strong measure zero sets* ([DOI](https://doi.org/10.1016/j.apal.2024.103537)).
 
 ## 8. Future Work
 
@@ -104,18 +107,20 @@ Secondary gaps: BC for the Marczewski ideal $s_0$; a ZFC-provable characterisati
 
 ## 9. Key References
 
-- **[Foundational]** É. Borel. *Sur la classification des ensembles de mesure nulle.* Bulletin de la Société Mathématique de France 47 (1919), 97–125.
+- **[Foundational]** É. Borel. *Sur la classification des ensembles de mesure nulle.* Bulletin de la Société Mathématique de France 47 (1919), 97–125. [DOI](https://doi.org/10.24033/bsmf.996)
 - **[Foundational]** W. Sierpiński. *Sur un ensemble non dénombrable, dont toute image continue est de mesure nulle.* Fundamenta Mathematicae 11 (1928), 302–304.
 - **[Foundational]** R. Laver. *On the consistency of Borel's conjecture.* Acta Mathematica 137 (1976), 151–169.
-- **[Foundational]** F. Galvin, J. Mycielski, R. Solovay. *Strong measure zero and infinite games.* Archive for Mathematical Logic 56 (2017), 725–732.
-- **[SOTA / Recent]** M. Goldstern, J. Kellner, S. Shelah, W. Wohofsky. *Borel conjecture and dual Borel conjecture.* Transactions of the AMS 366 (2014), 245–307.
-- **[Key]** T. Carlson. *Strong measure zero and strongly meager sets.* Proceedings of the AMS 118 (1993), 577–586.
-- **[Key]** H. Judah, S. Shelah, W. H. Woodin. *The Borel conjecture.* Annals of Pure and Applied Logic 50 (1990), 255–269.
-- **[Key]** P. Corazza. *The generalized Borel conjecture and strongly proper orders.* Transactions of the AMS 316 (1989), 115–140.
-- **[Key]** T. Yorioka. *The cofinality of the strong measure zero ideal.* Journal of Symbolic Logic 67 (2002), 1373–1384.
-- **[Recent]** M. Hrušák, W. Wohofsky, O. Zindulka. *Strong measure zero in separable metric spaces and Polish groups.* Archive for Mathematical Logic 55 (2016), 105–131.
+- **[Foundational]** F. Galvin, J. Mycielski, R. Solovay. *Strong measure zero and infinite games.* Archive for Mathematical Logic 56 (2017), 725–732. [DOI](https://doi.org/10.1007/s00153-017-0541-z)
+- **[SOTA / Recent]** M. Goldstern, J. Kellner, S. Shelah, W. Wohofsky. *Borel conjecture and dual Borel conjecture.* Transactions of the AMS 366 (2014), 245–307. [DOI](https://doi.org/10.1090/s0002-9947-2013-05783-2)
+- **[Key]** T. Carlson. *Strong measure zero and strongly meager sets.* Proceedings of the AMS 118 (1993), 577–586. [DOI](https://doi.org/10.1090/s0002-9939-1993-1139474-6)
+- **[Key]** H. Judah, S. Shelah, W. H. Woodin. *The Borel conjecture.* Annals of Pure and Applied Logic 50 (1990), 255–269. [DOI](https://doi.org/10.1016/0168-0072(90)90058-a)
+- **[Key]** P. Corazza. *The generalized Borel conjecture and strongly proper orders.* Transactions of the AMS 316 (1989), 115–140. [DOI](https://doi.org/10.1090/s0002-9947-1989-0982239-x)
+- **[Key]** T. Yorioka. *The cofinality of the strong measure zero ideal.* Journal of Symbolic Logic 67 (2002), 1373–1384. [DOI](https://doi.org/10.2178/jsl/1190150290)
+- **[Recent]** M. Hrušák, W. Wohofsky, O. Zindulka. *Strong measure zero in separable metric spaces and Polish groups.* Archive for Mathematical Logic 55 (2016), 105–131. [DOI](https://doi.org/10.1007/s00153-015-0459-2)
 - **[Survey]** T. Bartoszyński, H. Judah. *Set Theory: On the Structure of the Real Line.* A K Peters, 1995 (Chapter 8).
-- **[Survey]** A. W. Miller. *Special subsets of the real line.* In: Handbook of Set-Theoretic Topology, North-Holland, 1984, 201–233.
+- **[Survey]** A. W. Miller. *Special subsets of the real line.* In: Handbook of Set-Theoretic Topology, North-Holland, 1984, 201–233. [DOI](https://doi.org/10.1016/b978-0-444-86580-9.50008-2)
+- **[SOTA]** Nick Steven Chapman, Johannes Philipp Schürz. *STRONG MEASURE ZERO SETS ON 2^\kappa FOR \kappa INACCESSIBLE.* 2024. — [DOI](https://doi.org/10.1017/jsl.2023.100)
+- **[SOTA]** Miguel Antonio Cardona, Diego Alejandro Mejía. *More about the cofinality and the covering of the ideal of strong measure zero sets.* 2024. — [DOI](https://doi.org/10.1016/j.apal.2024.103537)
 
 ## 10. Worked Example / Concrete Special Case
 

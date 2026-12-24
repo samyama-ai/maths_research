@@ -4,10 +4,11 @@ title: "Baumslag-Solitar Group Isomorphism"
 topic: 02-algebra-group-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Baumslag-Solitar Group Isomorphism
@@ -90,13 +91,15 @@ Section 4 hands us decidability whenever the deformation space is finite or the 
 
 Either would immediately give the algorithm: the first bounds the search, the second replaces it. The complementary possibility — that GBS isomorphism is undecidable — would require encoding an undecidable problem into label arithmetic, and no such encoding is known, largely because GBS groups have solvable word and conjugacy problems and are of cohomological dimension $2$, which limits the expressiveness available.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Novosibirsk school (Dudkin and collaborators).** Steady extension of decidable subclasses by controlling mobile edges, valence, and the centralizer structure; also work on GBS groups with prescribed $\mathrm{Out}$.
 - **Deformation-space geometry (Oklahoma / Nice lineage: Forester, Clay, Levitt, Guirardel–Levitt).** Treating $\mathcal{D}(G)$ as a contractible complex and looking for a group-theoretic "Outer space" analogue with a computable fundamental domain for $\mathrm{Out}(G)$. A fundamental domain of computable size would close the gap. *(frontier — verify)*
 - **Effective JSJ theory.** Making Guirardel–Levitt canonical JSJ decompositions algorithmic for cyclic edge groups; a canonical tree in $\mathcal{D}(G)$ computable from a presentation would give a normal form. *(frontier — verify)*
 - **Complexity-theoretic side.** Attempts to reduce a variant of the multiplicative Diophantine problem to slide-equivalence, aiming at an undecidability proof rather than an algorithm. *(frontier — verify)*
 - **Machine search.** Computer enumeration of reduced labeled graphs to test candidate invariant sets and to look for isomorphic pairs whose connecting move sequences require large intermediate graphs — the empirical form of the bounding question. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Forester (2024) on *Incommensurable lattices in Baumslag–Solitar complexes* ([DOI](https://doi.org/10.1112/jlms.12879)); and Zearra et al. (2025) on *Separability properties of higher rank GBS groups* ([DOI](https://doi.org/10.1112/blms.70024)).
 
 ## 8. Future Work
 
@@ -124,7 +127,9 @@ Either would immediately give the algorithm: the first bounds the search, the se
 - **[SOTA / Recent]** F. A. Dudkin. *The isomorphism problem for generalized Baumslag–Solitar groups with one mobile edge.* Algebra and Logic **56** (2017), 197–209. [DOI](https://doi.org/10.1007/s10469-017-9440-y)
 - **[Geometry]** B. Farb, L. Mosher. *A rigidity theorem for the solvable Baumslag–Solitar groups.* Inventiones Mathematicae **131** (1998), 419–451. [DOI](https://doi.org/10.1007/s002220050210)
 - **[Geometry]** K. Whyte. *The large scale geometry of the higher Baumslag–Solitar groups.* Geometric and Functional Analysis **11** (2001), 1327–1343. [DOI](https://doi.org/10.1007/s00039-001-8232-6)
-- **[Survey]** D. J. S. Robinson. *Recent results on generalized Baumslag–Solitar groups.* Note di Matematica **30** (2010), 37–53.
+- **[Survey]** D. J. S. Robinson. *Recent results on generalized Baumslag–Solitar groups.* Note di Matematica **30** (2010), 37–53. [DOI](https://doi.org/10.1285/i15900932v30n1supplp37)
+- **[SOTA]** Max Forester. *Incommensurable lattices in Baumslag–Solitar complexes.* 2024. — [DOI](https://doi.org/10.1112/jlms.12879)
+- **[SOTA]** Jone Lopez de Gamiz Zearra, Sam Shepherd. *Separability properties of higher rank GBS groups.* 2025. — [DOI](https://doi.org/10.1112/blms.70024)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Lovász Conjecture on Hamiltonian Paths"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Lovász Conjecture on Hamiltonian Paths
@@ -83,13 +84,15 @@ Proven: Hamiltonian cycles/paths for graphs with a usable imprimitivity structur
 
 The exact barrier is **sparse plus primitive**: a connected vertex-transitive graph of bounded valency whose automorphism group acts primitively (equivalently, has no proper semiregular quotient usable for lifting), on an order with many prime factors. Cubic Cayley graphs of nonabelian finite simple groups sit precisely there. Crossing the gap means producing a spanning-path construction that does not consume a block system — a method with no current prototype. Weakening the target, the first meaningful milestone is $c(X)\ge \varepsilon n$ for a fixed $\varepsilon>0$, which would refute Babai's counter-conjecture and is itself wide open.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Ljubljana/Primorska school (Marušič, Kutnar, Šparl, Malnič).** Continues the order-classification programme, extending the $kp^m$ families and analysing vertex-transitive graphs whose quotient is a Cayley graph on a small group.
 - **Morris school (D. W. Morris, J. Morris, Lethbridge).** Systematically extends the "few prime factors" ceiling for Cayley graphs and maintains a running catalogue of settled orders; recent work targets Cayley graphs on solvable groups of order $2^a p$.
 - **Circumference programme.** After DeVos's $\Omega(n^{3/5})$ improvement *(frontier — verify)*, several groups are attacking the exponent via cycle-space and rotation arguments adapted to transitive actions; no linear bound has been announced.
 - **Regularity/absorption extensions.** Attempts to lower the density threshold in Christofides–Hladký–Máthé below $d = \Omega(n)$, e.g. to $d = n^{1-\delta}$, using sparse regularity and the expansion guaranteed by transitivity *(frontier — verify)*.
 - **Computer search.** Enumeration of vertex-transitive graphs (Holt–Royle census, $n \le 47$ and beyond) continues to test for a fifth exception; nothing new has appeared.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen (2026) on *Hamilton cycles of semisymmetric graphs of order 2p^3* ([DOI](https://doi.org/10.2139/ssrn.7635247)); and Du et al. (2026) on *Hamilton cycles in semisymmetric graphs* ([DOI](https://doi.org/10.1016/j.disc.2026.115365)).
 
 ## 8. Future Work
 
@@ -102,18 +105,20 @@ The exact barrier is **sparse plus primitive**: a connected vertex-transitive gr
 ## 9. Key References
 
 - **[Foundational]** L. Lovász. *Problem 11*, in **Combinatorial Structures and Their Applications** (Proc. Calgary Internat. Conf., 1969), Gordon and Breach, New York, 1970, pp. 243–246.
-- **[Foundational]** L. Babai. *Long cycles in vertex-transitive graphs.* **Journal of Graph Theory** 3 (1979), 301–304.
-- **[Foundational]** C. C. Chen, N. F. Quimpo. *On strongly Hamiltonian abelian group graphs.* In **Combinatorial Mathematics VIII**, Lecture Notes in Mathematics 884, Springer, 1981, 23–34.
-- **[Foundational]** D. Witte. *Cayley digraphs of prime-power order are Hamiltonian.* **Journal of Combinatorial Theory, Series B** 40 (1986), 107–112.
-- **[Structural]** B. Alspach. *Lifting Hamilton cycles of quotient graphs.* **Discrete Mathematics** 78 (1989), 25–36.
-- **[Structural]** D. Marušič. *Hamiltonian circuits in Cayley graphs.* **Discrete Mathematics** 46 (1983), 49–54.
-- **[SOTA]** H. Glover, D. Marušič. *Hamiltonicity of cubic Cayley graphs.* **Journal of the European Mathematical Society** 9 (2007), 775–787.
+- **[Foundational]** L. Babai. *Long cycles in vertex-transitive graphs.* **Journal of Graph Theory** 3 (1979), 301–304. [DOI](https://doi.org/10.1002/jgt.3190030314)
+- **[Foundational]** C. C. Chen, N. F. Quimpo. *On strongly Hamiltonian abelian group graphs.* In **Combinatorial Mathematics VIII**, Lecture Notes in Mathematics 884, Springer, 1981, 23–34. [DOI](https://doi.org/10.1007/bfb0091805)
+- **[Foundational]** D. Witte. *Cayley digraphs of prime-power order are Hamiltonian.* **Journal of Combinatorial Theory, Series B** 40 (1986), 107–112. [DOI](https://doi.org/10.1016/0095-8956(86)90068-7)
+- **[Structural]** B. Alspach. *Lifting Hamilton cycles of quotient graphs.* **Discrete Mathematics** 78 (1989), 25–36. [DOI](https://doi.org/10.1016/0012-365x(89)90157-x)
+- **[Structural]** D. Marušič. *Hamiltonian circuits in Cayley graphs.* **Discrete Mathematics** 46 (1983), 49–54. [DOI](https://doi.org/10.1016/0012-365x(83)90269-8)
+- **[SOTA]** H. Glover, D. Marušič. *Hamiltonicity of cubic Cayley graphs.* **Journal of the European Mathematical Society** 9 (2007), 775–787. [DOI](https://doi.org/10.4171/jems/96)
 - **[SOTA]** H. Glover, K. Kutnar, D. Marušič. *Hamiltonian cycles in cubic Cayley graphs: the $\langle 2,4k,3\rangle$ case.* **Journal of Algebraic Combinatorics** 30 (2009), 447–475.
-- **[SOTA]** K. Kutnar, D. Marušič, D. W. Morris, J. Morris, P. Šparl. *Hamiltonian cycles in Cayley graphs whose order has few prime factors.* **Ars Mathematica Contemporanea** 5 (2012), 27–71.
-- **[SOTA]** D. Christofides, J. Hladký, A. Máthé. *Hamilton cycles in dense vertex-transitive graphs.* **Journal of Combinatorial Theory, Series B** 109 (2014), 34–72.
-- **[Survey]** D. Witte, J. A. Gallian. *A survey: Hamiltonian cycles in Cayley graphs.* **Discrete Mathematics** 51 (1984), 293–304.
+- **[SOTA]** K. Kutnar, D. Marušič, D. W. Morris, J. Morris, P. Šparl. *Hamiltonian cycles in Cayley graphs whose order has few prime factors.* **Ars Mathematica Contemporanea** 5 (2012), 27–71. [DOI](https://doi.org/10.26493/1855-3974.177.341)
+- **[SOTA]** D. Christofides, J. Hladký, A. Máthé. *Hamilton cycles in dense vertex-transitive graphs.* **Journal of Combinatorial Theory, Series B** 109 (2014), 34–72. [DOI](https://doi.org/10.1016/j.jctb.2014.05.001)
+- **[Survey]** D. Witte, J. A. Gallian. *A survey: Hamiltonian cycles in Cayley graphs.* **Discrete Mathematics** 51 (1984), 293–304. [DOI](https://doi.org/10.1016/0012-365x(84)90010-4)
 - **[Survey]** S. J. Curran, J. A. Gallian. *Hamiltonian cycles and paths in Cayley graphs and digraphs — a survey.* **Discrete Mathematics** 156 (1996), 1–18.
-- **[Survey]** K. Kutnar, D. Marušič. *Hamilton cycles and paths in vertex-transitive graphs — current directions.* **Discrete Mathematics** 309 (2009), 5491–5500.
+- **[Survey]** K. Kutnar, D. Marušič. *Hamilton cycles and paths in vertex-transitive graphs — current directions.* **Discrete Mathematics** 309 (2009), 5491–5500 — [DOI](https://doi.org/10.1016/j.disc.2009.02.017)
+- **[SOTA]** Huye Chen. *Hamilton cycles of semisymmetric graphs of order 2p^3.* 2026. — [DOI](https://doi.org/10.2139/ssrn.7635247)
+- **[SOTA]** Shaofei Du, Kai Yuan. *Hamilton cycles in semisymmetric graphs.* 2026. — [DOI](https://doi.org/10.1016/j.disc.2026.115365)
 
 ## 10. Worked Example / Concrete Special Case
 
