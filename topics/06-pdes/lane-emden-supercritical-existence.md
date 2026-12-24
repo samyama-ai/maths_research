@@ -4,10 +4,11 @@ title: "Super-critical Lane-Emden Equation Existence"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Super-critical Lane-Emden Equation Existence
@@ -111,24 +112,24 @@ The precise missing step is a **nonexistence theorem for general domains above a
 ## 9. Key References
 
 - **[Foundational]** S. I. Pohozaev. *Eigenfunctions of the equation $\Delta u + \lambda f(u) = 0$.* Soviet Mathematics Doklady, 6 (1965), 1408–1411.
-- **[Foundational]** J. L. Kazdan, F. W. Warner. *Remarks on some quasilinear elliptic equations.* Communications on Pure and Applied Mathematics, 28 (1975), 567–597.
-- **[Foundational]** D. D. Joseph, T. S. Lundgren. *Quasilinear Dirichlet problems driven by positive sources.* Archive for Rational Mechanics and Analysis, 49 (1973), 241–269.
-- **[Foundational]** B. Gidas, J. Spruck. *Global and local behavior of positive solutions of nonlinear elliptic equations.* Communications on Pure and Applied Mathematics, 34 (1981), 525–598.
-- **[Foundational]** H. Brezis, L. Nirenberg. *Positive solutions of nonlinear elliptic equations involving critical Sobolev exponents.* Communications on Pure and Applied Mathematics, 36 (1983), 437–477.
-- **[Foundational]** A. Bahri, J.-M. Coron. *On a nonlinear elliptic equation involving the critical Sobolev exponent: the effect of the topology of the domain.* Communications on Pure and Applied Mathematics, 41 (1988), 253–294.
+- **[Foundational]** J. L. Kazdan, F. W. Warner. *Remarks on some quasilinear elliptic equations.* Communications on Pure and Applied Mathematics, 28 (1975), 567–597. [DOI](https://doi.org/10.1002/cpa.3160280502)
+- **[Foundational]** D. D. Joseph, T. S. Lundgren. *Quasilinear Dirichlet problems driven by positive sources.* Archive for Rational Mechanics and Analysis, 49 (1973), 241–269. [DOI](https://doi.org/10.1007/bf00250508)
+- **[Foundational]** B. Gidas, J. Spruck. *Global and local behavior of positive solutions of nonlinear elliptic equations.* Communications on Pure and Applied Mathematics, 34 (1981), 525–598. [DOI](https://doi.org/10.1002/cpa.3160340406)
+- **[Foundational]** H. Brezis, L. Nirenberg. *Positive solutions of nonlinear elliptic equations involving critical Sobolev exponents.* Communications on Pure and Applied Mathematics, 36 (1983), 437–477. [DOI](https://doi.org/10.1002/cpa.3160360405)
+- **[Foundational]** A. Bahri, J.-M. Coron. *On a nonlinear elliptic equation involving the critical Sobolev exponent: the effect of the topology of the domain.* Communications on Pure and Applied Mathematics, 41 (1988), 253–294. [DOI](https://doi.org/10.1002/cpa.3160410302)
 - **[Foundational]** J.-M. Coron. *Topologie et cas limite des injections de Sobolev.* Comptes Rendus de l'Académie des Sciences Paris, Série I, 299 (1984), 209–212.
-- **[Key]** D. Passaseo. *Nonexistence results for elliptic problems with supercritical nonlinearity in nontrivial domains.* Journal of Functional Analysis, 114 (1993), 97–105.
-- **[Key]** D. Passaseo. *New nonexistence results for elliptic equations with supercritical nonlinearity.* Differential and Integral Equations, 8 (1995), 577–586.
+- **[Key]** D. Passaseo. *Nonexistence results for elliptic problems with supercritical nonlinearity in nontrivial domains.* Journal of Functional Analysis, 114 (1993), 97–105. [DOI](https://doi.org/10.1006/jfan.1993.1064)
+- **[Key]** D. Passaseo. *New nonexistence results for elliptic equations with supercritical nonlinearity.* Differential and Integral Equations, 8 (1995), 577–586. [DOI](https://doi.org/10.57262/die/1369316507)
 - **[Key]** W.-Y. Ding. *Positive solutions of $\Delta u + u^{(n+2)/(n-2)} = 0$ on contractible domains.* Journal of Partial Differential Equations, 2 (1989), 83–88.
-- **[SOTA / Recent]** M. del Pino, P. Felmer, M. Musso. *Two-bubble solutions in the super-critical Bahri–Coron's problem.* Calculus of Variations and Partial Differential Equations, 16 (2003), 113–145.
-- **[SOTA / Recent]** Y. Ge, R. Jing, F. Pacard. *Bubble towers for supercritical semilinear elliptic equations.* Journal of Functional Analysis, 221 (2005), 251–302.
-- **[SOTA / Recent]** M. del Pino, J. Wei. *Supercritical elliptic problems in domains with small holes.* Annales de l'Institut Henri Poincaré, Analyse Non Linéaire, 24 (2007), 507–520.
-- **[SOTA / Recent]** M. del Pino, M. Musso, F. Pacard. *Bubbling along boundary geodesics near the second critical exponent.* Journal of the European Mathematical Society, 12 (2010), 1553–1605.
-- **[SOTA / Recent]** R. Molle, D. Passaseo. *Nonlinear elliptic equations with large supercritical exponents.* Calculus of Variations and Partial Differential Equations, 26 (2006), 201–225.
-- **[SOTA / Recent]** M. Clapp, J. Faya, A. Pistoia. *Nonexistence and multiplicity of solutions to elliptic problems with supercritical exponents.* Calculus of Variations and Partial Differential Equations, 48 (2013), 611–623.
-- **[SOTA / Recent]** A. Farina. *On the classification of solutions of the Lane–Emden equation on unbounded domains of $\mathbb{R}^N$.* Journal de Mathématiques Pures et Appliquées, 87 (2007), 537–561.
+- **[SOTA / Recent]** M. del Pino, P. Felmer, M. Musso. *Two-bubble solutions in the super-critical Bahri–Coron's problem.* Calculus of Variations and Partial Differential Equations, 16 (2003), 113–145. [DOI](https://doi.org/10.1007/s005260100142)
+- **[SOTA / Recent]** Y. Ge, R. Jing, F. Pacard. *Bubble towers for supercritical semilinear elliptic equations.* Journal of Functional Analysis, 221 (2005), 251–302. [DOI](https://doi.org/10.1016/j.jfa.2004.09.011)
+- **[SOTA / Recent]** M. del Pino, J. Wei. *Supercritical elliptic problems in domains with small holes.* Annales de l'Institut Henri Poincaré, Analyse Non Linéaire, 24 (2007), 507–520. [DOI](https://doi.org/10.1016/j.anihpc.2006.03.001)
+- **[SOTA / Recent]** M. del Pino, M. Musso, F. Pacard. *Bubbling along boundary geodesics near the second critical exponent.* Journal of the European Mathematical Society, 12 (2010), 1553–1605. [DOI](https://doi.org/10.4171/jems/241)
+- **[SOTA / Recent]** R. Molle, D. Passaseo. *Nonlinear elliptic equations with large supercritical exponents.* Calculus of Variations and Partial Differential Equations, 26 (2006), 201–225. [DOI](https://doi.org/10.1007/s00526-005-0364-3)
+- **[SOTA / Recent]** M. Clapp, J. Faya, A. Pistoia. *Nonexistence and multiplicity of solutions to elliptic problems with supercritical exponents.* Calculus of Variations and Partial Differential Equations, 48 (2013), 611–623. [DOI](https://doi.org/10.1007/s00526-012-0564-6)
+- **[SOTA / Recent]** A. Farina. *On the classification of solutions of the Lane–Emden equation on unbounded domains of $\mathbb{R}^N$.* Journal de Mathématiques Pures et Appliquées, 87 (2007), 537–561. [DOI](https://doi.org/10.1016/j.matpur.2007.03.001)
 - **[Survey]** M. del Pino. *Supercritical elliptic problems from a perturbation viewpoint.* Discrete and Continuous Dynamical Systems, 21 (2008), 69–89.
-- **[Survey]** J. Dávila. *Singular solutions of semi-linear elliptic problems.* In Handbook of Differential Equations: Stationary Partial Differential Equations, Vol. 6, Elsevier, 2008, 83–176.
+- **[Survey]** J. Dávila. *Singular solutions of semi-linear elliptic problems.* In Handbook of Differential Equations: Stationary Partial Differential Equations, Vol. 6, Elsevier, 2008, 83–176. [DOI](https://doi.org/10.1016/s1874-5733(08)80019-8)
 
 ## 10. Worked Example / Concrete Special Case
 

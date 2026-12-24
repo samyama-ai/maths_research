@@ -4,10 +4,11 @@ title: "Automatizability of Resolution Proof Search"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Automatizability of Resolution Proof Search
@@ -88,12 +89,14 @@ whose most natural target is $N^{O(\log N)}$. Two concrete steps would close it:
 
 For weak automatizability the gap is total: neither a separation algorithm for $(\mathrm{SAT}^*,\mathrm{REF})$ nor a hardness result under a standard assumption is known.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Lifting-based hardness.** The Atserias–Müller reduction combined with query-to-communication lifting is the dominant tool; groups at Charles University (Pudlák, Garlík), Lund/Copenhagen (Nordström, de Rezende), UPC Barcelona (Atserias), and Columbia/Simons (Pitassi, Robere, Göös at EPFL) drive it. Current targets: automating Frege systems and $\mathrm{AC}^0[p]$-Frege without cryptographic assumptions.
 - **Fine-grained automatizability.** Sharpening ETH-hardness to pin the exact exponent for general Resolution and for $\mathrm{Res}(k)$ *(frontier — verify)*.
 - **Weak automatizability and games.** Following Atserias–Maneva and Huang–Pitassi, work relates weak automatizability of Resolution to the complexity of mean-payoff/parity games and to the provability of game-determinacy in bounded arithmetic.
 - **Practice-facing.** Empirical study of CDCL as an approximate automating algorithm: CDCL with restarts polynomially simulates general Resolution (Pipatsrisawat–Darwiche 2011), so heuristic automatization is exactly the branching-heuristic question.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Arteche et al. (2025) on *The Proof Analysis Problem* ([DOI](https://doi.org/10.1109/focs63196.2025.00133)); and Khaniki (2024) on *Jump Operators, Interactive Proofs and Proof Complexity Generators* ([DOI](https://doi.org/10.1109/focs61266.2024.00044)).
 
 ## 8. Future Work
 
@@ -104,20 +107,22 @@ For weak automatizability the gap is total: neither a separation algorithm for $
 
 ## 9. Key References
 
-- **[Foundational]** M. L. Bonet, T. Pitassi, R. Raz. *On Interpolation and Automatization for Frege Systems.* SIAM Journal on Computing 29(6):1939–1967, 2000.
-- **[Foundational]** J. Krajíček. *Interpolation Theorems, Lower Bounds for Proof Systems, and Independence Results for Bounded Arithmetic.* Journal of Symbolic Logic 62(2):457–486, 1997.
+- **[Foundational]** M. L. Bonet, T. Pitassi, R. Raz. *On Interpolation and Automatization for Frege Systems.* SIAM Journal on Computing 29(6):1939–1967, 2000. [DOI](https://doi.org/10.1137/s0097539798353230)
+- **[Foundational]** J. Krajíček. *Interpolation Theorems, Lower Bounds for Proof Systems, and Independence Results for Bounded Arithmetic.* Journal of Symbolic Logic 62(2):457–486, 1997. [DOI](https://doi.org/10.2307/2275541)
 - **[Foundational]** J. Krajíček, P. Pudlák. *Some Consequences of Cryptographical Conjectures for $S^1_2$ and EF.* Information and Computation 140(1):82–94, 1998.
-- **[Foundational]** E. Ben-Sasson, A. Wigderson. *Short Proofs Are Narrow — Resolution Made Simple.* Journal of the ACM 48(2):149–169, 2001.
+- **[Foundational]** E. Ben-Sasson, A. Wigderson. *Short Proofs Are Narrow — Resolution Made Simple.* Journal of the ACM 48(2):149–169, 2001 — [DOI](https://doi.org/10.1145/375827.375835)
 - **[Foundational]** M. Alekhnovich, A. A. Razborov. *Resolution Is Not Automatizable Unless W[P] Is Tractable.* SIAM Journal on Computing 38(4):1347–1363, 2008.
-- **[SOTA]** A. Atserias, M. Müller. *Automating Resolution Is NP-Hard.* Journal of the ACM 67(5), Article 31, 2020 (conference version FOCS 2019).
-- **[SOTA]** M. Göös, S. Koroth, I. Mertz, T. Pitassi. *Automating Cutting Planes Is NP-Hard.* STOC 2020, pp. 68–77.
-- **[SOTA]** S. F. de Rezende, M. Göös, J. Nordström, T. Pitassi, R. Robere, D. Sokolov. *Automating Algebraic Proof Systems Is NP-Hard.* STOC 2021, pp. 209–222.
+- **[SOTA]** A. Atserias, M. Müller. *Automating Resolution Is NP-Hard.* Journal of the ACM 67(5), Article 31, 2020 (conference version FOCS 2019). [DOI](https://doi.org/10.1145/3409472)
+- **[SOTA]** M. Göös, S. Koroth, I. Mertz, T. Pitassi. *Automating Cutting Planes Is NP-Hard.* STOC 2020, pp. 68–77. [DOI](https://doi.org/10.1145/3357713.3384248)
+- **[SOTA]** S. F. de Rezende, M. Göös, J. Nordström, T. Pitassi, R. Robere, D. Sokolov. *Automating Algebraic Proof Systems Is NP-Hard.* STOC 2021, pp. 209–222. [DOI](https://doi.org/10.1145/3406325.3451080)
 - **[SOTA]** S. F. de Rezende. *Automating Tree-Like Resolution in Time $n^{o(\log n)}$ Is ETH-Hard.* Procedia Computer Science 195:152–162, 2021.
-- **[Related]** A. Atserias, M. L. Bonet. *On the Automatizability of Resolution and Related Propositional Proof Systems.* Information and Computation 189(2):182–201, 2004.
-- **[Related]** P. Pudlák. *On Reducibility and Symmetry of Disjoint NP-Pairs.* Theoretical Computer Science 295(1–3):323–339, 2003.
-- **[Related]** A. Atserias, E. Maneva. *Mean-Payoff Games and Propositional Proofs.* Information and Computation 209(4):664–691, 2011.
-- **[Survey]** J. Krajíček. *Proof Complexity.* Cambridge University Press, Encyclopedia of Mathematics and its Applications 170, 2019.
+- **[Related]** A. Atserias, M. L. Bonet. *On the Automatizability of Resolution and Related Propositional Proof Systems.* Information and Computation 189(2):182–201, 2004. [DOI](https://doi.org/10.1016/j.ic.2003.10.004)
+- **[Related]** P. Pudlák. *On Reducibility and Symmetry of Disjoint NP-Pairs.* Theoretical Computer Science 295(1–3):323–339, 2003. [DOI](https://doi.org/10.1016/s0304-3975(02)00411-5)
+- **[Related]** A. Atserias, E. Maneva. *Mean-Payoff Games and Propositional Proofs.* Information and Computation 209(4):664–691, 2011. [DOI](https://doi.org/10.1016/j.ic.2011.01.003)
+- **[Survey]** J. Krajíček. *Proof Complexity.* Cambridge University Press, Encyclopedia of Mathematics and its Applications 170, 2019. [DOI](https://doi.org/10.1017/9781108242066)
 - **[Survey]** P. Beame, T. Pitassi. *Propositional Proof Complexity: Past, Present, and Future.* Bulletin of the EATCS 65:66–89, 1998.
+- **[SOTA]** Noel Arteche, Albert Atserias, et al.. *The Proof Analysis Problem.* 2025. — [DOI](https://doi.org/10.1109/focs63196.2025.00133)
+- **[SOTA]** Erfan Khaniki. *Jump Operators, Interactive Proofs and Proof Complexity Generators.* 2024. — [DOI](https://doi.org/10.1109/focs61266.2024.00044)
 
 ## 10. Worked Example / Concrete Special Case
 

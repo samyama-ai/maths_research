@@ -4,10 +4,11 @@ title: "Berry Random Wave Model"
 topic: 05-analysis
 status: empirically-supported
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Berry Random Wave Model
@@ -81,13 +82,15 @@ Missing: a single fixed compact chaotic $(M,g)$ — say a hyperbolic surface or 
 $$\sum_{|\lambda_j - \lambda| \le 1} \varphi_j(x_1)\cdots\varphi_j(x_k)$$
 with $|x_i - x_l| \sim \lambda^{-1/2}$, i.e. off-diagonal terms in the $k$-point trace formula — currently intractable past $k=2$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Large-genus random surfaces.** Weil–Petersson random hyperbolic surfaces (Mirzakhani–Petri; Wu–Xue; Lipnowski–Wright) combined with Abert–Bergeron–Le Masson give RWC statements with high probability as genus $\to\infty$; extending to nodal-domain counts is active. *(frontier — verify)*
 - **Quantitative QE and higher moments.** Groups around Le Masson, Sahlsten, Dyatlov and Jin are pushing delocalisation and fractal-uncertainty methods toward third and fourth moments on fixed Anosov surfaces. *(frontier — verify)*
 - **Nodal-domain constants.** Numerical and rigorous refinements of $c_{\mathrm{NS}}$ (Nastasescu; Konrad; Beliaev–Kereta; Priya) show the Bogomolny–Schmit percolation value $0.0624$ is *not* exact; improved two-sided bounds via Ingremeau–Rivera's method are being sharpened.
 - **Percolation for smooth fields.** Muirhead, Rivera, Vanneuville, Severo: sharp phase transition and RSW for planar Gaussian fields with $\alpha$-decay; the Bessel kernel case remains the target.
 - **Arithmetic random waves beyond $n=2$.** Nodal-volume variance and non-universality on $\mathbb{T}^3$ and higher (Cammarota, Benatar, Maffucci, Rossi).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Gass et al. (2024) on *The number of critical points of a Gaussian field: finiteness of moments* ([DOI](https://doi.org/10.1007/s00440-024-01273-5)); and Armentano et al. (2025) on *On a general Kac–Rice formula for the measure of a level set* ([DOI](https://doi.org/10.1214/25-aap2158)).
 
 ## 8. Future Work
 
@@ -115,6 +118,8 @@ with $|x_i - x_l| \sim \lambda^{-1/2}$, i.e. off-diagonal terms in the $k$-point
 - **[Numerics]** D. Hejhal, B. Rackner. *On the topography of Maass waveforms for PSL(2,Z).* Experimental Mathematics, 1(4):275–305, 1992. [DOI](https://doi.org/10.1080/10586458.1992.10504562)
 - **[Survey]** I. Wigman. *On the nodal structures of random fields — a decade of results.* Journal of Applied and Computational Topology, 2023. [DOI](https://doi.org/10.1007/s41468-023-00140-x)
 - **[Survey]** S. Zelditch. *Eigenfunctions of the Laplacian on a Riemannian Manifold.* CBMS Regional Conference Series in Mathematics 125, American Mathematical Society, 2017. [DOI](https://doi.org/10.1090/cbms/125)
+- **[SOTA]** Louis Gass, Michele Stecconi. *The number of critical points of a Gaussian field: finiteness of moments.* 2024. — [DOI](https://doi.org/10.1007/s00440-024-01273-5)
+- **[SOTA]** Diego Armentano, Jean‐Marc Azäis, José Rafael León. *On a general Kac–Rice formula for the measure of a level set.* 2025. — [DOI](https://doi.org/10.1214/25-aap2158)
 
 ## 10. Worked Example / Concrete Special Case
 

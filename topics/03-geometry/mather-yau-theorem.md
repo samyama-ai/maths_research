@@ -4,10 +4,11 @@ title: "Mather-Yau Theorem"
 topic: 03-geometry
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Mather-Yau Theorem
@@ -125,7 +126,7 @@ with a proved complexity bound in $(\tau, n)$, together with an intrinsic charac
 - **[Related]** M. Benson and S. S.-T. Yau. *Equivalences between isolated hypersurface singularities.* Mathematische Annalen **287** (1990), 107–134. [DOI](https://doi.org/10.1007/bf01446880)
 - **[Related]** C. Seeley and S. S.-T. Yau. *Variation of complex structures and variation of Lie algebras.* Inventiones Mathematicae **99** (1990), 545–565. [DOI](https://doi.org/10.1007/bf01234430)
 - **[Survey]** G.-M. Greuel, C. Lossen and E. Shustin. *Introduction to Singularities and Deformations.* Springer Monographs in Mathematics, 2007. [DOI](https://doi.org/10.1007/3-540-28419-2)
-- **[Survey]** V. I. Arnold, S. M. Gusein-Zade and A. N. Varchenko. *Singularities of Differentiable Maps, Volume 1.* Birkhäuser, 1985.
+- **[Survey]** V. I. Arnold, S. M. Gusein-Zade and A. N. Varchenko. *Singularities of Differentiable Maps, Volume 1.* Birkhäuser, 1985. [DOI](https://doi.org/10.1007/978-1-4612-5154-5)
 - **[Context]** O. Zariski. *Some open questions in the theory of singularities.* Bulletin of the American Mathematical Society **77** (1971), 481–491. [DOI](https://doi.org/10.1090/s0002-9904-1971-12729-5)
 
 ## 10. Worked Example / Concrete Special Case

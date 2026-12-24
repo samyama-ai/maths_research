@@ -4,10 +4,11 @@ title: "Fokker Planck Convergence"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Convergence to Equilibrium for the Fokker-Planck Equation
@@ -89,7 +90,7 @@ The specific theoretical gap dividing the solved from the open lies in bridging 
 2. **Dimension-Free Bounds for Weakly Convex Geometries:** Establishing dimension-free convergence rates for potentials that are strictly convex at infinity but possess a flat or degenerate region near the origin. Current methods yield rates that vanish as the dimension $d \to \infty$.
 3. **Constructive Hypocoercivity with Rough Coefficients:** Extending Villani's commutator calculus to cases where the potential $V(x)$ or the friction coefficient $\gamma(x)$ are only Lipschitz or spatially dependent, breaking the regularity required for iterated Lie brackets $[\mathcal{T}, \mathcal{S}]$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Active schools of thought and contemporary techniques include:
 
@@ -97,6 +98,8 @@ Active schools of thought and contemporary techniques include:
 - **Quantitative Propagation of Chaos:** Linking the convergence of $N$-particle Langevin systems to the macroscopic nonlinear FPE. The frontier lies in achieving bounds that are uniform in both time $t$ and particle number $N$ for mildly singular potentials.
 - **Neural Operator Approximations *(frontier — verify)*:** Using deep generative models (like Score-Based Diffusion, which is fundamentally a reverse-time FPE) to empirically approximate the LSI constants of non-convex potentials in high dimensions. The mathematical community is currently attempting to formalize these empirical convergence bounds.
 - **Hypocoercivity via $L^2$ Space Splitting:** Following the Dolbeault-Mouhot-Schmeiser framework, simplifying the functional framework of hypocoercivity to require only micro-macro decomposition instead of high-order elliptic regularity, effectively porting kinetic FPE techniques to fractional and non-local operators.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Schuh (2024) on *Global contractivity for Langevin dynamics with distribution-dependent forces and uniform in time propagation of chaos* ([DOI](https://doi.org/10.1214/22-aihp1337)); and Chen et al. (2025) on *Uniform-in-time propagation of chaos for mean field Langevin dynamics* ([DOI](https://doi.org/10.1214/24-aihp1499)).
 
 ## 8. Future Work
 
@@ -107,11 +110,13 @@ Leading figures such as Cedric Villani, Felix Otto, and José Carrillo have high
 
 ## 9. Key References
 
-- **[Foundational]** Bakry, D., & Émery, M. *Diffusions hypercontractives*. Séminaire de Probabilités XIX 1983/84. Springer, 1985.
+- **[Foundational]** Bakry, D., & Émery, M. *Diffusions hypercontractives*. Séminaire de Probabilités XIX 1983/84. Springer, 1985. [DOI](https://doi.org/10.1007/bfb0075847)
 - **[Foundational]** Jordan, R., Kinderlehrer, D., & Otto, F. *The variational formulation of the Fokker-Planck equation*. SIAM Journal on Mathematical Analysis, 1998. [DOI](https://doi.org/10.1137/s0036141096303359)
-- **[Survey]** Villani, C. *Hypocoercivity*. Memoirs of the American Mathematical Society, 2009.
+- **[Survey]** Villani, C. *Hypocoercivity*. Memoirs of the American Mathematical Society, 2009. [DOI](https://doi.org/10.1090/s0065-9266-09-00567-5)
 - **[SOTA / Recent]** Carrillo, J. A., McCann, R. J., & Villani, C. *Kinetic equilibration rates for granular media and related equations: entropy dissipation and mass transportation estimates*. Revista Matemática Iberoamericana, 2003. [DOI](https://doi.org/10.4171/rmi/376)
 - **[SOTA / Recent]** Dolbeault, J., Mouhot, C., & Schmeiser, C. *Hypocoercivity for linear kinetic equations conserving mass*. Transactions of the American Mathematical Society, 2015. [DOI](https://doi.org/10.1090/s0002-9947-2015-06012-7)
+- **[SOTA]** Katharina Schuh. *Global contractivity for Langevin dynamics with distribution-dependent forces and uniform in time propagation of chaos.* 2024. — [DOI](https://doi.org/10.1214/22-aihp1337)
+- **[SOTA]** Fan Chen, Zhenjie Ren, Songbo Wang. *Uniform-in-time propagation of chaos for mean field Langevin dynamics.* 2025. — [DOI](https://doi.org/10.1214/24-aihp1499)
 
 ## 10. Worked Example / Concrete Special Case
 

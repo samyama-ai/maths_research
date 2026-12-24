@@ -4,10 +4,11 @@ title: "Covering Lemma for Extender Models"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Covering Lemma for Extender Models
@@ -93,13 +94,15 @@ Proven: an anti-large-cardinal hypothesis at the level of one Woodin cardinal yi
 
 The exact step to cross is: **produce a $\Sigma_2$-definable, generically absolute, universal core model $K$ from "there is no inner model with a superstrong cardinal".** All the covering machinery (interpolation, hull condensation, the reductio at $\lambda^+$) is known to relativize once such a $K$ is in hand; what is missing is the iterability of $K^c$ for non-domestic levels and the termination of comparison. Equivalently: solve the *core model iterability problem* past superstrong.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Münster school** (Schindler, Schlutzenberg, Fuchs, Müller): iterability from long extenders, $\mathsf{MM}^{++}$ and core-model-induction applications; Schlutzenberg's work on the self-iterability and definability of $\mathrm{Ult}(V,j)$-style models is the most active thread. *(frontier — verify)*
 - **Berkeley/UCLA** (Steel, Sargsyan and collaborators, now partly at IMPAN Warsaw): the Least Branch Hierarchy (lbr-hod mice), which merges hod-mouse and extender-model methods and is the leading candidate for a $K$ past superstrong. Steel's *A Comparison Process for Mouse Pairs* (2022) is the reference text. *(frontier — verify)*
 - **Core model induction** as the working substitute: rather than a global $K$, one proves weak-covering-strength consequences level by level from determinacy hypotheses (Sargsyan, Steel, Trang).
 - **Ultimate-L programme** (Woodin): the $V=\mathrm{Ultimate}\text{-}L$ axiom would provide a covering-type analysis at all levels via the HOD Dichotomy; contingent on the $\Omega$-conjecture and the HOD Conjecture.
 - Applications keep the problem live: Cox's covering theorems for stationary set reflection, and the derivation of failures of $\square$ and SCH from weak covering.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Adolf et al. (2024) on *Approachable free subsets and fine structure derived scales* ([DOI](https://doi.org/10.1016/j.apal.2024.103428)); and Sargsyan et al. (2024) on *The exact consistency strength of the generic absoluteness for the universally Baire sets* ([DOI](https://doi.org/10.1017/fms.2023.127)).
 
 ## 8. Future Work
 
@@ -112,25 +115,27 @@ The exact step to cross is: **produce a $\Sigma_2$-definable, generically absolu
 ## 9. Key References
 
 - **[Foundational]** K. Devlin and R. B. Jensen. *Marginalia to a theorem of Silver.* In: Logic Colloquium '73, Lecture Notes in Mathematics 499, Springer, 1975.
-- **[Foundational]** A. Dodd and R. B. Jensen. *The core model.* Annals of Mathematical Logic 20 (1981), 43–75.
-- **[Foundational]** A. Dodd and R. B. Jensen. *The covering lemma for K.* Annals of Mathematical Logic 22 (1982), 1–30; and *The covering lemma for L[U].* Annals of Mathematical Logic 22 (1982), 127–135.
-- **[Foundational]** W. J. Mitchell. *The core model for sequences of measures I.* Mathematical Proceedings of the Cambridge Philosophical Society 95 (1984), 229–260.
-- **[Foundational]** W. J. Mitchell and J. R. Steel. *Fine Structure and Iteration Trees.* Lecture Notes in Logic 3, Springer, 1994.
-- **[SOTA]** J. R. Steel. *The Core Model Iterability Problem.* Lecture Notes in Logic 8, Springer, 1996.
-- **[SOTA]** W. J. Mitchell and E. Schimmerling. *Weak covering without countable closure.* Mathematical Research Letters 2 (1995), 595–609.
+- **[Foundational]** A. Dodd and R. B. Jensen. *The core model.* Annals of Mathematical Logic 20 (1981), 43–75. [DOI](https://doi.org/10.1017/cbo9780511600586)
+- **[Foundational]** A. Dodd and R. B. Jensen. *The covering lemma for K.* Annals of Mathematical Logic 22 (1982), 1–30; and *The covering lemma for L[U].* Annals of Mathematical Logic 22 (1982), 127–135. [DOI](https://doi.org/10.1016/0003-4843(82)90013-4)
+- **[Foundational]** W. J. Mitchell. *The core model for sequences of measures I.* Mathematical Proceedings of the Cambridge Philosophical Society 95 (1984), 229–260. [DOI](https://doi.org/10.1017/s030500410006151x)
+- **[Foundational]** W. J. Mitchell and J. R. Steel. *Fine Structure and Iteration Trees.* Lecture Notes in Logic 3, Springer, 1994. [DOI](https://doi.org/10.1007/978-3-662-21903-4)
+- **[SOTA]** J. R. Steel. *The Core Model Iterability Problem.* Lecture Notes in Logic 8, Springer, 1996. [DOI](https://doi.org/10.1007/978-3-662-22485-4)
+- **[SOTA]** W. J. Mitchell and E. Schimmerling. *Weak covering without countable closure.* Mathematical Research Letters 2 (1995), 595–609. [DOI](https://doi.org/10.4310/mrl.1995.v2.n5.a6)
 - **[SOTA]** W. J. Mitchell, E. Schimmerling and J. R. Steel. *The covering lemma up to a Woodin cardinal.* Annals of Pure and Applied Logic 84 (1997), 219–255.
-- **[SOTA]** E. Schimmerling and J. R. Steel. *The maximality of the core model.* Transactions of the American Mathematical Society 351 (1999), 3119–3141.
+- **[SOTA]** E. Schimmerling and J. R. Steel. *The maximality of the core model.* Transactions of the American Mathematical Society 351 (1999), 3119–3141. [DOI](https://doi.org/10.1090/s0002-9947-99-02411-3)
 - **[SOTA]** A. Andretta, I. Neeman and J. R. Steel. *The domestic levels of $K^c$ are iterable.* Israel Journal of Mathematics 125 (2001), 157–201.
 - **[SOTA]** I. Neeman. *Inner models in the region of a Woodin limit of Woodins.* Annals of Pure and Applied Logic 116 (2002), 67–155.
 - **[SOTA]** R. B. Jensen and J. R. Steel. *K without the measurable.* Journal of Symbolic Logic 78 (2013), 708–734.
-- **[SOTA]** G. Sargsyan. *Hod Mice and the Mouse Set Conjecture.* Memoirs of the American Mathematical Society 236, 2015.
-- **[SOTA]** J. R. Steel. *A Comparison Process for Mouse Pairs.* Lecture Notes in Logic 51, Cambridge University Press, 2022.
-- **[Survey]** W. J. Mitchell. *The covering lemma.* In: Handbook of Set Theory (Foreman, Kanamori, eds.), Springer, 2010, 1497–1594.
+- **[SOTA]** G. Sargsyan. *Hod Mice and the Mouse Set Conjecture.* Memoirs of the American Mathematical Society 236, 2015. [DOI](https://doi.org/10.1090/memo/1111)
+- **[SOTA]** J. R. Steel. *A Comparison Process for Mouse Pairs.* Lecture Notes in Logic 51, Cambridge University Press, 2022. [DOI](https://doi.org/10.1017/9781108886840)
+- **[Survey]** W. J. Mitchell. *The covering lemma.* In: Handbook of Set Theory (Foreman, Kanamori, eds.), Springer, 2010, 1497–1594. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_19)
 - **[Survey]** R. Schindler and M. Zeman. *Fine structure.* In: Handbook of Set Theory, Springer, 2010, 605–656.
 - **[Survey]** E. Schimmerling. *The ABC's of mice.* Bulletin of Symbolic Logic 7 (2001), 485–503.
-- **[Survey]** M. Zeman. *Inner Models and Large Cardinals.* de Gruyter Series in Logic and its Applications 5, 2002.
+- **[Survey]** M. Zeman. *Inner Models and Large Cardinals.* de Gruyter Series in Logic and its Applications 5, 2002. [DOI](https://doi.org/10.1515/9783110857818)
 - **[Context]** W. H. Woodin. *Suitable extender models I.* Journal of Mathematical Logic 10 (2010), 101–339; and *In search of Ultimate-L.* Bulletin of Symbolic Logic 23 (2017), 1–109.
-- **[Application]** S. Cox. *Covering theorems for the core model, and an application to stationary set reflection.* Annals of Pure and Applied Logic 161 (2010), 66–93.
+- **[Application]** S. Cox. *Covering theorems for the core model, and an application to stationary set reflection.* Annals of Pure and Applied Logic 161 (2010), 66–93. [DOI](https://doi.org/10.1016/j.apal.2009.06.001)
+- **[SOTA]** Dominik Thomas Adolf, Omer Ben-Neria. *Approachable free subsets and fine structure derived scales.* 2024. — [DOI](https://doi.org/10.1016/j.apal.2024.103428)
+- **[SOTA]** Grigor Sargsyan, Nam Trang. *The exact consistency strength of the generic absoluteness for the universally Baire sets.* 2024. — [DOI](https://doi.org/10.1017/fms.2023.127)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Lipman-Zariski Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Lipman-Zariski Conjecture
@@ -90,13 +91,15 @@ Missing: a normal complex variety $X$ with $\dim X \ge 4$, singular locus of dim
 $$\pi_*\Omega^1_{\widetilde X} \;=\; \Omega^{[1]}_X$$
 is known, and it genuinely fails. The precise step to cross: show that a **nowhere-vanishing frame of $\mathcal{T}_X$ by itself forces discrepancies $a_i \ge -1$** (i.e. freeness implies log canonicity), or find a substitute for the extension theorem that only uses the existence of $n$ independent global derivations. Either direction closes the gap; a counterexample would require constructing a non-lc singularity whose derivation module is free — currently no construction technique produces free derivation modules on non-lc germs.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Bayreuth / Freiburg school (Graf, Kebekus, and collaborators).** Continued work on extension theorems for $1$-forms beyond klt, using Hodge modules and the Kebekus–Schnell machinery. The target is a "weak extension" statement adequate for LZ under freeness assumptions alone. *(frontier — verify)*
 - **Foliation-theoretic route (Druel, Spicer, and the birational foliated MMP).** A free tangent sheaf is a rank-$n$ foliation with trivial determinant; recent progress on the MMP for foliations gives adjunction and canonical-bundle formulas that may be applied to non-lc bases. *(frontier — verify)*
 - **$D$-module and Lie-algebroid approaches (Källström and successors).** Studying $\operatorname{Der}_k(R)$ as a Lie–Rinehart algebra: freeness plus integrability constraints on $[D_i,D_j]$ used to force the associated graded ring to be polynomial.
 - **Characteristic-$p$ boundary.** Explicit study of which char-$p$ counterexamples lift, to identify the exact char-$0$ ingredient any proof must use (resolution vs. Hodge theory).
 - **Computational search.** Macaulay2/Singular experiments computing $\operatorname{Der}$ of non-lc cones and determinantal singularities, checking minimal-generator counts against rank; no free examples found.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kawakami (2024) on *Extendability of differential forms via Cartier operators* ([DOI](https://doi.org/10.4171/jems/1542)); and Claudon et al. (2024) on *Equality in the Miyaoka–Yau inequality and uniformization of non-positively curved klt pairs* ([DOI](https://doi.org/10.5802/crmath.599)).
 
 ## 8. Future Work
 
@@ -120,6 +123,8 @@ is known, and it genuinely fails. The precise step to cross: show that a **nowhe
 - **[Toolkit]** D. Greb, S. Kebekus, S. J. Kovács, T. Peternell. *Differential forms on log canonical spaces.* Publications Mathématiques de l'IHÉS **114** (2011), 87–169. [DOI](https://doi.org/10.1007/s10240-011-0036-0)
 - **[Toolkit]** S. Kebekus, C. Schnell. *Extending holomorphic forms from the regular locus of a complex space to a resolution of singularities.* Journal of the American Mathematical Society **34** (2021), 315–368. [DOI](https://doi.org/10.1090/jams/962)
 - **[Background]** E. Kunz. *Kähler Differentials.* Vieweg, Advanced Lectures in Mathematics, 1986. [DOI](https://doi.org/10.1007/978-3-663-14074-0)
+- **[SOTA]** Tatsuro Kawakami. *Extendability of differential forms via Cartier operators.* 2024. — [DOI](https://doi.org/10.4171/jems/1542)
+- **[SOTA]** Benoît Claudon, Patrick Graf, Henri Guenancia. *Equality in the Miyaoka–Yau inequality and uniformization of non-positively curved klt pairs.* 2024. — [DOI](https://doi.org/10.5802/crmath.599)
 
 ## 10. Worked Example / Concrete Special Case
 

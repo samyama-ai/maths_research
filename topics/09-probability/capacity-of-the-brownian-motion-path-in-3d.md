@@ -4,10 +4,11 @@ title: "Capacity of the Brownian Motion Path in 3D"
 topic: 09-probability
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Capacity of the Brownian Motion Path in 3D
@@ -90,13 +91,15 @@ Wanted: the distribution of $\mathcal{C}_3$, or at minimum $\mathbb{E}[\mathcal{
 
 The precise missing step is a **tractable representation of the equilibrium measure of the Brownian trace**. In $d\ge 5$ one writes $\mathrm{cap}(R_n)=\sum_x \mathbb{P}_x(\text{no return})$ and the summands decorrelate; in $d=4$ the correlations produce exactly one logarithm and mean-field is exact. In $d=3$ the escape probability from a point of the path is an $O(1)$-order functional of the entire path, so the sum does not factorise at any order. Crossing the gap requires either (a) a stochastic-calculus identity expressing $\mathcal{C}_3$ as an additive functional plus a controllable remainder, or (b) an exactly solvable branching/tree model that is *equal* to — not merely equivalent up to constants with — the Brownian trace.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Asselah–Schapira–Sousi school (Paris-Est Créteil, Aix-Marseille, Cambridge).** Deviation theory for the capacity of the range: moderate and large deviations, and the "swelling/folding" phase transition (the shape of the range conditioned on atypically small capacity). Techniques: last-exit decompositions and a Lyapunov-type sub-additivity.
 - **Precise fluctuation theory in $d=3$.** Identifying the limit law of $n^{-1/2}\mathrm{cap}(R_n)$ with $\frac{2\pi}{3\sqrt3}\mathcal{C}_3$ including the invariance-principle error rate, and the small-$a$ expansion $\mathrm{cap}(\mathcal{W}^a[0,1])=\mathcal{C}_3 + \kappa\,(\log(1/a))^{-1}+o((\log(1/a))^{-1})$ *(frontier — verify)*.
 - **Random interlacements (Sznitman school, ETH/Zurich, Technion, Cologne).** Capacity of the range is the basic input to interlacement local-set decompositions and to disconnection/cover-time large deviations; sharper $d=3$ constants would sharpen those results.
 - **Numerics.** High-precision Monte-Carlo of $\mathrm{cap}_{\mathbb{Z}^3}(R_n)$ with Richardson extrapolation in $n^{-1/2}$ gives $\mathbb{E}[\mathcal{C}_3]$ to a few digits; no published value has been independently reproduced at high precision *(frontier — verify)*.
 - **Multifractal / thick-point angle (Dembo–Peres–Rosen–Zeitouni lineage).** Localising where the equilibrium measure lives on the path — conjecturally on the "thin" (few-visit) points — as a route to a representation formula.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dembo et al. (2024) on *Capacity of the range of random walk: The law of the iterated logarithm* ([DOI](https://doi.org/10.1214/24-aop1692)); and Prévost (2025) on *First Passage Percolation, Local Uniqueness for Interlacements and Capacity of Random Walk* ([DOI](https://doi.org/10.1007/s00220-024-05195-0)).
 
 ## 8. Future Work
 
@@ -108,18 +111,20 @@ The precise missing step is a **tractable representation of the equilibrium meas
 
 ## 9. Key References
 
-- **[Foundational]** F. Spitzer. *Electrostatic capacity, heat flow, and Brownian motion.* Zeitschrift für Wahrscheinlichkeitstheorie und verwandte Gebiete, 3:110–121, 1964.
-- **[Foundational]** S. C. Port and C. J. Stone. *Brownian Motion and Classical Potential Theory.* Academic Press, 1978.
+- **[Foundational]** F. Spitzer. *Electrostatic capacity, heat flow, and Brownian motion.* Zeitschrift für Wahrscheinlichkeitstheorie und verwandte Gebiete, 3:110–121, 1964. [DOI](https://doi.org/10.1007/bf00535970)
+- **[Foundational]** S. C. Port and C. J. Stone. *Brownian Motion and Classical Potential Theory.* Academic Press, 1978. [DOI](https://doi.org/10.1016/b978-0-125-61850-2.x5001-1)
 - **[Foundational]** J.-F. Le Gall. *Sur une conjecture de M. Kac.* Probability Theory and Related Fields, 78:389–402, 1988.
-- **[Key structural]** R. Pemantle, Y. Peres, and J. W. Shapiro. *The trace of spatial Brownian motion is capacity-equivalent to the unit square.* Probability Theory and Related Fields, 106:379–399, 1996.
-- **[Key structural]** Y. Peres. *Intersection-equivalence of Brownian paths and certain branching processes.* Communications in Mathematical Physics, 177:417–434, 1996.
-- **[SOTA]** A. Asselah, B. Schapira, and P. Sousi. *Capacity of the range of random walk on $\mathbb{Z}^d$.* Transactions of the American Mathematical Society, 370, 2018.
-- **[SOTA]** A. Asselah, B. Schapira, and P. Sousi. *Capacity of the range of random walk on $\mathbb{Z}^4$.* Annals of Probability, 47, 2019.
-- **[SOTA]** A. Asselah, B. Schapira, and P. Sousi. *Strong law of large numbers for the capacity of the Wiener sausage in dimension four.* Probability Theory and Related Fields, 173, 2019.
-- **[Related]** M. van den Berg, E. Bolthausen, and F. den Hollander. *Moderate deviations for the volume of the Wiener sausage.* Annals of Mathematics, 153:355–406, 2001.
+- **[Key structural]** R. Pemantle, Y. Peres, and J. W. Shapiro. *The trace of spatial Brownian motion is capacity-equivalent to the unit square.* Probability Theory and Related Fields, 106:379–399, 1996. [DOI](https://doi.org/10.1007/s004400050070)
+- **[Key structural]** Y. Peres. *Intersection-equivalence of Brownian paths and certain branching processes.* Communications in Mathematical Physics, 177:417–434, 1996. [DOI](https://doi.org/10.1007/bf02101900)
+- **[SOTA]** A. Asselah, B. Schapira, and P. Sousi. *Capacity of the range of random walk on $\mathbb{Z}^d$.* Transactions of the American Mathematical Society, 370, 2018. [DOI](https://doi.org/10.1090/tran/7247)
+- **[SOTA]** A. Asselah, B. Schapira, and P. Sousi. *Capacity of the range of random walk on $\mathbb{Z}^4$.* Annals of Probability, 47, 2019. [DOI](https://doi.org/10.1214/18-aop1288)
+- **[SOTA]** A. Asselah, B. Schapira, and P. Sousi. *Strong law of large numbers for the capacity of the Wiener sausage in dimension four.* Probability Theory and Related Fields, 173, 2019. [DOI](https://doi.org/10.1007/s00440-018-0842-0)
+- **[Related]** M. van den Berg, E. Bolthausen, and F. den Hollander. *Moderate deviations for the volume of the Wiener sausage.* Annals of Mathematics, 153:355–406, 2001. [DOI](https://doi.org/10.2307/2661345)
 - **[Survey / Book]** P. Mörters and Y. Peres. *Brownian Motion.* Cambridge University Press, 2010 (Chapters 8–10: capacity, dimension, intersections).
-- **[Survey / Book]** G. F. Lawler. *Intersections of Random Walks.* Birkhäuser, 1991.
-- **[Related]** A.-S. Sznitman. *Brownian Motion, Obstacles and Random Media.* Springer, 1998.
+- **[Survey / Book]** G. F. Lawler. *Intersections of Random Walks.* Birkhäuser, 1991. [DOI](https://doi.org/10.1007/978-1-4612-0771-9)
+- **[Related]** A.-S. Sznitman. *Brownian Motion, Obstacles and Random Media.* Springer, 1998. [DOI](https://doi.org/10.1007/978-3-662-11281-6)
+- **[SOTA]** Amir Dembo, Izumi Okada. *Capacity of the range of random walk: The law of the iterated logarithm.* 2024. — [DOI](https://doi.org/10.1214/24-aop1692)
+- **[SOTA]** Alexis Prévost. *First Passage Percolation, Local Uniqueness for Interlacements and Capacity of Random Walk.* 2025. — [DOI](https://doi.org/10.1007/s00220-024-05195-0)
 
 ## 10. Worked Example / Concrete Special Case
 

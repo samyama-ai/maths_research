@@ -4,10 +4,11 @@ title: "Rigidity of Ancient Solutions to the Ricci Flow in Higher Dimensions"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Rigidity of Ancient Solutions to the Ricci Flow in Higher Dimensions
@@ -92,12 +93,14 @@ Everything proven in Section 4 for $n \ge 4$ is either **compact** or **soliton-
 
 Once rotational symmetry is available, the flow reduces to a scalar quasilinear parabolic equation for the warping function and Brendle's 2014 soliton-uniqueness argument closes the case. The obstruction is producing the $\binom{n}{2}$ approximate Killing fields on the neck, solving the associated linear elliptic system for exact Killing fields on the cap region, and showing the error decays through the (now larger) unstable spectrum. In 3D this decay is proved by a delicate Carleman-type estimate on the parabolic cylinder; the $n$-dimensional analogue has been announced only under additional symmetry or additional pinching.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Columbia / Brendle's school.** Extension of the compact $n\ge 4$ classification to noncompact ancient solutions with uniformly PIC; Naff's cylindrical and pinching estimates for high-dimensional necks are the technical engine. *(frontier — verify)*
 - **Bamler's structure theory.** The $\mathbb{F}$-convergence and compactness theory for Ricci flows (Invent. Math. 2023) gives singular-space limits and codimension-4 partial regularity; groups at Berkeley are using it to constrain the possible asymptotic shrinkers of 4D $\kappa$-solutions without PIC hypotheses. *(frontier — verify)*
 - **Kähler-Ricci ancient solutions.** Classification of $\kappa$-noncollapsed ancient solutions in the Kähler category (nonnegative bisectional curvature) is more tractable; complex-dimension-2 progress is being pursued as a testing ground for the real 4D case. *(frontier — verify)*
 - **Collapsed / low-symmetry solitons.** Following Lai, the classification of 3D steady solitons with $O(2)$ symmetry and the moduli of flying wings clarify exactly which hypotheses in the conjecture are indispensable.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chodosh et al. (2024) on *Mean curvature flow with generic initial data* ([DOI](https://doi.org/10.1007/s00222-024-01258-0)); and Bauerschmidt et al. (2024) on *Stochastic dynamics and the Polchinski equation: An introduction* ([DOI](https://doi.org/10.1214/24-ps27)).
 
 ## 8. Future Work
 
@@ -109,21 +112,23 @@ Once rotational symmetry is available, the flow reduces to a scalar quasilinear 
 
 ## 9. Key References
 
-- **[Foundational]** R. S. Hamilton. *Three-manifolds with positive Ricci curvature.* J. Differential Geom. 17 (1982), 255–306.
+- **[Foundational]** R. S. Hamilton. *Three-manifolds with positive Ricci curvature.* J. Differential Geom. 17 (1982), 255–306. [DOI](https://doi.org/10.4310/jdg/1214436922)
 - **[Foundational]** G. Perelman. *The entropy formula for the Ricci flow and its geometric applications.* arXiv:math/0211159, 2002.
-- **[Foundational]** B. Chow, P. Lu, L. Ni. *Hamilton's Ricci Flow.* Graduate Studies in Mathematics 77, AMS, 2006.
-- **[SOTA]** S. Brendle. *Ancient solutions to the Ricci flow in dimension 3.* Acta Math. 225 (2020), 1–102.
-- **[SOTA]** S. Brendle, P. Daskalopoulos, N. Sesum. *Uniqueness of compact ancient solutions to three-dimensional Ricci flow.* Invent. Math. 226 (2021), 579–651.
-- **[SOTA]** S. Brendle, P. Daskalopoulos, K. Naff, N. Sesum. *Uniqueness of compact ancient solutions to the higher-dimensional Ricci flow.* J. reine angew. Math. (Crelle) 795 (2023), 85–138.
-- **[SOTA]** S. Brendle. *Rotational symmetry of Ricci solitons in higher dimensions.* J. Differential Geom. 97 (2014), 191–214.
-- **[SOTA]** S. Brendle. *Ricci flow with surgery on manifolds with positive isotropic curvature.* Ann. of Math. 190 (2019), 465–559.
+- **[Foundational]** B. Chow, P. Lu, L. Ni. *Hamilton's Ricci Flow.* Graduate Studies in Mathematics 77, AMS, 2006. [DOI](https://doi.org/10.1090/gsm/077)
+- **[SOTA]** S. Brendle. *Ancient solutions to the Ricci flow in dimension 3.* Acta Math. 225 (2020), 1–102. [DOI](https://doi.org/10.4310/acta.2020.v225.n1.a1)
+- **[SOTA]** S. Brendle, P. Daskalopoulos, N. Sesum. *Uniqueness of compact ancient solutions to three-dimensional Ricci flow.* Invent. Math. 226 (2021), 579–651. [DOI](https://doi.org/10.1007/s00222-021-01054-0)
+- **[SOTA]** S. Brendle, P. Daskalopoulos, K. Naff, N. Sesum. *Uniqueness of compact ancient solutions to the higher-dimensional Ricci flow.* J. reine angew. Math. (Crelle) 795 (2023), 85–138. [DOI](https://doi.org/10.1515/crelle-2022-0075)
+- **[SOTA]** S. Brendle. *Rotational symmetry of Ricci solitons in higher dimensions.* J. Differential Geom. 97 (2014), 191–214. [DOI](https://doi.org/10.4310/jdg/1405447804)
+- **[SOTA]** S. Brendle. *Ricci flow with surgery on manifolds with positive isotropic curvature.* Ann. of Math. 190 (2019), 465–559. [DOI](https://doi.org/10.4007/annals.2019.190.2.2)
 - **[SOTA]** R. Bamler, B. Kleiner. *On the rotational symmetry of 3-dimensional $\kappa$-solutions.* J. reine angew. Math. 765 (2020), 233–248.
-- **[SOTA]** R. Bamler. *Compactness theory of the space of super Ricci flows.* Invent. Math. 233 (2023), 1121–1277.
+- **[SOTA]** R. Bamler. *Compactness theory of the space of super Ricci flows.* Invent. Math. 233 (2023), 1121–1277. [DOI](https://doi.org/10.1007/s00222-023-01196-3)
 - **[SOTA]** Y. Lai. *A family of 3-dimensional steady gradient Ricci solitons that are flying wings.* J. Differential Geom. 126 (2024).
-- **[Related]** P. Daskalopoulos, R. Hamilton, N. Sesum. *Classification of ancient compact solutions to the Ricci flow on surfaces.* J. Differential Geom. 91 (2012), 171–214.
-- **[Related]** S. Angenent, P. Daskalopoulos, N. Sesum. *Uniqueness of two-convex closed ancient solutions to the mean curvature flow.* Ann. of Math. 192 (2020), 353–436.
-- **[Related]** M. Feldman, T. Ilmanen, D. Knopf. *Rotationally symmetric shrinking and expanding gradient Kähler-Ricci solitons.* J. Differential Geom. 65 (2003), 169–209.
-- **[Survey]** J. Morgan, G. Tian. *Ricci Flow and the Poincaré Conjecture.* Clay Mathematics Monographs 3, AMS, 2007.
+- **[Related]** P. Daskalopoulos, R. Hamilton, N. Sesum. *Classification of ancient compact solutions to the Ricci flow on surfaces.* J. Differential Geom. 91 (2012), 171–214. [DOI](https://doi.org/10.4310/jdg/1344430821)
+- **[Related]** S. Angenent, P. Daskalopoulos, N. Sesum. *Uniqueness of two-convex closed ancient solutions to the mean curvature flow.* Ann. of Math. 192 (2020), 353–436. [DOI](https://doi.org/10.4007/annals.2020.192.2.2)
+- **[Related]** M. Feldman, T. Ilmanen, D. Knopf. *Rotationally symmetric shrinking and expanding gradient Kähler-Ricci solitons.* J. Differential Geom. 65 (2003), 169–209. [DOI](https://doi.org/10.4310/jdg/1090511686)
+- **[Survey]** J. Morgan, G. Tian. *Ricci Flow and the Poincaré Conjecture.* Clay Mathematics Monographs 3, AMS, 2007. [DOI](https://doi.org/10.1007/bf02986174)
+- **[SOTA]** Otis Chodosh, Kyeongsu Choi, et al.. *Mean curvature flow with generic initial data.* 2024. — [DOI](https://doi.org/10.1007/s00222-024-01258-0)
+- **[SOTA]** Roland Bauerschmidt, Thierry Bodineau, Benoit Dagallier. *Stochastic dynamics and the Polchinski equation: An introduction.* 2024. — [DOI](https://doi.org/10.1214/24-ps27)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Coleman-Gross Conjecture on Torsion Points and Higher Genus Curves (Mani
 topic: 03-geometry
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Coleman-Gross Conjecture on Torsion Points and Higher Genus Curves (Manin-Mumford Effectivity)
@@ -89,13 +90,15 @@ Proven: (i) finiteness for all $C$; (ii) $\\#T_b(C) \le c(g)$ with $c(g)$ existi
 
 Missing: the bridge from "an unspecified $c(g)$ exists" to a written-down $c(g)$, and from "$p$ exists" to "$p$ is bounded in terms of $g$ alone". The precise crossing point is an **effective height gap**: a computable $\epsilon(g) > 0$ such that every non-torsion $P \in C(\overline{\mathbb{Q}})$ satisfies $\hat h(\iota_b(P)) \ge \epsilon(g)$ relative to a normalised theta divisor — an effective, uniform Bogomolov inequality for the Abel–Jacobi image. Everything else in EMM-2 follows from that by a standard covering/counting argument.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Quadratic Chabauty and Coleman–Gross heights.** Balakrishnan–Dogra and collaborators (Oxford, Boston University, MIT) compute $p$-adic heights to cut out rational and torsion points; the same local expansions certify packet completeness on individual curves. Software: `SageMath`/`Magma` Coleman-integration packages.
 - **Tropical and Berkovich Chabauty.** Katz–Rabinoff–Zureick-Brown-style methods extend $p$-adic zero-counting to bad reduction via metric graphs; extending torsion-packet counts to arbitrary semistable models is the active frontier *(frontier — verify)*.
 - **Explicating $c(g)$.** Groups around Gao (Sorbonne/Peking), Kühne (Basel), and Habegger (Basel) are examining which steps of the uniform Bogomolov proof can be made effective; partial effectivity in the non-degenerate range has been announced *(frontier — verify)*.
 - **Arithmetic dynamics.** DeMarco–Krieger–Ye's equidistribution techniques yield explicit bounds for families where the relevant dynamical systems are computable (Lattès-type, bielliptic genus 2).
 - **Model-theoretic effectivity.** Refinements of Hrushovski's difference-field proof aiming at bounds polynomial in $g$ and the degree of a good reduction datum.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Gao et al. (2026) on *The relative Manin–Mumford conjecture* ([DOI](https://doi.org/10.1007/s00222-026-01443-3)); and Binyamini et al. (2026) on *An effective Pila–Wilkie theorem for sets definable using Pfaffian functions, with some diophantine applications* ([DOI](https://doi.org/10.4171/jems/1761)).
 
 ## 8. Future Work
 
@@ -109,26 +112,28 @@ Missing: the bridge from "an unspecified $c(g)$ exists" to a written-down $c(g)$
 
 - **[Foundational]** M. Raynaud. *Courbes sur une variété abélienne et points de torsion.* Inventiones Mathematicae 71 (1983), 207–233.
 - **[Foundational]** M. Raynaud. *Sous-variétés d'une variété abélienne et points de torsion.* In *Arithmetic and Geometry*, Vol. I, Progress in Mathematics 35, Birkhäuser, 1983, 327–352.
-- **[Foundational]** R. F. Coleman. *Torsion points on curves and $p$-adic abelian integrals.* Annals of Mathematics 121 (1985), 111–168.
-- **[Foundational]** R. F. Coleman. *Ramified torsion points on curves.* Duke Mathematical Journal 54 (1987), 615–640.
+- **[Foundational]** R. F. Coleman. *Torsion points on curves and $p$-adic abelian integrals.* Annals of Mathematics 121 (1985), 111–168. [DOI](https://doi.org/10.2307/1971194)
+- **[Foundational]** R. F. Coleman. *Ramified torsion points on curves.* Duke Mathematical Journal 54 (1987), 615–640. [DOI](https://doi.org/10.1215/s0012-7094-87-05425-1)
 - **[Foundational]** R. F. Coleman and B. H. Gross. *$p$-adic heights on curves.* In *Algebraic Number Theory*, Advanced Studies in Pure Mathematics 17, 1989, 73–81.
 - **[Foundational]** M. Hindry. *Autour d'une conjecture de Serge Lang.* Inventiones Mathematicae 94 (1988), 575–603.
 - **[Effective bound]** A. Buium. *Intersections in jet spaces and a conjecture of S. Lang.* Annals of Mathematics 136 (1992), 557–567.
-- **[Structural]** E. Hrushovski. *The Manin–Mumford conjecture and the model theory of difference fields.* Annals of Pure and Applied Logic 112 (2001), 43–115.
-- **[Structural]** J. Pila and U. Zannier. *Rational points in periodic analytic sets and the Manin–Mumford conjecture.* Rendiconti Lincei — Matematica e Applicazioni 19 (2008), 149–162.
+- **[Structural]** E. Hrushovski. *The Manin–Mumford conjecture and the model theory of difference fields.* Annals of Pure and Applied Logic 112 (2001), 43–115. [DOI](https://doi.org/10.1016/s0168-0072(01)00096-3)
+- **[Structural]** J. Pila and U. Zannier. *Rational points in periodic analytic sets and the Manin–Mumford conjecture.* Rendiconti Lincei — Matematica e Applicazioni 19 (2008), 149–162 — [DOI](https://doi.org/10.4171/rlm/514)
 - **[Computed cases]** R. Coleman, B. Kaskel, K. Ribet. *Torsion points on $X_0(N)$.* Proceedings of Symposia in Pure Mathematics 66, Part 1, AMS, 1999.
-- **[Computed cases]** M. Baker. *Torsion points on modular curves.* Inventiones Mathematicae 140 (2000), 487–509.
-- **[Computed cases]** M. Baker and B. Poonen. *Torsion packets on curves.* Compositio Mathematica 127 (2001), 109–116.
-- **[Computed cases]** J. Boxall and D. Grant. *Examples of torsion points on genus two curves.* Transactions of the AMS 352 (2000), 4533–4555.
+- **[Computed cases]** M. Baker. *Torsion points on modular curves.* Inventiones Mathematicae 140 (2000), 487–509. [DOI](https://doi.org/10.1007/s002220050370)
+- **[Computed cases]** M. Baker and B. Poonen. *Torsion packets on curves.* Compositio Mathematica 127 (2001), 109–116. [DOI](https://doi.org/10.1023/a:1017557230785)
+- **[Computed cases]** J. Boxall and D. Grant. *Examples of torsion points on genus two curves.* Transactions of the AMS 352 (2000), 4533–4555. [DOI](https://doi.org/10.1090/s0002-9947-00-02368-0)
 - **[Quantitative]** G. Rémond. *Décompte dans une conjecture de Lang.* Inventiones Mathematicae 142 (2000), 513–545.
 - **[SOTA / Recent]** L. DeMarco, H. Krieger, H. Ye. *Uniform Manin–Mumford for a family of genus 2 curves.* Annals of Mathematics 191 (2020), 949–1001.
 - **[SOTA / Recent]** L. Kühne. *Equidistribution in families of abelian varieties and uniformity.* arXiv:2101.10272, 2021.
-- **[SOTA / Recent]** Z. Gao, T. Ge, L. Kühne. *The uniform Mordell–Lang conjecture.* arXiv:2105.15085, 2021.
-- **[SOTA / Recent]** V. Dimitrov, Z. Gao, P. Habegger. *Uniformity in Mordell–Lang for curves.* Annals of Mathematics 194 (2021), 237–298.
+- **[SOTA / Recent]** Z. Gao, T. Ge, L. Kühne. *The uniform Mordell–Lang conjecture.* arXiv:2105.15085, 2021. [DOI](https://doi.org/10.5802/pmihes.26)
+- **[SOTA / Recent]** V. Dimitrov, Z. Gao, P. Habegger. *Uniformity in Mordell–Lang for curves.* Annals of Mathematics 194 (2021), 237–298. [DOI](https://doi.org/10.4007/annals.2021.194.1.4)
 - **[Method]** J. S. Balakrishnan and N. Dogra. *Quadratic Chabauty and rational points I: $p$-adic heights.* Duke Mathematical Journal 167 (2018), 1981–2038.
-- **[Method]** E. Katz, J. Rabinoff, D. Zureick-Brown. *Uniform bounds for the number of rational points on curves of small Mordell–Weil rank.* Duke Mathematical Journal 165 (2016), 3189–3240.
+- **[Method]** E. Katz, J. Rabinoff, D. Zureick-Brown. *Uniform bounds for the number of rational points on curves of small Mordell–Weil rank.* Duke Mathematical Journal 165 (2016), 3189–3240. [DOI](https://doi.org/10.1215/00127094-3673558)
 - **[Survey]** P. Tzermias. *The Manin–Mumford conjecture: a brief survey.* Bulletin of the London Mathematical Society 32 (2000), 641–652.
-- **[Survey]** U. Zannier. *Some Problems of Unlikely Intersections in Arithmetic and Geometry.* Annals of Mathematics Studies 181, Princeton University Press, 2012.
+- **[Survey]** U. Zannier. *Some Problems of Unlikely Intersections in Arithmetic and Geometry.* Annals of Mathematics Studies 181, Princeton University Press, 2012. [DOI](https://doi.org/10.23943/princeton/9780691153704.001.0001)
+- **[SOTA]** Ziyang Gao, Philipp Habegger. *The relative Manin–Mumford conjecture.* 2026. — [DOI](https://doi.org/10.1007/s00222-026-01443-3)
+- **[SOTA]** Gal Binyamini, Gareth O. Jones, et al.. *An effective Pila–Wilkie theorem for sets definable using Pfaffian functions, with some diophantine applications.* 2026. — [DOI](https://doi.org/10.4171/jems/1761)
 
 ## 10. Worked Example / Concrete Special Case
 

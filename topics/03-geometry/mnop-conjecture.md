@@ -4,10 +4,11 @@ title: "MNOP Conjecture"
 topic: 03-geometry
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # MNOP Conjecture (Gromov–Witten/Donaldson–Thomas Correspondence)
@@ -82,13 +83,15 @@ Computationally, the conjecture is checked to high order in $q$ and $u$ for loca
 
 Proved: the toric case (all $\beta$, equivariantly, with descendents), the local-curve case, and complete intersections in products of projective spaces. Open: an arbitrary nonsingular projective 3-fold — in particular one that is neither toric, nor a complete intersection of the treated form, nor deformable to such. The exact missing step is a **degeneration/cobordism argument that reduces an arbitrary $(X,\beta)$ to the known geometries while preserving both theories' relative invariants**, or, alternatively, a proof of (C2) for general $X$ via a wall-crossing formalism valid outside the Calabi–Yau (symmetric-obstruction) setting. Even the singular/Deligne–Mumford-stack version and the full descendent matrix for non-toric $X$ remain unestablished.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Vertex-operator derivation.** Oblomkov–Okounkov–Pandharipande express the GW/PT descendent correspondence through explicit vertex operators, aiming at a formula with no toric input. Groups: ETH Zürich, Columbia, MIT.
 - **Log/orbifold GW and log DT.** Maulik–Ranganathan and collaborators build a logarithmic DT theory whose degeneration behaviour is functorial, targeting the reduction step of Section 6. *(frontier — verify)*
 - **Universal curve counts.** Pardon's framework for defining Gopakumar–Vafa-type invariants for symplectic Calabi–Yau 3-folds offers a route to integrality independent of algebraicity. *(frontier — verify)*
 - **K-theoretic and refined correspondences.** Okounkov's school studies $K$-theoretic DT with Nekrasov's "membrane index", conjecturally matching refined topological strings; the cohomological limit recovers MNOP.
 - **Cohomological DT / Joyce–Safronov and motivic lifts.** Attempts to upgrade (C2) to a statement about vanishing cycles that is manifestly rational.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Maulik et al. (2024) on *Logarithmic Donaldson–Thomas theory* ([DOI](https://doi.org/10.1017/fmp.2024.1)); and Maulik et al. (2025) on *Logarithmic enumerative geometry for curves and sheaves* ([DOI](https://doi.org/10.4310/cjm.250319031722)).
 
 ## 8. Future Work
 
@@ -111,6 +114,8 @@ Proved: the toric case (all $\beta$, equivariantly, with descendents), the local
 - **[Degree 0]** K. Behrend, B. Fantechi. *Symmetric obstruction theories and Hilbert schemes of points on threefolds.* Algebra & Number Theory 2 (2008), 313–345. [DOI](https://doi.org/10.2140/ant.2008.2.313)
 - **[Survey]** R. Pandharipande, R. P. Thomas. *13/2 ways of counting curves.* In *Moduli Spaces*, LMS Lecture Note Series 411, Cambridge University Press, 2014. [DOI](https://doi.org/10.1017/cbo9781107279544.007)
 - **[Survey]** A. Okounkov. *Lectures on K-theoretic computations in enumerative geometry.* In *Geometry of Moduli Spaces and Representation Theory*, IAS/Park City Math. Series 24, AMS, 2017. [DOI](https://doi.org/10.1090/pcms/024/05)
+- **[SOTA]** Davesh Maulik, Dhruv Ranganathan. *Logarithmic Donaldson–Thomas theory.* 2024. — [DOI](https://doi.org/10.1017/fmp.2024.1)
+- **[SOTA]** Davesh Maulik, Dhruv Ranganathan. *Logarithmic enumerative geometry for curves and sheaves.* 2025. — [DOI](https://doi.org/10.4310/cjm.250319031722)
 
 ## 10. Worked Example / Concrete Special Case
 

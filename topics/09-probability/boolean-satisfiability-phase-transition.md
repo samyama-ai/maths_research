@@ -4,10 +4,11 @@ title: "Boolean Satisfiability Phase Transition"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Boolean Satisfiability Phase Transition
@@ -106,13 +107,15 @@ Three separated statements remain:
 2. **Effective $k_0$.** Ding–Sly–Sun's $k_0$ is not explicit and the arguments are asymptotic in $2^{-k}$; bringing $k_0$ down to $3$ requires replacing asymptotic contraction estimates with exact control of the 1RSB recursion.
 3. **Identification at $k=3$.** Even granting existence, showing $r_3$ equals the numerical Bethe value $4.26675\ldots$ needs a rigorous evaluation of the complexity functional $\Sigma(r)$ and a proof that the 1RSB ansatz (rather than full RSB) is exact for $k$-SAT at $k=3$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Cluster-based moment methods.** Extensions of the Ding–Sly–Sun "one-step replica-symmetry-breaking moment" technique to smaller $k$ and to regular/planted ensembles, with groups at Stanford (Sly), Princeton, MIT and Berkeley. *(frontier — verify)* Reports of improved explicit bounds on $k_0$ remain unconfirmed in refereed form.
 - **Coja-Oghlan school (Frankfurt/TU Dortmund).** Rigorous "Belief Propagation guided decimation" analyses, condensation phase transitions, and the general theory of the Bethe prediction via the *Nishimori identity* and *contiguity* arguments.
 - **Interpolation and Gaussian comparison.** Attempts to extract sub-additivity from Panchenko-type ultrametricity results for diluted models; the Panchenko–Talagrand framework confirms 1RSB structure for some diluted spin glasses but not for hard constraints.
 - **Overlap gap property (Gamarnik and coauthors).** Sharp algorithmic-hardness lower bounds in $[c 2^k\ln k/k,\ r_k]$; this now anchors the "statistical–computational gap" narrative for random CSPs.
 - **Numerics.** Population-dynamics estimates of $r_3$ stable at $4.26675 \pm 10^{-5}$ (Mertens–Mézard–Zecchina); finite-size scaling exponent $\nu \approx 1.5$ measured, unproved.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dominguez et al. (2024) on *Statistical Mechanics of Mean-Field Disordered Systems: A Hamilton–Jacobi Approach* ([DOI](https://doi.org/10.4171/zlam/32)).
 
 ## 8. Future Work
 
@@ -127,17 +130,18 @@ Three separated statements remain:
 - **[Foundational]** V. Chvátal and B. Reed. *Mick gets some (the odds are on his side).* Proc. 33rd IEEE FOCS, 1992, pp. 620–627.
 - **[Foundational]** E. Friedgut (with an appendix by J. Bourgain). *Sharp thresholds of graph properties, and the $k$-SAT problem.* Journal of the American Mathematical Society 12(4), 1999, 1017–1054.
 - **[Foundational]** D. Mitchell, B. Selman, H. Levesque. *Hard and easy distributions of SAT problems.* Proc. AAAI-92, 1992, 459–465.
-- **[Foundational]** M. Mézard, G. Parisi, R. Zecchina. *Analytic and algorithmic solution of random satisfiability problems.* Science 297(5582), 2002, 812–815.
-- **[SOTA / Recent]** J. Ding, A. Sly, N. Sun. *Proof of the satisfiability conjecture for large $k$.* Proc. 47th ACM STOC, 2015, 59–68; Annals of Mathematics 196(1), 2022, 1–388.
+- **[Foundational]** M. Mézard, G. Parisi, R. Zecchina. *Analytic and algorithmic solution of random satisfiability problems.* Science 297(5582), 2002, 812–815. [DOI](https://doi.org/10.1126/science.1073287)
+- **[SOTA / Recent]** J. Ding, A. Sly, N. Sun. *Proof of the satisfiability conjecture for large $k$.* Proc. 47th ACM STOC, 2015, 59–68; Annals of Mathematics 196(1), 2022, 1–388. [DOI](https://doi.org/10.4007/annals.2022.196.1.1)
 - **[SOTA / Recent]** A. Coja-Oghlan and K. Panagiotou. *The asymptotic $k$-SAT threshold.* Advances in Mathematics 288, 2016, 985–1068.
 - **[SOTA / Recent]** D. Achlioptas and Y. Peres. *The threshold for random $k$-SAT is $2^k\log 2 - O(k)$.* Journal of the AMS 17(4), 2004, 947–973.
-- **[SOTA / Recent]** D. Achlioptas and A. Coja-Oghlan. *Algorithmic barriers from phase transitions.* Proc. 49th IEEE FOCS, 2008, 793–802.
-- **[SOTA / Recent]** J. Díaz, L. Kirousis, D. Mitsche, X. Pérez-Giménez. *On the satisfiability threshold of formulas with three literals per clause.* Theoretical Computer Science 410(30–32), 2009, 2920–2934.
+- **[SOTA / Recent]** D. Achlioptas and A. Coja-Oghlan. *Algorithmic barriers from phase transitions.* Proc. 49th IEEE FOCS, 2008, 793–802. [DOI](https://doi.org/10.1109/focs.2008.11)
+- **[SOTA / Recent]** J. Díaz, L. Kirousis, D. Mitsche, X. Pérez-Giménez. *On the satisfiability threshold of formulas with three literals per clause.* Theoretical Computer Science 410(30–32), 2009, 2920–2934. [DOI](https://doi.org/10.1016/j.tcs.2009.02.020)
 - **[SOTA / Recent]** B. Bollobás, C. Borgs, J. T. Chayes, J. H. Kim, D. B. Wilson. *The scaling window of the 2-SAT transition.* Random Structures & Algorithms 18(3), 2001, 201–256.
-- **[SOTA / Recent]** D. Gamarnik and M. Sudan. *Limits of local algorithms over sparse random graphs.* Annals of Probability 45(4), 2017, 2353–2376.
-- **[Survey]** M. Mézard and A. Montanari. *Information, Physics, and Computation.* Oxford University Press, 2009.
-- **[Survey]** A. Coja-Oghlan. *Phase transitions in discrete structures.* Proc. 7th European Congress of Mathematics, EMS Press, 2018.
+- **[SOTA / Recent]** D. Gamarnik and M. Sudan. *Limits of local algorithms over sparse random graphs.* Annals of Probability 45(4), 2017, 2353–2376. [DOI](https://doi.org/10.1214/16-aop1114)
+- **[Survey]** M. Mézard and A. Montanari. *Information, Physics, and Computation.* Oxford University Press, 2009. [DOI](https://doi.org/10.1093/acprof:oso/9780198570837.001.0001)
+- **[Survey]** A. Coja-Oghlan. *Phase transitions in discrete structures.* Proc. 7th European Congress of Mathematics, EMS Press, 2018. [DOI](https://doi.org/10.4171/176-1/28)
 - **[Survey]** S. Mertens, M. Mézard, R. Zecchina. *Threshold values of random K-SAT from the cavity method.* Random Structures & Algorithms 28(3), 2006, 340–373.
+- **[SOTA]** Tomas Dominguez, Jean-Christophe Mourrat. *Statistical Mechanics of Mean-Field Disordered Systems: A Hamilton–Jacobi Approach.* 2024. — [DOI](https://doi.org/10.4171/zlam/32)
 
 ## 10. Worked Example / Concrete Special Case
 

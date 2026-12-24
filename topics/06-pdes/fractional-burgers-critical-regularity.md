@@ -4,10 +4,11 @@ title: "Global Regularity of the Fractional Burgers Equation at the Critical Exp
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Global Regularity of the Fractional Burgers Equation at the Critical Exponent
@@ -97,13 +98,15 @@ The precise missing step is a **scale-invariant nonlinear-versus-dissipative com
 
 Both alternatives require a new mechanism at the exact scaling boundary; no interpolation, smallness or perturbation of the known $\alpha=1$ result reaches them.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Nonlinear maximum principles.** Extensions of Constantin–Vicol (GAFA 2012) to general fluxes and to bounded domains with the spectral or restricted fractional Laplacian, where the kernel loses translation invariance and the two-point method must be localized. *(frontier — verify)*
 - **Log-supercritical thresholds.** Sharpening the Dabkowski–Kiselev–Vicol/Chan–Czubak–Silvestre programme: identifying the exact modulus of log-weakening $\Lambda/\log^\beta(2+\Lambda)$ for which regularity persists, with the conjectured threshold $\beta=1$ for Burgers-type fluxes. Groups: Duke (Kiselev), USC (Vicol at NYU/Courant), Chicago (Silvestre).
 - **Entropy and singular-set theory in the supercritical range.** Alibaud, Andreianov and collaborators (Besançon, Franche-Comté) on uniqueness classes, splitting/BV structure of shocks, and numerical schemes convergent to entropy solutions for $\alpha<1$.
 - **Stochastic and multiplicative-noise variants.** Regularization-by-noise for $\alpha\le1$ fractional conservation laws; whether noise restores uniqueness in the non-entropy class. *(frontier — verify)*
 - **Machine-assisted search for critical blow-up profiles** for superquadratic fluxes, adapting the neural-network self-similar profile approach used for Euler-type equations. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Oh et al. (2024) on *Gradient Blow-Up for Dispersive and Dissipative Perturbations of the Burgers Equation* ([DOI](https://doi.org/10.1007/s00205-024-01985-x)); and Stefanov et al. (2024) on *Global regularity results of the 2D fractional Boussinesq equations* ([DOI](https://doi.org/10.1007/s00208-024-03073-7)).
 
 ## 8. Future Work
 
@@ -115,21 +118,23 @@ Both alternatives require a new mechanism at the exact scaling boundary; no inte
 
 ## 9. Key References
 
-- **[Foundational]** A. Kiselev, F. Nazarov, R. Shterenberg. *Blow up and regularity for fractal Burgers equation.* Dynamics of Partial Differential Equations, 5(3):211–240, 2008.
-- **[Foundational]** N. Alibaud, J. Droniou, J. Vovelle. *Occurrence and non-appearance of shocks in fractal Burgers equations.* Journal of Hyperbolic Differential Equations, 4(3):479–499, 2007.
-- **[Foundational]** J. Droniou, C. Imbert. *Fractal first-order partial differential equations.* Archive for Rational Mechanics and Analysis, 182(2):299–331, 2006.
-- **[SOTA]** H. Dong, D. Du, D. Li. *Finite time singularities and global well-posedness for fractal Burgers equations.* Indiana University Mathematics Journal, 58(2):807–821, 2009.
+- **[Foundational]** A. Kiselev, F. Nazarov, R. Shterenberg. *Blow up and regularity for fractal Burgers equation.* Dynamics of Partial Differential Equations, 5(3):211–240, 2008. [DOI](https://doi.org/10.4310/dpde.2008.v5.n3.a2)
+- **[Foundational]** N. Alibaud, J. Droniou, J. Vovelle. *Occurrence and non-appearance of shocks in fractal Burgers equations.* Journal of Hyperbolic Differential Equations, 4(3):479–499, 2007. [DOI](https://doi.org/10.1142/s0219891607001227)
+- **[Foundational]** J. Droniou, C. Imbert. *Fractal first-order partial differential equations.* Archive for Rational Mechanics and Analysis, 182(2):299–331, 2006. [DOI](https://doi.org/10.1007/s00205-006-0429-2)
+- **[SOTA]** H. Dong, D. Du, D. Li. *Finite time singularities and global well-posedness for fractal Burgers equations.* Indiana University Mathematics Journal, 58(2):807–821, 2009. [DOI](https://doi.org/10.1512/iumj.2009.58.3505)
 - **[SOTA]** C. H. Chan, M. Czubak. *Regularity of solutions for the critical N-dimensional Burgers' equation.* Annales de l'Institut Henri Poincaré — Analyse Non Linéaire, 27(2):471–501, 2010.
-- **[SOTA]** C. H. Chan, M. Czubak, L. Silvestre. *Eventual regularization of the slightly supercritical fractional Burgers equation.* Discrete and Continuous Dynamical Systems, 27(2):847–861, 2010.
-- **[SOTA]** P. Constantin, V. Vicol. *Nonlinear maximum principles for dissipative linear nonlocal operators and applications.* Geometric and Functional Analysis, 22(5):1289–1321, 2012.
-- **[SOTA]** N. Alibaud, B. Andreianov. *Non-uniqueness of weak solutions for the fractal Burgers equation.* Annales de l'Institut Henri Poincaré — Analyse Non Linéaire, 27(4):997–1016, 2010.
-- **[SOTA]** N. Alibaud, C. Imbert, G. Karch. *Asymptotic properties of entropy solutions to fractal Burgers equation.* SIAM Journal on Mathematical Analysis, 42(1):354–376, 2010.
-- **[Related]** A. Kiselev, F. Nazarov, A. Volberg. *Global well-posedness for the critical 2D dissipative quasi-geostrophic equation.* Inventiones Mathematicae, 167(3):445–453, 2007.
-- **[Related]** L. Caffarelli, A. Vasseur. *Drift diffusion equations with fractional diffusion and the quasi-geostrophic equation.* Annals of Mathematics, 171(3):1903–1930, 2010.
-- **[Related]** A. Córdoba, D. Córdoba, M. A. Fontelos. *Formation of singularities for a transport equation with nonlocal velocity.* Annals of Mathematics, 162(3):1377–1389, 2005.
+- **[SOTA]** C. H. Chan, M. Czubak, L. Silvestre. *Eventual regularization of the slightly supercritical fractional Burgers equation.* Discrete and Continuous Dynamical Systems, 27(2):847–861, 2010. [DOI](https://doi.org/10.3934/dcds.2010.27.847)
+- **[SOTA]** P. Constantin, V. Vicol. *Nonlinear maximum principles for dissipative linear nonlocal operators and applications.* Geometric and Functional Analysis, 22(5):1289–1321, 2012. [DOI](https://doi.org/10.1007/s00039-012-0172-9)
+- **[SOTA]** N. Alibaud, B. Andreianov. *Non-uniqueness of weak solutions for the fractal Burgers equation.* Annales de l'Institut Henri Poincaré — Analyse Non Linéaire, 27(4):997–1016, 2010 — [DOI](https://doi.org/10.1016/j.anihpc.2010.01.008)
+- **[SOTA]** N. Alibaud, C. Imbert, G. Karch. *Asymptotic properties of entropy solutions to fractal Burgers equation.* SIAM Journal on Mathematical Analysis, 42(1):354–376, 2010. [DOI](https://doi.org/10.1137/090753449)
+- **[Related]** A. Kiselev, F. Nazarov, A. Volberg. *Global well-posedness for the critical 2D dissipative quasi-geostrophic equation.* Inventiones Mathematicae, 167(3):445–453, 2007. [DOI](https://doi.org/10.1007/s00222-006-0020-3)
+- **[Related]** L. Caffarelli, A. Vasseur. *Drift diffusion equations with fractional diffusion and the quasi-geostrophic equation.* Annals of Mathematics, 171(3):1903–1930, 2010. [DOI](https://doi.org/10.4007/annals.2010.171.1903)
+- **[Related]** A. Córdoba, D. Córdoba, M. A. Fontelos. *Formation of singularities for a transport equation with nonlocal velocity.* Annals of Mathematics, 162(3):1377–1389, 2005. [DOI](https://doi.org/10.4007/annals.2005.162.1377)
 - **[Related]** M. Dabkowski, A. Kiselev, V. Vicol. *Global well-posedness for a slightly supercritical surface quasi-geostrophic equation.* Nonlinearity, 25(5):1525–1535, 2012.
-- **[Survey]** A. Kiselev. *Regularity and blow up for active scalars.* Mathematical Modelling of Natural Phenomena, 5(4):225–255, 2010.
+- **[Survey]** A. Kiselev. *Regularity and blow up for active scalars.* Mathematical Modelling of Natural Phenomena, 5(4):225–255, 2010. [DOI](https://doi.org/10.1051/mmnp/20105410)
 - **[Survey]** L. Silvestre. *Hölder estimates for advection fractional-diffusion equations.* Annali della Scuola Normale Superiore di Pisa, Classe di Scienze, 11(4):843–855, 2012.
+- **[SOTA]** Sung‐Jin Oh, Federico Pasqualotto. *Gradient Blow-Up for Dispersive and Dissipative Perturbations of the Burgers Equation.* 2024. — [DOI](https://doi.org/10.1007/s00205-024-01985-x)
+- **[SOTA]** Atanas Stefanov, Jiahong Wu, et al.. *Global regularity results of the 2D fractional Boussinesq equations.* 2024. — [DOI](https://doi.org/10.1007/s00208-024-03073-7)
 
 ## 10. Worked Example / Concrete Special Case
 

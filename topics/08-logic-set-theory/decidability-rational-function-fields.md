@@ -4,10 +4,11 @@ title: "Decidability of the Theory of Rational Function Fields"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Decidability of the Theory of Rational Function Fields
@@ -84,13 +85,15 @@ To fully resolve the conjecture, mathematicians must bridge this gap by either:
 1. **Undecidability:** Discovering a novel, purely geometric constraint (perhaps utilizing the Mordell-Weil groups of elliptic curves or Abelian varieties over $\mathbb{C}(t)$ with trivial trace) that allows the Diophantine definition of $\mathbb{C}[t]$ strictly inside $\mathbb{C}(t)$ using an algebraic equation that avoids rationally connected varieties.
 2. **Decidability:** Constructing a decision procedure for the existence of rational sections on projective fibrations over $\mathbb{C}$. If the theory is decidable, one must provide a computable bound $D$ on the degree of the rational maps defining the section, derived entirely as a function of the degrees of the defining polynomials. A decision algorithm would then merely search the finite-dimensional complex vector space of rational functions bounded by degree $D$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Research remains heavily bifurcated between logicians attempting to encode arithmetic and algebraic geometers attempting to compute uniform bounds for sections of fibrations.
 
 - **Elliptic Curve Methods:** Current undecidability efforts heavily utilize elliptic curves $E / \mathbb{C}(t)$. By the Lang-Néron theorem, the Mordell-Weil group $E(\mathbb{C}(t))$ is a finitely generated abelian group modulo the constant points. If one finds an elliptic curve $E$ with a single independent point of infinite order and no constant points, then $E(\mathbb{C}(t)) \cong \mathbb{Z} \oplus E_{tors}$, providing the necessary discrete structure ($\mathbb{Z}$). The active geometric difficulty lies in making this group *Diophantine* without inadvertently admitting non-standard continuous solutions. 
 - **Large Subrings:** Shlapentokh, Eisenträger, and others have recently proven undecidability for massive subrings of $\mathbb{C}(t)$ (specifically, rings of $S$-integers where $S$ is large), incrementally closing the gap toward the complete fraction field.
 - **Geometric Bounds:** The decidability camp focuses on geometric bounds. * (frontier — verify) * The conjecture by Hector Pasten suggests that the Diophantine theory of $\mathbb{C}(t)$ can be resolved through specific bounds on the Belyi degree of algebraic curves. Active claims regarding algorithmic bounds on the degree of sections for specific K3 surfaces over $\mathbb{C}(t)$ are generating traction but have yet to coalesce into a general, uniform decision procedure.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Eggink (2026) on *Hilbert's tenth problem for some noncommutative rings* ([DOI](https://doi.org/10.1016/j.apal.2026.103745)); and Tyrrell (2025) on *On Hilbert’s “geometric” tenth problem for odd characteristic function fields* ([DOI](https://doi.org/10.1007/s00153-025-00980-7)).
 
 ## 8. Future Work
 
@@ -101,11 +104,13 @@ Leading mathematicians suggest three primary pathways for future work:
 
 ## 9. Key References
 
-- **[Foundational]** Denef, J. *The diophantine problem for polynomial rings and fields of rational functions.* Transactions of the American Mathematical Society, 242 (1978): 391-399.
-- **[Foundational]** Pheidas, T. *Hilbert's tenth problem for fields of rational functions over finite fields.* Inventiones Mathematicae 103 (1991): 1–8.
-- **[Foundational]** Kim, J. H., and Roush, F. W. *Diophantine unsolvability for function fields over certain infinite fields of characteristic p.* Journal of Algebra 152, no. 1 (1992): 230-239.
+- **[Foundational]** Denef, J. *The diophantine problem for polynomial rings and fields of rational functions.* Transactions of the American Mathematical Society, 242 (1978): 391-399. [DOI](https://doi.org/10.1090/s0002-9947-1978-0491583-7)
+- **[Foundational]** Pheidas, T. *Hilbert's tenth problem for fields of rational functions over finite fields.* Inventiones Mathematicae 103 (1991): 1–8. [DOI](https://doi.org/10.1007/bf01239506)
+- **[Foundational]** Kim, J. H., and Roush, F. W. *Diophantine unsolvability for function fields over certain infinite fields of characteristic p.* Journal of Algebra 152, no. 1 (1992): 230-239. [DOI](https://doi.org/10.1016/0021-8693(92)90097-6)
 - **[SOTA / Recent]** Eisenträger, K., and Shlapentokh, A. *Diophantine problems in function fields of positive characteristic.* Transactions of the American Mathematical Society 369, no. 11 (2017): 7771-7805.
-- **[Survey]** Shlapentokh, A. *Hilbert's Tenth Problem: Diophantine Classes and Extensions to Global Fields.* New Mathematical Monographs, Cambridge University Press, 2007.
+- **[Survey]** Shlapentokh, A. *Hilbert's Tenth Problem: Diophantine Classes and Extensions to Global Fields.* New Mathematical Monographs, Cambridge University Press, 2007. [DOI](https://doi.org/10.1017/cbo9780511542954)
+- **[SOTA]** Arix Eggink. *Hilbert's tenth problem for some noncommutative rings.* 2026. — [DOI](https://doi.org/10.1016/j.apal.2026.103745)
+- **[SOTA]** Brian Tyrrell. *On Hilbert’s “geometric” tenth problem for odd characteristic function fields.* 2025. — [DOI](https://doi.org/10.1007/s00153-025-00980-7)
 
 ## 10. Worked Example / Concrete Special Case
 

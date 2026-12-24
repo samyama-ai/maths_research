@@ -4,10 +4,11 @@ title: "Kaplansky Group Ring Conjecture"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kaplansky Group Ring Conjecture
@@ -93,13 +94,15 @@ Proven: (Z) for torsion-free groups admitting either (i) an ordering / u.p. stru
 
 The exact barrier is the class of torsion-free non-u.p. groups with no orderable or amenable structure — the Rips–Segev/Promislow zone. Gardam's unit proves this zone is genuinely different, not merely technically hard: the multiplicative structure of $K[P]$ admits nontrivial invertibles. The open step is to decide whether the phenomenon that produces a unit ($\alpha\beta = 1$) can be tuned to produce $\alpha\beta = 0$ with both factors nonzero, or whether some conserved quantity (a $K$-theoretic class, an $L^2$-Betti number, a Følner-type dimension) forbids it. No candidate invariant is currently known that is defined over all fields and all torsion-free groups.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Extending Gardam's counterexample.** Murray (arXiv 2021) produced units in $\mathbb{F}_p[P]$ for further primes; Gardam has reported nontrivial units in group rings over fields of characteristic $0$, including complex coefficients *(frontier — verify)*. If confirmed, this rules out any characteristic-$0$-specific proof of (U).
 - **SAT/SMT and computer algebra searches.** Groups at Münster (Gardam), Bonn, and Newcastle run constraint solvers over torsion-free crystallographic and Bieberbach groups, searching for zero divisors and idempotents rather than units; nothing found to date.
 - **$L^2$-invariants and Atiyah conjecture.** Jaikin-Zapirain's approximation and base-change results (GAFA 2019) push the strong Atiyah conjecture through free-by-\{elementary amenable\} and locally indicable classes, widening the (Z)-verified list.
 - **Hyperbolic and CAT(0) groups.** Positive results on (I) via Lafforgue's Banach $KK$-theory; (Z) for torsion-free hyperbolic groups remains open and is regarded as the most tractable major target.
 - **Model-theoretic and logical angles.** Whether (Z) is decidable for finitely presented torsion-free groups, and whether a counterexample could be independent of ZFC, are occasionally raised but there is no formal independence result.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Fisher et al. (2024) on *Division rings for group algebras of virtually compact special groups and 3-manifold groups* ([DOI](https://doi.org/10.4171/jca/89)); and Bradford et al. (2024) on *Hopfian wreath products and the stable finiteness conjecture* ([DOI](https://doi.org/10.1007/s00209-024-03589-3)).
 
 ## 8. Future Work
 
@@ -111,22 +114,24 @@ The exact barrier is the class of torsion-free non-u.p. groups with no orderable
 
 ## 9. Key References
 
-- **[Foundational]** G. Higman. *The units of group-rings.* Proc. London Math. Soc. (2) **46** (1940), 231–248.
-- **[Foundational]** I. Kaplansky. *Problems in the theory of rings revisited.* American Mathematical Monthly **77** (1970), 445–454.
-- **[Foundational]** D. S. Passman. *The Algebraic Structure of Group Rings.* Wiley-Interscience, 1977.
-- **[SOTA / Recent]** G. Gardam. *A counterexample to the unit conjecture for group rings.* Annals of Mathematics **194** (2021), no. 3, 967–979.
-- **[SOTA / Recent]** A. G. Murray. *More counterexamples to the unit conjecture for group rings.* arXiv preprint, 2021.
-- **[Structural]** S. D. Promislow. *A simple example of a torsion-free, non-unique product group.* Bulletin of the London Mathematical Society **20** (1988), 302–304.
-- **[Structural]** E. Rips, Y. Segev. *Torsion-free group without unique product property.* Journal of Algebra **108** (1987), 116–126.
+- **[Foundational]** G. Higman. *The units of group-rings.* Proc. London Math. Soc. (2) **46** (1940), 231–248. [DOI](https://doi.org/10.1112/plms/s2-46.1.231)
+- **[Foundational]** I. Kaplansky. *Problems in the theory of rings revisited.* American Mathematical Monthly **77** (1970), 445–454. [DOI](https://doi.org/10.1080/00029890.1970.11992519)
+- **[Foundational]** D. S. Passman. *The Algebraic Structure of Group Rings.* Wiley-Interscience, 1977. [DOI](https://doi.org/10.71655/uvcibv.crqva-h1p50)
+- **[SOTA / Recent]** G. Gardam. *A counterexample to the unit conjecture for group rings.* Annals of Mathematics **194** (2021), no. 3, 967–979. [DOI](https://doi.org/10.4007/annals.2021.194.3.9)
+- **[SOTA / Recent]** A. G. Murray. *More counterexamples to the unit conjecture for group rings.* arXiv preprint, 2021. [arXiv:2106.02147](https://arxiv.org/abs/2106.02147)
+- **[Structural]** S. D. Promislow. *A simple example of a torsion-free, non-unique product group.* Bulletin of the London Mathematical Society **20** (1988), 302–304. [DOI](https://doi.org/10.1112/blms/20.4.302)
+- **[Structural]** E. Rips, Y. Segev. *Torsion-free group without unique product property.* Journal of Algebra **108** (1987), 116–126. [DOI](https://doi.org/10.1016/0021-8693(87)90125-6)
 - **[Partial results]** D. R. Farkas, R. L. Snider. *$K_0$ and Noetherian group rings.* Journal of Algebra **42** (1976), 192–198.
-- **[Partial results]** G. H. Cliff. *Zero divisors and idempotents in group rings.* Canadian Journal of Mathematics **32** (1980), 596–602.
-- **[Partial results]** P. H. Kropholler, P. A. Linnell, J. A. Moody. *Applications of a new K-theoretic theorem to soluble group rings.* Proc. Amer. Math. Soc. **104** (1988), 675–684.
-- **[Partial results]** P. A. Linnell. *Division rings and group von Neumann algebras.* Forum Mathematicum **5** (1993), 561–576.
-- **[Analytic]** N. Higson, G. Kasparov. *E-theory and KK-theory for groups which act properly and isometrically on Hilbert space.* Inventiones Mathematicae **144** (2001), 23–74.
-- **[Analytic]** V. Lafforgue. *K-théorie bivariante pour les algèbres de Banach et conjecture de Baum–Connes.* Inventiones Mathematicae **149** (2002), 1–95.
-- **[Computational]** D. A. Craven, P. Pappas. *On the unit conjecture for supersoluble group algebras.* Journal of Algebra **394** (2013), 310–356.
-- **[Related]** G. Elek, E. Szabó. *Sofic groups and direct finiteness.* Journal of Algebra **280** (2004), 426–434.
+- **[Partial results]** G. H. Cliff. *Zero divisors and idempotents in group rings.* Canadian Journal of Mathematics **32** (1980), 596–602. [DOI](https://doi.org/10.4153/cjm-1980-046-3)
+- **[Partial results]** P. H. Kropholler, P. A. Linnell, J. A. Moody. *Applications of a new K-theoretic theorem to soluble group rings.* Proc. Amer. Math. Soc. **104** (1988), 675–684. [DOI](https://doi.org/10.1090/s0002-9939-1988-0964842-0)
+- **[Partial results]** P. A. Linnell. *Division rings and group von Neumann algebras.* Forum Mathematicum **5** (1993), 561–576. [DOI](https://doi.org/10.1515/form.1993.5.561)
+- **[Analytic]** N. Higson, G. Kasparov. *E-theory and KK-theory for groups which act properly and isometrically on Hilbert space.* Inventiones Mathematicae **144** (2001), 23–74. [DOI](https://doi.org/10.1007/s002220000118)
+- **[Analytic]** V. Lafforgue. *K-théorie bivariante pour les algèbres de Banach et conjecture de Baum–Connes.* Inventiones Mathematicae **149** (2002), 1–95. [DOI](https://doi.org/10.1007/s002220200213)
+- **[Computational]** D. A. Craven, P. Pappas. *On the unit conjecture for supersoluble group algebras.* Journal of Algebra **394** (2013), 310–356. [DOI](https://doi.org/10.1016/j.jalgebra.2013.07.014)
+- **[Related]** G. Elek, E. Szabó. *Sofic groups and direct finiteness.* Journal of Algebra **280** (2004), 426–434. [DOI](https://doi.org/10.1016/j.jalgebra.2004.06.023)
 - **[Survey]** G. Gardam. *Kaplansky's conjectures.* Survey article, European Congress of Mathematics proceedings, 2023.
+- **[SOTA]** Sam P. Fisher, Pablo Sánchez-Peralta. *Division rings for group algebras of virtually compact special groups and 3-manifold groups.* 2024. — [DOI](https://doi.org/10.4171/jca/89)
+- **[SOTA]** Henry Bradford, Francesco Fournier-Facio. *Hopfian wreath products and the stable finiteness conjecture.* 2024. — [DOI](https://doi.org/10.1007/s00209-024-03589-3)
 
 ## 10. Worked Example / Concrete Special Case
 

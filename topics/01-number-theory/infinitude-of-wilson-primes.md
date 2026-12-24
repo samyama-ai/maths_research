@@ -4,10 +4,11 @@ title: "Infinitude of Wilson Primes"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Infinitude of Wilson Primes
@@ -70,11 +71,13 @@ The gap lies between empirical, statistical heuristic arguments and rigorous pro
 
 To cross this barrier, mathematicians must discover a hidden arithmetic, $p$-adic, or algebraic geometric structure that intrinsically relates the factorial function modulo $p^2$ to well-understood arithmetic objects—similar to how Herbrand's theorem bridges Bernoulli numbers and irregular primes. Until the pseudo-randomness of $W_p \pmod p$ can be bypassed by structural constraints, the conjecture will remain out of reach.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Current active research is heavily skewed towards computational optimization.
 - **Algorithmic Refinements:** Algorithm designers are continuously working to reduce the complexity of calculating factorials modulo $p^2$, aiming to break the $O(p^{1/2+\epsilon})$ barrier using advanced FFTs over finite rings to push the search bound well beyond $10^{14}$.
 - **Theoretical Heuristics:** Number theorists are investigating generalized factorial functions (e.g., Bhargava factorials) and studying the distribution of related rare prime classes—such as Wieferich primes and Wall-Sun-Sun primes—which share the same underlying $\sum 1/p$ probabilistic heuristic. Advances in the equidistribution of these generalized quotients could indirectly inform the Wilson prime problem.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Harvey (2026) on *The Accumulating Remainder Tree and Its Impact in Number Theory* ([DOI](https://doi.org/10.1137/25m1803139)).
 
 ## 8. Future Work
 
@@ -88,6 +91,7 @@ Leading number theorists have suggested several potential pathways to theoretica
 - **[Foundational]** K. Goldberg. *A table of Wilson quotients and the third Wilson prime.* Journal of the London Mathematical Society, 1953. [DOI](https://doi.org/10.1112/jlms/s1-28.2.252)
 - **[SOTA / Recent]** E. Costa, R. Gerbicz, D. Harvey. *A search for Wilson primes to $2 \times 10^{13}$.* Mathematics of Computation, 2014. (https://doi.org/10.1090/S0025-5718-2014-02800-7)
 - **[Survey]** R. Crandall, K. Dilcher, C. Pomerance. *A search for Wieferich and Wilson primes.* Mathematics of Computation, 1997. [DOI](https://doi.org/10.1090/s0025-5718-97-00791-6)
+- **[SOTA]** David Harvey. *The Accumulating Remainder Tree and Its Impact in Number Theory.* 2026. — [DOI](https://doi.org/10.1137/25m1803139)
 
 ## 10. Worked Example / Concrete Special Case
 

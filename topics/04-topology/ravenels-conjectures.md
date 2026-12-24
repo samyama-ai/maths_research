@@ -4,10 +4,11 @@ title: "Ravenel's Conjectures"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Ravenel's Conjectures
@@ -84,13 +85,15 @@ The proven boundary is exact: Conjectures 1–6 hold universally; Conjecture 7 h
 $$\mathrm{fib}\bigl(L_{T(n)}S^0\longrightarrow L_{K(n)}S^0\bigr)$$
 for any $n\ge2$. Crossing the gap means: compute $\pi_*L_{T(2)}S^0$ at some prime, classify the localizing subcategories of $T(n)$-local spectra (the Balmer spectrum of the telescopic category), and determine whether telescopic convergence — $X\to\operatorname{holim}_nL_n^fX$ — still holds for finite $X$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **BHLS program (Harvard/MIT/Copenhagen/Jerusalem).** The counterexample rests on: Hahn–Wilson's Lichtenbaum–Quillen property for truncated Brown–Peterson spectra $BP\langle n\rangle$ (*Annals*, 2022); Land–Mathew–Meier–Tamme's purity results for chromatically localized $K$-theory; and Burklund–Schlank–Yuan's chromatic Nullstellensatz. Current work extends these to compute $T(n)$-local $K$-theory of further ring spectra. *(frontier — verify)*
 - **Telescopic Balmer spectrum.** Barthel, Heard, Sanders and collaborators study prismatic/telescopic refinements of the Balmer spectrum of finite spectra; the disproof does *not* alter the classification of thick subcategories of finite spectra (Conjecture 3 stands), but it does change the lattice of localizing subcategories.
 - **Redshift as a computational engine.** $K(\text{height }n)\rightsquigarrow \text{height }n+1$ is now a production method: telescopic invariants of $\mathbb F_p$-algebras and of $\mathbb{S}$-algebras give access to height $n+1$ phenomena unreachable by $E$-theory.
 - **Ambidexterity and semiadditivity.** Carmeli–Schlank–Yanovski's $\infty$-semiadditivity of $T(n)$-local spectra is the main structural theorem available on the telescopic side and is the current substitute for Galois descent.
 - **Recomputation of MRS.** Renewed attention to the $n=2$, $p\ge5$ parametrized Adams spectral sequence, now with the knowledge that the extra classes are real. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Carmeli et al. (2024) on *Chromatic cyclotomic extensions* ([DOI](https://doi.org/10.2140/gt.2024.28.3511)); and Calmès et al. (2025) on *Hermitian K-theory for stable \infty-categories II: Cobordism categories and additivity* ([DOI](https://doi.org/10.4310/acta.2025.n235.n2.a1)).
 
 ## 8. Future Work
 
@@ -103,10 +106,10 @@ for any $n\ge2$. Crossing the gap means: compute $\pi_*L_{T(2)}S^0$ at some prim
 ## 9. Key References
 
 - **[Foundational]** D. C. Ravenel. *Localization with respect to certain periodic homology theories.* American Journal of Mathematics **106** (1984), 351–414. [DOI](https://doi.org/10.2307/2374308)
-- **[Foundational]** E. S. Devinatz, M. J. Hopkins, J. H. Smith. *Nilpotence and stable homotopy theory I.* Annals of Mathematics **128** (1988), 207–241.
-- **[Foundational]** M. J. Hopkins, J. H. Smith. *Nilpotence and stable homotopy theory II.* Annals of Mathematics **148** (1998), 1–49.
+- **[Foundational]** E. S. Devinatz, M. J. Hopkins, J. H. Smith. *Nilpotence and stable homotopy theory I.* Annals of Mathematics **128** (1988), 207–241. [DOI](https://doi.org/10.2307/1971440)
+- **[Foundational]** M. J. Hopkins, J. H. Smith. *Nilpotence and stable homotopy theory II.* Annals of Mathematics **148** (1998), 1–49. [DOI](https://doi.org/10.2307/120991)
 - **[Foundational]** A. K. Bousfield. *The localization of spectra with respect to homology.* Topology **18** (1979), 257–281. [DOI](https://doi.org/10.1016/0040-9383(79)90018-1)
-- **[Survey / Book]** D. C. Ravenel. *Nilpotence and Periodicity in Stable Homotopy Theory.* Annals of Mathematics Studies 128, Princeton University Press, 1992.
+- **[Survey / Book]** D. C. Ravenel. *Nilpotence and Periodicity in Stable Homotopy Theory.* Annals of Mathematics Studies 128, Princeton University Press, 1992. [DOI](https://doi.org/10.1515/9781400882489)
 - **[Foundational]** H. R. Miller. *On relations between Adams spectral sequences, with an application to the stable homotopy of a Moore space.* Journal of Pure and Applied Algebra **20** (1981), 287–312. [DOI](https://doi.org/10.1016/0022-4049(81)90064-5)
 - **[Foundational]** M. Mahowald. *The image of $J$ in the EHP sequence.* Annals of Mathematics **116** (1982), 65–112. [DOI](https://doi.org/10.2307/2007048)
 - **[Foundational]** H. R. Miller, D. C. Ravenel, W. S. Wilson. *Periodic phenomena in the Adams–Novikov spectral sequence.* Annals of Mathematics **106** (1977), 469–516. [DOI](https://doi.org/10.2307/1971064)
@@ -116,6 +119,8 @@ for any $n\ge2$. Crossing the gap means: compute $\pi_*L_{T(2)}S^0$ at some prim
 - **[Evidence]** M. Mahowald, D. C. Ravenel, P. Shick. *The triple loop space approach to the telescope conjecture.* In *Homotopy Methods in Algebraic Topology*, Contemporary Mathematics 271, AMS, 2001, 217–284. [DOI](https://doi.org/10.1090/conm/271/04358)
 - **[Structural]** M. Hovey, N. P. Strickland. *Morava K-theories and localisation.* Memoirs of the AMS **139** (1999), no. 666.
 - **[Algebraic analogue]** A. Neeman. *The chromatic tower for $D(R)$.* Topology **31** (1992), 519–532. [DOI](https://doi.org/10.1016/0040-9383(92)90047-l)
+- **[SOTA]** Shachar Carmeli, Tomer M. Schlank, Lior Yanovski. *Chromatic cyclotomic extensions.* 2024. — [DOI](https://doi.org/10.2140/gt.2024.28.3511)
+- **[SOTA]** Baptiste Calmès, Yonatan Harpaz, et al.. *Hermitian K-theory for stable \infty-categories II: Cobordism categories and additivity.* 2025. — [DOI](https://doi.org/10.4310/acta.2025.n235.n2.a1)
 
 ## 10. Worked Example / Concrete Special Case
 

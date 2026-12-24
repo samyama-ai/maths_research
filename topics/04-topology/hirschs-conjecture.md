@@ -4,10 +4,11 @@ title: "Hirsch's Conjecture"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hirsch's Conjecture
@@ -88,7 +89,7 @@ The bounded conjecture as literally stated is closed (false). The live gap is qu
 $$\Omega\!\left((1+\tfrac{1}{20})(n-d)\right) \;\le\; H(n,d) \;\le\; (n-d)^{\log_2 O(d/\log d)} .$$
 The exact step to be crossed: produce either (i) a bound $H(n,d) \le \mathrm{poly}(n,d)$ — which requires an argument that fails on abstract connected layer families, i.e. that genuinely uses linear inequalities; or (ii) a family of polytopes with $\delta$ superlinear in $n$ for fixed ratio $n/d$, which requires spindles of length $\omega(d)$. Both directions are currently blocked at exactly the point identified in Section 5.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Abstract combinatorial models.** Continued study of connected layer families and Hähnle-type conjectures ($\delta \le d(n/d - 1)$ for abstract models); the Polymath 3 project (Kalai, 2010) remains the reference collection of approaches and failures.
 - **Circuit diameter** (Borgwardt, De Loera, Finhold, and collaborators): relaxing edges to circuit walks. The circuit-diameter analogue of Hirsch is open in general but proven for dual transportation and network polyhedra, and is a natural weakening whose resolution would constrain the original. *(frontier — verify)* Recent work reports circuit-diameter bounds of order $O(n)$ for large classes of $0/1$ and totally unimodular polyhedra.
@@ -96,6 +97,8 @@ The exact step to be crossed: produce either (i) a bound $H(n,d) \le \mathrm{pol
 - **Topological combinatorics.** Extensions of the Adiprasito–Benedetti flag-complex theorem to complexes with bounded "non-flagness", and to normal complexes admitting non-positively-curved metrics.
 - **Computational search.** Enumeration of $5$- and $6$-dimensional prismatoids and spindles of large width (Weibel, Santos and successors) to lower the dimension of the smallest known counterexample below $20$. *(frontier — verify)* The smallest published counterexample remains $d=20$, $n=40$, $\delta = 21$.
 - **Groups:** Universidad de Cantabria (Santos), FU Berlin / discrete geometry, IAS/Hebrew University (Kalai), UC Davis (De Loera), Colorado Denver (Borgwardt), EPFL/Bonn (Eisenbrand).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Świrszcz et al. (2026) on *Advancing geometry with AI: Multi-agent generation of polytopes* ([DOI](https://doi.org/10.4310/atmp.260413001421)).
 
 ## 8. Future Work
 
@@ -107,9 +110,9 @@ The exact step to be crossed: produce either (i) a bound $H(n,d) \le \mathrm{pol
 
 ## 9. Key References
 
-- **[Foundational]** G. B. Dantzig. *Linear Programming and Extensions.* Princeton University Press, 1963.
+- **[Foundational]** G. B. Dantzig. *Linear Programming and Extensions.* Princeton University Press, 1963. [DOI](https://doi.org/10.7249/r366)
 - **[Foundational]** V. Klee, D. W. Walkup. *The $d$-step conjecture for polyhedra of dimension $d<6$.* Acta Mathematica 117 (1967), 53–78.
-- **[Foundational]** D. G. Larman. *Paths on polytopes.* Proceedings of the London Mathematical Society 20 (1970), 161–178.
+- **[Foundational]** D. G. Larman. *Paths on polytopes.* Proceedings of the London Mathematical Society 20 (1970), 161–178. [DOI](https://doi.org/10.1112/plms/s3-20.1.161)
 - **[Foundational]** G. Kalai, D. J. Kleitman. *A quasi-polynomial bound for the diameter of graphs of polyhedra.* Bulletin of the American Mathematical Society 26 (1992), 315–316. [DOI](https://doi.org/10.1090/s0273-0979-1992-00285-9)
 - **[SOTA]** F. Santos. *A counterexample to the Hirsch conjecture.* Annals of Mathematics 176(1) (2012), 383–412. [DOI](https://doi.org/10.4007/annals.2012.176.1.7)
 - **[SOTA]** B. Matschke, F. Santos, C. Weibel. *The width of five-dimensional prismatoids.* Proceedings of the London Mathematical Society 110(3) (2015), 647–672. [DOI](https://doi.org/10.1112/plms/pdu064)
@@ -121,6 +124,7 @@ The exact step to be crossed: produce either (i) a bound $H(n,d) \le \mathrm{pol
 - **[Survey]** E. D. Kim, F. Santos. *An update on the Hirsch conjecture.* Jahresbericht der Deutschen Mathematiker-Vereinigung 112(2) (2010), 73–98. [DOI](https://doi.org/10.1365/s13291-010-0001-8)
 - **[Survey]** F. Santos. *Recent progress on the combinatorial diameter of polytopes and simplicial complexes.* TOP 21(3) (2013), 426–460. [DOI](https://doi.org/10.1007/s11750-013-0295-7)
 - **[Related]** D. Bremner, A. Deza, W. Hua, L. Schewe. *More bounds on the diameters of convex polytopes.* Optimization Methods and Software 28(3) (2013), 442–450. [DOI](https://doi.org/10.1080/10556788.2012.668906)
+- **[SOTA]** Grzegorz Świrszcz, Adam Zsolt Wagner, et al.. *Advancing geometry with AI: Multi-agent generation of polytopes.* 2026. — [DOI](https://doi.org/10.4310/atmp.260413001421)
 
 ## 10. Worked Example / Concrete Special Case
 

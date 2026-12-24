@@ -4,10 +4,11 @@ title: "Empty Hexagon Problem"
 topic: 07-combinatorics
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Empty Hexagon Problem
@@ -92,13 +93,15 @@ The *existence* and *exact value* gaps are closed. What remains is a three-part 
 2. **Counting gap.** $X_6(n)=\Theta(n^2)$ but the constants differ by roughly two orders of magnitude ($1/229$ vs. the $O(1)$ upper constructions). The precise constant $\lim X_6(n)/n^2$ is open.
 3. **Dimensional gap.** In $\mathbb{R}^d$, $d\ge3$, the analogous hole numbers $h_d(k)$ are unknown for $k\ge 6$; even whether $h_3(6)<\infty$ is open, since Horton's construction lifts to give no obvious obstruction.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **SAT-based discrete geometry** (Heule at CMU; Scheucher at TU Berlin; Subercaseaux). Following $h(6)=30$ and $ES(7)$-adjacent work, the same encode–symmetry-break–verify pipeline is being aimed at $ES(7)=33$ (conjectured) and at hole counts $X_5, X_6$ for moderate $n$. *(frontier — verify)*
 - **Formal verification.** Lean 4 mathlib-adjacent developments of order types and of the Erdős–Szekeres and empty-hexagon theorems, extending Subercaseaux–Heule–Scheucher (ITP 2024). Marić's earlier Isabelle verification of $ES(6)=17$ is the template.
 - **Chromatic and colored variants.** $k$-holes in two-colored point sets (Aichholzer, Hackl, Vogtenhuber, and coauthors): whether every large enough bichromatic set has a monochromatic $4$- or $5$-hole remains open.
 - **Random and dense settings.** Expected numbers of $k$-holes in uniform samples from a convex body (Fabila-Monroy, Huemer, Mitsche); asymptotics of $E[X_6]$ refined for $k \le 6$.
 - **Higher dimensions.** Work on $d$-dimensional holes and on "convex position with few interior points" (Valtr school, Prague).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Benzmüller et al. (2024) on *Automated Reasoning: 12th International Joint Conference, IJCAR 2024, Nancy, France, July 3–6, 2024, Proceedings, Part I* ([DOI](https://doi.org/10.1007/978-3-031-63498-7)); and Avigad (2024) on *Automated Reasoning for Mathematics* ([DOI](https://doi.org/10.1007/978-3-031-63498-7_1)).
 
 ## 8. Future Work
 
@@ -115,17 +118,19 @@ The *existence* and *exact value* gaps are closed. What remains is a three-part 
 - **[Foundational]** H. Harborth. *Konvexe Fünfecke in ebenen Punktmengen.* Elemente der Mathematik 33, 116–118, 1978.
 - **[Foundational]** J. D. Horton. *Sets with no empty convex 7-gons.* Canadian Mathematical Bulletin 26(4), 482–484, 1983.
 - **[Key]** M. Overmars. *Finding sets of points without empty convex 6-gons.* Discrete & Computational Geometry 29(1), 153–158, 2003.
-- **[Key]** C. M. Nicolás. *The empty hexagon theorem.* Discrete & Computational Geometry 38(2), 389–397, 2007.
-- **[Key]** T. Gerken. *Empty convex hexagons in planar point sets.* Discrete & Computational Geometry 39(1–3), 239–272, 2008.
-- **[SOTA / Recent]** M. J. H. Heule, M. Scheucher. *Happy ending: an empty hexagon in every set of 30 points.* TACAS 2024, LNCS 14570, Springer, 2024.
-- **[SOTA / Recent]** B. Subercaseaux, M. J. H. Heule, M. Scheucher. *Formal verification of the empty hexagon number.* ITP 2024, LIPIcs vol. 309.
-- **[Key]** I. Bárány, Z. Füredi. *Empty simplices in Euclidean space.* Canadian Mathematical Bulletin 30(4), 436–445, 1987.
+- **[Key]** C. M. Nicolás. *The empty hexagon theorem.* Discrete & Computational Geometry 38(2), 389–397, 2007. [DOI](https://doi.org/10.1007/s00454-007-1343-6)
+- **[Key]** T. Gerken. *Empty convex hexagons in planar point sets.* Discrete & Computational Geometry 39(1–3), 239–272, 2008. [DOI](https://doi.org/10.1007/s00454-007-9018-x)
+- **[SOTA / Recent]** M. J. H. Heule, M. Scheucher. *Happy ending: an empty hexagon in every set of 30 points.* TACAS 2024, LNCS 14570, Springer, 2024. [DOI](https://doi.org/10.1007/978-3-031-57246-3_5)
+- **[SOTA / Recent]** B. Subercaseaux, M. J. H. Heule, M. Scheucher. *Formal verification of the empty hexagon number.* ITP 2024, LIPIcs vol. 309. [DOI](https://doi.org/10.4230/lipics.itp.2024.35)
+- **[Key]** I. Bárány, Z. Füredi. *Empty simplices in Euclidean space.* Canadian Mathematical Bulletin 30(4), 436–445, 1987. [DOI](https://doi.org/10.4153/cmb-1987-064-1)
 - **[Key]** I. Bárány, P. Valtr. *Planar point sets with a small number of empty convex polygons.* Studia Scientiarum Mathematicarum Hungarica 41(2), 243–266, 2004.
-- **[Key]** P. Valtr. *On empty hexagons.* In: Surveys on Discrete and Computational Geometry, Contemporary Mathematics 453, AMS, 433–441, 2008.
+- **[Key]** P. Valtr. *On empty hexagons.* In: Surveys on Discrete and Computational Geometry, Contemporary Mathematics 453, AMS, 433–441, 2008. [DOI](https://doi.org/10.1090/conm/453/08809)
 - **[Key]** G. Szekeres, L. Peters. *Computer solution to the 17-point Erdős–Szekeres problem.* ANZIAM Journal 48(2), 151–164, 2006.
 - **[Key]** A. Suk. *On the Erdős–Szekeres convex polygon problem.* Journal of the AMS 30, 1047–1053, 2017.
 - **[Survey]** W. Morris, V. Soltan. *The Erdős–Szekeres problem on points in convex position — a survey.* Bulletin of the AMS 37(4), 437–458, 2000.
-- **[Survey]** J. Matoušek. *Lectures on Discrete Geometry.* Graduate Texts in Mathematics 212, Springer, 2002 (Ch. 3: Horton sets).
+- **[Survey]** J. Matoušek. *Lectures on Discrete Geometry.* Graduate Texts in Mathematics 212, Springer, 2002 (Ch. 3: Horton sets). [DOI](https://doi.org/10.1007/978-1-4613-0039-7)
+- **[SOTA]** Christoph Benzmüller, Marijn J. H. Heule, Renate A. Schmidt. *Automated Reasoning: 12th International Joint Conference, IJCAR 2024, Nancy, France, July 3–6, 2024, Proceedings, Part I.* 2024. — [DOI](https://doi.org/10.1007/978-3-031-63498-7)
+- **[SOTA]** Jeremy D. Avigad. *Automated Reasoning for Mathematics.* 2024. — [DOI](https://doi.org/10.1007/978-3-031-63498-7_1)
 
 ## 10. Worked Example / Concrete Special Case
 

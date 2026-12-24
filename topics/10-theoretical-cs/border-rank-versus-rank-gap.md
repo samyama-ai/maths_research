@@ -4,10 +4,11 @@ title: "Border Rank versus Rank Gap Conjecture"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Border Rank versus Rank Gap Conjecture
@@ -98,13 +99,15 @@ $$\sum_{i=1}^{r} a_i(\varepsilon)\otimes b_i(\varepsilon)\otimes c_i(\varepsilon
 
 after which Bini interpolation closes the conjecture with $C = q_0+1$. Equivalently: bound the degree of an optimal curve in $\sigma_r(\mathrm{Seg})$ through $[T]$ transverse to the rank stratification. Every known instance has $q_0 \le 2$; nobody can rule out $q_0$ growing with $r$, and nobody can construct such a tensor. Related, and equally open: Strassen's asymptotic rank conjecture would force the *asymptotic* ratio $\lim_n R(T^{\otimes n})^{1/n} / \underline{R}(T)$ to collapse for tight tensors, i.e. the gap disappears in the limit even where it is nonzero at $n=1$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Border apolarity** (Buczyńska–Buczyński, Duke 2021) is the dominant new machinery: multigraded Hilbert schemes give border rank lower bounds and, applied at Texas A&M (Landsberg's group) and IMPAN Warsaw (Buczyński, Michałek — now MPI/Konstanz), have produced the current border ranks of small matrix multiplication and determinant tensors. Extending apolarity to *exact* rank is an active and unresolved direction. *(frontier — verify)*
 - **Error-degree computations** for structured families (Bläser's group, Saarbrücken; Lysikov) aim at explicit small-$q$ certificates for classes such as tensors of minimal border rank and $1_*$-generic tensors.
 - **Minimal border rank tensors** ($\underline{R}(T)=\dim A$) are now classified up to $\dim A = 5$ via the Hilbert scheme of points and Quot schemes (Jelisiejew, Landsberg, Pal); the rank of such tensors is bounded linearly in these cases, supporting the conjecture. *(frontier — verify)*
 - **Asymptotic spectrum of tensors** (Strassen; Christandl–Vrana–Zuiddam; CWI Amsterdam) reframes the gap asymptotically: support functionals and quantum functionals bound asymptotic subrank/border rank but are provably blind to the rank/border-rank gap at finite $n$.
 - **Computer search** for tensors of border rank $r$ with rank $> 2r$ in formats up to $6\times6\times6$, using numerical homotopy continuation and SAT/Gröbner certificates; no example found. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Björklund et al. (2024) on *The Asymptotic Rank Conjecture and the Set Cover Conjecture Are Not Both True* ([DOI](https://doi.org/10.1145/3618260.3649656)); and Jelisiejew (2024) on *Open problems in deformations of Artinian algebras, Hilbert schemes and around* ([DOI](https://doi.org/10.1090/conm/805/16122)).
 
 ## 8. Future Work
 
@@ -116,24 +119,26 @@ after which Bini interpolation closes the conjecture with $C = q_0+1$. Equivalen
 
 ## 9. Key References
 
-- **[Foundational]** V. Strassen. *Gaussian elimination is not optimal.* Numerische Mathematik 13 (1969), 354–356.
+- **[Foundational]** V. Strassen. *Gaussian elimination is not optimal.* Numerische Mathematik 13 (1969), 354–356. [DOI](https://doi.org/10.1007/bf02165411)
 - **[Foundational]** D. Bini, M. Capovani, F. Romani, G. Lotti. *$O(n^{2.7799})$ complexity for $n\times n$ approximate matrix multiplication.* Information Processing Letters 8 (1979), 234–235.
-- **[Foundational]** D. Bini. *Relations between exact and approximate bilinear algorithms. Applications.* Calcolo 17 (1980), 87–97.
-- **[Foundational]** T. Lehmkuhl, T. Lickteig. *On the order of approximation in approximative triadic decompositions of tensors.* Theoretical Computer Science 66 (1989), 1–14.
-- **[Book]** P. Bürgisser, M. Clausen, M. A. Shokrollahi. *Algebraic Complexity Theory.* Grundlehren der mathematischen Wissenschaften 315, Springer, 1997.
-- **[Book]** J. M. Landsberg. *Tensors: Geometry and Applications.* Graduate Studies in Mathematics 128, AMS, 2012.
-- **[Book]** J. M. Landsberg. *Geometry and Complexity Theory.* Cambridge Studies in Advanced Mathematics 169, Cambridge University Press, 2017.
+- **[Foundational]** D. Bini. *Relations between exact and approximate bilinear algorithms. Applications.* Calcolo 17 (1980), 87–97. [DOI](https://doi.org/10.1007/bf02575865)
+- **[Foundational]** T. Lehmkuhl, T. Lickteig. *On the order of approximation in approximative triadic decompositions of tensors.* Theoretical Computer Science 66 (1989), 1–14. [DOI](https://doi.org/10.1016/0304-3975(89)90141-2)
+- **[Book]** P. Bürgisser, M. Clausen, M. A. Shokrollahi. *Algebraic Complexity Theory.* Grundlehren der mathematischen Wissenschaften 315, Springer, 1997. [DOI](https://doi.org/10.1007/978-3-662-03338-8)
+- **[Book]** J. M. Landsberg. *Tensors: Geometry and Applications.* Graduate Studies in Mathematics 128, AMS, 2012. [DOI](https://doi.org/10.1090/gsm/128)
+- **[Book]** J. M. Landsberg. *Geometry and Complexity Theory.* Cambridge Studies in Advanced Mathematics 169, Cambridge University Press, 2017. [DOI](https://doi.org/10.1017/9781108183192)
 - **[Partial result]** J. Buczyński, J. M. Landsberg. *Ranks of tensors and a generalization of secant varieties.* Linear Algebra and its Applications 438 (2013), 668–689.
-- **[Partial result]** J. Buczyński, J. M. Landsberg. *On the third secant variety.* Journal of Algebraic Combinatorics 40 (2014), 475–502.
-- **[SOTA / Recent]** J. Zuiddam. *A note on the gap between rank and border rank.* Linear Algebra and its Applications 525 (2017), 33–44.
-- **[SOTA / Recent]** M. Christandl, A. K. Jensen, J. Zuiddam. *Tensor rank is not multiplicative under the tensor product.* Linear Algebra and its Applications 543 (2018), 125–139.
-- **[SOTA / Recent]** M. Bläser, V. Lysikov. *On degeneration of tensors and algebras.* Proc. MFCS 2016, LIPIcs 58, 19:1–19:11.
+- **[Partial result]** J. Buczyński, J. M. Landsberg. *On the third secant variety.* Journal of Algebraic Combinatorics 40 (2014), 475–502. [DOI](https://doi.org/10.1007/s10801-013-0495-0)
+- **[SOTA / Recent]** J. Zuiddam. *A note on the gap between rank and border rank.* Linear Algebra and its Applications 525 (2017), 33–44. [DOI](https://doi.org/10.1016/j.laa.2017.03.015)
+- **[SOTA / Recent]** M. Christandl, A. K. Jensen, J. Zuiddam. *Tensor rank is not multiplicative under the tensor product.* Linear Algebra and its Applications 543 (2018), 125–139. [DOI](https://doi.org/10.1016/j.laa.2017.12.020)
+- **[SOTA / Recent]** M. Bläser, V. Lysikov. *On degeneration of tensors and algebras.* Proc. MFCS 2016, LIPIcs 58, 19:1–19:11. [DOI](https://doi.org/10.4230/lipics.mfcs.2016.19)
 - **[SOTA / Recent]** J. M. Landsberg, M. Michałek. *A $2n^2-\log_2(n)-1$ lower bound for the border rank of matrix multiplication.* International Mathematics Research Notices 2018(15), 4722–4733.
 - **[SOTA / Recent]** A. Conner, A. Harper, J. M. Landsberg. *New lower bounds for matrix multiplication and $\det_3$.* Forum of Mathematics, Sigma 9 (2021), e35.
-- **[SOTA / Recent]** W. Buczyńska, J. Buczyński. *Apolarity, border rank, and multigraded Hilbert scheme.* Duke Mathematical Journal 170 (2021), 3659–3702.
-- **[Applications]** V. de Silva, L.-H. Lim. *Tensor rank and the ill-posedness of the best low-rank approximation problem.* SIAM Journal on Matrix Analysis and Applications 30 (2008), 1084–1127.
-- **[Survey]** M. Bläser. *Fast Matrix Multiplication.* Theory of Computing Graduate Surveys 5 (2013), 1–60.
-- **[Computational]** A. V. Smirnov. *Bilinear complexity and practical algorithms for matrix multiplication.* Computational Mathematics and Mathematical Physics 53 (2013), 1781–1795.
+- **[SOTA / Recent]** W. Buczyńska, J. Buczyński. *Apolarity, border rank, and multigraded Hilbert scheme.* Duke Mathematical Journal 170 (2021), 3659–3702. [DOI](https://doi.org/10.1215/00127094-2021-0048)
+- **[Applications]** V. de Silva, L.-H. Lim. *Tensor rank and the ill-posedness of the best low-rank approximation problem.* SIAM Journal on Matrix Analysis and Applications 30 (2008), 1084–1127. [DOI](https://doi.org/10.1137/06066518x)
+- **[Survey]** M. Bläser. *Fast Matrix Multiplication.* Theory of Computing Graduate Surveys 5 (2013), 1–60. [DOI](https://doi.org/10.1201/b16113-72)
+- **[Computational]** A. V. Smirnov. *Bilinear complexity and practical algorithms for matrix multiplication.* Computational Mathematics and Mathematical Physics 53 (2013), 1781–1795. [DOI](https://doi.org/10.1134/s0965542513120129)
+- **[SOTA]** Andreas Björklund, Petteri Kaski. *The Asymptotic Rank Conjecture and the Set Cover Conjecture Are Not Both True.* 2024. — [DOI](https://doi.org/10.1145/3618260.3649656)
+- **[SOTA]** Joachim Jelisiejew. *Open problems in deformations of Artinian algebras, Hilbert schemes and around.* 2024. — [DOI](https://doi.org/10.1090/conm/805/16122)
 
 ## 10. Worked Example / Concrete Special Case
 

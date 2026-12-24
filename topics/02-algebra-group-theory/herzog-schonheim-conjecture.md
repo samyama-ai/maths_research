@@ -4,10 +4,11 @@ title: "Herzog-Schonheim Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Herzog–Schönheim Conjecture
@@ -83,12 +84,14 @@ Proven: partitions in which each $H_i$ admits a subnormal chain to $G$ (Sun), pl
 
 The precise missing step is a **non-subnormal descent lemma**: given $G=\bigsqcup a_iH_i$ with distinct indices $n_1=2<n_2<\dots<n_k$, produce a proper section $\bar G$ of $G$ and an induced partition whose index multiset is again distinct and strictly smaller — without assuming that any $H_i$ is normalised by anything. Equivalently, one wants a weight function $w$ on cosets, invariant under left translation and multiplicative along the lattice, whose value on $a_iH_i$ depends only on $[G:H_i]$ and satisfies $\sum_i w(a_iH_i)\neq w(G)$ when indices are distinct. Neither object is known to exist.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Lattice-theoretic reformulation.** Margolis (Vrije Universiteit Brussel / Murcia) and Schnabel (Ort Braude) reduce the conjecture to a purely order-theoretic property of subgroup lattices ("harmonic" lattices), which decouples it from the group's representation theory. Extending their $|G|<1440$ verification is a live computational programme in GAP.
 - **Covering systems school.** Sun's group at Nanjing continues on covers and $m$-covers of groups, index inequalities, and links to Erdős-style covering-system problems (minimum modulus, odd covers) — the latter reinvigorated by Hough's resolution of the minimum modulus problem (2015) and the Balister–Bollobás–Morris–Sahasrabudhe–Tiba distortion method.
 - **Frontier.** Attempts to attack the first open index patterns ($\{2,3,10,15\}$, $\{2,4,6,12\}$) inside metabelian and Frobenius groups, and to bound the order of a minimal counterexample by its subgroup-lattice height *(frontier — verify)*.
 - **Automated search.** SAT/ILP encodings of the coset-partition constraints over concrete groups of order up to $\sim10^4$ *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Akman et al. (2024) on *Transversal coset partitions of groups* ([DOI](https://doi.org/10.1007/s13366-024-00748-9)); and Akman et al. (2025) on *Steiner Coset Partitions of Groups* ([DOI](https://doi.org/10.4153/s0008439525100787)).
 
 ## 8. Future Work
 
@@ -111,6 +114,8 @@ The precise missing step is a **non-subnormal descent lemma**: given $G=\bigsqcu
 - **[SOTA / Recent]** L. Margolis and O. Schnabel. *The Herzog–Schönheim conjecture for finitely generated groups.* International Journal of Algebra and Computation, 2019. [DOI](https://doi.org/10.1142/s0218196719500425)
 - **[Related]** M. J. Tomkinson. *Groups covered by finitely many cosets or subgroups.* Communications in Algebra **15** (1987), 845–859. [DOI](https://doi.org/10.1080/00927878708823445)
 - **[Survey]** Š. Porubský and J. Schönheim. *Covering systems of Paul Erdős: past, present and future.* In *Paul Erdős and His Mathematics I*, Bolyai Society Mathematical Studies **11**, Springer, 2002, 581–627.
+- **[SOTA]** Füsun Akman, Papa A. Sissokho. *Transversal coset partitions of groups.* 2024. — [DOI](https://doi.org/10.1007/s13366-024-00748-9)
+- **[SOTA]** Füsun Akman, Papa A. Sissokho. *Steiner Coset Partitions of Groups.* 2025. — [DOI](https://doi.org/10.4153/s0008439525100787)
 
 ## 10. Worked Example / Concrete Special Case
 

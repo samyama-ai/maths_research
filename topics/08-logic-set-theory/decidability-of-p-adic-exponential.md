@@ -4,10 +4,11 @@ title: "Decidability of p-adic Exponential"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Decidability of the p-adic Exponential
@@ -101,16 +102,16 @@ For the **global** structure $(\mathbb{Q}_p,\log_p)$ the gap is wider: even gran
 
 ## 9. Key References
 
-- **[Foundational]** J. Ax and S. Kochen. *Diophantine problems over local fields I.* American Journal of Mathematics 87 (1965), 605–630.
+- **[Foundational]** J. Ax and S. Kochen. *Diophantine problems over local fields I.* American Journal of Mathematics 87 (1965), 605–630. [DOI](https://doi.org/10.2307/2373065)
 - **[Foundational]** P. J. Cohen. *Decision procedures for real and p-adic fields.* Communications on Pure and Applied Mathematics 22 (1969), 131–151.
 - **[Foundational]** A. Macintyre. *On definable subsets of p-adic fields.* Journal of Symbolic Logic 41 (1976), 605–610.
-- **[Foundational]** J. Denef and L. van den Dries. *p-adic and real subanalytic sets.* Annals of Mathematics 128 (1988), 79–138.
+- **[Foundational]** J. Denef and L. van den Dries. *p-adic and real subanalytic sets.* Annals of Mathematics 128 (1988), 79–138. [DOI](https://doi.org/10.2307/1971463)
 - **[Transcendence]** K. Mahler. *Ein Beweis der Transzendenz der P-adischen Exponentialfunktion.* Journal für die reine und angewandte Mathematik 169 (1932), 61–66.
-- **[Transcendence]** A. Brumer. *On the units of algebraic number fields.* Mathematika 14 (1967), 121–124.
-- **[Transcendence]** Kunrui Yu. *p-adic logarithmic forms and group varieties II.* Acta Arithmetica 89 (1999), 337–378.
+- **[Transcendence]** A. Brumer. *On the units of algebraic number fields.* Mathematika 14 (1967), 121–124. [DOI](https://doi.org/10.1112/s0025579300003703)
+- **[Transcendence]** Kunrui Yu. *p-adic logarithmic forms and group varieties II.* Acta Arithmetica 89 (1999), 337–378. [DOI](https://doi.org/10.4064/aa-89-4-337-378)
 - **[Template]** A. Macintyre and A. J. Wilkie. *On the decidability of the real exponential field.* In P. Odifreddi (ed.), *Kreiseliana: About and Around Georg Kreisel*, A K Peters, 1996, 441–467.
-- **[Template]** A. J. Wilkie. *Model completeness results for expansions of the ordered field of real numbers by restricted Pfaffian functions and the exponential function.* Journal of the American Mathematical Society 9 (1996), 1051–1094.
-- **[SOTA / Recent]** R. Cluckers and L. Lipshitz. *Fields with analytic structure.* Journal of the European Mathematical Society 13 (2011), 1147–1223.
+- **[Template]** A. J. Wilkie. *Model completeness results for expansions of the ordered field of real numbers by restricted Pfaffian functions and the exponential function.* Journal of the American Mathematical Society 9 (1996), 1051–1094. [DOI](https://doi.org/10.1090/s0894-0347-96-00216-0)
+- **[SOTA / Recent]** R. Cluckers and L. Lipshitz. *Fields with analytic structure.* Journal of the European Mathematical Society 13 (2011), 1147–1223. [DOI](https://doi.org/10.4171/jems/278)
 - **[SOTA / Recent]** L. Lipshitz and Z. Robinson. *Rings of separated power series and quasi-affinoid geometry.* Astérisque 264, Société Mathématique de France, 2000.
 - **[SOTA / Recent]** N. Mariaule. *The field of p-adic numbers with a predicate for the powers of an integer.* Journal of Symbolic Logic, 2017.
 - **[Context]** J. Ax. *On Schanuel's conjectures.* Annals of Mathematics 93 (1971), 252–268.

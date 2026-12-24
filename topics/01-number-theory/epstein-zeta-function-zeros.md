@@ -4,10 +4,11 @@ title: "Multiplicative Structure of Zeros: Zeros of the Epstein Zeta Function"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Multiplicative Structure of Zeros: Zeros of the Epstein Zeta Function
@@ -107,17 +108,17 @@ with $M$ a Dirichlet polynomial of length $T^{\theta}$, $\theta>0$ fixed, where 
 
 ## 9. Key References
 
-- **[Foundational]** P. Epstein. *Zur Theorie allgemeiner Zetafunktionen.* Mathematische Annalen 56 (1903), 615–644; II, Math. Ann. 63 (1907), 205–216.
+- **[Foundational]** P. Epstein. *Zur Theorie allgemeiner Zetafunktionen.* Mathematische Annalen 56 (1903), 615–644; II, Math. Ann. 63 (1907), 205–216. [DOI](https://doi.org/10.1007/bf01449900)
 - **[Foundational]** H. S. A. Potter, E. C. Titchmarsh. *The zeros of Epstein's zeta-functions.* Proceedings of the London Mathematical Society (2) 39 (1935), 372–384.
-- **[Foundational]** H. Davenport, H. Heilbronn. *On the zeros of certain Dirichlet series* I, II. Journal of the London Mathematical Society 11 (1936), 181–185 and 307–312.
+- **[Foundational]** H. Davenport, H. Heilbronn. *On the zeros of certain Dirichlet series* I, II. Journal of the London Mathematical Society 11 (1936), 181–185 and 307–312. [DOI](https://doi.org/10.1112/jlms/s1-11.4.307)
 - **[Foundational]** S. Chowla, A. Selberg. *On Epstein's zeta function (I).* Proceedings of the National Academy of Sciences USA 35 (1949), 371–374; and *On Epstein's zeta-function*, Journal für die reine und angewandte Mathematik 227 (1967), 86–110.
 - **[Classical]** P. T. Bateman, E. Grosswald. *On Epstein's zeta function.* Acta Arithmetica 9 (1964), 365–373.
 - **[Classical]** H. M. Stark. *On the zeros of Epstein's zeta function.* Mathematika 14 (1967), 47–55.
-- **[SOTA]** E. Bombieri, D. A. Hejhal. *On the distribution of zeros of linear combinations of Euler products.* Duke Mathematical Journal 80 (1995), 821–862.
-- **[SOTA]** E. Bombieri, J. Mueller. *On the zeros of certain Epstein zeta functions.* Forum Mathematicum 20 (2008), 359–385.
-- **[SOTA]** M. Jutila, K. Srinivas. *Gaps between the zeros of Epstein's zeta-functions on the critical line.* Bulletin of the London Mathematical Society 37 (2005), 45–53.
-- **[SOTA]** P. Sarnak, A. Strömbergsson. *Minima of Epstein's zeta function and heights of flat tori.* Inventiones Mathematicae 165 (2006), 115–151.
-- **[Survey]** A. Terras. *Harmonic Analysis on Symmetric Spaces and Applications I.* Springer-Verlag, 1985 (Epstein zeta, Eisenstein series, Kronecker limit formula).
+- **[SOTA]** E. Bombieri, D. A. Hejhal. *On the distribution of zeros of linear combinations of Euler products.* Duke Mathematical Journal 80 (1995), 821–862. [DOI](https://doi.org/10.1215/s0012-7094-95-08028-4)
+- **[SOTA]** E. Bombieri, J. Mueller. *On the zeros of certain Epstein zeta functions.* Forum Mathematicum 20 (2008), 359–385. [DOI](https://doi.org/10.1515/forum.2008.018)
+- **[SOTA]** M. Jutila, K. Srinivas. *Gaps between the zeros of Epstein's zeta-functions on the critical line.* Bulletin of the London Mathematical Society 37 (2005), 45–53. [DOI](https://doi.org/10.1112/s0024609304003716)
+- **[SOTA]** P. Sarnak, A. Strömbergsson. *Minima of Epstein's zeta function and heights of flat tori.* Inventiones Mathematicae 165 (2006), 115–151. [DOI](https://doi.org/10.1007/s00222-005-0488-2)
+- **[Survey]** A. Terras. *Harmonic Analysis on Symmetric Spaces and Applications I.* Springer-Verlag, 1985 (Epstein zeta, Eisenstein series, Kronecker limit formula). [DOI](https://doi.org/10.1007/978-1-4612-5128-6)
 - **[Survey]** D. A. Hejhal. *Zeros of Epstein zeta functions and supercomputers.* Proceedings of the International Congress of Mathematicians, Berkeley 1986, 1362–1384.
 - **[Survey]** A. Ivić. *The Riemann Zeta-Function: Theory and Applications.* Wiley 1985 / Dover 2003 (mollifier and critical-line methods; limits for non-Euler products).
 

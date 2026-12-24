@@ -4,10 +4,11 @@ title: "Dade's Ordinary Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Dade's Ordinary Conjecture
@@ -87,12 +88,14 @@ In cross-characteristic, the representation theory of a Lie type group $\mathbf{
 
 The precise mathematical barrier separating the solved cases from a complete proof of Dade's Ordinary Conjecture is the verification of the **Inductive Dade Condition** for the remaining families of finite simple groups of Lie type in non-defining characteristic. Specifically, while classical groups (Types A, B, C, D) are nearly complete, the exceptional groups of Lie type—most notably $E_6, E_7$, and $E_8$—present a massive computational and theoretical gap. Crossing this boundary requires resolving how outer automorphisms permute the Harish-Chandra series and Lusztig series of these exceptional groups.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Research is heavily clustered around fulfilling Späth's reduction framework. 
 - **Exceptional Groups of Lie Type:** Researchers such as A. A. Schaeffer Fry and J. Taylor are actively mapping the Galois automorphisms and constructing equivariant character bijections for exceptional Lie groups. *(frontier — verify)*
 - **Local-Global Unification:** G. Malle and M. Cabanes are pushing the boundaries of Deligne-Lusztig theory to establish generalized character triple isomorphisms that satisfy both Dade's conditions and the inductive block-wise Alperin-McKay conditions simultaneously.
 - **Categorification via Derived Equivalences:** Some schools of thought suggest Dade's numerical coincidence is the shadow of a structural derived equivalence (following Broué's Abelian Defect Group Conjecture). Techniques using perverse equivalences (Chuang-Rouquier) are being explored to lift Dade's sum from the Grothendieck group to the derived category.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Rossi (2024) on *A local-global principle for unipotent characters* ([DOI](https://doi.org/10.1017/fms.2024.78)); and Rossi (2025) on *A reduction theorem for the Character Triple Conjecture* ([DOI](https://doi.org/10.1112/plms.70090)).
 
 ## 8. Future Work
 
@@ -103,8 +106,10 @@ Leading mathematicians suggest that future breakthroughs will rely on proving th
 - **[Foundational]** Dade, E. C. *Counting characters in blocks, I.* Inventiones mathematicae, 1992. [DOI](https://doi.org/10.1007/bf01232023)
 - **[Foundational]** Dade, E. C. *Counting characters in blocks, II.* Journal für die reine und angewandte Mathematik, 1994. [DOI](https://doi.org/10.1515/crll.1994.448.97)
 - **[SOTA / Recent]** Späth, B. *A reduction theorem for Dade's projective conjecture.* Journal of the European Mathematical Society, 2017. [DOI](https://doi.org/10.4171/jems/688)
-- **[Survey]** Navarro, G. *Characters and Blocks of Finite Groups.* Cambridge University Press, 1998.
-- **[Survey]** Cabanes, M., Enguehard, M. *Representation Theory of Finite Reductive Groups.* Cambridge University Press, 2004.
+- **[Survey]** Navarro, G. *Characters and Blocks of Finite Groups.* Cambridge University Press, 1998. [DOI](https://doi.org/10.1017/cbo9780511526015)
+- **[Survey]** Cabanes, M., Enguehard, M. *Representation Theory of Finite Reductive Groups.* Cambridge University Press, 2004. [DOI](https://doi.org/10.1017/cbo9780511542763)
+- **[SOTA]** Damiano Rossi. *A local-global principle for unipotent characters.* 2024. — [DOI](https://doi.org/10.1017/fms.2024.78)
+- **[SOTA]** Damiano Rossi. *A reduction theorem for the Character Triple Conjecture.* 2025. — [DOI](https://doi.org/10.1112/plms.70090)
 
 ## 10. Worked Example / Concrete Special Case
 

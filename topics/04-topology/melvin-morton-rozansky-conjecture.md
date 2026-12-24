@@ -4,10 +4,11 @@ title: "Melvin-Morton-Rozansky Conjecture"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Melvin-Morton-Rozansky Conjecture
@@ -91,13 +92,15 @@ The classical statement has no gap. The precise boundary now sits at three place
 2. **Between $\mathfrak{sl}_2$ and $\mathfrak{sl}_n$.** Proved: the $\mathfrak{sl}_2$ diagonal. Open: identification of the leading term for arbitrary simple $\mathfrak{g}$ with a twisted Reidemeister torsion of the corresponding abelian flat connection.
 3. **Between decategorified and categorified.** Proved: Khovanov $\Rightarrow$ $\widehat{\mathit{HFK}}$ spectral sequence. Open: the DGR differentials $d_N$ on triply-graded HOMFLY homology for all $N$, together with the $N \to 0$ specialization returning $\mathit{HFK}$ — the step needed is a construction of the whole family of differentials, not a single one.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Resurgence and quantum modularity.** Garoufalidis, Gu and Mariño study the Borel resummation of the Kashaev/colored Jones series; the MMR line is the perturbative series of the trivial flat connection, and its Stokes data links it to geometric connections. *(frontier — verify)*
 - **$\hat{Z}$-invariants.** Gukov–Manolescu's two-variable series $F_K(x,q)$ has $\lim_{q\to1}$ behavior governed by $1/\Delta_K$; extending MMR to $F_K$ for non-fibered and satellite knots is active (Caltech, Uppsala, Melbourne groups).
 - **Categorified MMR.** Post-Dowlin work on relating HOMFLY homology (Khovanov–Rozansky, matrix factorizations) to knot Floer homology; Gorsky–Hogancamp–Wedrich's approach via Soergel bimodules and $y$-ification. *(frontier — verify)*
 - **Higher-rank and quantum-group proofs.** Reworking Rozansky's Burau argument via the quantum group's Burau/Lawrence representations for $U_q(\mathfrak{sl}_n)$ and for $U_q(\mathfrak{sl}(1|1))$, where the Alexander polynomial arises directly as an $R$-matrix invariant.
 - **Computational verification.** SnapPy/KnotJob and the KnotAtlas-derived tables verify MMR diagonals to $h^{12}$ for all knots up to 15 crossings.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Garoufalidis et al. (2024) on *Resurgence of Chern–Simons Theory at the Trivial Flat Connection* ([DOI](https://doi.org/10.1007/s00220-024-05149-6)); and Bar-Natan et al. (2024) on *A perturbed-Alexander invariant* ([DOI](https://doi.org/10.4171/qt/206)).
 
 ## 8. Future Work
 
@@ -123,9 +126,11 @@ The classical statement has no gap. The precise boundary now sits at three place
 - **[SOTA / Recent]** N. Dowlin. *A spectral sequence from Khovanov homology to knot Floer homology.* Journal of the American Mathematical Society **37** (2024), 951–1010. [DOI](https://doi.org/10.1090/jams/1039)
 - **[SOTA / Recent]** S. Gukov and C. Manolescu. *A two-variable series for knot complements.* Quantum Topology **12** (2021), 1–109. [DOI](https://doi.org/10.4171/qt/145)
 - **[Recent]** N. Dunfield, S. Gukov and J. Rasmussen. *The superpolynomial for knot homologies.* Experimental Mathematics **15** (2006), 129–159. [DOI](https://doi.org/10.1080/10586458.2006.10128956)
-- **[Survey]** S. Chmutov, S. Duzhin and J. Mostovoy. *Introduction to Vassiliev Knot Invariants.* Cambridge University Press, 2012.
+- **[Survey]** S. Chmutov, S. Duzhin and J. Mostovoy. *Introduction to Vassiliev Knot Invariants.* Cambridge University Press, 2012. [DOI](https://doi.org/10.1017/cbo9781139107846)
 - **[Survey]** T. Ohtsuki. *Quantum Invariants: A Study of Knots, 3-Manifolds, and Their Sets.* World Scientific, 2002.
-- **[Background]** D. Bar-Natan. *On the Vassiliev knot invariants.* Topology **34** (1995), 423–472.
+- **[Background]** D. Bar-Natan. *On the Vassiliev knot invariants.* Topology **34** (1995), 423–472. [DOI](https://doi.org/10.1016/0040-9383(95)93237-2)
+- **[SOTA]** Stavros Garoufalidis, Jie Gu, et al.. *Resurgence of Chern–Simons Theory at the Trivial Flat Connection.* 2024. — [DOI](https://doi.org/10.1007/s00220-024-05149-6)
+- **[SOTA]** Dror Bar-Natan, Roland van der Veen. *A perturbed-Alexander invariant.* 2024. — [DOI](https://doi.org/10.4171/qt/206)
 
 ## 10. Worked Example / Concrete Special Case
 

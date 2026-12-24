@@ -4,10 +4,11 @@ title: "K-sets Problem"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # K-sets Problem
@@ -104,21 +105,21 @@ Nobody has a candidate for either. The community is split on which is true, with
 ## 9. Key References
 
 - **[Foundational]** L. Lovász. *On the number of halving lines.* Annales Universitatis Scientiarum Budapestinensis, Sectio Mathematica, 14 (1971), 107–108.
-- **[Foundational]** P. Erdős, L. Lovász, A. Simmons, E. G. Straus. *Dissection graphs of planar point sets.* In *A Survey of Combinatorial Theory*, North-Holland, 1973, 139–149.
+- **[Foundational]** P. Erdős, L. Lovász, A. Simmons, E. G. Straus. *Dissection graphs of planar point sets.* In *A Survey of Combinatorial Theory*, North-Holland, 1973, 139–149. [DOI](https://doi.org/10.1016/b978-0-7204-2262-7.50018-1)
 - **[Foundational]** N. Alon, E. Győri. *The number of small semispaces of a finite set of points in the plane.* Journal of Combinatorial Theory, Series A, 41 (1986), 154–157.
 - **[Foundational]** G. W. Peck. *On k-sets in the plane.* Discrete & Computational Geometry, 1 (1986), 95–100.
 - **[SOTA]** T. K. Dey. *Improved bounds for planar k-sets and related problems.* Discrete & Computational Geometry, 19 (1998), 373–382.
 - **[SOTA]** G. Tóth. *Point sets with many k-sets.* Discrete & Computational Geometry, 26 (2001), 187–194.
-- **[SOTA]** G. Nivasch. *An improved, simple construction of many halving edges.* In *Surveys on Discrete and Computational Geometry*, Contemporary Mathematics 453, AMS, 2008, 299–305.
+- **[SOTA]** G. Nivasch. *An improved, simple construction of many halving edges.* In *Surveys on Discrete and Computational Geometry*, Contemporary Mathematics 453, AMS, 2008, 299–305. [DOI](https://doi.org/10.1090/conm/453/08804)
 - **[SOTA]** M. Sharir, S. Smorodinsky, G. Tardos. *An improved bound for k-sets in three dimensions.* Discrete & Computational Geometry, 26 (2001), 195–204.
 - **[Prior SOTA]** J. Pach, W. Steiger, E. Szemerédi. *An upper bound on the number of planar k-sets.* Discrete & Computational Geometry, 7 (1992), 109–123.
-- **[Higher dimensions]** I. Bárány, Z. Füredi, L. Lovász. *On the number of halving planes.* Combinatorica, 10 (1990), 175–183.
+- **[Higher dimensions]** I. Bárány, Z. Füredi, L. Lovász. *On the number of halving planes.* Combinatorica, 10 (1990), 175–183. [DOI](https://doi.org/10.1007/bf02123008)
 - **[Higher dimensions]** N. Alon, I. Bárány, Z. Füredi, D. Kleitman. *Point selections and weak ε-nets for convex hulls.* Combinatorics, Probability and Computing, 1 (1992), 189–200.
-- **[Structure]** H. Edelsbrunner, P. Valtr, E. Welzl. *Cutting dense point sets in half.* Discrete & Computational Geometry, 17 (1997), 243–255.
+- **[Structure]** H. Edelsbrunner, P. Valtr, E. Welzl. *Cutting dense point sets in half.* Discrete & Computational Geometry, 17 (1997), 243–255. [DOI](https://doi.org/10.1007/pl00009291)
 - **[Applications]** L. Lovász, K. Vesztergombi, U. Wagner, E. Welzl. *Convex quadrilaterals and k-sets.* Contemporary Mathematics, 342 (2004), 139–148.
 - **[Applications]** O. Aichholzer, J. García, D. Orden, P. Ramos. *New lower bounds for the number of (≤k)-edges and the rectilinear crossing number of $K_n$.* Discrete & Computational Geometry, 38 (2007), 1–14.
 - **[Survey]** U. Wagner. *k-Sets and k-Facets.* In *Surveys on Discrete and Computational Geometry*, Contemporary Mathematics 453, AMS, 2008, 443–513.
-- **[Survey / Textbook]** J. Matoušek. *Lectures on Discrete Geometry.* Graduate Texts in Mathematics 212, Springer, 2002, Chapter 11.
+- **[Survey / Textbook]** J. Matoušek. *Lectures on Discrete Geometry.* Graduate Texts in Mathematics 212, Springer, 2002, Chapter 11. [DOI](https://doi.org/10.1007/978-1-4613-0039-7)
 
 ## 10. Worked Example / Concrete Special Case
 

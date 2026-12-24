@@ -4,10 +4,11 @@ title: "Bipartite Matching in NC"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bipartite Matching in NC
@@ -91,13 +92,15 @@ Proven: quasi-$\mathsf{NC}^2$, i.e. depth $O(\log^2 n)$ with $n^{O(\log^2 n)}$ s
 
 Precisely: does there exist a deterministically, $\mathsf{NC}$-computable family $W = \{w_1,\dots,w_{n^{O(1)}}\}$ of weight functions $E \to \{1,\dots,n^{O(1)}\}$ such that for every bipartite $G$ on $n$ vertices with a perfect matching, some $w_i \in W$ isolates a unique minimum-weight perfect matching? Existence of such $W$ follows from the probabilistic method with $|W| = O(n)$ — the obstruction is *explicitness*, plus a parallel selection rule. FGT prove the analogous statement with $|W| = n^{O(\log^2 n)}$. Shrinking the round count of the FGT recursion from $\Theta(\log n)$ to $O(1)$, or replacing the fresh weight function at each round with a re-used seed, would close the gap.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Lattice and polytope isolation.** Gurjar, Thierauf, Vishnoi's programme — isolate a vertex of a $0/1$ polytope whose faces are totally unimodular — is the leading structural abstraction. Active at IIT Bombay (Gurjar), Ulm (Thierauf), EPFL (Svensson).
 - **Matching-covered graph theory.** The tight-cut decomposition and Lovász's ear-decomposition theory are being revisited as a source of a canonical, $\mathsf{NC}$-computable object; work at Waterloo and IIT Kanpur. *(frontier — verify)*
 - **Bounded genus and low-treewidth bridges.** Extending Anari–Vazirani planarity to genus $g = O(\log n)$ and to $H$-minor-free classes. Partial results for bounded genus exist; a full $\mathsf{NC}$ algorithm for all bounded-genus graphs is claimed in preprint form. *(frontier — verify)*
 - **Pseudo-deterministic complexity.** Goldwasser–Grossman's line, developed further by Grossman, Holden and others, asks for randomized $\mathsf{NC}$ algorithms with canonical output; some see this as the last stop before full derandomization.
 - **Lower bounds.** Monotone and bounded-depth circuit lower bounds for matching (Raz–Wigderson's $\Omega(n)$ monotone depth bound, 1992) are strong but do not touch $\mathsf{NC}$, since matching algorithms use non-monotone determinant computation essentially.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Agarwala et al. (2025) on *Bipartite Matching is in Catalytic Logspace* ([DOI](https://doi.org/10.1109/focs63196.2025.00022)).
 
 ## 8. Future Work
 
@@ -109,24 +112,25 @@ Precisely: does there exist a deterministically, $\mathsf{NC}$-computable family
 
 ## 9. Key References
 
-- **[Foundational]** Jack Edmonds. *Systems of distinct representatives and linear algebra.* Journal of Research of the National Bureau of Standards 71B, 1967.
+- **[Foundational]** Jack Edmonds. *Systems of distinct representatives and linear algebra.* Journal of Research of the National Bureau of Standards 71B, 1967. [DOI](https://doi.org/10.6028/jres.071b.033)
 - **[Foundational]** László Lovász. *On determinants, matchings, and random algorithms.* Fundamentals of Computation Theory (FCT), Akademie-Verlag, 1979.
 - **[Foundational]** Richard M. Karp, Eli Upfal, Avi Wigderson. *Constructing a perfect matching is in random NC.* Combinatorica 6(1):35–48, 1986.
-- **[Foundational]** Ketan Mulmuley, Umesh V. Vazirani, Vijay V. Vazirani. *Matching is as easy as matrix inversion.* Combinatorica 7(1):105–113, 1987.
-- **[Foundational]** Stephen A. Cook. *A taxonomy of problems with fast parallel algorithms.* Information and Control 64(1–3):2–22, 1985.
-- **[SOTA]** Stephen Fenner, Rohit Gurjar, Thomas Thierauf. *Bipartite perfect matching is in quasi-NC.* STOC 2016, pp. 754–763; SIAM Journal on Computing 50(3), 2021.
-- **[SOTA]** Ola Svensson, Jakub Tarnawski. *The matching problem in general graphs is in quasi-NC.* FOCS 2017, pp. 696–707.
-- **[SOTA]** Nima Anari, Vijay V. Vazirani. *Planar graph perfect matching is in NC.* Journal of the ACM 67(4), Article 21, 2020 (FOCS 2018).
-- **[SOTA]** Nima Anari, Vijay V. Vazirani. *Matching is as easy as the decision problem, in the NC model.* ITCS 2020.
-- **[Recent]** Shafi Goldwasser, Ofer Grossman. *Bipartite perfect matching in pseudo-deterministic NC.* ICALP 2017.
+- **[Foundational]** Ketan Mulmuley, Umesh V. Vazirani, Vijay V. Vazirani. *Matching is as easy as matrix inversion.* Combinatorica 7(1):105–113, 1987. [DOI](https://doi.org/10.1007/bf02579206)
+- **[Foundational]** Stephen A. Cook. *A taxonomy of problems with fast parallel algorithms.* Information and Control 64(1–3):2–22, 1985. [DOI](https://doi.org/10.1016/s0019-9958(85)80041-3)
+- **[SOTA]** Stephen Fenner, Rohit Gurjar, Thomas Thierauf. *Bipartite perfect matching is in quasi-NC.* STOC 2016, pp. 754–763; SIAM Journal on Computing 50(3), 2021. [DOI](https://doi.org/10.1137/16m1097870)
+- **[SOTA]** Ola Svensson, Jakub Tarnawski. *The matching problem in general graphs is in quasi-NC.* FOCS 2017, pp. 696–707. [DOI](https://doi.org/10.1109/focs.2017.70)
+- **[SOTA]** Nima Anari, Vijay V. Vazirani. *Planar graph perfect matching is in NC.* Journal of the ACM 67(4), Article 21, 2020 (FOCS 2018). [DOI](https://doi.org/10.1145/3397504)
+- **[SOTA]** Nima Anari, Vijay V. Vazirani. *Matching is as easy as the decision problem, in the NC model.* ITCS 2020. [DOI](https://doi.org/10.4230/lipics.itcs.2020.54)
+- **[Recent]** Shafi Goldwasser, Ofer Grossman. *Bipartite perfect matching in pseudo-deterministic NC.* ICALP 2017. [DOI](https://doi.org/10.4230/lipics.icalp.2017.87)
 - **[Recent]** Rohit Gurjar, Thomas Thierauf, Nisheeth K. Vishnoi. *Isolating a vertex via lattices: polytopes with totally unimodular faces.* ICALP 2018; SIAM Journal on Computing 51(2), 2022.
 - **[Recent]** David Eppstein, Vijay V. Vazirani. *NC algorithms for computing a perfect matching and a maximum flow in one-crossing-minor-free graphs.* SIAM Journal on Computing 50(3), 2021.
 - **[Partial]** Samir Datta, Raghav Kulkarni, Sambuddha Roy. *Deterministically isolating a perfect matching in bipartite planar graphs.* Theory of Computing Systems 47(3):737–757, 2010.
-- **[Partial]** Dima Grigoriev, Marek Karpinski. *The matching problem for bipartite graphs with polynomially bounded permanents is in NC.* FOCS 1987, pp. 166–172.
-- **[Partial]** Suresh Chari, Pankaj Rohatgi, Aravind Srinivasan. *Randomness-optimal unique element isolation with applications to perfect matching and related problems.* SIAM Journal on Computing 24(5):1036–1050, 1995.
-- **[Lower bound]** Ran Raz, Avi Wigderson. *Monotone circuits for matching require linear depth.* Journal of the ACM 39(3):736–744, 1992.
-- **[Survey]** László Lovász, Michael D. Plummer. *Matching Theory.* North-Holland / AMS Chelsea, 1986 (2009 reprint).
-- **[Survey]** Vijay V. Vazirani. *A Theory of Alternating Paths and Blossoms, from the Perspective of Minimum Length.* Mathematics of Operations Research 49(1), 2024.
+- **[Partial]** Dima Grigoriev, Marek Karpinski. *The matching problem for bipartite graphs with polynomially bounded permanents is in NC.* FOCS 1987, pp. 166–172. [DOI](https://doi.org/10.1109/sfcs.1987.56)
+- **[Partial]** Suresh Chari, Pankaj Rohatgi, Aravind Srinivasan. *Randomness-optimal unique element isolation with applications to perfect matching and related problems.* SIAM Journal on Computing 24(5):1036–1050, 1995. [DOI](https://doi.org/10.1137/s0097539793250330)
+- **[Lower bound]** Ran Raz, Avi Wigderson. *Monotone circuits for matching require linear depth.* Journal of the ACM 39(3):736–744, 1992. [DOI](https://doi.org/10.1145/146637.146684)
+- **[Survey]** László Lovász, Michael D. Plummer. *Matching Theory.* North-Holland / AMS Chelsea, 1986 (2009 reprint). [DOI](https://doi.org/10.1090/chel/367)
+- **[Survey]** Vijay V. Vazirani. *A Theory of Alternating Paths and Blossoms, from the Perspective of Minimum Length.* Mathematics of Operations Research 49(1), 2024. [DOI](https://doi.org/10.1287/moor.2020.0388)
+- **[SOTA]** Aryan Agarwala, Ian Mertz. *Bipartite Matching is in Catalytic Logspace.* 2025. — [DOI](https://doi.org/10.1109/focs63196.2025.00022)
 
 ## 10. Worked Example / Concrete Special Case
 

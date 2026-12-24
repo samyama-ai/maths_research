@@ -4,10 +4,11 @@ title: "Chern Ricci Flow Singularities"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Chern-Ricci Flow Singularities
@@ -84,13 +85,15 @@ The precise missing step is a **uniform scalar estimate independent of the geome
 $$\|\varphi(t)\|_{C^0} \le C \quad\text{and}\quad \omega(t) \ge C^{-1}\,\pi^*\omega_{\text{limit}}$$
 on the region where the limiting class is strictly positive, with $C$ depending only on $\omega_0$ and $T$. In the Kähler case this comes from Kołodziej-type $L^\infty$ estimates plus intersection-theoretic positivity of $[\omega_0]-T c_1$ on subvarieties. Non-Kähler, the pluripotential input exists (Cherrier, Tosatti-Weinkove, Guedj-Lu), but the *positivity input* — a Nakai-Moishezon criterion for Bott-Chern classes on a non-Kähler surface — does not. Crossing the gap means proving such a criterion, or replacing it by a curvature-based argument that identifies the collapsing locus directly from the flow.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Northwestern / NYU (Tosatti, Weinkove and collaborators):** sharpening convergence on Inoue and Kato surfaces, leafwise-flat limit currents, and weak solutions across singular times.
 - **Streets, Tian, Ustinovskiy and the pluriclosed-flow school:** the pluriclosed flow has a Perelman-type functional and generalized Kähler structure; results there (global existence on complex surfaces with vanishing appropriate classes, and classification of static metrics) are used as a template for what Chern-Ricci statements should look like. *(frontier — verify: recent claims of long-time existence for pluriclosed flow on all class VII surfaces.)*
 - **Chinese schools (Zheng, Y. Zhang, X. Zhang, Fu):** Chern-Ricci flow on solvmanifolds, Oeljeklaus-Toma manifolds and higher-dimensional homogeneous examples; explicit collapsing rates.
 - **Pluripotential input:** uniform $L^\infty$ estimates for complex Monge-Ampère equations by the Guo-Phong-Tong method, which avoid pluripotential theory and are robust to torsion — currently being applied to Hermitian and parabolic settings. *(frontier — verify: fully torsion-robust parabolic version.)*
 - **Numerical/experimental:** discretized flows on explicit Hopf and Inoue quotients used to test the conjectured $(T-t)^{-1}$ curvature rate.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bedulli et al. (2024) on *The parabolic quaternionic Calabi–Yau equation on hyperkähler manifolds* ([DOI](https://doi.org/10.4171/rmi/1499)).
 
 ## 8. Future Work
 
@@ -106,14 +109,15 @@ on the region where the limiting class is strictly positive, with $C$ depending 
 - **[Foundational]** V. Tosatti, B. Weinkove. *On the evolution of a Hermitian metric by its Chern-Ricci form.* Journal of Differential Geometry 99 (2015), 125-163. [DOI](https://doi.org/10.4310/jdg/1418345539)
 - **[Foundational]** V. Tosatti, B. Weinkove. *The Chern-Ricci flow on complex surfaces.* Compositio Mathematica 149 (2013), 2101-2138. [DOI](https://doi.org/10.1112/s0010437x13007471)
 - **[SOTA]** V. Tosatti, B. Weinkove. *The Chern-Ricci flow on elliptic surfaces.* Mathematische Annalen 362 (2015), 1223-1271.
-- **[SOTA]** M. Sherman, B. Weinkove. *Local Calabi and curvature estimates for the Chern-Ricci flow.* New York Journal of Mathematics 19 (2013), 565-582.
+- **[SOTA]** M. Sherman, B. Weinkove. *Local Calabi and curvature estimates for the Chern-Ricci flow.* New York Journal of Mathematics 19 (2013), 565-582. [arXiv:1301.1622](https://arxiv.org/abs/1301.1622)
 - **[SOTA]** J. Streets, G. Tian. *A parabolic flow of pluriclosed metrics.* International Mathematics Research Notices 2010, no. 16, 3101-3133. [DOI](https://doi.org/10.1093/imrn/rnp237)
-- **[SOTA]** J. Streets, G. Tian. *Hermitian curvature flow.* Journal of the European Mathematical Society 13 (2011), 601-634.
+- **[SOTA]** J. Streets, G. Tian. *Hermitian curvature flow.* Journal of the European Mathematical Society 13 (2011), 601-634. [DOI](https://doi.org/10.4171/jems/262)
 - **[SOTA]** T. Zheng. *The Chern-Ricci flow on Oeljeklaus-Toma manifolds.* Canadian Journal of Mathematics 69 (2017), 220-240. [DOI](https://doi.org/10.4153/cjm-2015-053-0)
 - **[SOTA]** V. Tosatti, B. Weinkove. *On the Calabi-Yau equation on compact Hermitian manifolds.* Journal of the American Mathematical Society 23 (2010), 1187-1195.
 - **[Survey]** V. Tosatti. *KAWA lecture notes on the Kähler-Ricci flow.* Annales de la Faculté des Sciences de Toulouse 27 (2018), 285-376. [DOI](https://doi.org/10.5802/afst.1571)
 - **[Survey]** J. Song, B. Weinkove. *An introduction to the Kähler-Ricci flow.* In *An Introduction to the Kähler-Ricci Flow*, Lecture Notes in Mathematics 2086, Springer, 2013. [DOI](https://doi.org/10.1007/978-3-319-00819-6_3)
-- **[Survey]** V. Tosatti, B. Weinkove. *The Chern-Ricci flow.* Rendiconti dell'Istituto di Matematica dell'Università di Trieste, 2022 (survey article).
+- **[Survey]** V. Tosatti, B. Weinkove. *The Chern-Ricci flow.* Rendiconti dell'Istituto di Matematica dell'Università di Trieste, 2022 (survey article). [DOI](https://doi.org/10.4171/rlm/965)
+- **[SOTA]** Lucio Bedulli, Giovanni Gentili, Luigi Vezzoni. *The parabolic quaternionic Calabi–Yau equation on hyperkähler manifolds.* 2024. — [DOI](https://doi.org/10.4171/rmi/1499)
 
 ## 10. Worked Example / Concrete Special Case
 

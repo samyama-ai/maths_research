@@ -4,10 +4,11 @@ title: "Barát–Thomassen Tree Decomposition Conjecture"
 topic: 07-combinatorics
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Barát–Thomassen Tree Decomposition Conjecture
@@ -106,18 +107,18 @@ The missing technical step is an absorption structure for arbitrary trees whose 
 
 ## 9. Key References
 
-- **[Foundational]** J. Barát, C. Thomassen. *Claw-decompositions and Tutte-orientations.* Journal of Graph Theory 52(2), 135–146, 2006.
-- **[Foundational]** C. Thomassen. *Decompositions of highly connected graphs into paths of length 3.* Journal of Graph Theory 58(4), 286–292, 2008.
+- **[Foundational]** J. Barát, C. Thomassen. *Claw-decompositions and Tutte-orientations.* Journal of Graph Theory 52(2), 135–146, 2006. [DOI](https://doi.org/10.1002/jgt.20149)
+- **[Foundational]** C. Thomassen. *Decompositions of highly connected graphs into paths of length 3.* Journal of Graph Theory 58(4), 286–292, 2008. [DOI](https://doi.org/10.1002/jgt.20311)
 - **[Key tool]** C. Thomassen. *The weak 3-flow conjecture and the weak circular flow conjecture.* Journal of Combinatorial Theory Series B 102(2), 521–529, 2012.
 - **[Key tool]** L. M. Lovász, C. Thomassen, Y. Wu, C.-Q. Zhang. *Nowhere-zero 3-flows and modulo k-orientations.* Journal of Combinatorial Theory Series B 103(5), 587–598, 2013.
-- **[Milestone]** C. Thomassen. *Decomposing graphs into paths of fixed length.* Combinatorica 33(1), 97–123, 2013.
+- **[Milestone]** C. Thomassen. *Decomposing graphs into paths of fixed length.* Combinatorica 33(1), 97–123, 2013. [DOI](https://doi.org/10.1007/s00493-013-2633-7)
 - **[Milestone]** C. Thomassen. *Decomposing a graph into bistars.* Journal of Combinatorial Theory Series B 103(4), 504–508, 2013.
 - **[SOTA]** J. Bensmail, A. Harutyunyan, T.-N. Le, M. Merker, S. Thomassé. *A proof of the Barát–Thomassen conjecture.* Journal of Combinatorial Theory Series B 124, 39–55, 2017.
-- **[SOTA]** F. Botler, G. O. Mota, M. T. I. Oshiro, Y. Wakabayashi. *Decomposing highly edge-connected graphs into paths of any given length.* Journal of Combinatorial Theory Series B 122, 508–542, 2017.
+- **[SOTA]** F. Botler, G. O. Mota, M. T. I. Oshiro, Y. Wakabayashi. *Decomposing highly edge-connected graphs into paths of any given length.* Journal of Combinatorial Theory Series B 122, 508–542, 2017. [DOI](https://doi.org/10.1016/j.jctb.2016.07.010)
 - **[SOTA]** J. Bensmail, A. Harutyunyan, T.-N. Le, S. Thomassé. *Edge-partitioning a graph into paths: beyond the Barát–Thomassen conjecture.* Combinatorica 39(2), 239–263, 2019.
 - **[SOTA]** M. Merker. *Decomposing highly edge-connected graphs into homomorphic copies of a fixed tree.* Journal of Combinatorial Theory Series B 122, 91–108, 2017.
 - **[Complexity]** D. Dor, M. Tarsi. *Graph decomposition is NP-complete: a complete proof of Holyer's conjecture.* SIAM Journal on Computing 26(4), 1166–1187, 1997.
-- **[Survey]** R. Diestel. *Graph Theory.* 5th edition, Springer GTM 173, 2017. (Chapters on connectivity and flows.)
+- **[Survey]** R. Diestel. *Graph Theory.* 5th edition, Springer GTM 173, 2017. (Chapters on connectivity and flows.). [DOI](https://doi.org/10.1007/978-3-662-53622-3)
 
 ## 10. Worked Example / Concrete Special Case
 

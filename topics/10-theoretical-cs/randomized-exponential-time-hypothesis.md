@@ -4,10 +4,11 @@ title: "Randomized Exponential Time Hypothesis"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Randomized Exponential Time Hypothesis
@@ -108,22 +109,22 @@ Not proven, and this is the precise boundary:
 ## 9. Key References
 
 - **[Foundational]** Russell Impagliazzo, Ramamohan Paturi. *On the Complexity of $k$-SAT.* Journal of Computer and System Sciences 62(2):367–375, 2001.
-- **[Foundational]** Russell Impagliazzo, Ramamohan Paturi, Francis Zane. *Which Problems Have Strongly Exponential Complexity?* Journal of Computer and System Sciences 63(4):512–530, 2001.
+- **[Foundational]** Russell Impagliazzo, Ramamohan Paturi, Francis Zane. *Which Problems Have Strongly Exponential Complexity?* Journal of Computer and System Sciences 63(4):512–530, 2001. [DOI](https://doi.org/10.1006/jcss.2001.1774)
 - **[Foundational]** Russell Impagliazzo, Avi Wigderson. *P = BPP if E Requires Exponential Circuits: Derandomizing the XOR Lemma.* STOC 1997, pp. 220–229.
-- **[Foundational]** Noam Nisan, Avi Wigderson. *Hardness vs. Randomness.* Journal of Computer and System Sciences 49(2):149–167, 1994.
-- **[Foundational]** Leslie G. Valiant, Vijay V. Vazirani. *NP is as Easy as Detecting Unique Solutions.* Theoretical Computer Science 47:85–93, 1986.
+- **[Foundational]** Noam Nisan, Avi Wigderson. *Hardness vs. Randomness.* Journal of Computer and System Sciences 49(2):149–167, 1994. [DOI](https://doi.org/10.1016/s0022-0000(05)80043-1)
+- **[Foundational]** Leslie G. Valiant, Vijay V. Vazirani. *NP is as Easy as Detecting Unique Solutions.* Theoretical Computer Science 47:85–93, 1986. [DOI](https://doi.org/10.1016/0304-3975(86)90135-0)
 - **[SOTA / Recent]** Chris Calabro, Russell Impagliazzo, Valentine Kabanets, Ramamohan Paturi. *The Complexity of Unique $k$-SAT: An Isolation Lemma for $k$-CNFs.* Journal of Computer and System Sciences 74(3):386–393, 2008.
 - **[SOTA / Recent]** Ramamohan Paturi, Pavel Pudlák, Michael E. Saks, Francis Zane. *An Improved Exponential-Time Algorithm for $k$-SAT.* Journal of the ACM 52(3):337–364, 2005.
-- **[SOTA / Recent]** Timon Hertli. *3-SAT Faster and Simpler — Unique-SAT Bounds for PPSZ Hold in General.* SIAM Journal on Computing 43(2):718–729, 2014.
+- **[SOTA / Recent]** Timon Hertli. *3-SAT Faster and Simpler — Unique-SAT Bounds for PPSZ Hold in General.* SIAM Journal on Computing 43(2):718–729, 2014 — [DOI](https://doi.org/10.1137/120868177)
 - **[SOTA / Recent]** Thomas Dueholm Hansen, Haim Kaplan, Or Zamir, Uri Zwick. *Faster $k$-SAT Algorithms Using Biased-PPSZ.* STOC 2019, pp. 578–589.
-- **[SOTA / Recent]** Dominik Scheder. *PPSZ is Better Than You Think.* FOCS 2021, pp. 205–216.
+- **[SOTA / Recent]** Dominik Scheder. *PPSZ is Better Than You Think.* FOCS 2021, pp. 205–216. [DOI](https://doi.org/10.1109/focs52979.2021.00028)
 - **[SOTA / Recent]** Uwe Schöning. *A Probabilistic Algorithm for $k$-SAT and Constraint Satisfaction Problems.* FOCS 1999, pp. 410–414.
-- **[SOTA / Recent]** Holger Dell, Thore Husfeldt, Dániel Marx, Nina Taslaman, Martin Wahlén. *Exponential Time Complexity of the Permanent and the Tutte Polynomial.* ACM Transactions on Algorithms 10(4):21, 2014.
-- **[SOTA / Recent]** Marco L. Carmosino, Jiawei Gao, Russell Impagliazzo, Ivan Mihajlin, Ramamohan Paturi, Stefan Schneider. *Nondeterministic Extensions of the Strong Exponential Time Hypothesis and Consequences for Non-reducibility.* ITCS 2016, pp. 261–270.
-- **[SOTA / Recent]** Pasin Manurangsi, Prasad Raghavendra. *A Birthday Repetition Theorem and Complexity of Approximating Dense CSPs.* ICALP 2017.
+- **[SOTA / Recent]** Holger Dell, Thore Husfeldt, Dániel Marx, Nina Taslaman, Martin Wahlén. *Exponential Time Complexity of the Permanent and the Tutte Polynomial.* ACM Transactions on Algorithms 10(4):21, 2014. [DOI](https://doi.org/10.1145/2635812)
+- **[SOTA / Recent]** Marco L. Carmosino, Jiawei Gao, Russell Impagliazzo, Ivan Mihajlin, Ramamohan Paturi, Stefan Schneider. *Nondeterministic Extensions of the Strong Exponential Time Hypothesis and Consequences for Non-reducibility.* ITCS 2016, pp. 261–270. [DOI](https://doi.org/10.1145/2840728.2840746)
+- **[SOTA / Recent]** Pasin Manurangsi, Prasad Raghavendra. *A Birthday Repetition Theorem and Complexity of Approximating Dense CSPs.* ICALP 2017. [DOI](https://doi.org/10.4230/lipics.icalp.2017.78)
 - **[Survey]** Daniel Lokshtanov, Dániel Marx, Saket Saurabh. *Lower Bounds Based on the Exponential Time Hypothesis.* Bulletin of the EATCS 105:41–72, 2011.
-- **[Survey]** Marek Cygan, Fedor V. Fomin, Łukasz Kowalik, Daniel Lokshtanov, Dániel Marx, Marcin Pilipczuk, Michał Pilipczuk, Saket Saurabh. *Parameterized Algorithms.* Springer, 2015 (Chapter 14).
-- **[Survey]** Ryan Williams. *Some Estimated Likelihoods for Computational Complexity.* In *Computing and Software Science: State of the Art and Perspectives*, LNCS 10000, Springer, 2019.
+- **[Survey]** Marek Cygan, Fedor V. Fomin, Łukasz Kowalik, Daniel Lokshtanov, Dániel Marx, Marcin Pilipczuk, Michał Pilipczuk, Saket Saurabh. *Parameterized Algorithms.* Springer, 2015 (Chapter 14). [DOI](https://doi.org/10.1007/978-3-319-21275-3)
+- **[Survey]** Ryan Williams. *Some Estimated Likelihoods for Computational Complexity.* In *Computing and Software Science: State of the Art and Perspectives*, LNCS 10000, Springer, 2019. [DOI](https://doi.org/10.1007/978-3-319-91908-9_2)
 
 ## 10. Worked Example / Concrete Special Case
 

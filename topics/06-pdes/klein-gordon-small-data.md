@@ -4,10 +4,11 @@ title: "Klein Gordon Small Data"
 topic: 06-pdes
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Small-Data Global Existence and Asymptotics for Nonlinear Klein–Gordon Equations
@@ -88,13 +89,15 @@ The gap between Section 4 and Section 1 is now narrow and concentrated in three 
 2. **Non-generic potentials and threshold resonances.** In $n=1$ with $V$ having a zero-energy resonance (the case relevant to kink stability in $\phi^4$), the required $L^1 \to L^\infty$ distorted-Fourier bounds degrade; only partial results exist.
 3. **General curved backgrounds.** Small-data global existence for NLKG on a fixed non-stationary or slowly-decaying background (beyond Schwarzschild/Kerr perturbative regimes) has no general theory.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Princeton / Brown (Ionescu, Pausader) and collaborators**: extending the Minkowski-stability framework to Einstein–Vlasov with massive particles and to non-compactly-supported data. *(frontier — verify)*
 - **Sorbonne / Paris school (Delort, and successors)**: paradifferential normal forms with several masses and quasilinear couplings in $n=1,2$.
 - **Johns Hopkins / Bonn (Lindblad, Lührmann, Soffer, Schlag)**: 1D asymptotics with variable-coefficient nonlinearities and non-generic potentials; kink asymptotic stability for $\phi^4$ remains the target application.
 - **Berkeley (Ifrim, Tataru)**: "testing by wave packets" and quasilinear modified scattering, aiming at long-time (not merely global) results for general 1D dispersive models without null conditions.
 - **Queen Mary / Oxford (LeFloch, Ma, Q. Wang)**: hyperboloidal-foliation refinements, applications to $f(R)$ gravity and to wave–Klein–Gordon with non-null quadratic terms.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes LeFloch et al. (2024) on *Nonlinear Stability of Self-Gravitating Massive Fields* ([DOI](https://doi.org/10.1007/s40818-024-00172-1)); and Ifrim et al. (2025) on *Almost global well-posedness for quasilinear strongly coupled wave-Klein-Gordon systems in two space dimensions* ([DOI](https://doi.org/10.1017/fms.2025.10081)).
 
 ## 8. Future Work
 
@@ -105,21 +108,23 @@ The gap between Section 4 and Section 1 is now narrow and concentrated in three 
 
 ## 9. Key References
 
-- **[Foundational]** S. Klainerman. *Global existence of small amplitude solutions to nonlinear Klein–Gordon equations in four space-time dimensions.* Comm. Pure Appl. Math. 38 (1985), 631–641.
-- **[Foundational]** J. Shatah. *Normal forms and quadratic nonlinear Klein–Gordon equations.* Comm. Pure Appl. Math. 38 (1985), 685–696.
+- **[Foundational]** S. Klainerman. *Global existence of small amplitude solutions to nonlinear Klein–Gordon equations in four space-time dimensions.* Comm. Pure Appl. Math. 38 (1985), 631–641. [DOI](https://doi.org/10.1002/cpa.3160380512)
+- **[Foundational]** J. Shatah. *Normal forms and quadratic nonlinear Klein–Gordon equations.* Comm. Pure Appl. Math. 38 (1985), 685–696. [DOI](https://doi.org/10.1002/cpa.3160380516)
 - **[Foundational]** L. Hörmander. *Lectures on Nonlinear Hyperbolic Differential Equations.* Mathématiques & Applications 26, Springer, 1997.
-- **[Key]** J. Simon, E. Taflin. *The Cauchy problem for non-linear Klein–Gordon equations.* Comm. Math. Phys. 152 (1993), 433–478.
-- **[Key]** T. Ozawa, K. Tsutaya, Y. Tsutsumi. *Global existence and asymptotic behavior of solutions for the Klein–Gordon equations with quadratic nonlinearity in two space dimensions.* Math. Z. 222 (1996), 341–362.
+- **[Key]** J. Simon, E. Taflin. *The Cauchy problem for non-linear Klein–Gordon equations.* Comm. Math. Phys. 152 (1993), 433–478. [DOI](https://doi.org/10.1007/bf02096615)
+- **[Key]** T. Ozawa, K. Tsutaya, Y. Tsutsumi. *Global existence and asymptotic behavior of solutions for the Klein–Gordon equations with quadratic nonlinearity in two space dimensions.* Math. Z. 222 (1996), 341–362. [DOI](https://doi.org/10.1007/bf02621870)
 - **[Key]** J.-M. Delort. *Existence globale et comportement asymptotique pour l'équation de Klein–Gordon quasi-linéaire à données petites en dimension 1.* Ann. Sci. École Norm. Sup. 34 (2001), 1–61 (Erratum: 39 (2006), 335–345).
-- **[Key]** J.-M. Delort, D. Fang, R. Xue. *Global existence of small solutions for quadratic quasilinear Klein–Gordon systems in two space dimensions.* J. Funct. Anal. 211 (2004), 288–323.
-- **[SOTA]** P. G. LeFloch, Y. Ma. *The global nonlinear stability of Minkowski space for self-gravitating massive fields.* Comm. Math. Phys. 346 (2016), 603–665.
-- **[SOTA]** A. D. Ionescu, B. Pausader. *The Einstein–Klein–Gordon Coupled System: Global Stability of the Minkowski Solution.* Annals of Mathematics Studies 213, Princeton University Press, 2022.
-- **[SOTA]** Q. Wang. *An intrinsic hyperboloid approach for Einstein Klein–Gordon equations.* J. Differential Geom. 115 (2020), 27–109.
-- **[SOTA]** S. Klainerman, Q. Wang, S. Yang. *Global solution for massive Maxwell–Klein–Gordon equations.* Comm. Pure Appl. Math. 73 (2020), 63–109.
-- **[SOTA]** H. Lindblad, J. Lührmann, A. Soffer. *Asymptotics for 1D Klein–Gordon equations with variable coefficient quadratic nonlinearities.* Arch. Ration. Mech. Anal. 241 (2021), 1459–1527.
+- **[Key]** J.-M. Delort, D. Fang, R. Xue. *Global existence of small solutions for quadratic quasilinear Klein–Gordon systems in two space dimensions.* J. Funct. Anal. 211 (2004), 288–323. [DOI](https://doi.org/10.1016/j.jfa.2004.01.008)
+- **[SOTA]** P. G. LeFloch, Y. Ma. *The global nonlinear stability of Minkowski space for self-gravitating massive fields.* Comm. Math. Phys. 346 (2016), 603–665. [DOI](https://doi.org/10.1142/10730)
+- **[SOTA]** A. D. Ionescu, B. Pausader. *The Einstein–Klein–Gordon Coupled System: Global Stability of the Minkowski Solution.* Annals of Mathematics Studies 213, Princeton University Press, 2022. [DOI](https://doi.org/10.23943/princeton/9780691233055.001.0001)
+- **[SOTA]** Q. Wang. *An intrinsic hyperboloid approach for Einstein Klein–Gordon equations.* J. Differential Geom. 115 (2020), 27–109. [DOI](https://doi.org/10.4310/jdg/1586224841)
+- **[SOTA]** S. Klainerman, Q. Wang, S. Yang. *Global solution for massive Maxwell–Klein–Gordon equations.* Comm. Pure Appl. Math. 73 (2020), 63–109. [DOI](https://doi.org/10.1002/cpa.21864)
+- **[SOTA]** H. Lindblad, J. Lührmann, A. Soffer. *Asymptotics for 1D Klein–Gordon equations with variable coefficient quadratic nonlinearities.* Arch. Ration. Mech. Anal. 241 (2021), 1459–1527. [DOI](https://doi.org/10.1007/s00205-021-01675-y)
 - **[SOTA]** P. Germain, F. Pusateri. *Quadratic Klein–Gordon equations with a potential in one dimension.* Forum of Mathematics, Pi 10 (2022), e17.
-- **[Survey]** P. Germain, N. Masmoudi, J. Shatah. *Global solutions for the gravity water waves equation in dimension 3.* Ann. of Math. 175 (2012), 691–754. (Reference text for the space-time resonance method.)
-- **[Survey]** P. G. LeFloch, Y. Ma. *The Hyperboloidal Foliation Method.* Series in Applied and Computational Mathematics 2, World Scientific, 2014.
+- **[Survey]** P. Germain, N. Masmoudi, J. Shatah. *Global solutions for the gravity water waves equation in dimension 3.* Ann. of Math. 175 (2012), 691–754. (Reference text for the space-time resonance method.). [DOI](https://doi.org/10.4007/annals.2012.175.2.6)
+- **[Survey]** P. G. LeFloch, Y. Ma. *The Hyperboloidal Foliation Method.* Series in Applied and Computational Mathematics 2, World Scientific, 2014. [DOI](https://doi.org/10.1142/9427)
+- **[SOTA]** Philippe G. LeFloch, Yue Ma. *Nonlinear Stability of Self-Gravitating Massive Fields.* 2024. — [DOI](https://doi.org/10.1007/s40818-024-00172-1)
+- **[SOTA]** Mihaela Ifrim, Annalaura Stingo. *Almost global well-posedness for quasilinear strongly coupled wave-Klein-Gordon systems in two space dimensions.* 2025. — [DOI](https://doi.org/10.1017/fms.2025.10081)
 
 ## 10. Worked Example / Concrete Special Case
 

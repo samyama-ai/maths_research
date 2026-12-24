@@ -4,10 +4,11 @@ title: "Crossing Number Inequality"
 topic: 07-combinatorics
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Crossing Number Inequality
@@ -79,12 +80,14 @@ To close this gap, one must either:
 1. Discover an entirely new family of graph embeddings that dramatically reduces crossings in dense networks, pulling the upper bound down toward $0.0345$.
 2. Abandon the standard probabilistic sampling technique and develop a new topological invariant or algebraic method that rigorously forces more crossings globally, pushing the lower bound up toward $0.0901$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Research is largely bifurcated into computational optimization of small configurations and theoretical extensions of topological graph constraints:
 - **Topological Graph Theory**: Institutions like the Alfréd Rényi Institute of Mathematics and groups led by János Pach and Eyal Ackerman continue to analyze local crossing limits, specifically bounding graphs with no $k$ pairwise crossing edges for $k \ge 5$.
 - **Computational Approaches**: Researchers are increasingly applying Razborov's Flag Algebras and SAT solvers to bound crossing densities in specific minor-free classes *(frontier — verify)*.
 - **Edge Density Refinements**: Recent preprints (e.g., Büngener et al., 2024) have explored marginal fractional improvements to the constant (such as $c \approx 1/27.48$) by highly restricting the allowable edge density ranges.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Büngener et al. (2024) on *Improving the Crossing Lemma by Characterizing Dense 2-Planar and 3-Planar Graphs* ([DOI](https://doi.org/10.4230/lipics.gd.2024.29)); and Büngener et al. (2026) on *Improving the Crossing Lemma by Characterizing Dense 2-Planar and 3-Planar Graphs* ([DOI](https://doi.org/10.7155/jgaa.v29i3.3000)).
 
 ## 8. Future Work
 
@@ -94,10 +97,12 @@ Leading combinatorists suggest that future breakthroughs will require a departur
 
 ## 9. Key References
 
-- **[Foundational]** Ajtai, M., Chvátal, V., Newborn, M. M., & Szemerédi, E. *Crossing-free subgraphs.* Theory and Practice of Combinatorics, 1982.
+- **[Foundational]** Ajtai, M., Chvátal, V., Newborn, M. M., & Szemerédi, E. *Crossing-free subgraphs.* Theory and Practice of Combinatorics, 1982. [DOI](https://doi.org/10.1016/s0304-0208(08)73484-4)
 - **[Foundational]** Leighton, F. T. *Complexity Issues in VLSI: Optimal layouts for the shuffle-exchange graph and other networks.* MIT Press, 1983.
-- **[SOTA]** Pach, J., Radoičić, R., Tardos, G., & Tóth, G. *Improving the Crossing Lemma by Finding More Crossings in Sparse Graphs.* Discrete & Computational Geometry, 2006.
-- **[SOTA / Recent]** Ackerman, E. *On topological graphs with at most four crossings per edge.* Computational Geometry, 2019.
+- **[SOTA]** Pach, J., Radoičić, R., Tardos, G., & Tóth, G. *Improving the Crossing Lemma by Finding More Crossings in Sparse Graphs.* Discrete & Computational Geometry, 2006. [DOI](https://doi.org/10.1007/s00454-006-1264-9)
+- **[SOTA / Recent]** Ackerman, E. *On topological graphs with at most four crossings per edge.* Computational Geometry, 2019. [DOI](https://doi.org/10.1016/j.comgeo.2019.101574)
+- **[SOTA]** Aaron Büngener, Michael Kaufmann. *Improving the Crossing Lemma by Characterizing Dense 2-Planar and 3-Planar Graphs.* 2024. — [DOI](https://doi.org/10.4230/lipics.gd.2024.29)
+- **[SOTA]** Aaron Büngener, Michael Kaufmann. *Improving the Crossing Lemma by Characterizing Dense 2-Planar and 3-Planar Graphs.* 2026. — [DOI](https://doi.org/10.7155/jgaa.v29i3.3000)
 
 ## 10. Worked Example / Concrete Special Case
 

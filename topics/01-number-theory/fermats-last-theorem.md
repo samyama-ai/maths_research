@@ -4,10 +4,11 @@ title: "Fermat's Last Theorem"
 topic: 01-number-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Fermat's Last Theorem
@@ -67,12 +68,14 @@ Because the theorem was fully resolved by Andrew Wiles in 1994, there is no rema
 
 However, looking at the generalized framework, the "gap" now exists in extending these modularity lifting techniques to higher-dimensional varieties (Shimura varieties) and establishing the Langlands Program. There is also a gap between Wiles's heavily machinery-dependent proof and the search for an elementary proof, though most mathematicians strongly suspect that an elementary proof using only the mathematics available in Fermat's time is impossible.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Current research downstream of Fermat's Last Theorem is centered on broad generalisations and formal verifications:
 - **Formal Verification:** A massive collaborative effort within the interactive theorem proving community is underway to fully formalize Wiles's proof in Lean 4. The project, spearheaded by Kevin Buzzard and the Lean math community, aims to establish absolute machine-checked certainty of the intricate commutative algebra and Galois cohomology required. *(frontier — verify)*
 - **Fermat-Catalan Conjecture:** Research continues on the generalized Fermat equation $x^p + y^q = z^r$. Solutions are classified based on the value of $\frac{1}{p} + \frac{1}{q} + \frac{1}{r}$. The hyperbolic case (where the sum is $< 1$) is conjectured to have only finitely many coprime integer solutions.
 - **The ABC Conjecture:** Proving the ABC conjecture would yield a nearly immediate proof of Fermat's Last Theorem for sufficiently large $n$, establishing uniform asymptotic bounds for Diophantine equations.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Mayle et al. (2024) on *On the effective version of Serre's open image theorem* ([DOI](https://doi.org/10.1112/blms.13002)).
 
 ## 8. Future Work
 
@@ -86,8 +89,9 @@ Leading number theorists emphasize the following pathways originating from the r
 - **[Foundational]** Wiles, A. *Modular elliptic curves and Fermat's Last Theorem.* Annals of Mathematics, 1995. [DOI](https://doi.org/10.1007/978-3-0348-9078-6_18)
 - **[Foundational]** Taylor, R. and Wiles, A. *Ring-theoretic properties of certain Hecke algebras.* Annals of Mathematics, 1995. [DOI](https://doi.org/10.2307/2118560)
 - **[Foundational]** Ribet, K. *On modular representations of $\operatorname{Gal}(\overline{\mathbb{Q}}/\mathbb{Q})$ arising from modular forms.* Inventiones Mathematicae, 1990.
-- **[Survey]** Darmon, H., Diamond, F., and Taylor, R. *Fermat's Last Theorem.* Current Developments in Mathematics, 1995.
+- **[Survey]** Darmon, H., Diamond, F., and Taylor, R. *Fermat's Last Theorem.* Current Developments in Mathematics, 1995. [DOI](https://doi.org/10.4310/cdm.1995.v1995.n1.a1)
 - **[SOTA / Recent]** Breuil, C., Conrad, B., Diamond, F., and Taylor, R. *On the modularity of elliptic curves over $\mathbb{Q}$: wild 3-adic exercises.* Journal of the American Mathematical Society, 2001. [DOI](https://doi.org/10.1090/s0894-0347-01-00370-8)
+- **[SOTA]** Jacob Mayle, Tian Wang. *On the effective version of Serre's open image theorem.* 2024. — [DOI](https://doi.org/10.1112/blms.13002)
 
 ## 10. Worked Example / Concrete Special Case
 

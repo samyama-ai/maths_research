@@ -4,10 +4,11 @@ title: "Hrushovski's Unidimensionality Conjecture"
 topic: 08-logic-set-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hrushovski's Unidimensionality Conjecture
@@ -83,12 +84,14 @@ For countable first-order $T$ there is no gap: Section 4's main entry is Section
 1. **Beyond stability.** For simple theories the correct analogue is "unidimensional $\Rightarrow$ supersimple of $\mathrm{SU}$-rank $1$". Proven under hypersimplicity and countability; the general simple case is open, because forking in simple theories lacks stationarity, so the canonical-base and regular-type tools used in 1990 do not transfer verbatim. The same gap widens for NSOP$_1$ theories, where Kim-independence replaces forking only over models.
 2. **Beyond first order.** In abstract elementary classes and in continuous logic, "orthogonality" and "$\kappa(T)$" must be re-derived from amalgamation and tameness hypotheses. The missing step is a rank-free replacement for the tree-of-forking-extensions construction that survives without compactness.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **AEC categoricity.** Vasey's programme on Shelah's eventual categoricity conjecture (proved for universal classes) supplies dimension theory — independence relations, superstability from tameness — that plays the role of the 1990 theorem in the non-elementary setting. Groups at Harvard/Carnegie Mellon and the Jerusalem school remain the centre.
 - **Simple and NSOP$_1$ analogues.** Continuing work by Shami and collaborators on unidimensional simple theories; the target is removing hypersimplicity *(frontier — verify)*.
 - **Metric structures.** $\aleph_1$-categoricity for continuous first-order theories, following Ben Yaacov's work on categoricity in cats; a metric unidimensionality theorem is asserted in preprint form *(frontier — verify)*.
 - **Applications inside stability.** The theorem is used as a black box in differential and difference algebra: a finite-rank definable set with a single dimension is forced into the $\omega$-stable world, which underpins orthogonality analyses of algebraic ODEs (Freitag–Moosa and collaborators, Illinois/Waterloo).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Castle et al. (2024) on *Very ampleness in strongly minimal sets* ([DOI](https://doi.org/10.2140/mt.2024.3.213)); and Chernikov et al. (2026) on *Definable convolution and idempotent Keisler measures III. Generic stability, generic transitivity, and revised Newelski's conjecture* ([DOI](https://doi.org/10.1112/jlms.70639)).
 
 ## 8. Future Work
 
@@ -99,19 +102,21 @@ For countable first-order $T$ there is no gap: Section 4's main entry is Section
 
 ## 9. Key References
 
-- **[Foundational]** M. Morley. *Categoricity in power.* Transactions of the American Mathematical Society 114 (1965), 514–538.
-- **[Foundational]** J. T. Baldwin, A. H. Lachlan. *On strongly minimal sets.* Journal of Symbolic Logic 36 (1971), 79–96.
-- **[Foundational]** S. Shelah. *Classification Theory and the Number of Non-Isomorphic Models.* 2nd ed., North-Holland, 1990.
-- **[Solution]** E. Hrushovski. *Unidimensional theories are superstable.* Annals of Pure and Applied Logic 50 (1990), 117–138.
-- **[Foundational]** E. Hrushovski. *Locally modular regular types.* In: Classification Theory (Chicago, 1985), Lecture Notes in Mathematics 1292, Springer, 1987, 132–164.
-- **[Related]** E. Hrushovski. *A new strongly minimal set.* Annals of Pure and Applied Logic 62 (1993), 147–166.
-- **[Survey]** S. Buechler. *Essential Stability Theory.* Springer (Perspectives in Mathematical Logic), 1996.
-- **[Survey]** A. Pillay. *Geometric Stability Theory.* Oxford University Press, 1996.
-- **[Survey]** B. Zilber. *Uncountably Categorical Theories.* Translations of Mathematical Monographs 117, American Mathematical Society, 1993.
-- **[Survey]** K. Tent, M. Ziegler. *A Course in Model Theory.* Cambridge University Press, 2012.
-- **[SOTA / Recent]** F. O. Wagner. *Simple Theories.* Kluwer Academic Publishers, 2000.
-- **[SOTA / Recent]** Z. Shami. *Countable hypersimple unidimensional theories.* Journal of the London Mathematical Society, 2011.
-- **[SOTA / Recent]** S. Vasey. *Shelah's eventual categoricity conjecture in universal classes: Part I.* Annals of Pure and Applied Logic 168 (2017), 1609–1642.
+- **[Foundational]** M. Morley. *Categoricity in power.* Transactions of the American Mathematical Society 114 (1965), 514–538. [DOI](https://doi.org/10.1090/s0002-9947-1965-0175782-0)
+- **[Foundational]** J. T. Baldwin, A. H. Lachlan. *On strongly minimal sets.* Journal of Symbolic Logic 36 (1971), 79–96. [DOI](https://doi.org/10.2307/2271517)
+- **[Foundational]** S. Shelah. *Classification Theory and the Number of Non-Isomorphic Models.* 2nd ed., North-Holland, 1990. [DOI](https://doi.org/10.1016/0022-4049(91)90078-g)
+- **[Solution]** E. Hrushovski. *Unidimensional theories are superstable.* Annals of Pure and Applied Logic 50 (1990), 117–138. [DOI](https://doi.org/10.1016/0168-0072(90)90046-5)
+- **[Foundational]** E. Hrushovski. *Locally modular regular types.* In: Classification Theory (Chicago, 1985), Lecture Notes in Mathematics 1292, Springer, 1987, 132–164. [DOI](https://doi.org/10.1007/bfb0082236)
+- **[Related]** E. Hrushovski. *A new strongly minimal set.* Annals of Pure and Applied Logic 62 (1993), 147–166. [DOI](https://doi.org/10.1016/0168-0072(93)90171-9)
+- **[Survey]** S. Buechler. *Essential Stability Theory.* Springer (Perspectives in Mathematical Logic), 1996. [DOI](https://doi.org/10.1007/978-3-642-80177-8)
+- **[Survey]** A. Pillay. *Geometric Stability Theory.* Oxford University Press, 1996. [DOI](https://doi.org/10.1093/oso/9780198534372.001.0001)
+- **[Survey]** B. Zilber. *Uncountably Categorical Theories.* Translations of Mathematical Monographs 117, American Mathematical Society, 1993. [DOI](https://doi.org/10.1090/mmono/117)
+- **[Survey]** K. Tent, M. Ziegler. *A Course in Model Theory.* Cambridge University Press, 2012. [DOI](https://doi.org/10.1017/cbo9781139015417)
+- **[SOTA / Recent]** F. O. Wagner. *Simple Theories.* Kluwer Academic Publishers, 2000. [DOI](https://doi.org/10.1007/978-94-017-3002-0)
+- **[SOTA / Recent]** Z. Shami. *Countable hypersimple unidimensional theories.* Journal of the London Mathematical Society, 2011. [DOI](https://doi.org/10.1112/jlms/jdq068)
+- **[SOTA / Recent]** S. Vasey. *Shelah's eventual categoricity conjecture in universal classes: Part I.* Annals of Pure and Applied Logic 168 (2017), 1609–1642. [DOI](https://doi.org/10.1016/j.apal.2017.03.003)
+- **[SOTA]** Benjamin Castle, Assaf Hasson. *Very ampleness in strongly minimal sets.* 2024. — [DOI](https://doi.org/10.2140/mt.2024.3.213)
+- **[SOTA]** Artem Chernikov, Kyle Gannon, Krzysztof Krupiński. *Definable convolution and idempotent Keisler measures III. Generic stability, generic transitivity, and revised Newelski's conjecture.* 2026. — [DOI](https://doi.org/10.1112/jlms.70639)
 
 ## 10. Worked Example / Concrete Special Case
 

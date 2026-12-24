@@ -4,10 +4,11 @@ title: "Ginzburg Landau Magnetic Monopoles"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Ginzburg-Landau Magnetic Monopoles
@@ -108,9 +109,9 @@ Leading mathematicians have charted the following pathways to eventually resolve
 ## 9. Key References
 
 - **[Foundational]** Jaffe, A., & Taubes, C. *Vortices and Monopoles: Structure of Static Gauge Theories.* Birkhäuser, 1980.
-- **[Foundational]** Atiyah, M., & Hitchin, N. *The Geometry and Dynamics of Magnetic Monopoles.* Princeton University Press, 1988.
+- **[Foundational]** Atiyah, M., & Hitchin, N. *The Geometry and Dynamics of Magnetic Monopoles.* Princeton University Press, 1988. [DOI](https://doi.org/10.1515/9781400859306)
 - **[SOTA / Recent]** Stuart, D. M. A. "Dynamics of SU(2) monopoles." *Communications in Mathematical Physics*, 1994.
-- **[Survey]** Manton, N., & Sutcliffe, P. *Topological Solitons.* Cambridge University Press, 2004.
+- **[Survey]** Manton, N., & Sutcliffe, P. *Topological Solitons.* Cambridge University Press, 2004. [DOI](https://doi.org/10.1017/cbo9780511617034)
 
 ## 10. Worked Example / Concrete Special Case
 

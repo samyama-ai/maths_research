@@ -4,10 +4,11 @@ title: "Mandelbrot Local Connectivity"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Mandelbrot Local Connectivity (MLC)
@@ -87,13 +88,15 @@ Missing: the case of **infinitely renormalizable parameters of unbounded combina
 
 Equivalently: prove *combinatorial rigidity* — two infinitely renormalizable quadratics with the same combinatorics and no invariant line field are conformally conjugate (the "no invariant line fields" conjecture is itself equivalent in strength to MLC-plus-hyperbolicity for quadratics).
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Pacman renormalization** (Dudko, Lyubich, Selinger): extending the hyperbolicity of the pacman renormalization operator from bounded to slowly-growing satellite types. *(frontier — verify)* Attempts to reach "eventually bounded" and Brjuno-type rotation numbers are active.
 - **Near-parabolic renormalization** (Cheraghi, Shishikura, Yang, and collaborators at Imperial College London / Kyoto): control of high-type Siegel and satellite parameters; recent work on the trichotomy for the post-critical set and on rigidity of Siegel boundaries.
 - **Positive-measure and hairiness phenomena** (Avila, Lyubich, Buff, Chéritat, Dudko): mapping the boundary between measure-theoretic pathology and topological rigidity.
 - **Groups/institutions:** Stony Brook (Lyubich, Dudko), IMPA/Zurich (Avila), Kyoto (Shishikura), Toulouse (Chéritat, Buff), Warwick and Imperial (Cheraghi, van Strien), Fudan/Shen Weixiao (higher-degree rigidity).
 - **Computer-assisted directions:** rigorous interval-arithmetic verification of a priori bounds for specific deep combinatorial types; validated numerics for the Feigenbaum fixed point. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dudko (2026) on *On the MLC Conjecture and the Renormalization Theory in Complex Dynamics* ([DOI](https://doi.org/10.1137/25m1807101)); and Dudko et al. (2026) on *MLC at Feigenbaum points* ([DOI](https://doi.org/10.5802/pmihes.2)).
 
 ## 8. Future Work
 
@@ -108,17 +111,19 @@ Equivalently: prove *combinatorial rigidity* — two infinitely renormalizable q
 - **[Foundational]** A. Douady and J. H. Hubbard. *Étude dynamique des polynômes complexes* (Publications Mathématiques d'Orsay 84-02, 85-04), Université de Paris-Sud, 1984–85.
 - **[Foundational]** A. Douady and J. H. Hubbard. *On the dynamics of polynomial-like mappings.* Annales Scientifiques de l'École Normale Supérieure, 18(2):287–343, 1985. [DOI](https://doi.org/10.24033/asens.1491)
 - **[Foundational]** J. H. Hubbard. *Local connectivity of Julia sets and bifurcation loci: three theorems of J.-C. Yoccoz.* In *Topological Methods in Modern Mathematics*, Publish or Perish, 1993, pp. 467–511.
-- **[Foundational]** J. Milnor. *Dynamics in One Complex Variable*, 3rd ed., Annals of Mathematics Studies 160, Princeton University Press, 2006.
+- **[Foundational]** J. Milnor. *Dynamics in One Complex Variable*, 3rd ed., Annals of Mathematics Studies 160, Princeton University Press, 2006. [DOI](https://doi.org/10.1017/s002555720018194x)
 - **[SOTA]** M. Lyubich. *Dynamics of quadratic polynomials, I–II.* Acta Mathematica, 178:185–247 and 247–297, 1997. [DOI](https://doi.org/10.1007/bf02392694)
 - **[SOTA]** J. Graczyk and G. Świątek. *Generic hyperbolicity in the logistic family.* Annals of Mathematics, 146(1):1–52, 1997. [DOI](https://doi.org/10.2307/2951831)
 - **[SOTA]** J. Kahn and M. Lyubich. *Local connectivity of Julia sets for unicritical polynomials.* Annals of Mathematics, 170(1):413–426, 2009. [DOI](https://doi.org/10.4007/annals.2009.170.413)
 - **[SOTA]** A. Avila, J. Kahn, M. Lyubich, W. Shen. *Combinatorial rigidity for unicritical polynomials.* Annals of Mathematics, 170(2):783–797, 2009. [DOI](https://doi.org/10.4007/annals.2009.170.783)
-- **[SOTA / Recent]** D. Dudko and M. Lyubich. *Local connectivity of the Mandelbrot set at some satellite parameters of bounded type.* arXiv:1808.10425 (2018); and *MLC at Feigenbaum points*, arXiv:2101.11834 (2021).
+- **[SOTA / Recent]** D. Dudko and M. Lyubich. *Local connectivity of the Mandelbrot set at some satellite parameters of bounded type.* arXiv:1808.10425 (2018); and *MLC at Feigenbaum points*, arXiv:2101.11834 (2021). [DOI](https://doi.org/10.1007/s00039-023-00637-8)
 - **[Recent]** X. Buff and A. Chéritat. *Quadratic Julia sets with positive area.* Annals of Mathematics, 176(2):673–746, 2012. [DOI](https://doi.org/10.4007/annals.2012.176.2.1)
 - **[Recent]** A. Avila and M. Lyubich. *Lebesgue measure of Feigenbaum Julia sets.* Annals of Mathematics, 195(1):1–88, 2022. [DOI](https://doi.org/10.4007/annals.2022.195.1.1)
 - **[Survey]** M. Shishikura. *The Hausdorff dimension of the boundary of the Mandelbrot set and Julia sets.* Annals of Mathematics, 147(2):225–267, 1998. [DOI](https://doi.org/10.2307/121009)
 - **[Survey]** J. Milnor. *Local connectivity of Julia sets: expository lectures.* In *The Mandelbrot Set, Theme and Variations* (ed. Tan Lei), LMS Lecture Note Series 274, Cambridge University Press, 2000, pp. 67–116. [DOI](https://doi.org/10.1017/cbo9780511569159.006)
 - **[Survey]** C. T. McMullen. *Complex Dynamics and Renormalization*, Annals of Mathematics Studies 135, Princeton University Press, 1994.
+- **[SOTA]** Dzmitry Dudko. *On the MLC Conjecture and the Renormalization Theory in Complex Dynamics.* 2026. — [DOI](https://doi.org/10.1137/25m1807101)
+- **[SOTA]** Dzmitry Dudko, Mikhail Lyubich. *MLC at Feigenbaum points.* 2026. — [DOI](https://doi.org/10.5802/pmihes.2)
 
 ## 10. Worked Example / Concrete Special Case
 

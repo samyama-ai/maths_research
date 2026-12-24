@@ -4,10 +4,11 @@ title: "Magnetohydrodynamics Regularity"
 topic: 06-pdes
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Magnetohydrodynamics Regularity
@@ -119,13 +120,15 @@ $$
 
 where the energy supplies $\nabla b\in L^2_tL^2_x$ but not $b\in L^2_tL^\infty_x$ in 3D — a Sobolev-endpoint failure of exactly $\tfrac12$ derivative. In the 2D non-resistive case, the gap is one derivative: the maximum principle gives $\psi\in L^\infty$, the goal needs $\Delta\psi\in L^\infty$ or $\nabla\psi\in \dot B^{1}_{\infty,1}$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Stabilizing effect of a background magnetic field.** The largest active program (Wu and collaborators, Oklahoma State; Zhang's group, Peking; Wei, Beijing) shows that a constant field $b\equiv e_1$ turns the non-resistive system into a damped-wave system, yielding global small solutions with explicit decay. Extending "small" to "large in one variable" is the live frontier.
 - **Partial and fractional dissipation.** Sharpening the $(\alpha,\beta)$ region for 2D generalized MHD toward the critical line $\alpha+\beta=1$, using commutator and modulus-of-continuity (De Giorgi–Kiselev–Nazarov–Volberg) methods. *(frontier — verify)* claims of global regularity for 2D MHD with $\alpha=0$ and logarithmically supercritical $\beta$ appear regularly and should be checked case by case.
 - **Convex integration and nonuniqueness.** Extending Beekie–Buckmaster–Vicol to the *resistive* system, and locating the sharp Onsager exponent for magnetic helicity, following Faraco–Lindberg–Székelyhidi.
 - **Self-similar and numerical blow-up hunts.** Adaptive computations of ideal MHD current-sheet collapse (Klein, Pouquet school; Hou-style high-resolution schemes) probe whether $j$ blows up in finite time with $\nu=\eta=0$; the Boussinesq/MHD analogy with Hou–Chen's 2022 boundary blow-up has renewed interest. *(frontier — verify)*
 - **Machine-assisted search for unstable self-similar profiles**, transplanting the neural-network ansatz used for Boussinesq to axisymmetric MHD. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Li et al. (2024) on *Sharp non-uniqueness of weak solutions to 3D magnetohydrodynamic equations: Beyond the Lions exponent* ([DOI](https://doi.org/10.1016/j.jfa.2024.110528)); and Lin et al. (2025) on *Stability and Large-Time Behavior on 3D Incompressible MHD Equations with Partial Dissipation Near a Background Magnetic Field* ([DOI](https://doi.org/10.1007/s00205-025-02100-4)).
 
 ## 8. Future Work
 
@@ -138,20 +141,22 @@ where the energy supplies $\nabla b\in L^2_tL^2_x$ but not $b\in L^2_tL^\infty_x
 ## 9. Key References
 
 - **[Foundational]** G. Duvaut, J.-L. Lions. *Inéquations en thermoélasticité et magnétohydrodynamique.* Archive for Rational Mechanics and Analysis 46, 241–279, 1972.
-- **[Foundational]** M. Sermange, R. Temam. *Some mathematical questions related to the MHD equations.* Communications on Pure and Applied Mathematics 36(5), 635–664, 1983.
-- **[Foundational]** H. Alfvén. *Existence of electromagnetic–hydrodynamic waves.* Nature 150, 405–406, 1942.
-- **[Foundational]** R. Caflisch, I. Klapper, G. Steele. *Remarks on singularities, dimension and energy dissipation for ideal hydrodynamics and MHD.* Communications in Mathematical Physics 184, 443–455, 1997.
+- **[Foundational]** M. Sermange, R. Temam. *Some mathematical questions related to the MHD equations.* Communications on Pure and Applied Mathematics 36(5), 635–664, 1983. [DOI](https://doi.org/10.1002/cpa.3160360506)
+- **[Foundational]** H. Alfvén. *Existence of electromagnetic–hydrodynamic waves.* Nature 150, 405–406, 1942. [DOI](https://doi.org/10.1038/150405d0)
+- **[Foundational]** R. Caflisch, I. Klapper, G. Steele. *Remarks on singularities, dimension and energy dissipation for ideal hydrodynamics and MHD.* Communications in Mathematical Physics 184, 443–455, 1997. [DOI](https://doi.org/10.1007/s002200050067)
 - **[SOTA / Recent]** C. Cao, J. Wu. *Global regularity for the two-dimensional MHD equations with mixed partial dissipation and magnetic diffusion.* Advances in Mathematics 226(2), 1803–1822, 2011.
-- **[SOTA / Recent]** C. V. Tran, X. Yu, Z. Zhai. *On global regularity of 2D generalized magnetohydrodynamic equations.* Journal of Differential Equations 254(10), 4194–4216, 2013.
+- **[SOTA / Recent]** C. V. Tran, X. Yu, Z. Zhai. *On global regularity of 2D generalized magnetohydrodynamic equations.* Journal of Differential Equations 254(10), 4194–4216, 2013. [DOI](https://doi.org/10.1016/j.jde.2013.02.016)
 - **[SOTA / Recent]** F. Lin, L. Xu, P. Zhang. *Global small solutions of 2-D incompressible MHD system.* Journal of Differential Equations 259(10), 5440–5485, 2015.
 - **[SOTA / Recent]** X. Ren, J. Wu, Z. Xiang, Z. Zhang. *Global existence and decay of smooth solution for the 2-D MHD equations without magnetic diffusion.* Journal of Functional Analysis 267(2), 503–541, 2014.
-- **[SOTA / Recent]** C. L. Fefferman, D. S. McCormick, J. C. Robinson, J. L. Rodrigo. *Higher order commutator estimates and local existence for the non-resistive MHD equations and related models.* Journal of Functional Analysis 267(4), 1035–1056, 2014.
-- **[SOTA / Recent]** R. Beekie, T. Buckmaster, V. Vicol. *Weak solutions of ideal MHD which do not conserve magnetic helicity.* Annals of PDE 6, article 1, 2020.
-- **[SOTA / Recent]** D. Faraco, S. Lindberg, L. Székelyhidi Jr. *Bounded solutions of ideal MHD with compact support in space-time.* Archive for Rational Mechanics and Analysis 239, 51–93, 2021.
-- **[Criteria]** C. He, Z. Xin. *On the regularity of weak solutions to the magnetohydrodynamic equations.* Journal of Differential Equations 213(2), 235–254, 2005.
+- **[SOTA / Recent]** C. L. Fefferman, D. S. McCormick, J. C. Robinson, J. L. Rodrigo. *Higher order commutator estimates and local existence for the non-resistive MHD equations and related models.* Journal of Functional Analysis 267(4), 1035–1056, 2014. [DOI](https://doi.org/10.1016/j.jfa.2014.03.021)
+- **[SOTA / Recent]** R. Beekie, T. Buckmaster, V. Vicol. *Weak solutions of ideal MHD which do not conserve magnetic helicity.* Annals of PDE 6, article 1, 2020. [DOI](https://doi.org/10.1007/s40818-020-0076-1)
+- **[SOTA / Recent]** D. Faraco, S. Lindberg, L. Székelyhidi Jr. *Bounded solutions of ideal MHD with compact support in space-time.* Archive for Rational Mechanics and Analysis 239, 51–93, 2021. [DOI](https://doi.org/10.1007/s00205-020-01570-y)
+- **[Criteria]** C. He, Z. Xin. *On the regularity of weak solutions to the magnetohydrodynamic equations.* Journal of Differential Equations 213(2), 235–254, 2005. [DOI](https://doi.org/10.1016/j.jde.2004.07.002)
 - **[Survey]** J. Wu. *The 2D magnetohydrodynamic equations with partial or fractional dissipation.* In *Lectures on the Analysis of Nonlinear Partial Differential Equations*, Part 5, MLM 5, International Press, 2018.
 - **[Survey / Book]** P. A. Davidson. *An Introduction to Magnetohydrodynamics.* Cambridge University Press, 2001 (2nd ed. 2016).
-- **[Survey / Book]** D. Biskamp. *Nonlinear Magnetohydrodynamics.* Cambridge University Press, 1993.
+- **[Survey / Book]** D. Biskamp. *Nonlinear Magnetohydrodynamics.* Cambridge University Press, 1993. [DOI](https://doi.org/10.1017/cbo9780511599965)
+- **[SOTA]** Yachun Li, Zirong Zeng, Deng Zhang. *Sharp non-uniqueness of weak solutions to 3D magnetohydrodynamic equations: Beyond the Lions exponent.* 2024. — [DOI](https://doi.org/10.1016/j.jfa.2024.110528)
+- **[SOTA]** Hongxia Lin, Jiahong Wu, Yi Zhu. *Stability and Large-Time Behavior on 3D Incompressible MHD Equations with Partial Dissipation Near a Background Magnetic Field.* 2025. — [DOI](https://doi.org/10.1007/s00205-025-02100-4)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Kac Ring Model Recurrence"
 topic: 09-probability
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kac Ring Model Recurrence
@@ -88,12 +89,14 @@ Not proven:
 
 The step to be crossed: a quenched large-deviation estimate for arc-products of a fixed typical binary string, uniform over all $\Theta(N)$ time shifts.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Rigorous statistical mechanics (Lille, Rutgers, Leuven schools).** Extensions of the De Bièvre–Parris method to (a) inhomogeneous marker densities, (b) higher-dimensional and multi-species Kac rings, (c) explicit exceptional-set measures. *(frontier — verify)*
 - **Extreme-value probability.** Attempts to identify $\sup_t |M_N(t)|$ with the maximum of a log-correlated field indexed by arcs; the $\sqrt{\log N}$ conjecture is the natural output. *(frontier — verify)*
 - **Quantum and open-system analogues.** Kac-ring dephasing models used as testbeds for eigenstate thermalization and for recurrence in finite quantum systems. *(frontier — verify)*
 - **Pedagogy and computation.** The ring remains the standard demonstration model in courses on the arrow of time (Gottwald–Oliver treatment), with high-$N$ simulations now routine and used to calibrate conjectures 2–3 above.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Baldovin et al. (2025) on *On the foundations of statistical mechanics* ([DOI](https://doi.org/10.1016/j.physrep.2025.05.003)).
 
 ## 8. Future Work
 
@@ -105,16 +108,17 @@ The step to be crossed: a quenched large-deviation estimate for arc-products of 
 
 ## 9. Key References
 
-- **[Foundational]** M. Kac. *Some remarks on the use of probability in classical statistical mechanics.* Bulletin de l'Académie Royale de Belgique (Classe des Sciences), 42, 1956.
-- **[Foundational]** M. Kac. *Probability and Related Topics in Physical Sciences.* Lectures in Applied Mathematics, Interscience Publishers, 1959.
-- **[Foundational]** M. Kac. *On the notion of recurrence in discrete stochastic processes.* Bulletin of the American Mathematical Society, 53, 1002–1010, 1947.
+- **[Foundational]** M. Kac. *Some remarks on the use of probability in classical statistical mechanics.* Bulletin de l'Académie Royale de Belgique (Classe des Sciences), 42, 1956. [DOI](https://doi.org/10.3406/barb.1956.68352)
+- **[Foundational]** M. Kac. *Probability and Related Topics in Physical Sciences.* Lectures in Applied Mathematics, Interscience Publishers, 1959. [DOI](https://doi.org/10.1063/1.3056918)
+- **[Foundational]** M. Kac. *On the notion of recurrence in discrete stochastic processes.* Bulletin of the American Mathematical Society, 53, 1002–1010, 1947. [DOI](https://doi.org/10.1090/s0002-9904-1947-08927-8)
 - **[Textbook]** C. J. Thompson. *Mathematical Statistical Mechanics.* Macmillan, 1972.
-- **[Textbook]** J. R. Dorfman. *An Introduction to Chaos in Nonequilibrium Statistical Mechanics.* Cambridge University Press, 1999.
-- **[Textbook]** R. Balian. *From Microphysics to Macrophysics: Methods and Applications of Statistical Physics.* Springer, 1991.
-- **[Survey]** G. A. Gottwald and M. Oliver. *Boltzmann's Dilemma: An Introduction to Statistical Mechanics via the Kac Ring.* SIAM Review, 51(3), 613–635, 2009.
+- **[Textbook]** J. R. Dorfman. *An Introduction to Chaos in Nonequilibrium Statistical Mechanics.* Cambridge University Press, 1999. [DOI](https://doi.org/10.1017/cbo9780511628870)
+- **[Textbook]** R. Balian. *From Microphysics to Macrophysics: Methods and Applications of Statistical Physics.* Springer, 1991. [DOI](https://doi.org/10.5860/choice.29-5738)
+- **[Survey]** G. A. Gottwald and M. Oliver. *Boltzmann's Dilemma: An Introduction to Statistical Mechanics via the Kac Ring.* SIAM Review, 51(3), 613–635, 2009. [DOI](https://doi.org/10.1137/070705799)
 - **[SOTA / Recent]** S. De Bièvre and P. E. Parris. *A Rigourous Demonstration of the Validity of Boltzmann's Scenario for the Spatial Homogenization of a Freely Expanding Gas and the Equilibration of the Kac Ring.* Journal of Statistical Physics, 168(4), 772–793, 2017.
 - **[Context]** J. L. Lebowitz. *Boltzmann's Entropy and Time's Arrow.* Physics Today, 46(9), 32–38, 1993.
-- **[Context]** C. Maes and K. Netočný. *Time-Reversal and Entropy.* Journal of Statistical Physics, 110, 269–310, 2003.
+- **[Context]** C. Maes and K. Netočný. *Time-Reversal and Entropy.* Journal of Statistical Physics, 110, 269–310, 2003. [DOI](https://doi.org/10.1023/a:1021026930129)
+- **[SOTA]** Marco Baldovin, Giacomo Gradenigo, et al.. *On the foundations of statistical mechanics.* 2025. — [DOI](https://doi.org/10.1016/j.physrep.2025.05.003)
 
 ## 10. Worked Example / Concrete Special Case
 

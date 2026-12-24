@@ -4,10 +4,11 @@ title: "Hodge Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hodge Conjecture
@@ -94,7 +95,7 @@ Everything proved lives in two regimes: (i) $k\in\{1,n-1\}$, where divisors suff
 
 The gap is the first case where neither holds: a Hodge class $\alpha\in\mathrm{Hdg}^2(X)$ on a fourfold whose Mumford–Tate group is large enough that $\alpha$ is not in $\mathbb{Q}[\mathrm{Hdg}^1(X)]$, and whose Hodge structure is not of a recognised motivic shape. The required step is a **construction principle**: given $\alpha$ Hodge, produce a coherent sheaf $\mathcal{F}$ on $X$ (or a correspondence from a known variety) with $\mathrm{ch}_2(\mathcal{F})$ matching $\alpha$ modulo divisor terms. Equivalently, prove that the Hodge locus of $\alpha$ in a versal deformation — which CDK show is algebraic — is the locus where a cycle exists. No technique converts "the locus is algebraic" into "a cycle exists there".
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Abelian fourfolds of Weil type.** After Markman's discriminant-$1$ theorem (JEMS 2023), the arbitrary-discriminant case is the sharpest concrete target; work by Markman, O'Grady and van Geemen's school uses hyper-Kähler moduli (generalized Kummer varieties, intermediate Jacobians) to realise Weil classes as cycle classes. Extensions to discriminant $\ne1$ are being circulated *(frontier — verify)*.
 - **Hodge loci and o-minimality.** Baldi–Klingler–Ullmo (*Invent. Math.* 2024) prove the atypical Hodge locus is algebraic, using Pila–Wilkie definability. Groups at Paris (Klingler, Ullmo/IHES), Toronto and Milano are pushing toward a Zilber–Pink picture of where Hodge classes concentrate.
@@ -102,6 +103,8 @@ The gap is the first case where neither holds: a Hodge class $\alpha\in\mathrm{H
 - **Derived/noncommutative approaches.** Kuznetsov components of cubic fourfolds and Gushel–Mukai fourfolds as a substitute "K3 motive"; Bayer–Macrì stability conditions to construct sheaves with prescribed Chern characters.
 - **$p$-adic and arithmetic transfer.** Work relating Hodge to Tate via integral $p$-adic Hodge theory and prismatic cohomology (Bhatt–Scholze school) — mostly indirect for now *(frontier — verify)*.
 - **Integral refinements.** Voisin, Colliot-Thélène, Benoist, Ottem: for which classes of varieties (rationally connected threefolds, real varieties) does the integral Hodge conjecture hold, and what does its failure measure about rationality.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Floccari et al. (2026) on *The Hodge conjecture for Weil fourfolds with discriminant 1 via singular OG6-varieties* ([DOI](https://doi.org/10.1016/j.matpur.2026.103876)).
 
 ## 8. Future Work
 
@@ -131,8 +134,9 @@ The gap is the first case where neither holds: a Hodge class $\alpha\in\mathrm{H
 - **[Classical special case]** T. Shioda. *The Hodge conjecture for Fermat varieties.* Math. Ann. 245 (1979), 175–184. [DOI](https://doi.org/10.1007/bf01428804)
 - **[Survey]** P. Deligne. *The Hodge conjecture.* In: The Millennium Prize Problems, Clay Mathematics Institute / AMS, 2006, 45–53.
 - **[Survey]** J. D. Lewis. *A Survey of the Hodge Conjecture*, 2nd ed. CRM Monograph Series 10, AMS, 1999.
-- **[Survey / Textbook]** C. Voisin. *Hodge Theory and Complex Algebraic Geometry I, II.* Cambridge Studies in Advanced Mathematics 76, 77, CUP, 2002–2003.
+- **[Survey / Textbook]** C. Voisin. *Hodge Theory and Complex Algebraic Geometry I, II.* Cambridge Studies in Advanced Mathematics 76, 77, CUP, 2002–2003. [DOI](https://doi.org/10.1017/cbo9780511615177)
 - **[Survey]** A. Weil. *Abelian varieties and the Hodge ring.* Collected Papers, vol. III, Springer, 1979, 421–429. [DOI](https://doi.org/10.1007/978-1-4757-1705-1_123)
+- **[SOTA]** Salvatore Floccari, Lie Fu. *The Hodge conjecture for Weil fourfolds with discriminant 1 via singular OG6-varieties.* 2026. — [DOI](https://doi.org/10.1016/j.matpur.2026.103876)
 
 ## 10. Worked Example / Concrete Special Case
 

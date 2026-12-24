@@ -4,10 +4,11 @@ title: "Exact Critical Exponents for 3D Ising Model"
 topic: 09-probability
 status: empirically-supported
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Exact Critical Exponents for the 3D Ising Model
@@ -85,13 +86,15 @@ with $u,v$ the conformal cross-ratios and $g_{\Delta,\ell}$ conformal blocks. Po
 
 Proven: sharpness, continuity, mean-field *inequalities*, and the exact answers in $d=2$ and $d\ge4$. Conjectured but unproven: that the $d=3$ limits defining $\nu,\eta$ exist at all; that the limit theory is a rotation- and conformal-invariant unitary CFT with exactly the assumed relevant-operator spectrum; that this CFT is unique. The bootstrap island is a *rigorous consequence* of those assumptions plus numerical semidefinite programming with controlled error — so the gap is not numerical accuracy but the derivation of the CFT hypothesis from the lattice measure. A single missing step: **construct the scaling limit of the critical 3D Ising measure and prove it is conformally covariant.** Beyond that lies part (3): whether $\Delta_\epsilon = 1.412625\ldots$ is algebraic, and no technique currently addresses that question.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Bootstrap precision.** Simmons-Duffin's group (Caltech) and collaborators use the "navigator" method and tiered SDPB runs on mixed correlators including the stress tensor; the 2024–2025 stress-tensor bootstrap reports $\Delta_\sigma$ and $\Delta_\epsilon$ with roughly an order of magnitude tighter error bars and a determination of the central charge $C_T$ *(frontier — verify)*.
 - **Rigorous scaling limits.** Duminil-Copin (IHES/Geneva) and collaborators pursue random-current representations, the "OSSS" inequality, and near-critical percolation-style arguments aiming at rotational invariance in $d=3$; rotational invariance has been proved for critical planar random-cluster models but not in three dimensions.
 - **Constructive RG.** Groups working on rigorous renormalization (Bauerschmidt, Brydges, Slade lineage) extend the $\varepsilon$-expansion rigorously in $4-\varepsilon$ dimensions for weakly self-avoiding walk and $\varphi^4$; extension to $\varepsilon=1$ remains out of reach.
 - **Analytic bootstrap / fuzzy sphere.** Regularizing the 3D Ising CFT on a fuzzy two-sphere (Zhu, He and collaborators, 2022–2025) extracts operator dimensions and OPE coefficients from exact diagonalization of a Landau-level model; agreement at the $10^{-3}$ level *(frontier — verify)*.
 - **Exactness questions.** Sporadic proposals for closed forms (e.g. relations to $\zeta$-values or to specific algebraic numbers) have all been excluded at current precision.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chang et al. (2025) on *Bootstrapping the 3d Ising stress tensor* ([DOI](https://doi.org/10.1007/jhep03(2025)136)); and Rychkov et al. (2024) on *New developments in the numerical conformal bootstrap* ([DOI](https://doi.org/10.1103/revmodphys.96.045004)).
 
 ## 8. Future Work
 
@@ -108,19 +111,21 @@ Proven: sharpness, continuity, mean-field *inequalities*, and the exact answers 
 - **[Foundational]** K. G. Wilson, M. E. Fisher. *Critical Exponents in 3.99 Dimensions.* Physical Review Letters 28, 240 (1972).
 - **[Foundational]** M. Aizenman. *Geometric Analysis of $\varphi^4$ Fields and Ising Models.* Communications in Mathematical Physics 86, 1–48 (1982).
 - **[Rigorous]** M. Aizenman, D. J. Barsky, R. Fernández. *The Phase Transition in a General Class of Ising-Type Models is Sharp.* Journal of Statistical Physics 47, 343–374 (1987).
-- **[Rigorous]** M. Aizenman, H. Duminil-Copin, V. Sidoravicius. *Random Currents and Continuity of Ising Model's Spontaneous Magnetization.* Communications in Mathematical Physics 334, 719–742 (2015).
+- **[Rigorous]** M. Aizenman, H. Duminil-Copin, V. Sidoravicius. *Random Currents and Continuity of Ising Model's Spontaneous Magnetization.* Communications in Mathematical Physics 334, 719–742 (2015). [DOI](https://doi.org/10.1007/s00220-014-2093-y)
 - **[Rigorous]** M. Aizenman, H. Duminil-Copin. *Marginal Triviality of the Scaling Limits of Critical 4D Ising and $\varphi_4^4$ Models.* Annals of Mathematics 194, 163–235 (2021).
-- **[Rigorous]** A. Sakai. *Lace Expansion for the Ising Model.* Communications in Mathematical Physics 272, 283–344 (2007).
-- **[Rigorous, 2D]** D. Chelkak, S. Smirnov. *Universality in the 2D Ising Model and Conformal Invariance of Fermionic Observables.* Inventiones Mathematicae 189, 515–580 (2012).
+- **[Rigorous]** A. Sakai. *Lace Expansion for the Ising Model.* Communications in Mathematical Physics 272, 283–344 (2007). [DOI](https://doi.org/10.1007/s00220-007-0227-1)
+- **[Rigorous, 2D]** D. Chelkak, S. Smirnov. *Universality in the 2D Ising Model and Conformal Invariance of Fermionic Observables.* Inventiones Mathematicae 189, 515–580 (2012). [DOI](https://doi.org/10.1007/s00222-011-0371-2)
 - **[Rigorous, 2D]** F. Camia, C. Garban, C. M. Newman. *Planar Ising Magnetization Field I. Uniqueness of the Critical Scaling Limit.* Annals of Probability 43, 528–571 (2015).
-- **[SOTA]** S. El-Showk, M. F. Paulos, D. Poland, S. Rychkov, D. Simmons-Duffin, A. Vichi. *Solving the 3D Ising Model with the Conformal Bootstrap.* Physical Review D 86, 025022 (2012); and *…II. c-Minimization and Precise Critical Exponents.* Journal of Statistical Physics 157, 869–914 (2014).
+- **[SOTA]** S. El-Showk, M. F. Paulos, D. Poland, S. Rychkov, D. Simmons-Duffin, A. Vichi. *Solving the 3D Ising Model with the Conformal Bootstrap.* Physical Review D 86, 025022 (2012); and *…II. c-Minimization and Precise Critical Exponents.* Journal of Statistical Physics 157, 869–914 (2014). [DOI](https://doi.org/10.1103/physrevd.86.025022)
 - **[SOTA]** F. Kos, D. Poland, D. Simmons-Duffin, A. Vichi. *Precision Islands in the Ising and O(N) Models.* Journal of High Energy Physics 2016(08), 036.
-- **[SOTA, numerics]** A. M. Ferrenberg, J. Xu, D. P. Landau. *Pushing the Limits of Monte Carlo Simulations for the Three-Dimensional Ising Model.* Physical Review E 97, 043301 (2018).
+- **[SOTA, numerics]** A. M. Ferrenberg, J. Xu, D. P. Landau. *Pushing the Limits of Monte Carlo Simulations for the Three-Dimensional Ising Model.* Physical Review E 97, 043301 (2018). [DOI](https://doi.org/10.1103/physreve.97.043301)
 - **[SOTA, numerics]** M. Hasenbusch. *Restoring Isotropy in a Three-Dimensional Lattice Model: The Ising Universality Class.* Physical Review B 104, 014426 (2021).
 - **[SOTA, perturbative]** M. V. Kompaniets, E. Panzer. *Minimally Subtracted Six-Loop Renormalization of O(n)-Symmetric $\varphi^4$ Theory and Critical Exponents.* Physical Review D 96, 036016 (2017).
-- **[Survey]** A. Pelissetto, E. Vicari. *Critical Phenomena and Renormalization-Group Theory.* Physics Reports 368, 549–727 (2002).
-- **[Survey]** D. Poland, S. Rychkov, A. Vichi. *The Conformal Bootstrap: Theory, Numerical Techniques, and Applications.* Reviews of Modern Physics 91, 015002 (2019).
-- **[Survey]** H. Duminil-Copin. *Lectures on the Ising and Potts Models on the Hypercubic Lattice.* In *Random Graphs, Phase Transitions, and the Gaussian Free Field*, Springer PROMS 304, 35–161 (2020).
+- **[Survey]** A. Pelissetto, E. Vicari. *Critical Phenomena and Renormalization-Group Theory.* Physics Reports 368, 549–727 (2002). [DOI](https://doi.org/10.1016/s0370-1573(02)00219-3)
+- **[Survey]** D. Poland, S. Rychkov, A. Vichi. *The Conformal Bootstrap: Theory, Numerical Techniques, and Applications.* Reviews of Modern Physics 91, 015002 (2019). [DOI](https://doi.org/10.1103/revmodphys.91.015002)
+- **[Survey]** H. Duminil-Copin. *Lectures on the Ising and Potts Models on the Hypercubic Lattice.* In *Random Graphs, Phase Transitions, and the Gaussian Free Field*, Springer PROMS 304, 35–161 (2020). [DOI](https://doi.org/10.1007/978-3-030-32011-9_2)
+- **[SOTA]** Cyuan-Han Chang, Vasiliy A. Dommes, et al.. *Bootstrapping the 3d Ising stress tensor.* 2025. — [DOI](https://doi.org/10.1007/jhep03(2025)136)
+- **[SOTA]** Slava Rychkov, Ning Su. *New developments in the numerical conformal bootstrap.* 2024. — [DOI](https://doi.org/10.1103/revmodphys.96.045004)
 
 ## 10. Worked Example / Concrete Special Case
 

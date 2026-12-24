@@ -4,10 +4,11 @@ title: "Jones Polynomial Detecting the Unknot"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Jones Polynomial Detecting the Unknot
@@ -89,7 +90,7 @@ Missing: a bound of the form
 $$\operatorname{rank}\widetilde{\mathit{Kh}}(K) \le \Phi\!\left(\text{coefficients of } V_K\right)$$
 valid for all knots, which with Kronheimer–Mrowka would close the problem instantly. Equivalently, one needs either (a) a lower bound on $\operatorname{span} V$ or on some evaluation of $V$ by a geometric quantity ($g(K)$, $b_1$, hyperbolic volume) for *all* knots, or (b) a construction converting the known multi-component counterexamples into a connected one — which would settle it negatively. The $B_4$ Burau question is a concrete, fully finite formulation of route (b).
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Categorified obstructions.** Extending unknot/low-crossing detection results — Kronheimer–Mrowka (unknot), Baldwin–Sivek (trefoils, Duke 2022), Baldwin–Dowlin–Levine–Lidman–Vazquez (figure eight) — toward effective rank bounds in terms of $V$. Groups at Princeton, Boston College, MIT, Cambridge.
 - **Instanton and Floer-theoretic input.** Framed instanton and sutured invariants give genus detection; the aim is a genus-vs-$V$-degree inequality beyond the fibered/positive cases *(frontier — verify)*.
@@ -97,6 +98,8 @@ valid for all knots, which with Kronheimer–Mrowka would close the problem inst
 - **Tangle-replacement engineering.** Refinements of the Eliahou–Kauffman–Thistlethwaite construction, including "Jones-trivial" satellites and Brunnian-type families, seeking a connectivity-preserving variant.
 - **Machine-assisted search.** Reinforcement-learning and SAT-based generation of large candidate knots with strongly cancelling bracket state sums *(frontier — verify)*; so far these produce near-misses (small nonzero $V - 1$) rather than counterexamples.
 - **Quantum-topological reformulation.** Attempts to read $V$ off the $SL_2(\mathbb{C})$ character variety via the AJ conjecture, which would give the missing geometric interpretation.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Prisa et al. (2026) on *Turk’s head knots and links: A survey* ([DOI](https://doi.org/10.1016/j.exmath.2026.125777)); and Liu (2026) on *A Unified Theory of Characteristic Equations for Knots: Dimensional Extension of Polynomial Invariants and Quantum Invariants* ([DOI](https://doi.org/10.5281/zenodo.20848878)).
 
 ## 8. Future Work
 
@@ -124,8 +127,10 @@ valid for all knots, which with Kronheimer–Mrowka would close the problem inst
 - **[Computational]** R. E. Tuzun and A. S. Sikora. *Verification of the Jones unknot conjecture up to 22 crossings.* Journal of Knot Theory and Its Ramifications 27 (2018), 1840009. [DOI](https://doi.org/10.1142/s0218216518400096)
 - **[Categorification]** M. Khovanov. *A categorification of the Jones polynomial.* Duke Mathematical Journal 101 (2000), 359–426. [DOI](https://doi.org/10.1215/s0012-7094-00-10131-7)
 - **[Categorification]** E. S. Lee. *An endomorphism of the Khovanov invariant.* Advances in Mathematics 197 (2005), 554–586. [DOI](https://doi.org/10.1016/j.aim.2004.10.015)
-- **[Survey / Book]** W. B. R. Lickorish. *An Introduction to Knot Theory.* Graduate Texts in Mathematics 175, Springer, 1997.
+- **[Survey / Book]** W. B. R. Lickorish. *An Introduction to Knot Theory.* Graduate Texts in Mathematics 175, Springer, 1997. [DOI](https://doi.org/10.1007/978-1-4612-0691-0)
 - **[Problem list]** V. F. R. Jones. *Ten problems.* In *Mathematics: Frontiers and Perspectives*, AMS, 2000.
+- **[SOTA]** Alessio Di Prisa, Oğuz Şavk. *Turk’s head knots and links: A survey.* 2026. — [DOI](https://doi.org/10.1016/j.exmath.2026.125777)
+- **[SOTA]** Shifa Liu. *A Unified Theory of Characteristic Equations for Knots: Dimensional Extension of Polynomial Invariants and Quantum Invariants.* 2026. — [DOI](https://doi.org/10.5281/zenodo.20848878)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "11/8 Conjecture"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # 11/8 Conjecture
@@ -107,13 +108,15 @@ $$2m + 5 \;\le\; n \;<\; 3m, \qquad m \ge 6,$$
 
 which is nonempty and grows linearly. The exact missing step is an obstruction whose strength scales with $m$: one must show that a $Pin(2)$-equivariant stable map $S^{m\mathbb{H}} \to S^{n\tilde{\mathbb{R}}}$ with degree $\pm1$ on fixed points, **and additionally arising as the Bauer–Furuta invariant of a smooth spin 4-manifold**, cannot exist for $n<3m$. The second clause is essential — the purely homotopy-theoretic problem almost certainly has a weaker answer.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Equivariant stable homotopy theory (Hopkins, Lin, Shi, Xu; MIT/UCSD/Northwestern/Harvard).** Extending the $Pin(2)$-equivariant Mahowald invariant computations past $10/8+4$; the technique is systematic and each new stem yields another constant *(frontier — verify)*.
 - **Seiberg–Witten Floer homotopy types (Manolescu, Lin, Stoffregen, Sasahira; UCLA, UCSD, Michigan State).** Cutting spin 4-manifolds along homology 3-spheres and using $Pin(2)$-equivariant Floer homotopy of the pieces to localize the obstruction. This is the most promising route to an $m$-dependent bound.
 - **$Pin(2)$-monopole and local-coefficient methods (Nakamura, Kato; Japan).** Bounds for spin 4-manifolds with prescribed fundamental groups; also constraints on embeddings of 3-manifolds.
 - **Families gauge theory (Baraglia, Konno; Adelaide/Tokyo).** Bauer–Furuta invariants of families give $10/8$-type results for diffeomorphism groups and for spin families over spheres, occasionally beating the single-manifold bound in constrained settings *(frontier — verify)*.
 - **Geography searches.** No group has produced a plausible counterexample; effort on the construction side is minimal, which most experts read as evidence for the conjecture.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Konno et al. (2024) on *Involutions, links, and Floer cohomologies* ([DOI](https://doi.org/10.1112/topo.12340)); and Manolescu et al. (2024) on *Relative genus bounds in indefinite four-manifolds* ([DOI](https://doi.org/10.1007/s00208-023-02787-4)).
 
 ## 8. Future Work
 
@@ -126,7 +129,7 @@ which is nonempty and grows linearly. The exact missing step is an obstruction w
 ## 9. Key References
 
 - **[Foundational]** V. A. Rokhlin. *New results in the theory of four-dimensional manifolds.* Doklady Akad. Nauk SSSR **84** (1952), 221–224.
-- **[Foundational]** M. H. Freedman. *The topology of four-dimensional manifolds.* Journal of Differential Geometry **17** (1982), 357–453.
+- **[Foundational]** M. H. Freedman. *The topology of four-dimensional manifolds.* Journal of Differential Geometry **17** (1982), 357–453. [DOI](https://doi.org/10.4310/jdg/1214437136)
 - **[Foundational]** S. K. Donaldson. *An application of gauge theory to four-dimensional topology.* Journal of Differential Geometry **18** (1983), 279–315. [DOI](https://doi.org/10.4310/jdg/1214437665)
 - **[Foundational]** M. Furuta. *Monopole equation and the $11/8$-conjecture.* Mathematical Research Letters **8** (2001), 279–291.
 - **[Foundational]** S. Bauer, M. Furuta. *A stable cohomotopy refinement of Seiberg–Witten invariants: I.* Inventiones Mathematicae **155** (2004), 1–19. [DOI](https://doi.org/10.1007/s00222-003-0288-5)
@@ -135,8 +138,10 @@ which is nonempty and grows linearly. The exact missing step is an obstruction w
 - **[SOTA / Recent]** J. Lin. *$Pin(2)$-equivariant $KO$-theory and intersection forms of spin 4-manifolds.* Algebraic & Geometric Topology **15** (2015), 863–902. [DOI](https://doi.org/10.2140/agt.2015.15.863)
 - **[SOTA / Recent]** N. Nakamura. *$Pin(2)$-monopole equations and intersection forms with local coefficients of four-manifolds.* Mathematische Annalen **357** (2013), 915–939. [DOI](https://doi.org/10.1007/s00208-013-0924-3)
 - **[SOTA / Recent]** C. Manolescu. *$Pin(2)$-equivariant Seiberg–Witten Floer homology and the triangulation conjecture.* Journal of the American Mathematical Society **29** (2016), 147–176. [DOI](https://doi.org/10.1090/jams829)
-- **[Survey]** R. E. Gompf, A. I. Stipsicz. *4-Manifolds and Kirby Calculus.* Graduate Studies in Mathematics 20, American Mathematical Society, 1999.
+- **[Survey]** R. E. Gompf, A. I. Stipsicz. *4-Manifolds and Kirby Calculus.* Graduate Studies in Mathematics 20, American Mathematical Society, 1999. [DOI](https://doi.org/10.1090/gsm/020)
 - **[Survey]** A. Scorpan. *The Wild World of 4-Manifolds.* American Mathematical Society, 2005.
+- **[SOTA]** Hokuto Konno, Jin Miyazawa, Masaki Taniguchi. *Involutions, links, and Floer cohomologies.* 2024. — [DOI](https://doi.org/10.1112/topo.12340)
+- **[SOTA]** Ciprian Manolescu, Marco Marengon, Lisa Piccirillo. *Relative genus bounds in indefinite four-manifolds.* 2024. — [DOI](https://doi.org/10.1007/s00208-023-02787-4)
 
 ## 10. Worked Example / Concrete Special Case
 

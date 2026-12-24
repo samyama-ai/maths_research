@@ -4,10 +4,11 @@ title: "Bandit Regret Lower Bounds for Adversarial Contextual Settings"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bandit Regret Lower Bounds for Adversarial Contextual Settings
@@ -89,13 +90,15 @@ a multiplicative gap of exactly $\Theta(\sqrt{\log K})$. Crossing it requires **
 
 For infinite classes, the gap is between $\sqrt{KTd}$ and $\sqrt{KTd\log T}$: the $\log T$ comes from the discretization scale of the sequential cover, and no chaining argument is known that survives importance weighting.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Feedback-graph transfer.** The Milan/UCL line (Cesa-Bianchi, Eldowa, Esposito, Colomboni) obtained the exact $\log$-factor dependence for graph-feedback bandits; bandits with expert advice is the "clique cover" instance of that theory, and adapting their FTRL analyses to $\Delta(\Pi)$ is the most active route to the $\sqrt{\log K}$. *(frontier — verify)*
 - **Yandex/Copenhagen (Seldin, Zimmert) and INRIA groups** continue on best-of-both-worlds Tsallis-INF extensions to expert advice, where the conjectured $\sqrt{KT\log N/\log K}$ would follow from a suitable local-norm bound. *(frontier — verify)*
 - **Microsoft Research NY / Cornell (Foster, Krishnamurthy, Rakhlin, Simchi-Levi)** push the Decision–Estimation Coefficient framework; the DEC gives matching upper/lower bounds for interactive decision making but currently loses $\log$ factors precisely in the adversarial-context regime.
 - **Littlestone-dimension characterizations** for bandit multiclass and partial feedback (Tewari's group at Michigan; Hanneke and collaborators) aim at the infinite-class version.
 - Reported preprints claiming to close the $\sqrt{\log K}$ for structured $\Pi$ (tree policies, sparse classes) should be treated as *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Garg et al. (2024) on *Oracle Efficient Online Multicalibration and Omniprediction* ([DOI](https://doi.org/10.1137/1.9781611977912.98)).
 
 ## 8. Future Work
 
@@ -107,20 +110,21 @@ For infinite classes, the gap is between $\sqrt{KTd}$ and $\sqrt{KTd\log T}$: th
 
 ## 9. Key References
 
-- **[Foundational]** P. Auer, N. Cesa-Bianchi, Y. Freund, R. E. Schapire. *The Nonstochastic Multiarmed Bandit Problem.* SIAM Journal on Computing 32(1):48–77, 2002.
-- **[Foundational]** N. Cesa-Bianchi, G. Lugosi. *Prediction, Learning, and Games.* Cambridge University Press, 2006.
+- **[Foundational]** P. Auer, N. Cesa-Bianchi, Y. Freund, R. E. Schapire. *The Nonstochastic Multiarmed Bandit Problem.* SIAM Journal on Computing 32(1):48–77, 2002. [DOI](https://doi.org/10.1137/s0097539701398375)
+- **[Foundational]** N. Cesa-Bianchi, G. Lugosi. *Prediction, Learning, and Games.* Cambridge University Press, 2006. [DOI](https://doi.org/10.1017/cbo9780511546921)
 - **[Lower bound]** Y. Seldin, G. Lugosi. *A lower bound for multi-armed bandits with expert advice.* European Workshop on Reinforcement Learning (EWRL), 2016.
 - **[Minimax, K-armed]** J.-Y. Audibert, S. Bubeck. *Minimax Policies for Adversarial and Stochastic Bandits.* COLT, 2009.
 - **[SOTA]** J. Zimmert, Y. Seldin. *Tsallis-INF: An Optimal Algorithm for Stochastic and Adversarial Bandits.* Journal of Machine Learning Research 22(28):1–49, 2021.
-- **[High probability]** A. Beygelzimer, J. Langford, L. Li, L. Reyzin, R. E. Schapire. *Contextual Bandit Algorithms with Supervised Learning Guarantees.* AISTATS, 2011.
+- **[High probability]** A. Beygelzimer, J. Langford, L. Li, L. Reyzin, R. E. Schapire. *Contextual Bandit Algorithms with Supervised Learning Guarantees.* AISTATS, 2011. [arXiv:1002.4058](https://arxiv.org/abs/1002.4058)
 - **[Oracle efficiency, i.i.d.]** A. Agarwal, D. Hsu, S. Kale, J. Langford, L. Li, R. E. Schapire. *Taming the Monster: A Fast and Simple Algorithm for Contextual Bandits.* ICML, 2014.
-- **[Computational barrier]** E. Hazan, T. Koren. *The Computational Power of Optimization in Online Learning.* STOC, 2016.
-- **[Adversarial contexts, $T^{2/3}$]** V. Syrgkanis, A. Krishnamurthy, R. E. Schapire. *Efficient Algorithms for Adversarial Contextual Learning.* ICML, 2016.
-- **[Regression oracles]** D. J. Foster, A. Rakhlin. *Beyond UCB: Optimal and Efficient Contextual Bandits with Regression Oracles.* ICML, 2020.
-- **[Sequential complexity]** A. Rakhlin, K. Sridharan, A. Tewari. *Sequential complexities and uniform martingale laws of large numbers.* Probability Theory and Related Fields 161:111–153, 2015.
-- **[Feedback graphs, log factors]** K. Eldowa, E. Esposito, T. Cesarini, N. Cesa-Bianchi. *On the Minimax Regret for Online Learning with Feedback Graphs.* NeurIPS, 2023.
-- **[Bandit multiclass]** A. Daniely, T. Helbertal. *The Price of Bandit Information in Multiclass Online Classification.* COLT, 2013.
-- **[Survey / textbook]** T. Lattimore, C. Szepesvári. *Bandit Algorithms.* Cambridge University Press, 2020 (Chapter 18, Exp4; Chapter 15, minimax lower bounds).
+- **[Computational barrier]** E. Hazan, T. Koren. *The Computational Power of Optimization in Online Learning.* STOC, 2016. [DOI](https://doi.org/10.1145/2897518.2897536)
+- **[Adversarial contexts, $T^{2/3}$]** V. Syrgkanis, A. Krishnamurthy, R. E. Schapire. *Efficient Algorithms for Adversarial Contextual Learning.* ICML, 2016. [arXiv:1602.02454](https://arxiv.org/abs/1602.02454)
+- **[Regression oracles]** D. J. Foster, A. Rakhlin. *Beyond UCB: Optimal and Efficient Contextual Bandits with Regression Oracles.* ICML, 2020. [arXiv:2002.04926](https://arxiv.org/abs/2002.04926)
+- **[Sequential complexity]** A. Rakhlin, K. Sridharan, A. Tewari. *Sequential complexities and uniform martingale laws of large numbers.* Probability Theory and Related Fields 161:111–153, 2015. [DOI](https://doi.org/10.1007/s00440-013-0545-5)
+- **[Feedback graphs, log factors]** K. Eldowa, E. Esposito, T. Cesarini, N. Cesa-Bianchi. *On the Minimax Regret for Online Learning with Feedback Graphs.* NeurIPS, 2023. [DOI](https://doi.org/10.52202/075280-2000)
+- **[Bandit multiclass]** A. Daniely, T. Helbertal. *The Price of Bandit Information in Multiclass Online Classification.* COLT, 2013. [arXiv:1302.1043](https://arxiv.org/abs/1302.1043)
+- **[Survey / textbook]** T. Lattimore, C. Szepesvári. *Bandit Algorithms.* Cambridge University Press, 2020 (Chapter 18, Exp4; Chapter 15, minimax lower bounds). [DOI](https://doi.org/10.1017/9781108571401)
+- **[SOTA]** Sumegha Garg, Christopher Jung, et al.. *Oracle Efficient Online Multicalibration and Omniprediction.* 2024. — [DOI](https://doi.org/10.1137/1.9781611977912.98)
 
 ## 10. Worked Example / Concrete Special Case
 

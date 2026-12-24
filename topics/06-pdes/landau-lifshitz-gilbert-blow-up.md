@@ -4,10 +4,11 @@ title: "Landau Lifshitz Gilbert Blow Up"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Finite-Time Blow-Up for the Landau–Lifshitz–Gilbert Equation
@@ -94,12 +95,14 @@ Missing: a construction valid for the *interior* of the parameter segment $\alph
 $$(\alpha_2 - i\alpha_1)^{-1}\Big(\frac{\dot\lambda}{\lambda} + i\dot\gamma\Big)\,\|\Lambda Q_1\|^2_{L^2(r<\lambda^{-1})} \;=\; -\,\mathcal{F}[\varepsilon,\lambda],$$
 where $\varepsilon$ is the radiation remainder and $\mathcal{F}$ its flux, and show the resulting $\lambda(t)$ reaches $0$ at finite $T$ rather than oscillating or converging to a positive limit. The rotation $(\alpha_2-i\alpha_1)^{-1}$ couples $\dot\lambda$ to $\dot\gamma$; the open question is whether this coupling can pump energy back out of the core and *prevent* concentration. No proof in either direction is known.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Inner–outer gluing.** The Dávila–del Pino–Wei parabolic gluing scheme has been adapted to complex-coefficient parabolic operators; several groups report blow-up constructions for LLG in $d=2$, $m=1$ for small $|\alpha_1|/\alpha_2$ *(frontier — verify)*, notably work of Wei, Zhang and Zhou on finite-time singularity formation for LLG in dimension two. Whether the constructions extend to all $\alpha_1/\alpha_2$ is unresolved.
 - **Equivariant dynamics beyond $m=1$.** Continuation of Gustafson–Nakanishi–Tsai: classifying the $m=2$ borderline, where $\lambda(t)$ can oscillate eternally, and asking whether $\alpha_1\ne0$ regularizes or destabilizes.
 - **Full micromagnetic energy.** Adding anisotropy, Zeeman and stray-field terms (Melcher, Kružík–Prohl school) changes the criticality balance; blow-up under an applied field and skyrmion collapse are studied both analytically and numerically.
 - **Numerics.** Structure-preserving (projection / tangent-plane) finite-element schemes are used to probe borderline data; simulations of $m=1$ data with $E$ slightly above $4\pi$ are consistent with concentration for moderate $\alpha_1$ *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Xu et al. (2024) on *Blowup dynamics for smooth equivariant solutions to energy critical Landau-Lifschitz flow* ([DOI](https://doi.org/10.1016/j.jfa.2024.110704)).
 
 ## 8. Future Work
 
@@ -113,21 +116,22 @@ where $\varepsilon$ is the radiation remainder and $\mathcal{F}$ its flux, and s
 
 - **[Foundational]** L. D. Landau, E. M. Lifshitz. *On the theory of the dispersion of magnetic permeability in ferromagnetic bodies.* Phys. Z. Sowjetunion 8 (1935), 153–169.
 - **[Foundational]** T. L. Gilbert. *A phenomenological theory of damping in ferromagnetic materials.* IEEE Transactions on Magnetics 40 (2004), 3443–3449.
-- **[Foundational]** M. Struwe. *On the evolution of harmonic mappings of Riemannian surfaces.* Commentarii Mathematici Helvetici 60 (1985), 558–581.
-- **[Foundational]** K.-C. Chang, W.-Y. Ding, R. Ye. *Finite-time blow-up of the heat flow of harmonic maps from surfaces.* Journal of Differential Geometry 36 (1992), 507–515.
+- **[Foundational]** M. Struwe. *On the evolution of harmonic mappings of Riemannian surfaces.* Commentarii Mathematici Helvetici 60 (1985), 558–581. [DOI](https://doi.org/10.1007/bf02567432)
+- **[Foundational]** K.-C. Chang, W.-Y. Ding, R. Ye. *Finite-time blow-up of the heat flow of harmonic maps from surfaces.* Journal of Differential Geometry 36 (1992), 507–515. [DOI](https://doi.org/10.4310/jdg/1214448751)
 - **[Foundational]** J.-M. Coron, J.-M. Ghidaglia. *Explosion en temps fini pour le flot des applications harmoniques.* C. R. Acad. Sci. Paris Sér. I 308 (1989), 339–344.
-- **[Foundational]** F. Alouges, A. Soyeur. *On global weak solutions for Landau–Lifshitz equations: existence and nonuniqueness.* Nonlinear Analysis 18 (1992), 1071–1084.
-- **[Foundational]** B. Guo, M.-C. Hong. *The Landau–Lifshitz equation of the ferromagnetic spin chain and harmonic maps.* Calculus of Variations and PDE 1 (1993), 311–334.
+- **[Foundational]** F. Alouges, A. Soyeur. *On global weak solutions for Landau–Lifshitz equations: existence and nonuniqueness.* Nonlinear Analysis 18 (1992), 1071–1084. [DOI](https://doi.org/10.1016/0362-546x(92)90196-l)
+- **[Foundational]** B. Guo, M.-C. Hong. *The Landau–Lifshitz equation of the ferromagnetic spin chain and harmonic maps.* Calculus of Variations and PDE 1 (1993), 311–334. [DOI](https://doi.org/10.1007/bf01191298)
 - **[SOTA]** S. Ding, C. Wang. *Finite time singularity of the Landau–Lifshitz–Gilbert equation.* International Mathematics Research Notices 2007, rnm012.
 - **[SOTA]** S. Gustafson, K. Nakanishi, T.-P. Tsai. *Asymptotic stability, concentration, and oscillation in harmonic map heat-flow, Landau–Lifshitz, and Schrödinger maps on $\mathbb{R}^2$.* Communications in Mathematical Physics 300 (2010), 205–242.
 - **[SOTA]** P. Raphaël, R. Schweyer. *Stable blowup dynamics for the 1-corotational energy critical harmonic heat flow.* Communications on Pure and Applied Mathematics 66 (2013), 414–480.
 - **[SOTA]** F. Merle, P. Raphaël, I. Rodnianski. *Blowup dynamics for smooth data equivariant solutions to the critical Schrödinger map problem.* Inventiones Mathematicae 193 (2013), 249–365.
 - **[SOTA]** G. Perelman. *Blow up dynamics for equivariant critical Schrödinger maps.* Communications in Mathematical Physics 330 (2014), 69–105.
-- **[SOTA]** C. Melcher. *Global solvability of the Cauchy problem for the Landau–Lifshitz–Gilbert equation in higher dimensions.* Indiana University Mathematics Journal 61 (2012), 1175–1200.
+- **[SOTA]** C. Melcher. *Global solvability of the Cauchy problem for the Landau–Lifshitz–Gilbert equation in higher dimensions.* Indiana University Mathematics Journal 61 (2012), 1175–1200. [DOI](https://doi.org/10.1512/iumj.2012.61.4717)
 - **[SOTA]** I. Bejenaru, A. Ionescu, C. Kenig, D. Tataru. *Global Schrödinger maps in dimensions $d\ge2$: small data in the critical Sobolev spaces.* Annals of Mathematics 173 (2011), 1443–1506.
 - **[SOTA]** C. Harpes. *Uniqueness and bubbling of the 2-dimensional Landau–Lifshitz flow.* Calculus of Variations and PDE 20 (2004), 213–229.
-- **[Survey]** M. Kružík, A. Prohl. *Recent developments in the modeling, analysis, and numerics of ferromagnetism.* SIAM Review 48 (2006), 439–483.
-- **[Survey/Book]** B. Guo, S. Ding. *Landau–Lifshitz Equations.* World Scientific, Frontiers of Research with the Chinese Academy of Sciences, 2008.
+- **[Survey]** M. Kružík, A. Prohl. *Recent developments in the modeling, analysis, and numerics of ferromagnetism.* SIAM Review 48 (2006), 439–483. [DOI](https://doi.org/10.1137/s0036144504446187)
+- **[Survey/Book]** B. Guo, S. Ding. *Landau–Lifshitz Equations.* World Scientific, Frontiers of Research with the Chinese Academy of Sciences, 2008. [DOI](https://doi.org/10.1142/6658)
+- **[SOTA]** Jitao Xu, Lifeng Zhao. *Blowup dynamics for smooth equivariant solutions to energy critical Landau-Lifschitz flow.* 2024. — [DOI](https://doi.org/10.1016/j.jfa.2024.110704)
 
 ## 10. Worked Example / Concrete Special Case
 

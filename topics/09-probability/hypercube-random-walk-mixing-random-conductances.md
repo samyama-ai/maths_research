@@ -4,10 +4,11 @@ title: "Mixing Time of Random Walks on Randomly Weighted Hypercubes"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Mixing Time of Random Walks on Randomly Weighted Hypercubes
@@ -109,20 +110,20 @@ i.e. that rare weak edges (which do kill the spectral gap) are avoided by the wa
 
 ## 9. Key References
 
-- **[Foundational]** D. Aldous. *Random walks on finite groups and rapidly mixing Markov chains.* Séminaire de Probabilités XVII, Lecture Notes in Math. 986, Springer, 1983.
+- **[Foundational]** D. Aldous. *Random walks on finite groups and rapidly mixing Markov chains.* Séminaire de Probabilités XVII, Lecture Notes in Math. 986, Springer, 1983. [DOI](https://doi.org/10.1007/bfb0068322)
 - **[Foundational]** P. Diaconis, R. L. Graham, J. A. Morrison. *Asymptotic analysis of a random walk on a hypercube with many dimensions.* Random Structures & Algorithms 1(1), 51–72, 1990.
-- **[Foundational]** P. Diaconis, L. Saloff-Coste. *Comparison theorems for reversible Markov chains.* Annals of Applied Probability 3(3), 696–730, 1993.
-- **[Survey]** D. A. Levin, Y. Peres. *Markov Chains and Mixing Times*, 2nd edition. American Mathematical Society, 2017.
-- **[Survey]** M. Biskup. *Recent progress on the random conductance model.* Probability Surveys 8, 294–373, 2011.
-- **[Survey]** L. Saloff-Coste. *Lectures on finite Markov chains.* Lectures on Probability Theory and Statistics (Saint-Flour 1996), Lecture Notes in Math. 1665, Springer, 1997.
-- **[SOTA / Recent]** N. Berestycki, E. Lubetzky, Y. Peres, A. Sly. *Random walks on the random graph.* Annals of Probability 46(1), 456–490, 2018.
-- **[SOTA / Recent]** A. Ben-Hamou, J. Salez. *Cutoff for nonbacktracking random walks on sparse random graphs.* Annals of Probability 45(3), 1752–1770, 2017.
-- **[SOTA / Recent]** J. Hermon, A. Sly, P. Sousi. *Universality of cutoff for graphs with an added random matching.* Annals of Probability 50(1), 203–240, 2022.
-- **[SOTA / Recent]** R. van der Hofstad, A. Nachmias. *Hypercube percolation.* Journal of the European Mathematical Society 19(3), 725–814, 2017.
-- **[Technical]** N. Berger, M. Biskup, C. E. Hoffman, G. Kozma. *Anomalous heat-kernel decay for random walk among bounded random conductances.* Annales de l'IHP Probabilités et Statistiques 44(2), 374–392, 2008.
+- **[Foundational]** P. Diaconis, L. Saloff-Coste. *Comparison theorems for reversible Markov chains.* Annals of Applied Probability 3(3), 696–730, 1993. [DOI](https://doi.org/10.1214/aoap/1177005359)
+- **[Survey]** D. A. Levin, Y. Peres. *Markov Chains and Mixing Times*, 2nd edition. American Mathematical Society, 2017. [DOI](https://doi.org/10.1090/mbk/107)
+- **[Survey]** M. Biskup. *Recent progress on the random conductance model.* Probability Surveys 8, 294–373, 2011. [DOI](https://doi.org/10.1214/11-ps190)
+- **[Survey]** L. Saloff-Coste. *Lectures on finite Markov chains.* Lectures on Probability Theory and Statistics (Saint-Flour 1996), Lecture Notes in Math. 1665, Springer, 1997. [DOI](https://doi.org/10.1007/bfb0092621)
+- **[SOTA / Recent]** N. Berestycki, E. Lubetzky, Y. Peres, A. Sly. *Random walks on the random graph.* Annals of Probability 46(1), 456–490, 2018. [DOI](https://doi.org/10.1214/17-aop1189)
+- **[SOTA / Recent]** A. Ben-Hamou, J. Salez. *Cutoff for nonbacktracking random walks on sparse random graphs.* Annals of Probability 45(3), 1752–1770, 2017. [DOI](https://doi.org/10.1214/16-aop1100)
+- **[SOTA / Recent]** J. Hermon, A. Sly, P. Sousi. *Universality of cutoff for graphs with an added random matching.* Annals of Probability 50(1), 203–240, 2022. [DOI](https://doi.org/10.1214/21-aop1532)
+- **[SOTA / Recent]** R. van der Hofstad, A. Nachmias. *Hypercube percolation.* Journal of the European Mathematical Society 19(3), 725–814, 2017. [DOI](https://doi.org/10.4171/jems/679)
+- **[Technical]** N. Berger, M. Biskup, C. E. Hoffman, G. Kozma. *Anomalous heat-kernel decay for random walk among bounded random conductances.* Annales de l'IHP Probabilités et Statistiques 44(2), 374–392, 2008. [DOI](https://doi.org/10.1214/07-aihp126)
 - **[Technical]** L. R. G. Fontes, P. Mathieu. *On symmetric random walks with random conductances on $\mathbb{Z}^d$.* Probability Theory and Related Fields 134(4), 565–602, 2006.
-- **[Technical]** J. Ding, Y. Peres. *Sensitivity of mixing times.* Electronic Communications in Probability 18, no. 88, 2013.
-- **[Technical]** B. Morris, Y. Peres. *Evolving sets, mixing and heat kernel bounds.* Probability Theory and Related Fields 133(2), 245–266, 2005.
+- **[Technical]** J. Ding, Y. Peres. *Sensitivity of mixing times.* Electronic Communications in Probability 18, no. 88, 2013. [DOI](https://doi.org/10.1214/ecp.v18-2765)
+- **[Technical]** B. Morris, Y. Peres. *Evolving sets, mixing and heat kernel bounds.* Probability Theory and Related Fields 133(2), 245–266, 2005. [DOI](https://doi.org/10.1007/s00440-005-0434-7)
 - **[Technical]** G. Ben Arous, A. Bovier, V. Gayrard. *Glauber dynamics of the random energy model I: Metastable motion on the extreme states.* Communications in Mathematical Physics 235, 379–425, 2003.
 - **[Historical]** M. Ajtai, J. Komlós, E. Szemerédi. *Largest random component of a $k$-cube.* Combinatorica 2(1), 1–7, 1982.
 

@@ -4,10 +4,11 @@ title: "James Conjecture"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # James Conjecture
@@ -73,13 +74,15 @@ so $d^{(e)}_{\lambda\mu}$ are computable by the LLT algorithm. The unknown is th
 
 Proven: $A=I$ for $w\le 4$ (with $p\ge 5$). Disproved: the general claim "$w<p \Rightarrow A=I$". The residual gap is the interval $5\le w<p$: no counterexample is known with small weight, and no proof covers $w\ge 5$. The precise missing step is a criterion for $p$-torsion-freeness of $IH^\bullet_y(\overline{X_x};\mathbb{Z})$ (equivalently ${}^p\!h_{y,x}=h_{y,x}$) in terms of the combinatorial weight $w$ of the corresponding block. Williamson's construction produces torsion only for very long Weyl-group elements; the open question is the *threshold* — the smallest $w$ (as a function of $p$, or absolutely) at which counterexamples begin.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **$p$-canonical basis computation.** Jensen–Williamson's algorithms and the `Soergel`/`IHecke` implementations (Sydney, MPIM Bonn) tabulate ${}^p\!h_{y,x}$ for $S_n$, $n\le 10$–$12$, seeking small-weight anomalies. No small-weight counterexample found *(frontier — verify)*.
 - **Weight-5 and weight-6 blocks.** Extensions of Fayers's induction/Jantzen–Schaper methods, and Rock-block reductions (Turner, Chuang, Tan, Kleshchev–Muth Schurian-infinite analysis), aimed at $w=5$ *(frontier — verify)*.
 - **Geometric Satake / Smith–Treumann.** Riche–Williamson and Bezrukavnikov–Riche use the Frobenius-twisted Smith theory to relate characteristic-$p$ tilting characters to affine data, giving conceptual replacements for James's statement.
 - **Kontorovich-style number theory.** Density of torsion primes in matrix-product families, connecting thin-group counting to representation theory.
 - **Groups:** Sydney (Williamson, Mathas), Clermont-Ferrand/Paris (Riche), Bonn (MPIM), QMUL (Fayers), Oregon/Colorado (Kleshchev, Brundan).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dell'Arciprete (2024) on *Full runner removal theorem for Ariki-Koike algebras* ([DOI](https://doi.org/10.1016/j.jalgebra.2024.07.024)); and Lyle (2024) on *Decomposition numbers for Rouquier blocks of Ariki–Koike algebras I* ([DOI](https://doi.org/10.4171/jca/87)).
 
 ## 8. Future Work
 
@@ -93,7 +96,7 @@ Proven: $A=I$ for $w\le 4$ (with $p\ge 5$). Disproved: the general claim "$w<p \
 - **[Foundational]** G. D. James. *The decomposition matrices of $GL_n(q)$ for $n\le 10$.* Proc. London Math. Soc. (3) **60** (1990), 225–265.
 - **[Foundational]** G. James, A. Mathas. *A $q$-analogue of the Jantzen–Schaper theorem.* Proc. London Math. Soc. (3) **74** (1997), 241–274. [DOI](https://doi.org/10.1112/s0024611597000099)
 - **[Foundational]** A. Lascoux, B. Leclerc, J.-Y. Thibon. *Hecke algebras at roots of unity and crystal bases of quantum affine algebras.* Comm. Math. Phys. **181** (1996), 205–263. [DOI](https://doi.org/10.1007/bf02101678)
-- **[Foundational]** S. Ariki. *On the decomposition numbers of the Hecke algebra of $G(m,1,n)$.* J. Math. Kyoto Univ. **36** (1996), 789–808.
+- **[Foundational]** S. Ariki. *On the decomposition numbers of the Hecke algebra of $G(m,1,n)$.* J. Math. Kyoto Univ. **36** (1996), 789–808. [DOI](https://doi.org/10.1215/kjm/1250518452)
 - **[SOTA]** G. Williamson. *Schubert calculus and torsion explosion.* J. Amer. Math. Soc. **30** (2017), 1023–1046 (with an appendix by A. Kontorovich, P. J. McNamara and G. Williamson). [DOI](https://doi.org/10.1090/jams/868)
 - **[SOTA]** S. Riche, G. Williamson. *Tilting modules and the $p$-canonical basis.* Astérisque **397**, Soc. Math. France, 2018. [DOI](https://doi.org/10.24033/ast.1043)
 - **[SOTA]** L. T. Jensen, G. Williamson. *The $p$-canonical basis for Hecke algebras.* In *Categorification and Higher Representation Theory*, Contemp. Math. **683**, AMS, 2017, 333–361. [DOI](https://doi.org/10.1090/conm/683/13719)
@@ -103,6 +106,8 @@ Proven: $A=I$ for $w\le 4$ (with $p\ge 5$). Disproved: the general claim "$w<p \
 - **[Structural]** J. Chuang, R. Rouquier. *Derived equivalences for symmetric groups and $\mathfrak{sl}_2$-categorification.* Ann. of Math. (2) **167** (2008), 245–298.
 - **[Survey/Book]** A. Mathas. *Iwahori–Hecke Algebras and Schur Algebras of the Symmetric Group.* Univ. Lecture Series **15**, AMS, 1999. [DOI](https://doi.org/10.1090/ulect/015)
 - **[Related]** P. Fiebig. *An upper bound on the exceptional characteristics for Lusztig's character formula.* J. reine angew. Math. **673** (2012), 1–31. [DOI](https://doi.org/10.1515/crelle.2011.170)
+- **[SOTA]** Alice Dell'Arciprete. *Full runner removal theorem for Ariki-Koike algebras.* 2024. — [DOI](https://doi.org/10.1016/j.jalgebra.2024.07.024)
+- **[SOTA]** Sinéad Lyle. *Decomposition numbers for Rouquier blocks of Ariki–Koike algebras I.* 2024. — [DOI](https://doi.org/10.4171/jca/87)
 
 ## 10. Worked Example / Concrete Special Case
 

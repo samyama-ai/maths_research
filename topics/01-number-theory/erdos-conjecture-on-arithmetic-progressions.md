@@ -4,10 +4,11 @@ title: "Erdos Conjecture on Arithmetic Progressions"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Erdős Conjecture on Arithmetic Progressions
@@ -83,13 +84,15 @@ Proved: $k=3$ in full, and $k \ge 4$ only for densities down to $\exp(-(\log\log
 $$r_4(N) \ll \frac{N}{(\log N)^{1+c}},$$
 which would need either (i) an inverse theorem for $U^3$ with *polynomial* dependence — correlation $\ge \delta^{O(1)}$ with a 2-step nilsequence of complexity $\delta^{-O(1)}$ — or (ii) a Kelley–Meka-style "sifted/almost-periodicity" argument extended past the trilinear setting. Kelley–Meka's method is intrinsically about 3-APs (it exploits the convolution structure of $1_A * 1_A$); no higher-order analogue is known. Even granting all $k$ individually, uniformity in $k$ is a further (mild) step, since the conjecture quantifies over all $k$ for a *single* set.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Quantitative higher-order Fourier analysis.** Leng, Sah and Sawhney (MIT/Oxford/Columbia circles) obtained quasipolynomial inverse theorems for $U^{s+1}[N]$ and the resulting $r_k(N) \ll N\exp(-(\log\log N)^{c_k})$; work continues on removing the second logarithm. *(frontier — verify)*
 - **Extending Kelley–Meka.** Groups around Bloom (Manchester/Oxford), Sisask (Stockholm), Peluse, Kelley and Meka are testing whether the spread/sifting technology admits a $U^3$ analogue; partial transfers exist for corners and for $\{x, x+d, x+d^2\}$-type configurations (Peluse, Prendiville). *(frontier — verify)*
 - **Model settings.** $\mathbb{F}_q^n$ analogues (Croot–Lev–Pach–Ellenberg–Gijswijt polynomial method for 3-APs) remain unextended to $k=4$; understanding this obstruction is an active testbed.
 - **Nilsequence complexity.** Manners' quantitative inverse theorem and subsequent refinements are being sharpened toward polynomial bounds — the single input that would upgrade $k=4$ to $\log$-type savings.
 - **Special sets.** Ongoing work on APs in $\mathbb{P}$-like sets, Piatetski-Shapiro primes and multiplicatively defined sparse sets tests the conjecture in the divergent-but-zero-density regime.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Peluse (2024) on *Finite Field Models in Arithmetic Combinatorics – Twenty Years On* ([DOI](https://doi.org/10.1017/9781009490559.007)); and Kra et al. (2025) on *Problems on infinite sumset configurations in the integers and beyond* ([DOI](https://doi.org/10.1090/bull/1868)).
 
 ## 8. Future Work
 
@@ -101,20 +104,22 @@ which would need either (i) an inverse theorem for $U^3$ with *polynomial* depen
 
 ## 9. Key References
 
-- **[Foundational]** P. Erdős, P. Turán. *On Some Sequences of Integers.* Journal of the London Mathematical Society **11** (1936), 261–264.
-- **[Foundational]** K. F. Roth. *On Certain Sets of Integers.* Journal of the London Mathematical Society **28** (1953), 104–109.
-- **[Foundational]** E. Szemerédi. *On sets of integers containing no $k$ elements in arithmetic progression.* Acta Arithmetica **27** (1975), 199–245.
+- **[Foundational]** P. Erdős, P. Turán. *On Some Sequences of Integers.* Journal of the London Mathematical Society **11** (1936), 261–264. [DOI](https://doi.org/10.1112/jlms/s1-11.4.261)
+- **[Foundational]** K. F. Roth. *On Certain Sets of Integers.* Journal of the London Mathematical Society **28** (1953), 104–109. [DOI](https://doi.org/10.1112/jlms/s1-28.1.104)
+- **[Foundational]** E. Szemerédi. *On sets of integers containing no $k$ elements in arithmetic progression.* Acta Arithmetica **27** (1975), 199–245. [DOI](https://doi.org/10.4064/aa-27-1-199-245)
 - **[Foundational]** H. Furstenberg. *Ergodic behavior of diagonal measures and a theorem of Szemerédi on arithmetic progressions.* Journal d'Analyse Mathématique **31** (1977), 204–256.
-- **[Foundational]** F. A. Behrend. *On sets of integers which contain no three terms in arithmetical progression.* Proceedings of the National Academy of Sciences USA **32** (1946), 331–332.
+- **[Foundational]** F. A. Behrend. *On sets of integers which contain no three terms in arithmetical progression.* Proceedings of the National Academy of Sciences USA **32** (1946), 331–332. [DOI](https://doi.org/10.1073/pnas.32.12.331)
 - **[SOTA]** T. Gowers. *A new proof of Szemerédi's theorem.* Geometric and Functional Analysis **11** (2001), 465–588.
-- **[SOTA]** B. Green, T. Tao. *The primes contain arbitrarily long arithmetic progressions.* Annals of Mathematics **167** (2008), 481–547.
+- **[SOTA]** B. Green, T. Tao. *The primes contain arbitrarily long arithmetic progressions.* Annals of Mathematics **167** (2008), 481–547. [DOI](https://doi.org/10.4007/annals.2008.167.481)
 - **[SOTA]** T. F. Bloom, O. Sisask. *Breaking the logarithmic barrier in Roth's theorem on arithmetic progressions.* arXiv:2007.03528, 2020.
-- **[SOTA / Recent]** Z. Kelley, R. Meka. *Strong bounds for 3-progressions.* Proc. 64th IEEE Symposium on Foundations of Computer Science (FOCS), 2023; arXiv:2302.05537.
-- **[SOTA / Recent]** T. F. Bloom, O. Sisask. *The Kelley–Meka bounds for sets free of three-term arithmetic progressions.* Essential Number Theory **2** (2023), 15–44.
+- **[SOTA / Recent]** Z. Kelley, R. Meka. *Strong bounds for 3-progressions.* Proc. 64th IEEE Symposium on Foundations of Computer Science (FOCS), 2023; arXiv:2302.05537. [DOI](https://doi.org/10.1109/focs57990.2023.00059)
+- **[SOTA / Recent]** T. F. Bloom, O. Sisask. *The Kelley–Meka bounds for sets free of three-term arithmetic progressions.* Essential Number Theory **2** (2023), 15–44. [DOI](https://doi.org/10.2140/ent.2023.2.15)
 - **[SOTA / Recent]** J. Leng, A. Sah, M. Sawhney. *Improved bounds for Szemerédi's theorem.* arXiv:2402.17995, 2024.
 - **[Recent]** F. Manners. *Quantitative bounds in the inverse theorem for the Gowers $U^{s+1}$-norms over cyclic groups.* arXiv:1811.00718, 2018.
-- **[Survey]** T. Tao, V. Vu. *Additive Combinatorics.* Cambridge Studies in Advanced Mathematics 105, Cambridge University Press, 2006.
-- **[Survey]** P. Erdős. *Problems and results on combinatorial number theory.* In: A Survey of Combinatorial Theory, North-Holland, 1973.
+- **[Survey]** T. Tao, V. Vu. *Additive Combinatorics.* Cambridge Studies in Advanced Mathematics 105, Cambridge University Press, 2006. [DOI](https://doi.org/10.1017/cbo9780511755149)
+- **[Survey]** P. Erdős. *Problems and results on combinatorial number theory.* In: A Survey of Combinatorial Theory, North-Holland, 1973. [DOI](https://doi.org/10.1016/b978-0-7204-2262-7.50017-x)
+- **[SOTA]** Sarah Peluse. *Finite Field Models in Arithmetic Combinatorics – Twenty Years On.* 2024. — [DOI](https://doi.org/10.1017/9781009490559.007)
+- **[SOTA]** Bryna Kra, Joel Moreira, et al.. *Problems on infinite sumset configurations in the integers and beyond.* 2025. — [DOI](https://doi.org/10.1090/bull/1868)
 
 ## 10. Worked Example / Concrete Special Case
 

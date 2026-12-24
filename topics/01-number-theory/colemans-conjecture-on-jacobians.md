@@ -4,10 +4,11 @@ title: "Coleman's Conjecture on Semistable Reduction"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Coleman's Conjecture on Semistable Reduction
@@ -76,12 +77,14 @@ Conjectured: $L \subseteq K(J[p])$ with **no** hypothesis, in particular when $p
 
 The precise missing step: produce a criterion, valid for the finite flat group scheme $J[p]$ over $\mathcal{O}_K$, that detects semiabelian reduction the way Néron–Ogg–Shafarevich does for $T_\ell J$. Concretely, one needs to show that if $G_L$ acts trivially on $J[p](\bar K)$ then the wild part of $\Gamma$ is trivial — i.e. that a wild automorphism of the stable model cannot be invisible in $p$-torsion. Candidate replacements (Dieudonné modules, $\varphi$-modules over $\mathcal{O}_K$, Breuil–Kisin modules for $J[p]$) currently detect semistability of $J$ only after passing to a field already known to be large enough.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Explicit semistable reduction (Ulm / Ulm–Virginia school).** Wewers, Rüth and Obus continue to develop MacLane/Berkovich-valuation algorithms and the `MCLF` Sage package, which compute stable models and the exact field $L$ for superelliptic curves including wild cases $p \mid \deg$. This turns the conjecture into machine-checkable instances.
 - **Cluster pictures and their wild analogues (Bristol/Glasgow/Warwick).** Extension of the Dokchitser–Dokchitser–Maistret–Morgan machinery to $p = 2$ (Muselli) and to $\mu_p$-covers; the target is a combinatorial formula for $L$ that can be compared directly with the ramification of $K(J[p])$ *(frontier — verify)*.
 - **$p$-adic Hodge theory of $J[p]$.** Use of Breuil–Kisin modules and prismatic $F$-gauges to characterise the semistability locus of $J$ by the Galois module $J[p]$; a positive answer would give the conjecture uniformly *(frontier — verify)*.
 - **Bordeaux school (Matignon and successors).** Continued study of monodromy polynomials, lifting of wild automorphisms, and the "different bound" for $p$-cyclic covers.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2026) on *Darmon’s program: A survey* ([DOI](https://doi.org/10.1090/conm/849/16920)).
 
 ## 8. Future Work
 
@@ -92,17 +95,18 @@ The precise missing step: produce a criterion, valid for the finite flat group s
 
 ## 9. Key References
 
-- **[Foundational]** P. Deligne, D. Mumford. *The irreducibility of the space of curves of given genus.* Publications Mathématiques de l'IHÉS 36 (1969), 75–109.
+- **[Foundational]** P. Deligne, D. Mumford. *The irreducibility of the space of curves of given genus.* Publications Mathématiques de l'IHÉS 36 (1969), 75–109. [DOI](https://doi.org/10.1007/bf02684599)
 - **[Foundational]** A. Grothendieck. *Groupes de monodromie en géométrie algébrique (SGA 7 I), Exposé IX: Modèles de Néron et monodromie.* Lecture Notes in Math. 288, Springer, 1972.
 - **[Foundational]** M. Raynaud. *$p$-groupes et réduction semi-stable des courbes.* In: The Grothendieck Festschrift, Vol. III, Progress in Math. 88, Birkhäuser, 1990, 179–197.
-- **[Origin]** R. F. Coleman. *Stable maps of curves.* Documenta Mathematica, Extra Volume: Kazuya Kato's Fiftieth Birthday (2003), 217–225.
-- **[SOTA]** C. Lehr, M. Matignon. *Wild monodromy and automorphisms of curves.* Duke Mathematical Journal 135 (2006), no. 3, 569–586.
+- **[Origin]** R. F. Coleman. *Stable maps of curves.* Documenta Mathematica, Extra Volume: Kazuya Kato's Fiftieth Birthday (2003), 217–225. [DOI](https://doi.org/10.4171/dms/3/7)
+- **[SOTA]** C. Lehr, M. Matignon. *Wild monodromy and automorphisms of curves.* Duke Mathematical Journal 135 (2006), no. 3, 569–586. [DOI](https://doi.org/10.1215/s0012-7094-06-13535-4)
 - **[SOTA]** C. Lehr, M. Matignon. *Automorphism groups for $p$-cyclic covers of the affine line.* Compositio Mathematica 141 (2005), 1213–1237.
-- **[SOTA]** T. Dokchitser, V. Dokchitser, C. Maistret, A. Morgan. *Arithmetic of hyperelliptic curves over local fields.* Mathematische Annalen 385 (2023), 1213–1322.
+- **[SOTA]** T. Dokchitser, V. Dokchitser, C. Maistret, A. Morgan. *Arithmetic of hyperelliptic curves over local fields.* Mathematische Annalen 385 (2023), 1213–1322. [DOI](https://doi.org/10.1007/s00208-021-02319-y)
 - **[SOTA]** I. Bouw, S. Wewers. *Computing $L$-functions and semistable reduction of superelliptic curves.* LMS Journal of Computation and Mathematics 20 (2017), 1–36.
-- **[Related]** L. H. Halle. *Stable reduction of curves and tame ramification.* Mathematische Zeitschrift 265 (2010), 529–550.
+- **[Related]** L. H. Halle. *Stable reduction of curves and tame ramification.* Mathematische Zeitschrift 265 (2010), 529–550. [DOI](https://doi.org/10.1007/s00209-009-0528-5)
 - **[Related]** Q. Liu. *Courbes stables de genre 2 et leur schéma de modules.* Mathematische Annalen 295 (1993), 201–222.
-- **[Survey/Book]** Q. Liu. *Algebraic Geometry and Arithmetic Curves.* Oxford University Press, 2002 (Ch. 10, semistable reduction).
+- **[Survey/Book]** Q. Liu. *Algebraic Geometry and Arithmetic Curves.* Oxford University Press, 2002 (Ch. 10, semistable reduction). [DOI](https://doi.org/10.1093/oso/9780198502845.001.0001)
+- **[SOTA]** Imin Chen, Angelos Koutsianas. *Darmon’s program: A survey.* 2026. — [DOI](https://doi.org/10.1090/conm/849/16920)
 
 ## 10. Worked Example / Concrete Special Case
 

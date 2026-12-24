@@ -4,10 +4,11 @@ title: "Nonlinear Schrodinger 3D Regularity"
 topic: 06-pdes
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Global Regularity for the Energy-Supercritical Nonlinear Schrödinger Equation in Three Dimensions
@@ -109,13 +110,15 @@ $$\text{(smooth, decaying }u_0) \;\Longrightarrow\; \sup_{t\in I_{\max}}\|u(t)\|
 
 Nothing in the current toolbox produces a scale-invariant a priori bound. Crossing the gap requires either a new monotone functional invariant under the scaling $u\mapsto\lambda^{2/(p-1)}u(\lambda^2t,\lambda x)$, or a 3D construction of a genuinely blowing-up defocusing solution. Both directions are open; the MRRS theorem shows the second is not vacuous in high dimension, which shifts the prior toward blow-up rather than regularity.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Implosion transfer to low dimension.** Groups around Merle (IHES/CY Cergy), Raphaël (Cambridge), Rodnianski (Princeton) and Szeftel (Sorbonne) are pushing the self-similar Euler machinery toward $d=3,4$; the obstruction is the existence and smoothness of the required nonlinear profile in the relevant $(d,\gamma)$ window. *(frontier — verify)*
 - **Numerical searches for supercritical blow-up.** Spectral simulations of defocusing 3D NLS with $p=7,9$ report no concentration up to resolved times — consistent with either regularity or a very narrow unstable blow-up manifold. *(frontier — verify)*
 - **Long-time dynamics / soliton resolution.** Duyckaerts–Kenig–Martel–Merle's channel-of-energy and modulation methods, proven for energy-critical wave, are being adapted to NLS; full resolution for 3D focusing NLS remains open. *(frontier — verify)*
 - **Growth of Sobolev norms and weak turbulence.** Colliander–Keel–Staffilani–Takaoka–Tao (*Invent. Math.* 181, 2010) on $\mathbb{T}^2$, and subsequent work by Hani, Pausader, Tzvetkov, Visciglia, and Guardia–Kaloshin, probe cascade mechanisms that are the natural candidate route to loss of regularity.
 - **Probabilistic well-posedness.** Bourgain-style randomized data (Burq–Tzvetkov; Bényi–Oh–Pocovnicu; Dodson–Lührmann–Mendelson) yields almost-sure global results for supercritical-*data* problems in 3D, but does not touch the deterministic supercritical-*equation* question.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Shao et al. (2025) on *On blow-up for the supercritical defocusing nonlinear wave equation* ([DOI](https://doi.org/10.1017/fmp.2025.7)).
 
 ## 8. Future Work
 
@@ -129,19 +132,20 @@ Nothing in the current toolbox produces a scale-invariant a priori bound. Crossi
 
 - **[Foundational]** J. Ginibre, G. Velo. *On a class of nonlinear Schrödinger equations. I. The Cauchy problem, general case.* Journal of Functional Analysis, 32 (1979), 1–32.
 - **[Foundational]** T. Cazenave. *Semilinear Schrödinger Equations.* Courant Lecture Notes in Mathematics 10, AMS, 2003.
-- **[Foundational]** M. Keel, T. Tao. *Endpoint Strichartz estimates.* American Journal of Mathematics, 120 (1998), 955–980.
+- **[Foundational]** M. Keel, T. Tao. *Endpoint Strichartz estimates.* American Journal of Mathematics, 120 (1998), 955–980. [DOI](https://doi.org/10.1353/ajm.1998.0039)
 - **[Foundational]** J. Bourgain. *Global wellposedness of defocusing critical nonlinear Schrödinger equation in the radial case.* Journal of the AMS, 12 (1999), 145–171.
 - **[SOTA]** J. Colliander, M. Keel, G. Staffilani, H. Takaoka, T. Tao. *Global well-posedness and scattering for the energy-critical nonlinear Schrödinger equation in $\mathbb{R}^3$.* Annals of Mathematics, 167 (2008), 767–865.
-- **[SOTA]** C. Kenig, F. Merle. *Global well-posedness, scattering and blow-up for the energy-critical, focusing, non-linear Schrödinger equation in the radial case.* Inventiones Mathematicae, 166 (2006), 645–675.
+- **[SOTA]** C. Kenig, F. Merle. *Global well-posedness, scattering and blow-up for the energy-critical, focusing, non-linear Schrödinger equation in the radial case.* Inventiones Mathematicae, 166 (2006), 645–675. [DOI](https://doi.org/10.1007/s00222-006-0011-4)
 - **[SOTA]** B. Dodson. *Global well-posedness and scattering for the defocusing, $L^2$-critical nonlinear Schrödinger equation when $d\ge3$.* Journal of the AMS, 25 (2012), 429–463.
 - **[SOTA]** R. Killip, M. Vişan. *Energy-supercritical NLS: critical $\dot H^s$-bounds imply scattering.* Communications in PDE, 35 (2010), 945–987.
 - **[SOTA / Recent]** F. Merle, P. Raphaël, I. Rodnianski, J. Szeftel. *On blow up for the energy super critical defocusing nonlinear Schrödinger equations.* Inventiones Mathematicae, 227 (2022), 247–413.
-- **[SOTA / Recent]** F. Merle, P. Raphaël, I. Rodnianski, J. Szeftel. *On the implosion of a compressible fluid II: singularity formation.* Annals of Mathematics, 196 (2022), 779–889.
+- **[SOTA / Recent]** F. Merle, P. Raphaël, I. Rodnianski, J. Szeftel. *On the implosion of a compressible fluid II: singularity formation.* Annals of Mathematics, 196 (2022), 779–889. [DOI](https://doi.org/10.4007/annals.2022.196.2.4)
 - **[Foundational]** F. Merle, P. Raphaël. *The blow-up dynamic and upper bound on the blow-up rate for critical NLS.* Annals of Mathematics, 161 (2005), 157–222.
 - **[Survey]** R. Killip, M. Vişan. *Nonlinear Schrödinger equations at critical regularity.* In *Evolution Equations*, Clay Mathematics Proceedings 17, AMS, 2013, 325–437.
 - **[Survey]** T. Tao. *Nonlinear Dispersive Equations: Local and Global Analysis.* CBMS Regional Conference Series 106, AMS, 2006.
 - **[Ill-posedness]** M. Christ, J. Colliander, T. Tao. *Ill-posedness for nonlinear Schrödinger and wave equations.* arXiv:math/0311048, 2003.
 - **[Focusing subcritical]** J. Holmer, S. Roudenko. *A sharp condition for scattering of the radial 3D cubic nonlinear Schrödinger equation.* Communications in Mathematical Physics, 282 (2008), 435–467.
+- **[SOTA]** Feng Shao, Dongyi Wei, Zhifei Zhang. *On blow-up for the supercritical defocusing nonlinear wave equation.* 2025. — [DOI](https://doi.org/10.1017/fmp.2025.7)
 
 ## 10. Worked Example / Concrete Special Case
 

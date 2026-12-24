@@ -4,10 +4,11 @@ title: "Frankl Conjecture"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Frankl Conjecture (Union-Closed Sets Conjecture)
@@ -97,13 +98,15 @@ The precise mathematical barrier lies in the gap between the analytic limit of $
 
 To cross this boundary, researchers must move beyond the entropy of the union of *two* independent variables $H(X \cup Y)$. The gap represents the mathematical step of effectively analyzing the entropy (or an alternative continuous divergence measure) of higher-order unions $H(X_1 \cup X_2 \dots \cup X_k)$, or abandoning the uniform distribution on $\mathcal{F}$ in favor of heavily weighted, non-uniform distributions that more accurately respect the latent algebraic boundaries of the lattice structure. Bridging this gap requires discovering a new functional inequality on the Boolean hypercube that remains tight under discrete combinatorial mapping.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Active research on the Frankl Conjecture is heavily concentrated at the intersection of discrete probability, functional analysis, and information theory.
 
 - **Non-Uniform Distributions:** Researchers at institutions like Princeton and the Institute for Advanced Study are exploring generalized entropy bounds using non-uniform probability distributions over $\mathcal{F}$. By weighting the sets based on their cardinality (e.g., favoring larger sets), researchers hope to force the optimization bound higher than Sawin's barrier.
 - **Higher-Order Information Inequalities:** Groups are currently attempting to formulate tractable inequalities for $H(X_1 \cup X_2 \cup X_3)$. The algebraic complexity of the binary entropy function expands non-linearly, making the continuous optimization problem for three variables highly resistant to standard calculus of variations. *(frontier — verify: recent preprints suggest computer-assisted proofs evaluating 3-variable entropy expansions yield constants arbitrarily close to 0.40).*
 - **Hypercontractivity on the Boolean Cube:** Exploring the use of Bonami-Beckner type inequalities and Fourier analysis on $\{0,1\}^n$ to bound the variance of functions defined over union-closed families.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Colbert (2025) on *Chain Conditions and Optimal Elements in Generalized Union-Closed Families of Sets* ([DOI](https://doi.org/10.1007/s11083-025-09717-w)); and Hout et al. (2025) on *Some results and conjectures related to Frankl’s union closed conjecture* ([DOI](https://doi.org/10.23952/jano.8.2026.1.02)).
 
 ## 8. Future Work
 
@@ -115,11 +118,13 @@ Leading mathematicians outline several required pathways to fully resolve the co
 
 ## 9. Key References
 
-- **[Foundational]** Poonen, B. *Union-closed families.* Journal of Combinatorial Theory, Series A, 1992.
+- **[Foundational]** Poonen, B. *Union-closed families.* Journal of Combinatorial Theory, Series A, 1992. [DOI](https://doi.org/10.1016/0097-3165(92)90068-6)
 - **[Foundational]** Bruhn, H., & Schaudt, O. *The journey of the union-closed sets conjecture.* Graphs and Combinatorics, 2015. [DOI](https://doi.org/10.1007/s00373-014-1515-0)
-- **[SOTA / Recent]** Gilmer, J. *A constant lower bound for the union-closed sets conjecture.* Bulletin of the American Mathematical Society, 2023.
+- **[SOTA / Recent]** Gilmer, J. *A constant lower bound for the union-closed sets conjecture.* Bulletin of the American Mathematical Society, 2023. [arXiv:2211.09055](https://arxiv.org/abs/2211.09055)
 - **[SOTA / Recent]** Chase, Z. *An improvement of Gilmer's constant for the union-closed sets conjecture.* Mathematical Proceedings of the Cambridge Philosophical Society, 2023.
-- **[SOTA / Recent]** Sawin, W. *An improved lower bound for the union-closed sets conjecture.* arXiv preprint (subsequently peer-reviewed), 2022.
+- **[SOTA / Recent]** Sawin, W. *An improved lower bound for the union-closed sets conjecture.* arXiv preprint (subsequently peer-reviewed), 2022. [arXiv:2211.11504](https://arxiv.org/abs/2211.11504)
+- **[SOTA]** Cory H. Colbert. *Chain Conditions and Optimal Elements in Generalized Union-Closed Families of Sets.* 2025. — [DOI](https://doi.org/10.1007/s11083-025-09717-w)
+- **[SOTA]** Rein van der Hout, Kees Roos. *Some results and conjectures related to Frankl’s union closed conjecture.* 2025. — [DOI](https://doi.org/10.23952/jano.8.2026.1.02)
 
 ## 10. Worked Example / Concrete Special Case
 

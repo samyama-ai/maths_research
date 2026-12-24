@@ -4,10 +4,11 @@ title: "Gromov Bounded Cohomology Conjecture"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Gromov Bounded Cohomology Conjecture
@@ -90,12 +91,14 @@ Proved: a dichotomy in degree $2$ for large classes (hyperbolic, acylindrically 
 
 The precise missing step is an **amplification lemma**: given $0\neq\alpha\in H^n_b(\Gamma;\mathbb{R})$, produce a family $\{\alpha_t\}_{t\in\mathbb{R}}$ of classes with $\|\alpha_t-\alpha_s\|_\infty \ge \varepsilon>0$. In degree 2 this is achieved by perturbing a quasimorphism along independent hyperbolic elements (Brooks/Bestvina–Fujiwara); in degree $\ge3$ nobody knows what to perturb. Equivalently: no cup-product or transfer argument is known that turns one bounded class into infinitely many, because the cup product on $H^*_b$ is norm-non-increasing and frequently kills classes.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 * **Bounded acyclicity as a computational engine.** Monod's lamplighter/commuting-conjugates criterion and its extensions (Fournier-Facio, Löh, Moraschini) now certify vanishing for large families — transformation groups, binate groups, many groups of homeomorphisms. Groups (Regensburg, EPFL, ETH/Zurich, Oxford) are pushing these to *relative* and *coefficient* versions. *(frontier — verify)*
 * **Degree-3 non-vanishing.** Attempts to extend Soma's non-separability from 3-manifold groups to all acylindrically hyperbolic groups, using higher quasi-cocycles (Frigerio–Pozzetti–Sisto). Still open in general. *(frontier — verify)*
 * **Simplicial volume of aspherical manifolds (V2).** Ongoing work relating $\|M\|>0$ to macroscopic scalar curvature and to $\ell^2$-invariants; still open even for aspherical $M$ with hyperbolic-like fundamental groups that are not relatively hyperbolic.
 * **Homeomorphism groups.** Monod–Nariman (Invent. Math. 2023) computed $H^*_b$ for $\mathrm{Homeo}_0(S^1)$ and $\mathrm{Homeo}_0(D^n\,\mathrm{rel}\,\partial)$; the surprising output — genuine non-trivial classes in a transformation group — is being mined for a degree-$\ge3$ amplification mechanism. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kawasaki et al. (2025) on *The space of nonextendable quasimorphisms* ([DOI](https://doi.org/10.2140/agt.2025.25.1169)); and Campagnolo et al. (2026) on *An algebraic criterion for the vanishing of bounded cohomology* ([DOI](https://doi.org/10.1017/s0010437x26102954)).
 
 ## 8. Future Work
 
@@ -106,7 +109,7 @@ The precise missing step is an **amplification lemma**: given $0\neq\alpha\in H^
 
 ## 9. Key References
 
-- **[Foundational]** M. Gromov. *Volume and bounded cohomology.* Publications Mathématiques de l'IHÉS **56** (1982), 5–99.
+- **[Foundational]** M. Gromov. *Volume and bounded cohomology.* Publications Mathématiques de l'IHÉS **56** (1982), 5–99. [DOI](https://doi.org/10.5802/pmihes.3)
 - **[Foundational]** M. Gromov. *Asymptotic invariants of infinite groups.* In: Geometric Group Theory, Vol. 2, LMS Lecture Note Series 182, Cambridge University Press, 1993.
 - **[Foundational]** N. V. Ivanov. *Foundations of the theory of bounded cohomology.* Journal of Soviet Mathematics **37** (1987), 1090–1115. [DOI](https://doi.org/10.1007/bf01086634)
 - **[Foundational]** R. Brooks. *Some remarks on bounded cohomology.* In: Riemann Surfaces and Related Topics, Annals of Mathematics Studies 97, Princeton University Press, 1981, 53–63. [DOI](https://doi.org/10.1515/9781400881550-006)
@@ -117,9 +120,11 @@ The precise missing step is an **amplification lemma**: given $0\neq\alpha\in H^
 - **[SOTA / Recent]** N. Monod, S. Nariman. *Bounded and unbounded cohomology of homeomorphism and diffeomorphism groups.* Inventiones Mathematicae **232** (2023), 1439–1475. [DOI](https://doi.org/10.1007/s00222-023-01181-w)
 - **[Recent]** F. Fournier-Facio, C. Löh, M. Moraschini. *Bounded cohomology and binate groups.* Journal of the Australian Mathematical Society, 2023. [DOI](https://doi.org/10.1017/s1446788722000106)
 - **[Survey]** R. Frigerio. *Bounded Cohomology of Discrete Groups.* Mathematical Surveys and Monographs 227, American Mathematical Society, 2017. [DOI](https://doi.org/10.1090/surv/227)
-- **[Survey]** N. Monod. *An invitation to bounded cohomology.* Proceedings of the ICM Madrid 2006, Vol. II, EMS, 1183–1211.
+- **[Survey]** N. Monod. *An invitation to bounded cohomology.* Proceedings of the ICM Madrid 2006, Vol. II, EMS, 1183–1211. [DOI](https://doi.org/10.4171/022-2/56)
 - **[Background]** N. Monod. *Continuous Bounded Cohomology of Locally Compact Groups.* Lecture Notes in Mathematics 1758, Springer, 2001. [DOI](https://doi.org/10.1007/b80626)
 - **[Background]** T. Soma. *The zero-norm subspace of bounded cohomology.* Commentarii Mathematici Helvetici **72** (1997), 582–592. [DOI](https://doi.org/10.1007/s000140050035)
+- **[SOTA]** Morimichi Kawasaki, Mitsuaki Kimura, et al.. *The space of nonextendable quasimorphisms.* 2025. — [DOI](https://doi.org/10.2140/agt.2025.25.1169)
+- **[SOTA]** Caterina Campagnolo, Francesco Fournier-Facio, et al.. *An algebraic criterion for the vanishing of bounded cohomology.* 2026. — [DOI](https://doi.org/10.1017/s0010437x26102954)
 
 ## 10. Worked Example / Concrete Special Case
 

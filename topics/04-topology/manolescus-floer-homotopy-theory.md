@@ -4,10 +4,11 @@ title: "Manolescu's Floer Homotopy Theory"
 topic: 04-topology
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Manolescu's Floer Homotopy Theory
@@ -102,13 +103,15 @@ Section 4 delivers a spectrum for $b_1=0$ and an unfolded object for $b_1>0$; Se
 3. **Rational shifts.** No construction avoids the $\mathbb{Q}$-valued desuspension; a genuine spectrum requires a canonical model (e.g. via $\mathrm{Pin}(2)$-equivariant Thom spectra of index bundles).
 4. **Beyond Seiberg–Witten.** No instanton Floer spectrum exists at all; the $SU(2)$ setting has no analogue of finite-dimensional approximation.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Abouzaid–Blumberg (Stanford/Columbia, Northwestern)** — *Foundations of Floer homotopy theory* series: flow categories as objects of a stable $\infty$-category, bordism-theoretic framings, module structures over $MU$ and $K(n)$. *(frontier — verify)*
 - **Manolescu, Lin, Stoffregen, Hendricks (Stanford, Tsinghua, Michigan State, Rutgers)** — interplay of $\mathrm{Pin}(2)$-spectra with involutive Heegaard Floer homology and the structure of $\Theta^H_3$; the group is known to contain a $\mathbb{Z}^\infty$ summand (Dai–Hom–Stoffregen–Truong).
 - **Sasahira–Stoffregen** — Seiberg–Witten Floer spectra for $b_1>0$ and their gluing theory. *(frontier — verify)*
 - **Homotopy theorists (Hopkins, Xu, Shi, Behrens)** — equivariant Mahowald invariants and $\mathrm{Pin}(2)$-$KO$ constraints on spin 4-manifold intersection forms; the $\frac{11}{8}$-conjecture remains the target.
 - **Global Kuranishi charts (Abouzaid–McLean–Smith, Rezchikov, Bai–Xu)** — making symplectic Floer theory carry genuine stable-homotopy data.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Sasahira et al. (2025) on *Seiberg–Witten Floer Spectra for b₁ >0* ([DOI](https://doi.org/10.4171/mems/17)); and Dai et al. (2026) on *Lattice homology and Seiberg–Witten Floer spectra* ([DOI](https://doi.org/10.4171/jems/1809)).
 
 ## 8. Future Work
 
@@ -128,11 +131,13 @@ Section 4 delivers a spectrum for $b_1=0$ and an unfolded object for $b_1>0$; Se
 - **[SOTA]** T. Lidman, C. Manolescu. *The equivalence of two Seiberg–Witten Floer homologies.* Astérisque 399 (2018). [DOI](https://doi.org/10.24033/ast.1049)
 - **[SOTA]** F. Lin. *A Morse–Bott approach to monopole Floer homology and the triangulation conjecture.* Memoirs of the AMS 255 (2018), no. 1221. [DOI](https://doi.org/10.1090/memo/1221)
 - **[SOTA]** M. Stoffregen. *Pin(2)-equivariant Seiberg–Witten Floer homology of Seifert fibrations.* Compositio Mathematica 156 (2020), 199–250. [DOI](https://doi.org/10.1112/s0010437x19007620)
-- **[SOTA]** M. J. Hopkins, J. Lin, X. D. Shi, Z. Xu. *Intersection forms of spin 4-manifolds and the Pin(2)-equivariant Mahowald invariant.* arXiv:1812.04052 (2018).
+- **[SOTA]** M. J. Hopkins, J. Lin, X. D. Shi, Z. Xu. *Intersection forms of spin 4-manifolds and the Pin(2)-equivariant Mahowald invariant.* arXiv:1812.04052 (2018). [DOI](https://doi.org/10.1090/cams/4)
 - **[SOTA]** M. Abouzaid, A. J. Blumberg. *Arnold conjecture and Morava K-theory.* arXiv:2103.01507 (2021).
 - **[Classical]** D. E. Galewski, R. J. Stern. *Classification of simplicial triangulations of topological manifolds.* Annals of Mathematics 111 (1980), 1–34. [DOI](https://doi.org/10.2307/1971215)
 - **[Survey]** C. Manolescu. *Homology cobordism and triangulations.* Proceedings of the ICM 2018, Rio de Janeiro, Vol. II, 1175–1191. [DOI](https://doi.org/10.1142/9789813272880_0092)
 - **[Survey]** R. L. Cohen. *Floer homotopy theory, realizing chain complexes by module spectra.* Contemporary Mathematics 519, AMS, 2010.
+- **[SOTA]** Hirofumi Sasahira, Matthew Stoffregen. *Seiberg–Witten Floer Spectra for b₁ >0.* 2025. — [DOI](https://doi.org/10.4171/mems/17)
+- **[SOTA]** Irving Dai, Hirofumi Sasahira, Matthew Stoffregen. *Lattice homology and Seiberg–Witten Floer spectra.* 2026. — [DOI](https://doi.org/10.4171/jems/1809)
 
 ## 10. Worked Example / Concrete Special Case
 

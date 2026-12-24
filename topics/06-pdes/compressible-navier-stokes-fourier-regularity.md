@@ -4,10 +4,11 @@ title: "Compressible Navier-Stokes-Fourier Regularity"
 topic: 06-pdes
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Compressible Navier-Stokes-Fourier Regularity
@@ -93,13 +94,15 @@ Two precise boundaries:
 
 2. **Weak theory.** Proven: global variational solutions for $\kappa(\theta)\sim\theta^3$, $\mu(\theta)\sim(1+\theta)$. Needed: the same for constant $\kappa,\mu$ and $p = R\rho\theta$. The missing step is an a priori bound placing $\theta$ in a space where $\rho\theta$ converges weakly to the right limit — no known estimate yields $\theta\in L^\infty_tL^q$ with $q$ large enough.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Feireisl, Novotný and collaborators (Prague, Toulon)** continue the weak/dissipative-solution program: measure-valued and dissipative solutions, weak–strong uniqueness in the class of finite-energy weak solutions, and semiflow selection.
 - **Convex integration for compressible flows.** Chiodaroli, De Lellis and Kreml (2015) proved non-uniqueness of admissible weak solutions for isentropic Euler; Feireisl and coauthors have extended ill-posedness constructions toward the viscous setting. Consensus direction: the *weak* theory for full NSF may be non-unique even if global existence holds. *(frontier — verify)*
 - **Post-implosion analysis.** Extending MRRS to the full NSF system with heat conduction, and determining whether the implosion is stable, are active. Reported extensions to non-radial data and to wider exponent ranges circulate as preprints. *(frontier — verify)*
 - **Critical-regularity well-posedness.** Danchin, Haspot, Xu and collaborators push hybrid Besov frameworks and low-Mach-number limits; vacuum in critical spaces remains open.
 - **Degenerate viscosity.** The Bresch–Desjardins entropy line (Vasseur, Yu, Li, Xin) continues, now aimed at $\mu(\rho)=\rho^\alpha$ for $\alpha$ ranges beyond $\alpha=1$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Wen (2025) on *Global wellposedness of compressible Navier-Stokes equations with vacuum and smallness on scaling invariant quantity in R 3* ([DOI](https://doi.org/10.1016/j.aim.2025.110628)); and Cao et al. (2024) on *Global spherically symmetric solutions to degenerate compressible Navier-Stokes equations with large data and far field vacuum* ([DOI](https://doi.org/10.1007/s00526-024-02835-0)).
 
 ## 8. Future Work
 
@@ -121,8 +124,10 @@ Two precise boundaries:
 - **[SOTA / Recent]** D. Bresch, P.-E. Jabin. *Global existence of weak solutions for compressible Navier–Stokes equations: thermodynamically unstable pressure and anisotropic viscous stress tensor.* Annals of Mathematics 188(2), 2018. [DOI](https://doi.org/10.4007/annals.2018.188.2.4)
 - **[SOTA / Recent]** A. Vasseur, C. Yu. *Existence of global weak solutions for 3D degenerate compressible Navier–Stokes equations.* Inventiones Mathematicae 206, 2016. [DOI](https://doi.org/10.1007/s00222-016-0666-4)
 - **[SOTA / Recent]** X. Huang, J. Li, Z. Xin. *Global well-posedness of classical solutions with large oscillations and vacuum to the three-dimensional isentropic compressible Navier–Stokes equations.* Communications on Pure and Applied Mathematics 65, 2012. [DOI](https://doi.org/10.1002/cpa.21382)
-- **[Survey]** E. Feireisl, A. Novotný. *Singular Limits in Thermodynamics of Viscous Fluids.* Birkhäuser, 2nd ed., 2017.
+- **[Survey]** E. Feireisl, A. Novotný. *Singular Limits in Thermodynamics of Viscous Fluids.* Birkhäuser, 2nd ed., 2017. [DOI](https://doi.org/10.1007/978-3-319-63781-5)
 - **[Survey]** A. Novotný, I. Straškraba. *Introduction to the Mathematical Theory of Compressible Flow.* Oxford University Press, 2004. [DOI](https://doi.org/10.1093/oso/9780198530848.001.0001)
+- **[SOTA]** Huanyao Wen. *Global wellposedness of compressible Navier-Stokes equations with vacuum and smallness on scaling invariant quantity in R 3.* 2025. — [DOI](https://doi.org/10.1016/j.aim.2025.110628)
+- **[SOTA]** Yue Ping Cao, Hao Li, Shengguo Zhu. *Global spherically symmetric solutions to degenerate compressible Navier-Stokes equations with large data and far field vacuum.* 2024. — [DOI](https://doi.org/10.1007/s00526-024-02835-0)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Legendre's Conjecture"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Legendre's Conjecture
@@ -103,7 +104,7 @@ Leading mathematicians suggest several long-term strategic pathways:
 - **[Foundational]** Cramér, H. "Some theorems concerning prime numbers." *Arkiv för Matematik, Astronomi och Fysik*, 15 (1920): 1-33.
 - **[SOTA / Recent]** Baker, R. C., Harman, G., and Pintz, J. "The difference between consecutive primes, II." *Proceedings of the London Mathematical Society*, 83(3) (2001): 532-562.
 - **[Partial Results]** Chen, J. R. "On the distribution of almost primes in an interval." *Science Sinica*, 18 (1975): 611-627.
-- **[Survey]** Iwaniec, H., & Kowalski, E. *Analytic Number Theory*. American Mathematical Society Colloquium Publications, Vol. 53, 2004.
+- **[Survey]** Iwaniec, H., & Kowalski, E. *Analytic Number Theory*. American Mathematical Society Colloquium Publications, Vol. 53, 2004. [DOI](https://doi.org/10.1090/coll/053)
 
 ## 10. Worked Example / Concrete Special Case
 

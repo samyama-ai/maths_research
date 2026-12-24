@@ -4,10 +4,11 @@ title: "Ooguri-Vafa Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Ooguri-Vafa Conjecture
@@ -85,13 +86,15 @@ Statement (B) is a theorem (Liu–Peng). Statement (A) is a theorem only for the
 
 Concretely: bridge from "the numbers are integers" to "the integers are dimensions of BPS Hilbert spaces / counts of embedded curves". The skein-valued theory of Ekholm–Shende is the leading candidate to close it, but transporting a skein-valued count back to a numerical BPS degeneracy with the OV multiple-cover kernel is not yet done for a general knot.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Skein-valued curve counting** (Ekholm, Shende, and collaborators; Uppsala/Berkeley–Harvard orbit): counts of holomorphic curves with boundary valued in the HOMFLY skein module of $L$, avoiding wall-crossing by absorbing bubbling into skein relations. Extensions to toric branes, the resolved conifold with several branes, and to the recursion/quantum-$A$-polynomial picture. *(frontier — verify)* recent work claims a skein-valued proof of the geometric half for conormals of general knots via SFT stretching.
 - **Stable pairs and Hilbert schemes of singular curves** (Diaconescu, Shende, Maulik, Oblomkov, Rasmussen): pushing the algebraic-knot proof toward all knots by degenerating to singular Lagrangian cycles.
 - **Refined/categorified OV** (Gukov, Nawata, Aganagic): $N_{\vec\mu,g,Q}$ as Poincaré characteristics of HOMFLY-PT homology; the refined LMOV integrality with a second grading is checked but unproven in general. *(frontier — verify)*
 - **Knot contact homology / augmentation varieties** (Ng, Ekholm, Aganagic, Vafa): $Q$-deformed $A$-polynomials as the classical limit of the recursion satisfied by $\{W_{(n)}\}_{n\ge0}$.
 - **Quiver correspondence** (Kucharski, Reineke, Stošić, Sułkowski): knots-quivers correspondence expressing $\hat f_{\vec\mu}$ via motivic Donaldson–Thomas invariants of a symmetric quiver, giving an independent route to integrality and, for many knots, to positivity of the BPS counts.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ekholm et al. (2025) on *Colored HOMFLYPT counts holomorphic curves* ([DOI](https://doi.org/10.1073/pnas.2510118122)); and Ekholm et al. (2025) on *Skein recursion for holomorphic curves and invariants of the unknot* ([DOI](https://doi.org/10.5802/crmath.754)).
 
 ## 8. Future Work
 
@@ -113,10 +116,12 @@ Concretely: bridge from "the numbers are integers" to "the integers are dimensio
 - **[SOTA]** D.-E. Diaconescu, V. Shende, C. Vafa. *Large $N$ duality, Lagrangian cycles, and algebraic knots.* Communications in Mathematical Physics **319** (2013), 813–863. arXiv:1111.6533. [DOI](https://doi.org/10.1007/s00220-012-1563-3)
 - **[SOTA]** D. Maulik. *Stable pairs and the HOMFLY polynomial.* Inventiones Mathematicae **204** (2016), 787–831. arXiv:1210.6323. [DOI](https://doi.org/10.1007/s00222-015-0624-6)
 - **[SOTA]** A. Oblomkov, V. Shende. *The Hilbert scheme of a plane curve singularity and the HOMFLY polynomial of its link.* Duke Mathematical Journal **161** (2012), 1277–1303. [DOI](https://doi.org/10.1215/00127094-1593281)
-- **[SOTA]** T. Ekholm, V. Shende. *Skeins on branes.* arXiv:1901.08027 (2019).
+- **[SOTA]** T. Ekholm, V. Shende. *Skeins on branes.* arXiv:1901.08027 (2019). [DOI](https://doi.org/10.5802/pmihes.30)
 - **[SOTA]** M. Aganagic, T. Ekholm, L. Ng, C. Vafa. *Topological strings, D-model, and knot contact homology.* Advances in Theoretical and Mathematical Physics **18** (2014), 827–956. [DOI](https://doi.org/10.4310/atmp.2014.v18.n4.a3)
-- **[Survey]** M. Mariño. *Chern–Simons Theory, Matrix Models, and Topological Strings.* International Series of Monographs on Physics 131, Oxford University Press, 2005.
+- **[Survey]** M. Mariño. *Chern–Simons Theory, Matrix Models, and Topological Strings.* International Series of Monographs on Physics 131, Oxford University Press, 2005. [DOI](https://doi.org/10.1093/acprof:oso/9780198568490.001.0001)
 - **[Survey]** P. Kucharski, M. Reineke, M. Stošić, P. Sułkowski. *BPS states, knots and quivers.* Physical Review D **96** (2017), 121902. [DOI](https://doi.org/10.1103/physrevd.96.121902)
+- **[SOTA]** Tobias Ekholm, Vivek V. Shende. *Colored HOMFLYPT counts holomorphic curves.* 2025. — [DOI](https://doi.org/10.1073/pnas.2510118122)
+- **[SOTA]** Tobias Ekholm, Vivek V. Shende. *Skein recursion for holomorphic curves and invariants of the unknot.* 2025. — [DOI](https://doi.org/10.5802/crmath.754)
 
 ## 10. Worked Example / Concrete Special Case
 

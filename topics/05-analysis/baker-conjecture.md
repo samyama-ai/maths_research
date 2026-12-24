@@ -4,10 +4,11 @@ title: "Baker Conjecture"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Baker Conjecture
@@ -97,12 +98,14 @@ $$m(r_n,f)\ \ge\ r_{n+1}\quad\text{and}\quad r_{n+1}\ \ge\ 2r_n ,$$
 
 so that the circles $|z|=r_n$ map to curves surrounding $|z|=r_{n+1}$, generating nested loops in $J(f)$. Wiman–Barry gives $m(r)$ large on a density-positive radius set; what is missing is the *self-consistency* of that set under the map $r\mapsto m(r)$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Open University school (Rippon, Stallard) and Nottingham (Nicks).** Extending the real-zeros method to zeros in a sector $|\arg z-\pi|\le\theta$, and to functions with zeros of finite "angular density"; the minimum-modulus machinery in Nicks–Rippon–Stallard is the template *(frontier — verify)*.
 - **Liverpool/Manchester (Rempe, Sixsmith, Waterman, Martí-Pete).** After the disproof of the strong Eremenko conjecture by Martí-Pete, Rempe and Waterman (wandering Lakes of Wada, maverick points), attention has turned to whether analogous approximation-theoretic constructions can be pushed below order $1/2$. Current consensus is that they cannot, which is taken as evidence *for* Baker's conjecture *(frontier — verify)*.
 - **Potential-theoretic approaches.** Recasting the problem for $\delta$-subharmonic $\log|f|$ and using Baernstein star-function / Beurling–Kjellberg estimates to obtain radii sequences adapted to the orbit scales.
 - **Spider's-web classification.** Ongoing work catalogues which growth classes force $A_R(f)$, $I(f)$ or $J(f)$ to be spiders' webs (Osborne, Sixsmith), sharpening exactly where the mechanism of §2 stops.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bergweiler et al. (2025) on *The Escaping Set in Transcendental Dynamics* ([DOI](https://doi.org/10.1365/s13291-025-00300-1)).
 
 ## 8. Future Work
 
@@ -126,6 +129,7 @@ so that the circles $|z|=r_n$ map to curves surrounding $|z|=r_{n+1}$, generatin
 - **[Related]** D. J. Sixsmith. *Entire functions for which the escaping set is a spider's web.* Mathematical Proceedings of the Cambridge Philosophical Society 151 (2011), 551–571. [DOI](https://doi.org/10.1017/s0305004111000582)
 - **[Survey]** W. Bergweiler. *Iteration of meromorphic functions.* Bulletin of the American Mathematical Society 29 (1993), 151–188. [DOI](https://doi.org/10.1090/s0273-0979-1993-00432-4)
 - **[Survey]** A. Hinkkanen. *Entire functions with no unbounded Fatou components.* In: *Complex Analysis and Dynamical Systems II*, Contemporary Mathematics 382, AMS, 2005, 217–226. [DOI](https://doi.org/10.1090/conm/382/07061)
+- **[SOTA]** Walter Bergweiler, Lasse Rempe. *The Escaping Set in Transcendental Dynamics.* 2025. — [DOI](https://doi.org/10.1365/s13291-025-00300-1)
 
 ## 10. Worked Example / Concrete Special Case
 

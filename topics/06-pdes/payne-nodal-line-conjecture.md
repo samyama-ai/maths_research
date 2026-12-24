@@ -4,10 +4,11 @@ title: "Payne Nodal Line Conjecture"
 topic: 06-pdes
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Payne Nodal Line Conjecture
@@ -92,12 +93,14 @@ $$\{\text{convex}\}\ \subsetneq\ \{\text{simply connected}\subset\mathbb{R}^2\}\
 
 To settle it one must either (a) replace each hole in a known counterexample by a thin channel joining it to $\partial\Omega$, and prove the eigenvalue ordering $\lambda_2<\lambda_3$ survives the channel perturbation with the nodal set still closed — the channel width must be small enough not to reorder the spectrum but the domain must stay open and connected; or (b) prove that simple connectivity alone implies the nodal set touches $\partial\Omega$, which would need a topological argument for $u_2$ with no convexity input — none is known. Route (a) is what recent computer-assisted work pursues.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Validated numerics for eigenvalue problems.** Dahne and Gómez-Serrano (Uppsala/Brown/Barcelona) develop rigorous enclosures via the method of particular solutions with interval arithmetic, applied to nodal-line and $\lambda_2/\lambda_3$ separation questions. A **simply connected counterexample** obtained by converting holes into slits/channels has been announced by this school *(frontier — verify)*; the multiply connected 6-hole result is published and settled.
 - **Nodal geometry schools** (Logunov, Malinnikova, Nadirashvili, Steinerberger) study nodal set measure and structure; techniques (doubling indices, frequency functions) give $\mathcal{H}^{n-1}$ bounds but do not see boundary contact.
 - **Sharp constants and shape optimisation** groups (Bucur, Freitas, Henrot, van den Berg) treat related $\lambda_2$ optimisation and the hot-spots conjecture, whose obstacle-based counterexamples (Burdzy–Werner 1999; Burdzy 2005) are structurally analogous.
 - **Discrete/graph analogues** (Bandeira, Bıyıkoğlu, Lefèvre) test how much of the two-nodal-domain rigidity is combinatorial.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Mukherjee et al. (2025) on *On the effects of small perturbation on low energy Laplace eigenfunctions* ([DOI](https://doi.org/10.4171/jst/570)); and Bogosel et al. (2026) on *Polygonal Faber–Krahn inequality: Local minimality via validated computing* ([DOI](https://doi.org/10.1142/s0219199726500744)).
 
 ## 8. Future Work
 
@@ -109,19 +112,21 @@ To settle it one must either (a) replace each hole in a known counterexample by 
 
 ## 9. Key References
 
-- **[Foundational]** L. E. Payne. *Isoperimetric inequalities and their applications.* SIAM Review 9(3):453–488, 1967.
-- **[Foundational]** L. E. Payne. *On two conjectures in the fixed membrane eigenvalue problem.* Zeitschrift für angewandte Mathematik und Physik (ZAMP) 24:721–729, 1973.
-- **[Foundational]** S. Y. Cheng. *Eigenfunctions and nodal sets.* Commentarii Mathematici Helvetici 51:43–55, 1976.
+- **[Foundational]** L. E. Payne. *Isoperimetric inequalities and their applications.* SIAM Review 9(3):453–488, 1967. [DOI](https://doi.org/10.1137/1009070)
+- **[Foundational]** L. E. Payne. *On two conjectures in the fixed membrane eigenvalue problem.* Zeitschrift für angewandte Mathematik und Physik (ZAMP) 24:721–729, 1973. [DOI](https://doi.org/10.1007/bf01597076)
+- **[Foundational]** S. Y. Cheng. *Eigenfunctions and nodal sets.* Commentarii Mathematici Helvetici 51:43–55, 1976. [DOI](https://doi.org/10.1007/bf02568142)
 - **[Key positive result]** A. D. Melas. *On the nodal line of the second eigenfunction of the Laplacian in $\mathbb{R}^2$.* Journal of Differential Geometry 35(1):255–263, 1992.
-- **[Key positive result]** G. Alessandrini. *Nodal lines of eigenfunctions of the fixed membrane problem in general convex domains.* Commentarii Mathematici Helvetici 69:142–154, 1994.
+- **[Key positive result]** G. Alessandrini. *Nodal lines of eigenfunctions of the fixed membrane problem in general convex domains.* Commentarii Mathematici Helvetici 69:142–154, 1994. [DOI](https://doi.org/10.1007/bf02564478)
 - **[Key positive result]** C.-S. Lin. *On the second eigenfunctions of the Laplacian in $\mathbb{R}^2$.* Communications in Mathematical Physics 111:161–166, 1987.
 - **[Counterexample]** M. Hoffmann-Ostenhof, T. Hoffmann-Ostenhof, N. Nadirashvili. *The nodal line of the second eigenfunction of the Laplacian in $\mathbb{R}^2$ can be closed.* Duke Mathematical Journal 90(3):631–640, 1997.
 - **[Counterexample]** S. Fournais. *The nodal surface of the second eigenfunction of the Laplacian in $\mathbb{R}^D$ can be closed.* Journal of Differential Equations 173(1):145–159, 2001.
-- **[SOTA / Recent]** J. Dahne, J. Gómez-Serrano, K. Hou. *A counterexample to Payne's nodal line conjecture with few holes.* Communications in Nonlinear Science and Numerical Simulation 103:105957, 2021.
+- **[SOTA / Recent]** J. Dahne, J. Gómez-Serrano, K. Hou. *A counterexample to Payne's nodal line conjecture with few holes.* Communications in Nonlinear Science and Numerical Simulation 103:105957, 2021. [DOI](https://doi.org/10.1016/j.cnsns.2021.105957)
 - **[Thin domains]** D. Grieser, D. Jerison. *Asymptotics of the first nodal line of a convex domain.* Inventiones Mathematicae 125:197–219, 1996.
 - **[Thin domains]** D. Jerison. *The diameter of the first nodal line of a convex domain.* Annals of Mathematics 141(1):1–33, 1995.
-- **[Survey]** A. Henrot. *Extremum Problems for Eigenvalues of Elliptic Operators.* Birkhäuser, Frontiers in Mathematics, 2006.
-- **[Survey]** P. Bérard, B. Helffer. *Nodal sets of eigenfunctions, Antonie Stern's results revisited.* Séminaire de Théorie Spectrale et Géométrie, Grenoble, 2014–2015.
+- **[Survey]** A. Henrot. *Extremum Problems for Eigenvalues of Elliptic Operators.* Birkhäuser, Frontiers in Mathematics, 2006. [DOI](https://doi.org/10.1007/3-7643-7706-2)
+- **[Survey]** P. Bérard, B. Helffer. *Nodal sets of eigenfunctions, Antonie Stern's results revisited.* Séminaire de Théorie Spectrale et Géométrie, Grenoble, 2014–2015. [DOI](https://doi.org/10.5802/tsg.302)
+- **[SOTA]** Mayukh Mukherjee, Soumyajit Saha. *On the effects of small perturbation on low energy Laplace eigenfunctions.* 2025. — [DOI](https://doi.org/10.4171/jst/570)
+- **[SOTA]** Beniamin Bogosel, Dorin Bucur. *Polygonal Faber–Krahn inequality: Local minimality via validated computing.* 2026. — [DOI](https://doi.org/10.1142/s0219199726500744)
 
 ## 10. Worked Example / Concrete Special Case
 

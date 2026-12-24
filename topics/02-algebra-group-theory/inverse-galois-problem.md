@@ -4,10 +4,11 @@ title: "Inverse Galois Problem"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Inverse Galois Problem
@@ -90,13 +91,15 @@ Proven: all solvable groups; all symmetric/alternating groups; all groups admitt
 
 Missing: a mechanism that produces a $\mathbb{Q}$-rational point on $\mathcal{H}_r(G,\mathbf{C})$ for an *arbitrary* finite simple group $G$ — equivalently, a way to descend the Riemann-existence cover from $\mathbb{C}$ to $\mathbb{Q}$ without the accidental uniqueness that rigidity supplies. Concretely: by the classification of finite simple groups plus solvability of embedding problems in favourable cases, it would suffice to realize (regularly, with GAR property) every finite simple group. The smallest sharp instance of the gap is $M_{23}$: a sporadic group of order $10{,}200{,}960$ whose character table admits no rigid rational triple, and for which no realization over $\mathbb{Q}$ is known.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Hurwitz-space homological stability.** Ellenberg–Venkatesh–Westerland's stability theorem for Hurwitz spaces over $\mathbb{F}_q(t)$ has been extended by Landesman–Levy to non-splitting components, giving counts of $G$-extensions of $\mathbb{F}_q(t)$ for $q$ large. *(frontier — verify)* Transfer of these function-field counts to $\mathbb{Q}$ remains conjectural.
 - **Automorphic and modular constructions.** Groups $\mathrm{PSp}_{2n}(\mathbb{F}_\ell)$, $\mathrm{G}_2(\mathbb{F}_\ell)$, and other Lie-type groups are realized by proving large-image results for residual Galois representations attached to automorphic forms (Wiese, Dieulefait, Arias-de-Reyna, and collaborators, Barcelona/Luxembourg).
 - **Explicit descent and $M_{23}$.** Computational group theory groups (Kassel/Malle school; Klüners at Paderborn) continue to search braid orbits and higher-genus Hurwitz components for $M_{23}$; no accepted realization exists.
 - **Counting and Malle's conjecture.** Malle's asymptotic $N(\mathbb{Q},G;X) \sim c\,X^{a(G)}(\log X)^{b(G)-1}$ is a quantitative refinement; Klüners' 2005 counterexample ($G = C_3\wr C_2$) shows the $\log$ exponent needs correction. Work of Bhargava-school authors on $S_n$ for $n\le 5$ (and recent $n=6$ progress) *(frontier — verify)* bears on the density side.
 - **Field arithmetic.** Shafarevich's conjecture on $\mathrm{Gal}(\overline{\mathbb{Q}}/\mathbb{Q}^{\mathrm{ab}})$ and Fried–Jarden's theory of PAC fields continue as the structural route (Jarden, Haran, Pop).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Wittenberg (2025) on *Around the inverse Galois problem* ([DOI](https://doi.org/10.1090/pcms/029/08)); and Liu et al. (2024) on *A predicted distribution for Galois groups of maximal unramified extensions* ([DOI](https://doi.org/10.1007/s00222-024-01257-1)).
 
 ## 8. Future Work
 
@@ -113,19 +116,21 @@ Missing: a mechanism that produces a $\mathbb{Q}$-rational point on $\mathcal{H}
 - **[Foundational]** G. V. Belyi. *On Galois extensions of a maximal cyclotomic field.* Izvestiya Akad. Nauk SSSR Ser. Mat. **43** (1979), 267–276. [DOI](https://doi.org/10.1070/im1980v014n02abeh001096)
 - **[Foundational]** J. G. Thompson. *Some finite groups which appear as $\mathrm{Gal}(L/K)$, where $K \subseteq \mathbb{Q}(\mu_n)$.* Journal of Algebra **89** (1984), 437–499.
 - **[Foundational]** K.-y. Shih. *On the construction of Galois extensions of function fields and number fields.* Mathematische Annalen **207** (1974), 99–120. [DOI](https://doi.org/10.1007/bf01362150)
-- **[Survey]** J.-P. Serre. *Topics in Galois Theory.* Jones and Bartlett, 1992 (2nd ed., A K Peters, 2008).
+- **[Survey]** J.-P. Serre. *Topics in Galois Theory.* Jones and Bartlett, 1992 (2nd ed., A K Peters, 2008). [DOI](https://doi.org/10.1201/b10588)
 - **[Survey]** G. Malle and B. H. Matzat. *Inverse Galois Theory.* Springer Monographs in Mathematics, 1999; 2nd edition, Springer, 2018. [DOI](https://doi.org/10.1007/978-3-662-12123-8)
-- **[Survey]** H. Völklein. *Groups as Galois Groups: An Introduction.* Cambridge Studies in Advanced Mathematics 53, Cambridge University Press, 1996.
-- **[Survey]** M. D. Fried and M. Jarden. *Field Arithmetic.* Ergebnisse der Mathematik, 3rd edition, Springer, 2008.
+- **[Survey]** H. Völklein. *Groups as Galois Groups: An Introduction.* Cambridge Studies in Advanced Mathematics 53, Cambridge University Press, 1996. [DOI](https://doi.org/10.1017/cbo9780511471117)
+- **[Survey]** M. D. Fried and M. Jarden. *Field Arithmetic.* Ergebnisse der Mathematik, 3rd edition, Springer, 2008. [DOI](https://doi.org/10.1007/978-3-540-77270-5)
 - **[SOTA]** M. Raynaud. *Revêtements de la droite affine en caractéristique $p>0$ et conjecture d'Abhyankar.* Inventiones Mathematicae **116** (1994), 425–462.
 - **[SOTA]** D. Harbater. *Abhyankar's conjecture on Galois groups over curves.* Inventiones Mathematicae **117** (1994), 1–25. [DOI](https://doi.org/10.1007/bf01232232)
 - **[SOTA]** F. Pop. *Étale Galois covers of affine smooth curves.* Inventiones Mathematicae **120** (1995), 555–578. [DOI](https://doi.org/10.1007/bf01241142)
 - **[SOTA]** M. D. Fried and H. Völklein. *The inverse Galois problem and rational points on moduli spaces.* Mathematische Annalen **290** (1991), 771–800. [DOI](https://doi.org/10.1007/bf01459271)
 - **[SOTA]** C. Khare, M. Larsen and G. Savin. *Functoriality and the inverse Galois problem.* Compositio Mathematica **144** (2008), 541–564. [DOI](https://doi.org/10.1112/s0010437x07003284)
-- **[SOTA]** L. Dieulefait and G. Wiese. *On modular forms and the inverse Galois problem.* Transactions of the American Mathematical Society **363** (2011), 4569–4584.
+- **[SOTA]** L. Dieulefait and G. Wiese. *On modular forms and the inverse Galois problem.* Transactions of the American Mathematical Society **363** (2011), 4569–4584. [DOI](https://doi.org/10.1090/s0002-9947-2011-05477-2)
 - **[SOTA]** J. S. Ellenberg, A. Venkatesh and C. Westerland. *Homological stability for Hurwitz spaces and the Cohen–Lenstra conjecture over function fields.* Annals of Mathematics **183** (2016), 729–786. [DOI](https://doi.org/10.4007/annals.2016.183.3.1)
 - **[Computational]** J. Klüners and G. Malle. *A database for field extensions of the rationals.* LMS Journal of Computation and Mathematics **4** (2001), 182–196. [DOI](https://doi.org/10.1112/s1461157000000851)
 - **[Computational]** J. Klüners. *A counterexample to Malle's conjecture on the asymptotics of discriminants.* Comptes Rendus Mathématique, Académie des Sciences Paris **340** (2005), 411–414.
+- **[SOTA]** Olivier Wittenberg. *Around the inverse Galois problem.* 2025. — [DOI](https://doi.org/10.1090/pcms/029/08)
+- **[SOTA]** Yuan Liu, Melanie Matchett Wood, David Zureick-Brown. *A predicted distribution for Galois groups of maximal unramified extensions.* 2024. — [DOI](https://doi.org/10.1007/s00222-024-01257-1)
 
 ## 10. Worked Example / Concrete Special Case
 

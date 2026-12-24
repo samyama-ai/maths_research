@@ -4,10 +4,11 @@ title: "Definability of the Jump Operator"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Definability of the Jump Operator
@@ -95,10 +96,10 @@ Leading theoreticians have outlined specific research pathways to traverse the d
 
 ## 9. Key References
 
-- **[Foundational]** Shore, R. A., & Slaman, T. A. *Defining the Turing jump.* Mathematical Research Letters, 6(5-6), 711-722, 1999.
-- **[Foundational]** Cooper, S. B. *The Jump is Definable in the Structure of the Degrees of Unsolvability.* Bulletin of the American Mathematical Society, 23(1), 151-158, 1990.
-- **[Survey]** Nies, A. *Computability and Randomness.* Oxford University Press, 2009.
-- **[SOTA / Recent]** Downey, R., & Hirschfeldt, D. R. *Algorithmic Randomness and Complexity.* Springer, 2010.
+- **[Foundational]** Shore, R. A., & Slaman, T. A. *Defining the Turing jump.* Mathematical Research Letters, 6(5-6), 711-722, 1999. [DOI](https://doi.org/10.4310/mrl.1999.v6.n6.a10)
+- **[Foundational]** Cooper, S. B. *The Jump is Definable in the Structure of the Degrees of Unsolvability.* Bulletin of the American Mathematical Society, 23(1), 151-158, 1990. [DOI](https://doi.org/10.1090/s0273-0979-1990-15923-3)
+- **[Survey]** Nies, A. *Computability and Randomness.* Oxford University Press, 2009. [DOI](https://doi.org/10.1093/acprof:oso/9780199230761.001.0001)
+- **[SOTA / Recent]** Downey, R., & Hirschfeldt, D. R. *Algorithmic Randomness and Complexity.* Springer, 2010. [DOI](https://doi.org/10.1007/978-0-387-68441-3)
 
 ## 10. Worked Example / Concrete Special Case
 

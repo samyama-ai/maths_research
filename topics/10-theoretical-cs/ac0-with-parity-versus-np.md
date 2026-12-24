@@ -4,10 +4,11 @@ title: "AC0 with Parity versus NP"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # AC0 with Parity versus NP
@@ -102,18 +103,18 @@ The exact missing step is a hardness measure $\mu$ for Boolean functions with al
 ## 9. Key References
 
 - **[Foundational]** A. A. Razborov. *Lower bounds on the size of bounded depth circuits over a complete basis with logical addition.* Mathematical Notes of the Academy of Sciences of the USSR, 41(4):333–338, 1987.
-- **[Foundational]** R. Smolensky. *Algebraic methods in the theory of lower bounds for Boolean circuit complexity.* STOC 1987, pp. 77–82.
+- **[Foundational]** R. Smolensky. *Algebraic methods in the theory of lower bounds for Boolean circuit complexity.* STOC 1987, pp. 77–82. [DOI](https://doi.org/10.1145/28395.28404)
 - **[Foundational]** R. Smolensky. *On representations by low-degree polynomials.* FOCS 1993, pp. 130–138.
-- **[Foundational]** J. Håstad. *Almost optimal lower bounds for small depth circuits.* STOC 1986, pp. 6–20.
-- **[Barrier]** A. A. Razborov, S. Rudich. *Natural proofs.* Journal of Computer and System Sciences, 55(1):24–35, 1997.
-- **[Foundational]** A. Hajnal, W. Maass, P. Pudlák, M. Szegedy, G. Turán. *Threshold circuits of bounded depth.* Journal of Computer and System Sciences, 46(2):129–154, 1993.
-- **[SOTA / Recent]** R. Williams. *Nonuniform ACC circuit lower bounds.* Journal of the ACM, 61(1):2, 2014.
-- **[SOTA / Recent]** C. D. Murray, R. R. Williams. *Circuit lower bounds for nondeterministic quasi-polytime: an easy witness lemma for NP and NQP.* STOC 2018, pp. 890–901.
-- **[SOTA / Recent]** L. Chen, H. Ren. *Strong average-case circuit lower bounds from nontrivial derandomization.* STOC 2020, pp. 1327–1334.
-- **[SOTA / Recent]** I. C. Oliveira, R. Santhanam, S. Srinivasan. *Parity helps to compute Majority.* CCC 2019, LIPIcs vol. 137, pp. 23:1–23:17.
+- **[Foundational]** J. Håstad. *Almost optimal lower bounds for small depth circuits.* STOC 1986, pp. 6–20. [DOI](https://doi.org/10.1145/12130.12132)
+- **[Barrier]** A. A. Razborov, S. Rudich. *Natural proofs.* Journal of Computer and System Sciences, 55(1):24–35, 1997. [DOI](https://doi.org/10.1006/jcss.1997.1494)
+- **[Foundational]** A. Hajnal, W. Maass, P. Pudlák, M. Szegedy, G. Turán. *Threshold circuits of bounded depth.* Journal of Computer and System Sciences, 46(2):129–154, 1993. [DOI](https://doi.org/10.1016/0022-0000(93)90001-d)
+- **[SOTA / Recent]** R. Williams. *Nonuniform ACC circuit lower bounds.* Journal of the ACM, 61(1):2, 2014. [DOI](https://doi.org/10.1145/2559903)
+- **[SOTA / Recent]** C. D. Murray, R. R. Williams. *Circuit lower bounds for nondeterministic quasi-polytime: an easy witness lemma for NP and NQP.* STOC 2018, pp. 890–901. [DOI](https://doi.org/10.1145/3188745.3188910)
+- **[SOTA / Recent]** L. Chen, H. Ren. *Strong average-case circuit lower bounds from nontrivial derandomization.* STOC 2020, pp. 1327–1334. [DOI](https://doi.org/10.1137/20m1364886)
+- **[SOTA / Recent]** I. C. Oliveira, R. Santhanam, S. Srinivasan. *Parity helps to compute Majority.* CCC 2019, LIPIcs vol. 137, pp. 23:1–23:17. [DOI](https://doi.org/10.4230/lipics.ccc.2019.23)
 - **[SOTA / Recent]** S. Kopparty, S. Srinivasan. *Certifying polynomials for $\mathrm{AC}^0[\oplus]$ circuits, with applications to lower bounds and circuit compression.* Theory of Computing, 14(12):1–24, 2018.
-- **[SOTA / Recent]** R. A. Servedio, L.-Y. Tan. *Improved pseudorandom generators from pseudorandom multi-switching lemmas.* RANDOM 2019, LIPIcs vol. 145, pp. 45:1–45:23.
-- **[Survey]** E. Viola. *On the power of small-depth computation.* Foundations and Trends in Theoretical Computer Science, 5(1):1–72, 2009.
+- **[SOTA / Recent]** R. A. Servedio, L.-Y. Tan. *Improved pseudorandom generators from pseudorandom multi-switching lemmas.* RANDOM 2019, LIPIcs vol. 145, pp. 45:1–45:23. [DOI](https://doi.org/10.4230/lipics.approx-random.2019.45)
+- **[Survey]** E. Viola. *On the power of small-depth computation.* Foundations and Trends in Theoretical Computer Science, 5(1):1–72, 2009. [DOI](https://doi.org/10.1561/0400000033)
 - **[Survey]** R. Beigel. *The polynomial method in circuit complexity.* Structure in Complexity Theory Conference, 1993, pp. 82–95.
 - **[Textbook]** S. Arora, B. Barak. *Computational Complexity: A Modern Approach.* Cambridge University Press, 2009, Chapter 14.
 

@@ -4,10 +4,11 @@ title: "Porous Medium Interface Regularity"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Porous Medium Interface Regularity
@@ -106,13 +107,15 @@ $$\Sigma = \{(x,t) \in \Gamma : \liminf_{y\to x,\, y\in\{v>0\}} |\nabla v(y,t)| 
 
 is small (parabolic Hausdorff dimension $\le N-1$, or at least measure zero in $\Gamma$) and that $\Gamma \setminus \Sigma$ is analytic. Everything else follows: KKV flatness plus a density/dimension bound on $\Sigma$ would give (2) and (3), and a quantitative version of CVW's non-degeneracy would give (1) with explicit $T^*$. Nobody has a mechanism for controlling $\Sigma$, because that requires either a monotonicity formula or a full classification of self-similar focusing profiles — both open.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Flatness/regularity school (Koch, Kienzler, Vázquez; Bonn, Madrid).** Extending the flatness-implies-analyticity machinery to non-flat blow-ups and to the fast-diffusion range $m<1$, and pushing toward quantitative $T^*$ via invariant-manifold descriptions of the Barenblatt attractor. *(frontier — verify)*
 - **Geometric-flows school (Daskalopoulos, Lee, Choi; Columbia, Yonsei, KIAS).** Convexity- and curvature-preservation methods; the goal is to replace convexity of $\operatorname{supp} u_0$ by weaker geometric hypotheses (star-shapedness, mean-convexity).
 - **Viscosity/free-boundary school (Kim, Pozár, Feldman).** Homogenization and viscosity-solution methods transferring one-phase Hele-Shaw regularity ($m\to\infty$ limit) back to finite $m$.
 - **Asymptotic stability (Seis, Denzler, McCann).** Spectral analysis of the linearization at the Barenblatt profile in self-similar variables gives sharp convergence rates and, by implication, sharp control of the interface for large time — the most promising route to a *quantitative* $T^*$. *(frontier — verify)*
 - **Numerics on focusing.** High-accuracy continuation of the anomalous exponents $\alpha(m,N)$ for non-radial holes, following the Angenent–Aronson–Betelu–Lowengrub program.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Jin et al. (2024) on *Optimal regularity and fine asymptotics for the porous medium equation in bounded domains* ([DOI](https://doi.org/10.1515/crelle-2024-0014)).
 
 ## 8. Future Work
 
@@ -128,18 +131,19 @@ is small (parabolic Hausdorff dimension $\le N-1$, or at least measure zero in $
 - **[Foundational]** L. A. Caffarelli, A. Friedman. *Regularity of the free boundary of a gas flow in an $n$-dimensional porous medium.* Indiana Univ. Math. J. 29 (1980), 361–391.
 - **[Foundational]** L. A. Caffarelli, J. L. Vázquez, N. I. Wolanski. *Lipschitz continuity of solutions and interfaces of the $N$-dimensional porous medium equation.* Indiana Univ. Math. J. 36 (1987), 373–401.
 - **[Foundational]** L. A. Caffarelli, N. I. Wolanski. *$C^{1,\alpha}$ regularity of the free boundary for the $N$-dimensional porous media equation.* Comm. Pure Appl. Math. 43 (1990), 885–902.
-- **[Foundational]** S. B. Angenent. *Analyticity of the interface of the porous media equation after the waiting time.* Proc. Amer. Math. Soc. 102 (1988), 329–336.
-- **[SOTA]** P. Daskalopoulos, R. Hamilton. *Regularity of the free boundary for the porous medium equation.* J. Amer. Math. Soc. 11 (1998), 899–965.
+- **[Foundational]** S. B. Angenent. *Analyticity of the interface of the porous media equation after the waiting time.* Proc. Amer. Math. Soc. 102 (1988), 329–336. [DOI](https://doi.org/10.1090/s0002-9939-1988-0920995-1)
+- **[SOTA]** P. Daskalopoulos, R. Hamilton. *Regularity of the free boundary for the porous medium equation.* J. Amer. Math. Soc. 11 (1998), 899–965. [DOI](https://doi.org/10.1090/s0894-0347-98-00277-x)
 - **[SOTA]** P. Daskalopoulos, R. Hamilton, K. Lee. *All time $C^\infty$-regularity of the interface in degenerate diffusion: a geometric approach.* Duke Math. J. 108 (2001), 295–327.
 - **[SOTA]** H. Koch. *Non-Euclidean singular integrals and the porous medium equation.* Habilitationsschrift, Universität Heidelberg, 1999.
-- **[SOTA]** C. Kienzler, H. Koch, J. L. Vázquez. *Flatness implies smoothness for solutions of the porous medium equation.* Calc. Var. Partial Differential Equations 57 (2018), art. 18.
+- **[SOTA]** C. Kienzler, H. Koch, J. L. Vázquez. *Flatness implies smoothness for solutions of the porous medium equation.* Calc. Var. Partial Differential Equations 57 (2018), art. 18. [DOI](https://doi.org/10.1007/s00526-017-1296-4)
 - **[SOTA]** C. Kienzler. *Flat fronts and stability for the porous medium equation.* Comm. Partial Differential Equations 41 (2016), 1793–1838.
-- **[Singularities]** D. G. Aronson, J. Graveleau. *A selfsimilar solution to the focusing problem for the porous medium equation.* European J. Appl. Math. 4 (1993), 65–81.
-- **[Singularities]** S. B. Angenent, D. G. Aronson. *The focusing problem for the radially symmetric porous medium equation.* Comm. Partial Differential Equations 20 (1995), 1217–1240.
-- **[Singularities]** S. B. Angenent, D. G. Aronson, S. I. Betelú, J. S. Lowengrub. *Focusing of an elongated hole in porous medium flow.* Physica D 151 (2001), 228–252.
-- **[Asymptotics]** C. Seis. *Long-time asymptotics for the porous medium equation: the spectrum of the linearized operator.* J. Differential Equations 256 (2014), 1191–1223.
-- **[Survey / Book]** J. L. Vázquez. *The Porous Medium Equation: Mathematical Theory.* Oxford Mathematical Monographs, Oxford Univ. Press, 2007.
-- **[Survey / Book]** L. A. Caffarelli, S. Salsa. *A Geometric Approach to Free Boundary Problems.* Graduate Studies in Mathematics 68, AMS, 2005.
+- **[Singularities]** D. G. Aronson, J. Graveleau. *A selfsimilar solution to the focusing problem for the porous medium equation.* European J. Appl. Math. 4 (1993), 65–81. [DOI](https://doi.org/10.1017/s095679250000098x)
+- **[Singularities]** S. B. Angenent, D. G. Aronson. *The focusing problem for the radially symmetric porous medium equation.* Comm. Partial Differential Equations 20 (1995), 1217–1240. [DOI](https://doi.org/10.1080/03605309508821130)
+- **[Singularities]** S. B. Angenent, D. G. Aronson, S. I. Betelú, J. S. Lowengrub. *Focusing of an elongated hole in porous medium flow.* Physica D 151 (2001), 228–252. [DOI](https://doi.org/10.1016/s0167-2789(01)00150-6)
+- **[Asymptotics]** C. Seis. *Long-time asymptotics for the porous medium equation: the spectrum of the linearized operator.* J. Differential Equations 256 (2014), 1191–1223. [DOI](https://doi.org/10.1016/j.jde.2013.10.013)
+- **[Survey / Book]** J. L. Vázquez. *The Porous Medium Equation: Mathematical Theory.* Oxford Mathematical Monographs, Oxford Univ. Press, 2007. [DOI](https://doi.org/10.1093/acprof:oso/9780198569039.001.0001)
+- **[Survey / Book]** L. A. Caffarelli, S. Salsa. *A Geometric Approach to Free Boundary Problems.* Graduate Studies in Mathematics 68, AMS, 2005. [DOI](https://doi.org/10.1090/gsm/068)
+- **[SOTA]** Tianling Jin, Xavier Ros‐Oton, Jingang Xiong. *Optimal regularity and fine asymptotics for the porous medium equation in bounded domains.* 2024. — [DOI](https://doi.org/10.1515/crelle-2024-0014)
 
 ## 10. Worked Example / Concrete Special Case
 

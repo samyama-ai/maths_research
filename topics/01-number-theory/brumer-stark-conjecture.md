@@ -4,10 +4,11 @@ title: "Brumer-Stark Conjecture"
 topic: 01-number-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Brumer-Stark Conjecture
@@ -104,7 +105,7 @@ Leading mathematicians suggest the following open pathways:
 - **[SOTA / Recent]** Dasgupta, S., & Kakde, M. *On the Brumer-Stark conjecture*. Annals of Mathematics, 197(3), 1013-1070, 2023. [DOI](https://doi.org/10.4007/annals.2023.197.1.5)
 - **[Foundational]** Wiles, A. *The Iwasawa Conjecture for Totally Real Fields*. Annals of Mathematics, 131(3), 493-540, 1990. [DOI](https://doi.org/10.2307/1971468)
 - **[Survey]** Greither, C. *Determining Fitting ideals of minus class groups via the equivariant main conjecture*. Compositio Mathematica, 143(6), 1399-1426, 2007.
-- **[SOTA / Recent]** Burns, D., Kurihara, M., & Sano, T. *On Stark elements of arbitrary weight and their $p$-adic families*. Journal of Algebra, 2022.
+- **[SOTA / Recent]** Burns, D., Kurihara, M., & Sano, T. *On Stark elements of arbitrary weight and their $p$-adic families*. Journal of Algebra, 2022. [DOI](https://doi.org/10.2969/aspm/08610113)
 
 ## 10. Worked Example / Concrete Special Case
 

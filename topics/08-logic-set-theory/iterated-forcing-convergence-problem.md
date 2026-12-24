@@ -4,10 +4,11 @@ title: "Iterated Forcing Convergence Problem"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Iterated Forcing Convergence Problem
@@ -92,12 +93,14 @@ Everything proven sits inside classes with a **local, model-relative generic con
 
 The precise step to cross: either (a) find a first-order, $M$-local reformulation $\Phi(M,\mathbb{Q},p,q)$ equivalent to SSP in ZFC and closed under two-step iteration, or (b) construct, in ZFC or from a modest hypothesis, a sequence $\langle\dot{\mathbb{Q}}_\alpha:\alpha<\omega_1\rangle$ of SSP iterands whose limit under *every* support kills a stationary set. Result (b) would show the FMS large-cardinal detour is unavoidable.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Side-condition iterations.** Neeman-style two-type sequences of models, and Asperó–Mota symmetric systems, are being pushed toward SSP fragments and toward $\mathrm{FA}$ variants with $\mathfrak{c}=\aleph_3$. Groups at Vienna (KGRC), Barcelona, UC Irvine and Bonn are the main centres. *(frontier — verify)*
 - **Virtual/generic large-cardinal reformulations** of the SSP iteration hypothesis, aiming to calibrate exactly which fragment of "SSP = semiproper" is needed. *(frontier — verify)*
 - **$(*)$-axiom route.** After Asperó–Schindler, work on $\mathbb{P}_{\max}$ presentations of the SSP fixed point asks whether the fixed point can be reached by a *non-iterative* construction, bypassing convergence entirely.
 - **Machine-checked forcing.** Formalizations of the ccc and proper iteration theorems (Lean/Isabelle set-theory libraries) are being extended; a formal check of Shelah's NNR chapter is an announced target. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Guzmán et al. (2024) on *The P-ideal dichotomy, Martin’s axiom and entangled sets* ([DOI](https://doi.org/10.1007/s11856-024-2651-8)); and Farah et al. (2025) on *CORONA RIGIDITY* ([DOI](https://doi.org/10.1017/bsl.2025.10084)).
 
 ## 8. Future Work
 
@@ -108,20 +111,22 @@ The precise step to cross: either (a) find a first-order, $M$-local reformulatio
 
 ## 9. Key References
 
-- **[Foundational]** R. M. Solovay, S. Tennenbaum. *Iterated Cohen extensions and Souslin's problem.* Annals of Mathematics 94 (1971), 201–245.
-- **[Foundational]** J. E. Baumgartner. *Iterated forcing.* In: Surveys in Set Theory (A. R. D. Mathias, ed.), LMS Lecture Note Series 87, Cambridge University Press, 1983.
-- **[Foundational]** S. Shelah. *Proper and Improper Forcing*, 2nd edition. Perspectives in Mathematical Logic, Springer, 1998.
-- **[Foundational]** M. Foreman, M. Magidor, S. Shelah. *Martin's Maximum, saturated ideals, and non-regular ultrafilters. Part I.* Annals of Mathematics 127 (1988), 1–47.
+- **[Foundational]** R. M. Solovay, S. Tennenbaum. *Iterated Cohen extensions and Souslin's problem.* Annals of Mathematics 94 (1971), 201–245. [DOI](https://doi.org/10.2307/1970860)
+- **[Foundational]** J. E. Baumgartner. *Iterated forcing.* In: Surveys in Set Theory (A. R. D. Mathias, ed.), LMS Lecture Note Series 87, Cambridge University Press, 1983. [DOI](https://doi.org/10.1017/cbo9780511758867.002)
+- **[Foundational]** S. Shelah. *Proper and Improper Forcing*, 2nd edition. Perspectives in Mathematical Logic, Springer, 1998. [DOI](https://doi.org/10.1007/978-3-662-12831-2)
+- **[Foundational]** M. Foreman, M. Magidor, S. Shelah. *Martin's Maximum, saturated ideals, and non-regular ultrafilters. Part I.* Annals of Mathematics 127 (1988), 1–47. [DOI](https://doi.org/10.2307/1971415)
 - **[Foundational]** S. Shelah. *Semiproper forcing axiom implies Martin maximum but not $\mathrm{PFA}^+$.* Journal of Symbolic Logic 52 (1987), 360–367.
-- **[Survey]** U. Abraham. *Proper forcing.* In: Handbook of Set Theory (M. Foreman, A. Kanamori, eds.), Springer, 2010, 333–394.
-- **[Survey]** J. Cummings. *Iterated forcing and elementary embeddings.* In: Handbook of Set Theory, Springer, 2010, 775–883.
-- **[Survey]** T. Jech. *Set Theory*, 3rd millennium edition. Springer Monographs in Mathematics, 2003 (Part III).
+- **[Survey]** U. Abraham. *Proper forcing.* In: Handbook of Set Theory (M. Foreman, A. Kanamori, eds.), Springer, 2010, 333–394. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_6)
+- **[Survey]** J. Cummings. *Iterated forcing and elementary embeddings.* In: Handbook of Set Theory, Springer, 2010, 775–883. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_13)
+- **[Survey]** T. Jech. *Set Theory*, 3rd millennium edition. Springer Monographs in Mathematics, 2003 (Part III). [DOI](https://doi.org/10.1007/3-540-44761-x)
 - **[SOTA]** M. Goldstern. *Tools for your forcing construction.* In: Set Theory of the Reals, Israel Mathematical Conference Proceedings 6 (1993), 305–360.
-- **[SOTA]** C. Schlindwein. *Simplified RCS iterations.* Archive for Mathematical Logic 32 (1993), 341–349.
-- **[SOTA]** I. Neeman. *Forcing with sequences of models of two types.* Notre Dame Journal of Formal Logic 55 (2014), 265–298.
-- **[SOTA]** D. Asperó, M. A. Mota. *Forcing consequences of PFA together with the continuum large.* Transactions of the AMS 367 (2015), 6103–6129.
-- **[SOTA]** D. Asperó, R. Schindler. *Martin's Maximum$^{++}$ implies Woodin's axiom $(*)$.* Annals of Mathematics 193 (2021), 793–835.
-- **[SOTA]** J. Zapletal. *Forcing Idealized.* Cambridge Tracts in Mathematics 174, Cambridge University Press, 2008.
+- **[SOTA]** C. Schlindwein. *Simplified RCS iterations.* Archive for Mathematical Logic 32 (1993), 341–349. [DOI](https://doi.org/10.1007/bf01409967)
+- **[SOTA]** I. Neeman. *Forcing with sequences of models of two types.* Notre Dame Journal of Formal Logic 55 (2014), 265–298. [DOI](https://doi.org/10.1215/00294527-2420666)
+- **[SOTA]** D. Asperó, M. A. Mota. *Forcing consequences of PFA together with the continuum large.* Transactions of the AMS 367 (2015), 6103–6129. [DOI](https://doi.org/10.1090/s0002-9947-2015-06205-9)
+- **[SOTA]** D. Asperó, R. Schindler. *Martin's Maximum$^{++}$ implies Woodin's axiom $(*)$.* Annals of Mathematics 193 (2021), 793–835. [DOI](https://doi.org/10.4007/annals.2021.193.3.3)
+- **[SOTA]** J. Zapletal. *Forcing Idealized.* Cambridge Tracts in Mathematics 174, Cambridge University Press, 2008. [DOI](https://doi.org/10.1017/cbo9780511542732)
+- **[SOTA]** Osvaldo Guzmán, Stevo B. Todorčević. *The P-ideal dichotomy, Martin’s axiom and entangled sets.* 2024. — [DOI](https://doi.org/10.1007/s11856-024-2651-8)
+- **[SOTA]** Ilijas Farah, Saeed Ghasemi, et al.. *CORONA RIGIDITY.* 2025. — [DOI](https://doi.org/10.1017/bsl.2025.10084)
 
 ## 10. Worked Example / Concrete Special Case
 

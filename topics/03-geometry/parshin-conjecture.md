@@ -4,10 +4,11 @@ title: "Parshin Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Parshin Conjecture
@@ -118,7 +119,7 @@ The precise missing step is: **for a smooth projective $X/\mathbb{F}_q$ of dimen
 - **[SOTA]** T. Geisser, M. Levine. *The K-theory of fields in characteristic p.* Inventiones Mathematicae **139** (2000), 459–493.
 - **[SOTA]** B. Kahn. *Équivalences rationnelle et numérique sur certaines variétés de type abélien sur un corps fini.* Annales Scientifiques de l'ÉNS (4) **36** (2003), 977–1002. [DOI](https://doi.org/10.1016/j.ansens.2003.02.002)
 - **[SOTA]** M. Spiess. *Proof of the Tate conjecture for products of elliptic curves over finite fields.* Mathematische Annalen **314** (1999), 285–290. [DOI](https://doi.org/10.1007/s002080050295)
-- **[Survey]** T. Geisser. *Parshin's conjecture revisited.* In: *K-Theory and Noncommutative Geometry*, EMS Series of Congress Reports, 2008, 413–425.
+- **[Survey]** T. Geisser. *Parshin's conjecture revisited.* In: *K-Theory and Noncommutative Geometry*, EMS Series of Congress Reports, 2008, 413–425. [DOI](https://doi.org/10.4171/060-1/13)
 - **[Survey]** B. Kahn. *Algebraic K-theory, algebraic cycles and arithmetic geometry.* In: *Handbook of K-Theory*, Springer, 2005, 351–428. [DOI](https://doi.org/10.1007/978-3-540-27855-9_9)
 - **[Survey]** J. Tate. *Conjectures on algebraic cycles in $\ell$-adic cohomology.* Proceedings of Symposia in Pure Mathematics **55** (1994), 71–83. [DOI](https://doi.org/10.1090/pspum/055.1/1265523)
 - **[Reference]** C. Weibel. *The K-book: An Introduction to Algebraic K-theory.* Graduate Studies in Mathematics **145**, AMS, 2013.

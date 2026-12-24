@@ -4,10 +4,11 @@ title: "Gudkov Conjecture"
 topic: 03-geometry
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Gudkov Conjecture
@@ -85,12 +86,14 @@ Proven: $p-n \equiv k^2 \pmod 8$ for $M$-curves; $\pm 1$ shifts for $(M-1)$; the
 
 Not proven: a *complete* system of restrictions. The precise missing step is a family of obstructions strong enough that "not prohibited" implies "constructible" in degree $\ge 8$. Concretely, one wants either (i) a new invariant of the branched double cover $Y$ refining $\sigma(Y) \bmod 16$, or (ii) a construction technique strictly stronger than patchworking plus Gudkov deformation. Every currently undecided degree-$8$ $M$-scheme satisfies Gudkov's congruence and all known Bézout and Rokhlin prohibitions, which is exactly why they resist.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Orevkov's braid-theoretic school** (Toulouse/Steklov): real trigonal and pseudoholomorphic curves encoded as quasipositive braids; the strongest known degree-$8$ and degree-$9$ prohibitions come from this line.
 - **Strasbourg / St. Petersburg (Kharlamov, Degtyarev, Itenberg, Viro's students):** lattice-theoretic and Rokhlin-style methods, plus real enumerative invariants (Welschinger numbers) as a source of new obstructions.
 - **Tropical and patchworking geometry** (Itenberg, Mikhalkin, Renaudineau, Shaw): $T$-hypersurfaces, real phase structures, and a spectral sequence computing $\mathbb{Z}/2$ Betti numbers of patchworked real hypersurfaces — a genuinely new prohibition mechanism, currently giving Petrovskii/Ragsdale-type bounds rather than mod-$8$ refinements *(frontier — verify)*.
 - **Symplectic/pseudoholomorphic relaxation:** deciding whether some undecided degree-$8$ schemes are realizable by flexible (pseudoholomorphic) curves but not algebraic ones — the sharpest place where "algebraic" and "topological" would separate *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Demory (2024) on *Constructions of maximal three- and four-dimensional real algebraic varieties* ([DOI](https://doi.org/10.70675/8fd32c3ez6d33z48b7z8c00zdfb05eeb1b48)).
 
 ## 8. Future Work
 
@@ -111,12 +114,13 @@ Not proven: a *complete* system of restrictions. The precise missing step is a f
 - **[Extension]** V. M. Kharlamov. *New congruences for the Euler characteristic of real algebraic manifolds.* Functional Analysis and Its Applications 7 (1973), 147–150. [DOI](https://doi.org/10.1007/bf01078887)
 - **[Foundational]** V. A. Rokhlin. *Complex topological characteristics of real algebraic curves.* Russian Mathematical Surveys 33:5 (1978), 85–98. [DOI](https://doi.org/10.1070/rm1978v033n05abeh002514)
 - **[Survey]** D. A. Gudkov. *The topology of real projective algebraic varieties.* Russian Mathematical Surveys 29:4 (1974), 1–79. [DOI](https://doi.org/10.1070/rm1974v029n04abeh001288)
-- **[Survey]** G. Wilson. *Hilbert's sixteenth problem.* Topology 17 (1978), 53–73.
+- **[Survey]** G. Wilson. *Hilbert's sixteenth problem.* Topology 17 (1978), 53–73. [DOI](https://doi.org/10.1016/0040-9383(78)90012-5)
 - **[Survey]** O. Ya. Viro. *Progress in the topology of real algebraic varieties over the last six years.* Russian Mathematical Surveys 41:3 (1986), 55–82. [DOI](https://doi.org/10.1070/rm1986v041n03abeh003317)
 - **[Survey]** A. Degtyarev, V. Kharlamov. *Topological properties of real algebraic varieties: Rokhlin's way.* Russian Mathematical Surveys 55:4 (2000), 735–814.
 - **[SOTA]** S. Yu. Orevkov. *Link theory and oval arrangements of real algebraic curves.* Topology 38 (1999), 779–810. [DOI](https://doi.org/10.1016/s0040-9383(98)00021-4)
 - **[SOTA]** I. Itenberg, O. Viro. *Patchworking algebraic curves disproves the Ragsdale conjecture.* The Mathematical Intelligencer 18 (1996), 19–28. [DOI](https://doi.org/10.1007/bf03026748)
 - **[Method]** L. Guillou, A. Marin (eds.). *À la recherche de la topologie perdue.* Progress in Mathematics 62, Birkhäuser, 1986.
+- **[SOTA]** Aloïs Demory. *Constructions of maximal three- and four-dimensional real algebraic varieties.* 2024. — [DOI](https://doi.org/10.70675/8fd32c3ez6d33z48b7z8c00zdfb05eeb1b48)
 
 ## 10. Worked Example / Concrete Special Case
 

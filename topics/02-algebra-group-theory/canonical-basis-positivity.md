@@ -4,10 +4,11 @@ title: "Canonical Basis Positivity"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Canonical Basis Positivity
@@ -83,13 +84,15 @@ $$\text{$(I,\cdot)$ symmetrizable, not symmetric} \;\Longrightarrow\; m^{b''}_{b
 
 The exact step to cross is the identification $\mathbf{B} = \{[P_b] : b\}$ inside $K_0\!\left(\bigoplus_\nu R(\nu)\text{-}\mathrm{proj}\right)$ for non-symmetric $R(\nu)$. Equivalently: prove that the graded endomorphism rings of indecomposable projective $R(\nu)$-modules are "pure" enough that $[P_b]$ is bar-invariant and congruent to a crystal monomial mod $v^{-1}\mathcal{L}$. A single non-symmetric $\nu$ with $m^{b''}_{b,b'}$ having a negative coefficient would disprove Lusztig's conjecture outright.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **KLR representation theory in non-symmetric type.** Groups around Kleshchev (Oregon), Kang–Kashiwara–Kim–Oh (KIAS/Seoul), Brundan and Webster (Virginia/UC Davis) study cuspidal and standard module theory for $R(\nu)$ in types $B$, $C$, $F$, $G$, aiming at a PBW-type filtration strong enough to force bar-invariance of $[P_b]$.
 - **Geometrization via folding and Springer theory.** Attempts to realize non-symmetric $\mathbf{f}$ inside $\sigma$-equivariant derived categories of simply-laced quiver varieties, extending Lusztig's $\sigma$-analogue of the canonical basis; the obstruction is that the folded objects carry a sign twist. *(frontier — verify)*
 - **Quantum symmetric pairs.** Bao–Wang's $\imath$canonical bases (Astérisque 402, 2018) supply a family where positivity holds in the geometrically realizable cases (type AIII via Bao–Kujawa–Li–Wang) and fails otherwise, sharpening what "symmetric" is doing in the proof.
 - **Monoidal categorification and cluster positivity.** Kang–Kashiwara–Kim–Oh and Qin connect canonical-basis positivity to positivity of quantum cluster monomials via categories of quantum affine algebra modules; extensions to twisted (non-simply-laced) quantum affine algebras are active. *(frontier — verify)*
 - **Machine-assisted search.** Systematic computation of $\mathbf{B}$ in types $B_3$, $C_3$, $F_4$, $G_2$ up to moderate degree, looking for a negative coefficient; no counterexample reported.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Jang et al. (2026) on *Braid group action on quantum virtual Grothendieck ring through constructing presentations* ([DOI](https://doi.org/10.1016/j.aim.2026.111439)); and Evseev et al. (2024) on *Content systems and deformations of cyclotomic KLR algebras of type A and C* ([DOI](https://doi.org/10.5802/art.8)).
 
 ## 8. Future Work
 
@@ -103,17 +106,19 @@ The exact step to cross is the identification $\mathbf{B} = \{[P_b] : b\}$ insid
 - **[Foundational]** G. Lusztig. *Canonical bases arising from quantized enveloping algebras.* Journal of the American Mathematical Society 3 (1990), 447–498. [DOI](https://doi.org/10.1090/s0894-0347-1990-1035415-6)
 - **[Foundational]** G. Lusztig. *Quivers, perverse sheaves, and quantized enveloping algebras.* Journal of the American Mathematical Society 4 (1991), 365–421. [DOI](https://doi.org/10.1090/s0894-0347-1991-1088333-2)
 - **[Foundational]** M. Kashiwara. *On crystal bases of the $q$-analogue of universal enveloping algebras.* Duke Mathematical Journal 63 (1991), 465–516. [DOI](https://doi.org/10.1215/s0012-7094-91-06321-0)
-- **[Book]** G. Lusztig. *Introduction to Quantum Groups.* Progress in Mathematics 110, Birkhäuser, 1993.
+- **[Book]** G. Lusztig. *Introduction to Quantum Groups.* Progress in Mathematics 110, Birkhäuser, 1993. [DOI](https://doi.org/10.1007/3-540-53503-9_39)
 - **[Foundational]** A. Beilinson, J. Bernstein, P. Deligne, O. Gabber. *Faisceaux pervers.* Astérisque 100 (1982).
 - **[SOTA]** M. Khovanov, A. Lauda. *A diagrammatic approach to categorification of quantum groups I.* Representation Theory 13 (2009), 309–347. [DOI](https://doi.org/10.1090/s1088-4165-09-00346-x)
 - **[SOTA]** R. Rouquier. *2-Kac–Moody algebras.* arXiv:0812.5023 (2008).
 - **[SOTA]** M. Varagnolo, E. Vasserot. *Canonical bases and KLR-algebras.* Journal für die reine und angewandte Mathematik 659 (2011), 67–100. [DOI](https://doi.org/10.1515/crelle.2011.068)
 - **[SOTA]** S.-J. Kang, M. Kashiwara. *Categorification of highest weight modules via Khovanov–Lauda–Rouquier algebras.* Inventiones Mathematicae 190 (2012), 699–742. [DOI](https://doi.org/10.1007/s00222-012-0388-1)
 - **[SOTA]** S.-J. Kang, M. Kashiwara, M. Kim, S.-j. Oh. *Monoidal categorification of cluster algebras.* Journal of the American Mathematical Society 31 (2018), 349–426. [DOI](https://doi.org/10.1090/jams/895)
-- **[Recent]** Y. Li, W. Wang. *Positivity vs negativity of canonical bases.* arXiv:1501.00688 (2015).
+- **[Recent]** Y. Li, W. Wang. *Positivity vs negativity of canonical bases.* arXiv:1501.00688 (2015). [DOI](https://doi.org/10.21915/bimas.2018201)
 - **[Computational]** N. Xi. *Canonical basis for type $B_2$.* Journal of Algebra 214 (1999), 8–21. [DOI](https://doi.org/10.1006/jabr.1998.7688)
 - **[Survey]** G. Williamson. *Schubert calculus and torsion explosion.* Journal of the American Mathematical Society 30 (2017), 1023–1046. [DOI](https://doi.org/10.1090/jams/868)
 - **[Survey]** H. Bao, W. Wang. *A new approach to Kazhdan–Lusztig theory of type B via quantum symmetric pairs.* Astérisque 402 (2018). [DOI](https://doi.org/10.24033/ast.1052)
+- **[SOTA]** Il-Seung Jang, Kyu‐Hwan Lee, Se‐jin Oh. *Braid group action on quantum virtual Grothendieck ring through constructing presentations.* 2026. — [DOI](https://doi.org/10.1016/j.aim.2026.111439)
+- **[SOTA]** Anton Evseev, Andrew Mathas. *Content systems and deformations of cyclotomic KLR algebras of type A and C.* 2024. — [DOI](https://doi.org/10.5802/art.8)
 
 ## 10. Worked Example / Concrete Special Case
 

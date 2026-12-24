@@ -4,10 +4,11 @@ title: "Moore Graph of Degree 57 Problem"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Moore Graph of Degree 57 Problem
@@ -107,15 +108,15 @@ Missing: a decision procedure of any kind that operates *without* symmetry. Conc
 ## 9. Key References
 
 - **[Foundational]** A. J. Hoffman and R. R. Singleton. *On Moore graphs with diameters 2 and 3.* IBM Journal of Research and Development, 4(5):497–504, 1960.
-- **[Foundational]** R. R. Singleton. *There is no irregular Moore graph.* American Mathematical Monthly, 75(1):42–43, 1968.
-- **[Foundational]** R. M. Damerell. *On Moore graphs.* Mathematical Proceedings of the Cambridge Philosophical Society, 74(2):227–236, 1973.
-- **[Foundational]** E. Bannai and T. Ito. *On finite Moore graphs.* Journal of the Faculty of Science, University of Tokyo, Sect. IA Math., 20:191–208, 1973.
-- **[Structural]** M. Aschbacher. *The nonexistence of rank three permutation groups of degree 3250 and subdegree 57.* Journal of Algebra, 19(3):538–540, 1971.
-- **[SOTA / Recent]** M. Mačaj and J. Širáň. *Search for properties of the missing Moore graph.* Linear Algebra and its Applications, 432(9):2381–2398, 2010.
+- **[Foundational]** R. R. Singleton. *There is no irregular Moore graph.* American Mathematical Monthly, 75(1):42–43, 1968. [DOI](https://doi.org/10.2307/2315106)
+- **[Foundational]** R. M. Damerell. *On Moore graphs.* Mathematical Proceedings of the Cambridge Philosophical Society, 74(2):227–236, 1973. [DOI](https://doi.org/10.1017/s0305004100048015)
+- **[Foundational]** E. Bannai and T. Ito. *On finite Moore graphs.* Journal of the Faculty of Science, University of Tokyo, Sect. IA Math., 20:191–208, 1973. [DOI](https://doi.org/10.15083/00039786)
+- **[Structural]** M. Aschbacher. *The nonexistence of rank three permutation groups of degree 3250 and subdegree 57.* Journal of Algebra, 19(3):538–540, 1971. [DOI](https://doi.org/10.1016/0021-8693(71)90087-1)
+- **[SOTA / Recent]** M. Mačaj and J. Širáň. *Search for properties of the missing Moore graph.* Linear Algebra and its Applications, 432(9):2381–2398, 2010. [DOI](https://doi.org/10.1016/j.laa.2009.07.018)
 - **[Survey]** M. Miller and J. Širáň. *Moore graphs and beyond: A survey of the degree/diameter problem.* The Electronic Journal of Combinatorics, Dynamic Survey DS14, 2005 (revised 2013).
-- **[Reference]** A. E. Brouwer, A. M. Cohen, A. Neumaier. *Distance-Regular Graphs.* Springer-Verlag, Ergebnisse der Mathematik 18, 1989.
-- **[Reference]** C. Godsil and G. Royle. *Algebraic Graph Theory.* Springer, Graduate Texts in Mathematics 207, 2001 (Chapter 5: Moore graphs, Hoffman–Singleton theorem).
-- **[Reference]** P. J. Cameron. *Permutation Groups.* London Mathematical Society Student Texts 45, Cambridge University Press, 1999 (contains Higman's non-vertex-transitivity argument).
+- **[Reference]** A. E. Brouwer, A. M. Cohen, A. Neumaier. *Distance-Regular Graphs.* Springer-Verlag, Ergebnisse der Mathematik 18, 1989. [DOI](https://doi.org/10.1007/978-3-642-74341-2)
+- **[Reference]** C. Godsil and G. Royle. *Algebraic Graph Theory.* Springer, Graduate Texts in Mathematics 207, 2001 (Chapter 5: Moore graphs, Hoffman–Singleton theorem). [DOI](https://doi.org/10.1007/978-1-4613-0163-9)
+- **[Reference]** P. J. Cameron. *Permutation Groups.* London Mathematical Society Student Texts 45, Cambridge University Press, 1999 (contains Higman's non-vertex-transitivity argument). [DOI](https://doi.org/10.1017/cbo9780511623677)
 - **[Related]** P. Erdős, A. Rényi, V. T. Sós. *On a problem of graph theory.* Studia Scientiarum Mathematicarum Hungarica, 1:215–235, 1966 (friendship theorem: the non-regular $\lambda=0,\mu=1$ case).
 
 ## 10. Worked Example / Concrete Special Case

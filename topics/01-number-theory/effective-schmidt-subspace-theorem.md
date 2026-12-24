@@ -4,10 +4,11 @@ title: "Schmidt's Subspace Conjecture Effectivity Problem"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Schmidt's Subspace Conjecture Effectivity Problem
@@ -108,19 +109,19 @@ The cleanest test case is the **three-term $S$-unit equation** $u_1+u_2+u_3=1$: 
 
 ## 9. Key References
 
-- **[Foundational]** K. F. Roth. *Rational approximations to algebraic numbers.* Mathematika 2 (1955), 1–20.
-- **[Foundational]** W. M. Schmidt. *Norm form equations.* Annals of Mathematics 96 (1972), 526–551.
-- **[Foundational]** W. M. Schmidt. *Diophantine Approximation.* Lecture Notes in Mathematics 785, Springer, 1980.
+- **[Foundational]** K. F. Roth. *Rational approximations to algebraic numbers.* Mathematika 2 (1955), 1–20. [DOI](https://doi.org/10.1112/s0025579300000644)
+- **[Foundational]** W. M. Schmidt. *Norm form equations.* Annals of Mathematics 96 (1972), 526–551. [DOI](https://doi.org/10.2307/1970824)
+- **[Foundational]** W. M. Schmidt. *Diophantine Approximation.* Lecture Notes in Mathematics 785, Springer, 1980. [DOI](https://doi.org/10.1007/978-3-540-38645-2)
 - **[Foundational]** H. P. Schlickewei. *The p-adic Thue–Siegel–Roth–Schmidt theorem.* Archiv der Mathematik 29 (1977), 267–270.
-- **[Foundational]** A. Baker. *Rational approximations to certain algebraic numbers.* Proc. London Math. Soc. (3) 14 (1964), 385–398.
-- **[SOTA]** J.-H. Evertse, H. P. Schlickewei. *A quantitative version of the absolute subspace theorem.* J. reine angew. Math. 548 (2002), 21–127.
+- **[Foundational]** A. Baker. *Rational approximations to certain algebraic numbers.* Proc. London Math. Soc. (3) 14 (1964), 385–398. [DOI](https://doi.org/10.1112/plms/s3-14.3.385)
+- **[SOTA]** J.-H. Evertse, H. P. Schlickewei. *A quantitative version of the absolute subspace theorem.* J. reine angew. Math. 548 (2002), 21–127. [DOI](https://doi.org/10.1515/crll.2002.060)
 - **[SOTA]** J.-H. Evertse, H. P. Schlickewei, W. M. Schmidt. *Linear equations in variables which lie in a multiplicative group.* Annals of Mathematics 155 (2002), 807–836.
-- **[SOTA]** G. Faltings, G. Wüstholz. *Diophantine approximations on projective spaces.* Inventiones Mathematicae 116 (1994), 109–138.
-- **[SOTA]** M. Ru, P. Vojta. *A birational Nevanlinna constant and its consequences.* American Journal of Mathematics 142 (2020), 957–991.
-- **[SOTA]** E. Bombieri. *On the Thue–Siegel–Dyson theorem.* Acta Mathematica 148 (1982), 255–296.
-- **[Survey / Book]** J.-H. Evertse, K. Győry. *Unit Equations in Diophantine Number Theory.* Cambridge University Press, 2015.
-- **[Survey / Book]** J.-H. Evertse, K. Győry. *Effective Results and Methods for Diophantine Equations over Finitely Generated Domains.* Cambridge University Press, 2022.
-- **[Survey]** Y. Bugeaud. *Approximation by Algebraic Numbers.* Cambridge University Press, 2004.
+- **[SOTA]** G. Faltings, G. Wüstholz. *Diophantine approximations on projective spaces.* Inventiones Mathematicae 116 (1994), 109–138. [DOI](https://doi.org/10.1007/bf01231559)
+- **[SOTA]** M. Ru, P. Vojta. *A birational Nevanlinna constant and its consequences.* American Journal of Mathematics 142 (2020), 957–991. [DOI](https://doi.org/10.1353/ajm.2020.0022)
+- **[SOTA]** E. Bombieri. *On the Thue–Siegel–Dyson theorem.* Acta Mathematica 148 (1982), 255–296. [DOI](https://doi.org/10.1007/bf02392731)
+- **[Survey / Book]** J.-H. Evertse, K. Győry. *Unit Equations in Diophantine Number Theory.* Cambridge University Press, 2015. [DOI](https://doi.org/10.1017/cbo9781316160749)
+- **[Survey / Book]** J.-H. Evertse, K. Győry. *Effective Results and Methods for Diophantine Equations over Finitely Generated Domains.* Cambridge University Press, 2022. [DOI](https://doi.org/10.1017/9781009042109)
+- **[Survey]** Y. Bugeaud. *Approximation by Algebraic Numbers.* Cambridge University Press, 2004. [DOI](https://doi.org/10.1017/cbo9780511542886)
 - **[Survey]** P. Corvaja, U. Zannier. *Applications of the Subspace Theorem to Certain Diophantine Problems*, Springer Lecture Notes in Mathematics 2298, 2022.
 
 ## 10. Worked Example / Concrete Special Case

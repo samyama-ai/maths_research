@@ -4,10 +4,11 @@ title: "Erdos-Straus Conjecture"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Erdős-Straus Conjecture
@@ -75,7 +76,7 @@ Future breakthroughs may require synthesizing sieve theory with additive combina
 
 - **[Foundational]** Erdős, P. "Az $1/x_1 + 1/x_2 + \dots + 1/x_n = a/b$ egyenlet egész számú megoldásairól" (On a Diophantine Equation). *Mat. Lapok*, 1, 1950, pp. 192-210.
 - **[Foundational]** Vaughan, R. C. "On a problem of Erdős, Straus and Schinzel." *Mathematika*, 17, 1970, pp. 193-198.
-- **[Survey]** Guy, R. K. *Unsolved Problems in Number Theory*. Springer, 3rd Edition, 2004. (Section D11).
+- **[Survey]** Guy, R. K. *Unsolved Problems in Number Theory*. Springer, 3rd Edition, 2004. (Section D11). [DOI](https://doi.org/10.1017/s0025557200178817)
 - **[SOTA / Recent]** Elsholtz, C., & Tao, T. "Counting the number of solutions to the Erdős–Straus equation on unit fractions." *Journal of the Australian Mathematical Society*, 94(1), 2013, pp. 50-105.
 
 ## 10. Worked Example / Concrete Special Case

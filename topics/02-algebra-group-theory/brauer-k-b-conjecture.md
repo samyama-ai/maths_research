@@ -4,10 +4,11 @@ title: "Brauer's k(B) Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Brauer's k(B) Conjecture
@@ -90,7 +91,7 @@ The exact barrier is:
 
 Closing the gap therefore means either proving OWC/AWC, or inventing a genuinely block-local counting argument that bypasses them.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Sambale (Hannover) and collaborators**: continued classification of blocks by defect group, pushing $p=2$ verification past $|D| = 32$ and treating odd-$p$ defect groups of order $p^3$ and $p^4$ under fusion hypotheses. Also improved general bounds on $k(B)$ using CFSG-based estimates on $k(G)$ *(frontier — verify the exact exponent claimed in the 2019–2022 preprints)*.
 - **Kessar–Malle (City, St Andrews / Kaiserslautern)**: block theory of quasi-simple groups, Jordan decomposition of blocks, computing $k(B)$ for unipotent and quasi-isolated blocks of groups of Lie type — the raw data any reduction theorem would consume.
@@ -99,6 +100,8 @@ Closing the gap therefore means either proving OWC/AWC, or inventing a genuinely
 - **Robinson (Lancaster)**: quadratic-form and Cartan-matrix approaches, and the relation of $k(B)$ to the ordinary weight conjecture.
 
 No counterexample has ever been proposed; the conjecture is regarded as very likely true.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Rossi (2025) on *A reduction theorem for the Character Triple Conjecture* ([DOI](https://doi.org/10.1112/plms.70090)); and Martínez et al. (2026) on *The Alperin weight conjecture and the Glauberman correspondence via character triples* ([DOI](https://doi.org/10.2140/ant.2026.20.333)).
 
 ## 8. Future Work
 
@@ -110,23 +113,25 @@ No counterexample has ever been proposed; the conjecture is regarded as very lik
 
 ## 9. Key References
 
-- **[Foundational]** R. Brauer. *Zur Darstellungstheorie der Gruppen endlicher Ordnung.* Mathematische Zeitschrift 63 (1956), 406–444.
+- **[Foundational]** R. Brauer. *Zur Darstellungstheorie der Gruppen endlicher Ordnung.* Mathematische Zeitschrift 63 (1956), 406–444. [DOI](https://doi.org/10.1007/bf01187950)
 - **[Foundational]** R. Brauer. *Representations of finite groups.* In: Lectures on Modern Mathematics, Vol. I (T. L. Saaty, ed.), Wiley, 1963, 133–175. (Problem list, Problems 20–21.)
 - **[Foundational]** R. Brauer and W. Feit. *On the number of irreducible characters of finite groups in a given block.* Proc. Nat. Acad. Sci. USA 45 (1959), 361–365.
 - **[Foundational]** H. Nagao. *On a conjecture of Brauer for $p$-solvable groups.* J. Math. Osaka City Univ. 13 (1962), 35–38.
-- **[Foundational]** E. C. Dade. *Blocks with cyclic defect groups.* Annals of Mathematics 84 (1966), 20–48.
-- **[Foundational]** M. Broué and L. Puig. *A Frobenius theorem for blocks.* Inventiones Mathematicae 56 (1980), 117–128.
+- **[Foundational]** E. C. Dade. *Blocks with cyclic defect groups.* Annals of Mathematics 84 (1966), 20–48. [DOI](https://doi.org/10.2307/1970529)
+- **[Foundational]** M. Broué and L. Puig. *A Frobenius theorem for blocks.* Inventiones Mathematicae 56 (1980), 117–128. [DOI](https://doi.org/10.1007/bf01392547)
 - **[SOTA]** G. R. Robinson and J. G. Thompson. *On Brauer's $k(B)$-problem.* Journal of Algebra 184 (1996), 1143–1160.
-- **[SOTA]** B. Külshammer and G. R. Robinson. *Alperin–McKay implies Brauer's problem 21.* Journal of Algebra 180 (1996), 208–210.
+- **[SOTA]** B. Külshammer and G. R. Robinson. *Alperin–McKay implies Brauer's problem 21.* Journal of Algebra 180 (1996), 208–210. [DOI](https://doi.org/10.1006/jabr.1996.0062)
 - **[SOTA]** D. Gluck, K. Magaard, U. Riese, P. Schmid. *The solution of the $k(GV)$-problem.* Journal of Algebra 279 (2004), 694–719.
 - **[SOTA]** P. Schmid. *The Solution of the $k(GV)$ Problem.* ICP Advanced Texts in Mathematics 4, Imperial College Press, 2007.
-- **[SOTA]** C. W. Eaton, R. Kessar, B. Külshammer, B. Sambale. *2-blocks with abelian defect groups.* Advances in Mathematics 254 (2014), 706–735.
+- **[SOTA]** C. W. Eaton, R. Kessar, B. Külshammer, B. Sambale. *2-blocks with abelian defect groups.* Advances in Mathematics 254 (2014), 706–735. [DOI](https://doi.org/10.1016/j.aim.2013.12.024)
 - **[SOTA]** Z. Halasi and K. Podoski. *Every coprime linear group admits a base of size two.* Transactions of the AMS 368 (2016), 5857–5887.
-- **[SOTA]** G. Malle, G. Navarro, A. A. Schaeffer Fry, P. H. Tiep. *Brauer's Height Zero Conjecture.* Annals of Mathematics 200 (2024), 557–608.
-- **[Survey]** B. Sambale. *Blocks of Finite Groups and Their Invariants.* Lecture Notes in Mathematics 2127, Springer, 2014.
-- **[Survey]** G. Navarro. *Character Theory and the McKay Conjecture.* Cambridge Studies in Advanced Mathematics 175, Cambridge University Press, 2018.
-- **[Survey]** B. Külshammer and T. Wada. *Some inequalities between invariants of blocks.* Archiv der Mathematik (Basel) 79 (2002), 81–86.
+- **[SOTA]** G. Malle, G. Navarro, A. A. Schaeffer Fry, P. H. Tiep. *Brauer's Height Zero Conjecture.* Annals of Mathematics 200 (2024), 557–608. [DOI](https://doi.org/10.4007/annals.2024.200.2.4)
+- **[Survey]** B. Sambale. *Blocks of Finite Groups and Their Invariants.* Lecture Notes in Mathematics 2127, Springer, 2014. [DOI](https://doi.org/10.1007/978-3-319-12006-5)
+- **[Survey]** G. Navarro. *Character Theory and the McKay Conjecture.* Cambridge Studies in Advanced Mathematics 175, Cambridge University Press, 2018. [DOI](https://doi.org/10.1017/9781108552790)
+- **[Survey]** B. Külshammer and T. Wada. *Some inequalities between invariants of blocks.* Archiv der Mathematik (Basel) 79 (2002), 81–86. [DOI](https://doi.org/10.1007/s00013-002-8288-z)
 - **[Survey]** G. Malle and G. R. Robinson. *On the number of simple modules in a block of a finite group.* Journal of Algebra 475 (2017), 423–438.
+- **[SOTA]** Damiano Rossi. *A reduction theorem for the Character Triple Conjecture.* 2025. — [DOI](https://doi.org/10.1112/plms.70090)
+- **[SOTA]** J. Miquel Martínez, Noelia Rizo, Damiano Rossi. *The Alperin weight conjecture and the Glauberman correspondence via character triples.* 2026. — [DOI](https://doi.org/10.2140/ant.2026.20.333)
 
 ## 10. Worked Example / Concrete Special Case
 

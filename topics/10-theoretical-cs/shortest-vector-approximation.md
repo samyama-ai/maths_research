@@ -4,10 +4,11 @@ title: "Shortest Vector Approximation"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Shortest Vector Approximation
@@ -89,13 +90,15 @@ Two disjoint gaps therefore remain:
 1. **Complexity gap:** $2^{(\log n)^{1-\varepsilon}} < \gamma < \sqrt{n/\log n}$ — quasi-polynomial in width. Closing it requires either a deterministic gap-amplification for a homogeneous problem (a tensor-robust lattice family surviving $\omega(\log n /\log\log n)$ tensor powers), or a proof that the region is *not* NP-hard.
 2. **Algorithmic gap:** $\sqrt n < \gamma < 2^{n\log\log n/\log n}$ — exponentially wide. Nothing rules out a polynomial-time $\gamma = n$ algorithm; equally nothing suggests one. The single missing step is a polynomial-time procedure that certifies or constructs a vector of length $O(\sqrt{\gamma_n})\,(\det \mathcal{L})^{1/n}$, i.e. a constructive Minkowski theorem.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Fine-grained hardness.** Aggarwal, Bennett, Golovnev, Stephens-Davidowitz and collaborators continue to sharpen $2^{o(n)}$ lower bounds under Gap-ETH and SETH, aiming to cover $\ell_2$ (currently open for $p=2$ under SETH). Groups at NYU, Ruhr-Universität Bochum, and CWI.
 - **Sieving in practice.** The G6K framework (Albrecht–Ducas–Herold–Kirshanova–Postlethwaite–Stevens, 2019) and its GPU successors drive the TU Darmstadt SVP Challenge; records now exceed dimension 190 *(frontier — verify current record dimension)*.
 - **Ideal and module lattices.** Continued study of whether the $2^{\tilde O(\sqrt n)}$ quantum advantage for ideal lattices extends to module lattices of rank $\ge 2$ — the setting of Kyber/Dilithium. Consensus so far: no attack better than generic for rank $\ge 2$ *(frontier — verify)*.
 - **Derandomizing hardness.** Attempts to build explicit tensor-robust lattices from algebraic-geometry codes or from Reed–Solomon-type constructions, aiming to lift Micciancio's deterministic $\sqrt 2$ toward Khot's randomized bounds.
 - **Post-quantum standardization feedback.** NIST's ML-KEM/ML-DSA rest on module-LWE, whose security ultimately traces to $\mathrm{GapSVP}_{\tilde O(n/\alpha)}$; concrete-security estimation of BKZ cost ("core-SVP" model) remains contested.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes OpenAI (2026) on *Ten Advances in Mathematics and Theoretical Computer Science OpenAI* ([DOI](https://doi.org/10.5281/zenodo.21865782)).
 
 ## 8. Future Work
 
@@ -107,23 +110,24 @@ Two disjoint gaps therefore remain:
 
 ## 9. Key References
 
-- **[Foundational]** A. K. Lenstra, H. W. Lenstra Jr., L. Lovász. *Factoring polynomials with rational coefficients.* Mathematische Annalen 261(4), 515–534, 1982.
+- **[Foundational]** A. K. Lenstra, H. W. Lenstra Jr., L. Lovász. *Factoring polynomials with rational coefficients.* Mathematische Annalen 261(4), 515–534, 1982. [DOI](https://doi.org/10.1007/bf01457454)
 - **[Foundational]** P. van Emde Boas. *Another NP-complete problem and the complexity of computing short vectors in a lattice.* Technical Report 81-04, Mathematisch Instituut, Universiteit van Amsterdam, 1981.
 - **[Foundational]** M. Ajtai. *Generating hard instances of lattice problems.* STOC 1996, 99–108.
 - **[Foundational]** M. Ajtai. *The shortest vector problem in $L_2$ is NP-hard for randomized reductions.* STOC 1998, 10–19.
 - **[Foundational]** D. Micciancio. *The shortest vector in a lattice is hard to approximate to within some constant.* SIAM Journal on Computing 30(6), 2008–2035, 2001.
 - **[Foundational]** O. Goldreich, S. Goldwasser. *On the limits of non-approximability of lattice problems.* Journal of Computer and System Sciences 60(3), 540–563, 2000 (STOC 1998).
-- **[Foundational]** D. Aharonov, O. Regev. *Lattice problems in NP ∩ coNP.* Journal of the ACM 52(5), 749–765, 2005.
-- **[SOTA / Recent]** S. Khot. *Hardness of approximating the shortest vector problem in lattices.* Journal of the ACM 52(5), 789–808, 2005.
-- **[SOTA / Recent]** I. Haviv, O. Regev. *Tensor-based hardness of the shortest vector problem to within almost polynomial factors.* Theory of Computing 8, 513–531, 2012 (STOC 2007).
-- **[SOTA / Recent]** D. Micciancio, P. Voulgaris. *A deterministic single exponential time algorithm for most lattice problems based on Voronoi cell computations.* SIAM Journal on Computing 42(3), 1364–1391, 2013 (STOC 2010).
+- **[Foundational]** D. Aharonov, O. Regev. *Lattice problems in NP ∩ coNP.* Journal of the ACM 52(5), 749–765, 2005. [DOI](https://doi.org/10.1145/1089023.1089025)
+- **[SOTA / Recent]** S. Khot. *Hardness of approximating the shortest vector problem in lattices.* Journal of the ACM 52(5), 789–808, 2005. [DOI](https://doi.org/10.1145/1089023.1089027)
+- **[SOTA / Recent]** I. Haviv, O. Regev. *Tensor-based hardness of the shortest vector problem to within almost polynomial factors.* Theory of Computing 8, 513–531, 2012 (STOC 2007). [DOI](https://doi.org/10.1145/1250790.1250859)
+- **[SOTA / Recent]** D. Micciancio, P. Voulgaris. *A deterministic single exponential time algorithm for most lattice problems based on Voronoi cell computations.* SIAM Journal on Computing 42(3), 1364–1391, 2013 (STOC 2010). [DOI](https://doi.org/10.1145/1806689.1806739)
 - **[SOTA / Recent]** D. Aggarwal, D. Dadush, O. Regev, N. Stephens-Davidowitz. *Solving the shortest vector problem in $2^n$ time using discrete Gaussian sampling.* STOC 2015, 733–742.
 - **[SOTA / Recent]** D. Aggarwal, N. Stephens-Davidowitz. *(Gap/S)ETH hardness of SVP.* STOC 2018, 228–238.
-- **[SOTA / Recent]** O. Regev. *On lattices, learning with errors, random linear codes, and cryptography.* Journal of the ACM 56(6), Article 34, 2009 (STOC 2005).
-- **[SOTA / Recent]** M. R. Albrecht, L. Ducas, G. Herold, E. Kirshanova, E. W. Postlethwaite, M. Stevens. *The general sieve kernel and new records in lattice reduction.* EUROCRYPT 2019, 717–746.
+- **[SOTA / Recent]** O. Regev. *On lattices, learning with errors, random linear codes, and cryptography.* Journal of the ACM 56(6), Article 34, 2009 (STOC 2005). [DOI](https://doi.org/10.1145/1060590.1060603)
+- **[SOTA / Recent]** M. R. Albrecht, L. Ducas, G. Herold, E. Kirshanova, E. W. Postlethwaite, M. Stevens. *The general sieve kernel and new records in lattice reduction.* EUROCRYPT 2019, 717–746. [DOI](https://doi.org/10.1007/978-3-030-17656-3_25)
 - **[Survey]** D. Micciancio, S. Goldwasser. *Complexity of Lattice Problems: A Cryptographic Perspective.* Kluwer Academic Publishers, 2002.
-- **[Survey]** P. Q. Nguyen, B. Vallée (eds.). *The LLL Algorithm: Survey and Applications.* Springer, 2010.
-- **[Survey]** C. Peikert. *A decade of lattice cryptography.* Foundations and Trends in Theoretical Computer Science 10(4), 283–424, 2016.
+- **[Survey]** P. Q. Nguyen, B. Vallée (eds.). *The LLL Algorithm: Survey and Applications.* Springer, 2010. [DOI](https://doi.org/10.1007/978-3-642-02295-1)
+- **[Survey]** C. Peikert. *A decade of lattice cryptography.* Foundations and Trends in Theoretical Computer Science 10(4), 283–424, 2016. [DOI](https://doi.org/10.1561/0400000074)
+- **[SOTA]** OpenAI. *Ten Advances in Mathematics and Theoretical Computer Science OpenAI.* 2026. — [DOI](https://doi.org/10.5281/zenodo.21865782)
 
 ## 10. Worked Example / Concrete Special Case
 

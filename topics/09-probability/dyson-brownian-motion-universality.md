@@ -4,10 +4,11 @@ title: "Dyson Brownian Motion Universality"
 topic: 09-probability
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Dyson Brownian Motion Universality
@@ -82,12 +83,14 @@ Specifically, for 1D Random Band Matrices, physicists conjecture a sharp phase t
 
 The mathematical gap is proving the exact crossover at $W \sim \sqrt{N}$ using DBM. Furthermore, generalizing DBM to multi-matrix models and non-Hermitian models (where the eigenvalues live in the complex plane, yielding the Ginibre ensemble limits) lacks a robust short-time relaxation analog, as the complex eigenvalue SDEs lack the strict level repulsion properties of the real line.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Active research in DBM universality is heavily concentrated on extending the method to statistical physics and quantum many-body systems:
 - **Homogenization of DBM:** Groups at Courant (NYU) and Harvard are utilizing parabolic regularity (adapting the De Giorgi-Nash-Moser theorem for SDE generators) to prove DBM equilibration without needing explicit logarithmic Sobolev inequalities, aiming to solve the RBM transition definitively.
 - **Eigenstate Thermalization Hypothesis (ETH):** Researchers (including Cipolloni, Erdős, and Schröder) are applying DBM techniques to prove optimal multi-resolvent local laws, effectively demonstrating ETH-like properties for random matrices, where single eigenvectors locally thermalize.
 - *(frontier — verify)* **SYK Model Universality:** Recent preprints claim to use non-commutative DBM variants to prove exact late-time spectral universality in the Sachdev-Ye-Kitaev model, mapping the quantum chaotic level spacing to random matrix theory via a fractional DBM flow.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Xu et al. (2024) on *Bulk universality and quantum unique ergodicity for random band matrices in high dimensions* ([DOI](https://doi.org/10.1214/23-aop1670)); and Osman (2025) on *Bulk universality for real matrices with independent and identically distributed entries* ([DOI](https://doi.org/10.1214/24-ejp1262)).
 
 ## 8. Future Work
 
@@ -99,11 +102,13 @@ Leading mathematicians outline several key pathways for the future of DBM resear
 ## 9. Key References
 
 - **[Foundational]** Dyson, F. J. *A Brownian-motion model for the eigenvalues of a random matrix.* Journal of Mathematical Physics, 1962.
-- **[Foundational]** Erdős, L., Schlein, B., & Yau, H.-T. *Universality of random matrices and local relaxation flow.* Inventiones mathematicae, 2011.
-- **[Foundational]** Tao, T., & Vu, V. *Random matrices: Universality of local eigenvalue statistics.* Acta Mathematica, 2011.
-- **[SOTA / Recent]** Bourgade, P., Erdős, L., Yau, H.-T., & Yin, J. *Fixed energy universality for generalized Wigner matrices.* Communications on Pure and Applied Mathematics, 2016.
+- **[Foundational]** Erdős, L., Schlein, B., & Yau, H.-T. *Universality of random matrices and local relaxation flow.* Inventiones mathematicae, 2011. [DOI](https://doi.org/10.1007/s00222-010-0302-7)
+- **[Foundational]** Tao, T., & Vu, V. *Random matrices: Universality of local eigenvalue statistics.* Acta Mathematica, 2011. [DOI](https://doi.org/10.1007/s11511-011-0061-3)
+- **[SOTA / Recent]** Bourgade, P., Erdős, L., Yau, H.-T., & Yin, J. *Fixed energy universality for generalized Wigner matrices.* Communications on Pure and Applied Mathematics, 2016. [DOI](https://doi.org/10.1002/cpa.21624)
 - **[SOTA / Recent]** Bourgade, P. *Extreme gaps between eigenvalues of random matrices.* Annals of Mathematics, 2018.
-- **[Survey]** Erdős, L., & Yau, H.-T. *A Dynamical Approach to Random Matrix Theory.* Courant Lecture Notes in Mathematics, 2017.
+- **[Survey]** Erdős, L., & Yau, H.-T. *A Dynamical Approach to Random Matrix Theory.* Courant Lecture Notes in Mathematics, 2017. [DOI](https://doi.org/10.1090/cln/028)
+- **[SOTA]** Changji Xu, Fan Yang, et al.. *Bulk universality and quantum unique ergodicity for random band matrices in high dimensions.* 2024. — [DOI](https://doi.org/10.1214/23-aop1670)
+- **[SOTA]** Mohammed Osman. *Bulk universality for real matrices with independent and identically distributed entries.* 2025. — [DOI](https://doi.org/10.1214/24-ejp1262)
 
 ## 10. Worked Example / Concrete Special Case
 

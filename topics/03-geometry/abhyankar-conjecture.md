@@ -4,10 +4,11 @@ title: "Abhyankar Conjecture"
 topic: 03-geometry
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Abhyankar Conjecture
@@ -88,13 +89,15 @@ The gap in the original conjecture is closed. What remains:
 
 Crossing (1) requires a construction that simultaneously realizes a prescribed group **and** a prescribed higher-ramification filtration — patching gives the first, deformation of Artin–Schreier–Witt data gives the second, and no method gives both.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Inertia Conjecture.** Work of Das and Kumar (ISI Bangalore) on alternating and symmetric group covers, extending the "killing wild ramification" degeneration technique; new families for $A_{p+\ell}$ *(frontier — verify)*.
 - **Rigidity and reduction.** Bouw–Pries-style arguments that reduce char-$0$ rigid triples modulo $p$ to control both the group and the inertia; Colorado State (Pries) and collaborators.
 - **Lifting problems.** Obus, Wewers, Pop and collaborators on the local lifting problem beyond cyclic groups (post-Oort), which feeds directly into inertia control.
 - **Fundamental groups of higher-dimensional and arithmetic analogues.** Abhyankar's local conjecture for $\pi_1$ of punctured spectra of complete local rings; Harbater–Stevenson quasi-freeness in dimension two.
 - **Anabelian direction.** Whether $\pi_1(U)$ recovers $U$; Tamagawa's and Saïdi's results on the anabelian geometry of curves in char $p$ constrain but do not settle the isomorphism question.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Das (2024) on *Galois covers of singular curves in positive characteristics* ([DOI](https://doi.org/10.1007/s11856-024-2629-6)); and Katz et al. (2025) on *Rigid Local Systems and Sporadic Simple Groups* ([DOI](https://doi.org/10.1090/memo/1559)).
 
 ## 8. Future Work
 
@@ -107,16 +110,18 @@ Crossing (1) requires a construction that simultaneously realizes a prescribed g
 
 - **[Foundational]** S. S. Abhyankar. *Coverings of algebraic curves.* American Journal of Mathematics 79 (1957), 825–856. [DOI](https://doi.org/10.2307/2372438)
 - **[Foundational]** A. Grothendieck. *Revêtements étales et groupe fondamental (SGA 1).* Lecture Notes in Mathematics 224, Springer, 1971.
-- **[Foundational]** D. Harbater. *Galois coverings of the arithmetic line.* In Number Theory (New York 1984–85), Lecture Notes in Mathematics 1240, Springer, 1987, 165–195.
+- **[Foundational]** D. Harbater. *Galois coverings of the arithmetic line.* In Number Theory (New York 1984–85), Lecture Notes in Mathematics 1240, Springer, 1987, 165–195. [DOI](https://doi.org/10.1007/bfb0072980)
 - **[SOTA]** M. Raynaud. *Revêtements de la droite affine en caractéristique $p>0$ et conjecture d'Abhyankar.* Inventiones Mathematicae 116 (1994), 425–462.
 - **[SOTA]** D. Harbater. *Abhyankar's conjecture on Galois groups over curves.* Inventiones Mathematicae 117 (1994), 1–25. [DOI](https://doi.org/10.1007/bf01232232)
 - **[SOTA]** J.-P. Serre. *Construction de revêtements étales de la droite affine en caractéristique $p$.* C. R. Acad. Sci. Paris, Série I, 311 (1990), 341–346.
-- **[SOTA]** F. Pop. *Étale Galois covers of affine smooth curves. The geometric case of a conjecture of Shafarevich. On Abhyankar's conjecture.* Inventiones Mathematicae 120 (1995), 555–578.
+- **[SOTA]** F. Pop. *Étale Galois covers of affine smooth curves. The geometric case of a conjecture of Shafarevich. On Abhyankar's conjecture.* Inventiones Mathematicae 120 (1995), 555–578. [DOI](https://doi.org/10.1007/bf01241142)
 - **[Recent]** S. S. Abhyankar. *Resolution of singularities and modular Galois theory.* Bulletin of the American Mathematical Society 38 (2001), 131–169. (States the Inertia Conjecture.). [DOI](https://doi.org/10.1090/s0273-0979-00-00892-2)
 - **[Recent]** I. Bouw and R. Pries. *Rigidity, reduction, and ramification.* Mathematische Annalen 326 (2003), 803–824. [DOI](https://doi.org/10.1007/s00208-003-0441-x)
 - **[Survey]** J.-P. Serre. *Revêtements de courbes algébriques.* Séminaire Bourbaki, Exp. 749, Astérisque 206 (1992), 167–182.
 - **[Survey]** D. Harbater, A. Obus, R. Pries, K. Stevenson. *Abhyankar's conjectures in Galois theory: current status and future directions.* Bulletin of the American Mathematical Society 55 (2018), 239–287. [DOI](https://doi.org/10.1090/bull/1594)
 - **[Context]** D. Harbater. *Fundamental groups and embedding problems in characteristic $p$.* In Recent Developments in the Inverse Galois Problem, Contemporary Mathematics 186, AMS, 1995, 353–369. [DOI](https://doi.org/10.1090/conm/186/02191)
+- **[SOTA]** Soumyadip Das. *Galois covers of singular curves in positive characteristics.* 2024. — [DOI](https://doi.org/10.1007/s11856-024-2629-6)
+- **[SOTA]** Nicholas M. Katz, Antonio Rojas‐León, Pham Huu Tiep. *Rigid Local Systems and Sporadic Simple Groups.* 2025. — [DOI](https://doi.org/10.1090/memo/1559)
 
 ## 10. Worked Example / Concrete Special Case
 

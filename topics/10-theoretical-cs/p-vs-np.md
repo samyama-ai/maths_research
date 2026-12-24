@@ -4,10 +4,11 @@ title: "P vs NP"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-06
-last_reviewed: 2026-06
-last_substantive_update: 2026-06
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # P vs NP
@@ -70,8 +71,8 @@ The gap is between the best known upper bounds for solving $\mathbf{NP}$-complet
 
 ## 9. Key References
 
-- **[Foundational]** Cook, Stephen. *The complexity of theorem-proving procedures.* Proceedings of the third annual ACM symposium on Theory of computing, 1971.
-- **[Foundational]** Karp, Richard M. *Reducibility among combinatorial problems.* Complexity of Computer Computations, 1972.
+- **[Foundational]** Cook, Stephen. *The complexity of theorem-proving procedures.* Proceedings of the third annual ACM symposium on Theory of computing, 1971. [DOI](https://doi.org/10.1145/800157.805047)
+- **[Foundational]** Karp, Richard M. *Reducibility among combinatorial problems.* Complexity of Computer Computations, 1972. [DOI](https://doi.org/10.1007/978-1-4684-2001-2_9)
 - **[Survey]** Aaronson, Scott. *P =? NP.* Open Problems in Mathematics, Springer, 2016.
 
 ## 10. Worked Example / Concrete Special Case

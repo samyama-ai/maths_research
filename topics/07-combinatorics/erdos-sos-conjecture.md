@@ -4,10 +4,11 @@ title: "Erdős-Sós Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Erdős–Sós Conjecture
@@ -94,13 +95,15 @@ The precise barrier has two components:
 1. **Average-to-minimum degree conversion.** Every published general technique needs a vertex-local guarantee of order $k$. From $\bar d(G) > k-1$ one can only extract a subgraph with $\delta \ge k/2$. Closing the interval $[\,k/2,\ k\,)$ — for instance, pushing Havet–Reed–Stein–Wood from $\lfloor 2k/3\rfloor$ down to $\lceil k/2\rceil$ and then removing the $\Delta \ge k$ hypothesis — would essentially settle the conjecture.
 2. **Uniformity in $k$.** Even granting AKSS, the statement is open for every explicit $k$ beyond the settled classes; there is no known $k_0$ for which "all $k \ge k_0$" is verifiable, and no computational verification programme for moderate $k$ because the host graph size $n$ is unbounded.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Stein's group (Universidad de Chile / CMM)** continues the systematic degree-condition programme with Besomi and Pavez-Signé: approximate Erdős–Sós for bounded-degree trees, and sharpened max/min-degree pairs. Stein's survey *Tree containment and degree conditions* (2020) is the current map of the area.
 - **Regularity-free and local methods.** Rozhoň's local framework, and subsequent sparse-regularity/absorption hybrids, aim to remove the tower-type dependence on $k$ so that explicit bounds become extractable. *(frontier — verify)* Several recent arXiv preprints claim Erdős–Sós for further tree families (large-diameter brooms, trees with a bounded number of branch vertices); these should be checked individually before citation.
 - **Status of the AKSS manuscript.** Portions of the Ajtai–Komlós–Simonovits–Szemerédi argument have circulated and been discussed at conferences; as of mid-2026 no complete refereed version is available. *(frontier — verify)*
 - **Random and pseudorandom hosts.** Embedding all $k$-edge trees into $G(n,p)$ and into $(n,d,\lambda)$-graphs at the Erdős–Sós density threshold is an active offshoot, with resilience-type statements the target.
 - **Connections to decomposition.** Work on the Gyárfás tree-packing conjecture and on approximate graceful labellings (Montgomery, Pokrovskiy, Sudakov's resolution of Ringel's conjecture for large $n$) has supplied absorption tools that some groups are retargeting at Erdős–Sós.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Stein et al. (2024) on *Antidirected subgraphs of oriented graphs* ([DOI](https://doi.org/10.1017/s0963548324000038)); and Stein (2024) on *Oriented Trees and Paths in Digraphs* ([DOI](https://doi.org/10.1017/9781009490559.010)).
 
 ## 8. Future Work
 
@@ -113,7 +116,7 @@ The precise barrier has two components:
 
 ## 9. Key References
 
-- **[Foundational]** P. Erdős and T. Gallai. *On maximal paths and circuits of graphs.* Acta Mathematica Academiae Scientiarum Hungaricae 10 (1959), 337–356.
+- **[Foundational]** P. Erdős and T. Gallai. *On maximal paths and circuits of graphs.* Acta Mathematica Academiae Scientiarum Hungaricae 10 (1959), 337–356. [DOI](https://doi.org/10.1007/bf02024498)
 - **[Foundational]** P. Erdős. *Extremal problems in graph theory.* In: Theory of Graphs and its Applications (Proc. Sympos. Smolenice, 1963), Publ. House Czechoslovak Acad. Sci., Prague, 1964, 29–36.
 - **[Foundational]** J. Komlós and M. Simonovits. *Szemerédi's regularity lemma and its applications in graph theory.* In: Combinatorics, Paul Erdős is Eighty, Vol. 2, Bolyai Soc. Math. Stud. 2, Budapest, 1996, 295–352. (Contains the announcement of the Ajtai–Komlós–Simonovits–Szemerédi result for large $k$.)
 - **[Partial]** S. Brandt and E. Dobson. *The Erdős–Sós conjecture for graphs of girth 5.* Discrete Mathematics 150 (1996), 411–414.
@@ -121,10 +124,12 @@ The precise barrier has two components:
 - **[Partial]** A. McLennan. *The Erdős–Sós conjecture for trees of diameter four.* Journal of Graph Theory 49 (2005), 291–301.
 - **[Partial]** G. Fan and L. Sun. *The Erdős–Sós conjecture for spiders.* Discrete Mathematics 307 (2007), 3055–3062.
 - **[SOTA / Recent]** F. Havet, B. Reed, M. Stein and D. R. Wood. *A variant of the Erdős–Sós conjecture.* Journal of Graph Theory 94 (2020), 131–158.
-- **[SOTA / Recent]** G. Besomi, M. Pavez-Signé and M. Stein. *Degree conditions for embedding trees.* SIAM Journal on Discrete Mathematics 33 (2019), 1521–1555.
+- **[SOTA / Recent]** G. Besomi, M. Pavez-Signé and M. Stein. *Degree conditions for embedding trees.* SIAM Journal on Discrete Mathematics 33 (2019), 1521–1555. [DOI](https://doi.org/10.1137/18m1210861)
 - **[SOTA / Recent]** V. Rozhoň. *A local approach to the Erdős–Sós conjecture.* SIAM Journal on Discrete Mathematics 33 (2019), 643–664.
 - **[Related]** J. Hladký, J. Komlós, D. Piguet, M. Simonovits, M. Stein and E. Szemerédi. *The approximate Loebl–Komlós–Sós conjecture, I–IV.* SIAM Journal on Discrete Mathematics 31 (2017).
-- **[Survey]** M. Stein. *Tree containment and degree conditions.* In: Discrete Mathematics and Applications, Springer Optimization and Its Applications 165, Springer, 2020, 459–486.
+- **[Survey]** M. Stein. *Tree containment and degree conditions.* In: Discrete Mathematics and Applications, Springer Optimization and Its Applications 165, Springer, 2020, 459–486. [DOI](https://doi.org/10.1007/978-3-030-55857-4_19)
+- **[SOTA]** Maya Jakobine Stein, Camila Zárate-Guerén. *Antidirected subgraphs of oriented graphs.* 2024. — [DOI](https://doi.org/10.1017/s0963548324000038)
+- **[SOTA]** Maya Jakobine Stein. *Oriented Trees and Paths in Digraphs.* 2024. — [DOI](https://doi.org/10.1017/9781009490559.010)
 
 ## 10. Worked Example / Concrete Special Case
 

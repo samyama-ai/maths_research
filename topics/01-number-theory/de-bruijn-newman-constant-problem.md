@@ -4,10 +4,11 @@ title: "De Bruijn-Newman Constant Problem"
 topic: 01-number-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # De Bruijn-Newman Constant Problem
@@ -58,12 +59,14 @@ While the forward heat equation is smoothing and well-behaved, the backwards hea
 
 The gap between the solved Newman Conjecture ($\Lambda \ge 0$) and the full resolution of the Riemann Hypothesis ($\Lambda \le 0$) is currently being closed strictly from above. Because we know $\Lambda \ge 0$, the exact barrier is rigorously establishing that no zeros of $H_{\lambda}$ ever split off the real axis as $\lambda$ decreases from its current upper bound (~$0.178$) down to $0$. Overcoming this requires a mathematical breakthrough in bounding the distance between consecutive zeros of the Riemann zeta function or formulating an entirely new spectral representation of $\xi(s)$ that side-steps the ill-posed nature of the backwards heat flow.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Research on the De Bruijn-Newman constant currently operates predominantly in the computational and analytic realms, seeking to lower the upper bound:
 - **Large Scale Verification:** Extensions of the Platt-Trudgian methodology to larger heights $T$ using distributed computing and rigorous interval arithmetic bounds.
 - **Effective Approximations:** Refining the Polymath15 approach to computationally effectively approximate the heat flow evolution of the Riemann $\xi$ function.
 - **Random Matrix Theory:** Investigating whether the exact GUE spacing statistics can deterministically rule out the existence of macroscopic zero-gaps that would force $\Lambda > 0$. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Garycki (2026) on *M19c The Symmetric Core: The Riemann Hypothesis Reformulated* ([DOI](https://doi.org/10.5281/zenodo.20110851)); and Islam (2026) on *An Unconditional Proof of the Real Part of the Riemann Hypothesis, the Probable Remainder Closed to Symmetry and Computation at Theorem Grade, and the Whole Proved from One Bit Supplied by the Act of Computation or by Physics Itself* ([DOI](https://doi.org/10.5281/zenodo.23440382)).
 
 ## 8. Future Work
 
@@ -78,6 +81,8 @@ Leading mathematicians suggest two parallel tracks for future inquiry:
 - **[SOTA / Recent]** Rodgers, B., & Tao, T. *The De Bruijn-Newman constant is non-negative.* Forum of Mathematics, Pi, 2020. [DOI](https://doi.org/10.1017/fmp.2020.6)
 - **[SOTA / Recent]** D.H.J. Polymath. *Effective approximation of heat flow evolution of the Riemann $\xi$ function, and a new upper bound for the de Bruijn-Newman constant.* Research in the Mathematical Sciences, 2019. [DOI](https://doi.org/10.1007/s40687-019-0193-1)
 - **[SOTA / Recent]** Platt, D., & Trudgian, T. *The Riemann hypothesis is true up to $3 \cdot 10^{12}$.* Bulletin of the London Mathematical Society, 2021.
+- **[SOTA]** Paweł Łukasz Garycki. *M19c The Symmetric Core: The Riemann Hypothesis Reformulated.* 2026. — [DOI](https://doi.org/10.5281/zenodo.20110851)
+- **[SOTA]** Mohammad Islam. *An Unconditional Proof of the Real Part of the Riemann Hypothesis, the Probable Remainder Closed to Symmetry and Computation at Theorem Grade, and the Whole Proved from One Bit Supplied by the Act of Computation or by Physics Itself.* 2026. — [DOI](https://doi.org/10.5281/zenodo.23440382)
 
 ## 10. Worked Example / Concrete Special Case
 

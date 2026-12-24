@@ -4,10 +4,11 @@ title: "Permanent versus Determinant"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Permanent versus Determinant
@@ -82,13 +83,15 @@ Then $\mathrm{dc}(\mathrm{perm}_n) \le m$ implies $Z_{n,m} \subseteq \overline{\
 
 Everything proven is *quadratic*; the target is *superpolynomial*. Concretely, the missing step is a lower-bound technique whose value scales with the *number of variables of the ambient determinant* $m^2$ rather than with $n^2$ — that is, an invariant $\mu$ of hypersurfaces satisfying $\mu(\det_m) \le \mathrm{poly}(m)$ but $\mu(\mathrm{perm}_n) \ge n^{\omega(1)}$, and monotone under affine-linear substitution. Every currently known monotone invariant (Hessian corank, singular-locus dimension, local differential dimension, low-order partial derivative spaces) is bounded by $O(n^2)$ on the permanent side, so *none of them can ever prove more than a quadratic bound*, regardless of how sharply they are analysed. Removing the padding — proving a lower bound on unpadded $\mathrm{dc}$ that is not shared by $\overline{\mathrm{dc}}$ — is the other side of the same gap.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **GCT after the no-go theorem.** Groups around Bürgisser (TU Berlin), Ikenmeyer (Warwick), Panova (USC) and Landsberg (Texas A&M) work on *multiplicity obstructions* and on separating varieties other than the padded permanent (e.g. iterated matrix multiplication vs. determinant, or power sums vs. Waring-type varieties), where obstructions have actually been exhibited in small cases.
 - **Border complexity and debordering.** A very active line: converting border (approximate) computation into exact computation with controlled blow-up. Dutta, Dwivedi, Gesmundo, Ikenmeyer, Jindal, Lysikov and Saxena have debordering results for width-2 ABPs, Waring rank and depth-3 circuits *(frontier — verify for the newest 2025–2026 preprints)*.
 - **Symmetry-restricted models.** Extending Landsberg–Ressayre beyond full equivariance — e.g. to representations equivariant only under a large subgroup of $S_n\times S_n$ — is seen as the most plausible route to a first superquadratic bound.
 - **Set-multilinear and low-depth lower bounds.** The Limaye–Srinivasan–Tavenas superpolynomial lower bound for constant-depth algebraic circuits (FOCS 2021) is the largest recent breakthrough adjacent to the problem; whether its set-multilinear machinery can be pushed to unbounded depth for $\mathrm{perm}_n$ is under active investigation.
 - **Algebraic natural proofs / meta-complexity.** Kumar, Saptharishi, Tengse and collaborators study when equations for hardness are efficiently constructible.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes OpenAI (2026) on *Ten Advances in Mathematics and Theoretical Computer Science OpenAI* ([DOI](https://doi.org/10.5281/zenodo.21865782)); and Limaye et al. (2024) on *Superpolynomial Lower Bounds Against Low-Depth Algebraic Circuits* ([DOI](https://doi.org/10.1145/3734215)).
 
 ## 8. Future Work
 
@@ -101,19 +104,21 @@ Everything proven is *quadratic*; the target is *superpolynomial*. Concretely, t
 
 ## 9. Key References
 
-- **[Foundational]** L. G. Valiant. *Completeness classes in algebra.* Proc. 11th ACM Symposium on Theory of Computing (STOC), 1979, pp. 249–261.
-- **[Foundational]** L. G. Valiant. *The complexity of computing the permanent.* Theoretical Computer Science 8(2), 1979, pp. 189–201.
-- **[Foundational]** T. Mignon, N. Ressayre. *A quadratic bound for the determinant and permanent problem.* International Mathematics Research Notices, 2004(79), pp. 4241–4253.
-- **[SOTA]** J.-Y. Cai, X. Chen, D. Li. *Quadratic lower bound for permanent vs. determinant in any characteristic.* Computational Complexity 19(1), 2010, pp. 37–56.
+- **[Foundational]** L. G. Valiant. *Completeness classes in algebra.* Proc. 11th ACM Symposium on Theory of Computing (STOC), 1979, pp. 249–261. [DOI](https://doi.org/10.1145/3749740.3749750)
+- **[Foundational]** L. G. Valiant. *The complexity of computing the permanent.* Theoretical Computer Science 8(2), 1979, pp. 189–201. [DOI](https://doi.org/10.1016/0304-3975(79)90044-6)
+- **[Foundational]** T. Mignon, N. Ressayre. *A quadratic bound for the determinant and permanent problem.* International Mathematics Research Notices, 2004(79), pp. 4241–4253. [DOI](https://doi.org/10.1155/s1073792804142566)
+- **[SOTA]** J.-Y. Cai, X. Chen, D. Li. *Quadratic lower bound for permanent vs. determinant in any characteristic.* Computational Complexity 19(1), 2010, pp. 37–56. [DOI](https://doi.org/10.1007/s00037-009-0284-2)
 - **[SOTA]** B. Grenet. *An upper bound for the permanent versus determinant problem.* Manuscript / ACM Trans. Comput. Theory submission, 2011.
 - **[SOTA]** J. M. Landsberg, N. Ressayre. *Permanent v. determinant: an exponential lower bound assuming symmetry.* Proc. ACM ITCS, 2016.
-- **[SOTA]** P. Bürgisser, C. Ikenmeyer, G. Panova. *No occurrence obstructions in geometric complexity theory.* Journal of the AMS 32(1), 2019, pp. 163–193.
+- **[SOTA]** P. Bürgisser, C. Ikenmeyer, G. Panova. *No occurrence obstructions in geometric complexity theory.* Journal of the AMS 32(1), 2019, pp. 163–193. [DOI](https://doi.org/10.1090/jams/908)
 - **[SOTA]** J. Alper, T. Bogart, M. Velasco. *A lower bound for the determinantal complexity of a hypersurface.* Foundations of Computational Mathematics 17(3), 2017, pp. 829–836.
 - **[Survey]** K. D. Mulmuley, M. Sohoni. *Geometric complexity theory I: An approach to the P vs. NP and related problems.* SIAM Journal on Computing 31(2), 2001, pp. 496–526.
 - **[Survey]** R. Saptharishi. *A survey of lower bounds in arithmetic circuit complexity.* Living survey, continuously updated (v9.0.3 and later).
-- **[Survey]** P. Bürgisser, M. Clausen, M. A. Shokrollahi. *Algebraic Complexity Theory.* Grundlehren der mathematischen Wissenschaften 315, Springer, 1997.
-- **[Related]** M. Jerrum, M. Snir. *Some exact complexity results for straight-line computations over semirings.* Journal of the ACM 29(3), 1982, pp. 874–897.
-- **[Related]** N. Limaye, S. Srinivasan, S. Tavenas. *Superpolynomial lower bounds against low-depth algebraic circuits.* Proc. IEEE FOCS, 2021.
+- **[Survey]** P. Bürgisser, M. Clausen, M. A. Shokrollahi. *Algebraic Complexity Theory.* Grundlehren der mathematischen Wissenschaften 315, Springer, 1997. [DOI](https://doi.org/10.1007/978-3-662-03338-8)
+- **[Related]** M. Jerrum, M. Snir. *Some exact complexity results for straight-line computations over semirings.* Journal of the ACM 29(3), 1982, pp. 874–897. [DOI](https://doi.org/10.1145/322326.322341)
+- **[Related]** N. Limaye, S. Srinivasan, S. Tavenas. *Superpolynomial lower bounds against low-depth algebraic circuits.* Proc. IEEE FOCS, 2021. [DOI](https://doi.org/10.1109/focs52979.2021.00083)
+- **[SOTA]** OpenAI. *Ten Advances in Mathematics and Theoretical Computer Science OpenAI.* 2026. — [DOI](https://doi.org/10.5281/zenodo.21865782)
+- **[SOTA]** Nutan Limaye, Srikanth Srinivasan, Sébastien Tavenas. *Superpolynomial Lower Bounds Against Low-Depth Algebraic Circuits.* 2024. — [DOI](https://doi.org/10.1145/3734215)
 
 ## 10. Worked Example / Concrete Special Case
 

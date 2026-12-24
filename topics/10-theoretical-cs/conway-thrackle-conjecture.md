@@ -4,10 +4,11 @@ title: "Conway Thrackle Conjecture"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Conway Thrackle Conjecture
@@ -96,13 +97,15 @@ The precise gap is a single statement:
 
 Granting this, Woodall's argument gives $e \le n$ immediately. Equivalently, one must show that a graph whose thrackle drawing exists cannot contain two independent cycles at all. The technical barrier is producing an invariant of *thrackle* drawings — not merely generalized ones — that separates even cycles: something strictly finer than $\mathbb{Z}_2$ crossing parity but still stable under isotopy of the arcs. Every known invariant (rotation numbers, Gauss codes, surface genus parity) collapses to the parity condition already exploited.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Discharging refinements.** The Fulek–Pach programme continues at IST Austria / EPFL and Rényi Institute; incremental improvements below $1.39n$ are plausible but no announced result reaches $1.2n$. *(frontier — verify)*
 - **Radial and monotone-like restrictions.** Following Pach–Sterling, several groups study thrackles whose edges are monotone with respect to a pencil of lines or circles, where $e \le n$ recurs; the interest is in identifying the weakest geometric restriction under which the bound survives.
 - **Gauss-code and knot-theoretic encodings.** Encoding a thrackled figure-eight as a signed Gauss word and searching for realizability obstructions (Cairns–Nikolayevsky lineage, La Trobe University).
 - **SAT/SMT and computational topology.** Encoding realizability of a prescribed crossing pattern as a constraint problem to push the verified range of figure-eight graphs $C_{2a}\cdot C_{2b}$ upward. *(frontier — verify)*
 - **Generalizations.** Thrackles on surfaces of higher genus, "$k$-thrackles" where edges meet exactly $k$ times, and tangled/quasi-thrackles, where linear bounds are known and the extremal constants are open.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Fox et al. (2025) on *A structure theorem for pseudosegments and its applications* ([DOI](https://doi.org/10.1016/j.jctb.2025.04.007)); and Tomar (2026) on *A thrackle on n vertices has fewer than 4n/3 edges* ([DOI](https://doi.org/10.5281/zenodo.23549048)).
 
 ## 8. Future Work
 
@@ -116,16 +119,18 @@ Granting this, Woodall's argument gives $e \le n$ immediately. Equivalently, one
 
 - **[Foundational]** D. R. Woodall. *Thrackles and deadlock.* In: D. J. A. Welsh (ed.), Combinatorial Mathematics and its Applications, Academic Press, London, 1971, pp. 335–347.
 - **[Foundational]** L. Lovász, J. Pach, M. Szegedy. *On Conway's thrackle conjecture.* Discrete & Computational Geometry 18 (1997), 369–376.
-- **[Structural]** G. Cairns, Y. Nikolayevsky. *Bounds for generalized thrackles.* Discrete & Computational Geometry 23 (2000), 191–206.
-- **[Structural]** G. Cairns, Y. Nikolayevsky. *Generalized thrackle drawings of non-bipartite graphs.* Discrete & Computational Geometry 41 (2009), 119–134.
+- **[Structural]** G. Cairns, Y. Nikolayevsky. *Bounds for generalized thrackles.* Discrete & Computational Geometry 23 (2000), 191–206. [DOI](https://doi.org/10.1007/pl00009495)
+- **[Structural]** G. Cairns, Y. Nikolayevsky. *Generalized thrackle drawings of non-bipartite graphs.* Discrete & Computational Geometry 41 (2009), 119–134. [DOI](https://doi.org/10.1007/s00454-008-9095-5)
 - **[Special cases]** G. Cairns, M. McIntyre, Y. Nikolayevsky. *The thrackle conjecture for $K_5$ and $K_{3,3}$.* In: Towards a Theory of Geometric Graphs, Contemporary Mathematics 342, AMS, 2004, pp. 35–54.
 - **[Special cases]** J. Pach, E. Sterling. *Conway's conjecture for monotone thrackles.* American Mathematical Monthly 118 (2011), 544–548.
-- **[Special cases]** G. Cairns, Y. Nikolayevsky. *Outerplanar thrackles.* Graphs and Combinatorics 28 (2012), 85–96.
-- **[SOTA]** R. Fulek, J. Pach. *A computational approach to Conway's thrackle conjecture.* Computational Geometry: Theory and Applications 44 (2011), 345–355.
+- **[Special cases]** G. Cairns, Y. Nikolayevsky. *Outerplanar thrackles.* Graphs and Combinatorics 28 (2012), 85–96. [DOI](https://doi.org/10.1007/s00373-010-1010-1)
+- **[SOTA]** R. Fulek, J. Pach. *A computational approach to Conway's thrackle conjecture.* Computational Geometry: Theory and Applications 44 (2011), 345–355. [DOI](https://doi.org/10.1016/j.comgeo.2011.02.001)
 - **[SOTA]** L. Goddyn, Y. Xu. *On the bounds of Conway's thrackles.* Discrete & Computational Geometry 58 (2017), 410–416.
-- **[SOTA / Recent]** R. Fulek, J. Pach. *Thrackles: An improved upper bound.* Discrete Applied Mathematics 259 (2019), 226–231.
-- **[Related]** A. J. Ruiz-Vargas, A. Suk, C. D. Tóth. *Disjoint edges in topological graphs and the tangled-thrackle conjecture.* European Journal of Combinatorics 51 (2016), 398–406.
-- **[Survey]** P. Brass, W. Moser, J. Pach. *Research Problems in Discrete Geometry.* Springer, 2005 (Chapter 9, geometric graph theory; thrackle problems).
+- **[SOTA / Recent]** R. Fulek, J. Pach. *Thrackles: An improved upper bound.* Discrete Applied Mathematics 259 (2019), 226–231. [DOI](https://doi.org/10.1016/j.dam.2018.12.025)
+- **[Related]** A. J. Ruiz-Vargas, A. Suk, C. D. Tóth. *Disjoint edges in topological graphs and the tangled-thrackle conjecture.* European Journal of Combinatorics 51 (2016), 398–406. [DOI](https://doi.org/10.1016/j.ejc.2015.07.004)
+- **[Survey]** P. Brass, W. Moser, J. Pach. *Research Problems in Discrete Geometry.* Springer, 2005 (Chapter 9, geometric graph theory; thrackle problems). [DOI](https://doi.org/10.1007/0-387-29929-7)
+- **[SOTA]** Jacob Fox, János Pach, Andrew Suk. *A structure theorem for pseudosegments and its applications.* 2025. — [DOI](https://doi.org/10.1016/j.jctb.2025.04.007)
+- **[SOTA]** Tejasvi Singh Tomar. *A thrackle on n vertices has fewer than 4n/3 edges.* 2026. — [DOI](https://doi.org/10.5281/zenodo.23549048)
 
 ## 10. Worked Example / Concrete Special Case
 

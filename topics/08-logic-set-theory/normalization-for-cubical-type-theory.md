@@ -4,10 +4,11 @@ title: "Normalization for Cubical Type Theory"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Normalization for Cubical Type Theory
@@ -86,13 +87,15 @@ The proven statement (§4) is: *Cartesian* interval, *no* HITs, *one* universe. 
 
 Crossing A alone would give decidability for Cubical Agda's core minus HITs; crossing B alone gives it for `cooltt`. Both A and B are needed for the tool most users run.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **CMU / Aarhus / Chalmers–Gothenburg axis.** Sterling, Gratzer, Angiuli and collaborators continue to push synthetic Tait computability as a general normalization technology (multimodal type theory, guarded and modal cubical variants). Extensions to HITs are stated as the principal open target in Sterling's thesis.
 - **Stockholm/Chalmers (Mörtberg, Coquand, Vezzosi).** Focus on models (Cavallo–Mörtberg–Swan's unifying framework for cubical models) and on implementation-level conversion algorithms for Cubical Agda; decidability there remains empirical rather than proven.
 - **Equivariant / "cartesian-with-symmetries" cubical sets.** Work on equivariant Kan fibrations aimed at giving cubical models that present spaces correctly; whether these variants normalize is untouched. *(frontier — verify)*
 - **Machine-checked metatheory.** Efforts to formalize normalization proofs for dependent type theory in a proof assistant (following Abel–Öhman–Vezzosi's Agda formalization of MLTT) have not yet reached the cubical case. *(frontier — verify)*
 - Reported progress on normal forms for cubical theories with a single one-dimensional HIT (the circle) via "Kan-normal" grammars is circulating in preprint form. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kudasov et al. (2024) on *Formalizing the ∞-Categorical Yoneda Lemma* ([DOI](https://doi.org/10.1145/3636501.3636945)); and Awodey et al. (2026) on *The equivariant model structure on cartesian cubical sets* ([DOI](https://doi.org/10.1016/j.aim.2026.110965)).
 
 ## 8. Future Work
 
@@ -105,23 +108,25 @@ Crossing A alone would give decidability for Cubical Agda's core minus HITs; cro
 ## 9. Key References
 
 - **[Foundational]** C. Cohen, T. Coquand, S. Huber, A. Mörtberg. *Cubical Type Theory: A Constructive Interpretation of the Univalence Axiom.* TYPES 2015 post-proceedings, LIPIcs vol. 69, 2018.
-- **[Foundational]** C. Angiuli, G. Brunerie, T. Coquand, R. Harper, K.-B. Hou (Favonia), D. R. Licata. *Syntax and Models of Cartesian Cubical Type Theory.* Mathematical Structures in Computer Science 31(4), 2021.
-- **[SOTA]** J. Sterling, C. Angiuli. *Normalization for Cubical Type Theory.* Proceedings of LICS 2021, IEEE.
+- **[Foundational]** C. Angiuli, G. Brunerie, T. Coquand, R. Harper, K.-B. Hou (Favonia), D. R. Licata. *Syntax and Models of Cartesian Cubical Type Theory.* Mathematical Structures in Computer Science 31(4), 2021. [DOI](https://doi.org/10.1017/s0960129521000347)
+- **[SOTA]** J. Sterling, C. Angiuli. *Normalization for Cubical Type Theory.* Proceedings of LICS 2021, IEEE. [DOI](https://doi.org/10.1109/lics52264.2021.9470719)
 - **[SOTA / Thesis]** J. Sterling. *First Steps in Synthetic Tait Computability: The Objective Metatheory of Cubical Type Theory.* PhD thesis, Carnegie Mellon University, 2021 (CMU-CS-21-142).
-- **[Canonicity]** S. Huber. *Canonicity for Cubical Type Theory.* Journal of Automated Reasoning 63, 2019.
-- **[Canonicity]** T. Coquand, S. Huber, C. Sattler. *Canonicity and Homotopy Canonicity for Cubical Type Theory.* Logical Methods in Computer Science 18(1), 2022.
-- **[HITs]** T. Coquand, S. Huber, A. Mörtberg. *On Higher Inductive Types in Cubical Type Theory.* LICS 2018, IEEE.
-- **[HITs]** E. Cavallo, R. Harper. *Higher Inductive Types in Cubical Computational Type Theory.* Proceedings of the ACM on Programming Languages 3 (POPL), 2019.
+- **[Canonicity]** S. Huber. *Canonicity for Cubical Type Theory.* Journal of Automated Reasoning 63, 2019. [DOI](https://doi.org/10.1007/s10817-018-9469-1)
+- **[Canonicity]** T. Coquand, S. Huber, C. Sattler. *Canonicity and Homotopy Canonicity for Cubical Type Theory.* Logical Methods in Computer Science 18(1), 2022. [DOI](https://doi.org/10.46298/lmcs-18(1:28)2022)
+- **[HITs]** T. Coquand, S. Huber, A. Mörtberg. *On Higher Inductive Types in Cubical Type Theory.* LICS 2018, IEEE. [DOI](https://doi.org/10.1145/3209108.3209197)
+- **[HITs]** E. Cavallo, R. Harper. *Higher Inductive Types in Cubical Computational Type Theory.* Proceedings of the ACM on Programming Languages 3 (POPL), 2019. [DOI](https://doi.org/10.1145/3290314)
 - **[Models]** I. Orton, A. M. Pitts. *Axioms for Modelling Cubical Type Theory in a Topos.* Logical Methods in Computer Science 14(4), 2018.
-- **[Models]** D. R. Licata, I. Orton, A. M. Pitts, B. Spitters. *Internal Universes in Models of Homotopy Type Theory.* FSCD 2018, LIPIcs vol. 108.
-- **[Models]** E. Cavallo, A. Mörtberg, A. W. Swan. *Unifying Cubical Models of Univalent Type Theory.* CSL 2020, LIPIcs vol. 152.
-- **[Technique]** J. Sterling, R. Harper. *Logical Relations as Types: Proof-Relevant Parametricity for Program Modules.* Journal of the ACM 68(6), 2021.
-- **[Technique]** A. Kaposi, S. Huber, C. Sattler. *Gluing for Type Theory.* FSCD 2019, LIPIcs vol. 131.
-- **[Related normalization]** D. Gratzer. *Normalization for Multimodal Type Theory.* LICS 2022, ACM.
-- **[Related normalization]** J. Sterling, C. Angiuli, D. Gratzer. *A Cubical Language for Bishop Sets.* Logical Methods in Computer Science 18(1), 2022.
-- **[Baseline]** A. Abel, J. Öhman, A. Vezzosi. *Decidability of Conversion for Type Theory in Type Theory.* Proceedings of the ACM on Programming Languages 2 (POPL), 2018.
+- **[Models]** D. R. Licata, I. Orton, A. M. Pitts, B. Spitters. *Internal Universes in Models of Homotopy Type Theory.* FSCD 2018, LIPIcs vol. 108. [DOI](https://doi.org/10.17863/cam.26967)
+- **[Models]** E. Cavallo, A. Mörtberg, A. W. Swan. *Unifying Cubical Models of Univalent Type Theory.* CSL 2020, LIPIcs vol. 152. [DOI](https://doi.org/10.4230/lipics.csl.2020.14)
+- **[Technique]** J. Sterling, R. Harper. *Logical Relations as Types: Proof-Relevant Parametricity for Program Modules.* Journal of the ACM 68(6), 2021. [DOI](https://doi.org/10.1145/3474834)
+- **[Technique]** A. Kaposi, S. Huber, C. Sattler. *Gluing for Type Theory.* FSCD 2019, LIPIcs vol. 131. [DOI](https://doi.org/10.4230/lipics.fscd.2019.25)
+- **[Related normalization]** D. Gratzer. *Normalization for Multimodal Type Theory.* LICS 2022, ACM. [DOI](https://doi.org/10.1145/3531130.3532398)
+- **[Related normalization]** J. Sterling, C. Angiuli, D. Gratzer. *A Cubical Language for Bishop Sets.* Logical Methods in Computer Science 18(1), 2022. [DOI](https://doi.org/10.46298/lmcs-18(1:43)2022)
+- **[Baseline]** A. Abel, J. Öhman, A. Vezzosi. *Decidability of Conversion for Type Theory in Type Theory.* Proceedings of the ACM on Programming Languages 2 (POPL), 2018. [DOI](https://doi.org/10.1145/3158111)
 - **[Implementation]** A. Vezzosi, A. Mörtberg, A. Abel. *Cubical Agda: A Dependently Typed Programming Language with Univalent Foundations.* Journal of Functional Programming 31, 2021.
-- **[Survey]** The Univalent Foundations Program. *Homotopy Type Theory: Univalent Foundations of Mathematics.* Institute for Advanced Study, 2013.
+- **[Survey]** The Univalent Foundations Program. *Homotopy Type Theory: Univalent Foundations of Mathematics.* Institute for Advanced Study, 2013. [arXiv:1308.0729](https://arxiv.org/abs/1308.0729)
+- **[SOTA]** Nikolai Kudasov, Emily Riehl, Jonathan Weinberger. *Formalizing the ∞-Categorical Yoneda Lemma.* 2024. — [DOI](https://doi.org/10.1145/3636501.3636945)
+- **[SOTA]** Steve Awodey, Evan Cavallo, et al.. *The equivariant model structure on cartesian cubical sets.* 2026. — [DOI](https://doi.org/10.1016/j.aim.2026.110965)
 
 ## 10. Worked Example / Concrete Special Case
 

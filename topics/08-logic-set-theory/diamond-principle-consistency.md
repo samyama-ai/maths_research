@@ -4,10 +4,11 @@ title: "Diamond Principle Consistency"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Diamond Principle Consistency
@@ -102,11 +103,11 @@ Leading mathematicians suggest several pathways to close the gap:
 
 ## 9. Key References
 
-- **[Foundational]** Jensen, R. B. *The fine structure of the constructible hierarchy.* Annals of Mathematical Logic, 1972.
-- **[Foundational]** Devlin, K. J., & Johnsbråten, H. *The Souslin Problem.* Lecture Notes in Mathematics, Springer, 1974.
+- **[Foundational]** Jensen, R. B. *The fine structure of the constructible hierarchy.* Annals of Mathematical Logic, 1972. [DOI](https://doi.org/10.1016/0003-4843(72)90008-3)
+- **[Foundational]** Devlin, K. J., & Johnsbråten, H. *The Souslin Problem.* Lecture Notes in Mathematics, Springer, 1974. [DOI](https://doi.org/10.1007/bfb0065979)
 - **[SOTA / Recent]** Shelah, S. *Diamonds.* Proceedings of the American Mathematical Society, 2010.
-- **[SOTA / Recent]** Moore, J. T. *Set mapping reflection.* Journal of Mathematical Logic, 2005. 
-- **[Survey]** Rinot, A. *Jensen's diamond principle and its relatives.* In Set Theory and Its Applications, American Mathematical Society, 2011.
+- **[SOTA / Recent]** Moore, J. T. *Set mapping reflection.* Journal of Mathematical Logic, 2005. [DOI](https://doi.org/10.1142/s0219061305000407)
+- **[Survey]** Rinot, A. *Jensen's diamond principle and its relatives.* In Set Theory and Its Applications, American Mathematical Society, 2011. [arXiv:0911.2151](https://arxiv.org/abs/0911.2151)
 
 ## 10. Worked Example / Concrete Special Case
 

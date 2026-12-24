@@ -4,10 +4,11 @@ title: "Alexandrov's Soap Bubble Theorem"
 topic: 03-geometry
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Alexandrov's Soap Bubble Theorem
@@ -93,7 +94,7 @@ Three precise gaps:
 2. **Characterizing rigid ambients.** Missing: a necessary-and-sufficient curvature condition on $(M,g)$ under which every embedded CMC hypersurface is umbilic. Brendle's $f' > 0$ warped-product hypothesis is far from necessary.
 3. **Crystalline anisotropy.** Missing: rigidity for $F$ merely convex with facets, where the Wulff shape is a polytope.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Florence / Perth (Magnanini, Poggesi).** Integral-identity stability; recent work extends the P-function method to Serrin-type overdetermined problems in space forms and to $p$-Laplacian analogues. *(frontier — verify)* Reports of $\tau=1$ in all dimensions under only a uniform interior-sphere condition.
 - **Milan / Turin (Ciraolo, Vezzoni, Roncoroni).** Quantitative moving planes; extensions to CMC hypersurfaces in cones and to Riemannian manifolds with nonnegative Ricci curvature and Euclidean volume growth.
@@ -101,6 +102,8 @@ Three precise gaps:
 - **Xiamen / Freiburg (Xia, Wang, Jia, Zhang).** Heintze–Karcher inequalities for capillary hypersurfaces in half-spaces, wedges and cones, yielding Alexandrov-type theorems with contact-angle conditions. *(frontier — verify)*
 - **Barcelona / Frankfurt (Cabré, Weth, Fall).** Nonlocal CMC: constant fractional mean curvature, Delaunay-type nonlocal cylinders, and the failure of Alexandrov for unbounded nonlocal sets.
 - **Stanford / Columbia (Brendle and students).** Rigidity in substatic and warped-product manifolds, motivated by the Riemannian Penrose inequality.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Scheuer (2024) on *Stability from rigidity via umbilicity* ([DOI](https://doi.org/10.1515/acv-2023-0119)); and Poggesi (2024) on *Soap bubbles and convex cones: optimal quantitative rigidity* ([DOI](https://doi.org/10.1090/tran/9207)).
 
 ## 8. Future Work
 
@@ -122,14 +125,16 @@ Three precise gaps:
 - **[SOTA]** S. Brendle. *Constant mean curvature surfaces in warped product manifolds.* Publ. Math. IHÉS **117** (2013), 247–269. [DOI](https://doi.org/10.1007/s10240-012-0047-5)
 - **[SOTA]** G. Ciraolo, L. Vezzoni. *A sharp quantitative version of Alexandrov's theorem via the method of moving planes.* J. Eur. Math. Soc. **20** (2018), 261–299. [DOI](https://doi.org/10.4171/jems/766)
 - **[SOTA]** G. Ciraolo, F. Maggi. *On the shape of compact hypersurfaces with almost-constant mean curvature.* Comm. Pure Appl. Math. **70** (2017), 665–716. [DOI](https://doi.org/10.1002/cpa.21683)
-- **[SOTA]** M. G. Delgadino, F. Maggi. *Alexandrov's theorem revisited.* Analysis & PDE **12** (2019), 1613–1642.
+- **[SOTA]** M. G. Delgadino, F. Maggi. *Alexandrov's theorem revisited.* Analysis & PDE **12** (2019), 1613–1642. [DOI](https://doi.org/10.2140/apde.2019.12.1613)
 - **[SOTA]** R. Magnanini, G. Poggesi. *On the stability for Alexandrov's Soap Bubble theorem.* J. Anal. Math. **139** (2019), 179–205. [DOI](https://doi.org/10.1007/s11854-019-0058-y)
 - **[SOTA]** R. Magnanini, G. Poggesi. *Nearly optimal stability for Serrin's problem and the soap bubble theorem.* Calc. Var. Partial Differential Equations **59** (2020), art. 35. [DOI](https://doi.org/10.1007/s00526-019-1689-7)
 - **[SOTA]** A. De Rosa, S. Kolasiński, M. Santilli. *Uniqueness of critical points of the anisotropic isoperimetric problem for finite perimeter sets.* Arch. Ration. Mech. Anal. **238** (2020), 1157–1198. [DOI](https://doi.org/10.1007/s00205-020-01562-y)
-- **[SOTA]** X. Cabré, M. M. Fall, J. Solà-Morales, T. Weth. *Curves and surfaces with constant nonlocal mean curvature: meeting Alexandrov and Delaunay.* J. Reine Angew. Math. **745** (2018), 253–280.
+- **[SOTA]** X. Cabré, M. M. Fall, J. Solà-Morales, T. Weth. *Curves and surfaces with constant nonlocal mean curvature: meeting Alexandrov and Delaunay.* J. Reine Angew. Math. **745** (2018), 253–280. [DOI](https://doi.org/10.1515/crelle-2015-0117)
 - **[SOTA]** G. Wang, C. Xia. *Uniqueness of stable capillary hypersurfaces in a ball.* Math. Ann. **374** (2019), 1845–1882. [DOI](https://doi.org/10.1007/s00208-019-01845-0)
 - **[Survey]** R. Magnanini. *Alexandrov, Serrin, Weinberger, Reilly: symmetry and stability by integral identities.* Bruno Pini Math. Anal. Semin. **8** (2017), 121–141.
 - **[Survey]** S. Montiel, A. Ros. *Compact hypersurfaces: the Alexandrov theorem for higher order mean curvatures.* In: Differential Geometry (Pitman Monographs 52), Longman, 1991, 279–296.
+- **[SOTA]** Julian Scheuer. *Stability from rigidity via umbilicity.* 2024. — [DOI](https://doi.org/10.1515/acv-2023-0119)
+- **[SOTA]** Giorgio Poggesi. *Soap bubbles and convex cones: optimal quantitative rigidity.* 2024. — [DOI](https://doi.org/10.1090/tran/9207)
 
 ## 10. Worked Example / Concrete Special Case
 

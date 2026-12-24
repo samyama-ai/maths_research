@@ -4,10 +4,11 @@ title: "Smooth Schoenflies Problem"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Smooth Schoenflies Problem
@@ -83,7 +84,7 @@ Proven: for $n \ne 4$, every smooth homotopy $n$-ball with $S^{n-1}$ boundary is
 
 Missing: upgrading "homeomorphic" to "diffeomorphic" in dimension $4$ — equivalently, showing the smooth $h$-cobordism from $W$ to $D^4$ can be trivialized. The precise obstruction is the failure of the smooth Whitney trick for the middle-dimensional intersection pairing in a $5$-dimensional $h$-cobordism between $4$-manifolds. Concretely, the gap is the step: *given a contractible $W^4$ with $\partial W = S^3$ and a handle decomposition with $k$ cancelling $1$-/$2$-handle pairs that cancel algebraically, cancel them geometrically.*
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Trisections and bridge trisections.** Gay–Kirby's trisection theory, and Meier–Zupan's bridge trisections of embedded surfaces and $3$-spheres, give a finite combinatorial encoding of $\Sigma^3 \subset S^4$; the aim is a normal form in which standardness is decidable. *(frontier — verify: no complete decision procedure is claimed.)*
 - **Extending Scharlemann's critical-point bound.** Attempts to push "four critical points" to six or eight, or to bound the genus of level surfaces after isotopy, using thin position and sweep-out arguments (Scharlemann–Thompson school).
@@ -92,6 +93,8 @@ Missing: upgrading "homeomorphic" to "diffeomorphic" in dimension $4$ — equiva
 - **Diffeomorphism-group input.** Watanabe-style configuration-space integrals and Kontsevich classes are being pushed toward $\pi_0$-level invariants of $\mathrm{Diff}(D^4,\partial)$ that might obstruct standardness of a filling. *(frontier — verify.)*
 
 Active groups: Princeton (Gabai), MIT/Stanford (Piccirillo, Manolescu), UT Austin (Meier, Zupan at Nebraska), Rényi/Kyoto (Watanabe), and the Kirby problem-list community.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Gay (2025) on *Diffeomorphisms of the 4-sphere, Cerf theory and Montesinos twins* ([DOI](https://doi.org/10.2140/agt.2025.25.2817)).
 
 ## 8. Future Work
 
@@ -104,25 +107,26 @@ Active groups: Princeton (Gabai), MIT/Stanford (Piccirillo, Manolescu), UT Austi
 ## 9. Key References
 
 - **[Foundational]** J. W. Alexander. *On the subdivision of 3-space by a polyhedron.* Proc. Natl. Acad. Sci. USA 10 (1924), 6–8. [DOI](https://doi.org/10.1073/pnas.10.1.6)
-- **[Foundational]** B. Mazur. *On embeddings of spheres.* Bull. Amer. Math. Soc. 65 (1959), 59–65.
+- **[Foundational]** B. Mazur. *On embeddings of spheres.* Bull. Amer. Math. Soc. 65 (1959), 59–65. [DOI](https://doi.org/10.1090/s0002-9904-1959-10274-3)
 - **[Foundational]** M. Morse. *A reduction of the Schoenflies extension problem.* Bull. Amer. Math. Soc. 66 (1960), 113–115. [DOI](https://doi.org/10.1090/s0002-9904-1960-10420-x)
 - **[Foundational]** M. Brown. *A proof of the generalized Schoenflies theorem.* Bull. Amer. Math. Soc. 66 (1960), 74–76. [DOI](https://doi.org/10.1090/s0002-9904-1960-10400-4)
 - **[Foundational]** S. Smale. *Generalized Poincaré's conjecture in dimensions greater than four.* Ann. of Math. 74 (1961), 391–406.
-- **[Foundational]** M. Kervaire and J. Milnor. *Groups of homotopy spheres: I.* Ann. of Math. 77 (1963), 504–537.
+- **[Foundational]** M. Kervaire and J. Milnor. *Groups of homotopy spheres: I.* Ann. of Math. 77 (1963), 504–537. [DOI](https://doi.org/10.2307/1970128)
 - **[Foundational]** J. Milnor. *Lectures on the h-Cobordism Theorem.* Princeton University Press, 1965.
 - **[Foundational]** J. Cerf. *Sur les difféomorphismes de la sphère de dimension trois ($\Gamma_4 = 0$).* Lecture Notes in Mathematics 53, Springer, 1968.
 - **[Key partial result]** M. Scharlemann. *Smooth spheres in $\mathbb{R}^4$ with four critical points are standard.* Invent. Math. 79 (1985), 125–141. [DOI](https://doi.org/10.1007/bf01388659)
 - **[Foundational]** A. Hatcher. *A proof of the Smale conjecture, $\mathrm{Diff}(S^3) \simeq O(4)$.* Ann. of Math. 117 (1983), 553–607. [DOI](https://doi.org/10.2307/2007035)
-- **[Foundational]** M. Freedman. *The topology of four-dimensional manifolds.* J. Differential Geom. 17 (1982), 357–453.
+- **[Foundational]** M. Freedman. *The topology of four-dimensional manifolds.* J. Differential Geom. 17 (1982), 357–453. [DOI](https://doi.org/10.4310/jdg/1214437136)
 - **[SOTA / Recent]** S. Akbulut. *Cappell–Shaneson homotopy spheres are standard.* Ann. of Math. 171 (2010), 2171–2175. [DOI](https://doi.org/10.4007/annals.2010.171.2171)
 - **[SOTA / Recent]** R. Gompf. *More Cappell–Shaneson spheres are standard.* Algebr. Geom. Topol. 10 (2010), 1665–1681. [DOI](https://doi.org/10.2140/agt.2010.10.1665)
 - **[SOTA / Recent]** M. Freedman, R. Gompf, S. Morrison, K. Walker. *Man and machine thinking about the smooth 4-dimensional Poincaré conjecture.* Quantum Topology 1 (2010), 171–208. [DOI](https://doi.org/10.4171/qt/5)
 - **[SOTA / Recent]** D. Gabai. *The 4-dimensional light bulb theorem.* J. Amer. Math. Soc. 33 (2020), 609–652. [DOI](https://doi.org/10.1090/jams/920)
 - **[SOTA / Recent]** T. Watanabe. *Some exotic nontrivial elements of the rational homotopy groups of $\mathrm{Diff}(S^4)$.* arXiv:1812.02448, 2018.
-- **[SOTA / Recent]** C. Manolescu, L. Piccirillo. *From zero surgeries to candidates for exotic definite four-manifolds.* arXiv:2102.04391, 2021.
+- **[SOTA / Recent]** C. Manolescu, L. Piccirillo. *From zero surgeries to candidates for exotic definite four-manifolds.* arXiv:2102.04391, 2021. [DOI](https://doi.org/10.1112/jlms.12800)
 - **[Survey]** R. Kirby. *Problems in low-dimensional topology.* In: Geometric Topology (AMS/IP Stud. Adv. Math. 2.2), AMS, 1997. [DOI](https://doi.org/10.1090/amsip/002.2/02)
 - **[Survey]** A. Scorpan. *The Wild World of 4-Manifolds.* American Mathematical Society, 2005.
 - **[Survey]** T. B. Rushing. *Topological Embeddings.* Academic Press, 1973.
+- **[SOTA]** David T Gay. *Diffeomorphisms of the 4-sphere, Cerf theory and Montesinos twins.* 2025. — [DOI](https://doi.org/10.2140/agt.2025.25.2817)
 
 ## 10. Worked Example / Concrete Special Case
 

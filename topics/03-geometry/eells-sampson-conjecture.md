@@ -4,10 +4,11 @@ title: "Eells-Sampson Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Eells–Sampson Conjecture (Biharmonic Maps into Non-Positively Curved Targets)
@@ -97,13 +98,15 @@ Missing, precisely:
 
 Crossing either barrier for space forms settles (ES-1); crossing (1) in general curvature would contradict Ou–Tang, so (1) must itself be constant-curvature-specific.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Hypersurface classification in $\mathbb{R}^6$ and $\mathbb{H}^6$** — the direct continuation of Fu–Hong–Zhan, pursued by Y. Fu (Dalian) and collaborators, and by Ou (Texas A&M–Commerce). Progress is reported under extra hypotheses (constant scalar curvature, constant $|A|^2$, three or four distinct principal curvatures). *(frontier — verify)*
 - **Integrability-condition removal.** Groups around Urakawa/Nakauchi (Japan) and Maeta continue to weaken the $L^p$ hypotheses toward polynomial-volume-growth conditions. *(frontier — verify)*
 - **Omori–Yau / Ekeland methods.** Alías, García-Martínez and Rigoli's approach — replacing compactness by a weak maximum principle on complete manifolds with controlled curvature — remains the most promising route to (ES-2) under geometric rather than analytic side conditions.
 - **Biconservative geometry.** Studying the weaker condition $\langle\tau_2,d\phi\rangle=0$ (biconservative submanifolds; Montaldo–Oniciuc–Ratto, Nistor) as an intermediate classification problem.
 - **Broader counterexample search.** Deforming Ou–Tang's conformally flat metrics toward constant curvature to locate the exact curvature threshold at which proper biharmonic examples disappear. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen (2026) on *Recent Development in Biconservative Submanifolds* ([DOI](https://doi.org/10.1007/978-3-032-04418-1_19)); and Fu et al. (2024) on *Biconservative hypersurfaces with constant scalar curvature in space forms* ([DOI](https://doi.org/10.1007/s10231-024-01527-y)).
 
 ## 8. Future Work
 
@@ -114,12 +117,12 @@ Crossing either barrier for space forms settles (ES-1); crossing (1) in general 
 
 ## 9. Key References
 
-- **[Foundational]** J. Eells, J. H. Sampson. *Harmonic Mappings of Riemannian Manifolds.* American Journal of Mathematics **86** (1964), 109–160.
-- **[Foundational]** J. Eells, L. Lemaire. *Selected Topics in Harmonic Maps.* CBMS Regional Conference Series in Mathematics 50, American Mathematical Society, 1983.
+- **[Foundational]** J. Eells, J. H. Sampson. *Harmonic Mappings of Riemannian Manifolds.* American Journal of Mathematics **86** (1964), 109–160. [DOI](https://doi.org/10.2307/2373037)
+- **[Foundational]** J. Eells, L. Lemaire. *Selected Topics in Harmonic Maps.* CBMS Regional Conference Series in Mathematics 50, American Mathematical Society, 1983. [DOI](https://doi.org/10.1090/cbms/050)
 - **[Foundational]** G. Y. Jiang. *2-harmonic maps and their first and second variational formulas.* Chinese Annals of Mathematics Ser. A **7** (1986), 389–402.
 - **[Foundational]** B.-Y. Chen. *Some open problems and conjectures on submanifolds of finite type.* Soochow Journal of Mathematics **17** (1991), 169–188.
 - **[Key case]** T. Hasanis, T. Vlachos. *Hypersurfaces in $E^4$ with harmonic mean curvature vector field.* Mathematische Nachrichten **172** (1995), 145–169. [DOI](https://doi.org/10.1002/mana.19951720112)
-- **[Key case]** R. Caddeo, S. Montaldo, C. Oniciuc. *Biharmonic submanifolds of $\mathbb{S}^3$.* International Journal of Mathematics **12** (2001), 867–876.
+- **[Key case]** R. Caddeo, S. Montaldo, C. Oniciuc. *Biharmonic submanifolds of $\mathbb{S}^3$.* International Journal of Mathematics **12** (2001), 867–876. [DOI](https://doi.org/10.1142/s0129167x01001027)
 - **[Key case]** A. Balmuş, S. Montaldo, C. Oniciuc. *Classification results for biharmonic submanifolds in spheres.* Israel Journal of Mathematics **168** (2008), 201–220. [DOI](https://doi.org/10.1007/s11856-008-1064-4)
 - **[Structure]** Y.-L. Ou. *Biharmonic hypersurfaces in Riemannian manifolds.* Pacific Journal of Mathematics **248** (2010), 217–232. [DOI](https://doi.org/10.2140/pjm.2010.248.217)
 - **[Counterexample]** Y.-L. Ou, L. Tang. *On the generalized Chen's conjecture on biharmonic submanifolds.* Michigan Mathematical Journal **61** (2012), 531–542. [DOI](https://doi.org/10.1307/mmj/1347040257)
@@ -128,7 +131,9 @@ Crossing either barrier for space forms settles (ES-1); crossing (1) in general 
 - **[SOTA]** L. J. Alías, S. C. García-Martínez, M. Rigoli. *Biharmonic hypersurfaces in complete Riemannian manifolds.* Pacific Journal of Mathematics **263** (2013), 1–12. [DOI](https://doi.org/10.2140/pjm.2013.263.1)
 - **[SOTA]** Y. Fu, M.-C. Hong, X. Zhan. *On Chen's biharmonic conjecture for hypersurfaces in $\mathbb{R}^5$.* Advances in Mathematics **383** (2021), 107697.
 - **[Survey]** S. Montaldo, C. Oniciuc. *A short survey on differential geometry of biharmonic maps.* Revista de la Unión Matemática Argentina **47** (2006), 1–22.
-- **[Survey / Book]** Y.-L. Ou, B.-Y. Chen. *Biharmonic Submanifolds and Biharmonic Maps in Riemannian Geometry.* World Scientific, 2020.
+- **[Survey / Book]** Y.-L. Ou, B.-Y. Chen. *Biharmonic Submanifolds and Biharmonic Maps in Riemannian Geometry.* World Scientific, 2020. [DOI](https://doi.org/10.1142/11610)
+- **[SOTA]** Bang‐Yen Chen. *Recent Development in Biconservative Submanifolds.* 2026. — [DOI](https://doi.org/10.1007/978-3-032-04418-1_19)
+- **[SOTA]** Yu Fu, Min-Chun Hong, et al.. *Biconservative hypersurfaces with constant scalar curvature in space forms.* 2024. — [DOI](https://doi.org/10.1007/s10231-024-01527-y)
 
 ## 10. Worked Example / Concrete Special Case
 

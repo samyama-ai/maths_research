@@ -4,10 +4,11 @@ title: "Einstein-Vlasov System Cosmological Singularities"
 topic: 06-pdes
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Einstein-Vlasov System Cosmological Singularities
@@ -86,13 +87,15 @@ Conjectured: BKL asymptotics and SCC for generic data with Vlasov matter and no 
 
 The exact barrier: constructing a stable, spatially local, oscillatory Kasner regime — i.e. an open set of data whose development undergoes infinitely many Kasner transitions with the Vlasov contribution provably subdominant — and showing that the Vlasov stress does not destabilize the transitions near the Taub points. Even a rigorous *single* curvature-driven Kasner transition with Vlasov matter and no symmetry is not available.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Vienna (Fajman and collaborators).** Stability of cosmological spacetimes with kinetic matter, both directions of time; work on Kasner-like singularities coupled to Vlasov matter *(frontier — verify)*.
 - **Princeton / MIT / Vanderbilt (Rodnianski, Speck, Fournodavlos, Luk).** Extending the subcritical Big Bang machinery beyond scalar fields; asymptotically Kasner-like singularities and their stability.
 - **KTH (Ringström).** Wave equations on silent big-bang backgrounds and the associated asymptotic classification, a proposed route to the Vlasov case *(frontier — verify)*.
 - **Gothenburg / Chalmers (Andréasson).** Symmetric Einstein–Vlasov cosmologies and numerics.
 - **Karlstad / Heinzle (Uggla, Heinzle).** Dynamical-systems and Hubble-normalized formulations, including "cosmological billiards" with anisotropic matter.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ringström (2025) on *Wave Equations on Silent Big Bang Backgrounds* ([DOI](https://doi.org/10.1090/memo/1595)); and Ringström (2026) on *On the geometry of silent and anisotropic big bang singularities* ([DOI](https://doi.org/10.4310/jdg/1770826357)).
 
 ## 8. Future Work
 
@@ -115,9 +118,11 @@ The exact barrier: constructing a stable, spatially local, oscillatory Kasner re
 - **[SOTA]** H. Andréasson, H. Ringström. *Proof of the cosmic no-hair conjecture in the $T^3$-Gowdy symmetric Einstein–Vlasov setting.* Journal of the European Mathematical Society 18 (2016), 1565–1650. [DOI](https://doi.org/10.4171/jems/623)
 - **[SOTA]** G. Fournodavlos, I. Rodnianski, J. Speck. *Stable Big Bang formation for Einstein's equations: the complete sub-critical regime.* Journal of the American Mathematical Society 36 (2023), 827–916. [DOI](https://doi.org/10.1090/jams/1015)
 - **[SOTA]** I. Rodnianski, J. Speck. *Stable Big Bang formation in near-FLRW solutions to the Einstein–scalar field and Einstein–stiff fluid systems.* Selecta Mathematica 24 (2018), 4293–4459. [DOI](https://doi.org/10.1007/s00029-018-0437-8)
-- **[Book]** H. Ringström. *On the Topology and Future Stability of the Universe.* Oxford University Press, 2013.
+- **[Book]** H. Ringström. *On the Topology and Future Stability of the Universe.* Oxford University Press, 2013. [DOI](https://doi.org/10.1093/acprof:oso/9780199680290.001.0001)
 - **[Survey]** H. Andréasson. *The Einstein–Vlasov System / Kinetic Theory.* Living Reviews in Relativity 14 (2011), 4. [DOI](https://doi.org/10.12942/lrr-2011-4)
 - **[Survey]** H. Ringström. *Cosmic censorship for Gowdy spacetimes.* Living Reviews in Relativity 13 (2010), 2. [DOI](https://doi.org/10.12942/lrr-2010-2)
+- **[SOTA]** Hans Ringström. *Wave Equations on Silent Big Bang Backgrounds.* 2025. — [DOI](https://doi.org/10.1090/memo/1595)
+- **[SOTA]** Hans Ringström. *On the geometry of silent and anisotropic big bang singularities.* 2026. — [DOI](https://doi.org/10.4310/jdg/1770826357)
 
 ## 10. Worked Example / Concrete Special Case
 

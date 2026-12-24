@@ -4,10 +4,11 @@ title: "Compressible Navier-Stokes Vacuum"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Global Well-Posedness of the Compressible Navier–Stokes Equations with Vacuum
@@ -100,7 +101,7 @@ The gap is the **large-data, non-compactly-supported, vacuum-containing regime i
 $$\int_0^T \|\operatorname{div}u(t)\|_{L^\infty}\,dt \le C(T, E_0, \|\rho_0\|_{L^\infty})$$
 that does *not* require $E_0$ small. All known routes to it use the effective flux $F$ and Zlotnik-type ODE arguments whose constants degenerate as $E_0$ grows, because the nonlinear term $\int \rho |\dot u|^2$ can only be absorbed under a smallness condition. On the weak side, the gap is a selection principle (entropy/admissibility criterion) strong enough to defeat convex integration.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Li–Xin school (CUHK / Chinese Academy of Sciences).** Extending the 2D large-data global classical theory to 3D axisymmetric and to $\gamma$ near $1$; sharpening the non-existence results of Li–Wang–Xin for finite-energy classical solutions on $\mathbb{R}^3$.
 - **Bresch–Vasseur–Yu (Grenoble / UT Austin).** *Entropy-weak solutions* for general nonlinear density-dependent viscosities, published in *JEMS* 2022; ongoing work on the $\kappa$-entropy and its use for the constant-viscosity limit. *(frontier — verify: whether the BD framework can be perturbed to $\mu(\rho) \to \text{const}$.)*
@@ -108,6 +109,8 @@ that does *not* require $E_0$ small. All known routes to it use the effective fl
 - **Self-similar implosion.** Merle–Raphaël–Rodnianski–Szeftel's imploding solutions for compressible Euler and Navier–Stokes (2022) supply a singularity mechanism at $\rho \to \infty$; adapting it to a *vacuum* singularity is actively pursued. *(frontier — verify.)*
 - **Non-uniqueness by convex integration.** Chiodaroli–Feireisl–Kreml and successors continue to enlarge the class of non-unique weak solutions; whether vacuum is essential to those constructions is an open thread. *(frontier — verify.)*
 - **Numerical/structure-preserving.** Well-balanced and asymptotic-preserving schemes that keep $\rho \ge 0$ exactly are used to probe candidate blow-up scenarios; no computational evidence of large-data smooth blow-up with vacuum has been reported.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Huang et al. (2024) on *Global large strong solutions to the radially symmetric compressible Navier-Stokes equations in 2D solid balls* ([DOI](https://doi.org/10.1016/j.jde.2024.04.007)); and Li et al. (2025) on *Global Classical Solutions to the Full Compressible Navier–Stokes System in 3D Exterior Domains* ([DOI](https://doi.org/10.1137/24m1716549)).
 
 ## 8. Future Work
 
@@ -128,12 +131,14 @@ that does *not* require $E_0$ small. All known routes to it use the effective fl
 - **[SOTA / Recent]** X. Huang, J. Li, Z. Xin. *Global well-posedness of classical solutions with large oscillations and vacuum to the three-dimensional isentropic compressible Navier–Stokes equations.* Communications on Pure and Applied Mathematics, 65(4):549–585, 2012. [DOI](https://doi.org/10.1002/cpa.21382)
 - **[SOTA / Recent]** J. Li, Z. Xin. *Global well-posedness and large time asymptotic behavior of classical solutions to the compressible Navier–Stokes equations with vacuum.* Annals of PDE, 5:7, 2019. [DOI](https://doi.org/10.1007/s40818-019-0064-5)
 - **[SOTA / Recent]** A. Vasseur, C. Yu. *Existence of global weak solutions for 3D degenerate compressible Navier–Stokes equations.* Inventiones Mathematicae, 206(3):935–974, 2016. [DOI](https://doi.org/10.1007/s00222-016-0666-4)
-- **[SOTA / Recent]** D. Bresch, A. Vasseur, C. Yu. *Global existence of entropy-weak solutions to the compressible Navier–Stokes equations with non-linear density dependent viscosities.* Journal of the European Mathematical Society, 24(5):1791–1837, 2022.
+- **[SOTA / Recent]** D. Bresch, A. Vasseur, C. Yu. *Global existence of entropy-weak solutions to the compressible Navier–Stokes equations with non-linear density dependent viscosities.* Journal of the European Mathematical Society, 24(5):1791–1837, 2022. [DOI](https://doi.org/10.4171/jems/1143)
 - **[SOTA / Recent]** J. Li, Z. Wang, Z. Xin. *Non-existence of classical solutions with finite energy to the Cauchy problem of the compressible Navier–Stokes equations.* Archive for Rational Mechanics and Analysis, 232(2):557–590, 2019. [DOI](https://doi.org/10.1007/s00205-018-1328-z)
 - **[SOTA / Recent]** F. Merle, P. Raphaël, I. Rodnianski, J. Szeftel. *On the implosion of a compressible fluid I: Smooth self-similar inviscid profiles.* Annals of Mathematics, 196(2):567–778, 2022. [DOI](https://doi.org/10.4007/annals.2022.196.2.3)
 - **[Foundational]** D. Bresch, B. Desjardins. *Existence of global weak solutions for a 2D viscous shallow water equations and convergence to the quasi-geostrophic model.* Communications in Mathematical Physics, 238(1–2):211–223, 2003. [DOI](https://doi.org/10.1007/s00220-003-0859-8)
 - **[Survey]** E. Feireisl. *Dynamics of Viscous Compressible Fluids.* Oxford Lecture Series in Mathematics and its Applications 26, Oxford University Press, 2004. [DOI](https://doi.org/10.1093/acprof:oso/9780198528388.001.0001)
 - **[Survey]** A. Novotný, I. Straškraba. *Introduction to the Mathematical Theory of Compressible Flow.* Oxford University Press, 2004. [DOI](https://doi.org/10.1093/oso/9780198530848.001.0001)
+- **[SOTA]** Xiangdi Huang, Mengluan Su, et al.. *Global large strong solutions to the radially symmetric compressible Navier-Stokes equations in 2D solid balls.* 2024. — [DOI](https://doi.org/10.1016/j.jde.2024.04.007)
+- **[SOTA]** Jiaxu Li, Jing Li, Boqiang Lü. *Global Classical Solutions to the Full Compressible Navier–Stokes System in 3D Exterior Domains.* 2025. — [DOI](https://doi.org/10.1137/24m1716549)
 
 ## 10. Worked Example / Concrete Special Case
 

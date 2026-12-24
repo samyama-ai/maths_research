@@ -4,10 +4,11 @@ title: "Kahler-Ricci Flow Blowup"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kähler–Ricci Flow Blowup
@@ -83,7 +84,7 @@ Proven: (i) Type I $\Rightarrow$ soliton blowup limit; (ii) $R$ bounded $\Righta
 
 Unproven: the implication $T<\infty \Rightarrow \sup_{X\times[0,T)}R<\infty$ for a general Kähler class, and the exclusion (or classification) of Type II finite-time singularities on *compact* Kähler manifolds. The precise missing step is a **uniform lower bound on the volume ratio / Perelman entropy at the singular scale in a degenerating Kähler class** — equivalently, a non-collapsing estimate that survives when $\alpha_T$ has zero volume on a subvariety. Every current proof of $R\le C$ uses semi-ampleness of $\alpha_T$ to import a smooth model metric from $X_T$; when $\alpha_T$ is merely nef and big with non-semi-ample structure (or nef with $\alpha_T^n=0$), no such model exists.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Bamler's $\mathbb{F}$-convergence programme** (Berkeley) — metric-flow compactness without curvature bounds; being adapted to the Kähler setting to obtain singular-time limits as $\mathbb{RCD}$-type spaces *(frontier — verify)*.
 - **Guo–Phong–Song–Sturm** (Rutgers/Columbia) — non-perturbative $L^\infty$, diameter and Green's-function estimates for degenerate Monge–Ampère equations, aiming to bound $\mathrm{diam}(X,\omega(t))$ and the Sobolev constant at $T$ using only cohomological data.
@@ -91,6 +92,8 @@ Unproven: the implication $T<\infty \Rightarrow \sup_{X\times[0,T)}R<\infty$ for
 - **Tosatti–Collins–Guenancia** — regularity and singularity sets for degenerate Kähler–Einstein metrics on singular varieties, supplying the target geometry of the continuation.
 - **Chen–Wang–Sun school** — soliton degenerations and the connection to $K$-stability/$\mathbb{H}$-invariants for the limiting model.
 - **U(2)- and torus-invariant analysis** (Appleton, Máximo, Isenberg–Knopf–Šešum) — constructing further Type II Kähler examples to delimit any general theorem.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Jian et al. (2026) on *Finite time singularities of the Kähler–Ricci flow* ([DOI](https://doi.org/10.1007/s00222-026-01449-x)); and Guedj et al. (2025) on *Kähler families of Green’s functions* ([DOI](https://doi.org/10.5802/jep.291)).
 
 ## 8. Future Work
 
@@ -113,10 +116,12 @@ Unproven: the implication $T<\infty \Rightarrow \sup_{X\times[0,T)}R<\infty$ for
 - **[SOTA]** B. Guo, D. H. Phong, F. Tong. *On $L^\infty$ estimates for complex Monge–Ampère equations.* Annals of Mathematics 198 (2023), 393–418. [DOI](https://doi.org/10.4007/annals.2023.198.1.4)
 - **[SOTA]** B. Guo, D. H. Phong, J. Song, J. Sturm. *Diameter estimates in Kähler geometry.* Communications on Pure and Applied Mathematics 77 (2024), 3520–3556. [DOI](https://doi.org/10.1002/cpa.22196)
 - **[SOTA]** J. Enders, R. Müller, P. Topping. *On type-I singularities in Ricci flow.* Communications in Analysis and Geometry 19 (2011), 905–922.
-- **[SOTA]** D. Máximo. *On the blow-up of four-dimensional Ricci flow singularities.* Journal für die reine und angewandte Mathematik 692 (2014), 153–171.
+- **[SOTA]** D. Máximo. *On the blow-up of four-dimensional Ricci flow singularities.* Journal für die reine und angewandte Mathematik 692 (2014), 153–171. [DOI](https://doi.org/10.1515/crelle-2012-0080)
 - **[Survey]** J. Song, B. Weinkove. *An introduction to the Kähler–Ricci flow.* In: *An Introduction to the Kähler–Ricci Flow*, Lecture Notes in Mathematics 2086, Springer, 2013. [DOI](https://doi.org/10.1007/978-3-319-00819-6_3)
 - **[Survey]** V. Tosatti. *KAWA lecture notes on the Kähler–Ricci flow.* Annales de la Faculté des Sciences de Toulouse 27 (2018), 285–376. [DOI](https://doi.org/10.5802/afst.1571)
 - **[Survey]** N. Sesum, G. Tian. *Bounding scalar curvature and diameter along the Kähler–Ricci flow (after Perelman).* Journal of the Institute of Mathematics of Jussieu 7 (2008), 575–587. [DOI](https://doi.org/10.1017/s1474748008000133)
+- **[SOTA]** Wangjian Jian, Jian Song, Gang Tian. *Finite time singularities of the Kähler–Ricci flow.* 2026. — [DOI](https://doi.org/10.1007/s00222-026-01449-x)
+- **[SOTA]** Vincent Guedj, Tat Dat Tô. *Kähler families of Green’s functions.* 2025. — [DOI](https://doi.org/10.5802/jep.291)
 
 ## 10. Worked Example: $X=\mathrm{Bl}_p\mathbb{P}^2$
 

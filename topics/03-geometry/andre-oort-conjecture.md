@@ -4,10 +4,11 @@ title: "Andre-Oort Conjecture"
 topic: 03-geometry
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # André–Oort Conjecture
@@ -96,13 +97,15 @@ For the conjecture itself there is no gap: Section 4's last unconditional row is
 2. **Zilber–Pink.** Replace "special points" by "special subvarieties of complementary dimension". The missing step is a height bound for atypical intersection points that is uniform in the parameter of the intersecting special subvariety.
 3. **Uniformity in the level and the group.** Bounds in the current proof depend on $K$ and $(G,X)$ non-explicitly.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Effective André–Oort via sharply o-minimal structures.** Binyamini and Novikov's programme replaces Pila–Wilkie with polynomial-in-$\log$ counting; Binyamini–Schmidt–Yafaev use it for Galois bounds. Effective statements for $Y(1)^n$ with explicit constants are being pushed. *(frontier — verify)*
 - **Zilber–Pink.** Daw–Orr (UCL / Manchester / Reading) on unlikely intersections in $\mathcal{A}_2$ and quantitative reduction theory; Habegger–Pila on large Galois orbits.
 - **Heights and integral models.** Follow-ups to the PST canonical height, connecting to $p$-adic Hodge theory and to Esnault–Groechenig's integrality of rigid local systems; groups at Oxford, Toronto, Duke, IAS.
 - **Non-archimedean and function-field analogues.** André–Oort for Drinfeld modular varieties (Breuer and successors) and for $\mathcal{A}_g$ in positive characteristic (Moonen's $p$-adic canonical lifting circle).
 - **André–Oort for mixed Shimura varieties and variations of Hodge structure**, via Bakker–Klingler–Tsimerman's definability of period maps and the resulting algebraicity theorems.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Daw et al. (2025) on *Zilber–Pink in a product of modular curves assuming multiplicative degeneration* ([DOI](https://doi.org/10.1215/00127094-2025-0011)); and Richard et al. (2024) on *Height functions on Hecke orbits and the generalised André–Pink–Zannier conjecture* ([DOI](https://doi.org/10.1112/s0010437x2400722x)).
 
 ## 8. Future Work
 
@@ -113,7 +116,7 @@ For the conjecture itself there is no gap: Section 4's last unconditional row is
 
 ## 9. Key References
 
-- **[Foundational]** Y. André. *G-Functions and Geometry*. Aspects of Mathematics E13, Vieweg, 1989.
+- **[Foundational]** Y. André. *G-Functions and Geometry*. Aspects of Mathematics E13, Vieweg, 1989. [DOI](https://doi.org/10.1007/978-3-663-14108-2)
 - **[Foundational]** F. Oort. *Canonical liftings and dense sets of CM-points*, in "Arithmetic and Geometry" (F. Catanese, ed.), Cambridge University Press, 1997.
 - **[Foundational]** J. Pila, A. J. Wilkie. *The rational points of a definable set*. Duke Math. J. 133 (2006), 591–616. [DOI](https://doi.org/10.1215/s0012-7094-06-13336-7)
 - **[Foundational]** J. Pila, U. Zannier. *Rational points in periodic analytic sets and the Manin–Mumford conjecture*. Rend. Lincei Mat. Appl. 19 (2008), 149–162. [DOI](https://doi.org/10.4171/rlm/514)
@@ -129,6 +132,8 @@ For the conjecture itself there is no gap: Section 4's last unconditional row is
 - **[Survey]** T. Scanlon. *O-minimality as an approach to the André–Oort conjecture*. Panoramas et Synthèses 52, SMF, 2017.
 - **[Survey]** C. Daw. *The André–Oort conjecture via o-minimality*, in "O-minimality and Diophantine Geometry", LMS Lecture Note Series 421, Cambridge University Press, 2015. [DOI](https://doi.org/10.1017/cbo9781316106839.006)
 - **[Survey]** Y. Peterzil, S. Starchenko. *Definability of restricted theta functions and families of abelian varieties*. Duke Math. J. 162 (2013), 731–765. [DOI](https://doi.org/10.1215/00127094-2080018)
+- **[SOTA]** Christopher Daw, Martin Orr. *Zilber–Pink in a product of modular curves assuming multiplicative degeneration.* 2025. — [DOI](https://doi.org/10.1215/00127094-2025-0011)
+- **[SOTA]** Rodolphe Richard, Andrei Yafaev. *Height functions on Hecke orbits and the generalised André–Pink–Zannier conjecture.* 2024. — [DOI](https://doi.org/10.1112/s0010437x2400722x)
 
 ## 10. Worked Example / Concrete Special Case
 

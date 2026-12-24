@@ -4,10 +4,11 @@ title: "Congruence Subgroup Problem"
 topic: 02-algebra-group-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Congruence Subgroup Problem
@@ -96,9 +97,9 @@ Leading mathematicians suggest the following open pathways:
 
 - **[Foundational]** Bass, H., Milnor, J., and Serre, J.-P. *Solution of the congruence subgroup problem for $\mathrm{SL}_n$ ($n \ge 3$) and $\mathrm{Sp}_{2n}$ ($n \ge 2$).* Publications Mathématiques de l'IHÉS, 1967.
 - **[Foundational]** Serre, J.-P. *Le problème des groupes de congruence pour $\mathrm{SL}_2$.* Annals of Mathematics, 1970.
-- **[SOTA / Recent]** Prasad, G., and Rapinchuk, A. S. *Developments on the congruence subgroup problem after the work of Bass, Milnor and Serre.* Collected Papers of John Milnor, American Mathematical Society, 2007.
-- **[Survey]** Rapinchuk, A. S. *The Congruence Subgroup Problem.* Mathematics Newsletter, Ramanujan Mathematical Society, 2014.
-- **[Survey]** Lubotzky, A., and Segal, D. *Subgroup Growth.* Progress in Mathematics, Birkhäuser, 2003.
+- **[SOTA / Recent]** Prasad, G., and Rapinchuk, A. S. *Developments on the congruence subgroup problem after the work of Bass, Milnor and Serre.* Collected Papers of John Milnor, American Mathematical Society, 2007. [arXiv:0809.1622](https://arxiv.org/abs/0809.1622)
+- **[Survey]** Rapinchuk, A. S. *The Congruence Subgroup Problem.* Mathematics Newsletter, Ramanujan Mathematical Society, 2014. [DOI](https://doi.org/10.14288/1.0043420)
+- **[Survey]** Lubotzky, A., and Segal, D. *Subgroup Growth.* Progress in Mathematics, Birkhäuser, 2003. [DOI](https://doi.org/10.1007/978-3-0348-8965-0)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Invariant Measures of 2D Navier-Stokes"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Invariant Measures of 2D Navier-Stokes
@@ -90,13 +91,15 @@ Three precise gaps separate proven results from the general statement:
 2. **Regularity of $\mu$.** It is unknown whether $\mu$ is absolutely continuous with respect to any Gaussian measure, whether its finite-dimensional marginals have smooth densities, or whether $\mu$ charges $C^\infty$.
 3. **Uniform-in-$\nu$ statistics.** No rigorous derivation exists of the Kraichnan enstrophy-cascade spectrum $E(k) \sim k^{-3}$ (or $k^{-3}(\log k)^{-1/3}$) for $\mu_\nu$; the Batchelor result is for a passive scalar at *fixed* Reynolds number, not for the velocity field at high Reynolds number.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Lyapunov exponents and chaos.** Bedrossian, Blumenthal, Punshon-Smith and collaborators (Maryland, Brown, Georgia Tech) continue the projective-Hörmander programme: quantitative lower bounds on $\lambda_1$, anomalous dissipation for passive scalars, and Eulerian (as opposed to Lagrangian) chaos. Extension of positive-$\lambda_1$ results to the Eulerian velocity field itself remains *(frontier — verify)*.
 - **Minimal forcing sets.** Work on removing bracket hypotheses via control-theoretic irreducibility and refined Malliavin bounds; Shirikyan and coauthors (Cergy) study controllability of NSE with degenerate forcing on general domains and with boundary control.
 - **Non-Gaussian and non-white forcing.** Ergodicity for bounded/Haar-type kicks, Lévy noise, and rough forcing; Kuksin–Nersesyan–Shirikyan results on exponential mixing for a wide class of driving processes.
 - **Regularity structures and singular limits.** Techniques from Hairer's regularity-structures programme applied to space-time white noise forced 2D NSE (critical/borderline case), where the invariant measure is expected to be related to the enstrophy Gibbs measure *(frontier — verify)*.
 - **Gibbsian/Euler invariant measures.** Renewed interest in invariant measures for 2D Euler (Albeverio–Cruzeiro-type white-noise vorticity measures, energy–enstrophy Gaussians) as candidate limits of $\mu_\nu$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Glatt-Holtz et al. (2025) on *On the long-time statistical behavior of smooth solutions of the weakly damped, stochastically-driven KdV equation* ([DOI](https://doi.org/10.1090/tran/9398)); and Cooperman et al. (2025) on *Exponential scalar mixing for the 2D Navier–Stokes equations with degenerate stochastic forcing* ([DOI](https://doi.org/10.1007/s00222-025-01384-3)).
 
 ## 8. Future Work
 
@@ -110,18 +113,20 @@ Three precise gaps separate proven results from the general statement:
 
 - **[Foundational]** F. Flandoli, B. Maslowski. *Ergodicity of the 2-D Navier–Stokes equation under random perturbations.* Communications in Mathematical Physics 172 (1995), 119–141.
 - **[Foundational]** S. Kuksin, A. Shirikyan. *Stochastic dissipative PDEs and Gibbs measures.* Communications in Mathematical Physics 213 (2000), 291–330.
-- **[Foundational]** W. E, J. C. Mattingly, Ya. G. Sinai. *Gibbsian dynamics and ergodicity for the stochastically forced Navier–Stokes equation.* Communications in Mathematical Physics 224 (2001), 83–106.
-- **[Foundational]** J. Bricmont, A. Kupiainen, R. Lefevere. *Exponential mixing of the 2D stochastic Navier–Stokes dynamics.* Communications in Mathematical Physics 230 (2002), 87–132.
+- **[Foundational]** W. E, J. C. Mattingly, Ya. G. Sinai. *Gibbsian dynamics and ergodicity for the stochastically forced Navier–Stokes equation.* Communications in Mathematical Physics 224 (2001), 83–106. [DOI](https://doi.org/10.1007/s002201224083)
+- **[Foundational]** J. Bricmont, A. Kupiainen, R. Lefevere. *Exponential mixing of the 2D stochastic Navier–Stokes dynamics.* Communications in Mathematical Physics 230 (2002), 87–132. [DOI](https://doi.org/10.1007/s00220-002-0708-1)
 - **[Foundational]** J. C. Mattingly. *Exponential convergence for the stochastically forced Navier–Stokes equations and other partially dissipative dynamics.* Communications in Mathematical Physics 230 (2002), 421–462.
-- **[SOTA]** M. Hairer, J. C. Mattingly. *Ergodicity of the 2D Navier–Stokes equations with degenerate stochastic forcing.* Annals of Mathematics 164 (2006), 993–1032.
-- **[SOTA]** M. Hairer, J. C. Mattingly. *Spectral gaps in Wasserstein distances and the 2D stochastic Navier–Stokes equations.* Annals of Probability 36 (2008), 2050–2091.
-- **[SOTA]** M. Hairer, J. C. Mattingly. *A theory of hypoellipticity and unique ergodicity for semilinear stochastic PDEs.* Electronic Journal of Probability 16 (2011), 658–738.
-- **[SOTA]** P. Constantin, N. Glatt-Holtz, V. Vicol. *Unique ergodicity for fractionally dissipated, stochastically forced 2D Euler equations.* Communications in Mathematical Physics 330 (2014), 819–857.
-- **[SOTA / Recent]** J. Bedrossian, A. Blumenthal, S. Punshon-Smith. *A regularity method for lower bounds on the Lyapunov exponent for stochastic differential equations.* Inventiones Mathematicae 227 (2022), 429–516.
-- **[SOTA / Recent]** J. Bedrossian, A. Blumenthal, S. Punshon-Smith. *The Batchelor spectrum of passive scalar turbulence in stochastic fluid mechanics at fixed Reynolds number.* Communications on Pure and Applied Mathematics 75 (2022), 1237–1291.
-- **[Survey / Book]** S. Kuksin, A. Shirikyan. *Mathematics of Two-Dimensional Turbulence.* Cambridge University Press, Cambridge Tracts in Mathematics 194, 2012.
-- **[Survey]** S. Kuksin. *The Eulerian limit for 2D statistical hydrodynamics.* Journal of Statistical Physics 115 (2004), 469–492.
-- **[Background]** G. Da Prato, J. Zabczyk. *Ergodicity for Infinite Dimensional Systems.* Cambridge University Press, LMS Lecture Note Series 229, 1996.
+- **[SOTA]** M. Hairer, J. C. Mattingly. *Ergodicity of the 2D Navier–Stokes equations with degenerate stochastic forcing.* Annals of Mathematics 164 (2006), 993–1032. [DOI](https://doi.org/10.4007/annals.2006.164.993)
+- **[SOTA]** M. Hairer, J. C. Mattingly. *Spectral gaps in Wasserstein distances and the 2D stochastic Navier–Stokes equations.* Annals of Probability 36 (2008), 2050–2091. [DOI](https://doi.org/10.1214/08-aop392)
+- **[SOTA]** M. Hairer, J. C. Mattingly. *A theory of hypoellipticity and unique ergodicity for semilinear stochastic PDEs.* Electronic Journal of Probability 16 (2011), 658–738. [DOI](https://doi.org/10.1214/ejp.v16-875)
+- **[SOTA]** P. Constantin, N. Glatt-Holtz, V. Vicol. *Unique ergodicity for fractionally dissipated, stochastically forced 2D Euler equations.* Communications in Mathematical Physics 330 (2014), 819–857. [DOI](https://doi.org/10.1007/s00220-014-2003-3)
+- **[SOTA / Recent]** J. Bedrossian, A. Blumenthal, S. Punshon-Smith. *A regularity method for lower bounds on the Lyapunov exponent for stochastic differential equations.* Inventiones Mathematicae 227 (2022), 429–516. [DOI](https://doi.org/10.1007/s00222-021-01069-7)
+- **[SOTA / Recent]** J. Bedrossian, A. Blumenthal, S. Punshon-Smith. *The Batchelor spectrum of passive scalar turbulence in stochastic fluid mechanics at fixed Reynolds number.* Communications on Pure and Applied Mathematics 75 (2022), 1237–1291. [DOI](https://doi.org/10.1002/cpa.22022)
+- **[Survey / Book]** S. Kuksin, A. Shirikyan. *Mathematics of Two-Dimensional Turbulence.* Cambridge University Press, Cambridge Tracts in Mathematics 194, 2012. [DOI](https://doi.org/10.1017/cbo9781139137119)
+- **[Survey]** S. Kuksin. *The Eulerian limit for 2D statistical hydrodynamics.* Journal of Statistical Physics 115 (2004), 469–492. [DOI](https://doi.org/10.1023/b:joss.0000019830.64243.a2)
+- **[Background]** G. Da Prato, J. Zabczyk. *Ergodicity for Infinite Dimensional Systems.* Cambridge University Press, LMS Lecture Note Series 229, 1996. [DOI](https://doi.org/10.1017/cbo9780511662829)
+- **[SOTA]** Nathan Glatt-Holtz, Vincent R. Martinez, Geordie Richards. *On the long-time statistical behavior of smooth solutions of the weakly damped, stochastically-driven KdV equation.* 2025. — [DOI](https://doi.org/10.1090/tran/9398)
+- **[SOTA]** William Cooperman, Keefer Rowan. *Exponential scalar mixing for the 2D Navier–Stokes equations with degenerate stochastic forcing.* 2025. — [DOI](https://doi.org/10.1007/s00222-025-01384-3)
 
 ## 10. Worked Example / Concrete Special Case
 

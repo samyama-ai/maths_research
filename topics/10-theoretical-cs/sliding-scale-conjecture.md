@@ -4,10 +4,11 @@ title: "Sliding Scale Conjecture"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Sliding Scale Conjecture
@@ -91,12 +92,14 @@ $$
 $$
 where $G'$ uses only $O(\log |G|)$ random bits. Every known construction achieving the soundness pays $\Omega(t \log |G|)$ randomness.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 * **HDX-based agreement testing.** Bafna and Minzer's characterization of direct-product testing via coboundary expansion, and Bafna–Minzer–Vyas's quasi-linear-size 2-query PCPs with small soundness, replace the algebraic low-degree test by sparse complexes. Sparsity is exactly randomness-efficiency, making this the most direct current attack on the SSC randomness bottleneck. *(frontier — verify the precise soundness/alphabet tradeoff achieved.)*
 * **Projection Games Conjecture (PGC).** Moshkovitz's weaker statement — near-linear-size projection games with soundness $\varepsilon$ and alphabet $\mathrm{poly}(1/\varepsilon)$ for *constant* $\varepsilon$ — is the size-efficient sibling of SSC and is a proving ground for the same composition machinery.
 * **Derandomized/decoupled repetition.** Work on parallel repetition with correlated questions (expander-walk repetition for *specific* game families, e.g. games with structured or "fortified" constraint graphs) seeks the missing amplification step on restricted instances.
 * **Groups.** Weizmann (Dinur, Minzer, Safra), MIT/Tel Aviv (Bafna, Moshkovitz), IISc/TIFR (Harsha, Bhangale), and the broader PCP/hardness community.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bafna et al. (2025) on *Quasi-Linear Size PCPs with Small Soundness from HDX* ([DOI](https://doi.org/10.1145/3717823.3718197)); and Dikstein et al. (2024) on *Low Acceptance Agreement Tests via Bounded-Degree Symplectic HDXs* ([DOI](https://doi.org/10.1109/focs61266.2024.00058)).
 
 ## 8. Future Work
 
@@ -108,20 +111,22 @@ where $G'$ uses only $O(\log |G|)$ random bits. Every known construction achievi
 
 ## 9. Key References
 
-- **[Foundational]** M. Bellare, S. Goldwasser, C. Lund, A. Russell. *Efficient Probabilistically Checkable Proofs and Applications to Approximation.* STOC 1993, pp. 294–304.
-- **[Foundational]** S. Arora, C. Lund, R. Motwani, M. Sudan, M. Szegedy. *Proof Verification and the Hardness of Approximation Problems.* Journal of the ACM 45(3):501–555, 1998.
-- **[Foundational]** R. Raz. *A Parallel Repetition Theorem.* SIAM Journal on Computing 27(3):763–803, 1998.
-- **[Foundational]** R. Raz, S. Safra. *A Sub-Constant Error-Probability Low-Degree Test, and a Sub-Constant Error-Probability PCP Characterization of NP.* STOC 1997, pp. 475–484.
+- **[Foundational]** M. Bellare, S. Goldwasser, C. Lund, A. Russell. *Efficient Probabilistically Checkable Proofs and Applications to Approximation.* STOC 1993, pp. 294–304. [DOI](https://doi.org/10.1145/167088.167174)
+- **[Foundational]** S. Arora, C. Lund, R. Motwani, M. Sudan, M. Szegedy. *Proof Verification and the Hardness of Approximation Problems.* Journal of the ACM 45(3):501–555, 1998. [DOI](https://doi.org/10.1145/278298.278306)
+- **[Foundational]** R. Raz. *A Parallel Repetition Theorem.* SIAM Journal on Computing 27(3):763–803, 1998. [DOI](https://doi.org/10.1137/s0097539795280895)
+- **[Foundational]** R. Raz, S. Safra. *A Sub-Constant Error-Probability Low-Degree Test, and a Sub-Constant Error-Probability PCP Characterization of NP.* STOC 1997, pp. 475–484. [DOI](https://doi.org/10.1145/258533.258641)
 - **[SOTA]** I. Dinur, E. Fischer, G. Kindler, R. Raz, S. Safra. *PCP Characterizations of NP: Toward a Polynomially-Small Error-Probability.* STOC 1999; journal version, Computational Complexity 20(3):413–504, 2011.
 - **[SOTA]** D. Moshkovitz, R. Raz. *Two-Query PCP with Subconstant Error.* Journal of the ACM 57(5), Article 29, 2010.
 - **[SOTA]** I. Dinur, P. Harsha. *Composition of Low-Error 2-Query PCPs Using Decodable PCPs.* SIAM Journal on Computing 42(6):2452–2486, 2013 (FOCS 2009).
-- **[Obstacle]** U. Feige, J. Kilian. *Impossibility Results for Recycling Random Bits in Two-Prover Proof Systems.* STOC 1995, pp. 457–468.
+- **[Obstacle]** U. Feige, J. Kilian. *Impossibility Results for Recycling Random Bits in Two-Prover Proof Systems.* STOC 1995, pp. 457–468. [DOI](https://doi.org/10.1145/225058.225183)
 - **[Obstacle]** R. Raz. *A Counterexample to Strong Parallel Repetition.* SIAM Journal on Computing 40(3):771–777, 2011.
-- **[Related]** S. Arora, M. Sudan. *Improved Low-Degree Testing and its Applications.* Combinatorica 23(3):365–426, 2003.
-- **[Related]** I. Dinur, G. Kindler, R. Raz, S. Safra. *Approximating CVP to Within Almost-Polynomial Factors is NP-Hard.* Combinatorica 23(2):205–243, 2003.
+- **[Related]** S. Arora, M. Sudan. *Improved Low-Degree Testing and its Applications.* Combinatorica 23(3):365–426, 2003. [DOI](https://doi.org/10.1007/s00493-003-0025-0)
+- **[Related]** I. Dinur, G. Kindler, R. Raz, S. Safra. *Approximating CVP to Within Almost-Polynomial Factors is NP-Hard.* Combinatorica 23(2):205–243, 2003. [DOI](https://doi.org/10.1007/s00493-003-0019-y)
 - **[Related]** D. Moshkovitz. *The Projection Games Conjecture and the NP-Hardness of $\ln n$-Approximating Set-Cover.* Theory of Computing 11:221–235, 2015.
-- **[Frontier]** M. Bafna, D. Minzer. *Characterizing Direct Product Testing via Coboundary Expansion.* STOC 2024.
+- **[Frontier]** M. Bafna, D. Minzer. *Characterizing Direct Product Testing via Coboundary Expansion.* STOC 2024. [DOI](https://doi.org/10.1145/3618260.3649714)
 - **[Survey]** O. Goldreich. *Computational Complexity: A Conceptual Perspective.* Cambridge University Press, 2008 (Ch. 9, PCP).
+- **[SOTA]** Mitali Bafna, Dor Minzer, et al.. *Quasi-Linear Size PCPs with Small Soundness from HDX.* 2025. — [DOI](https://doi.org/10.1145/3717823.3718197)
+- **[SOTA]** Yotam Dikstein, Irit Dinur, Alexander Lubotzky. *Low Acceptance Agreement Tests via Bounded-Degree Symplectic HDXs.* 2024. — [DOI](https://doi.org/10.1109/focs61266.2024.00058)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Burning Number Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Burning Number Conjecture
@@ -93,13 +94,15 @@ The exact boundary: current methods produce a bound of the form $\sqrt n + f(n)$
 1. **Asymptotic-to-exact.** Show $b(G)\le\sqrt n + O(1)$, then $b(G)\le\lceil\sqrt n\rceil$ for all $n \ge n_0$. This requires a near-perfect ball-packing argument on trees, with total overlap $O(\sqrt n)$ vertices rather than $\Theta(n)$.
 2. **Small cases.** Even granted the large-$n$ statement, verifying all $n < n_0$ is infeasible by brute force because $n_0$ from the current proof is astronomically large and the decision problem is NP-hard.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Sharpening Norin–Turcotte.** Groups at McGill (Norin, Turcotte) and in the French combinatorics community (Bastide, Bonamy, Pierron, Rabie) are working on making the error term additive, aiming at $b(G)\le\sqrt n+O(1)$ or $\sqrt{n}+O(n^{1/4})$ for trees. *(frontier — verify)*
 - **Structural restrictions.** Extensions of the tight results from spiders and double spiders to trees with a bounded number of branch vertices or bounded number of leaves; this is the most active exact-bound direction (Tan, Teh, and coauthors). *(frontier — verify)*
 - **Minimum-degree and expansion hypotheses.** Graphs with larger minimum degree or positive expansion have fast-growing balls, and several works establish $b(G) = O(n^{1/3})$-type bounds or the full conjecture under such hypotheses. *(frontier — verify)*
 - **Algorithmic and inapproximability side.** Improved approximation ratios for trees and interval graphs, parameterized complexity in treewidth/distance-to-cluster, and hardness of approximation for general graphs (García-Díaz et al.; Kare–Reddy lineage).
 - **Variants** attracting attention: burning with multiple sources per round, edge burning, burning in directed and temporal graphs, and the *burning game* between an arsonist and a firefighter.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chiarelli et al. (2026) on *The burning game on graphs* ([DOI](https://doi.org/10.1016/j.disc.2026.115027)); and Leong et al. (2026) on *Extremal trees with prescribed burning numbers* ([DOI](https://doi.org/10.1016/j.dam.2026.09.014)).
 
 ## 8. Future Work
 
@@ -113,17 +116,19 @@ The exact boundary: current methods produce a bound of the form $\sqrt n + f(n)$
 
 - **[Foundational]** Anthony Bonato, Jeannette Janssen, Elham Roshanbin. *How to burn a graph.* Internet Mathematics 12(1–2), 85–100, 2016.
 - **[Foundational]** Anthony Bonato, Jeannette Janssen, Elham Roshanbin. *Burning a graph as a model of social contagion.* Proc. WAW 2014, LNCS 8882, Springer, 13–22, 2014.
-- **[SOTA / Recent]** Sergey Norin, Jérémie Turcotte. *The burning number conjecture holds asymptotically.* Journal of Combinatorial Theory, Series B 168, 208–227, 2024.
-- **[SOTA / Recent]** Paul Bastide, Marthe Bonamy, Anthony Bonato, Pierre Charbit, Shahin Kamali, Théo Pierron, Mikaël Rabie. *Improved pyrotechnics: Closer to the burning number conjecture.* Electronic Journal of Combinatorics 30(4), #P4.2, 2023.
-- **[Bound]** Max Land, Linyuan Lu. *An upper bound on the burning number of graphs.* Proc. WAW 2016, LNCS 10088, Springer, 1–8, 2016.
+- **[SOTA / Recent]** Sergey Norin, Jérémie Turcotte. *The burning number conjecture holds asymptotically.* Journal of Combinatorial Theory, Series B 168, 208–227, 2024. [DOI](https://doi.org/10.1016/j.jctb.2024.05.003)
+- **[SOTA / Recent]** Paul Bastide, Marthe Bonamy, Anthony Bonato, Pierre Charbit, Shahin Kamali, Théo Pierron, Mikaël Rabie. *Improved pyrotechnics: Closer to the burning number conjecture.* Electronic Journal of Combinatorics 30(4), #P4.2, 2023. [DOI](https://doi.org/10.37236/11113)
+- **[Bound]** Max Land, Linyuan Lu. *An upper bound on the burning number of graphs.* Proc. WAW 2016, LNCS 10088, Springer, 1–8, 2016. [DOI](https://doi.org/10.1007/978-3-319-49787-7_1)
 - **[Hardness]** Stéphane Bessy, Anthony Bonato, Jeannette Janssen, Dieter Rautenbach, Elham Roshanbin. *Burning a graph is hard.* Discrete Applied Mathematics 232, 73–87, 2017.
-- **[Special classes]** Anthony Bonato, Thomas Lidbetter. *Bounds on the burning numbers of spiders and path-forests.* Theoretical Computer Science 794, 12–19, 2019.
-- **[Special classes]** Ta Sheng Tan, Wen Chean Teh. *Graph burning: Tight bounds on the burning numbers of path forests and spiders.* Applied Mathematics and Computation 385, 125447, 2020.
+- **[Special classes]** Anthony Bonato, Thomas Lidbetter. *Bounds on the burning numbers of spiders and path-forests.* Theoretical Computer Science 794, 12–19, 2019. [DOI](https://doi.org/10.1016/j.tcs.2018.05.035)
+- **[Special classes]** Ta Sheng Tan, Wen Chean Teh. *Graph burning: Tight bounds on the burning numbers of path forests and spiders.* Applied Mathematics and Computation 385, 125447, 2020. [DOI](https://doi.org/10.1016/j.amc.2020.125447)
 - **[Random / products]** Dieter Mitsche, Paweł Prałat, Elham Roshanbin. *Burning graphs: a probabilistic perspective.* Graphs and Combinatorics 33, 449–471, 2017.
-- **[Products]** Dieter Mitsche, Paweł Prałat, Elham Roshanbin. *Burning number of graph products.* Theoretical Computer Science 746, 124–135, 2018.
-- **[Algorithms]** Anthony Bonato, Shahin Kamali. *Approximation algorithms for graph burning.* Proc. TAMC 2019, LNCS 11436, Springer, 74–92, 2019.
-- **[Algorithms]** Anjeneya Swami Kare, I. Vinod Reddy. *Parameterized algorithms for graph burning problem.* Proc. IWOCA 2019, LNCS 11638, Springer, 304–314, 2019.
-- **[Survey]** Anthony Bonato. *A survey of graph burning.* Contributions to Discrete Mathematics 16(1), 185–197, 2021.
+- **[Products]** Dieter Mitsche, Paweł Prałat, Elham Roshanbin. *Burning number of graph products.* Theoretical Computer Science 746, 124–135, 2018. [DOI](https://doi.org/10.1016/j.tcs.2018.06.036)
+- **[Algorithms]** Anthony Bonato, Shahin Kamali. *Approximation algorithms for graph burning.* Proc. TAMC 2019, LNCS 11436, Springer, 74–92, 2019. [DOI](https://doi.org/10.1007/978-3-030-14812-6_6)
+- **[Algorithms]** Anjeneya Swami Kare, I. Vinod Reddy. *Parameterized algorithms for graph burning problem.* Proc. IWOCA 2019, LNCS 11638, Springer, 304–314, 2019. [DOI](https://doi.org/10.1007/978-3-030-25005-8_25)
+- **[Survey]** Anthony Bonato. *A survey of graph burning.* Contributions to Discrete Mathematics 16(1), 185–197, 2021. [DOI](https://doi.org/10.55016/ojs/cdm.v16i1.71194)
+- **[SOTA]** Nina Chiarelli, Vesna Iršič, et al.. *The burning game on graphs.* 2026. — [DOI](https://doi.org/10.1016/j.disc.2026.115027)
+- **[SOTA]** Eugene Jun Tong Leong, Kai An Sim, Wen Chean Teh. *Extremal trees with prescribed burning numbers.* 2026. — [DOI](https://doi.org/10.1016/j.dam.2026.09.014)
 
 ## 10. Worked Example / Concrete Special Case
 

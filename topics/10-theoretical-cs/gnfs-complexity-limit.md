@@ -4,10 +4,11 @@ title: "GNFS Complexity Limit"
 topic: 10-theoretical-cs
 status: empirically-supported
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # GNFS Complexity Limit
@@ -79,13 +80,15 @@ The exact mathematical boundaries that must be crossed to fully resolve the conj
 1. **The Analytic Gap (Unconditional Upper Bound):** To formally prove GNFS operates in $L_N[1/3]$, one must prove that the proportion of $B$-smooth integers in the deterministic bivariate sequence $F(a, b) = b^d f(a/b)$ strictly obeys the analytic $\Psi(X, B)/X$ asymptotic estimates. Currently, modern analytic number theory can only unconditionally prove smoothness distributions for polynomials of extremely low degrees (typically $d \le 3$), leaving an immense mathematical chasm before arbitrary polynomial degrees.
 2. **The Complexity Gap (Absolute Lower Bound):** Proving that no classical integer factorization algorithm can operate in time $L_N[\alpha]$ for $\alpha < 1/3$ requires a colossal breakthrough in computational complexity theory. Because it is not even known if $P \neq NP$, or if integer factorization is strictly separated from $P$, proving an unconditional classical lower bound of $\exp((\ln N)^{1/3})$ requires entirely novel circuit lower-bound techniques, as standard methods are blocked by the Razborov-Rudich Natural Proofs barrier.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Active theoretical research continues to probe the edges of the $1/3$ barrier through various mathematical lenses:
 
 - **Tower Number Field Sieve (TNFS):** Originally designed for the discrete logarithm problem, researchers are exploring whether forming extensions over intermediate number fields (towers of fields) rather than directly over $\mathbb{Q}$ can yield polynomials with smaller combined coefficient norms. Thus far, the lack of small subfields in $\mathbb{Q}$ has thwarted a reduction in the $\alpha = 1/3$ exponent for integer factorization.
 - **Quantum-Classical Hybrid Sieve (NISQ):** *(frontier — verify)* Given the slow maturation of fully error-corrected quantum computers required for Shor's algorithm, active research investigates whether noisy intermediate-scale quantum (NISQ) devices can be utilized to execute the lattice-sieving phase or the Block Wiedemann matrix reduction phase of GNFS. This could potentially yield a hybrid algorithm that classically handles polynomial generation but pushes the observed time exponent slightly below $1/3$.
 - **Rigorous Smoothness Analytics:** Mathematicians at institutions such as the Max Planck Institute for Mathematics and INRIA (specifically the CARAMBA team) continue efforts to expand the unconditionally proven range of the Canfield-Erdős-Pomerance bounds for specific, deterministically constructed polynomial families, slowly edging toward a rigorous $L_N[1/3]$ proof.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhu et al. (2026) on *On the complexity formulae of the number field sieve and its variants* ([DOI](https://doi.org/10.1007/s10623-025-01788-5)).
 
 ## 8. Future Work
 
@@ -97,11 +100,12 @@ Leading mathematicians and cryptanalysts have articulated several strategic path
 
 ## 9. Key References
 
-- **[Foundational]** Buhler, J. P., Lenstra, H. W., & Pomerance, C. *Factoring integers with the number field sieve.* The Development of the Number Field Sieve, Lecture Notes in Mathematics Vol. 1554, Springer, 1993.
-- **[Foundational]** Coppersmith, D. *Modifications to the number field sieve.* Journal of Cryptology, 6(3), 169-180, 1993.
+- **[Foundational]** Buhler, J. P., Lenstra, H. W., & Pomerance, C. *Factoring integers with the number field sieve.* The Development of the Number Field Sieve, Lecture Notes in Mathematics Vol. 1554, Springer, 1993. [DOI](https://doi.org/10.1007/bfb0091539)
+- **[Foundational]** Coppersmith, D. *Modifications to the number field sieve.* Journal of Cryptology, 6(3), 169-180, 1993. [DOI](https://doi.org/10.1007/bf00198464)
 - **[SOTA / Recent]** Boudot, F., Gaudry, P., Guillevic, A., Heninger, N., Thomé, E., & Zimmermann, P. *Comparing the difficulty of factorization and discrete logarithm: a 240-digit experiment.* Advances in Cryptology – CRYPTO 2020, Springer, 2020.
-- **[SOTA / Recent]** Barbulescu, R., Gaudry, P., Joux, A., & Thomé, E. *A heuristic quasi-polynomial algorithm for discrete logarithm in finite fields of small characteristic.* Advances in Cryptology – EUROCRYPT 2014, Springer, 2014.
+- **[SOTA / Recent]** Barbulescu, R., Gaudry, P., Joux, A., & Thomé, E. *A heuristic quasi-polynomial algorithm for discrete logarithm in finite fields of small characteristic.* Advances in Cryptology – EUROCRYPT 2014, Springer, 2014. [DOI](https://doi.org/10.1007/978-3-642-55220-5_1)
 - **[Survey]** Pomerance, C. *A Tale of Two Sieves.* Notices of the American Mathematical Society, 43(12), 1473-1485, 1996.
+- **[SOTA]** Yuqing Zhu, Chang Lv, Jiqiang Liu. *On the complexity formulae of the number field sieve and its variants.* 2026. — [DOI](https://doi.org/10.1007/s10623-025-01788-5)
 
 ## 10. Worked Example / Concrete Special Case
 

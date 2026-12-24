@@ -4,10 +4,11 @@ title: "Global Structure of Turing Degrees"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Global Structure of Turing Degrees
@@ -82,13 +83,15 @@ Proven: biinterpretability **with parameters**, plus rigidity **on the cone abov
 
 The exact step is: given $\pi$ trivial above $\mathbf{0}''$ and $\mathbf{a}$ arbitrary, show that the countable ideal $\mathcal{D}(\leq\mathbf{a})$ together with its coded copy of $\mathbb{N}$ recovers $A$ itself, uniformly and parameter-freely. Equivalently: strengthen Posner–Robinson-type "everything is a jump relative to something" theorems from the double-jump level to the single-degree level. Cooper's claimed automorphism would close the gap the other way; it remains unverified.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Berkeley (Slaman, Woodin and students).** Continued refinement of coding: reducing the parameter count in the biinterpretability proof and analysing which ideals are definable. The stated target is biinterpretability from a *definable* parameter.
 - **Cornell (Shore).** Definability of ideals, jump classes and $n$-REA degrees in $\mathcal{D}$ and $\mathcal{D}(\leq\mathbf{0}')$; surveys the programme in *The Turing degrees: an introduction* (2015).
 - **Martin's conjecture line.** Lutz and Siskind, *Part 1 of Martin's conjecture for order-preserving and measure-preserving functions* (2021–2023), proved the first part of the conjecture for these restricted function classes — the strongest unconditional progress in decades, and directly relevant to constraining automorphisms on cones. *(frontier — verify current publication status)*
 - **Reverse-mathematical calibration.** Work relating the strength of the Posner–Robinson theorem and of jump-definability arguments to subsystems of $Z_2$ (Shore–Slaman-style arguments formalized in $\mathsf{ATR}_0$-adjacent systems). *(frontier — verify)*
 - **Status of Cooper's claim.** Still not accepted; no published refutation of a specific error, but no verification either. Treat $\mathcal{D}$ as neither known rigid nor known non-rigid.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Koh (2025) on *Effective presentations, reductions, and degrees* ([DOI](https://doi.org/10.32657/10356/199710)).
 
 ## 8. Future Work
 
@@ -100,19 +103,20 @@ The exact step is: given $\pi$ trivial above $\mathbf{0}''$ and $\mathbf{a}$ arb
 
 ## 9. Key References
 
-- **[Foundational]** S. C. Kleene and E. L. Post. *The upper semi-lattice of degrees of recursive unsolvability.* Annals of Mathematics 59 (1954), 379–407.
-- **[Foundational]** C. Spector. *On degrees of recursive unsolvability.* Annals of Mathematics 64 (1956), 581–592.
-- **[Foundational]** S. G. Simpson. *First-order theory of the degrees of recursive unsolvability.* Annals of Mathematics 105 (1977), 121–139.
+- **[Foundational]** S. C. Kleene and E. L. Post. *The upper semi-lattice of degrees of recursive unsolvability.* Annals of Mathematics 59 (1954), 379–407. [DOI](https://doi.org/10.2307/1969708)
+- **[Foundational]** C. Spector. *On degrees of recursive unsolvability.* Annals of Mathematics 64 (1956), 581–592. [DOI](https://doi.org/10.2307/1969604)
+- **[Foundational]** S. G. Simpson. *First-order theory of the degrees of recursive unsolvability.* Annals of Mathematics 105 (1977), 121–139. [DOI](https://doi.org/10.2307/1971028)
 - **[Foundational]** D. B. Posner and R. W. Robinson. *Degrees joining to $\mathbf{0}'$.* Journal of Symbolic Logic 46 (1981), 714–722.
 - **[Foundational]** R. A. Shore. *The theory of the degrees below $\mathbf{0}'$.* Journal of the London Mathematical Society 24 (1981), 1–14.
-- **[SOTA]** T. A. Slaman and W. H. Woodin. *Definability in the Turing degrees.* Illinois Journal of Mathematics 30 (1986), 320–334.
-- **[SOTA]** R. A. Shore and T. A. Slaman. *Defining the Turing jump.* Mathematical Research Letters 6 (1999), 711–722.
-- **[SOTA]** A. Nies, R. A. Shore and T. A. Slaman. *Interpretability and definability in the recursively enumerable degrees.* Proceedings of the London Mathematical Society 77 (1998), 241–291.
+- **[SOTA]** T. A. Slaman and W. H. Woodin. *Definability in the Turing degrees.* Illinois Journal of Mathematics 30 (1986), 320–334. [DOI](https://doi.org/10.1215/ijm/1256044641)
+- **[SOTA]** R. A. Shore and T. A. Slaman. *Defining the Turing jump.* Mathematical Research Letters 6 (1999), 711–722. [DOI](https://doi.org/10.4310/mrl.1999.v6.n6.a10)
+- **[SOTA]** A. Nies, R. A. Shore and T. A. Slaman. *Interpretability and definability in the recursively enumerable degrees.* Proceedings of the London Mathematical Society 77 (1998), 241–291. [DOI](https://doi.org/10.1112/s002461159800046x)
 - **[SOTA / Recent]** P. Lutz and J. Siskind. *Part 1 of Martin's conjecture for order-preserving and measure-preserving functions.* arXiv preprint / Journal of Mathematical Logic, 2021–2023.
-- **[Survey]** T. A. Slaman. *Global properties of the Turing degrees and the Turing jump.* In *Computational Prospects of Infinity*, World Scientific, 2008.
-- **[Survey]** R. A. Shore. *The Turing degrees: an introduction.* In *Forcing, Iterated Ultrapowers, and Turing Degrees*, Lecture Notes Series, IMS NUS, World Scientific, 2015.
+- **[Survey]** T. A. Slaman. *Global properties of the Turing degrees and the Turing jump.* In *Computational Prospects of Infinity*, World Scientific, 2008. [DOI](https://doi.org/10.1142/9789812794055_0002)
+- **[Survey]** R. A. Shore. *The Turing degrees: an introduction.* In *Forcing, Iterated Ultrapowers, and Turing Degrees*, Lecture Notes Series, IMS NUS, World Scientific, 2015. [DOI](https://doi.org/10.1142/9789814699952_0002)
 - **[Book]** R. I. Soare. *Turing Computability: Theory and Applications.* Springer, 2016.
 - **[Book]** M. Lerman. *Degrees of Unsolvability: Local and Global Theory.* Springer, Perspectives in Mathematical Logic, 1983.
+- **[SOTA]** Heer Tern Koh. *Effective presentations, reductions, and degrees.* 2025. — [DOI](https://doi.org/10.32657/10356/199710)
 
 ## 10. Worked Example / Concrete Special Case
 

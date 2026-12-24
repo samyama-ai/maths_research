@@ -4,10 +4,11 @@ title: "Inner Model Problem for Supercompact Cardinals"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Inner Model Problem for Supercompact Cardinals
@@ -98,13 +99,15 @@ The gap is a single missing theorem in two parts:
 
 Either part alone is insufficient: (1) without (2) gives no comparison and no uniqueness; (2) without (1) gives no $\mathrm{GCH}$, no definable well-order, no $\Sigma_2$-definability.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Ultimate-$L$ (Woodin, Berkeley/Harvard).** Axiom "$V = \text{Ultimate-}L$": there is a proper class of Woodin cardinals, and for every $\Sigma_2$ sentence $\varphi$ true in $V$ there is a universally Baire $A \subseteq \mathbb{R}$ with $\varphi$ true in $\mathrm{HOD}^{L(A,\mathbb{R})}$. Under it, $\mathrm{CH}$, $\mathrm{GCH}$, $\square$-free combinatorics above the supercompact, and the HOD Conjecture all follow. The route is a $\mathrm{HOD}$-style, non-backgrounded analysis rather than a comparison-based construction. *(frontier — verify current status of the announced partial derivations of $V = \text{Ultimate-}L$ from extendibility.)*
 - **HOD Conjecture route (Woodin, Goldberg).** Prove there is a proper class of regular $\lambda$ that are not $\omega$-strongly measurable in $\mathrm{HOD}$; combined with the HOD Dichotomy at an extendible $\delta$, this makes $\mathrm{HOD}$ a weak extender model for $\delta$.
 - **Ultrapower Axiom (Goldberg, Berkeley/UCI).** UA is the expected internal theory of the target model. Ongoing work: does UA follow from $V = \text{Ultimate-}L$? Does UA + supercompact settle the linearity of the Mitchell order at all levels?
 - **Long-extender fine structure (Jensen; Schindler, Münster; Schlutzenberg).** $\Delta$-stack/"smooth" iterability and self-iterability of $L[\vec{E}]$, aimed at subcompact-and-beyond levels.
 - **Hod mice and core model induction (Sargsyan, IMPAN Warsaw; Trang, UNT; Steel, Berkeley).** Pushing the $\mathrm{AD}^+$ hierarchy past LSA, with the long-term aim of a hod-mouse presentation of supercompactness.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Sargsyan et al. (2024) on *The exact consistency strength of the generic absoluteness for the universally Baire sets* ([DOI](https://doi.org/10.1017/fms.2023.127)); and Goldberg (2024) on *Usuba’s theorem is optimal* ([DOI](https://doi.org/10.1142/s0219061324500259)).
 
 ## 8. Future Work
 
@@ -117,24 +120,26 @@ Either part alone is insufficient: (1) without (2) gives no comparison and no un
 
 ## 9. Key References
 
-- **[Foundational]** K. Kunen. *Some applications of iterated ultrapowers in set theory.* Annals of Mathematical Logic 1 (1970), 179–227.
-- **[Foundational]** W. Mitchell, J. Steel. *Fine Structure and Iteration Trees.* Lecture Notes in Logic 3, Springer, 1994.
-- **[Foundational]** D. A. Martin, J. Steel. *Iteration trees.* Journal of the AMS 7 (1994), 1–73.
+- **[Foundational]** K. Kunen. *Some applications of iterated ultrapowers in set theory.* Annals of Mathematical Logic 1 (1970), 179–227. [DOI](https://doi.org/10.1016/0003-4843(70)90013-6)
+- **[Foundational]** W. Mitchell, J. Steel. *Fine Structure and Iteration Trees.* Lecture Notes in Logic 3, Springer, 1994. [DOI](https://doi.org/10.1007/978-3-662-21903-4)
+- **[Foundational]** D. A. Martin, J. Steel. *Iteration trees.* Journal of the AMS 7 (1994), 1–73. [DOI](https://doi.org/10.1090/s0894-0347-1994-1224594-7)
 - **[Foundational]** I. Neeman. *Inner models in the region of a Woodin limit of Woodins.* Annals of Pure and Applied Logic 116 (2002), 67–155.
-- **[SOTA]** W. H. Woodin. *Suitable extender models I.* Journal of Mathematical Logic 10 (2010), 101–339.
-- **[SOTA]** W. H. Woodin. *Suitable extender models II: beyond $\omega$-huge.* Journal of Mathematical Logic 11 (2011), 115–436.
-- **[SOTA / Survey]** W. H. Woodin. *In search of Ultimate-L: the 19th Midrasha Mathematicae Lectures.* Bulletin of Symbolic Logic 23 (2017), 1–109.
-- **[SOTA]** W. H. Woodin, J. Davis, D. Rodríguez. *The HOD Dichotomy.* In: Appalachian Set Theory 2006–2012, LMS Lecture Note Series 406, Cambridge University Press, 2013.
-- **[SOTA / Recent]** G. Goldberg. *The Ultrapower Axiom.* De Gruyter Series in Logic and Its Applications 10, 2022.
-- **[Recent]** G. Goldberg. *Even ordinals and the Kunen inconsistency.* Journal of Mathematical Logic 22 (2022).
-- **[Recent]** I. Neeman, J. Steel. *Equiconsistencies at subcompact cardinals.* Archive for Mathematical Logic 55 (2016), 207–238.
-- **[Recent]** G. Sargsyan. *Hod mice and the Mouse Set Conjecture.* Memoirs of the AMS 236, no. 1111 (2015).
-- **[Recent]** G. Sargsyan, N. Trang. *The Largest Suslin Axiom.* Lecture Notes in Logic 56, Cambridge University Press / ASL, 2024.
+- **[SOTA]** W. H. Woodin. *Suitable extender models I.* Journal of Mathematical Logic 10 (2010), 101–339. [DOI](https://doi.org/10.1142/s021906131000095x)
+- **[SOTA]** W. H. Woodin. *Suitable extender models II: beyond $\omega$-huge.* Journal of Mathematical Logic 11 (2011), 115–436. [DOI](https://doi.org/10.1142/s021906131100102x)
+- **[SOTA / Survey]** W. H. Woodin. *In search of Ultimate-L: the 19th Midrasha Mathematicae Lectures.* Bulletin of Symbolic Logic 23 (2017), 1–109. [DOI](https://doi.org/10.1017/bsl.2016.34)
+- **[SOTA]** W. H. Woodin, J. Davis, D. Rodríguez. *The HOD Dichotomy.* In: Appalachian Set Theory 2006–2012, LMS Lecture Note Series 406, Cambridge University Press, 2013. [DOI](https://doi.org/10.1017/cbo9781139208574.014)
+- **[SOTA / Recent]** G. Goldberg. *The Ultrapower Axiom.* De Gruyter Series in Logic and Its Applications 10, 2022. [DOI](https://doi.org/10.1515/9783110719734)
+- **[Recent]** G. Goldberg. *Even ordinals and the Kunen inconsistency.* Journal of Mathematical Logic 22 (2022). [arXiv:2006.01084](https://arxiv.org/abs/2006.01084)
+- **[Recent]** I. Neeman, J. Steel. *Equiconsistencies at subcompact cardinals.* Archive for Mathematical Logic 55 (2016), 207–238. [DOI](https://doi.org/10.1007/s00153-015-0465-4)
+- **[Recent]** G. Sargsyan. *Hod mice and the Mouse Set Conjecture.* Memoirs of the AMS 236, no. 1111 (2015). [DOI](https://doi.org/10.1090/memo/1111)
+- **[Recent]** G. Sargsyan, N. Trang. *The Largest Suslin Axiom.* Lecture Notes in Logic 56, Cambridge University Press / ASL, 2024. [DOI](https://doi.org/10.1017/9781009520683)
 - **[Technical]** E. Schimmerling, M. Zeman. *Characterization of $\square_\kappa$ in core models.* Journal of Mathematical Logic 4 (2004), 1–72.
-- **[Technical]** R. Schindler, J. Steel. *The self-iterability of $L[E]$.* Journal of Symbolic Logic 74 (2009), 751–779.
-- **[Technical]** K. Usuba. *The downward directed grounds hypothesis and very large cardinals.* Journal of Mathematical Logic 17 (2017).
-- **[Survey]** J. Steel. *An Outline of Inner Model Theory.* In: Handbook of Set Theory (M. Foreman, A. Kanamori, eds.), Springer, 2010.
-- **[Survey]** A. Kanamori. *The Higher Infinite.* Springer, 2nd ed., 2003.
+- **[Technical]** R. Schindler, J. Steel. *The self-iterability of $L[E]$.* Journal of Symbolic Logic 74 (2009), 751–779. [DOI](https://doi.org/10.2178/jsl/1245158084)
+- **[Technical]** K. Usuba. *The downward directed grounds hypothesis and very large cardinals.* Journal of Mathematical Logic 17 (2017). [DOI](https://doi.org/10.1142/s021906131750009x)
+- **[Survey]** J. Steel. *An Outline of Inner Model Theory.* In: Handbook of Set Theory (M. Foreman, A. Kanamori, eds.), Springer, 2010. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_20)
+- **[Survey]** A. Kanamori. *The Higher Infinite.* Springer, 2nd ed., 2003. [DOI](https://doi.org/10.1007/978-3-540-88867-3)
+- **[SOTA]** Grigor Sargsyan, Nam Trang. *The exact consistency strength of the generic absoluteness for the universally Baire sets.* 2024. — [DOI](https://doi.org/10.1017/fms.2023.127)
+- **[SOTA]** Gabriel Goldberg. *Usuba’s theorem is optimal.* 2024. — [DOI](https://doi.org/10.1142/s0219061324500259)
 
 ## 10. Worked Example / Concrete Special Case
 

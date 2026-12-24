@@ -4,10 +4,11 @@ title: "Optimal Coupling for Random Walks on the Symmetric Group"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Coupling for Random Walks on the Symmetric Group
@@ -103,26 +104,26 @@ The precise missing step is a variational characterization of the optimal co-ada
 ## 9. Key References
 
 - **[Foundational]** P. Diaconis, M. Shahshahani. *Generating a random permutation with random transpositions.* Z. Wahrscheinlichkeitstheorie verw. Gebiete 57 (1981), 159–179.
-- **[Foundational]** D. Griffeath. *A maximal coupling for Markov chains.* Z. Wahrscheinlichkeitstheorie verw. Gebiete 31 (1975), 95–106.
-- **[Foundational]** J. Pitman. *On coupling of Markov chains.* Z. Wahrscheinlichkeitstheorie verw. Gebiete 35 (1976), 315–322.
-- **[Foundational]** S. Goldstein. *Maximal coupling.* Z. Wahrscheinlichkeitstheorie verw. Gebiete 46 (1979), 193–204.
-- **[Foundational]** D. Aldous. *Random walks on finite groups and rapidly mixing Markov chains.* Séminaire de Probabilités XVII, Lecture Notes in Math. 986, Springer, 1983, 243–297.
-- **[Foundational]** D. Aldous, P. Diaconis. *Shuffling cards and stopping times.* American Mathematical Monthly 93 (1986), 333–348.
-- **[Foundational]** P. Diaconis. *Group Representations in Probability and Statistics.* IMS Lecture Notes–Monograph Series 11, 1988.
-- **[Foundational]** P. Matthews. *A strong uniform time for random transpositions.* Journal of Theoretical Probability 1 (1988), 411–423.
-- **[SOTA / Recent]** K. Burdzy, W. S. Kendall. *Efficient Markovian couplings: examples and counterexamples.* Annals of Applied Probability 10 (2000), 362–409.
-- **[SOTA / Recent]** V. S. A. Kumar, H. Ramesh. *Coupling vs. conductance for the Jerrum–Sinclair chain.* Random Structures & Algorithms 18 (2001), 1–17.
-- **[SOTA / Recent]** S. B. Connor, S. Jacka. *Optimal co-adapted coupling for the symmetric random walk on the hypercube.* Journal of Applied Probability 45 (2008), 703–713.
+- **[Foundational]** D. Griffeath. *A maximal coupling for Markov chains.* Z. Wahrscheinlichkeitstheorie verw. Gebiete 31 (1975), 95–106. [DOI](https://doi.org/10.1007/bf00539434)
+- **[Foundational]** J. Pitman. *On coupling of Markov chains.* Z. Wahrscheinlichkeitstheorie verw. Gebiete 35 (1976), 315–322. [DOI](https://doi.org/10.1007/bf00532957)
+- **[Foundational]** S. Goldstein. *Maximal coupling.* Z. Wahrscheinlichkeitstheorie verw. Gebiete 46 (1979), 193–204. [DOI](https://doi.org/10.1007/bf00533259)
+- **[Foundational]** D. Aldous. *Random walks on finite groups and rapidly mixing Markov chains.* Séminaire de Probabilités XVII, Lecture Notes in Math. 986, Springer, 1983, 243–297. [DOI](https://doi.org/10.1007/bfb0068322)
+- **[Foundational]** D. Aldous, P. Diaconis. *Shuffling cards and stopping times.* American Mathematical Monthly 93 (1986), 333–348. [DOI](https://doi.org/10.1080/00029890.1986.11971821)
+- **[Foundational]** P. Diaconis. *Group Representations in Probability and Statistics.* IMS Lecture Notes–Monograph Series 11, 1988. [DOI](https://doi.org/10.1214/lnms/1215467407)
+- **[Foundational]** P. Matthews. *A strong uniform time for random transpositions.* Journal of Theoretical Probability 1 (1988), 411–423. [DOI](https://doi.org/10.1007/bf01048728)
+- **[SOTA / Recent]** K. Burdzy, W. S. Kendall. *Efficient Markovian couplings: examples and counterexamples.* Annals of Applied Probability 10 (2000), 362–409. [DOI](https://doi.org/10.1214/aoap/1019487348)
+- **[SOTA / Recent]** V. S. A. Kumar, H. Ramesh. *Coupling vs. conductance for the Jerrum–Sinclair chain.* Random Structures & Algorithms 18 (2001), 1–17. [DOI](https://doi.org/10.1002/1098-2418(200101)18:1<1::aid-rsa1>3.0.co;2-7)
+- **[SOTA / Recent]** S. B. Connor, S. Jacka. *Optimal co-adapted coupling for the symmetric random walk on the hypercube.* Journal of Applied Probability 45 (2008), 703–713. [DOI](https://doi.org/10.1239/jap/1222441824)
 - **[SOTA / Recent]** S. B. Connor. *Optimal co-adapted coupling for a random walk on the hyper-complete graph.* Journal of Applied Probability 50 (2013), 1117–1130.
-- **[SOTA / Recent]** O. Schramm. *Compositions of random transpositions.* Israel Journal of Mathematics 147 (2005), 221–243.
+- **[SOTA / Recent]** O. Schramm. *Compositions of random transpositions.* Israel Journal of Mathematics 147 (2005), 221–243. [DOI](https://doi.org/10.1007/bf02785366)
 - **[SOTA / Recent]** N. Berestycki, O. Schramm, O. Zeitouni. *Mixing times for random $k$-cycles and coalescence-fragmentation chains.* Annals of Probability 39 (2011), 1815–1843.
 - **[SOTA / Recent]** R. Hough. *The random $k$ cycle walk on the symmetric group.* Probability Theory and Related Fields 165 (2016), 447–482.
 - **[SOTA / Recent]** N. Berestycki, B. Şengül. *Cutoff for conjugacy-invariant random walks on the symmetric group.* Probability Theory and Related Fields 173 (2019), 1197–1241.
 - **[SOTA / Recent]** R. Bubley, M. Dyer. *Path coupling: A technique for proving rapid mixing in Markov chains.* Proc. 38th IEEE FOCS (1997), 223–231.
-- **[SOTA / Recent]** T. P. Hayes, E. Vigoda. *Variable length path coupling.* Random Structures & Algorithms 31 (2007), 251–272.
-- **[Survey]** D. A. Levin, Y. Peres. *Markov Chains and Mixing Times*, 2nd edition. American Mathematical Society, 2017.
-- **[Survey]** L. Saloff-Coste. *Random walks on finite groups.* In *Probability on Discrete Structures* (H. Kesten, ed.), Encyclopaedia of Mathematical Sciences 110, Springer, 2004, 263–346.
-- **[Survey]** W. S. Kendall. *Coupling, local times, immersions.* Bernoulli 21 (2015), 1014–1046.
+- **[SOTA / Recent]** T. P. Hayes, E. Vigoda. *Variable length path coupling.* Random Structures & Algorithms 31 (2007), 251–272. [DOI](https://doi.org/10.1002/rsa.20166)
+- **[Survey]** D. A. Levin, Y. Peres. *Markov Chains and Mixing Times*, 2nd edition. American Mathematical Society, 2017. [DOI](https://doi.org/10.1090/mbk/107)
+- **[Survey]** L. Saloff-Coste. *Random walks on finite groups.* In *Probability on Discrete Structures* (H. Kesten, ed.), Encyclopaedia of Mathematical Sciences 110, Springer, 2004, 263–346. [DOI](https://doi.org/10.1007/978-3-662-09444-0_5)
+- **[Survey]** W. S. Kendall. *Coupling, local times, immersions.* Bernoulli 21 (2015), 1014–1046. [DOI](https://doi.org/10.3150/14-bej596)
 
 ## 10. Worked Example / Concrete Special Case
 

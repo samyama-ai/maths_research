@@ -4,10 +4,11 @@ title: "Lang Hyperbolic Varieties"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Lang's Conjecture on Hyperbolic Varieties
@@ -103,13 +104,15 @@ Two precise barriers:
 1. **Effectivity gap in the Kobayashi conjecture**: between the proven $d \ge (\sqrt n \log n)^n$ and the expected $d \ge 2n-1$ lies a super-exponential factor. Closing it requires jet differentials of order $k = O(1)$ rather than $k \sim n$, i.e. a positivity theorem for $E_{k,m}T^*_X$ with $k$ bounded.
 2. **The converse implication**: a proof that $\kappa_X > 0$ forces $h^0(mK_X)$ to grow like $m^n$. Even the weaker statement "$X$ hyperbolic $\Rightarrow K_X$ big" is open for $n=3$; the case "$X$ hyperbolic $\Rightarrow K_X$ ample" is a known consequence of the (open) abundance conjecture plus non-existence of hyperbolic varieties with $\kappa = 0$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Effective jet methods** — the school around Demailly (Grenoble), Păun (Stony Brook), Deng Ya (Paris-Saclay), Brotbek (Strasbourg), Merker (Orsay). The focus is on Wronskian ideal sheaves and "Fermat-type" degeneracy loci to reduce the Kobayashi degree bound toward polynomial in $n$. *(frontier — verify)* Claims of bounds polynomial in $n$ for hyperbolicity of general $X_d \subset \mathbb{P}^n$ circulate as preprints and should be checked against Demailly's 2020 survey baseline.
 - **Grassmannian/moving-coefficient techniques** — Riedl and Yang show that hyperbolicity of general hypersurfaces of dimension $n$ in $\mathbb{P}^{n+1}$ follows from degeneracy statements in higher ambient dimensions, converting one conjecture's bound into another's.
 - **Foliations and orbifolds** — Campana's special/orbifold framework recasts Lang's dichotomy as: $X$ is hyperbolic iff its core map is trivial. Work of Campana, Claudon, Rousseau seeks the orbifold analogue of Bloch–Ochiai.
 - **Arithmetic transfer** — Lawrence–Venkatesh's $p$-adic period-map method gives non-density of rational points for families with large monodromy, an arithmetic route toward Bombieri–Lang cases independent of analysis.
 - **Big Picard / hyperbolic extension** — Deng, Brotbek, Cadorel prove Picard-type extension theorems for maps into varieties admitting Finsler metrics with negative curvature, from period domains and base spaces of maximal-variation families.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bei et al. (2024) on *Weakly Kähler hyperbolic manifolds and the Green–Griffiths–Lang conjecture* ([DOI](https://doi.org/10.1515/crelle-2023-0094)); and Bartsch et al. (2026) on *The Weakly Special Conjecture contradicts Orbifold Mordell, and hence the abc conjecture* ([DOI](https://doi.org/10.4171/jems/1772)).
 
 ## 8. Future Work
 
@@ -122,7 +125,7 @@ Two precise barriers:
 ## 9. Key References
 
 - **[Foundational]** S. Lang. *Hyperbolic and Diophantine analysis.* Bulletin of the American Mathematical Society **14** (1986), 159–205. [DOI](https://doi.org/10.1007/978-1-4612-2116-6_15)
-- **[Foundational]** S. Kobayashi. *Hyperbolic Complex Spaces.* Grundlehren der mathematischen Wissenschaften 318, Springer, 1998.
+- **[Foundational]** S. Kobayashi. *Hyperbolic Complex Spaces.* Grundlehren der mathematischen Wissenschaften 318, Springer, 1998. [DOI](https://doi.org/10.1007/978-3-662-03582-5)
 - **[Foundational]** R. Brody. *Compact manifolds and hyperbolicity.* Transactions of the AMS **235** (1978), 213–219. [DOI](https://doi.org/10.2307/1998216)
 - **[Foundational]** M. Green, P. Griffiths. *Two applications of algebraic geometry to entire holomorphic mappings.* In: The Chern Symposium 1979, Springer, 1980, 41–74. [DOI](https://doi.org/10.1007/978-1-4613-8109-9_4)
 - **[Foundational]** Y. Kawamata. *On Bloch's conjecture.* Inventiones Mathematicae **57** (1980), 97–100.
@@ -135,10 +138,12 @@ Two precise barriers:
 - **[SOTA]** D. Brotbek. *On the hyperbolicity of general hypersurfaces.* Publications Mathématiques de l'IHÉS **126** (2017), 1–34. [DOI](https://doi.org/10.1007/s10240-017-0090-3)
 - **[SOTA]** D. Brotbek, Y. Deng. *Hyperbolicity of the complements of general hypersurfaces of high degree.* Geometric and Functional Analysis **29** (2019), 690–750. [DOI](https://doi.org/10.1007/s00039-019-00496-2)
 - **[SOTA]** J. Merker, T.-A. Ta. *Degrees $d \ge (\sqrt{n}\log n)^n$ and $d \ge (n\log n)^n$ in the conjectures of Green–Griffiths and of Kobayashi.* Acta Mathematica Vietnamica **44** (2019), 63–99.
-- **[SOTA]** G. Faltings. *Diophantine approximation on abelian varieties.* Annals of Mathematics **133** (1991), 549–576.
+- **[SOTA]** G. Faltings. *Diophantine approximation on abelian varieties.* Annals of Mathematics **133** (1991), 549–576. [DOI](https://doi.org/10.2307/2944319)
 - **[SOTA]** K. Yamanoi. *Pseudo Kobayashi hyperbolicity of subvarieties of general type on abelian varieties.* Journal of the Mathematical Society of Japan **71** (2019), 259–298. [DOI](https://doi.org/10.2969/jmsj/75817581)
 - **[Survey]** J.-P. Demailly. *Recent results on the Kobayashi and Green–Griffiths–Lang conjectures.* Japanese Journal of Mathematics **15** (2020), 1–120. [DOI](https://doi.org/10.1007/s11537-019-1566-3)
 - **[Survey]** F. Campana. *Orbifolds, special varieties and classification theory.* Annales de l'Institut Fourier **54** (2004), 499–630. [DOI](https://doi.org/10.5802/aif.2027)
+- **[SOTA]** Francesco Bei, Simone Diverio, et al.. *Weakly Kähler hyperbolic manifolds and the Green–Griffiths–Lang conjecture.* 2024. — [DOI](https://doi.org/10.1515/crelle-2023-0094)
+- **[SOTA]** Finn Bartsch, Frédéric Campana, et al.. *The Weakly Special Conjecture contradicts Orbifold Mordell, and hence the abc conjecture.* 2026. — [DOI](https://doi.org/10.4171/jems/1772)
 
 ## 10. Worked Example / Concrete Special Case
 

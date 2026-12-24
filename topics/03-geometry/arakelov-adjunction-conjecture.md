@@ -4,10 +4,11 @@ title: "Arakelov's Adjunction Formula Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Arakelov's Adjunction Formula Conjecture
@@ -108,13 +109,15 @@ $$
 $$
 *matched* to a bound on $\widehat{\deg}\,\pi_*\omega$ by the conductor — equivalently, an arithmetic $\widehat c_2\ge 0$ statement. Nothing weaker suffices: any bound with $c_1$ depending on $\mathcal X$ rather than only on $g$ leaves Szpiro, and hence $abc$, untouched.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Adelic line bundles.** Yuan–Zhang's arithmetic Hodge index theorem (*Math. Ann.* 367, 2017) and the subsequent adelic-line-bundle framework over quasi-projective bases give a common language for the function-field and number-field cases; the hope is to import Cinkir's induction through the non-archimedean part and isolate the archimedean deficit (Columbia, Berkeley).
 - **Archimedean invariants.** Wilms and collaborators (Mainz) continue sharpening $\delta_{\mathrm{Fal}}$, $\varphi$ and $\lambda$ bounds via Riemann theta asymptotics; a uniform genus-$g$ lower bound for $\delta_{\mathrm{Fal}}$ in terms of the Arakelov–Green diameter is the target *(frontier — verify)*.
 - **Tropical/metric-graph Arakelov theory.** Baker–Rumely-style potential theory on Berkovich curves, used by Cinkir and Yamaki, is being pushed toward higher-dimensional bases (Kyoto).
 - **Effective Mordell computations.** von Känel–Matschke's height-bound machinery for $S$-unit and Mordell equations gives numerical instances against which conjectural $c_1(g)$ can be tested.
 - **IUT-based claims.** Mochizuki's inter-universal Teichmüller theory asserts an inequality equivalent to $abc$ and hence to a form of effective adjunction; the proof remains disputed by a substantial part of the community and is not used as a premise here *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dolce et al. (2024) on *Intersection matrices for the minimal regular model of X0(N){X}_0(N) and applications to the Arakelov canonical sheaf* ([DOI](https://doi.org/10.1112/jlms.12964)); and Yuan (2025) on *Arithmetic bigness and a uniform Bogomolov-type result* ([DOI](https://doi.org/10.4007/annals.2026.203.1.2)).
 
 ## 8. Future Work
 
@@ -126,7 +129,7 @@ $$
 
 ## 9. Key References
 
-- **[Foundational]** S. Yu. Arakelov. *An intersection theory for divisors on an arithmetic surface.* Izv. Akad. Nauk SSSR Ser. Mat. **38** (1974), 1179–1192.
+- **[Foundational]** S. Yu. Arakelov. *An intersection theory for divisors on an arithmetic surface.* Izv. Akad. Nauk SSSR Ser. Mat. **38** (1974), 1179–1192. [DOI](https://doi.org/10.1070/im1974v008n06abeh002141)
 - **[Foundational]** G. Faltings. *Calculus on arithmetic surfaces.* Annals of Mathematics **119** (1984), 387–424. [DOI](https://doi.org/10.2307/2007043)
 - **[Foundational]** L. Moret-Bailly. *La formule de Noether pour les surfaces arithmétiques.* Inventiones Mathematicae **98** (1989), 491–498. [DOI](https://doi.org/10.1007/bf01393833)
 - **[Foundational]** A. N. Parshin. *Application of ramified coverings in the theory of Diophantine equations.* Math. USSR Sbornik **66** (1990), 249–264. [DOI](https://doi.org/10.1070/sm1990v066n01abeh001171)
@@ -135,14 +138,16 @@ $$
 - **[SOTA]** Z. Cinkir. *Zhang's conjecture and the effective Bogomolov conjecture over function fields.* Inventiones Mathematicae **183** (2011), 517–562. [DOI](https://doi.org/10.1007/s00222-010-0282-7)
 - **[SOTA]** R. Wilms. *New results on the Arakelov–Green's function and the delta invariant.* Inventiones Mathematicae **209** (2017), 481–539.
 - **[SOTA]** X. Yuan, S. Zhang. *The arithmetic Hodge index theorem for adelic line bundles.* Mathematische Annalen **367** (2017), 1123–1171. [DOI](https://doi.org/10.1007/s00208-016-1414-1)
-- **[SOTA]** A. Abbes, E. Ullmo. *Auto-intersection du dualisant relatif des courbes modulaires $X_0(N)$.* J. reine angew. Math. **484** (1997), 1–70.
+- **[SOTA]** A. Abbes, E. Ullmo. *Auto-intersection du dualisant relatif des courbes modulaires $X_0(N)$.* J. reine angew. Math. **484** (1997), 1–70. [DOI](https://doi.org/10.1515/crll.1997.484.1)
 - **[SOTA]** P. Michel, E. Ullmo. *Points de petite hauteur sur les courbes modulaires $X_0(N)$.* Inventiones Mathematicae **131** (1998), 645–674. [DOI](https://doi.org/10.1007/s002220050216)
-- **[SOTA]** H. Mayer. *Self-intersection of the relative dualizing sheaf on modular curves $X_1(N)$.* J. Théor. Nombres Bordeaux **26** (2014), 111–161.
+- **[SOTA]** H. Mayer. *Self-intersection of the relative dualizing sheaf on modular curves $X_1(N)$.* J. Théor. Nombres Bordeaux **26** (2014), 111–161. [DOI](https://doi.org/10.5802/jtnb.862)
 - **[SOTA]** A. Javanpeykar, R. von Känel. *Szpiro's small points conjecture for cyclic covers.* Documenta Mathematica **20** (2015). [DOI](https://doi.org/10.4171/dm/475)
 - **[Partial]** E. Ullmo. *Positivité et discrétion des points algébriques des courbes.* Annals of Mathematics **147** (1998), 167–179; S. Zhang, *Equidistribution of small points on abelian varieties*, ibid., 159–165.
 - **[Survey]** C. Soulé. *Géométrie d'Arakelov des surfaces arithmétiques.* Séminaire Bourbaki, exp. 713, Astérisque **177–178** (1989), 327–343.
 - **[Survey / Book]** S. Lang. *Introduction to Arakelov Theory.* Springer-Verlag, 1988. [DOI](https://doi.org/10.1007/978-1-4612-1031-3)
 - **[Explicit]** J.-B. Bost, J.-F. Mestre, L. Moret-Bailly. *Sur le calcul explicite des « petits points » des courbes de genre 2.* Astérisque **183** (1990), 69–105.
+- **[SOTA]** Paolo Dolce, Pietro Mercuri. *Intersection matrices for the minimal regular model of X0(N){X}_0(N) and applications to the Arakelov canonical sheaf.* 2024. — [DOI](https://doi.org/10.1112/jlms.12964)
+- **[SOTA]** Xinyi Yuan. *Arithmetic bigness and a uniform Bogomolov-type result.* 2025. — [DOI](https://doi.org/10.4007/annals.2026.203.1.2)
 
 ## 10. Worked Example / Concrete Special Case
 

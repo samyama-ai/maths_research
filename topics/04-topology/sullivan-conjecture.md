@@ -4,10 +4,11 @@ title: "Sullivan Conjecture"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Sullivan Conjecture
@@ -96,13 +97,15 @@ The gap is now not in the classical statement but at its boundary. Precisely:
 2. **Finite $p$-group → compact Lie group.** Proven for $G$ finite $p$-group. Desired: $\mathrm{Map}(BG,X)\simeq X$ for $G$ compact Lie and $X$ finite-dimensional. Missing: a Quillen-type reduction of $\mathrm{Map}(BG,-)$ to elementary abelian $p$-tori together with a compact-Lie Segal conjecture strong enough to control the stable range.
 3. **Classical → motivic.** Desired: for $X$ a finite-dimensional motivic space over $\mathbb{R}$, is $X^{C_2} \to X^{hC_2}$ a $2$-adic equivalence after real realization, in the form predicted by real-étale localization? Missing: an unstable motivic injectivity theorem.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Motivic/real-étale analogues.** Heller–Ormsby's comparison of $C_2$-equivariant and $\mathbb{R}$-motivic stable homotopy, and Bachmann's real-étale localization theorem, give a stable Sullivan-type statement over $\mathbb{R}$. Unstable versions are being pursued at Oslo, Ohio State and Osnabrück. *(frontier — verify)*
 - **Chromatic reformulations.** The vanishing $\mathrm{Map}_*(BV, X)\simeq *$ is being reinterpreted via the theory of $T(n)$- and $K(n)$-local ambidexterity: $BV$ is "$\infty$-dimensional in a chromatic direction", and the Sullivan phenomenon is a shadow of the failure of finite chromatic complexity. Groups at MIT, Northwestern and the Hebrew University pursue this. *(frontier — verify)*
 - **$\infty$-categorical fixed points.** Reformulation of $X^G \to X^{hG}$ as a statement about the Tate construction $X^{tG}$ being $\mathbb{F}_p$-trivial in finite dimensions; connections to Nikolaus–Scholze cyclotomic-structure formalism. *(frontier — verify)*
 - **Algebraic side.** Ongoing work in the category $\mathcal{U}$ on Krull filtration, nilpotent localization and the structure of injectives (Schwartz's school, Paris 13/Nord and Hanoi), aimed at $T_V$-computations for spaces of infinite type.
 - **Applications.** Homotopy-theoretic classification of $p$-compact groups and fusion systems continues to consume the Sullivan theorem as a black box (Broto–Levi–Oliver framework).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lenz (2025) on *𝐺-Global Homotopy Theory and Algebraic 𝐾-Theory* ([DOI](https://doi.org/10.1090/memo/1545)).
 
 ## 8. Future Work
 
@@ -114,7 +117,7 @@ The gap is now not in the classical statement but at its boundary. Precisely:
 
 ## 9. Key References
 
-- **[Foundational]** D. Sullivan. *Geometric Topology: Localization, Periodicity and Galois Symmetry* (1970 MIT notes), ed. A. Ranicki, K-Monographs in Mathematics vol. 8, Springer, 2005.
+- **[Foundational]** D. Sullivan. *Geometric Topology: Localization, Periodicity and Galois Symmetry* (1970 MIT notes), ed. A. Ranicki, K-Monographs in Mathematics vol. 8, Springer, 2005. [DOI](https://doi.org/10.1007/1-4020-3512-8)
 - **[Foundational]** H. Miller. *The Sullivan conjecture on maps from classifying spaces.* Annals of Mathematics **120** (1984), 39–87. Correction: Annals of Mathematics **121** (1985), 605–609. [DOI](https://doi.org/10.2307/2007071)
 - **[Foundational]** G. Carlsson. *Equivariant stable homotopy and Segal's Burnside ring conjecture.* Annals of Mathematics **120** (1984), 189–224. [DOI](https://doi.org/10.2307/2006940)
 - **[Foundational]** G. Carlsson. *Equivariant stable homotopy and Sullivan's conjecture.* Inventiones Mathematicae **103** (1991), 497–525. [DOI](https://doi.org/10.1007/bf01239524)
@@ -123,10 +126,11 @@ The gap is now not in the classical statement but at its boundary. Precisely:
 - **[Survey]** L. Schwartz. *Unstable Modules over the Steenrod Algebra and Sullivan's Fixed Point Set Conjecture.* Chicago Lectures in Mathematics, University of Chicago Press, 1994.
 - **[Survey]** H. Miller. *The Sullivan conjecture and homotopical representation theory.* Proceedings of the ICM, Berkeley 1986, AMS, 1987, pp. 580–589.
 - **[Survey]** J. F. Adams. *Two theorems of J. Lannes.* In *The Selected Works of J. Frank Adams*, Vol. II, Cambridge University Press, 1992.
-- **[Related]** W. Dwyer, A. Zabrodsky. *Maps between classifying spaces.* Lecture Notes in Mathematics **1298**, Springer, 1987, pp. 106–119.
+- **[Related]** W. Dwyer, A. Zabrodsky. *Maps between classifying spaces.* Lecture Notes in Mathematics **1298**, Springer, 1987, pp. 106–119. [DOI](https://doi.org/10.1007/bfb0083003)
 - **[Related]** W. Dwyer, H. Miller, J. Neisendorfer. *Fibrewise completion and unstable Adams spectral sequences.* Israel Journal of Mathematics **66** (1989), 160–178. [DOI](https://doi.org/10.1007/bf02765891)
 - **[Related]** W. Dwyer, C. Wilkerson. *Homotopy fixed-point methods for Lie groups and finite loop spaces.* Annals of Mathematics **139** (1994), 395–442. [DOI](https://doi.org/10.2307/2946585)
 - **[Recent]** J. Heller, K. Ormsby. *Galois equivariance and stable motivic homotopy theory.* Transactions of the AMS **368** (2016), 8047–8077. [DOI](https://doi.org/10.1090/tran6647)
+- **[SOTA]** Tobias Lenz. *𝐺-Global Homotopy Theory and Algebraic 𝐾-Theory.* 2025. — [DOI](https://doi.org/10.1090/memo/1545)
 
 ## 10. Worked Example / Concrete Special Case
 

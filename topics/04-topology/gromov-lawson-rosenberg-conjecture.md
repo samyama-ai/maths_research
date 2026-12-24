@@ -4,10 +4,11 @@ title: "Bordism of Positive Scalar Curvature Metrics"
 topic: 04-topology
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bordism of Positive Scalar Curvature Metrics (Gromov–Lawson–Rosenberg Conjecture)
@@ -99,12 +100,14 @@ Non-vanishing of this kernel is now known to occur (Schick). The remaining quest
 $$\ker(A) \subseteq \{\text{classes killed by multiplication with the Bott class } \beta \in ko_8(\mathrm{pt})\}.$$
 Stable GLR is exactly the statement that $\ker(A)$ consists of $\beta$-torsion, so that $\ker\big(ko_n(B\pi)[\beta^{-1}] \to KO_n(C^*_r\pi)\big) = 0$. Crossing this gap requires either a proof of rational/integral injectivity of Baum–Connes assembly for arbitrary $\pi$ — the Novikov-type barrier — or a group where $\beta$-periodic kernel classes exist *and* an independent geometric obstruction certifies no PSC after stabilization.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Spaces of PSC metrics.** Botvinnik–Ebert–Randal-Williams (*Invent. Math.* 2017) show $\mathcal{R}^+(M)$ has nontrivial higher homotopy detected by the Atiyah–Singer family index; the emphasis has shifted from existence to the homotopy type of $\mathcal{R}^+(M)$ and to secondary $\rho$-invariants. Groups at Münster, Göttingen (Schick), Augsburg (Hanke), Copenhagen and Oxford drive this.
 - **Codimension-two and submanifold obstructions.** Hanke–Pape–Schick (*Ann. Inst. Fourier* 2015) and Zeidler's index-theoretic descent produce obstructions independent of $\alpha_\pi$; ongoing work asks whether these suffice for $\pi = \mathbb{Z}/p \times \mathbb{Z}^k$.
 - **$\mu$-bubbles and low dimensions.** Following Gromov's programme and Chodosh–Li, work continues on dimension $\le 7$ aspherical manifolds without spin hypotheses; extensions to bandwidth and macroscopic-dimension statements are active. *(frontier — verify)* Attempts to combine $\mu$-bubble slicing with $C^*$-index descent to rule out PSC for classes in $\ker(A)$ are circulating as preprints.
 - **Baum–Connes injectivity.** Any new injectivity theorem for a class of groups immediately yields stable GLR for that class; the coarse-geometric (Yu, Guentner–Tessera–Yu) route remains the main supply line.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Carlotto et al. (2024) on *Constrained deformations of positive scalar curvature metrics* ([DOI](https://doi.org/10.4310/jdg/1712344218)); and Cecchini et al. (2024) on *Scalar and mean curvature comparison via the Dirac operator* ([DOI](https://doi.org/10.2140/gt.2024.28.1167)).
 
 ## 8. Future Work
 
@@ -117,24 +120,26 @@ Stable GLR is exactly the statement that $\ker(A)$ consists of $\beta$-torsion, 
 ## 9. Key References
 
 - **[Foundational]** A. Lichnerowicz. *Spineurs harmoniques.* C. R. Acad. Sci. Paris 257 (1963), 7–9.
-- **[Foundational]** N. Hitchin. *Harmonic spinors.* Advances in Mathematics 14 (1974), 1–55.
-- **[Foundational]** M. Gromov, H. B. Lawson. *The classification of simply connected manifolds of positive scalar curvature.* Annals of Mathematics 111 (1980), 423–434.
-- **[Foundational]** R. Schoen, S.-T. Yau. *On the structure of manifolds with positive scalar curvature.* Manuscripta Mathematica 28 (1979), 159–183.
-- **[Foundational]** M. Gromov, H. B. Lawson. *Positive scalar curvature and the Dirac operator on complete Riemannian manifolds.* Publ. Math. IHÉS 58 (1983), 83–196.
+- **[Foundational]** N. Hitchin. *Harmonic spinors.* Advances in Mathematics 14 (1974), 1–55. [DOI](https://doi.org/10.1016/0001-8708(74)90021-8)
+- **[Foundational]** M. Gromov, H. B. Lawson. *The classification of simply connected manifolds of positive scalar curvature.* Annals of Mathematics 111 (1980), 423–434. [DOI](https://doi.org/10.2307/1971103)
+- **[Foundational]** R. Schoen, S.-T. Yau. *On the structure of manifolds with positive scalar curvature.* Manuscripta Mathematica 28 (1979), 159–183. [DOI](https://doi.org/10.1007/bf01647970)
+- **[Foundational]** M. Gromov, H. B. Lawson. *Positive scalar curvature and the Dirac operator on complete Riemannian manifolds.* Publ. Math. IHÉS 58 (1983), 83–196. [DOI](https://doi.org/10.1007/bf02953774)
 - **[Foundational]** J. Rosenberg. *$C^*$-algebras, positive scalar curvature, and the Novikov conjecture.* Publ. Math. IHÉS 58 (1983), 197–212.
-- **[Foundational]** S. Stolz. *Simply connected manifolds of positive scalar curvature.* Annals of Mathematics 136 (1992), 511–540.
-- **[SOTA]** B. Botvinnik, P. Gilkey, S. Stolz. *The Gromov–Lawson–Rosenberg conjecture for groups with periodic cohomology.* Journal of Differential Geometry 46 (1997), 374–405.
-- **[SOTA]** T. Schick. *A counterexample to the (unstable) Gromov–Lawson–Rosenberg conjecture.* Topology 37 (1998), 1165–1168.
-- **[SOTA]** W. Dwyer, T. Schick, S. Stolz. *Remarks on a conjecture of Gromov and Lawson.* In *High-Dimensional Manifold Topology*, World Scientific, 2003, 159–176.
-- **[SOTA]** J. Rosenberg, S. Stolz. *A "stable" version of the Gromov–Lawson conjecture.* Contemporary Mathematics 181 (1995), 405–418.
-- **[SOTA]** M. Joachim, T. Schick. *Positive and negative results concerning the Gromov–Lawson–Rosenberg conjecture.* Contemporary Mathematics 258 (2000), 213–226.
-- **[SOTA]** B. Botvinnik, J. Ebert, O. Randal-Williams. *Infinite loop spaces and positive scalar curvature.* Inventiones Mathematicae 209 (2017), 749–835.
-- **[SOTA]** B. Hanke, D. Pape, T. Schick. *Codimension two index obstructions to positive scalar curvature.* Annales de l'Institut Fourier 65 (2015), 2681–2710.
-- **[SOTA]** O. Chodosh, C. Li. *Generalized soap bubbles and the topology of manifolds with positive scalar curvature.* arXiv:2008.11888 (2020).
-- **[Survey]** J. Rosenberg, S. Stolz. *Metrics of positive scalar curvature and connections with surgery.* In *Surveys on Surgery Theory, Vol. 2*, Annals of Mathematics Studies 149, Princeton University Press, 2001, 353–386.
+- **[Foundational]** S. Stolz. *Simply connected manifolds of positive scalar curvature.* Annals of Mathematics 136 (1992), 511–540. [DOI](https://doi.org/10.2307/2946598)
+- **[SOTA]** B. Botvinnik, P. Gilkey, S. Stolz. *The Gromov–Lawson–Rosenberg conjecture for groups with periodic cohomology.* Journal of Differential Geometry 46 (1997), 374–405. [DOI](https://doi.org/10.4310/jdg/1214459973)
+- **[SOTA]** T. Schick. *A counterexample to the (unstable) Gromov–Lawson–Rosenberg conjecture.* Topology 37 (1998), 1165–1168. [DOI](https://doi.org/10.1016/s0040-9383(97)00082-7)
+- **[SOTA]** W. Dwyer, T. Schick, S. Stolz. *Remarks on a conjecture of Gromov and Lawson.* In *High-Dimensional Manifold Topology*, World Scientific, 2003, 159–176. [DOI](https://doi.org/10.1142/9789812704443_0008)
+- **[SOTA]** J. Rosenberg, S. Stolz. *A "stable" version of the Gromov–Lawson conjecture.* Contemporary Mathematics 181 (1995), 405–418. [DOI](https://doi.org/10.1090/conm/181/02046)
+- **[SOTA]** M. Joachim, T. Schick. *Positive and negative results concerning the Gromov–Lawson–Rosenberg conjecture.* Contemporary Mathematics 258 (2000), 213–226. [DOI](https://doi.org/10.1090/conm/258/04066)
+- **[SOTA]** B. Botvinnik, J. Ebert, O. Randal-Williams. *Infinite loop spaces and positive scalar curvature.* Inventiones Mathematicae 209 (2017), 749–835. [DOI](https://doi.org/10.1007/s00222-017-0719-3)
+- **[SOTA]** B. Hanke, D. Pape, T. Schick. *Codimension two index obstructions to positive scalar curvature.* Annales de l'Institut Fourier 65 (2015), 2681–2710. [DOI](https://doi.org/10.5802/aif.3000)
+- **[SOTA]** O. Chodosh, C. Li. *Generalized soap bubbles and the topology of manifolds with positive scalar curvature.* arXiv:2008.11888 (2020). [DOI](https://doi.org/10.4007/annals.2024.199.2.3)
+- **[Survey]** J. Rosenberg, S. Stolz. *Metrics of positive scalar curvature and connections with surgery.* In *Surveys on Surgery Theory, Vol. 2*, Annals of Mathematics Studies 149, Princeton University Press, 2001, 353–386. [DOI](https://doi.org/10.1515/9781400865215-010)
 - **[Survey]** S. Stolz. *Manifolds of positive scalar curvature.* ICTP Lecture Notes 9, Trieste, 2002.
-- **[Survey]** J. Rosenberg. *Manifolds of positive scalar curvature: a progress report.* Surveys in Differential Geometry XI, International Press, 2007, 259–294.
-- **[Survey]** T. Schick. *The topology of positive scalar curvature.* Proceedings of the ICM Seoul 2014, Vol. II, 1285–1307.
+- **[Survey]** J. Rosenberg. *Manifolds of positive scalar curvature: a progress report.* Surveys in Differential Geometry XI, International Press, 2007, 259–294. [DOI](https://doi.org/10.4310/sdg.2006.v11.n1.a9)
+- **[Survey]** T. Schick. *The topology of positive scalar curvature.* Proceedings of the ICM Seoul 2014, Vol. II, 1285–1307. [arXiv:1405.4220](https://arxiv.org/abs/1405.4220)
+- **[SOTA]** Alessandro Carlotto, Chao Li. *Constrained deformations of positive scalar curvature metrics.* 2024. — [DOI](https://doi.org/10.4310/jdg/1712344218)
+- **[SOTA]** Simone Cecchini, Rudolf Zeidler. *Scalar and mean curvature comparison via the Dirac operator.* 2024. — [DOI](https://doi.org/10.2140/gt.2024.28.1167)
 
 ## 10. Worked Example / Concrete Special Case
 

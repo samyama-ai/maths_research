@@ -4,10 +4,11 @@ title: "Exact Solution of the Multispecies ASEP"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Exact Solution of the Multispecies ASEP
@@ -87,13 +88,15 @@ Two concrete gaps separate Sections 4 and 1.
 - **Gap A (stationarity, open boundaries).** Find matrices $X_1,\dots,X_n,X_\infty$ and vectors $\langle W|,|V\rangle$ satisfying the bulk hat relation together with boundary relations for arbitrary injection rates $\alpha_a$ and removal rates $\beta_a$, $a=1,\dots,n$. The known $n=2$ solutions all impose *semi-permeability*: second-class particles neither enter nor leave. Removing that single constraint is the open step.
 - **Gap B (asymptotics).** Convert the coloured-vertex-model $q$-moment formulas into a Fredholm-type object whose $N\to\infty$ steepest-descent analysis is controlled, so that joint fluctuations of the $n$ height functions converge to a coupled Airy field. Presently the moments grow too fast to determine the law uniquely (moment problem indeterminacy at $q$ fixed).
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Integrable probability school** (Borodin, Wheeler, Aggarwal, Bufetov): coloured stochastic six-vertex models and their degenerations, colour–position symmetry, and Yang–Baxter proofs of multispecies stationarity.
 - **Open-boundary programme** (Bryc, Wesołowski, Wang, Yang, Corwin): Askey–Wilson process representations extended to signed measures; results on the six-vertex model on a strip give two-species open stationary measures in enlarged parameter regions. *(frontier — verify)* Claims of a full two-species open matrix ansatz with permeable boundaries circulate in preprint form.
 - **Algebraic combinatorics** (Corteel, Mandelshtam, Williams, Ayyer): multiline queues for Macdonald and Koornwinder polynomials; ASEP on a ring with inhomogeneous rates.
 - **Representation theory / duality** (Kuan, Kuniba, Okado, Sakai): $U_q(A_n^{(1)})$ stochastic duality functions and the tetrahedron equation as a source of multispecies matrix products.
 - **Hydrodynamics** (Ferrari, Martin, Sethuraman, Nejjar): multi-type shock and rarefaction limits; convergence of second-class particles under general initial data.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Prolhac (2024) on *KPZ fluctuations in finite volume* ([DOI](https://doi.org/10.21468/scipostphyslectnotes.81)); and Aggarwal et al. (2025) on *Colored interacting particle systems on the ring: Stationary measures from Yang–Baxter equations* ([DOI](https://doi.org/10.1112/s0010437x25007195)).
 
 ## 8. Future Work
 
@@ -106,21 +109,23 @@ Two concrete gaps separate Sections 4 and 1.
 ## 9. Key References
 
 - **[Foundational]** B. Derrida, M. R. Evans, V. Hakim, V. Pasquier. *Exact solution of a 1D asymmetric exclusion model using a matrix formulation.* J. Phys. A 26 (1993), 1493–1517.
-- **[Foundational]** B. Derrida, S. A. Janowsky, J. L. Lebowitz, E. R. Speer. *Exact solution of the totally asymmetric simple exclusion process: shock profiles.* J. Stat. Phys. 73 (1993), 813–842.
-- **[Foundational]** P. A. Ferrari, J. B. Martin. *Stationary distributions of multi-type totally asymmetric exclusion processes.* Ann. Probab. 35 (2007), 807–832.
+- **[Foundational]** B. Derrida, S. A. Janowsky, J. L. Lebowitz, E. R. Speer. *Exact solution of the totally asymmetric simple exclusion process: shock profiles.* J. Stat. Phys. 73 (1993), 813–842. [DOI](https://doi.org/10.1007/bf01052811)
+- **[Foundational]** P. A. Ferrari, J. B. Martin. *Stationary distributions of multi-type totally asymmetric exclusion processes.* Ann. Probab. 35 (2007), 807–832. [DOI](https://doi.org/10.1214/009117906000000944)
 - **[Foundational]** O. Angel. *The stationary measure of a 2-type totally asymmetric exclusion process.* J. Combin. Theory Ser. A 113 (2006), 625–635.
-- **[SOTA]** G. Amir, O. Angel, B. Valkó. *The TASEP speed process.* Ann. Probab. 39 (2011), 1205–1242.
-- **[SOTA]** S. Prolhac, M. R. Evans, K. Mallick. *Matrix product solution of the multispecies partially asymmetric exclusion process.* J. Phys. A 42 (2009), 165004.
-- **[SOTA]** A. Borodin, M. Wheeler. *Coloured stochastic vertex models and their spectral theory.* Astérisque 437, Société Mathématique de France, 2023.
-- **[SOTA]** L. Cantini, J. de Gier, M. Wheeler. *Matrix product formula for Macdonald polynomials.* J. Phys. A 48 (2015), 384003.
-- **[SOTA]** S. Corteel, O. Mandelshtam, L. Williams. *Combinatorics of the two-species ASEP and Koornwinder moments.* Adv. Math. 321 (2017), 160–204.
-- **[SOTA]** A. Ayyer, J. L. Lebowitz, E. R. Speer. *On the two species asymmetric exclusion process with semi-permeable boundaries.* J. Stat. Phys. 135 (2009), 1009–1037.
-- **[SOTA]** J. B. Martin. *Stationary distributions of the multi-type ASEP.* Electron. J. Probab. 25 (2020), paper no. 43.
-- **[SOTA]** C. A. Tracy, H. Widom. *Integral formulas for the asymmetric simple exclusion process.* Comm. Math. Phys. 279 (2008), 815–844.
-- **[SOTA]** M. Uchiyama, T. Sasamoto, M. Wadati. *Asymmetric simple exclusion process with open boundaries and Askey–Wilson polynomials.* J. Phys. A 37 (2004), 4985–5002.
+- **[SOTA]** G. Amir, O. Angel, B. Valkó. *The TASEP speed process.* Ann. Probab. 39 (2011), 1205–1242. [DOI](https://doi.org/10.1214/10-aop561)
+- **[SOTA]** S. Prolhac, M. R. Evans, K. Mallick. *Matrix product solution of the multispecies partially asymmetric exclusion process.* J. Phys. A 42 (2009), 165004. [DOI](https://doi.org/10.1088/1751-8113/42/16/165004)
+- **[SOTA]** A. Borodin, M. Wheeler. *Coloured stochastic vertex models and their spectral theory.* Astérisque 437, Société Mathématique de France, 2023. [DOI](https://doi.org/10.24033/ast.1180)
+- **[SOTA]** L. Cantini, J. de Gier, M. Wheeler. *Matrix product formula for Macdonald polynomials.* J. Phys. A 48 (2015), 384003. [DOI](https://doi.org/10.1088/1751-8113/48/38/384001)
+- **[SOTA]** S. Corteel, O. Mandelshtam, L. Williams. *Combinatorics of the two-species ASEP and Koornwinder moments.* Adv. Math. 321 (2017), 160–204. [DOI](https://doi.org/10.1016/j.aim.2017.09.034)
+- **[SOTA]** A. Ayyer, J. L. Lebowitz, E. R. Speer. *On the two species asymmetric exclusion process with semi-permeable boundaries.* J. Stat. Phys. 135 (2009), 1009–1037. [DOI](https://doi.org/10.1007/s10955-009-9724-2)
+- **[SOTA]** J. B. Martin. *Stationary distributions of the multi-type ASEP.* Electron. J. Probab. 25 (2020), paper no. 43. [DOI](https://doi.org/10.1214/20-ejp421)
+- **[SOTA]** C. A. Tracy, H. Widom. *Integral formulas for the asymmetric simple exclusion process.* Comm. Math. Phys. 279 (2008), 815–844. [DOI](https://doi.org/10.1007/s00220-008-0443-3)
+- **[SOTA]** M. Uchiyama, T. Sasamoto, M. Wadati. *Asymmetric simple exclusion process with open boundaries and Askey–Wilson polynomials.* J. Phys. A 37 (2004), 4985–5002. [DOI](https://doi.org/10.1088/0305-4470/37/18/006)
 - **[Survey]** R. A. Blythe, M. R. Evans. *Nonequilibrium steady states of matrix-product form: a solver's guide.* J. Phys. A 40 (2007), R333–R441.
 - **[Survey]** T. Chou, K. Mallick, R. K. P. Zia. *Non-equilibrium statistical mechanics: from a paradigmatic model to biological transport.* Rep. Prog. Phys. 74 (2011), 116601.
-- **[Survey]** T. Sasamoto. *Fluctuations of the one-dimensional asymmetric exclusion process using random matrix techniques.* J. Stat. Mech. (2007), P07007.
+- **[Survey]** T. Sasamoto. *Fluctuations of the one-dimensional asymmetric exclusion process using random matrix techniques.* J. Stat. Mech. (2007), P07007. [DOI](https://doi.org/10.1088/1742-5468/2007/07/p07007)
+- **[SOTA]** Sylvain Prolhac. *KPZ fluctuations in finite volume.* 2024. — [DOI](https://doi.org/10.21468/scipostphyslectnotes.81)
+- **[SOTA]** Amol Aggarwal, Matthew Nicoletti, Leonid Petrov. *Colored interacting particle systems on the ring: Stationary measures from Yang–Baxter equations.* 2025. — [DOI](https://doi.org/10.1112/s0010437x25007195)
 
 ## 10. Worked Example / Concrete Special Case
 

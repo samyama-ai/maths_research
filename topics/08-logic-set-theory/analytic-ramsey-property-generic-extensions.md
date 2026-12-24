@@ -4,10 +4,11 @@ title: "The Ramsey Property for Analytic Sets in Generic Extensions"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # The Ramsey Property for Analytic Sets in Generic Extensions
@@ -103,18 +104,18 @@ Proven: analytic $+$ semiselective $\Rightarrow$ $\mathcal{H}$-Ramsey, in ZFC, i
 
 ## 9. Key References
 
-- **[Foundational]** J. Silver. *Every analytic set is Ramsey.* Journal of Symbolic Logic 35 (1970), 60–64.
+- **[Foundational]** J. Silver. *Every analytic set is Ramsey.* Journal of Symbolic Logic 35 (1970), 60–64. [DOI](https://doi.org/10.2307/2271156)
 - **[Foundational]** F. Galvin, K. Prikry. *Borel sets and Ramsey's theorem.* Journal of Symbolic Logic 38 (1973), 193–198.
-- **[Foundational]** E. Ellentuck. *A new proof that analytic sets are Ramsey.* Journal of Symbolic Logic 39 (1974), 163–165.
-- **[Foundational]** A. R. D. Mathias. *Happy families.* Annals of Mathematical Logic 12 (1977), 59–111.
-- **[SOTA]** I. Farah. *Semiselective coideals.* Mathematika 45 (1998), 79–103.
+- **[Foundational]** E. Ellentuck. *A new proof that analytic sets are Ramsey.* Journal of Symbolic Logic 39 (1974), 163–165. [DOI](https://doi.org/10.2307/2272356)
+- **[Foundational]** A. R. D. Mathias. *Happy families.* Annals of Mathematical Logic 12 (1977), 59–111. [DOI](https://doi.org/10.1016/0003-4843(77)90006-7)
+- **[SOTA]** I. Farah. *Semiselective coideals.* Mathematika 45 (1998), 79–103. [DOI](https://doi.org/10.1112/s0025579300014054)
 - **[SOTA]** C. A. Di Prisco, S. Todorcevic. *Perfect set properties in $L(\mathbb{R})[U]$.* Advances in Mathematics 139 (1998), 240–259.
 - **[SOTA]** H. Judah, S. Shelah. *$\Delta^1_2$-sets of reals.* Annals of Pure and Applied Logic 42 (1989), 207–223.
-- **[Foundational]** J. Baumgartner, R. Laver. *Iterated perfect-set forcing.* Annals of Mathematical Logic 17 (1979), 271–288.
+- **[Foundational]** J. Baumgartner, R. Laver. *Iterated perfect-set forcing.* Annals of Mathematical Logic 17 (1979), 271–288. [DOI](https://doi.org/10.1016/0003-4843(79)90010-x)
 - **[Survey]** S. Todorcevic. *Introduction to Ramsey Spaces.* Annals of Mathematics Studies 174, Princeton University Press, 2010.
 - **[Survey]** T. Bartoszyński, H. Judah. *Set Theory: On the Structure of the Real Line.* A K Peters, 1995.
 - **[Survey]** T. Jech. *Set Theory: The Third Millennium Edition.* Springer, 2003 (Ch. 26, 32).
-- **[Recent]** J. Brendle, B. Löwe. *Solovay-type characterizations for forcing-algebras.* Journal of Symbolic Logic 64 (1999), 1307–1323.
+- **[Recent]** J. Brendle, B. Löwe. *Solovay-type characterizations for forcing-algebras.* Journal of Symbolic Logic 64 (1999), 1307–1323. [DOI](https://doi.org/10.2307/2586632)
 
 ## 10. Worked Example / Concrete Special Case
 

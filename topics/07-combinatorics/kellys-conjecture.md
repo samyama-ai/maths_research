@@ -4,10 +4,11 @@ title: "Kelly's Conjecture"
 topic: 07-combinatorics
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kelly's Conjecture (Hamilton Decompositions of Regular Tournaments)
@@ -112,14 +113,14 @@ The gap is the interval $11 < n < n_0$. Two things are missing:
 ## 9. Key References
 
 - **[Foundational]** J. W. Moon. *Topics on Tournaments.* Holt, Rinehart and Winston, New York, 1968. (Where Kelly's conjecture is recorded.)
-- **[Foundational]** C. Thomassen. *Edge-disjoint Hamiltonian paths and cycles in tournaments.* Proceedings of the London Mathematical Society (3) 45 (1982), 151–168.
+- **[Foundational]** C. Thomassen. *Edge-disjoint Hamiltonian paths and cycles in tournaments.* Proceedings of the London Mathematical Society (3) 45 (1982), 151–168. [DOI](https://doi.org/10.1112/plms/s3-45.1.151)
 - **[Foundational]** T. W. Tillson. *A Hamiltonian decomposition of $K^*_{2m}$, $2m \ge 8$.* Journal of Combinatorial Theory Series B 29 (1980), 68–74.
 - **[SOTA]** D. Kühn and D. Osthus. *Hamilton decompositions of regular expanders: a proof of Kelly's conjecture for large tournaments.* Advances in Mathematics 237 (2013), 62–146.
-- **[SOTA]** D. Kühn, D. Osthus and A. Treglown. *Hamilton decompositions of regular tournaments.* Proceedings of the London Mathematical Society (3) 101 (2010), 303–335.
-- **[SOTA]** D. Kühn and D. Osthus. *Hamilton decompositions of regular expanders: applications.* Journal of Combinatorial Theory Series B 104 (2014), 1–27.
+- **[SOTA]** D. Kühn, D. Osthus and A. Treglown. *Hamilton decompositions of regular tournaments.* Proceedings of the London Mathematical Society (3) 101 (2010), 303–335. [DOI](https://doi.org/10.1112/plms/pdp062)
+- **[SOTA]** D. Kühn and D. Osthus. *Hamilton decompositions of regular expanders: applications.* Journal of Combinatorial Theory Series B 104 (2014), 1–27. [DOI](https://doi.org/10.1016/j.jctb.2013.10.006)
 - **[SOTA]** B. Csaba, D. Kühn, A. Lo, D. Osthus and A. Treglown. *Proof of the 1-factorization and Hamilton decomposition conjectures.* Memoirs of the American Mathematical Society 244 (2016), no. 1154.
-- **[Recent]** A. Ferber, E. Long and B. Sudakov. *Counting Hamilton decompositions of oriented graphs.* International Mathematics Research Notices, 2018.
-- **[Survey]** D. Kühn and D. Osthus. *A survey on Hamilton cycles in directed graphs.* European Journal of Combinatorics 33 (2012), 750–766.
+- **[Recent]** A. Ferber, E. Long and B. Sudakov. *Counting Hamilton decompositions of oriented graphs.* International Mathematics Research Notices, 2018. [DOI](https://doi.org/10.1093/imrn/rnx085)
+- **[Survey]** D. Kühn and D. Osthus. *A survey on Hamilton cycles in directed graphs.* European Journal of Combinatorics 33 (2012), 750–766. [DOI](https://doi.org/10.1016/j.ejc.2011.09.030)
 - **[Survey]** J. Bang-Jensen and G. Gutin. *Digraphs: Theory, Algorithms and Applications.* 2nd edition, Springer, 2009.
 
 ## 10. Worked Example / Concrete Special Case

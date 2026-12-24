@@ -4,10 +4,11 @@ title: "Bounded Gaps Between Primes"
 topic: 01-number-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bounded Gaps Between Primes
@@ -66,11 +67,13 @@ The explicit mathematical gap is the distance between $246$ and $2$.
 
 Currently, the theoretical limit of the Maynard-Tao multi-dimensional sieve method, even if one assumes the most powerful unproven conjectures on the distribution of primes in arithmetic progressions (like the Generalized Elliott-Halberstam conjecture), can only achieve a gap of $6$. The distance from $6$ down to $2$ requires breaking the parity barrier. The gap represents a hard limitation of current sieve architectures; they cannot capture the simultaneous primality of $n$ and $n+2$ without inadvertently capturing numbers of the form $p_1 p_2$ (almost primes) in the same mathematical net.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Research continues along two major axes:
 1. **Distribution of Primes in Arithmetic Progressions:** Efforts to unconditionally improve the level of distribution beyond the Bombieri-Vinogradov bound of $\theta = 1/2$. While Zhang broke $\theta=1/2$ for smooth moduli, proving standard EH up to any $\theta > 1/2$ for general moduli remains a massive focus. Work on Dirichlet polynomials and large sieve inequalities pushes this frontier.
 2. **Dense Prime Constellations:** Extending the bounds on $C_m$ (intervals containing $m$ primes). *(frontier — verify)* Recent preprints explore using higher-order Fourier analysis and algebraic geometry over finite fields to better understand the spacing of zeros of Dirichlet L-functions, which governs the error terms in prime counting.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Nath et al. (2026) on *Almost primes and primes that are sums of two squares plus 1* ([DOI](https://doi.org/10.4064/aa250227-19-11)); and Chen (2026) on *Conductor Incompressibility for Frey Curves Associated to Prime Gaps: Rigidity Obstructions to the Wiles Paradigm in Additive Prime Number Theory* ([DOI](https://doi.org/10.5281/zenodo.18682374)).
 
 ## 8. Future Work
 
@@ -82,9 +85,11 @@ Leading mathematicians suggest the following pathways:
 ## 9. Key References
 
 - **[Foundational]** Goldston, D. A., Pintz, J., & Yıldırım, C. Y. *Primes in tuples I*. Annals of Mathematics, 170(2), 2009. [DOI](https://doi.org/10.4007/annals.2009.170.819)
-- **[SOTA / Recent]** Zhang, Yitang. *Bounded gaps between primes*. Annals of Mathematics, 179(3), 1121-1174, 2014.
+- **[SOTA / Recent]** Zhang, Yitang. *Bounded gaps between primes*. Annals of Mathematics, 179(3), 1121-1174, 2014. [DOI](https://doi.org/10.4007/annals.2014.179.3.7)
 - **[SOTA / Recent]** Maynard, James. *Small gaps between primes*. Annals of Mathematics, 181(1), 383-413, 2015. [DOI](https://doi.org/10.4007/annals.2015.181.1.7)
 - **[Survey]** Polymath, D. H. J. *Variants of the Selberg sieve, and bounded intervals containing many primes*. Research in the Mathematical Sciences, 1(1), 12, 2014. [DOI](https://doi.org/10.1186/s40687-014-0012-7)
+- **[SOTA]** Kunjakanan Nath, Likun Xie. *Almost primes and primes that are sums of two squares plus 1.* 2026. — [DOI](https://doi.org/10.4064/aa250227-19-11)
+- **[SOTA]** Ruqing Chen. *Conductor Incompressibility for Frey Curves Associated to Prime Gaps: Rigidity Obstructions to the Wiles Paradigm in Additive Prime Number Theory.* 2026. — [DOI](https://doi.org/10.5281/zenodo.18682374)
 
 ## 10. Worked Example / Concrete Special Case
 

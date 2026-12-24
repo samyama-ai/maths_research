@@ -4,10 +4,11 @@ title: "Section Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Section Conjecture
@@ -90,12 +91,14 @@ $$s \in \mathcal{S}(X/k),\ X(k)\ \text{unconstrained} \ \Longrightarrow\ s(G_k) 
 
 The precise barrier is the **cuspidalization step over global fields**: given a section of $\pi_1(X)\to G_k$, produce a compatible system of sections of $\pi_1(U)\to G_k$ for all open $U\subset X$, whose intersection of images is a decomposition group. Over $p$-adic fields the henselian valuation-theoretic machinery (Koenigsmann's use of $p$-adic rigidity and Pop's local theory) supplies this; over $\mathbb{Q}$ no substitute exists.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Anabelian schools.** RIMS Kyoto (Mochizuki, Hoshi, Tsujimura, Minamide) pursues combinatorial/absolute anabelian geometry and the "resolution of nonsingularities" program, which would give a $p$-adic cuspidalization tool. *(frontier — verify)*
 - **Exeter/Nottingham (Saïdi), Bonn (Stix), Penn (Pop)** work on section conjectures over function fields and finitely generated fields, and on the "good sections" formalism isolating which sections can be lifted birationally.
 - **Homotopy-theoretic approaches.** Motivic and $\mathbb{A}^1$-homotopy methods (Wickelgren, Pál, Schmidt–Stix) reinterpret sections as points of an étale homotopy fixed-point space, giving obstruction towers whose first stages recover descent obstructions.
 - **Computational descent.** Explicit verification that $\mathcal{S}=\emptyset$ for curves violating finite descent, connecting to quadratic Chabauty computations on modular curves. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Koymans et al. (2024) on *Two-step nilpotent extensions are not anabelian* ([DOI](https://doi.org/10.1007/s00209-023-03424-1)); and Bresciani (2025) on *On the section conjecture over fields of finite type* ([DOI](https://doi.org/10.1002/mana.70049)).
 
 ## 8. Future Work
 
@@ -119,8 +122,10 @@ The precise barrier is the **cuspidalization step over global fields**: given a 
 - **[SOTA]** A. Pál. *The real section conjecture and Smith's fixed point theorem for pro-spaces.* J. London Math. Soc. **83** (2011), 353–367. [DOI](https://doi.org/10.1112/jlms/jdq075)
 - **[SOTA]** K. Wickelgren. *2-nilpotent real section conjecture.* Mathematische Annalen **358** (2014), 361–387. [DOI](https://doi.org/10.1007/s00208-013-0967-5)
 - **[Survey]** J. Stix. **Rational Points and Arithmetic of Fundamental Groups: Evidence for the Section Conjecture.** Lecture Notes in Mathematics 2054, Springer, 2013.
-- **[Survey]** T. Szamuely. **Galois Groups and Fundamental Groups.** Cambridge Studies in Advanced Mathematics 117, Cambridge University Press, 2009.
+- **[Survey]** T. Szamuely. **Galois Groups and Fundamental Groups.** Cambridge Studies in Advanced Mathematics 117, Cambridge University Press, 2009. [DOI](https://doi.org/10.1017/cbo9780511627064)
 - **[Related]** M. Stoll. *Finite descent obstructions and rational points on curves.* Algebra & Number Theory **1** (2007), 349–391. [DOI](https://doi.org/10.2140/ant.2007.1.349)
+- **[SOTA]** Peter Koymans, Carlo Pagano. *Two-step nilpotent extensions are not anabelian.* 2024. — [DOI](https://doi.org/10.1007/s00209-023-03424-1)
+- **[SOTA]** Giulio Bresciani. *On the section conjecture over fields of finite type.* 2025. — [DOI](https://doi.org/10.1002/mana.70049)
 
 ## 10. Worked Example / Concrete Special Case
 

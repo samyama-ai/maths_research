@@ -4,10 +4,11 @@ title: "Sunflower-Free Set Growth and the Sunflower Conjecture"
 topic: 10-theoretical-cs
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Sunflower-Free Set Growth and the Sunflower Conjecture
@@ -92,13 +93,15 @@ which is sub-factorial but still super-exponential — enough to break every com
 
 Concretely, the missing step is: **show that a $k$-uniform family which is $p$-spread for $p = C r/k$ (no $\log k$) contains a robust $r$-sunflower**, or find a different route that avoids spreadness. The known counterexamples to the naive spread statement at $p = Cr/k$ are not sunflower-free families — they are spread families with no robust sunflower — so the barrier is at the level of the proof technique, not the conjecture.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Sharpening the spread threshold.** Groups around Lovett (UC San Diego), Rao (U. Washington), and Warnke (UCSD) study whether the $\log k$ in the spread-to-sunflower lemma can be removed under extra hypotheses (e.g. families of bounded "local" spread, or $k$-uniform families on a ground set of size $\mathrm{poly}(k)$). *(frontier — verify)* Preprints claiming $O(r\log\log k)^k$ for restricted universes circulate but are not consensus.
 - **Thresholds connection.** The ALWZ machinery underlies the Park–Pham proof of the Kahn–Kalai conjecture (2022–2023); reverse transfer — using fractional-expectation-threshold technology to attack sunflowers — is an active line (Park, Pham, Frankston).
 - **Robust/approximate sunflowers in complexity.** Rossman's robust sunflowers and the Lovett–Solomon–Zhang regularity framework are being pushed toward improved monotone circuit and DNF-compression bounds, where $(\log k)^k$ already suffices for some applications.
 - **Algebraic approaches beyond slice rank.** Attempts to build an $r$-fold tensor analogue of the Croot–Lev–Pach lemma for $[r]^n$ lines; so far these recover density-Hales–Jewett-strength bounds only.
 - **Computation.** SAT/ILP searches for $f(k,3)$ at $k = 4,5$ continue to refine lower bounds; no construction has beaten $10^{k/2}$ asymptotically since 1972.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kupavskii et al. (2026) on *Linear dependencies, polynomial factors in the Duke–Erdős forbidden sunflower problem* ([DOI](https://doi.org/10.1017/fms.2026.10264)); and Kupavskii et al. (2024) on *Spread approximations for forbidden intersections problems* ([DOI](https://doi.org/10.1016/j.aim.2024.109653)).
 
 ## 8. Future Work
 
@@ -110,20 +113,22 @@ Concretely, the missing step is: **show that a $k$-uniform family which is $p$-s
 
 ## 9. Key References
 
-- **[Foundational]** P. Erdős, R. Rado. *Intersection theorems for systems of sets.* Journal of the London Mathematical Society, 35:85–90, 1960.
-- **[Foundational]** P. Erdős, C. Ko, R. Rado. *Intersection theorems for systems of finite sets.* Quarterly Journal of Mathematics (Oxford), 12:313–320, 1961.
-- **[Foundational]** H. L. Abbott, D. Hanson, N. Sauer. *Intersection theorems for systems of sets.* Journal of Combinatorial Theory, Series A, 12:381–389, 1972.
-- **[Foundational]** P. Erdős, E. Szemerédi. *Combinatorial properties of systems of sets.* Journal of Combinatorial Theory, Series A, 24:308–313, 1978.
+- **[Foundational]** P. Erdős, R. Rado. *Intersection theorems for systems of sets.* Journal of the London Mathematical Society, 35:85–90, 1960. [DOI](https://doi.org/10.1112/jlms/s1-35.1.85)
+- **[Foundational]** P. Erdős, C. Ko, R. Rado. *Intersection theorems for systems of finite sets.* Quarterly Journal of Mathematics (Oxford), 12:313–320, 1961. [DOI](https://doi.org/10.1093/qmath/12.1.313)
+- **[Foundational]** H. L. Abbott, D. Hanson, N. Sauer. *Intersection theorems for systems of sets.* Journal of Combinatorial Theory, Series A, 12:381–389, 1972. [DOI](https://doi.org/10.1016/0097-3165(72)90103-3)
+- **[Foundational]** P. Erdős, E. Szemerédi. *Combinatorial properties of systems of sets.* Journal of Combinatorial Theory, Series A, 24:308–313, 1978. [DOI](https://doi.org/10.1016/0097-3165(78)90060-2)
 - **[Milestone]** A. V. Kostochka. *A bound of the cardinality of families not containing $\Delta$-systems.* In *The Mathematics of Paul Erdős II*, Springer, 1997.
 - **[Milestone]** A. A. Razborov. *Lower bounds on the monotone complexity of some Boolean functions.* Doklady Akademii Nauk SSSR, 281:798–801, 1985.
-- **[Milestone]** N. Alon, A. Shpilka, C. Umans. *On sunflowers and matrix multiplication.* Computational Complexity, 22(2):219–243, 2013.
-- **[Milestone]** E. Naslund, W. Sawin. *Upper bounds for sunflower-free sets.* Forum of Mathematics, Sigma, 5:e15, 2017.
-- **[SOTA]** R. Alweiss, S. Lovett, K. Wu, J. Zhang. *Improved bounds for the sunflower lemma.* Annals of Mathematics, 194(3):795–815, 2021 (also STOC 2020).
-- **[SOTA]** A. Rao. *Coding for sunflowers.* Discrete Analysis, 2020:2, 2020.
-- **[SOTA]** T. Bell, S. Chueluecha, L. Warnke. *Note on sunflowers.* Discrete Mathematics, 344(7):112367, 2021.
+- **[Milestone]** N. Alon, A. Shpilka, C. Umans. *On sunflowers and matrix multiplication.* Computational Complexity, 22(2):219–243, 2013. [DOI](https://doi.org/10.1007/s00037-013-0060-1)
+- **[Milestone]** E. Naslund, W. Sawin. *Upper bounds for sunflower-free sets.* Forum of Mathematics, Sigma, 5:e15, 2017. [DOI](https://doi.org/10.1017/fms.2017.12)
+- **[SOTA]** R. Alweiss, S. Lovett, K. Wu, J. Zhang. *Improved bounds for the sunflower lemma.* Annals of Mathematics, 194(3):795–815, 2021 (also STOC 2020). [DOI](https://doi.org/10.4007/annals.2021.194.3.5)
+- **[SOTA]** A. Rao. *Coding for sunflowers.* Discrete Analysis, 2020:2, 2020. [arXiv:1909.04774](https://arxiv.org/abs/1909.04774)
+- **[SOTA]** T. Bell, S. Chueluecha, L. Warnke. *Note on sunflowers.* Discrete Mathematics, 344(7):112367, 2021. [DOI](https://doi.org/10.1016/j.disc.2021.112367)
 - **[Related]** J. S. Ellenberg, D. Gijswijt. *On large subsets of $\mathbb{F}_q^n$ with no three-term arithmetic progression.* Annals of Mathematics, 185(1):339–343, 2017.
 - **[Survey]** M. Deza, P. Frankl. *Erdős–Ko–Rado theorem — 22 years later.* SIAM Journal on Algebraic and Discrete Methods, 4(4):419–431, 1983.
-- **[Survey]** S. Jukna. *Extremal Combinatorics: With Applications in Computer Science.* 2nd ed., Springer, 2011 (Chapter on sunflowers and their circuit applications).
+- **[Survey]** S. Jukna. *Extremal Combinatorics: With Applications in Computer Science.* 2nd ed., Springer, 2011 (Chapter on sunflowers and their circuit applications). [DOI](https://doi.org/10.1007/978-3-642-17364-6)
+- **[SOTA]** Andrey Borisovich Kupavskii, Fedor Noskov. *Linear dependencies, polynomial factors in the Duke–Erdős forbidden sunflower problem.* 2026. — [DOI](https://doi.org/10.1017/fms.2026.10264)
+- **[SOTA]** Andrey Borisovich Kupavskii, Dmitrii Zakharov. *Spread approximations for forbidden intersections problems.* 2024. — [DOI](https://doi.org/10.1016/j.aim.2024.109653)
 
 ## 10. Worked Example / Concrete Special Case
 

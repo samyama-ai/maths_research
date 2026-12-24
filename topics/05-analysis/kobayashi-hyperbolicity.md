@@ -4,10 +4,11 @@ title: "Kobayashi Hyperbolicity"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kobayashi Hyperbolicity
@@ -99,13 +100,15 @@ Proven: for each $n$ there exists $d(n)$ — roughly $n^{n}$ — such that a gen
 1. **GGL $\Rightarrow$ Kobayashi.** Passing from "entire curves lie in a proper $Y\subsetneq X$" to "no entire curves" requires induction on $\dim Y$, but $Y$ is uncontrolled — it need not be of general type or even reduced. Riedl–Yang's Grassmannian technique closes part of this by trading dimension for degree: GGL for general hypersurfaces in dimension $\approx 2n+1$ implies the Kobayashi conjecture in dimension $n$ *(frontier — verify the exact index shift)*.
 2. **Sharpness.** No smooth non-hyperbolic hypersurface of degree $2n-2$ is known in general dimension, so even the conjectured constant is unverified.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Wronskian and Fermat-type constructions** (Brotbek; Brotbek–Deng; Bérczi–Kirwan via non-reductive GIT) aim to lower the effective bound from $n^n$ toward polynomial in $n$. Bérczi–Kirwan's approach applies a proportionality/localization formula on the reparametrization group quotient to prove positivity of the Demailly–Semple tower *(frontier — verify)*.
 - **Deng Ya, Brotbek, Cadorel** (Strasbourg/Toulouse/CNRS) work on hyperbolicity of bases of maximally-varying families and Viehweg–Zuo sheaves, linking (K1) to moduli-theoretic positivity.
 - **Riedl–Yang and the "hyperbolicity from degeneracy" school** (Notre Dame) develop Grassmannian degeneration to reduce the Kobayashi conjecture to GGL in higher dimension.
 - **Demailly's Morse-theoretic program** (posthumously continued via his 2020 survey) seeks a strong Morse inequality for the Demailly–Semple tower that yields sections for $d$ linear in $n$.
 - **Arithmetic side.** Lang's conjecture (hyperbolic $\Rightarrow$ finitely many $K$-rational points) is being probed by the Lawrence–Venkatesh $p$-adic method, which gives finiteness for some families where hyperbolicity is expected.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bei et al. (2024) on *Weakly Kähler hyperbolic manifolds and the Green–Griffiths–Lang conjecture* ([DOI](https://doi.org/10.1515/crelle-2023-0094)).
 
 ## 8. Future Work
 
@@ -117,8 +120,8 @@ Proven: for each $n$ there exists $d(n)$ — roughly $n^{n}$ — such that a gen
 
 ## 9. Key References
 
-- **[Foundational]** S. Kobayashi. *Hyperbolic Manifolds and Holomorphic Mappings.* Marcel Dekker, 1970 (2nd ed., World Scientific, 2005).
-- **[Foundational]** S. Kobayashi. *Hyperbolic Complex Spaces.* Grundlehren der math. Wissenschaften 318, Springer, 1998.
+- **[Foundational]** S. Kobayashi. *Hyperbolic Manifolds and Holomorphic Mappings.* Marcel Dekker, 1970 (2nd ed., World Scientific, 2005). [DOI](https://doi.org/10.1142/5936)
+- **[Foundational]** S. Kobayashi. *Hyperbolic Complex Spaces.* Grundlehren der math. Wissenschaften 318, Springer, 1998. [DOI](https://doi.org/10.1007/978-3-662-03582-5)
 - **[Foundational]** R. Brody. *Compact manifolds and hyperbolicity.* Transactions of the AMS 235 (1978), 213–219. [DOI](https://doi.org/10.2307/1998216)
 - **[Foundational]** M. Green, P. Griffiths. *Two applications of algebraic geometry to entire holomorphic mappings.* In: The Chern Symposium 1979, Springer, 1980, 41–74. [DOI](https://doi.org/10.1007/978-1-4613-8109-9_4)
 - **[Foundational]** J.-P. Demailly. *Algebraic criteria for Kobayashi hyperbolic projective varieties and jet differentials.* Proc. Sympos. Pure Math. 62, AMS, 1997, 285–360. [DOI](https://doi.org/10.1090/pspum/062.2/1492539)
@@ -132,6 +135,7 @@ Proven: for each $n$ there exists $d(n)$ — roughly $n^{n}$ — such that a gen
 - **[SOTA]** E. Riedl, D. Yang. *Applications of a Grassmannian technique to hyperbolicity, Chow equivalency, and Seshadri constants.* Journal of Algebraic Geometry 31 (2022), 1–12. [DOI](https://doi.org/10.1090/jag/786)
 - **[Survey]** J.-P. Demailly. *Recent results on the Kobayashi and Green–Griffiths–Lang conjectures.* Japanese Journal of Mathematics 15 (2020), 1–120. [DOI](https://doi.org/10.1007/s11537-019-1566-3)
 - **[Survey]** S. Diverio, E. Rousseau. *Hyperbolicity of Projective Varieties.* IMPA Monographs / Springer, 2016.
+- **[SOTA]** Francesco Bei, Simone Diverio, et al.. *Weakly Kähler hyperbolic manifolds and the Green–Griffiths–Lang conjecture.* 2024. — [DOI](https://doi.org/10.1515/crelle-2023-0094)
 
 ## 10. Worked Example / Concrete Special Case
 

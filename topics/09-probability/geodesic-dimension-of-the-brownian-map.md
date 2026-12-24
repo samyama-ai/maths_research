@@ -4,10 +4,11 @@ title: "Geodesic Dimension of the Brownian Map"
 topic: 09-probability
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Geodesic Dimension of the Brownian Map
@@ -109,13 +110,15 @@ The core spectrum is proven. What is *not* proven:
 3. **General $\gamma$-LQG.** For $\gamma \in (0,2)$, $\gamma \neq \sqrt{8/3}$, the metric exists (Ding–Dubédat–Dunlap–Falconet, Gwynne–Miller) with dimension $d_\gamma$ unknown in closed form. The star spectrum should be $d_\gamma - (k-1)\alpha_\gamma$ for some confluence exponent $\alpha_\gamma$ with $\alpha_{\sqrt{8/3}} = 1$; neither $d_\gamma$ nor $\alpha_\gamma$ is known.
 4. **Discrete convergence.** No proof that the $k$-star sets of large quadrangulations converge, as sets, to $\mathcal{G}_k$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Paris (Le Gall, Riera, Curien) and Cambridge/MIT (Miller, Sheffield, Gwynne):** extension of the star spectrum to Brownian disks, the Brownian plane and Brownian half-plane, using absolute-continuity between the models away from boundaries.
 - **LQG metric group (Ding, Gwynne, Dubédat, Falconet, Pfeffer):** exponents for the general $\gamma$ metric; bounds on $d_\gamma$ (e.g. $d_2 = 4$, $d_\gamma$ increasing in $\gamma$) but no exact values.
 - **Geodesic networks:** refinements of Miller–Qian's classification, reportedly identifying finitely many network topologies between arbitrary point pairs *(frontier — verify)*.
 - **Exact Hausdorff measures:** attempts to extend Le Gall's $r^4\log\log(1/r)$ gauge result for $\mu$ to the lower-dimensional star sets *(frontier — verify)*.
 - **Higher-genus and non-orientable Brownian surfaces (Bettinelli, Miermont):** whether the local star spectrum is genus-independent — expected yes, by local absolute continuity.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bettinelli et al. (2026) on *Compact Brownian Surfaces II* ([DOI](https://doi.org/10.4171/mems/27)); and Bhatia (2024) on *Duality in the Directed Landscape and Its Applications to Fractal Geometry* ([DOI](https://doi.org/10.1093/imrn/rnae051)).
 
 ## 8. Future Work
 
@@ -126,17 +129,19 @@ The core spectrum is proven. What is *not* proven:
 
 ## 9. Key References
 
-- **[Foundational]** Jean-François Le Gall. *The topological structure of scaling limits of large planar maps.* Inventiones Mathematicae 169 (2007), 621–670.
-- **[Foundational]** Jean-François Le Gall. *Geodesics in large planar maps and in the Brownian map.* Acta Mathematica 205 (2010), 287–360.
-- **[Foundational]** Jean-François Le Gall. *Uniqueness and universality of the Brownian map.* Annals of Probability 41 (2013), 2880–2960.
-- **[Foundational]** Grégory Miermont. *The Brownian map is the scaling limit of uniform random plane quadrangulations.* Acta Mathematica 210 (2013), 319–401.
-- **[SOTA]** Jean-François Le Gall. *Geodesic stars in random geometry.* Annals of Probability 50 (2022).
-- **[SOTA]** Jason Miller, Wei Qian. *Geodesics in the Brownian map: strong confluence and geometric structure.* arXiv:2008.02242 (2020).
-- **[SOTA]** Jason Miller, Scott Sheffield. *An axiomatic characterization of the Brownian map.* Journal de l'École polytechnique — Mathématiques 8 (2021), 609–731.
-- **[Related]** Omer Angel, Brett Kolesnik, Grégory Miermont. *Stability of geodesics in the Brownian map.* Annals of Probability 45 (2017), 3451–3479.
+- **[Foundational]** Jean-François Le Gall. *The topological structure of scaling limits of large planar maps.* Inventiones Mathematicae 169 (2007), 621–670. [DOI](https://doi.org/10.1007/s00222-007-0059-9)
+- **[Foundational]** Jean-François Le Gall. *Geodesics in large planar maps and in the Brownian map.* Acta Mathematica 205 (2010), 287–360. [DOI](https://doi.org/10.1007/s11511-010-0056-5)
+- **[Foundational]** Jean-François Le Gall. *Uniqueness and universality of the Brownian map.* Annals of Probability 41 (2013), 2880–2960. [DOI](https://doi.org/10.1214/12-aop792)
+- **[Foundational]** Grégory Miermont. *The Brownian map is the scaling limit of uniform random plane quadrangulations.* Acta Mathematica 210 (2013), 319–401. [DOI](https://doi.org/10.1007/s11511-013-0096-8)
+- **[SOTA]** Jean-François Le Gall. *Geodesic stars in random geometry.* Annals of Probability 50 (2022). [DOI](https://doi.org/10.1214/21-aop1553)
+- **[SOTA]** Jason Miller, Wei Qian. *Geodesics in the Brownian map: strong confluence and geometric structure.* arXiv:2008.02242 (2020). [DOI](https://doi.org/10.1090/memo/1602)
+- **[SOTA]** Jason Miller, Scott Sheffield. *An axiomatic characterization of the Brownian map.* Journal de l'École polytechnique — Mathématiques 8 (2021), 609–731 — [DOI](https://doi.org/10.5802/jep.155)
+- **[Related]** Omer Angel, Brett Kolesnik, Grégory Miermont. *Stability of geodesics in the Brownian map.* Annals of Probability 45 (2017), 3451–3479. [DOI](https://doi.org/10.1214/16-aop1140)
 - **[Related]** Jian Ding, Ewain Gwynne. *The fractal dimension of Liouville quantum gravity: universality, monotonicity, and bounds.* Communications in Mathematical Physics 374 (2020), 1877–1934.
-- **[Survey]** Jean-François Le Gall, Grégory Miermont. *Scaling limits of random trees and planar maps.* Clay Mathematics Proceedings 15 (2012), 155–211.
+- **[Survey]** Jean-François Le Gall, Grégory Miermont. *Scaling limits of random trees and planar maps.* Clay Mathematics Proceedings 15 (2012), 155–211. [arXiv:1101.4856](https://arxiv.org/abs/1101.4856)
 - **[Survey]** Nicolas Curien. *Peeling Random Planar Maps.* Lecture Notes in Mathematics 2335, Springer, 2023.
+- **[SOTA]** Jérémie Bettinelli, Grégory Miermont. *Compact Brownian Surfaces II.* 2026. — [DOI](https://doi.org/10.4171/mems/27)
+- **[SOTA]** Manan Bhatia. *Duality in the Directed Landscape and Its Applications to Fractal Geometry.* 2024. — [DOI](https://doi.org/10.1093/imrn/rnae051)
 
 ## 10. Worked Example / Concrete Special Case
 

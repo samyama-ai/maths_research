@@ -4,10 +4,11 @@ title: "Lemoine's Conjecture"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Lemoine's Conjecture
@@ -69,7 +70,7 @@ Leading mathematicians suggest that proving Lemoine's conjecture will require th
 
 - **[Foundational]** Lemoine, É. *Question 73.* L'Intermédiaire des mathématiciens, Vol. 3, 1896, p. 151.
 - **[Foundational]** Levy, H. *On Goldbach's Conjecture.* The Mathematical Gazette, Vol. 47, No. 362, 1963, p. 274.
-- **[SOTA / Recent]** Guy, R. K. *Unsolved Problems in Number Theory.* Springer, 3rd ed., 2004. (Section C1 covers Lemoine's conjecture and computational bounds).
+- **[SOTA / Recent]** Guy, R. K. *Unsolved Problems in Number Theory.* Springer, 3rd ed., 2004. (Section C1 covers Lemoine's conjecture and computational bounds). [DOI](https://doi.org/10.1017/s0025557200178817)
 - **[Survey]** Halberstam, H., & Richert, H.-E. *Sieve Methods.* Academic Press, 1974. (Provides the foundational context on the parity problem and almost-prime limits applicable to binary additive models).
 
 ## 10. Worked Example / Concrete Special Case

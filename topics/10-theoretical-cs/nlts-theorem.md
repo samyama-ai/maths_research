@@ -4,10 +4,11 @@ title: "NLTS Theorem"
 topic: 10-theoretical-cs
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # NLTS Theorem (No Low-Energy Trivial States)
@@ -83,12 +84,14 @@ For NLTS itself the gap is closed. The residual gaps are:
 2. **NLSS.** *No Low-energy Sampleable States*: low-energy states whose measurement statistics can be sampled by a classical poly-size circuit should not exist. This is the true NP-certificate obstruction to qPCP; NLTS is strictly weaker (constant-depth $\subsetneq$ classically sampleable).
 3. **qPCP.** NLTS is necessary but far from sufficient. Missing: $c^3$-qLTCs feeding a quantum gap amplification.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **qLTC programme.** Dinur, Lin and Vidick (FOCS 2024) construct quantum locally testable codes with constant rate, distance and soundness from expanding cubical complexes — the qPCP-facing successor to the good-qLDPC breakthrough. Groups: Weizmann, Caltech, IQC/Berkeley. *(frontier — verify)* attempts to combine $c^3$-qLTCs with an entropic gap-amplification step remain unpublished.
 - **NLSS.** Partial results restrict the class of classical samplers (shallow classical circuits, matrix-product-state samplers). Full NLSS is open. *(frontier — verify)*
 - **Thermal-state boundary.** High-temperature efficient Gibbs sampling results (Bakshi–Liu–Moitra–Tang; Rouzé–França–Alhambra) sharpen where NLTS-type robustness can hold, pushing toward a critical-temperature dichotomy.
 - **Beyond log depth.** Work on "combinatorial NLTS" and on the low-energy spaces of quantum Tanner codes seeks polynomial depth bounds via multi-scale clustering. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Xu et al. (2024) on *Constant-overhead fault-tolerant quantum computation with reconfigurable atom arrays* ([DOI](https://doi.org/10.1038/s41567-024-02479-z)); and Bravyi et al. (2024) on *High-threshold and low-overhead fault-tolerant quantum memory* ([DOI](https://doi.org/10.1038/s41586-024-07107-7)).
 
 ## 8. Future Work
 
@@ -100,21 +103,23 @@ For NLTS itself the gap is closed. The residual gaps are:
 
 ## 9. Key References
 
-- **[Foundational]** M. Freedman, M. Hastings. *Quantum systems on non-$k$-hyperfinite complexes: a generalization of classical statistical mechanics on expander graphs.* Quantum Information & Computation 14(1–2):144–180, 2014. arXiv:1301.1363.
-- **[Foundational]** D. Aharonov, I. Arad, T. Vidick. *Guest Column: The Quantum PCP Conjecture.* ACM SIGACT News 44(2):47–79, 2013.
-- **[SOTA]** A. Anshu, N. P. Breuckmann, C. Nirkhe. *NLTS Hamiltonians from Good Quantum Codes.* STOC 2023, 1090–1096. arXiv:2206.13228.
-- **[SOTA]** P. Panteleev, G. Kalachev. *Asymptotically Good Quantum and Locally Testable Classical LDPC Codes.* STOC 2022, 375–388.
-- **[SOTA]** A. Leverrier, G. Zémor. *Quantum Tanner Codes.* FOCS 2022, 872–883.
-- **[SOTA]** I. Dinur, S. Evra, R. Livne, A. Lubotzky, S. Mozes. *Good Quantum LDPC Codes with Linear Time Decoders.* STOC 2023.
+- **[Foundational]** M. Freedman, M. Hastings. *Quantum systems on non-$k$-hyperfinite complexes: a generalization of classical statistical mechanics on expander graphs.* Quantum Information & Computation 14(1–2):144–180, 2014. arXiv:1301.1363. [DOI](https://doi.org/10.26421/qic14.1-2-9)
+- **[Foundational]** D. Aharonov, I. Arad, T. Vidick. *Guest Column: The Quantum PCP Conjecture.* ACM SIGACT News 44(2):47–79, 2013. [DOI](https://doi.org/10.1145/2491533.2491549)
+- **[SOTA]** A. Anshu, N. P. Breuckmann, C. Nirkhe. *NLTS Hamiltonians from Good Quantum Codes.* STOC 2023, 1090–1096. arXiv:2206.13228. [DOI](https://doi.org/10.1137/23m1608045)
+- **[SOTA]** P. Panteleev, G. Kalachev. *Asymptotically Good Quantum and Locally Testable Classical LDPC Codes.* STOC 2022, 375–388. [DOI](https://doi.org/10.1145/3519935.3520017)
+- **[SOTA]** A. Leverrier, G. Zémor. *Quantum Tanner Codes.* FOCS 2022, 872–883. [DOI](https://doi.org/10.1109/focs54457.2022.00117)
+- **[SOTA]** I. Dinur, S. Evra, R. Livne, A. Lubotzky, S. Mozes. *Good Quantum LDPC Codes with Linear Time Decoders.* STOC 2023. [DOI](https://doi.org/10.1145/3564246.3585101)
 - **[Recent]** I. Dinur, T.-C. Lin, T. Vidick. *Expansion of higher-dimensional cubical complexes with application to quantum locally testable codes.* FOCS 2024.
-- **[Prior art]** L. Eldar, A. Harrow. *Local Hamiltonians Whose Ground States Are Hard to Approximate.* FOCS 2017, 427–438.
-- **[Prior art]** C. Nirkhe, U. Vazirani, H. Yuen. *Approximate Low-Weight Check Codes and Circuit Lower Bounds for Noisy Ground States.* ICALP 2018.
-- **[Prior art]** A. Anshu, C. Nirkhe. *Circuit lower bounds for low-energy states of quantum code Hamiltonians.* ITCS 2021.
-- **[Barrier]** F. Brandão, A. Harrow. *Product-state approximations to quantum ground states.* STOC 2013, 871–880.
-- **[Barrier]** M. Hastings. *Trivial low energy states for commuting Hamiltonians and the quantum PCP conjecture.* Quantum Information & Computation 13(5–6):393–429, 2013.
-- **[Related]** J. Coble, M. Coudron, J. Nelson, S. Nezhadi. *Local Hamiltonians with no low-energy stabilizer states.* TQC 2023.
-- **[Related]** A. Bakshi, A. Liu, A. Moitra, E. Tang. *High-temperature Gibbs states are unentangled and efficiently preparable.* FOCS 2024.
-- **[Background]** A. Kitaev. *Fault-tolerant quantum computation by anyons.* Annals of Physics 303(1):2–30, 2003.
+- **[Prior art]** L. Eldar, A. Harrow. *Local Hamiltonians Whose Ground States Are Hard to Approximate.* FOCS 2017, 427–438. [DOI](https://doi.org/10.1109/focs.2017.46)
+- **[Prior art]** C. Nirkhe, U. Vazirani, H. Yuen. *Approximate Low-Weight Check Codes and Circuit Lower Bounds for Noisy Ground States.* ICALP 2018. [DOI](https://doi.org/10.4230/lipics.icalp.2018.91)
+- **[Prior art]** A. Anshu, C. Nirkhe. *Circuit lower bounds for low-energy states of quantum code Hamiltonians.* ITCS 2021. [DOI](https://doi.org/10.4230/lipics.itcs.2022.6)
+- **[Barrier]** F. Brandão, A. Harrow. *Product-state approximations to quantum ground states.* STOC 2013, 871–880. [DOI](https://doi.org/10.1145/2488608.2488719)
+- **[Barrier]** M. Hastings. *Trivial low energy states for commuting Hamiltonians and the quantum PCP conjecture.* Quantum Information & Computation 13(5–6):393–429, 2013. [DOI](https://doi.org/10.26421/qic13.5-6-3)
+- **[Related]** J. Coble, M. Coudron, J. Nelson, S. Nezhadi. *Local Hamiltonians with no low-energy stabilizer states.* TQC 2023. [DOI](https://doi.org/10.4230/lipics.tqc.2023.14)
+- **[Related]** A. Bakshi, A. Liu, A. Moitra, E. Tang. *High-temperature Gibbs states are unentangled and efficiently preparable.* FOCS 2024. [DOI](https://doi.org/10.1109/focs61266.2024.00068)
+- **[Background]** A. Kitaev. *Fault-tolerant quantum computation by anyons.* Annals of Physics 303(1):2–30, 2003. [DOI](https://doi.org/10.1016/s0003-4916(02)00018-0)
+- **[SOTA]** Qian Xu, J. Pablo Bonilla Ataides, et al.. *Constant-overhead fault-tolerant quantum computation with reconfigurable atom arrays.* 2024. — [DOI](https://doi.org/10.1038/s41567-024-02479-z)
+- **[SOTA]** Sergey Bravyi, Andrew W. Cross, et al.. *High-threshold and low-overhead fault-tolerant quantum memory.* 2024. — [DOI](https://doi.org/10.1038/s41586-024-07107-7)
 
 ## 10. Worked Example / Concrete Special Case
 

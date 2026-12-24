@@ -4,10 +4,11 @@ title: "Exponential Time Hypothesis"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Exponential Time Hypothesis
@@ -90,10 +91,10 @@ Leading theoreticians articulate several primary pathways for future research:
 
 ## 9. Key References
 - **[Foundational]** Impagliazzo, R., Paturi, R. *On the Complexity of k-SAT*. Journal of Computer and System Sciences, 2001.
-- **[Foundational]** Impagliazzo, R., Paturi, R., Zane, F. *Which Problems Have Strongly Exponential Complexity?* Journal of Computer and System Sciences, 2001.
-- **[SOTA / Recent]** Hertli, T. *3-SAT Faster and Simpler - Unique-SAT Bounds for PPSZ Hold in General*. SIAM Journal on Computing, 2014.
-- **[SOTA / Recent]** Backurs, A., Indyk, P. *Edit Distance Cannot Be Computed in Strongly Subquadratic Time (unless SETH is false)*. Proceedings of STOC, 2015.
-- **[SOTA / Recent]** Cygan, M., Fomin, F.V., Kowalik, L., Lokshtanov, D., Marx, D., Pilipczuk, M., Pilipczuk, M., Saurabh, S. *Parameterized Algorithms*. Springer, 2015. 
+- **[Foundational]** Impagliazzo, R., Paturi, R., Zane, F. *Which Problems Have Strongly Exponential Complexity?* Journal of Computer and System Sciences, 2001. [DOI](https://doi.org/10.1006/jcss.2001.1774)
+- **[SOTA / Recent]** Hertli, T. *3-SAT Faster and Simpler - Unique-SAT Bounds for PPSZ Hold in General*. SIAM Journal on Computing, 2014. [DOI](https://doi.org/10.1137/120868177)
+- **[SOTA / Recent]** Backurs, A., Indyk, P. *Edit Distance Cannot Be Computed in Strongly Subquadratic Time (unless SETH is false)*. Proceedings of STOC, 2015. [DOI](https://doi.org/10.1145/2746539.2746612)
+- **[SOTA / Recent]** Cygan, M., Fomin, F.V., Kowalik, L., Lokshtanov, D., Marx, D., Pilipczuk, M., Pilipczuk, M., Saurabh, S. *Parameterized Algorithms*. Springer, 2015. [DOI](https://doi.org/10.1007/978-3-319-21275-3)
 - **[Survey]** Lokshtanov, D., Marx, D., Saurabh, S. *Lower bounds based on the Exponential Time Hypothesis*. Bulletin of the EATCS, 2011.
 
 ## 10. Worked Example / Concrete Special Case

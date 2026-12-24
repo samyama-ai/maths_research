@@ -4,10 +4,11 @@ title: "Kervaire Invariant One Problem"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kervaire Invariant One Problem
@@ -86,12 +87,14 @@ Before 2024 the gap was a single integer. Nonexistence was proved for $j\ge 7$ b
 
 Residual gaps after the resolution: (a) no explicit geometric model of a framed $126$-manifold with Kervaire invariant one; (b) the *strong* Kervaire problem, i.e. the multiplicative structure of the $\theta_j$'s, is not fully understood; (c) the analogous odd-primary problem — whether $\beta_1^p$ (Ravenel's classes) is a permanent cycle — is open for $p=3,5$ in general.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Lin–Wang–Xu program** (Chinese Academy of Sciences / Copenhagen; UCLA). The 2024 preprint *On the last Kervaire invariant problem* combines the $\mathbb{C}$-motivic deformation $\mathbb{S}/\tau$, the Chow $t$-structure, and a large machine-verified $\mathrm{Ext}$ computation over the Steenrod algebra; the argument is a Rust/C++-assisted resolution plus by-hand differential analysis. Peer review and independent verification of the computer component are ongoing. *(frontier — verify)*
 - **Formal verification.** Efforts to certify the minimal-resolution and $d_r$ bookkeeping in Lean/`Mathlib` and via Isaksen–Bruner's `ext` software are underway. *(frontier — verify)*
 - **Equivariant methods after HHR.** Hill, Hopkins, Ravenel and collaborators continue slice-filtration computations of $\pi_* (N_{C_2}^{C_{2^n}} MU_{\mathbb{R}})^{hC_{2^n}}$, with applications to $\mathrm{tmf}$-analogues and Real bordism at odd primes.
 - **Odd primes.** Work on Ravenel's $\beta$-family and the odd-primary Kervaire classes continues (Ravenel proved nonexistence for $p\ge 5$, $j\ge 2$, in 1978); $p=3$ remains partly open.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Burklund et al. (2024) on *On the high-dimensional geography problem* ([DOI](https://doi.org/10.2140/gt.2024.28.4257)); and Liu et al. (2025) on *Infinitely many families of Sasaki-Einstein metrics on spheres* ([DOI](https://doi.org/10.4310/jdg/1747062009)).
 
 ## 8. Future Work
 
@@ -104,17 +107,19 @@ Residual gaps after the resolution: (a) no explicit geometric model of a framed 
 ## 9. Key References
 
 - **[Foundational]** M. Kervaire. *A manifold which does not admit any differentiable structure.* Commentarii Mathematici Helvetici 34 (1960), 257–270. [DOI](https://doi.org/10.1007/bf02565940)
-- **[Foundational]** M. Kervaire, J. Milnor. *Groups of homotopy spheres: I.* Annals of Mathematics 77 (1963), 504–537.
+- **[Foundational]** M. Kervaire, J. Milnor. *Groups of homotopy spheres: I.* Annals of Mathematics 77 (1963), 504–537. [DOI](https://doi.org/10.2307/1970128)
 - **[Foundational]** W. Browder. *The Kervaire invariant of framed manifolds and its generalization.* Annals of Mathematics 90 (1969), 157–186. [DOI](https://doi.org/10.2307/1970686)
 - **[Foundational]** M. Mahowald, M. Tangora. *Some differentials in the Adams spectral sequence.* Topology 6 (1967), 349–369. [DOI](https://doi.org/10.1016/0040-9383(67)90023-7)
 - **[Foundational]** M. G. Barratt, J. D. S. Jones, M. E. Mahowald. *Relating the Kervaire invariant and the Hopf invariant.* Algebraic Topology, Aarhus 1982, Lecture Notes in Mathematics 1051, Springer, 1984.
 - **[SOTA]** M. A. Hill, M. J. Hopkins, D. C. Ravenel. *On the nonexistence of elements of Kervaire invariant one.* Annals of Mathematics 184 (2016), 1–262. [DOI](https://doi.org/10.4007/annals.2016.184.1.1)
-- **[SOTA]** M. A. Hill, M. J. Hopkins, D. C. Ravenel. *Equivariant Stable Homotopy Theory and the Kervaire Invariant Problem.* New Mathematical Monographs 40, Cambridge University Press, 2021.
+- **[SOTA]** M. A. Hill, M. J. Hopkins, D. C. Ravenel. *Equivariant Stable Homotopy Theory and the Kervaire Invariant Problem.* New Mathematical Monographs 40, Cambridge University Press, 2021. [DOI](https://doi.org/10.1017/9781108917278)
 - **[SOTA / Recent]** Z. Xu. *The strong Kervaire invariant problem in dimension 62.* Geometry & Topology 20 (2016), 1611–1624. [DOI](https://doi.org/10.2140/gt.2016.20.1611)
 - **[SOTA / Recent]** D. C. Isaksen, G. Wang, Z. Xu. *Stable homotopy groups of spheres: from dimension 0 to 90.* Publications mathématiques de l'IHÉS 137 (2023), 107–243. [DOI](https://doi.org/10.1007/s10240-023-00139-1)
 - **[SOTA / Recent]** W. Lin, G. Wang, Z. Xu. *On the last Kervaire invariant problem.* arXiv:2412.10879, 2024.
 - **[Survey]** H. Miller. *Kervaire invariant one (after M. A. Hill, M. J. Hopkins, and D. C. Ravenel).* Séminaire Bourbaki, exp. 1029, Astérisque 348 (2012), 65–98.
 - **[Survey]** V. Snaith. *Stable Homotopy Around the Arf–Kervaire Invariant.* Progress in Mathematics 273, Birkhäuser, 2009. [DOI](https://doi.org/10.1007/978-3-7643-9904-7)
+- **[SOTA]** Robert Burklund, Andrew Senger. *On the high-dimensional geography problem.* 2024. — [DOI](https://doi.org/10.2140/gt.2024.28.4257)
+- **[SOTA]** Yuchen Liu, Taro Sano, Luca Tasin. *Infinitely many families of Sasaki-Einstein metrics on spheres.* 2025. — [DOI](https://doi.org/10.4310/jdg/1747062009)
 
 ## 10. Worked Example / Concrete Special Case
 

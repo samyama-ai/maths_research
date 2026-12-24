@@ -4,10 +4,11 @@ title: "Conway's 99-Graph Problem"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Conway's 99-Graph Problem
@@ -97,12 +98,14 @@ The gap is precisely the step from *local consistency* to *global realisability*
 - a new nonexistence certificate — a counting, coding-theoretic, or semidefinite-programming argument sensitive to $n=99$ but not to $n=243$; or
 - an exhaustive isomorph-free search with a pruning invariant strong enough to make the $99$-vertex tree finite in practice.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Exhaustive search with SAT/CP solvers.** Encoding the adjacency matrix as $\binom{99}{2}=4851$ Boolean variables plus $\lambda/\mu$ cardinality constraints, combined with symmetry breaking, is the most actively pursued route; partial runs report no contradiction and no example. *(frontier — verify)*
 - **Semidefinite / Lasserre relaxations.** Higher-order Terwilliger-algebra and Lasserre-hierarchy bounds have refuted other borderline parameter sets; applying level-3 or level-4 relaxations to $(99,14,1,2)$ is under investigation at the interface of Delft/Tilburg-style SDP combinatorics. *(frontier — verify)*
 - **Algebraic combinatorics groups** at Eindhoven (Brouwer's tables), Ghent (van Maldeghem, incidence geometry), and the Ural school (Makhnev and collaborators, automorphism analysis of srg's) continue to log incremental constraints.
 - **Descendants and substructures.** Studying the induced subgraph on the $84$ vertices at distance $2$ from a fixed vertex — a graph on $84$ vertices with strong local regularity — as a smaller certificate target.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cesarz et al. (2025) on *On the automorphism group of a putative Conway 99-graph* ([DOI](https://doi.org/10.5802/alco.418)).
 
 ## 8. Future Work
 
@@ -114,18 +117,19 @@ The gap is precisely the step from *local consistency* to *global realisability*
 
 ## 9. Key References
 
-- **[Foundational]** E. R. Berlekamp, J. H. van Lint, J. J. Seidel. *A strongly regular graph derived from the perfect ternary Golay code.* In: A Survey of Combinatorial Theory (J. N. Srivastava, ed.), North-Holland, 1973, pp. 25–30.
-- **[Foundational]** A. Neumaier. *Strongly regular graphs with smallest eigenvalue $-m$.* Archiv der Mathematik 33 (1979), 392–400.
+- **[Foundational]** E. R. Berlekamp, J. H. van Lint, J. J. Seidel. *A strongly regular graph derived from the perfect ternary Golay code.* In: A Survey of Combinatorial Theory (J. N. Srivastava, ed.), North-Holland, 1973, pp. 25–30. [DOI](https://doi.org/10.1016/b978-0-7204-2262-7.50008-9)
+- **[Foundational]** A. Neumaier. *Strongly regular graphs with smallest eigenvalue $-m$.* Archiv der Mathematik 33 (1979), 392–400. [DOI](https://doi.org/10.1007/bf01222774)
 - **[Foundational]** A. E. Brouwer, J. H. van Lint. *Strongly regular graphs and partial geometries.* In: Enumeration and Design (Waterloo, 1982), Academic Press, 1984, pp. 85–122.
-- **[Foundational]** A. E. Brouwer, A. M. Cohen, A. Neumaier. *Distance-Regular Graphs.* Springer-Verlag, 1989.
+- **[Foundational]** A. E. Brouwer, A. M. Cohen, A. Neumaier. *Distance-Regular Graphs.* Springer-Verlag, 1989. [DOI](https://doi.org/10.1007/978-3-642-74341-2)
 - **[Problem source]** J. H. Conway. *Five \$1,000 Problems (Update 2017).* Online Encyclopedia of Integer Sequences, 2017.
-- **[SOTA / Recent]** A. E. Brouwer, H. Van Maldeghem. *Strongly Regular Graphs.* Encyclopedia of Mathematics and its Applications 182, Cambridge University Press, 2022.
-- **[SOTA / Recent]** M. Behbahani, C. Lam. *Strongly regular graphs with non-trivial automorphisms.* Discrete Mathematics 311 (2011), 132–144.
-- **[SOTA / Recent]** J. Azarija, T. Marc. *There is no (95,40,12,20) strongly regular graph.* Journal of Combinatorial Designs 26 (2018), 127–134.
+- **[SOTA / Recent]** A. E. Brouwer, H. Van Maldeghem. *Strongly Regular Graphs.* Encyclopedia of Mathematics and its Applications 182, Cambridge University Press, 2022. [DOI](https://doi.org/10.1017/9781009057226)
+- **[SOTA / Recent]** M. Behbahani, C. Lam. *Strongly regular graphs with non-trivial automorphisms.* Discrete Mathematics 311 (2011), 132–144. [DOI](https://doi.org/10.1016/j.disc.2010.10.005)
+- **[SOTA / Recent]** J. Azarija, T. Marc. *There is no (95,40,12,20) strongly regular graph.* Journal of Combinatorial Designs 26 (2018), 127–134. [DOI](https://doi.org/10.1002/jcd.21696)
 - **[SOTA / Recent]** A. A. Makhnev, I. M. Minakova. *On automorphisms of strongly regular graphs with $\lambda=1$, $\mu=2$.* Discrete Mathematics and Applications 14 (2004), 201–210.
 - **[Related]** H. A. Wilbrink, A. E. Brouwer. *A (57,14,1)-strongly regular graph does not exist.* Indagationes Mathematicae, 1983, 117–121.
 - **[Survey]** P. J. Cameron. *Strongly regular graphs.* In: Topics in Algebraic Graph Theory (L. W. Beineke, R. J. Wilson, eds.), Cambridge University Press, 2004.
 - **[Tables]** A. E. Brouwer. *Parameters of strongly regular graphs* (online tables), Technische Universiteit Eindhoven, continuously updated.
+- **[SOTA]** Patrick G. Cesarz, Andrew J. Woldar. *On the automorphism group of a putative Conway 99-graph.* 2025. — [DOI](https://doi.org/10.5802/alco.418)
 
 ## 10. Worked Example / Concrete Special Case
 

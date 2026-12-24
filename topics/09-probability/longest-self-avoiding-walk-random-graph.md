@@ -4,10 +4,11 @@ title: "Longest Self-Avoiding Walk on Sparse Random Graphs"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Longest Self-Avoiding Walk on Sparse Random Graphs
@@ -122,19 +123,19 @@ The precise step to cross: convert the local (PGW-tree) cavity fixed point into 
 ## 9. Key References
 
 - **[Foundational]** M. Ajtai, J. Komlós, E. Szemerédi. *The longest path in a random graph.* Combinatorica 1(1), 1–12, 1981.
-- **[Foundational]** B. Bollobás. *Long paths in sparse random graphs.* Combinatorica 2(3), 223–228, 1982.
-- **[Foundational]** A. M. Frieze. *On large matchings and cycles in sparse random graphs.* Discrete Mathematics 59(3), 243–256, 1986.
+- **[Foundational]** B. Bollobás. *Long paths in sparse random graphs.* Combinatorica 2(3), 223–228, 1982. [DOI](https://doi.org/10.1007/bf02579230)
+- **[Foundational]** A. M. Frieze. *On large matchings and cycles in sparse random graphs.* Discrete Mathematics 59(3), 243–256, 1986. [DOI](https://doi.org/10.1016/0012-365x(86)90171-8)
 - **[Foundational]** J. Komlós, E. Szemerédi. *Limit distribution for the existence of Hamiltonian cycles in a random graph.* Discrete Mathematics 43(1), 55–63, 1983.
 - **[Foundational]** T. Łuczak. *Cycles in a random graph near the critical point.* Random Structures & Algorithms 2(4), 421–439, 1991.
 - **[SOTA / Recent]** M. Anastos, A. M. Frieze. *A scaling limit for the length of the longest cycle in a sparse random graph.* Journal of Combinatorial Theory, Series B 148, 184–208, 2021.
 - **[SOTA / Recent]** J. Ding, E. Lubetzky, Y. Peres. *Anatomy of a young giant component in the random graph.* Random Structures & Algorithms 39(2), 139–178, 2011.
 - **[SOTA / Recent]** G. Kemkes, N. Wormald. *An improved upper bound on the length of the longest cycle of a supercritical random graph.* SIAM Journal on Discrete Mathematics 27(1), 342–362, 2013.
-- **[SOTA / Recent]** M. Krivelevich, E. Lubetzky, B. Sudakov. *Longest cycles in sparse random digraphs.* Random Structures & Algorithms 43(1), 1–15, 2013.
-- **[Related]** R. W. Robinson, N. C. Wormald. *Almost all cubic graphs are Hamiltonian.* Random Structures & Algorithms 3(2), 117–125, 1992; *Almost all regular graphs are Hamiltonian.* RSA 5(2), 363–374, 1994.
-- **[Related]** C. Bordenave, M. Lelarge, J. Salez. *Matchings on infinite graphs.* Probability Theory and Related Fields 157, 183–208, 2013.
-- **[Related]** E. Marinari, G. Semerjian. *On the number of circuits in random graphs.* Journal of Statistical Mechanics: Theory and Experiment, P06019, 2006.
-- **[Survey]** A. M. Frieze, M. Karoński. *Introduction to Random Graphs.* Cambridge University Press, 2016.
-- **[Survey]** S. Janson, T. Łuczak, A. Ruciński. *Random Graphs.* Wiley, 2000.
+- **[SOTA / Recent]** M. Krivelevich, E. Lubetzky, B. Sudakov. *Longest cycles in sparse random digraphs.* Random Structures & Algorithms 43(1), 1–15, 2013. [DOI](https://doi.org/10.1002/rsa.20435)
+- **[Related]** R. W. Robinson, N. C. Wormald. *Almost all cubic graphs are Hamiltonian.* Random Structures & Algorithms 3(2), 117–125, 1992; *Almost all regular graphs are Hamiltonian.* RSA 5(2), 363–374, 1994. [DOI](https://doi.org/10.1002/rsa.3240030202)
+- **[Related]** C. Bordenave, M. Lelarge, J. Salez. *Matchings on infinite graphs.* Probability Theory and Related Fields 157, 183–208, 2013. [DOI](https://doi.org/10.1007/s00440-012-0453-0)
+- **[Related]** E. Marinari, G. Semerjian. *On the number of circuits in random graphs.* Journal of Statistical Mechanics: Theory and Experiment, P06019, 2006. [DOI](https://doi.org/10.1088/1742-5468/2006/06/p06019)
+- **[Survey]** A. M. Frieze, M. Karoński. *Introduction to Random Graphs.* Cambridge University Press, 2016. [DOI](https://doi.org/10.1017/cbo9781316339831)
+- **[Survey]** S. Janson, T. Łuczak, A. Ruciński. *Random Graphs.* Wiley, 2000. [DOI](https://doi.org/10.1017/cbo9780511814068)
 - **[Survey]** A. M. Frieze. *Hamilton cycles in random graphs: a bibliography.* arXiv:1901.07139, 2019.
 - **[Survey]** N. Madras, G. Slade. *The Self-Avoiding Walk.* Birkhäuser, 1993.
 

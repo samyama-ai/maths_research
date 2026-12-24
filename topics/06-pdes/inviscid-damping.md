@@ -4,10 +4,11 @@ title: "Inviscid Damping"
 topic: 06-pdes
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Inviscid Damping
@@ -93,13 +94,15 @@ Three precise gaps remain between §4 and §1.
 2. **Non-monotone profiles nonlinearly.** Linear damping with depletion is proven for Kolmogorov and Poiseuille flows; **no nonlinear result exists** in any regularity for a flow with an interior critical point. The obstruction is that depletion is a statement about the limit, not a uniform-in-time coercive quantity.
 3. **Large data / vortex relaxation.** Damping near a *general* steady state, or the conjectured relaxation of generic 2D Euler data to a shear/vortex (the "2D turbulence relaxation" picture), is entirely open; even the correct asymptotic class is unclear given Šverák–Choi's results on the rigidity and non-uniqueness of $\omega$-limit sets.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Ionescu–Jia (Princeton/UMN)** and **Masmoudi–Zhao (NYU–Abu Dhabi / Peking)** continue the monotone-flow programme, extending to boundary-layer profiles and to Euler–Boussinesq stratified shear. *(frontier — verify)*
 - **Wei–Zhang and collaborators (Peking)** push toward nonlinear damping for non-monotone flows via depletion-adapted energies, and study the Kolmogorov flow's transition threshold in Navier–Stokes.
 - **Bedrossian, Coti Zelati, Vicol** (UCLA / SISSA / NYU) study enhanced dissipation, vortex axisymmetrization, and the interpolation between $\nu>0$ and $\nu=0$ regimes.
 - **Deng, Zillinger, Jia**: sharper echo analysis aiming to pin the exact critical regularity; toy "echo chain" models (Deng–Masmoudi; Bedrossian's Vlasov analogue) are the main testing ground. *(frontier — verify)*
 - Interaction with **Landau damping** literature (Mouhot–Villani; Bedrossian–Masmoudi–Mouhot) remains the main source of technique transfer.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2024) on *Transition Threshold for the 3D Couette Flow in a Finite Channel* ([DOI](https://doi.org/10.1090/memo/1478)); and Zhao et al. (2024) on *Asymptotic Stability of Couette Flow in a Strong Uniform Magnetic Field for the Euler-MHD System* ([DOI](https://doi.org/10.1007/s00205-024-01996-8)).
 
 ## 8. Future Work
 
@@ -111,22 +114,24 @@ Three precise gaps remain between §4 and §1.
 
 ## 9. Key References
 
-- **[Foundational]** Lord Rayleigh. *On the stability, or instability, of certain fluid motions.* Proc. London Math. Soc. 11, 1880.
+- **[Foundational]** Lord Rayleigh. *On the stability, or instability, of certain fluid motions.* Proc. London Math. Soc. 11, 1880. [DOI](https://doi.org/10.1112/plms/s1-11.1.57)
 - **[Foundational]** W. M'F. Orr. *The stability or instability of the steady motions of a perfect liquid and of a viscous liquid.* Proc. Royal Irish Academy 27, 1907.
-- **[Foundational]** K. M. Case. *Stability of inviscid plane Couette flow.* Physics of Fluids 3, 1960.
-- **[Foundational]** F. Bouchet, H. Morita. *Large time behavior and asymptotic stability of the 2D Euler and linearized Euler equations.* Physica D 239, 2010.
-- **[Foundational]** Z. Lin, C. Zeng. *Inviscid dynamical structures near Couette flow.* Archive for Rational Mechanics and Analysis 200, 2011.
-- **[SOTA]** J. Bedrossian, N. Masmoudi. *Inviscid damping and the asymptotic stability of planar shear flows in the 2D Euler equations.* Publications mathématiques de l'IHÉS 122, 2015.
+- **[Foundational]** K. M. Case. *Stability of inviscid plane Couette flow.* Physics of Fluids 3, 1960. [DOI](https://doi.org/10.1063/1.1706010)
+- **[Foundational]** F. Bouchet, H. Morita. *Large time behavior and asymptotic stability of the 2D Euler and linearized Euler equations.* Physica D 239, 2010. [DOI](https://doi.org/10.1016/j.physd.2010.01.020)
+- **[Foundational]** Z. Lin, C. Zeng. *Inviscid dynamical structures near Couette flow.* Archive for Rational Mechanics and Analysis 200, 2011. [DOI](https://doi.org/10.1007/s00205-010-0384-9)
+- **[SOTA]** J. Bedrossian, N. Masmoudi. *Inviscid damping and the asymptotic stability of planar shear flows in the 2D Euler equations.* Publications mathématiques de l'IHÉS 122, 2015. [DOI](https://doi.org/10.1007/s10240-015-0070-4)
 - **[SOTA]** D. Wei, Z. Zhang, W. Zhao. *Linear inviscid damping for a class of monotone shear flow in Sobolev spaces.* Communications on Pure and Applied Mathematics 71, 2018.
-- **[SOTA]** D. Wei, Z. Zhang, W. Zhao. *Linear inviscid damping and vorticity depletion for shear flows.* Annals of PDE 5, 2019.
-- **[SOTA]** Y. Deng, N. Masmoudi. *Long-time instability of the Couette flow in low Gevrey spaces.* Communications on Pure and Applied Mathematics 76, 2023 (arXiv:1803.01246).
-- **[SOTA]** A. D. Ionescu, H. Jia. *Inviscid damping near the Couette flow in a channel.* Communications in Mathematical Physics 374, 2020.
-- **[SOTA]** A. D. Ionescu, H. Jia. *Nonlinear inviscid damping near monotonic shear flows.* Acta Mathematica 230, 2023.
-- **[SOTA]** N. Masmoudi, W. Zhao. *Nonlinear inviscid damping for a class of monotone shear flows in a finite channel.* arXiv:2001.08564, 2020.
-- **[SOTA]** J. Bedrossian, M. Coti Zelati, V. Vicol. *Vortex axisymmetrization, inviscid damping, and vorticity depletion in the linearized 2D Euler equations.* Annals of PDE 5, 2019.
-- **[SOTA]** J. Bedrossian, P. Germain, N. Masmoudi. *On the stability threshold for the 3D Couette flow in Sobolev regularity.* Annals of Mathematics 185, 2017.
-- **[Survey]** J. Bedrossian, P. Germain, N. Masmoudi. *Stability of the Couette flow at high Reynolds numbers in two dimensions and three dimensions.* Bulletin of the AMS 56, 2019.
-- **[Survey]** C. Mouhot, C. Villani. *On Landau damping.* Acta Mathematica 207, 2011. (Methodological ancestor.)
+- **[SOTA]** D. Wei, Z. Zhang, W. Zhao. *Linear inviscid damping and vorticity depletion for shear flows.* Annals of PDE 5, 2019. [DOI](https://doi.org/10.1007/s40818-019-0060-9)
+- **[SOTA]** Y. Deng, N. Masmoudi. *Long-time instability of the Couette flow in low Gevrey spaces.* Communications on Pure and Applied Mathematics 76, 2023 (arXiv:1803.01246). [DOI](https://doi.org/10.1002/cpa.22092)
+- **[SOTA]** A. D. Ionescu, H. Jia. *Inviscid damping near the Couette flow in a channel.* Communications in Mathematical Physics 374, 2020. [DOI](https://doi.org/10.1007/s00220-019-03550-0)
+- **[SOTA]** A. D. Ionescu, H. Jia. *Nonlinear inviscid damping near monotonic shear flows.* Acta Mathematica 230, 2023. [DOI](https://doi.org/10.4310/acta.2023.v230.n2.a2)
+- **[SOTA]** N. Masmoudi, W. Zhao. *Nonlinear inviscid damping for a class of monotone shear flows in a finite channel.* arXiv:2001.08564, 2020. [DOI](https://doi.org/10.4007/annals.2024.199.3.3)
+- **[SOTA]** J. Bedrossian, M. Coti Zelati, V. Vicol. *Vortex axisymmetrization, inviscid damping, and vorticity depletion in the linearized 2D Euler equations.* Annals of PDE 5, 2019. [DOI](https://doi.org/10.1007/s40818-019-0061-8)
+- **[SOTA]** J. Bedrossian, P. Germain, N. Masmoudi. *On the stability threshold for the 3D Couette flow in Sobolev regularity.* Annals of Mathematics 185, 2017. [DOI](https://doi.org/10.4007/annals.2017.185.2.4)
+- **[Survey]** J. Bedrossian, P. Germain, N. Masmoudi. *Stability of the Couette flow at high Reynolds numbers in two dimensions and three dimensions.* Bulletin of the AMS 56, 2019. [DOI](https://doi.org/10.1090/bull/1649)
+- **[Survey]** C. Mouhot, C. Villani. *On Landau damping.* Acta Mathematica 207, 2011. (Methodological ancestor.). [DOI](https://doi.org/10.1007/s11511-011-0068-9)
+- **[SOTA]** Qi Chen, Dongyi Wei, Zhifei Zhang. *Transition Threshold for the 3D Couette Flow in a Finite Channel.* 2024. — [DOI](https://doi.org/10.1090/memo/1478)
+- **[SOTA]** Weiren Zhao, Ruizhao Zi. *Asymptotic Stability of Couette Flow in a Strong Uniform Magnetic Field for the Euler-MHD System.* 2024. — [DOI](https://doi.org/10.1007/s00205-024-01996-8)
 
 ## 10. Worked Example / Concrete Special Case
 

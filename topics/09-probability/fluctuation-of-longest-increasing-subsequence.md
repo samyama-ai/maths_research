@@ -4,10 +4,11 @@ title: "Fluctuation of Longest Increasing Subsequence"
 topic: 09-probability
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Fluctuation of Longest Increasing Subsequence
@@ -77,13 +78,15 @@ For uniform $\sigma\in S_n$ there is no gap: Section 1's statement is a theorem.
 2. **Dimension gap.** Proved: $d=2$ exact. Conjectured: $\mathrm{Var}\,L^{(d)}_n=n^{2\alpha_d+o(1)}$ with $\alpha_d<1/(2d)$ decreasing; no rigorous non-trivial upper bound below the trivial $n^{1/(2d)}$ concentration bound is known for $d\ge3$. Missing step: an integrable or hydrodynamic handle on $d$-dimensional chain growth.
 3. **Expansion gap.** Bornemann's expansions supply coefficients in $n^{-1/3}$; a fully rigorous, uniform-in-$s$ error control with explicit constants for all orders is still incomplete *(frontier — verify)*.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Finite-size corrections and numerics.** Bornemann (TU München) — rigorous asymptotic expansions $\mathbb{P}(L_n\le \ell)=F_2(s)+n^{-1/3}F_1^{(1)}(s)+\dots$, high-precision evaluation of Painlevé II and of expected values; extended to symmetry classes and to hard-edge analogues *(frontier — verify)*.
 - **KPZ universality school.** Corwin, Hammond, Quastel, Remenik, Virág, Sarkar, Basu, Ganguly — the directed landscape and KPZ fixed point as universal scaling limits; Hammersley's process is one of the few models where convergence to the directed landscape is accessible, and papers extending $F_2$ to perturbed Hammersley models are active.
 - **Non-uniform permutation measures.** Bhattacharya, Mukherjee, Bhatnagar, Kammoun, Starr — Mallows and Ewens LIS; permutons and the "LIS of a permuton-sampled permutation" question (Dubach, Borga, Maazoun) *(frontier — verify)*.
 - **Pattern-avoiding permutations.** Madras, Pehlivan, Miner, Pak — $L_n$ for $\sigma$ avoiding a fixed pattern grows like $c\sqrt n$ or $\Theta(n)$ depending on the class; fluctuation laws largely open.
 - **Higher dimensions and posets.** Groups in Cambridge and Tel Aviv on chain lengths in random $d$-dimensional point sets and in random graph orders.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Matetski et al. (2025) on *Polynuclear growth and the Toda lattice* ([DOI](https://doi.org/10.4171/jems/1558)); and Quastel et al. (2024) on *Hydrodynamic large deviations of TASEP* ([DOI](https://doi.org/10.1002/cpa.22233)).
 
 ## 8. Future Work
 
@@ -95,22 +98,24 @@ For uniform $\sigma\in S_n$ there is no gap: Section 1's statement is a theorem.
 
 ## 9. Key References
 
-- **[Foundational]** J. M. Hammersley. *A few seedlings of research.* Proc. Sixth Berkeley Symposium on Mathematical Statistics and Probability, Vol. 1, 345–394, Univ. California Press, 1972.
-- **[Foundational]** B. F. Logan and L. A. Shepp. *A variational problem for random Young tableaux.* Advances in Mathematics 26 (1977), 206–222.
+- **[Foundational]** J. M. Hammersley. *A few seedlings of research.* Proc. Sixth Berkeley Symposium on Mathematical Statistics and Probability, Vol. 1, 345–394, Univ. California Press, 1972. [DOI](https://doi.org/10.1525/9780520325883-020)
+- **[Foundational]** B. F. Logan and L. A. Shepp. *A variational problem for random Young tableaux.* Advances in Mathematics 26 (1977), 206–222. [DOI](https://doi.org/10.1016/0001-8708(77)90030-5)
 - **[Foundational]** A. M. Vershik and S. V. Kerov. *Asymptotics of the Plancherel measure of the symmetric group and the limiting form of Young tableaux.* Soviet Mathematics Doklady 18 (1977), 527–531.
 - **[Foundational]** I. M. Gessel. *Symmetric functions and P-recursiveness.* Journal of Combinatorial Theory Series A 53 (1990), 257–285.
-- **[Foundational]** C. A. Tracy and H. Widom. *Level-spacing distributions and the Airy kernel.* Communications in Mathematical Physics 159 (1994), 151–174.
-- **[SOTA]** J. Baik, P. Deift and K. Johansson. *On the distribution of the length of the longest increasing subsequence of random permutations.* Journal of the American Mathematical Society 12 (1999), 1119–1178.
-- **[SOTA]** A. Borodin, A. Okounkov and G. Olshanski. *Asymptotics of Plancherel measures for symmetric groups.* Journal of the AMS 13 (2000), 481–515.
-- **[SOTA]** A. Okounkov. *Random matrices and random permutations.* International Mathematics Research Notices 2000, no. 20, 1043–1095.
-- **[SOTA]** K. Johansson. *Discrete orthogonal polynomial ensembles and the Plancherel measure.* Annals of Mathematics 153 (2001), 259–296.
-- **[SOTA]** J. Baik and E. M. Rains. *Algebraic aspects of increasing subsequences.* Duke Mathematical Journal 109 (2001), 1–65.
-- **[SOTA / Recent]** F. Bornemann. *Asymptotic expansions relating to the distribution of the length of longest increasing subsequences.* Forum of Mathematics, Sigma 12 (2024), e36.
+- **[Foundational]** C. A. Tracy and H. Widom. *Level-spacing distributions and the Airy kernel.* Communications in Mathematical Physics 159 (1994), 151–174. [DOI](https://doi.org/10.1007/bf02100489)
+- **[SOTA]** J. Baik, P. Deift and K. Johansson. *On the distribution of the length of the longest increasing subsequence of random permutations.* Journal of the American Mathematical Society 12 (1999), 1119–1178. [DOI](https://doi.org/10.1090/s0894-0347-99-00307-0)
+- **[SOTA]** A. Borodin, A. Okounkov and G. Olshanski. *Asymptotics of Plancherel measures for symmetric groups.* Journal of the AMS 13 (2000), 481–515. [DOI](https://doi.org/10.1090/s0894-0347-00-00337-4)
+- **[SOTA]** A. Okounkov. *Random matrices and random permutations.* International Mathematics Research Notices 2000, no. 20, 1043–1095. [arXiv:math/9903176](https://arxiv.org/abs/math/9903176)
+- **[SOTA]** K. Johansson. *Discrete orthogonal polynomial ensembles and the Plancherel measure.* Annals of Mathematics 153 (2001), 259–296. [DOI](https://doi.org/10.2307/2661375)
+- **[SOTA]** J. Baik and E. M. Rains. *Algebraic aspects of increasing subsequences.* Duke Mathematical Journal 109 (2001), 1–65. [DOI](https://doi.org/10.1215/s0012-7094-01-10911-3)
+- **[SOTA / Recent]** F. Bornemann. *Asymptotic expansions relating to the distribution of the length of longest increasing subsequences.* Forum of Mathematics, Sigma 12 (2024), e36. [DOI](https://doi.org/10.1017/fms.2024.13)
 - **[Recent]** C. Mueller and S. Starr. *The length of the longest increasing subsequence of a random Mallows permutation.* Journal of Theoretical Probability 26 (2013), 514–540.
 - **[Recent]** R. Basu and N. Bhatnagar. *Limit theorems for longest monotone subsequences in random Mallows permutations.* Annales de l'Institut Henri Poincaré (B) 53 (2017), 1934–1951.
-- **[Survey]** D. Aldous and P. Diaconis. *Longest increasing subsequences: from patience sorting to the Baik–Deift–Johansson theorem.* Bulletin of the AMS 36 (1999), 413–432.
-- **[Survey / Book]** D. Romik. *The Surprising Mathematics of Longest Increasing Subsequences.* Cambridge University Press, 2015.
-- **[Related]** B. Bollobás and P. Winkler. *The longest chain among random points in Euclidean space.* Proceedings of the AMS 103 (1988), 347–353.
+- **[Survey]** D. Aldous and P. Diaconis. *Longest increasing subsequences: from patience sorting to the Baik–Deift–Johansson theorem.* Bulletin of the AMS 36 (1999), 413–432. [DOI](https://doi.org/10.1090/s0273-0979-99-00796-x)
+- **[Survey / Book]** D. Romik. *The Surprising Mathematics of Longest Increasing Subsequences.* Cambridge University Press, 2015. [DOI](https://doi.org/10.1017/cbo9781139872003)
+- **[Related]** B. Bollobás and P. Winkler. *The longest chain among random points in Euclidean space.* Proceedings of the AMS 103 (1988), 347–353. [DOI](https://doi.org/10.1090/s0002-9939-1988-0943043-6)
+- **[SOTA]** Konstantin Matetski, Jeremy Quastel, Daniel Remenik. *Polynuclear growth and the Toda lattice.* 2025. — [DOI](https://doi.org/10.4171/jems/1558)
+- **[SOTA]** Jeremy Quastel, Li‐Cheng Tsai. *Hydrodynamic large deviations of TASEP.* 2024. — [DOI](https://doi.org/10.1002/cpa.22233)
 
 ## 10. Worked Example / Concrete Special Case
 

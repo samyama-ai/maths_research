@@ -4,10 +4,11 @@ title: "Random Oracle Uninstantiability"
 topic: 10-theoretical-cs
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Random Oracle Uninstantiability
@@ -104,18 +105,18 @@ Proven: (a) *some* ROM-secure schemes have no instantiation; (b) *some* CI class
 ## 9. Key References
 
 - **[Foundational]** M. Bellare, P. Rogaway. *Random Oracles are Practical: A Paradigm for Designing Efficient Protocols.* ACM CCS, 1993.
-- **[Foundational]** R. Canetti, O. Goldreich, S. Halevi. *The Random Oracle Methodology, Revisited.* STOC 1998; Journal of the ACM 51(4):557–594, 2004.
-- **[Foundational]** J. B. Nielsen. *Separating Random Oracle Proofs from Complexity Theoretic Proofs: The Non-Committing Encryption Case.* CRYPTO 2002.
-- **[Foundational]** S. Goldwasser, Y. Tauman Kalai. *On the (In)security of the Fiat-Shamir Paradigm.* FOCS 2003.
-- **[Foundational]** U. Maurer, R. Renner, C. Holenstein. *Indifferentiability, Impossibility Results on Reductions, and Applications to the Random Oracle Methodology.* TCC 2004.
+- **[Foundational]** R. Canetti, O. Goldreich, S. Halevi. *The Random Oracle Methodology, Revisited.* STOC 1998; Journal of the ACM 51(4):557–594, 2004. [DOI](https://doi.org/10.1145/1008731.1008734)
+- **[Foundational]** J. B. Nielsen. *Separating Random Oracle Proofs from Complexity Theoretic Proofs: The Non-Committing Encryption Case.* CRYPTO 2002. [DOI](https://doi.org/10.1007/3-540-45708-9_8)
+- **[Foundational]** S. Goldwasser, Y. Tauman Kalai. *On the (In)security of the Fiat-Shamir Paradigm.* FOCS 2003. [DOI](https://doi.org/10.1109/sfcs.2003.1238185)
+- **[Foundational]** U. Maurer, R. Renner, C. Holenstein. *Indifferentiability, Impossibility Results on Reductions, and Applications to the Random Oracle Methodology.* TCC 2004. [DOI](https://doi.org/10.1007/978-3-540-24638-1_2)
 - **[Foundational]** M. Bellare, A. Boldyreva, A. Palacio. *An Uninstantiable Random-Oracle-Model Scheme for a Hybrid-Encryption Problem.* EUROCRYPT 2004.
-- **[SOTA / Recent]** C. Peikert, S. Shiehian. *Noninteractive Zero Knowledge for NP from (Plain) Learning With Errors.* CRYPTO 2019.
-- **[SOTA / Recent]** R. Canetti, Y. Chen, J. Holmgren, A. Lombardi, G. N. Rothblum, R. D. Rothblum, D. Wichs. *Fiat-Shamir: From Practice to Theory.* STOC 2019.
+- **[SOTA / Recent]** C. Peikert, S. Shiehian. *Noninteractive Zero Knowledge for NP from (Plain) Learning With Errors.* CRYPTO 2019. [DOI](https://doi.org/10.1007/978-3-030-26948-7_4)
+- **[SOTA / Recent]** R. Canetti, Y. Chen, J. Holmgren, A. Lombardi, G. N. Rothblum, R. D. Rothblum, D. Wichs. *Fiat-Shamir: From Practice to Theory.* STOC 2019. [DOI](https://doi.org/10.1145/3313276.3316380)
 - **[SOTA / Recent]** N. Bitansky, D. Dachman-Soled, S. Garg, A. Jain, Y. T. Kalai, A. López-Alt, D. Wichs. *Why "Fiat-Shamir for Proofs" Lacks a Proof.* TCC 2013.
-- **[SOTA / Recent]** A. Jain, Z. Jin. *Non-interactive Zero Knowledge from Sub-exponential DDH.* EUROCRYPT 2021.
-- **[SOTA / Recent]** M. Zhandry. *How to Record Quantum Queries, and Applications to Quantum Indifferentiability.* CRYPTO 2019.
+- **[SOTA / Recent]** A. Jain, Z. Jin. *Non-interactive Zero Knowledge from Sub-exponential DDH.* EUROCRYPT 2021. [DOI](https://doi.org/10.1007/978-3-030-77870-5_1)
+- **[SOTA / Recent]** M. Zhandry. *How to Record Quantum Queries, and Applications to Quantum Indifferentiability.* CRYPTO 2019. [DOI](https://doi.org/10.1007/978-3-030-26951-7_9)
 - **[Survey]** N. Koblitz, A. J. Menezes. *The Random Oracle Model: A Twenty-Year Retrospective.* Designs, Codes and Cryptography 77(2–3):587–610, 2015.
-- **[Survey]** T. Ristenpart, H. Shacham, T. Shrimpton. *Careful with Composition: Limitations of the Indifferentiability Framework.* EUROCRYPT 2011.
+- **[Survey]** T. Ristenpart, H. Shacham, T. Shrimpton. *Careful with Composition: Limitations of the Indifferentiability Framework.* EUROCRYPT 2011. [DOI](https://doi.org/10.1007/978-3-642-20465-4_27)
 
 ## 10. Worked Example / Concrete Special Case
 

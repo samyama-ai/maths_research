@@ -4,10 +4,11 @@ title: "Buchsbaum-Eisenbud-Horrocks Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Buchsbaum-Eisenbud-Horrocks Conjecture
@@ -82,13 +83,15 @@ Two distinct gaps remain.
 1. **Distribution gap.** For $2$ invertible, $\sum_i\beta_i\ge 2^c$ is a theorem, but the per-degree bound $\beta_i\ge\binom{c}{i}$ is not. Closing it needs an invariant refining the total rank — e.g. a filtration or grading on $K$-theory whose graded pieces detect homological degree — such that the extremal object is forced to be the Koszul complex, not merely to have its total rank.
 2. **Characteristic gap.** In residue characteristic 2 even $\sum_i\beta_i\ge 2^c$ is open, and the natural complex-level strengthening is false there. The missing step is a mechanism that distinguishes modules (homology in a single degree) from general perfect complexes, since only the former can still satisfy the bound.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Walker's school (Nebraska–Lincoln), with M. Brown (Auburn) and K. VandeBogert.** Refinements of Adams operations on matrix factorizations, Hermitian and Grothendieck–Witt $K$-theory, aimed at both the characteristic-2 case and degree-wise bounds. *(frontier — verify)*
 - **Differential-module analogues.** Bounds on ranks of "free flags" and differential modules with finite-length homology (Brown, Erman, and coauthors) as a flexible replacement for complexes. *(frontier — verify)*
 - **Boij–Söderberg refinements.** Attempts to combine the rational cone of Betti tables with integrality/multiplicity constraints (Erman, Eisenbud, Schreyer circle).
 - **Toric and equivariant methods.** Extension of Charalambous' multigraded theorem to modules with reductive or torus actions, and to $\mathbb Z^r$-gradings with $r<n$.
 - **Topological side.** Halperin–Carlsson conjecture activity (free torus actions, elliptic spaces) at Bochum, Southampton and Ohio State, exchanging techniques with the algebraic problem.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes VandeBogert et al. (2025) on *The total rank conjecture in characteristic 2* ([DOI](https://doi.org/10.1215/00127094-2024-0027)); and Briggs et al. (2025) on *Koszul homomorphisms and universal resolutions in local algebra* ([DOI](https://doi.org/10.1017/fms.2025.21)).
 
 ## 8. Future Work
 
@@ -102,14 +105,16 @@ Two distinct gaps remain.
 
 - **[Foundational]** D. A. Buchsbaum, D. Eisenbud. *Algebra structures for finite free resolutions, and some structure theorems for ideals of codimension 3.* American Journal of Mathematics **99** (1977), 447–485. [DOI](https://doi.org/10.2307/2373926)
 - **[Foundational]** R. Hartshorne. *Algebraic vector bundles on projective spaces: a problem list.* Topology **18** (1979), 117–128. [DOI](https://doi.org/10.1016/0040-9383(79)90030-2)
-- **[Foundational]** E. G. Evans, P. Griffith. *Syzygies.* London Mathematical Society Lecture Note Series **106**, Cambridge University Press, 1985.
+- **[Foundational]** E. G. Evans, P. Griffith. *Syzygies.* London Mathematical Society Lecture Note Series **106**, Cambridge University Press, 1985. [DOI](https://doi.org/10.1017/cbo9781107325661)
 - **[SOTA / Recent]** M. E. Walker. *Total Betti numbers of modules of finite projective dimension.* Annals of Mathematics **186** (2017), 641–646. [DOI](https://doi.org/10.4007/annals.2017.186.2.6)
 - **[SOTA / Recent]** S. B. Iyengar, M. E. Walker. *Examples of finite free complexes of small rank and small homology.* Acta Mathematica **221** (2018), 143–158. [DOI](https://doi.org/10.4310/acta.2018.v221.n1.a4)
 - **[Partial results]** H. Charalambous. *Lower bounds for Betti numbers of multigraded modules.* Journal of Algebra **137** (1991), 491–500.
 - **[Partial results]** D. Erman. *A special case of the Buchsbaum–Eisenbud–Horrocks rank conjecture.* Mathematical Research Letters **17** (2010), 1079–1089. [DOI](https://doi.org/10.4310/mrl.2010.v17.n6.a7)
-- **[Survey]** H. Charalambous, E. G. Evans. *Problems on Betti numbers of finite length modules.* In *Free Resolutions in Commutative Algebra and Algebraic Geometry* (Sundance 1990), Research Notes in Mathematics **2**, Jones and Bartlett, 1992.
+- **[Survey]** H. Charalambous, E. G. Evans. *Problems on Betti numbers of finite length modules.* In *Free Resolutions in Commutative Algebra and Algebraic Geometry* (Sundance 1990), Research Notes in Mathematics **2**, Jones and Bartlett, 1992. [DOI](https://doi.org/10.1201/9781003420187-3)
 - **[Survey]** L. L. Avramov. *Infinite free resolutions.* In *Six Lectures on Commutative Algebra*, Progress in Mathematics **166**, Birkhäuser, 1998. [DOI](https://doi.org/10.1007/978-3-0346-0329-4_1)
 - **[Background]** J. Herzog, M. Kühl. *On the Betti numbers of finite pure and linear resolutions.* Communications in Algebra **12** (1984), 1627–1646.
+- **[SOTA]** Keller VandeBogert, Mark E. Walker. *The total rank conjecture in characteristic 2.* 2025. — [DOI](https://doi.org/10.1215/00127094-2024-0027)
+- **[SOTA]** Benjamin Briggs, James C. Cameron, et al.. *Koszul homomorphisms and universal resolutions in local algebra.* 2025. — [DOI](https://doi.org/10.1017/fms.2025.21)
 
 ## 10. Worked Example / Concrete Special Case
 

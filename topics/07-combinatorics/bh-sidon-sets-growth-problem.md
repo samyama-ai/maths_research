@@ -4,10 +4,11 @@ title: "Sidon Set Growth in Finite Abelian Groups (Erdős–Turán B_h Problem)"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Sidon Set Growth in Finite Abelian Groups (Erdős–Turán $B_h$ Problem)
@@ -89,13 +90,15 @@ The gap is the multiplicative interval $[1, c_h]$, of width tending to $\Theta(h
 1. **Lower side.** Produce a $B_h$ set of size $(1+\varepsilon)|G|^{1/h}$ in some infinite family, or prove that the algebraic ceiling $q$ in $\mathbb{Z}_{q^h-1}$ is intrinsic. No non-algebraic construction of *any* $B_h$ set of size $\Omega(n^{1/h})$ is known — this is itself a notable gap in method.
 2. **Upper side.** Convert the counting bound into a bound sensitive to the *distribution* of $h$-fold sums. Concretely, prove that for a $B_h$ set the sumset $hA$ cannot occupy a $\Theta(1)$ fraction of $G$ unless $A$ has algebraic structure incompatible with the $B_h$ condition. Even the case $h=3$, showing $\sigma_3 < 7^{1/3} - \delta$ for an explicit $\delta$, is an active target.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Container and counting methods.** Hypergraph containers have given tight bounds on the *number* of $B_h$ sets in $[n]$ and in $\mathbb{Z}_n$, and on Sidon sets in random subsets. Groups in Illinois (Balogh), Cambridge/Oxford (Conlon, Green) and IMPA/Brazil (Kohayakawa, Sampaio) continue in this direction; the transfer to extremal *size* remains blocked. *(frontier — verify)*
 - **Finite-field geometry.** Extending Cilleruelo's curve-counting approach to $B_h$ sets in $\mathbb{F}_q^d$, aiming for either better constructions or Weil-type obstructions. *(frontier — verify)*
 - **Second-order term for $h=2$.** After Balogh–Füredi–Roy, work continues on pushing the coefficient of $n^{1/4}$ below $0.998$ and toward the conjectured truth (Erdős conjectured that $F_2([n]) - \sqrt n$ is unbounded but $o(n^{1/4})$). *(frontier — verify)*
 - **$B_h[g]$ densities.** Following Cilleruelo–Ruzsa–Vinuesa, determining $\lim_g \beta_g/\sqrt g$ for the $B_2[g]$ density constant remains a concrete, tractable-looking open question that probes the same failure of the counting heuristic.
 - **Computation.** Exhaustive and SAT/ILP-based searches for optimal $B_3$ and $B_4$ sets in $\mathbb{Z}_n$ extend the verified tables; no counterexample to $\sigma_h = 1$ has emerged.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Carter et al. (2025) on *On the diameter of finite Sidon sets* ([DOI](https://doi.org/10.1007/s10474-024-01499-8)); and Castello (2024) on *On generalized Sidon spaces* ([DOI](https://doi.org/10.1016/j.laa.2024.10.015)).
 
 ## 8. Future Work
 
@@ -107,23 +110,25 @@ The gap is the multiplicative interval $[1, c_h]$, of width tending to $\Theta(h
 
 ## 9. Key References
 
-- **[Foundational]** P. Erdős, P. Turán. *On a problem of Sidon in additive number theory, and on some related problems.* Journal of the London Mathematical Society **16** (1941), 212–215.
-- **[Foundational]** J. Singer. *A theorem in finite projective geometry and some applications to number theory.* Transactions of the American Mathematical Society **43** (1938), 377–385.
+- **[Foundational]** P. Erdős, P. Turán. *On a problem of Sidon in additive number theory, and on some related problems.* Journal of the London Mathematical Society **16** (1941), 212–215. [DOI](https://doi.org/10.1112/jlms/s1-16.4.212)
+- **[Foundational]** J. Singer. *A theorem in finite projective geometry and some applications to number theory.* Transactions of the American Mathematical Society **43** (1938), 377–385. [DOI](https://doi.org/10.1090/s0002-9947-1938-1501951-4)
 - **[Foundational]** R. C. Bose. *An affine analogue of Singer's theorem.* Journal of the Indian Mathematical Society **6** (1942), 1–15.
-- **[Foundational]** R. C. Bose, S. Chowla. *Theorems in the additive theory of numbers.* Commentarii Mathematici Helvetici **37** (1962/63), 141–147.
+- **[Foundational]** R. C. Bose, S. Chowla. *Theorems in the additive theory of numbers.* Commentarii Mathematici Helvetici **37** (1962/63), 141–147. [DOI](https://doi.org/10.1007/bf02566968)
 - **[Classical]** B. Lindström. *An inequality for $B_2$-sequences.* Journal of Combinatorial Theory **6** (1969), 211–212.
 - **[Classical]** B. Lindström. *A remark on $B_4$-sequences.* Journal of Combinatorial Theory **7** (1969), 276–277.
 - **[SOTA]** B. Green. *The number of squares and $B_h[g]$ sets.* Acta Arithmetica **100** (2001), 365–390.
 - **[SOTA]** J. Cilleruelo, I. Z. Ruzsa, C. Trujillo. *Upper and lower bounds for finite $B_h[g]$ sequences.* Journal of Number Theory **97** (2002), 26–34.
-- **[SOTA]** J. Cilleruelo, I. Z. Ruzsa, C. Vinuesa. *Generalized Sidon sets.* Advances in Mathematics **225** (2010), 2786–2807.
-- **[SOTA]** J. Cilleruelo. *Combinatorial problems in finite fields and Sidon sets.* Combinatorica **32** (2012), 497–511.
-- **[Recent]** J. Balogh, Z. Füredi, S. Roy. *An upper bound on the size of Sidon sets.* American Mathematical Monthly **130** (2023), 437–445.
-- **[Recent]** J. Cilleruelo. *Infinite Sidon sequences.* Advances in Mathematics **255** (2014), 474–486.
+- **[SOTA]** J. Cilleruelo, I. Z. Ruzsa, C. Vinuesa. *Generalized Sidon sets.* Advances in Mathematics **225** (2010), 2786–2807. [DOI](https://doi.org/10.1016/j.aim.2010.05.010)
+- **[SOTA]** J. Cilleruelo. *Combinatorial problems in finite fields and Sidon sets.* Combinatorica **32** (2012), 497–511. [DOI](https://doi.org/10.1007/s00493-012-2819-4)
+- **[Recent]** J. Balogh, Z. Füredi, S. Roy. *An upper bound on the size of Sidon sets.* American Mathematical Monthly **130** (2023), 437–445. [DOI](https://doi.org/10.1080/00029890.2023.2176667)
+- **[Recent]** J. Cilleruelo. *Infinite Sidon sequences.* Advances in Mathematics **255** (2014), 474–486. [DOI](https://doi.org/10.1016/j.aim.2014.01.011)
 - **[Recent]** Y. Huang, M. Tait, R. Won. *Sidon sets and 2-caps in $\mathbb{F}_3^n$.* Involve **12** (2019), 995–1003.
-- **[Survey]** K. O'Bryant. *A complete annotated bibliography of work related to Sidon sequences.* Electronic Journal of Combinatorics, Dynamic Survey DS11 (2004).
-- **[Book]** H. Halberstam, K. F. Roth. *Sequences.* Springer-Verlag, 2nd edition, 1983 (Chapter II).
+- **[Survey]** K. O'Bryant. *A complete annotated bibliography of work related to Sidon sequences.* Electronic Journal of Combinatorics, Dynamic Survey DS11 (2004). [DOI](https://doi.org/10.37236/32)
+- **[Book]** H. Halberstam, K. F. Roth. *Sequences.* Springer-Verlag, 2nd edition, 1983 (Chapter II). [DOI](https://doi.org/10.1007/978-1-4613-8227-0)
 - **[Classical]** I. Z. Ruzsa. *Solving a linear equation in a set of integers I.* Acta Arithmetica **65** (1993), 259–282.
-- **[Classical]** S. Chen. *On the size of finite Sidon sequences.* Proceedings of the American Mathematical Society **121** (1994), 353–356.
+- **[Classical]** S. Chen. *On the size of finite Sidon sequences.* Proceedings of the American Mathematical Society **121** (1994), 353–356. [DOI](https://doi.org/10.1090/s0002-9939-1994-1196162-9)
+- **[SOTA]** Daniel Carter, Zach Hunter, Kevin O’Bryant. *On the diameter of finite Sidon sets.* 2025. — [DOI](https://doi.org/10.1007/s10474-024-01499-8)
+- **[SOTA]** Chiara Castello. *On generalized Sidon spaces.* 2024. — [DOI](https://doi.org/10.1016/j.laa.2024.10.015)
 
 ## 10. Worked Example / Concrete Special Case
 

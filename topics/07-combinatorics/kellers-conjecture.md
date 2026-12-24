@@ -4,10 +4,11 @@ title: "Keller's Conjecture"
 topic: 07-combinatorics
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Keller's Conjecture
@@ -95,12 +96,14 @@ That gap closed in two moves. First, a reduction bounding the relevant $s$: it s
 
 The residual gap is now interpretive, not logical: no human-surveyable proof of the $n=7$ case exists, and no structural reason is known for why $7$ is the threshold.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Human-comprehensible $n=7$ proof.** The main open challenge. Compressing the $200$ GB certificate to an argument a mathematician can read would likely reveal the structural reason for the threshold at $7$. No such proof has appeared. *(frontier — verify)*
 - **Clique numbers of generalized Keller graphs.** $\omega(G_{n,s})$ is unknown for most $(n,s)$ with $n \le 7$, $s \ge 4$, and for $n \ge 9$ beyond the trivial $2^n$ lower bound in the $s=2$ case. These remain live combinatorial-optimization targets.
 - **Trusted large-scale automated reasoning.** The Keller proof, alongside Boolean Pythagorean triples and Schur number five, anchors ongoing work by Heule's group at CMU on verified SAT pipelines (cube-and-conquer, LRAT, verified checkers such as `cake_lpr`).
 - **Adjacent tiling conjectures.** Fuglede's spectral set conjecture and cube-tiling questions for non-unit or mixed boxes (Kisielewicz, Łysakowska, Kolountzakis, Łaba) are the natural successors; Keller's graph technology transfers only partially.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lee et al. (2024) on *Cube Tilings with Linear Constraints* ([DOI](https://doi.org/10.1007/s00025-024-02243-y)); and Gallicchio et al. (2026) on *An End-To-End Verification of Keller’s Conjecture* ([DOI](https://doi.org/10.4230/lipics.itp.2026.26)).
 
 ## 8. Future Work
 
@@ -117,12 +120,14 @@ The residual gap is now interpretive, not logical: no human-surveyable proof of 
 - **[Foundational]** O. Perron. *Über lückenlose Ausfüllung des n-dimensionalen Raumes durch kongruente Würfel.* Mathematische Zeitschrift **46** (1940), 1–26 and 161–180.
 - **[Foundational]** S. Szabó. *A reduction of Keller's conjecture.* Periodica Mathematica Hungarica **17** (1986), 265–277.
 - **[Foundational]** K. Corrádi and S. Szabó. *A combinatorial approach for Keller's conjecture.* Periodica Mathematica Hungarica **21** (1990), 95–100.
-- **[Milestone]** J. C. Lagarias and P. W. Shor. *Keller's cube-tiling conjecture is false in high dimensions.* Bulletin of the American Mathematical Society **27** (1992), 279–283.
-- **[Milestone]** J. Mackey. *A cube tiling of dimension eight with no facesharing.* Discrete & Computational Geometry **28** (2002), 275–279.
-- **[Computational]** J. Debroni, J. D. Eblen, M. A. Langston, W. Myrvold, P. W. Shor, D. Weerapurage. *A complete resolution of the Keller maximum clique problem.* Proceedings of SODA 2011, 129–135.
+- **[Milestone]** J. C. Lagarias and P. W. Shor. *Keller's cube-tiling conjecture is false in high dimensions.* Bulletin of the American Mathematical Society **27** (1992), 279–283. [DOI](https://doi.org/10.1090/s0273-0979-1992-00318-x)
+- **[Milestone]** J. Mackey. *A cube tiling of dimension eight with no facesharing.* Discrete & Computational Geometry **28** (2002), 275–279. [DOI](https://doi.org/10.1007/s00454-002-2801-9)
+- **[Computational]** J. Debroni, J. D. Eblen, M. A. Langston, W. Myrvold, P. W. Shor, D. Weerapurage. *A complete resolution of the Keller maximum clique problem.* Proceedings of SODA 2011, 129–135. [DOI](https://doi.org/10.1137/1.9781611973082.11)
 - **[SOTA / Recent]** J. Brakensiek, M. Heule, J. Mackey, D. Narváez. *The Resolution of Keller's Conjecture.* IJCAR 2020, LNCS 12166, Springer, 48–65; extended version in Journal of Automated Reasoning **66** (2022), 277–300.
-- **[Survey]** C. Zong. *What is known about unit cubes.* Bulletin of the American Mathematical Society **42** (2005), 181–211.
+- **[Survey]** C. Zong. *What is known about unit cubes.* Bulletin of the American Mathematical Society **42** (2005), 181–211. [DOI](https://doi.org/10.1090/s0273-0979-05-01050-5)
 - **[Survey / Book]** C. Zong. *The Cube: A Window to Convex and Discrete Geometry.* Cambridge University Press, 2006.
+- **[SOTA]** Dae Gwan Lee, Götz E. Pfander, David F. Walnut. *Cube Tilings with Linear Constraints.* 2024. — [DOI](https://doi.org/10.1007/s00025-024-02243-y)
+- **[SOTA]** James Gallicchio, Cayden R. Codel, et al.. *An End-To-End Verification of Keller’s Conjecture.* 2026. — [DOI](https://doi.org/10.4230/lipics.itp.2026.26)
 
 ## 10. Worked Example / Concrete Special Case
 

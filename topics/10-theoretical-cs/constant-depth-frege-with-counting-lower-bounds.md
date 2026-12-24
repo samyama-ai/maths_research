@@ -4,10 +4,11 @@ title: "Nullstellensatz Degree Lower Bounds for Constant-Depth Frege"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Nullstellensatz Degree Lower Bounds for Constant-Depth Frege
@@ -82,12 +83,14 @@ $$\text{size}_{\mathrm{AC}^0[p]\text{-Frege},\,d}(\mathcal{F}) \;\ge\; \exp\!\bi
 
 The missing step is a **restriction-plus-approximation normal form**: a random restriction procedure under which any depth-$d$ formula with $\mathrm{MOD}_p$ connectives becomes, with probability $1-o(1/S)$, a polynomial of degree $o(\mathrm{NS}_{\mathbb{F}_p}(\mathcal{F}))$ over $\mathbb{F}_p$. Applying such a normal form line-by-line to a size-$S$ refutation would turn it into a low-degree NS certificate, contradicting the design. Every known restriction either fails to reduce depth (because $\mathrm{MOD}_p$ survives) or incurs error $\Omega(1)$ per line.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Algebraic proof complexity / IPS.** The Ideal Proof System of Grochow–Pitassi reframes $\mathrm{AC}^0[p]$-Frege lower bounds as algebraic-circuit lower bounds; Forbes–Shpilka–Tzameret–Wigderson and Alekseev–Grigoriev–Hirsch–Tzameret prove lower bounds for structured IPS fragments (multilinear, read-once, low-depth). Groups: Tel Aviv (Tzameret), Toronto (Pitassi), Prague (Krajíček, Pudlák).
 - **Sub-systems with $\mathrm{MOD}_p$.** Lower bounds for $\mathrm{Res}(\oplus)$ and $\mathrm{Res}(\mathrm{lin})$ over $\mathbb{F}_p$ — Itsykson–Sokolov and later work — are the closest genuine progress, since these are the depth-$2$ shadow of the target. *(frontier — verify)* Extensions to tree-like $\mathrm{Res}(\mathrm{lin}_{\mathbb{F}_p})$ with polynomially many linear forms per line are the current frontier.
 - **Lifting.** Göös–Pitassi–Watson-style query-to-communication lifting has converted degree/width bounds into size bounds for several systems; whether an algebraic lifting theorem exists over $\mathbb{F}_p$ that respects $\mathrm{MOD}_p$ lines is open. *(frontier — verify)*
 - **Forcing and model theory.** Krajíček's forcing-with-random-variables programme aims at $\mathrm{AC}^0[p]$-Frege independence via constructions of Boolean-valued models; no unconditional lower bound has emerged.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Garlík et al. (2026) on *The Weak Rank Principle: Lower Bounds and Applications* ([DOI](https://doi.org/10.1145/3798129.3800735)); and Hakoniemi et al. (2024) on *Functional Lower Bounds in Algebraic Proofs: Symmetry, Lifting, and Barriers* ([DOI](https://doi.org/10.1145/3618260.3649616)).
 
 ## 8. Future Work
 
@@ -99,20 +102,22 @@ The missing step is a **restriction-plus-approximation normal form**: a random r
 
 ## 9. Key References
 
-- **[Foundational]** P. Beame, R. Impagliazzo, J. Krajíček, T. Pitassi, P. Pudlák. *Lower bounds on Hilbert's Nullstellensatz and propositional proofs.* Proceedings of the London Mathematical Society, 73(3):1–26, 1996.
-- **[Foundational]** S. Buss, R. Impagliazzo, J. Krajíček, P. Pudlák, A. Razborov, J. Sgall. *Proof complexity in algebraic systems and bounded depth Frege systems with modular counting.* Computational Complexity, 6(3):256–298, 1996/97.
-- **[Foundational]** M. Ajtai. *The complexity of the pigeonhole principle.* Combinatorica, 14(4):417–433, 1994.
-- **[Foundational]** T. Pitassi, P. Beame, R. Impagliazzo. *Exponential lower bounds for the pigeonhole principle.* Computational Complexity, 3:97–140, 1993.
-- **[SOTA / Recent]** A. Razborov. *Lower bounds for the polynomial calculus.* Computational Complexity, 7(4):291–324, 1998.
-- **[SOTA / Recent]** R. Impagliazzo, N. Segerlind. *Counting axioms do not polynomially simulate counting gates.* FOCS 2001, 200–209.
-- **[SOTA / Recent]** R. Impagliazzo, N. Segerlind. *Constant-depth Frege systems with counting axioms polynomially simulate Nullstellensatz refutations.* ACM Transactions on Computational Logic, 2006.
-- **[SOTA / Recent]** S. Buss, D. Grigoriev, R. Impagliazzo, T. Pitassi. *Linear gaps between degrees for the polynomial calculus modulo distinct primes.* Journal of Computer and System Sciences, 62(2):267–289, 2001.
-- **[SOTA / Recent]** T. Pitassi, B. Rossman, R. Servedio, L.-Y. Tan. *Poly-logarithmic Frege depth lower bounds via an expander switching lemma.* STOC 2016, 644–657.
-- **[SOTA / Recent]** J. Håstad. *On small-depth Frege proofs for Tseitin for grids.* Journal of the ACM, 68(1), 2021.
-- **[SOTA / Recent]** S. F. de Rezende, J. Nordström, K. Risse, D. Sokolov. *Nullstellensatz size-degree trade-offs from reversible pebbling.* CCC 2019.
-- **[Survey]** T. Pitassi, I. Tzameret. *Algebraic proof complexity: progress, frontiers and challenges.* ACM SIGLOG News, 3(3):21–43, 2016.
-- **[Survey]** N. Segerlind. *The complexity of propositional proofs.* Bulletin of Symbolic Logic, 13(4):417–481, 2007.
-- **[Book]** J. Krajíček. *Proof Complexity.* Cambridge University Press, 2019.
+- **[Foundational]** P. Beame, R. Impagliazzo, J. Krajíček, T. Pitassi, P. Pudlák. *Lower bounds on Hilbert's Nullstellensatz and propositional proofs.* Proceedings of the London Mathematical Society, 73(3):1–26, 1996. [DOI](https://doi.org/10.1112/plms/s3-73.1.1)
+- **[Foundational]** S. Buss, R. Impagliazzo, J. Krajíček, P. Pudlák, A. Razborov, J. Sgall. *Proof complexity in algebraic systems and bounded depth Frege systems with modular counting.* Computational Complexity, 6(3):256–298, 1996/97. [DOI](https://doi.org/10.1007/bf01294258)
+- **[Foundational]** M. Ajtai. *The complexity of the pigeonhole principle.* Combinatorica, 14(4):417–433, 1994. [DOI](https://doi.org/10.1007/bf01302964)
+- **[Foundational]** T. Pitassi, P. Beame, R. Impagliazzo. *Exponential lower bounds for the pigeonhole principle.* Computational Complexity, 3:97–140, 1993. [DOI](https://doi.org/10.1007/bf01200117)
+- **[SOTA / Recent]** A. Razborov. *Lower bounds for the polynomial calculus.* Computational Complexity, 7(4):291–324, 1998. [DOI](https://doi.org/10.1007/s000370050013)
+- **[SOTA / Recent]** R. Impagliazzo, N. Segerlind. *Counting axioms do not polynomially simulate counting gates.* FOCS 2001, 200–209. [DOI](https://doi.org/10.1109/sfcs.2001.959894)
+- **[SOTA / Recent]** R. Impagliazzo, N. Segerlind. *Constant-depth Frege systems with counting axioms polynomially simulate Nullstellensatz refutations.* ACM Transactions on Computational Logic, 2006. [DOI](https://doi.org/10.1145/1131313.1131314)
+- **[SOTA / Recent]** S. Buss, D. Grigoriev, R. Impagliazzo, T. Pitassi. *Linear gaps between degrees for the polynomial calculus modulo distinct primes.* Journal of Computer and System Sciences, 62(2):267–289, 2001. [DOI](https://doi.org/10.1006/jcss.2000.1726)
+- **[SOTA / Recent]** T. Pitassi, B. Rossman, R. Servedio, L.-Y. Tan. *Poly-logarithmic Frege depth lower bounds via an expander switching lemma.* STOC 2016, 644–657. [DOI](https://doi.org/10.1145/2897518.2897637)
+- **[SOTA / Recent]** J. Håstad. *On small-depth Frege proofs for Tseitin for grids.* Journal of the ACM, 68(1), 2021. [DOI](https://doi.org/10.1145/3425606)
+- **[SOTA / Recent]** S. F. de Rezende, J. Nordström, K. Risse, D. Sokolov. *Nullstellensatz size-degree trade-offs from reversible pebbling.* CCC 2019. [DOI](https://doi.org/10.4230/lipics.ccc.2019.18)
+- **[Survey]** T. Pitassi, I. Tzameret. *Algebraic proof complexity: progress, frontiers and challenges.* ACM SIGLOG News, 3(3):21–43, 2016. [DOI](https://doi.org/10.1145/2984450.2984455)
+- **[Survey]** N. Segerlind. *The complexity of propositional proofs.* Bulletin of Symbolic Logic, 13(4):417–481, 2007. [DOI](https://doi.org/10.2178/bsl/1203350879)
+- **[Book]** J. Krajíček. *Proof Complexity.* Cambridge University Press, 2019. [DOI](https://doi.org/10.1017/9781108242066)
+- **[SOTA]** Michal Garlík, Svyatoslav Gryaznov, et al.. *The Weak Rank Principle: Lower Bounds and Applications.* 2026. — [DOI](https://doi.org/10.1145/3798129.3800735)
+- **[SOTA]** Tuomas Hakoniemi, Nutan Limaye, Iddo Tzameret. *Functional Lower Bounds in Algebraic Proofs: Symmetry, Lifting, and Barriers.* 2024. — [DOI](https://doi.org/10.1145/3618260.3649616)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Open Coloring Axiom"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Open Coloring Axiom
@@ -83,12 +84,14 @@ The exact missing step is one of:
 1. **Derivation.** Produce, in $\mathrm{ZFC}+\mathrm{OCA}_{[T]}$, an open colouring on a space coded by an arbitrary family of $\aleph_2$ reals whose $K_0$/$K_1$ dichotomy forces a cofinal map $\omega_2\to\mathfrak c$ — i.e. show $\mathrm{OCA}_{[T]}\Rightarrow\mathrm{OCA}_{[ARS]}$ and invoke Moore; or
 2. **Separation.** Build an iteration (side-condition, or matrix/template-style, or a $\sigma$-closed$\ast$ccc factorisation) of length $\ge\omega_3$ that generically resolves every open colouring while adding $\aleph_3$ reals and preserving $\aleph_1,\aleph_2$. The obstruction is preserving "no uncountable clique appears later that destroys an earlier countable colouring" over long iterations.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Toronto/York and Belgrade–Paris schools** (Farah, Todorcevic and collaborators) continue the OCA-rigidity programme: automorphisms of corona algebras, reduced products of matrix algebras, and Borel-reducibility consequences. These use $\mathrm{OCA}_\infty$ and OCA$+\mathrm{MA}_{\aleph_1}$ rather than resolving the continuum question.
 - **Cornell (Moore) and descendants** pursue the $\mathrm{OCA}_{[T]}\Rightarrow\mathrm{OCA}_{[ARS]}$ implication and OCA's relation to fragments of MA, and to the basis problem for uncountable linear orders.
 - **Iteration technology.** Attempts to combine side-condition forcing with template iterations to obtain $\mathrm{OCA}+\mathfrak c>\aleph_2$ are periodically announced; none has been verified. *(frontier — verify)*
 - **Higher-dimensional and derived-limit interactions.** Work relating OCA and $\mathrm{MA}_{\aleph_1}$ to vanishing of $\lim^n$ over $\omega^\omega$ (Bergfalk, Lambie-Hanson, and coauthors) has produced new OCA-consequences at $\aleph_n$; whether these constrain $\mathfrak c$ is under active study. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Guzmán et al. (2024) on *The P-ideal dichotomy, Martin’s axiom and entangled sets* ([DOI](https://doi.org/10.1007/s11856-024-2651-8)); and Farah et al. (2025) on *CORONA RIGIDITY* ([DOI](https://doi.org/10.1017/bsl.2025.10084)).
 
 ## 8. Future Work
 
@@ -99,18 +102,20 @@ The exact missing step is one of:
 
 ## 9. Key References
 
-- **[Foundational]** U. Abraham, M. Rubin, S. Shelah. *On the consistency of some partition theorems for continuous colorings, and the structure of $\aleph_1$-dense real order types.* Annals of Pure and Applied Logic 29 (1985), 123–206.
-- **[Foundational]** S. Todorcevic. *Partition Problems in Topology.* Contemporary Mathematics 84, American Mathematical Society, 1989.
-- **[SOTA]** J. T. Moore. *Open colorings, the continuum and the second uncountable cardinal.* Proceedings of the AMS 130 (2002), 2753–2759.
-- **[SOTA]** Q. Feng. *Homogeneity for open partitions of pairs of reals.* Transactions of the AMS 339 (1993), 659–684.
+- **[Foundational]** U. Abraham, M. Rubin, S. Shelah. *On the consistency of some partition theorems for continuous colorings, and the structure of $\aleph_1$-dense real order types.* Annals of Pure and Applied Logic 29 (1985), 123–206. [DOI](https://doi.org/10.1016/0168-0072(84)90024-1)
+- **[Foundational]** S. Todorcevic. *Partition Problems in Topology.* Contemporary Mathematics 84, American Mathematical Society, 1989. [DOI](https://doi.org/10.1090/conm/084)
+- **[SOTA]** J. T. Moore. *Open colorings, the continuum and the second uncountable cardinal.* Proceedings of the AMS 130 (2002), 2753–2759. [DOI](https://doi.org/10.1090/s0002-9939-02-06376-1)
+- **[SOTA]** Q. Feng. *Homogeneity for open partitions of pairs of reals.* Transactions of the AMS 339 (1993), 659–684. [DOI](https://doi.org/10.1090/s0002-9947-1993-1113695-5)
 - **[SOTA]** B. Veličković. *OCA and automorphisms of $\mathcal P(\omega)/\mathrm{fin}$.* Topology and its Applications 49 (1993), 1–13.
-- **[SOTA]** I. Farah. *All automorphisms of the Calkin algebra are inner.* Annals of Mathematics 173 (2011), 619–661.
-- **[SOTA]** I. Farah. *Analytic Quotients: Theory of Liftings for Quotients over Analytic Ideals on the Integers.* Memoirs of the AMS 148, no. 702, 2000.
-- **[Survey]** M. Bekkali. *Topics in Set Theory* (Lebesgue measurability, large cardinals, forcing axioms, rho-functions; notes on lectures by S. Todorcevic). Lecture Notes in Mathematics 1476, Springer, 1991.
+- **[SOTA]** I. Farah. *All automorphisms of the Calkin algebra are inner.* Annals of Mathematics 173 (2011), 619–661. [DOI](https://doi.org/10.4007/annals.2011.173.2.1)
+- **[SOTA]** I. Farah. *Analytic Quotients: Theory of Liftings for Quotients over Analytic Ideals on the Integers.* Memoirs of the AMS 148, no. 702, 2000. [DOI](https://doi.org/10.1090/memo/0702)
+- **[Survey]** M. Bekkali. *Topics in Set Theory* (Lebesgue measurability, large cardinals, forcing axioms, rho-functions; notes on lectures by S. Todorcevic). Lecture Notes in Mathematics 1476, Springer, 1991. [DOI](https://doi.org/10.1007/bfb0098398)
 - **[Survey]** M. Scheepers. *Gaps in $\omega^\omega$.* Israel Mathematical Conference Proceedings 6 (1993), 439–561.
-- **[Survey]** J. T. Moore. *The proper forcing axiom.* Proceedings of the ICM, Hyderabad, 2010, Vol. II, 3–29.
+- **[Survey]** J. T. Moore. *The proper forcing axiom.* Proceedings of the ICM, Hyderabad, 2010, Vol. II, 3–29. [DOI](https://doi.org/10.1142/9789814324359_0038)
 - **[Context]** S. Todorcevic, I. Farah. *Some Applications of the Method of Forcing.* Yenisei, Moscow, 1995.
-- **[Context]** A. S. Kechris, S. Solecki, S. Todorcevic. *Borel chromatic numbers.* Advances in Mathematics 141 (1999), 1–44.
+- **[Context]** A. S. Kechris, S. Solecki, S. Todorcevic. *Borel chromatic numbers.* Advances in Mathematics 141 (1999), 1–44. [DOI](https://doi.org/10.1006/aima.1998.1771)
+- **[SOTA]** Osvaldo Guzmán, Stevo B. Todorčević. *The P-ideal dichotomy, Martin’s axiom and entangled sets.* 2024. — [DOI](https://doi.org/10.1007/s11856-024-2651-8)
+- **[SOTA]** Ilijas Farah, Saeed Ghasemi, et al.. *CORONA RIGIDITY.* 2025. — [DOI](https://doi.org/10.1017/bsl.2025.10084)
 
 ## 10. Worked Example / Concrete Special Case
 

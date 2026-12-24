@@ -4,10 +4,11 @@ title: "Navier-Stokes Smoothness"
 topic: 06-pdes
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Navier-Stokes Smoothness
@@ -97,7 +98,7 @@ $$\|u_0\|_{L^2} \le M \;\Longrightarrow\; \sup_{t<T}\|u(t)\|_{L^3} \le F(M,\nu)$
 
 for some function $F$, or equivalently an improvement of CKN from $\mathcal{P}^1(S)=0$ to $S=\emptyset$. Every known route loses exactly one half-derivative of scaling; closing that half-derivative — or showing it cannot be closed by exhibiting a blowup mechanism — is the entire problem. Tao's averaged construction shows the gap cannot be closed by any argument insensitive to the exact form of $\mathbb{P}\nabla\cdot(u\otimes u)$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Computer-assisted self-similar blowup (Caltech/NYU/Courant, Hou, Chen, Gómez-Serrano, Buckmaster).** After the Chen-Hou proof of 3D Euler blowup with boundary, the programme targets *unstable* self-similar profiles for Navier-Stokes with force, and then $\nu>0$ genuinely; the viscous case is hindered by the fact that exact self-similar Navier-Stokes blowup is ruled out by Nečas-Růžička-Šverák (1996) and Tsai (1998). Neural-network-assisted profile searches (Wang-Lai-Gómez-Serrano-Buckmaster) continue to yield new unstable Euler profiles *(frontier — verify)*.
 - **Quantitative regularity (Tao, Palasek, Barker, Prange).** Explicit triple-exponential and epsilon-regularity-based bounds under critical hypotheses; extension to $L^\infty_tL^p_x$, $p>3$, and to axisymmetric settings with weaker swirl assumptions.
@@ -105,6 +106,8 @@ for some function $F$, or equivalently an improvement of CKN from $\mathcal{P}^1
 - **Non-uniqueness/instability of Leray solutions and vortex-ring instabilities (Vishik-type unbounded-vorticity 2D Euler results, extended to viscous settings).**
 - **Model equations and dyadic/shell models (Katz-Pavlović, Cheskidov, Friedlander).** Establishing where the supercritical barrier truly bites.
 - **Geometric depletion.** Refinements of Constantin-Fefferman via Lagrangian and Clebsch structures; numerical evidence that vorticity alignment suppresses stretching in near-singular Euler flows.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Córdoba et al. (2026) on *Finite Time Blow-Up for the Hypodissipative Navier Stokes Equations with a Force in L^1_t C_x^{1,\epsilon }\cap L^{\infty }_{t} L^{2}_{x}* ([DOI](https://doi.org/10.1007/s00205-026-02198-0)); and Coiculescu et al. (2025) on *Non-uniqueness of smooth solutions of the Navier–Stokes equations from critical data* ([DOI](https://doi.org/10.1007/s00222-025-01396-z)).
 
 ## 8. Future Work
 
@@ -119,21 +122,23 @@ for some function $F$, or equivalently an improvement of CKN from $\mathcal{P}^1
 - **[Foundational]** J. Leray. *Sur le mouvement d'un liquide visqueux emplissant l'espace.* Acta Mathematica 63 (1934), 193–248.
 - **[Foundational]** E. Hopf. *Über die Anfangswertaufgabe für die hydrodynamischen Grundgleichungen.* Mathematische Nachrichten 4 (1951), 213–231.
 - **[Foundational]** O. A. Ladyzhenskaya. *The Mathematical Theory of Viscous Incompressible Flow.* 2nd ed., Gordon and Breach, 1969.
-- **[Foundational]** L. Caffarelli, R. Kohn, L. Nirenberg. *Partial regularity of suitable weak solutions of the Navier-Stokes equations.* Communications on Pure and Applied Mathematics 35 (1982), 771–831.
+- **[Foundational]** L. Caffarelli, R. Kohn, L. Nirenberg. *Partial regularity of suitable weak solutions of the Navier-Stokes equations.* Communications on Pure and Applied Mathematics 35 (1982), 771–831. [DOI](https://doi.org/10.1002/cpa.3160350604)
 - **[Problem statement]** C. L. Fefferman. *Existence and smoothness of the Navier-Stokes equation.* In The Millennium Prize Problems, Clay Mathematics Institute / AMS, 2006, 57–67.
-- **[Foundational]** J. Serrin. *On the interior regularity of weak solutions of the Navier-Stokes equations.* Archive for Rational Mechanics and Analysis 9 (1962), 187–195.
-- **[Foundational]** J. T. Beale, T. Kato, A. Majda. *Remarks on the breakdown of smooth solutions for the 3-D Euler equations.* Communications in Mathematical Physics 94 (1984), 61–66.
+- **[Foundational]** J. Serrin. *On the interior regularity of weak solutions of the Navier-Stokes equations.* Archive for Rational Mechanics and Analysis 9 (1962), 187–195. [DOI](https://doi.org/10.1007/bf00253344)
+- **[Foundational]** J. T. Beale, T. Kato, A. Majda. *Remarks on the breakdown of smooth solutions for the 3-D Euler equations.* Communications in Mathematical Physics 94 (1984), 61–66. [DOI](https://doi.org/10.1007/bf01212349)
 - **[SOTA]** L. Escauriaza, G. Seregin, V. Šverák. *$L_{3,\infty}$-solutions of Navier-Stokes equations and backward uniqueness.* Russian Mathematical Surveys 58 (2003), 211–250.
-- **[SOTA]** H. Koch, D. Tataru. *Well-posedness for the Navier-Stokes equations.* Advances in Mathematics 157 (2001), 22–35.
-- **[SOTA]** T. Tao. *Finite time blowup for an averaged three-dimensional Navier-Stokes equation.* Journal of the American Mathematical Society 29 (2016), 601–674.
-- **[SOTA]** T. Buckmaster, V. Vicol. *Nonuniqueness of weak solutions to the Navier-Stokes equation.* Annals of Mathematics 189 (2019), 101–144.
-- **[SOTA]** D. Albritton, E. Brué, M. Colombo. *Non-uniqueness of Leray solutions of the forced Navier-Stokes equations.* Annals of Mathematics 196 (2022), 415–455.
-- **[SOTA]** T. M. Elgindi. *Finite-time singularity formation for $C^{1,\alpha}$ solutions to the incompressible Euler equations on $\mathbb{R}^3$.* Annals of Mathematics 194 (2021), 647–727.
+- **[SOTA]** H. Koch, D. Tataru. *Well-posedness for the Navier-Stokes equations.* Advances in Mathematics 157 (2001), 22–35. [DOI](https://doi.org/10.1006/aima.2000.1937)
+- **[SOTA]** T. Tao. *Finite time blowup for an averaged three-dimensional Navier-Stokes equation.* Journal of the American Mathematical Society 29 (2016), 601–674. [DOI](https://doi.org/10.1090/jams/838)
+- **[SOTA]** T. Buckmaster, V. Vicol. *Nonuniqueness of weak solutions to the Navier-Stokes equation.* Annals of Mathematics 189 (2019), 101–144. [DOI](https://doi.org/10.4007/annals.2019.189.1.3)
+- **[SOTA]** D. Albritton, E. Brué, M. Colombo. *Non-uniqueness of Leray solutions of the forced Navier-Stokes equations.* Annals of Mathematics 196 (2022), 415–455. [DOI](https://doi.org/10.4007/annals.2022.196.1.3)
+- **[SOTA]** T. M. Elgindi. *Finite-time singularity formation for $C^{1,\alpha}$ solutions to the incompressible Euler equations on $\mathbb{R}^3$.* Annals of Mathematics 194 (2021), 647–727. [DOI](https://doi.org/10.4007/annals.2021.194.3.2)
 - **[SOTA]** P. Constantin, C. Fefferman. *Direction of vorticity and the problem of global regularity for the Navier-Stokes equations.* Indiana University Mathematics Journal 42 (1993), 775–789.
-- **[SOTA]** N. Katz, N. Pavlović. *A cheap Caffarelli-Kohn-Nirenberg inequality for Navier-Stokes equations with hyper-dissipation.* Geometric and Functional Analysis 12 (2002), 355–379.
+- **[SOTA]** N. Katz, N. Pavlović. *A cheap Caffarelli-Kohn-Nirenberg inequality for Navier-Stokes equations with hyper-dissipation.* Geometric and Functional Analysis 12 (2002), 355–379. [DOI](https://doi.org/10.1007/s00039-002-8250-z)
 - **[Survey]** C. L. Fefferman, T. Buckmaster, V. Vicol. *Navier-Stokes equations.* In: various expository accounts; see also T. Buckmaster, V. Vicol, *Convex integration and phenomenologies in turbulence*, EMS Surveys in Mathematical Sciences 6 (2019), 173–263.
-- **[Survey]** P. Constantin, C. Foias. *Navier-Stokes Equations.* University of Chicago Press, 1988.
-- **[Survey]** J. C. Robinson, J. L. Rodrigo, W. Sadowski. *The Three-Dimensional Navier-Stokes Equations: Classical Theory.* Cambridge University Press, 2016.
+- **[Survey]** P. Constantin, C. Foias. *Navier-Stokes Equations.* University of Chicago Press, 1988. [DOI](https://doi.org/10.7208/chicago/9780226764320.001.0001)
+- **[Survey]** J. C. Robinson, J. L. Rodrigo, W. Sadowski. *The Three-Dimensional Navier-Stokes Equations: Classical Theory.* Cambridge University Press, 2016. [DOI](https://doi.org/10.1017/cbo9781139095143)
+- **[SOTA]** Diego Córdoba, Luis Martínez-Zoroa, Fan Zheng. *Finite Time Blow-Up for the Hypodissipative Navier Stokes Equations with a Force in L^1_t C_x^{1,\epsilon }\cap L^{\infty }_{t} L^{2}_{x}.* 2026. — [DOI](https://doi.org/10.1007/s00205-026-02198-0)
+- **[SOTA]** Matei P. Coiculescu, Stan Palasek. *Non-uniqueness of smooth solutions of the Navier–Stokes equations from critical data.* 2025. — [DOI](https://doi.org/10.1007/s00222-025-01396-z)
 
 ## 10. Worked Example / Concrete Special Case
 

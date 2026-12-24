@@ -4,10 +4,11 @@ title: "Kadomtsev-Petviashvili Equation and Novikov"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kadomtsev–Petviashvili Equation and Novikov's Conjecture (Riemann–Schottky Problem)
@@ -87,13 +88,15 @@ The original conjecture has no gap: Section 4 covers Section 1. The live boundar
 2. **Prym–Schottky.** Grushevsky–Krichever characterize Pryms among ppavs admitting a *symmetric* pair of quadrisecants and satisfying an openness condition. The gap is the degenerate stratum: whether a single quadrisecant, without genericity, forces a Prym.
 3. **Higher-rank / abelian solutions.** Krichever's "abelian solutions" program conjectures that abelian solutions of KP correspond precisely to Jacobians of curves with an appropriate structure; the general case with non-reduced or reducible spectral data is unsettled.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Effective Schottky forms.** Work descending from Grushevsky's slope/modular-form techniques seeks explicit equations in $g=5$; candidate forms exist but a proof that they cut out exactly $\overline{\mathcal{J}_5}$ is not available. *(frontier — verify)*
 - **Tropical and non-archimedean analogues.** Tropical Schottky problem (Chan, Melody–Viviani, Kudo–Zhang directions): characterizing tropical Jacobians among tropical ppavs; the KP/theta machinery has partial tropical counterparts. *(frontier — verify)*
 - **Real and integrable-systems side.** Kodama–Williams' totally non-negative Grassmannian classification of real regular KP solitons, and its extension to degenerate spectral curves, continues to generate a combinatorial picture of the "boundary" of the Jacobian picture.
 - **Prym and Prym–Tyurin degenerations** (Krichever's school, HSE/Columbia; Grushevsky at Stony Brook).
 - **Difference/discrete versions.** Characterizations via discrete Schrödinger equations and the Hirota difference equation (Krichever–Zabrodin), aimed at the quadrisecant statements.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Nakayashiki (2024) on *Vertex operators of the KP hierarchy and singular algebraic curves* ([DOI](https://doi.org/10.1007/s11005-024-01836-6)); and Loebbert et al. (2024) on *Conformal four-point integrals: recursive structure, Toda equations and double copy* ([DOI](https://doi.org/10.1007/jhep11(2024)092)).
 
 ## 8. Future Work
 
@@ -119,7 +122,9 @@ The original conjecture has no gap: Section 4 covers Section 1. The live boundar
 - **[Related]** M. Marini. *A geometrical proof of Shiota's theorem on a conjecture of S. P. Novikov.* Compositio Mathematica **111** (1998), 305–322. [DOI](https://doi.org/10.1023/a:1000310019510)
 - **[Survey]** S. Grushevsky. *The Schottky problem.* In *Current Developments in Algebraic Geometry*, MSRI Publications **59**, Cambridge University Press, 2012, 129–164. [DOI](https://doi.org/10.1017/9781139032766.007)
 - **[Survey]** O. Debarre. *The Schottky problem: an update.* In *Complex Algebraic Geometry*, MSRI Publications **28**, Cambridge University Press, 1995, 57–64. [DOI](https://doi.org/10.1017/9781009701877.005)
-- **[Book]** D. Mumford. *Tata Lectures on Theta II.* Birkhäuser, 1984 (reprint 2007, with Arbarello's appendix surveying the Schottky problem).
+- **[Book]** D. Mumford. *Tata Lectures on Theta II.* Birkhäuser, 1984 (reprint 2007, with Arbarello's appendix surveying the Schottky problem). [DOI](https://doi.org/10.1007/978-0-8176-4578-6)
+- **[SOTA]** Atsushi Nakayashiki. *Vertex operators of the KP hierarchy and singular algebraic curves.* 2024. — [DOI](https://doi.org/10.1007/s11005-024-01836-6)
+- **[SOTA]** Florian Loebbert, Sven F. Stawinski. *Conformal four-point integrals: recursive structure, Toda equations and double copy.* 2024. — [DOI](https://doi.org/10.1007/jhep11(2024)092)
 
 ## 10. Worked Example / Concrete Special Case
 

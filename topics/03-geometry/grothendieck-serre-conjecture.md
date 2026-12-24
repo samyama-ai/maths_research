@@ -4,10 +4,11 @@ title: "Grothendieck-Serre Conjecture"
 topic: 03-geometry
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Grothendieck-Serre Conjecture
@@ -86,13 +87,15 @@ Proven (Section 4) covers: all $R$ containing a field, all $R$ of dimension $\le
 
 The precise missing step: a *presentation/moving lemma over a mixed-characteristic base* — given $\operatorname{Spec} R$ with $R$ regular local of mixed characteristic and a closed subscheme $Z$ containing the non-triviality locus of a torsor $E$, produce an elementary fibration $\mathcal{X} \to U$ with $\dim U = \dim R - 1$ such that $Z \to U$ is finite and $E|_{\mathcal{X}}$ extends to a torsor over a projective compactification. Everything downstream (Quillen patching, Fedorov–Panin's "nice triple" induction, Česnavičius's descent) is known to work once such a fibration exists.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Česnavičius's school (Paris-Saclay/Orsay).** Extending the quasi-split unramified proof to ramified bases via Prüfer/valuation-ring techniques and purity for torsors over non-Noetherian bases. Related: torsors over Prüfer rings, $v$-sheaf and prismatic reformulations. *(frontier — verify)*
 - **Guo and collaborators.** After the semilocal Dedekind theorem, work on *constant* reductive group schemes in mixed characteristic and on Nisnevich-type purity; preprints on "Grothendieck–Serre for constant reductive group schemes" circulate. *(frontier — verify)*
 - **Fedorov (Pittsburgh) and Panin (Steklov, St. Petersburg).** Generalizations beyond reductive: to group schemes with toral/parabolic structure, to non-local semilocal regular domains, and to versions with several generic points.
 - **Affine Grassmannian / Beauville–Laszlo methods.** Uniformizing $G$-bundles on relative curves over $\mathbb{Z}_p$, connected to work on the Fargues–Fontaine curve and $\mathbb{B}_{\mathrm{dR}}^+$-Grassmannians; the hope is that $p$-adic geometry supplies the missing moving lemma.
 - **Bass–Quillen circle.** The parallel conjecture (every finitely generated projective $R[x_1,\dots,x_n]$-module extended from $R$) shares techniques and is still open for general regular $R$; progress transfers in both directions.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Guo et al. (2024) on *Purity and quasi-split torsors over Prüfer bases* ([DOI](https://doi.org/10.5802/jep.253)); and Panin (2025) on *On Grothendieck-Serre conjecture in mixed characteristic for \operatorname{SL}_{1,D}* ([DOI](https://doi.org/10.4213/im9661e)).
 
 ## 8. Future Work
 
@@ -115,11 +118,13 @@ The precise missing step: a *presentation/moving lemma over a mixed-characterist
 - **[SOTA]** I. Panin, A. Stavrova, N. Vavilov. *On Grothendieck–Serre's conjecture concerning principal $G$-bundles over reductive group schemes: I.* Compositio Math. 151 (2015), 535–567. [DOI](https://doi.org/10.1070/im8452)
 - **[SOTA]** I. Panin. *Proof of the Grothendieck–Serre conjecture on principal bundles over regular local rings containing a finite field.* Izvestiya: Mathematics 84 (2020), 780–795. [DOI](https://doi.org/10.1070/im8982)
 - **[SOTA]** K. Česnavičius. *Grothendieck–Serre in the quasi-split unramified case.* Forum of Mathematics, Pi 10 (2022), e9. [DOI](https://doi.org/10.1017/fmp.2022.5)
-- **[SOTA]** N. Guo. *The Grothendieck–Serre conjecture over semilocal Dedekind rings.* Transformation Groups 27 (2022), 897–917.
+- **[SOTA]** N. Guo. *The Grothendieck–Serre conjecture over semilocal Dedekind rings.* Transformation Groups 27 (2022), 897–917. [DOI](https://doi.org/10.1007/s00031-020-09619-8)
 - **[SOTA]** R. Fedorov. *On the Grothendieck–Serre conjecture about principal bundles and its generalizations.* Algebra & Number Theory 16 (2022), 447–465. [DOI](https://doi.org/10.2140/ant.2022.16.447)
 - **[Survey]** I. Panin. *On Grothendieck–Serre conjecture concerning principal bundles.* Proc. International Congress of Mathematicians, Rio de Janeiro 2018, Vol. II, 201–221, World Scientific, 2018. [DOI](https://doi.org/10.1142/9789813272880_0051)
 - **[Survey]** K. Česnavičius. *Problems about torsors over regular rings.* Acta Mathematica Vietnamica 47 (2022), 39–107. [DOI](https://doi.org/10.1007/s40306-022-00477-y)
 - **[Background]** M. Demazure, A. Grothendieck (eds.). *Schémas en groupes (SGA 3), Tome III.* Lecture Notes in Math. 153, Springer, 1970.
+- **[SOTA]** Ning Guo, Fei Liu. *Purity and quasi-split torsors over Prüfer bases.* 2024. — [DOI](https://doi.org/10.5802/jep.253)
+- **[SOTA]** Ivan Alexandrovich Panin. *On Grothendieck-Serre conjecture in mixed characteristic for \operatorname{SL}_{1,D}.* 2025. — [DOI](https://doi.org/10.4213/im9661e)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Caratheodory Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Carathéodory Conjecture
@@ -118,7 +119,7 @@ The precise barrier is the passage from *finite-order* to *flat* vanishing of th
 - **[Historical]** T. Klotz. *On G. Bol's proof of Carathéodory's conjecture.* Communications on Pure and Applied Mathematics **12** (1959), 277–311.
 - **[Historical]** C. J. Titus. *A proof of a conjecture of Loewner and of the conjecture of Carathéodory on umbilic points.* Acta Mathematica **131** (1973), 43–77.
 - **[SOTA]** V. V. Ivanov. *The analytic Carathéodory conjecture.* Siberian Mathematical Journal **43** (2002), no. 2, 251–322.
-- **[SOTA]** H. Scherbel. *A new proof of Hamburger's index theorem on umbilical points.* Dissertation No. 10281, ETH Zürich, 1993.
+- **[SOTA]** H. Scherbel. *A new proof of Hamburger's index theorem on umbilical points.* Dissertation No. 10281, ETH Zürich, 1993. [DOI](https://doi.org/10.3929/ethz-a-000915107)
 - **[SOTA]** B. Smyth, F. Xavier. *A sharp geometric estimate for the index of an umbilic on a smooth surface.* Bulletin of the London Mathematical Society **24** (1992), 176–180. [DOI](https://doi.org/10.1112/blms/24.2.176)
 - **[SOTA]** B. Smyth, F. Xavier. *Real solvability of the equation $\partial_{\bar z}^2\omega = \rho g$ and the topology of isolated umbilics.* Journal of Geometric Analysis **8** (1998), 655–671.
 - **[Recent]** F. Fontenele, F. Xavier. *Finding umbilics on open convex surfaces.* Revista Matemática Iberoamericana **30** (2014), 553–556.

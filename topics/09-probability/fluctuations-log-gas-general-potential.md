@@ -4,10 +4,11 @@ title: "Empirical Measure Fluctuations for Log-Gases with General Potentials"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Empirical Measure Fluctuations for Log-Gases with General Potentials
@@ -99,13 +100,15 @@ Proved: one-cut, $V$ smooth-enough (finite but large number of derivatives), $f$
 
 Crossing (2) is the sharpest single step: it requires a $\beta$-general substitute for the Riemann–Hilbert analysis, likely a Dyson-Brownian-motion or transport argument that stays valid when $\Xi_V$ degenerates.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Serfaty's Coulomb/Riesz-gas program** (Courant, IHÉS): CLTs for $\log$- and Riesz gases in all dimensions, non-smooth potentials, and the hydrodynamic limit of the associated gradient flows. The $d\ge2$ CLT for $C^4$ potentials is the template being pushed toward critical and non-convex settings.
 - **Guionnet, Borot, Bekerman and collaborators** (ENS Lyon, MIT, CNRS): transport-map and loop-equation methods; extension of $1/N$ expansions to non-analytic and multi-cut potentials.
 - **Lambert, Webb, Claeys, Charlier** (KTH/Zürich, Aalto, UCLouvain): log-correlated-field structure, Fisher–Hartwig asymptotics, moderate deviations, and Stein-method rates; recent activity on the maximum of $\log|\det(M-x)|$ for $\beta\ne2$ *(frontier — verify)*.
 - **Bourgade, Erdős, Yau, Schröder** (NYU, IST Austria, Courant): Dyson Brownian motion as a universality mechanism at the mesoscopic scale; homogenization estimates that could deliver optimal-regularity CLTs *(frontier — verify)*.
 - **Numerics:** tridiagonal Dumitriu–Edelman sampling and Metropolis-adjusted Langevin for $N\sim 10^5$–$10^6$ confirm the $\big(\tfrac2\beta-1\big)$ anomaly and multi-cut oscillations to two or three digits.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Borot et al. (2024) on *Asymptotic expansion of matrix models in the multi-cut regime* ([DOI](https://doi.org/10.1017/fms.2023.129)); and Serfaty (2026) on *Lectures on Coulomb and Riesz Gases* ([DOI](https://doi.org/10.1090/coll/070)).
 
 ## 8. Future Work
 
@@ -117,20 +120,22 @@ Crossing (2) is the sharpest single step: it requires a $\beta$-general substitu
 
 ## 9. Key References
 
-- **[Foundational]** K. Johansson. *On fluctuations of eigenvalues of random Hermitian matrices.* Duke Mathematical Journal, 91(1):151–204, 1998.
-- **[Foundational]** G. Ben Arous, A. Guionnet. *Large deviations for Wigner's law and Voiculescu's non-commutative entropy.* Probability Theory and Related Fields, 108:517–542, 1997.
-- **[Foundational]** L. Pastur, M. Shcherbina. *Eigenvalue Distribution of Large Random Matrices.* Mathematical Surveys and Monographs 171, AMS, 2011.
+- **[Foundational]** K. Johansson. *On fluctuations of eigenvalues of random Hermitian matrices.* Duke Mathematical Journal, 91(1):151–204, 1998. [DOI](https://doi.org/10.1215/s0012-7094-98-09108-6)
+- **[Foundational]** G. Ben Arous, A. Guionnet. *Large deviations for Wigner's law and Voiculescu's non-commutative entropy.* Probability Theory and Related Fields, 108:517–542, 1997. [DOI](https://doi.org/10.1007/s004400050119)
+- **[Foundational]** L. Pastur, M. Shcherbina. *Eigenvalue Distribution of Large Random Matrices.* Mathematical Surveys and Monographs 171, AMS, 2011. [DOI](https://doi.org/10.1090/surv/171)
 - **[SOTA]** F. Bekerman, T. Leblé, S. Serfaty. *CLT for fluctuations of β-ensembles with general potential.* Electronic Journal of Probability, 23, paper 115, 2018.
 - **[SOTA]** G. Borot, A. Guionnet. *Asymptotic expansion of β matrix models in the one-cut regime.* Communications in Mathematical Physics, 317:447–483, 2013.
 - **[SOTA]** M. Shcherbina. *Fluctuations of linear eigenvalue statistics of β matrix models in the multi-cut regime.* Journal of Statistical Physics, 151:1004–1034, 2013.
 - **[SOTA]** P. Bourgade, L. Erdős, H.-T. Yau. *Universality of general β-ensembles.* Duke Mathematical Journal, 163(6):1127–1190, 2014.
 - **[SOTA]** F. Bekerman, A. Figalli, A. Guionnet. *Transport maps for β-matrix models and universality.* Communications in Mathematical Physics, 338:589–619, 2015.
 - **[SOTA]** G. Lambert, M. Ledoux, C. Webb. *Quantitative normal approximation of linear statistics of β-ensembles.* Annals of Probability, 47(5):2619–2685, 2019.
-- **[SOTA]** T. Leblé, S. Serfaty. *Fluctuations of two-dimensional Coulomb gases.* Geometric and Functional Analysis, 28:443–508, 2018.
+- **[SOTA]** T. Leblé, S. Serfaty. *Fluctuations of two-dimensional Coulomb gases.* Geometric and Functional Analysis, 28:443–508, 2018. [DOI](https://doi.org/10.1007/s00039-018-0443-1)
 - **[SOTA]** T. Claeys, B. Fahs, G. Lambert, C. Webb. *How much can the eigenvalues of a random Hermitian matrix fluctuate?* Duke Mathematical Journal, 170(9):2085–2235, 2021.
-- **[Survey]** S. Serfaty. *Systems of points with Coulomb interactions.* Proceedings of the ICM 2018, Vol. 1, 935–977.
+- **[Survey]** S. Serfaty. *Systems of points with Coulomb interactions.* Proceedings of the ICM 2018, Vol. 1, 935–977. [DOI](https://doi.org/10.1142/9789813272880_0033)
 - **[Survey]** A. Guionnet. *Asymptotics of Random Matrices and Related Models: The Uses of Dyson–Schwinger Equations.* CBMS Regional Conference Series 130, AMS, 2019.
-- **[Tools]** I. Dumitriu, A. Edelman. *Matrix models for beta ensembles.* Journal of Mathematical Physics, 43(11):5830–5847, 2002.
+- **[Tools]** I. Dumitriu, A. Edelman. *Matrix models for beta ensembles.* Journal of Mathematical Physics, 43(11):5830–5847, 2002. [DOI](https://doi.org/10.1063/1.1507823)
+- **[SOTA]** Gaëtan Borot, Alice Guionnet. *Asymptotic expansion of matrix models in the multi-cut regime.* 2024. — [DOI](https://doi.org/10.1017/fms.2023.129)
+- **[SOTA]** Sylvia Serfaty. *Lectures on Coulomb and Riesz Gases.* 2026. — [DOI](https://doi.org/10.1090/coll/070)
 
 ## 10. Worked Example / Concrete Special Case
 

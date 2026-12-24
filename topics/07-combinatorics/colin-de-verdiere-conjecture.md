@@ -4,10 +4,11 @@ title: "Colin de Verdière Parameter Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Colin de Verdière Parameter Conjecture
@@ -107,7 +108,7 @@ Leading mathematicians have outlined several open pathways and fallback strategi
 - **[Foundational]** Robertson, N., Seymour, P., and Thomas, R. *Linkless embeddings of graphs in 3-space.* Bulletin of the American Mathematical Society, 1993.
 - **[Survey]** van der Holst, H., Lovász, L., and Schrijver, A. *The Colin de Verdière graph parameter.* Graph Theory and Computational Biology (Balatonlelle, 1996), Bolyai Society Mathematical Studies, 1999.
 - **[SOTA / Recent]** Kotlov, A., Lovász, L., and Vempala, S. *The Colin de Verdiere number and sphere representations of a graph.* Combinatorica, 1997.
-- **[SOTA / Recent]** Norin, S., and Song, J. *A new bound for Hadwiger's conjecture.* Journal of Combinatorial Theory, Series B, 2020. 
+- **[SOTA / Recent]** Norin, S., and Song, J. *A new bound for Hadwiger's conjecture.* Journal of Combinatorial Theory, Series B, 2020.
 
 ## 10. Worked Example / Concrete Special Case
 

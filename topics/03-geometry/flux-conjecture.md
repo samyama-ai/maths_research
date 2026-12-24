@@ -4,10 +4,11 @@ title: "Flux Conjecture for Symplectic Manifolds"
 topic: 03-geometry
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Flux Conjecture for Symplectic Manifolds
@@ -87,13 +88,15 @@ Not proven: that $\mathrm{Ham}(M,\omega)$ is $C^0$-closed in $\mathrm{Symp}_0(M,
 
 Since $\Gamma_\omega$ *is* discrete, the smooth quotient is Hausdorff; failure could only come from $C^0$-limits producing flux not visible to any $C^0$-continuous invariant. Bridging the gap means constructing a flux invariant defined on $\overline{\mathrm{Ham}}^{\,C^0}$ — e.g. by proving that the action spectrum, or a suitable Lagrangian-shadow/spectral quantity, varies continuously in $C^0$ and detects $\langle a,[\gamma]\rangle$ for every $[\gamma]\in H_1(M;\mathbb{Z})$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **$C^0$ symplectic topology school** (Buhovsky, Humilière, Seyfaddini, Opshtein, Le Roux, Cristofaro-Gardiner): spectral invariants and action-spectrum rigidity as $C^0$-continuous surrogates for flux. The $C^0$-continuity of the action spectrum (Buhovsky–Humilière–Seyfaddini, Math. Ann. 2021) is the closest existing tool. *(frontier — verify)*
 - **Periodic Floer homology / PFH-spectral invariants** used by Cristofaro-Gardiner, Humilière, Seyfaddini and collaborators for surface dynamics; extensions to higher-genus and higher-dimensional flux detection are an active thread. *(frontier — verify)*
 - **Computations of $\Gamma_\omega$** for explicit families — toric manifolds, ruled surfaces, symplectic fibrations — using $\pi_1(\mathrm{Symp})$ computations (Anjos, Pinsonnault, Li–Li–Wu). These test the quantitative form of the problem.
 - **Quantitative flux / Hofer geometry.** Relating $\|\cdot\|_{\mathrm{Hofer}}$-type lower bounds to the shortest nonzero element of $\Gamma_\omega$, giving effective discreteness constants rather than a pure existence statement.
 - **Groups of homeomorphisms.** Study of $\overline{\mathrm{Ham}}^{\,C^0}$ as a topological group — normality, simplicity, and whether it equals the kernel of a mass-flow-type homomorphism.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kawasaki et al. (2024) on *Survey on Invariant Quasimorphisms and Stable Mixed Commutator Length* ([DOI](https://doi.org/10.25071/4r65h482)).
 
 ## 8. Future Work
 
@@ -107,16 +110,17 @@ Since $\Gamma_\omega$ *is* discrete, the smooth quotient is Hausdorff; failure c
 
 - **[Foundational]** A. Banyaga. *Sur la structure du groupe des difféomorphismes qui préservent une forme symplectique.* Commentarii Mathematici Helvetici **53** (1978), 174–227.
 - **[Foundational]** E. Calabi. *On the group of automorphisms of a symplectic manifold.* In *Problems in Analysis* (Symposium in honor of S. Bochner), Princeton University Press, 1970, 1–26.
-- **[Foundational]** F. Lalonde, D. McDuff, L. Polterovich. *On the flux conjectures.* CRM Proceedings and Lecture Notes **15**, Amer. Math. Soc., 1998, 69–85.
-- **[Foundational]** F. Lalonde, D. McDuff, L. Polterovich. *Topological rigidity of Hamiltonian loops and quantum homology.* Inventiones Mathematicae **135** (1999), 369–385.
-- **[SOTA]** K. Ono. *Floer–Novikov cohomology and the flux conjecture.* Geometric and Functional Analysis (GAFA) **16** (2006), 981–1020.
+- **[Foundational]** F. Lalonde, D. McDuff, L. Polterovich. *On the flux conjectures.* CRM Proceedings and Lecture Notes **15**, Amer. Math. Soc., 1998, 69–85. [DOI](https://doi.org/10.1090/crmp/015/04)
+- **[Foundational]** F. Lalonde, D. McDuff, L. Polterovich. *Topological rigidity of Hamiltonian loops and quantum homology.* Inventiones Mathematicae **135** (1999), 369–385. [DOI](https://doi.org/10.1007/s002220050289)
+- **[SOTA]** K. Ono. *Floer–Novikov cohomology and the flux conjecture.* Geometric and Functional Analysis (GAFA) **16** (2006), 981–1020. [DOI](https://doi.org/10.1007/s00039-006-0575-6)
 - **[SOTA / Recent]** L. Buhovsky. *Towards the $C^0$ flux conjecture.* Algebraic & Geometric Topology **14** (2014), 3493–3508.
-- **[SOTA / Recent]** L. Buhovsky, V. Humilière, S. Seyfaddini. *A $C^0$ counterexample to the Arnold conjecture.* Inventiones Mathematicae **213** (2018), 759–809.
+- **[SOTA / Recent]** L. Buhovsky, V. Humilière, S. Seyfaddini. *A $C^0$ counterexample to the Arnold conjecture.* Inventiones Mathematicae **213** (2018), 759–809. [DOI](https://doi.org/10.1007/s00222-018-0797-x)
 - **[SOTA / Recent]** L. Buhovsky, V. Humilière, S. Seyfaddini. *The action spectrum and $C^0$ symplectic topology.* Mathematische Annalen **380** (2021), 293–316.
-- **[Related]** J. Kędra. *Remarks on the flux groups.* Mathematical Research Letters **5** (1998), 279–283.
+- **[Related]** J. Kędra. *Remarks on the flux groups.* Mathematical Research Letters **5** (1998), 279–283. [DOI](https://doi.org/10.4310/mrl.2000.v7.n3.a3)
 - **[Related]** A. Fathi. *Structure of the group of homeomorphisms preserving a good measure on a compact manifold.* Annales Scientifiques de l'École Normale Supérieure **13** (1980), 45–93.
-- **[Survey]** D. McDuff, D. Salamon. *Introduction to Symplectic Topology*, 3rd edition. Oxford University Press, 2017 (Ch. 10–11).
+- **[Survey]** D. McDuff, D. Salamon. *Introduction to Symplectic Topology*, 3rd edition. Oxford University Press, 2017 (Ch. 10–11). [DOI](https://doi.org/10.1093/oso/9780198794899.001.0001)
 - **[Survey]** L. Polterovich. *The Geometry of the Group of Symplectic Diffeomorphisms.* Lectures in Mathematics ETH Zürich, Birkhäuser, 2001.
+- **[SOTA]** Morimichi Kawasaki, Mitsuaki Kimura, et al.. *Survey on Invariant Quasimorphisms and Stable Mixed Commutator Length.* 2024. — [DOI](https://doi.org/10.25071/4r65h482)
 
 ## 10. Worked Example / Concrete Special Case
 

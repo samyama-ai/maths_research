@@ -4,10 +4,11 @@ title: "Hilbert's Fourteenth Problem"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hilbert's Fourteenth Problem
@@ -108,12 +109,14 @@ Precisely:
 2. **A structural criterion.** No intrinsic test decides finite generation of $\ker D$ from $D$. The gap is between case-by-case constructions (each counterexample is a bespoke derivation) and a theorem of the form "$\ker D$ is f.g. iff [computable condition on $D$]".
 3. **Nagata's conjecture.** Sharpening the Mukai bound and understanding Cox rings of $\mathbb{P}^2$ blown up at $r \ge 10$ general points requires proving Nagata's conjecture for non-square $r$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Cox rings and Mori dream spaces.** The dominant modern framing: finite generation of $\operatorname{Cox}(X)$ for blow-ups. Groups at Tübingen (Hausen and collaborators, with the `Cox` / `Macaulay2` toolchains), Kyoto (RIMS, following Mukai), and Bonn continue producing new non-Mori-dream examples, including for $\overline{M}_{0,n}$ following Castravet–Tevelev and later work of González–Karu and Hausen–Keicher–Laface. *(frontier — verify: sharpest current $n$ for $\overline{M}_{0,n}$ non-MDS.)*
 - **Locally nilpotent derivations.** Freudenburg (Western Michigan), Daigle (Ottawa), Kuroda (Tokyo Metropolitan) continue the dimension-$4$ program, classifying LNDs of $k[x_1,\dots,x_4]$ by rank and degree.
 - **Positive characteristic.** Exponential/Frobenius-twisted $\mathbb{G}_a$-actions behave differently; Totaro's programme relating the finite-field case to the cone of curves is still being pursued.
 - **Computational invariant theory.** Derksen–Kemper-style algorithms extended to unipotent groups by Kohls, Kraft, and others: algorithms that succeed when the invariant ring *is* finitely generated, with no termination guarantee otherwise.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hoskins (2024) on *Moduli spaces and geometric invariant theory: old and new perspectives* ([DOI](https://doi.org/10.1090/conm/803/16103)).
 
 ## 8. Future Work
 
@@ -134,17 +137,18 @@ Precisely:
 - **[Foundational]** R. Weitzenböck. *Über die Invarianten von linearen Gruppen.* Acta Mathematica **58** (1932), 231–293. [DOI](https://doi.org/10.1007/bf02547779)
 - **[Foundational]** C. S. Seshadri. *On a theorem of Weitzenböck in invariant theory.* Journal of Mathematics of Kyoto University **1** (1962), 403–409. [DOI](https://doi.org/10.1215/kjm/1250525012)
 - **[SOTA / Recent]** P. Roberts. *An infinitely generated symbolic blow-up in a power series ring and a new counterexample to Hilbert's fourteenth problem.* Journal of Algebra **132** (1990), 461–473. [DOI](https://doi.org/10.1016/0021-8693(90)90141-a)
-- **[SOTA / Recent]** D. Daigle and G. Freudenburg. *A counterexample to Hilbert's fourteenth problem in dimension 5.* Journal of Algebra **221** (1999), 528–535.
+- **[SOTA / Recent]** D. Daigle and G. Freudenburg. *A counterexample to Hilbert's fourteenth problem in dimension 5.* Journal of Algebra **221** (1999), 528–535. [DOI](https://doi.org/10.1006/jabr.1999.7987)
 - **[SOTA / Recent]** G. Freudenburg. *A counterexample to Hilbert's fourteenth problem in dimension six.* Transformation Groups **5** (2000), 61–71. [DOI](https://doi.org/10.1007/bf01237178)
 - **[SOTA / Recent]** S. Kuroda. *A counterexample to the fourteenth problem of Hilbert in dimension four.* Journal of Algebra **279** (2004), 126–134. [DOI](https://doi.org/10.1016/j.jalgebra.2004.05.002)
 - **[SOTA / Recent]** S. Kuroda. *A counterexample to the fourteenth problem of Hilbert in dimension three.* Michigan Mathematical Journal **53** (2005), 123–132. [DOI](https://doi.org/10.1307/mmj/1114021089)
 - **[SOTA / Recent]** A.-M. Castravet and J. Tevelev. *Hilbert's 14th problem and Cox rings.* Compositio Mathematica **142** (2006), 1479–1498. [DOI](https://doi.org/10.1112/s0010437x06002284)
 - **[SOTA / Recent]** B. Totaro. *Hilbert's 14th problem over finite fields and a conjecture on the cone of curves.* Compositio Mathematica **144** (2008), 1176–1198. [DOI](https://doi.org/10.1112/s0010437x08003667)
 - **[SOTA / Recent]** S. M. Bhatwadekar and D. Daigle. *On finite generation of kernels of locally nilpotent $R$-derivations of $R[X,Y,Z]$.* Journal of Algebra **322** (2009), 2915–2926.
-- **[Survey]** G. Freudenburg. *Algebraic Theory of Locally Nilpotent Derivations.* Encyclopaedia of Mathematical Sciences **136**, Springer, 2nd edition, 2017.
-- **[Survey]** H. Derksen and G. Kemper. *Computational Invariant Theory.* Encyclopaedia of Mathematical Sciences **130**, Springer, 2nd edition, 2015.
+- **[Survey]** G. Freudenburg. *Algebraic Theory of Locally Nilpotent Derivations.* Encyclopaedia of Mathematical Sciences **136**, Springer, 2nd edition, 2017. [DOI](https://doi.org/10.1007/978-3-662-55350-3)
+- **[Survey]** H. Derksen and G. Kemper. *Computational Invariant Theory.* Encyclopaedia of Mathematical Sciences **130**, Springer, 2nd edition, 2015. [DOI](https://doi.org/10.1007/978-3-662-48422-7)
 - **[Survey]** A. van den Essen. *Polynomial Automorphisms and the Jacobian Conjecture.* Progress in Mathematics **190**, Birkhäuser, 2000. [DOI](https://doi.org/10.2307/3621827)
 - **[Survey]** J. Winkelmann. *Invariant rings and quasiaffine quotients.* Mathematische Zeitschrift **244** (2003), 163–174. [DOI](https://doi.org/10.1007/s00209-002-0484-9)
+- **[SOTA]** Victoria Hoskins. *Moduli spaces and geometric invariant theory: old and new perspectives.* 2024. — [DOI](https://doi.org/10.1090/conm/803/16103)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Abundance Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Abundance Conjecture
@@ -90,13 +91,15 @@ Everything proved lives at the two ends of the range or under extra structure. T
 
 The single step to be crossed is **Nonvanishing in the intermediate range**: given a klt pair with $K_X+\Delta$ nef and $0<\nu<n$, produce one effective divisor $D\sim_{\mathbb{Q}} m(K_X+\Delta)$. Gongyo–Lehmann and Lazić–Peternell show that once $\kappa\ge 0$ is known in all dimensions $\le n$, the passage from $\kappa\ge0$ to $\kappa=\nu$ and then to semi-ampleness follows by induction on the Iitaka fibration. So abundance is, modulo established machinery, exactly the nonvanishing conjecture.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Generalised abundance (Lazić–Peternell).** The programme "On generalised abundance, I–II" (*Publ. RIMS* 56, 2020; *Peking Math. J.* 3, 2020) studies $K_X+\Delta+tL$ for nef $L$ and proves abundance under a generalised nonvanishing hypothesis; the technique replaces induction on $n$ by induction on $t$-thresholds. Continued in work with Han, Liu and Tsakanikas on generalised pairs. *(frontier — verify current dimension-4 claims)*
 - **Generalised pairs and boundedness (Birkar's school).** Boundedness of complements and generalised log canonical thresholds give effective statements ("$m$ bounded") that could turn abundance into a finite check on bounded families. Cambridge/Warwick/Tsinghua groups.
 - **Analytic MMP.** Demailly's programme via singular Kähler–Einstein metrics and transcendental MMP (Cao–Höring, Das–Hacon in the Kähler category); abundance for compact Kähler threefolds is now known (Campana–Höring–Peternell, *Ann. Sci. ENS*, 2016 and later work).
 - **Foliated abundance.** Cascini–Spicer and Spicer–Svaldi have proved abundance for rank-one and rank-two foliations on threefolds; the foliated case feeds back into the classical one via the algebraic-integrability results of Ascher–Braun–Druel–Höring et al. *(frontier — verify)*
 - **Characteristic $p$ and mixed characteristic.** Bernasconi, Hacon, Patakfalvi, Witaszek prove abundance for threefolds over $\overline{\mathbb{F}_p}$ ($p>3$); the techniques (Frobenius trace, $F$-singularities) are being tested in dimension 4.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Das et al. (2026) on *On the log abundance for compact Kähler threefolds II* ([DOI](https://doi.org/10.1112/plms.70141)); and Das et al. (2024) on *On the 4-dimensional minimal model program for Kähler varieties* ([DOI](https://doi.org/10.1016/j.aim.2024.109615)).
 
 ## 8. Future Work
 
@@ -108,7 +111,7 @@ The single step to be crossed is **Nonvanishing in the intermediate range**: giv
 
 ## 9. Key References
 
-- **[Foundational]** Y. Kawamata, K. Matsuda, K. Matsuki. *Introduction to the Minimal Model Problem.* In: Algebraic Geometry, Sendai 1985, Adv. Stud. Pure Math. 10, North-Holland, 1987.
+- **[Foundational]** Y. Kawamata, K. Matsuda, K. Matsuki. *Introduction to the Minimal Model Problem.* In: Algebraic Geometry, Sendai 1985, Adv. Stud. Pure Math. 10, North-Holland, 1987. [DOI](https://doi.org/10.2969/aspm/01010283)
 - **[Foundational]** Y. Miyaoka. *Abundance conjecture for 3-folds: case $\nu=1$.* Compositio Mathematica 68 (1988), 203–220.
 - **[Foundational]** Y. Kawamata. *Abundance theorem for minimal threefolds.* Inventiones Mathematicae 108 (1992), 229–246. [DOI](https://doi.org/10.1007/bf02100604)
 - **[Foundational]** S. Keel, K. Matsuki, J. McKernan. *Log abundance theorem for threefolds.* Duke Mathematical Journal 75 (1994), 99–119; Correction, Duke Math. J. 122 (2004), 625–630. [DOI](https://doi.org/10.1215/s0012-7094-94-07504-2)
@@ -117,11 +120,13 @@ The single step to be crossed is **Nonvanishing in the intermediate range**: giv
 - **[SOTA]** C. D. Hacon, C. Xu. *Existence of log canonical closures.* Inventiones Mathematicae 192 (2013), 161–195. [DOI](https://doi.org/10.1007/s00222-012-0409-0)
 - **[SOTA]** F. Campana, V. Koziarz, M. Păun. *Numerical character of the effectivity of adjoint line bundles.* Annales de l'Institut Fourier 62 (2012), 107–119. [DOI](https://doi.org/10.5802/aif.2701)
 - **[SOTA]** Y. Gongyo, B. Lehmann. *Reduction maps and minimal model theory.* Compositio Mathematica 149 (2013), 295–308. [DOI](https://doi.org/10.1112/s0010437x12000553)
-- **[SOTA]** V. Lazić, T. Peternell. *On generalised abundance, I.* Publications of RIMS 56 (2020), 353–389.
+- **[SOTA]** V. Lazić, T. Peternell. *On generalised abundance, I.* Publications of RIMS 56 (2020), 353–389. [DOI](https://doi.org/10.4171/prims/56-2-3)
 - **[SOTA]** F. Campana, A. Höring, T. Peternell. *Abundance for Kähler threefolds.* Annales Scientifiques de l'ÉNS 49 (2016), 971–1025. [DOI](https://doi.org/10.24033/asens.2301)
 - **[Survey]** O. Fujino. *Foundations of the Minimal Model Program.* MSJ Memoirs 35, Mathematical Society of Japan, 2017. [DOI](https://doi.org/10.2969/msjmemoirs/035010000)
-- **[Survey]** J. Kollár, S. Mori. *Birational Geometry of Algebraic Varieties.* Cambridge Tracts in Mathematics 134, Cambridge University Press, 1998.
+- **[Survey]** J. Kollár, S. Mori. *Birational Geometry of Algebraic Varieties.* Cambridge Tracts in Mathematics 134, Cambridge University Press, 1998. [DOI](https://doi.org/10.1017/cbo9780511662560)
 - **[Survey]** C. D. Hacon, J. McKernan. *Flips and flops.* Proceedings of the ICM, Hyderabad, 2010. [DOI](https://doi.org/10.1142/9789814324359_0062)
+- **[SOTA]** Omprokash Das, Wenhao Ou. *On the log abundance for compact Kähler threefolds II.* 2026. — [DOI](https://doi.org/10.1112/plms.70141)
+- **[SOTA]** Omprokash Das, Christopher D. Hacon, Mihai Păun. *On the 4-dimensional minimal model program for Kähler varieties.* 2024. — [DOI](https://doi.org/10.1016/j.aim.2024.109615)
 
 ## 10. Worked Example / Concrete Special Case
 

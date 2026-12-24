@@ -4,10 +4,11 @@ title: "Halmos Invariant Subspace"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Halmos Invariant Subspace Problem
@@ -99,7 +100,7 @@ of which the quasinilpotent stratum $\sigma(T) = \{0\}$ is the sharpest instance
 
 Equivalently: does Hilbert-space geometry (parallelogram law, unconditionality of orthogonal decompositions) *by itself* prevent transitivity? Nobody has isolated a Hilbert-specific invariant that Read's construction must violate.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Enflo's claimed proof** (arXiv:2305.15442, 2023) asserts every bounded operator on a separable Hilbert space has a nontrivial closed invariant subspace, via approximation of "minimal vectors" for cyclic orbits. Independent verification is still incomplete; the community has not accepted it. *(frontier — verify)*
 - **Neville–Tao style adversarial reading** of the above and of related preprints; several expositions and seminar notes (Lyon, Leeds, Lund) have produced partial rewrites without confirming the key convergence step. *(frontier — verify)*
@@ -107,6 +108,8 @@ Equivalently: does Hilbert-space geometry (parallelogram law, unconditionality o
 - **Functional models and de Branges–Rovnyak spaces**: groups at Laval, Leeds and Lille study $\operatorname{Lat}$ of compressed shifts $S_\Theta$ and truncated Toeplitz operators.
 - **Positivity/lattice methods** on $L^p$ (Abramovich–Aliprantis–Burkinshaw programme) continue to widen the class of positive operators with invariant closed ideals.
 - **Read-style constructions in reflexive spaces**: the standing question of whether any reflexive Banach space carries a transitive operator remains open and is treated as a strict weakening of the Hilbert problem.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bala et al. (2024) on *Hyperinvariant subspaces for normaloid essential isometric operators* ([DOI](https://doi.org/10.1016/j.jmaa.2024.128998)).
 
 ## 8. Future Work
 
@@ -126,14 +129,15 @@ Equivalently: does Hilbert-space geometry (parallelogram law, unconditionality o
 - **[Foundational]** V. I. Lomonosov. *Invariant subspaces of the family of operators that commute with a completely continuous operator.* Functional Analysis and Its Applications 7 (1973), 213–214.
 - **[SOTA]** S. W. Brown. *Some invariant subspaces for subnormal operators.* Integral Equations and Operator Theory 1 (1978), 310–333. [DOI](https://doi.org/10.1007/bf01682842)
 - **[SOTA]** P. Enflo. *On the invariant subspace problem for Banach spaces.* Acta Mathematica 158 (1987), 213–313. [DOI](https://doi.org/10.1007/bf02392260)
-- **[SOTA]** C. J. Read. *A solution to the invariant subspace problem.* Bulletin of the London Mathematical Society 16 (1984), 337–401.
+- **[SOTA]** C. J. Read. *A solution to the invariant subspace problem.* Bulletin of the London Mathematical Society 16 (1984), 337–401. [DOI](https://doi.org/10.1112/blms/16.4.337)
 - **[SOTA]** C. J. Read. *A solution to the invariant subspace problem on the space $\ell_1$.* Bulletin of the London Mathematical Society 17 (1985), 305–317.
 - **[SOTA]** C. J. Read. *Quasinilpotent operators and the invariant subspace problem.* Journal of the London Mathematical Society 56 (1997), 595–606. [DOI](https://doi.org/10.1112/s0024610797005486)
 - **[SOTA]** S. Brown, B. Chevreau and C. Pearcy. *On the structure of contraction operators II.* Journal of Functional Analysis 76 (1988), 30–55. [DOI](https://doi.org/10.1016/0022-1236(88)90047-x)
 - **[SOTA]** S. A. Argyros and R. G. Haydon. *A hereditarily indecomposable $\mathcal{L}_\infty$-space that solves the scalar-plus-compact problem.* Acta Mathematica 206 (2011), 1–54. [DOI](https://doi.org/10.1007/s11511-011-0058-y)
-- **[Survey]** H. Radjavi and P. Rosenthal. *Invariant Subspaces.* Springer, 1973; 2nd ed. Dover, 2003.
-- **[Survey]** I. Chalendar and J. R. Partington. *Modern Approaches to the Invariant Subspace Problem.* Cambridge University Press, 2011.
+- **[Survey]** H. Radjavi and P. Rosenthal. *Invariant Subspaces.* Springer, 1973; 2nd ed. Dover, 2003. [DOI](https://doi.org/10.1007/978-1-4612-2064-0_1)
+- **[Survey]** I. Chalendar and J. R. Partington. *Modern Approaches to the Invariant Subspace Problem.* Cambridge University Press, 2011. [DOI](https://doi.org/10.1017/cbo9780511862434)
 - **[Survey]** B. Sz.-Nagy, C. Foiaş, H. Bercovici and L. Kérchy. *Harmonic Analysis of Operators on Hilbert Space.* 2nd ed., Springer, 2010. [DOI](https://doi.org/10.1007/978-1-4419-6094-8)
+- **[SOTA]** Neeru Bala, G. Ramesh. *Hyperinvariant subspaces for normaloid essential isometric operators.* 2024. — [DOI](https://doi.org/10.1016/j.jmaa.2024.128998)
 
 ## 10. Worked Example / Concrete Special Case
 

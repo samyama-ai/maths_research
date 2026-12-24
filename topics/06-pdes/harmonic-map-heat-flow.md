@@ -4,10 +4,11 @@ title: "Harmonic Map Heat Flow"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Harmonic Map Heat Flow
@@ -99,13 +100,15 @@ Not proven, and the exact barriers:
 2. **From "some symmetric data blow up" to "generic data blow up."** Existing constructions are equivariant or gluing-based with hand-built profiles; no variational or degree-theoretic criterion converts topology of $N$ into blow-up for open sets of data in $n\ge3$.
 3. **From uniqueness in $n=2$ to a selection principle in $n\ge3$.** Freire's proof uses the Hardy-space/BMO duality specific to two dimensions; there is no substitute in higher dimension, and no example is known distinguishing candidate classes.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Gluing methods.** The inner–outer parabolic gluing scheme of Dávila, del Pino and Wei is being pushed to non-symmetric data, multi-bubble configurations, and to $n\ge3$ where the profile is a scaled harmonic $S^2\hookrightarrow N$; groups at UBC, Bath and the Chinese Academy of Sciences are active. Reported extensions to prescribed *bubble-tree* blow-up in $n=2$ with continuum-many rates remain to be fully refereed *(frontier — verify)*.
 - **Sharp blow-up rates and stability.** Following Raphaël–Schweyer, modulation analysis is being used to decide whether the $k=1$ log-rate is the only stable one and whether $k\ge2$ rates are unstable of finite codimension.
 - **Rough-data well-posedness.** Continuation of Koch–Lamm and C. Wang: critical-space theory in $\mathrm{BMO}^{-1}$-type and Besov spaces, aimed at an ill-posedness/uniqueness dichotomy in $n=3$.
 - **Free-boundary and nonlocal analogues.** Half-harmonic and fractional harmonic map flows (Sire–Wei–Zheng and collaborators) serve as testbeds where the critical dimension is $1$ and computations are explicit.
 - **Łojasiewicz–Simon at infinite time.** Work extending Topping's quantization toward unconditional convergence of global flows on surfaces, and toward convergence rates for flows into analytic targets.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Jendrej et al. (2025) on *Continuous in time bubble decomposition for the harmonic map heat flow* ([DOI](https://doi.org/10.1017/fmp.2024.15)); and Kim et al. (2025) on *On classification of global dynamics for energy‐critical equivariant harmonic map heat flows and radial nonlinear heat equation* ([DOI](https://doi.org/10.1002/cpa.22253)).
 
 ## 8. Future Work
 
@@ -117,26 +120,28 @@ Not proven, and the exact barriers:
 
 ## 9. Key References
 
-- **[Foundational]** J. Eells and J. H. Sampson. *Harmonic mappings of Riemannian manifolds.* American Journal of Mathematics 86 (1964), 109–160.
-- **[Foundational]** M. Struwe. *On the evolution of harmonic mappings of Riemannian surfaces.* Commentarii Mathematici Helvetici 60 (1985), 558–581.
-- **[Foundational]** M. Struwe. *On the evolution of harmonic maps in higher dimensions.* Journal of Differential Geometry 28 (1988), 485–502.
-- **[Foundational]** Y. Chen and M. Struwe. *Existence and partial regularity results for the heat flow for harmonic maps.* Mathematische Zeitschrift 201 (1989), 83–103.
+- **[Foundational]** J. Eells and J. H. Sampson. *Harmonic mappings of Riemannian manifolds.* American Journal of Mathematics 86 (1964), 109–160. [DOI](https://doi.org/10.2307/2373037)
+- **[Foundational]** M. Struwe. *On the evolution of harmonic mappings of Riemannian surfaces.* Commentarii Mathematici Helvetici 60 (1985), 558–581. [DOI](https://doi.org/10.1007/bf02567432)
+- **[Foundational]** M. Struwe. *On the evolution of harmonic maps in higher dimensions.* Journal of Differential Geometry 28 (1988), 485–502. [DOI](https://doi.org/10.4310/jdg/1214442475)
+- **[Foundational]** Y. Chen and M. Struwe. *Existence and partial regularity results for the heat flow for harmonic maps.* Mathematische Zeitschrift 201 (1989), 83–103. [DOI](https://doi.org/10.1007/bf01161997)
 - **[Blow-up]** J.-M. Coron and J.-M. Ghidaglia. *Explosion en temps fini pour le flot des applications harmoniques.* C. R. Acad. Sci. Paris Sér. I 308 (1989), 339–344.
-- **[Blow-up]** K.-C. Chang, W.-Y. Ding and R. Ye. *Finite-time blow-up of the heat flow of harmonic maps from surfaces.* Journal of Differential Geometry 36 (1992), 507–515.
+- **[Blow-up]** K.-C. Chang, W.-Y. Ding and R. Ye. *Finite-time blow-up of the heat flow of harmonic maps from surfaces.* Journal of Differential Geometry 36 (1992), 507–515. [DOI](https://doi.org/10.4310/jdg/1214448751)
 - **[Bubbling]** W. Ding and G. Tian. *Energy identity for a class of approximate harmonic maps from surfaces.* Communications in Analysis and Geometry 3 (1995), 543–554.
 - **[Bubbling]** J. Qing and G. Tian. *On the removability of necks in the harmonic map flow.* Communications on Pure and Applied Mathematics 50 (1997), 295–310.
-- **[Uniqueness]** A. Freire. *Uniqueness for the harmonic map flow in two dimensions.* Calculus of Variations and PDE 3 (1995), 95–105.
+- **[Uniqueness]** A. Freire. *Uniqueness for the harmonic map flow in two dimensions.* Calculus of Variations and PDE 3 (1995), 95–105. [DOI](https://doi.org/10.1007/bf01190893)
 - **[Non-uniqueness]** P. Topping. *Reverse bubbling and nonuniqueness in the harmonic map flow.* International Mathematics Research Notices 2002, no. 10, 505–520.
-- **[Non-uniqueness]** M. Bertsch, R. Dal Passo and R. van der Hout. *Nonuniqueness for the heat flow of harmonic maps on the disk.* Archive for Rational Mechanics and Analysis 161 (2002), 93–112.
-- **[SOTA]** P. Topping. *Repulsion and quantization in almost-harmonic maps, and asymptotics of the harmonic map flow.* Annals of Mathematics 159 (2004), 465–534.
+- **[Non-uniqueness]** M. Bertsch, R. Dal Passo and R. van der Hout. *Nonuniqueness for the heat flow of harmonic maps on the disk.* Archive for Rational Mechanics and Analysis 161 (2002), 93–112. [DOI](https://doi.org/10.1007/s002050100171)
+- **[SOTA]** P. Topping. *Repulsion and quantization in almost-harmonic maps, and asymptotics of the harmonic map flow.* Annals of Mathematics 159 (2004), 465–534. [DOI](https://doi.org/10.4007/annals.2004.159.465)
 - **[SOTA]** P. Raphaël and R. Schweyer. *Stable blowup dynamics for the 1-corotational energy critical harmonic heat flow.* Communications on Pure and Applied Mathematics 66 (2013), 414–480.
-- **[SOTA]** J. Dávila, M. del Pino and J. Wei. *Singularity formation for the two-dimensional harmonic map flow into $S^2$.* Inventiones Mathematicae 219 (2020), 345–466.
-- **[Rates]** S. Angenent, J. Hulshof and H. Matano. *The radius of vanishing bubbles in equivariant harmonic map flow from $D^2$ to $S^2$.* SIAM Journal on Mathematical Analysis 41 (2009), 1121–1137.
-- **[Rough data]** H. Koch and T. Lamm. *Geometric flows with rough initial data.* Asian Journal of Mathematics 16 (2012), 209–235.
-- **[Rough data]** C. Wang. *Well-posedness for the heat flow of harmonic maps and the liquid crystal flow with rough initial data.* Archive for Rational Mechanics and Analysis 200 (2011), 1–19.
-- **[Elliptic counterpart]** T. Rivière. *Everywhere discontinuous harmonic maps into spheres.* Acta Mathematica 175 (1995), 197–226.
-- **[Survey / Book]** F. Lin and C. Wang. *The Analysis of Harmonic Maps and Their Heat Flows.* World Scientific, 2008.
-- **[Survey / Book]** F. Hélein. *Harmonic Maps, Conservation Laws and Moving Frames.* 2nd ed., Cambridge University Press, 2002.
+- **[SOTA]** J. Dávila, M. del Pino and J. Wei. *Singularity formation for the two-dimensional harmonic map flow into $S^2$.* Inventiones Mathematicae 219 (2020), 345–466. [DOI](https://doi.org/10.1007/s00222-019-00908-y)
+- **[Rates]** S. Angenent, J. Hulshof and H. Matano. *The radius of vanishing bubbles in equivariant harmonic map flow from $D^2$ to $S^2$.* SIAM Journal on Mathematical Analysis 41 (2009), 1121–1137. [DOI](https://doi.org/10.1137/070706732)
+- **[Rough data]** H. Koch and T. Lamm. *Geometric flows with rough initial data.* Asian Journal of Mathematics 16 (2012), 209–235. [DOI](https://doi.org/10.4310/ajm.2012.v16.n2.a3)
+- **[Rough data]** C. Wang. *Well-posedness for the heat flow of harmonic maps and the liquid crystal flow with rough initial data.* Archive for Rational Mechanics and Analysis 200 (2011), 1–19. [DOI](https://doi.org/10.1007/s00205-010-0343-5)
+- **[Elliptic counterpart]** T. Rivière. *Everywhere discontinuous harmonic maps into spheres.* Acta Mathematica 175 (1995), 197–226. [DOI](https://doi.org/10.1007/bf02393305)
+- **[Survey / Book]** F. Lin and C. Wang. *The Analysis of Harmonic Maps and Their Heat Flows.* World Scientific, 2008. [DOI](https://doi.org/10.1142/6679)
+- **[Survey / Book]** F. Hélein. *Harmonic Maps, Conservation Laws and Moving Frames.* 2nd ed., Cambridge University Press, 2002. [DOI](https://doi.org/10.1017/cbo9780511543036)
+- **[SOTA]** Jacek Jendrej, Andrew Lawrie, Wilhelm Schlag. *Continuous in time bubble decomposition for the harmonic map heat flow.* 2025. — [DOI](https://doi.org/10.1017/fmp.2024.15)
+- **[SOTA]** Kihyun Kim, Frank Merle. *On classification of global dynamics for energy‐critical equivariant harmonic map heat flows and radial nonlinear heat equation.* 2025. — [DOI](https://doi.org/10.1002/cpa.22253)
 
 ## 10. Worked Example / Concrete Special Case
 

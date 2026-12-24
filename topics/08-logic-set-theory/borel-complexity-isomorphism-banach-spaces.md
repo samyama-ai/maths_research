@@ -4,10 +4,11 @@ title: "Borel Complexity of the Isomorphism Relation for Separable Banach Spaces
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Borel Complexity of the Isomorphism Relation for Separable Banach Spaces
@@ -109,18 +110,18 @@ The parallel gap for individual classes: characterize $\{X : \langle X\rangle \t
 
 ## 9. Key References
 
-- **[Foundational]** B. Bossard. *A coding of separable Banach spaces. Analytic and coanalytic families of Banach spaces.* Fundamenta Mathematicae 172 (2002), 117–152.
-- **[Foundational]** A. S. Kechris. *Classical Descriptive Set Theory.* Springer, Graduate Texts in Mathematics 156, 1995.
-- **[SOTA]** V. Ferenczi, A. Louveau, C. Rosendal. *The complexity of classifying separable Banach spaces up to isomorphism.* Journal of the London Mathematical Society (2) 79 (2009), 323–345.
-- **[SOTA]** J. Melleray. *Computing the complexity of the relation of isometry between separable Banach spaces.* Mathematical Logic Quarterly 53 (2007), 128–131.
-- **[SOTA]** A. Louveau, C. Rosendal. *Complete analytic equivalence relations.* Transactions of the American Mathematical Society 357 (2005), 4839–4866.
-- **[SOTA]** V. Ferenczi, C. Rosendal. *Ergodic Banach spaces.* Advances in Mathematics 195 (2005), 259–282.
+- **[Foundational]** B. Bossard. *A coding of separable Banach spaces. Analytic and coanalytic families of Banach spaces.* Fundamenta Mathematicae 172 (2002), 117–152. [DOI](https://doi.org/10.4064/fm172-2-3)
+- **[Foundational]** A. S. Kechris. *Classical Descriptive Set Theory.* Springer, Graduate Texts in Mathematics 156, 1995. [DOI](https://doi.org/10.1007/978-1-4612-4190-4)
+- **[SOTA]** V. Ferenczi, A. Louveau, C. Rosendal. *The complexity of classifying separable Banach spaces up to isomorphism.* Journal of the London Mathematical Society (2) 79 (2009), 323–345. [DOI](https://doi.org/10.1112/jlms/jdn068)
+- **[SOTA]** J. Melleray. *Computing the complexity of the relation of isometry between separable Banach spaces.* Mathematical Logic Quarterly 53 (2007), 128–131. [DOI](https://doi.org/10.1002/malq.200610032)
+- **[SOTA]** A. Louveau, C. Rosendal. *Complete analytic equivalence relations.* Transactions of the American Mathematical Society 357 (2005), 4839–4866. [DOI](https://doi.org/10.1090/s0002-9947-05-04005-5)
+- **[SOTA]** V. Ferenczi, C. Rosendal. *Ergodic Banach spaces.* Advances in Mathematics 195 (2005), 259–282. [DOI](https://doi.org/10.1016/j.aim.2004.08.008)
 - **[Recent]** O. Kurka. *The isomorphism class of $c_0$ is not Borel.* Israel Journal of Mathematics 214 (2016), 973–981.
-- **[Recent]** G. Godefroy, J. Saint-Raymond. *Descriptive complexity of some isomorphism classes of Banach spaces.* Journal of Functional Analysis 275 (2018).
-- **[Recent]** R. Anisca. *The ergodicity of weak Hilbert spaces.* Proceedings of the American Mathematical Society 138 (2010).
-- **[Survey]** P. Dodos. *Banach Spaces and Descriptive Set Theory: Selected Topics.* Springer, Lecture Notes in Mathematics 1993, 2010.
-- **[Survey]** S. Gao. *Invariant Descriptive Set Theory.* CRC Press, Pure and Applied Mathematics 293, 2009.
-- **[Context]** W. T. Gowers. *An infinite Ramsey theorem and some Banach-space dichotomies.* Annals of Mathematics 156 (2002), 797–833.
+- **[Recent]** G. Godefroy, J. Saint-Raymond. *Descriptive complexity of some isomorphism classes of Banach spaces.* Journal of Functional Analysis 275 (2018). [DOI](https://doi.org/10.1016/j.jfa.2018.01.018)
+- **[Recent]** R. Anisca. *The ergodicity of weak Hilbert spaces.* Proceedings of the American Mathematical Society 138 (2010). [DOI](https://doi.org/10.1090/s0002-9939-09-10164-8)
+- **[Survey]** P. Dodos. *Banach Spaces and Descriptive Set Theory: Selected Topics.* Springer, Lecture Notes in Mathematics 1993, 2010. [DOI](https://doi.org/10.1007/978-3-642-12153-1)
+- **[Survey]** S. Gao. *Invariant Descriptive Set Theory.* CRC Press, Pure and Applied Mathematics 293, 2009. [DOI](https://doi.org/10.1201/9781584887942)
+- **[Context]** W. T. Gowers. *An infinite Ramsey theorem and some Banach-space dichotomies.* Annals of Mathematics 156 (2002), 797–833. [DOI](https://doi.org/10.2307/3597282)
 
 ## 10. Worked Example / Concrete Special Case
 

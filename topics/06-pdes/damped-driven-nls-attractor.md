@@ -4,10 +4,11 @@ title: "Global Attractors for the Damped Driven Nonlinear Schrodinger Equation"
 topic: 06-pdes
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Global Attractors for the Damped Driven Nonlinear Schrödinger Equation
@@ -106,7 +107,7 @@ uniformly over the absorbing ball, when the local well-posedness time is not bou
 ## 9. Key References
 
 - **[Foundational]** J.-M. Ghidaglia. *Finite-dimensional behavior for weakly damped driven Schrödinger equations.* Annales de l'IHP, Analyse Non Linéaire, 5(4):365–405, 1988.
-- **[Foundational]** R. Temam. *Infinite-Dimensional Dynamical Systems in Mechanics and Physics*, 2nd ed. Applied Mathematical Sciences 68, Springer, 1997.
+- **[Foundational]** R. Temam. *Infinite-Dimensional Dynamical Systems in Mechanics and Physics*, 2nd ed. Applied Mathematical Sciences 68, Springer, 1997. [DOI](https://doi.org/10.1007/978-1-4612-0645-3)
 - **[Method]** X. Wang. *An energy equation for the weakly damped driven nonlinear Schrödinger equations and its application to their attractors.* Physica D, 88(3–4):167–175, 1995.
 - **[Regularity]** O. Goubet. *Regularity of the attractor for a weakly damped nonlinear Schrödinger equation.* Applicable Analysis, 60(1–2):99–119, 1996.
 - **[Regularity]** O. Goubet. *Regularity of the attractor for a weakly damped nonlinear Schrödinger equation in $\mathbb{R}^2$.* Advances in Differential Equations, 3(3):337–360, 1998.
@@ -116,8 +117,8 @@ uniformly over the absorbing ball, when the local well-posedness time is not bou
 - **[Well-posedness]** T. Cazenave. *Semilinear Schrödinger Equations.* Courant Lecture Notes 10, AMS, 2003.
 - **[Well-posedness]** J. Bourgain. *Global Solutions of Nonlinear Schrödinger Equations.* AMS Colloquium Publications 46, 1999.
 - **[Dynamics/numerics]** A. R. Bishop, M. G. Forest, D. W. McLaughlin, E. A. Overman II. *A quasi-periodic route to chaos in a near-integrable PDE.* Physica D, 23(1–3):293–328, 1986.
-- **[Survey]** S. Zelik. *Attractors. Then and now.* Russian Mathematical Surveys, 78(4):635–777, 2023.
-- **[Stochastic forcing]** S. Kuksin, A. Shirikyan. *Mathematics of Two-Dimensional Turbulence.* Cambridge University Press, 2012.
+- **[Survey]** S. Zelik. *Attractors. Then and now.* Russian Mathematical Surveys, 78(4):635–777, 2023. [DOI](https://doi.org/10.4213/rm10095e)
+- **[Stochastic forcing]** S. Kuksin, A. Shirikyan. *Mathematics of Two-Dimensional Turbulence.* Cambridge University Press, 2012. [DOI](https://doi.org/10.1017/cbo9781139137119)
 
 ## 10. Worked Example / Concrete Special Case
 

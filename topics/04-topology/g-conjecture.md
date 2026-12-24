@@ -4,10 +4,11 @@ title: "g-Conjecture"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # The g-Conjecture
@@ -101,7 +102,7 @@ Adiprasito bridged this gap by inventing "Combinatorial Hodge Theory." He recogn
 
 Adiprasito established a monumental joint induction on the dimension of the sphere and the structural links of its faces. He utilized Pachner moves (bistellar flips)—local combinatorial operations that can transform any triangulated sphere into any other triangulated sphere of the same dimension. By meticulously tracking how the algebraic intersection forms shift under bistellar flips, Adiprasito demonstrated that the properties of HLT and HRR are preserved during these combinatorial surgeries. Because one can reach any non-polytopal sphere by flipping from a polytopal sphere (where HLT is known to hold via Stanley's geometric proof), the Lefschetz property propagates to all combinatorial spheres, sealing the gap.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Following the resolution of the $g$-conjecture for spheres, research has pivoted toward generalizations and related combinatorial bounds:
 
@@ -109,6 +110,8 @@ Following the resolution of the $g$-conjecture for spheres, research has pivoted
 - **Flag Complexes & The $\gamma$-Vector:** Flag spheres are characterized by the property that every minimal non-face is an edge (the clique complex of a graph). Research heavily focuses on proving that flag spheres admit stricter non-negativity bounds on their $h$-polynomials, specifically via the Gal $\gamma$-vector.
 - **Matroid Theory Integration:** *(frontier — verify)* Extending the combinatorial Lefschetz machinery to the Chow rings of matroids, echoing the landmark proof of the Heron-Rota-Welsh conjecture. Researchers are attempting to unify the Hodge theory of simplicial spheres with the Hodge theory of matroids into a singular category of "Hodge-Riemann posets."
 - **Quantitative Triangulations:** Applying the tight $f$-vector bounds to compute precise asymptotic growth models for the number of distinct triangulated $d$-spheres with $n$ vertices as $n \to \infty$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Basak et al. (2024) on *A structure theorem for homology 4-manifolds with g2 ≤ 5* ([DOI](https://doi.org/10.1016/j.aam.2024.102705)); and Holleben (2026) on *Coinvariant stresses, Lefschetz properties and random complexes* ([DOI](https://doi.org/10.1016/j.aam.2026.103097)).
 
 ## 8. Future Work
 
@@ -126,6 +129,8 @@ Leading mathematicians have outlined the following open pathways:
 - **[SOTA / Recent]** Adiprasito, K. *Combinatorial Lefschetz theorems beyond projectivity and extremal resolutions.* Annals of Mathematics, 192(3), 2020.
 - **[Survey]** Swartz, E. *Thirty-five years and counting.* arXiv:1411.0987, 2014.
 - **[Survey]** Kalai, G. *Rigidity and the lower bound theorem.* Inventiones mathematicae, 88(1), 1987. [DOI](https://doi.org/10.1007/bf01405094)
+- **[SOTA]** Biplab Basak, Sourav Sarkar. *A structure theorem for homology 4-manifolds with g2 ≤ 5.* 2024. — [DOI](https://doi.org/10.1016/j.aam.2024.102705)
+- **[SOTA]** Thiago Holleben. *Coinvariant stresses, Lefschetz properties and random complexes.* 2026. — [DOI](https://doi.org/10.1016/j.aam.2026.103097)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Baumgartner's Problem on Isomorphism of Aleph-One Dense Sets"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Baumgartner's Problem on Isomorphism of Aleph-One Dense Sets
@@ -89,12 +90,14 @@ Everything positive is a proper-forcing theorem at $\omega_1$; the problem lives
 
 Alternatively, on the negative side: convert a $\mathrm{ZFC}$ colouring $c : [\omega_2]^2 \to 2$ with no large monochromatic set into a $\mathrm{ZFC}$ construction of two $\aleph_2$-dense sets $A, B$ with $\mathrm{tp}(A) \ne \mathrm{tp}(B)$, without assuming $\mathfrak{c} = \aleph_2$. No known argument survives the hypothesis $\mathfrak{c} \ge \aleph_3$, because the counting bound (2.1) becomes vacuous once $2^{\aleph_0} > \aleph_2$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Side-condition forcing at $\omega_2$** (Neeman, UCLA; Veličković, Paris; Krueger, North Texas): mixed finite/countable and finite/two-type side conditions are the only technology producing genuinely new $\omega_2$-forcing axioms. Adapting them to models with $\mathfrak{c} > \aleph_2$ is active. *(frontier — verify)*
 - **Higher forcing axioms with large continuum** (Cummings, Friedman, Honzík, Shelah school): axioms of the form $\mathrm{MA}^{+}_{\aleph_2}(\mathcal{K})$ compatible with $\mathfrak{c} \ge \aleph_3$; no instance yet decides $\mathrm{BA}(\aleph_2)$.
 - **Structure of uncountable linear orders** (Moore, Cornell; Todorcevic, Toronto/Paris): basis problems for orders of size $\aleph_2$; a five-element-basis analogue at $\aleph_2$ is itself open and would be a strong prerequisite.
 - **The secondary question "does $\mathrm{BA}(\aleph_1)$ imply $\mathfrak{c} = \aleph_2$?"** is periodically revisited; partial results give $\mathrm{BA}(\aleph_1)$ plus fragments of $\mathrm{OCA}$ implying $\mathfrak{c} = \aleph_2$, but the bare implication remains open. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Guzmán et al. (2024) on *The P-ideal dichotomy, Martin’s axiom and entangled sets* ([DOI](https://doi.org/10.1007/s11856-024-2651-8)); and Bondt (2024) on *Stationary set preserving forcing, side conditions and games* ([DOI](https://doi.org/10.70675/96e48302z41c0z4326zb5acz52938e06ed0f)).
 
 ## 8. Future Work
 
@@ -107,16 +110,18 @@ Alternatively, on the negative side: convert a $\mathrm{ZFC}$ colouring $c : [\o
 ## 9. Key References
 
 - **[Foundational]** J. E. Baumgartner. *All $\aleph_1$-dense sets of reals can be isomorphic.* Fundamenta Mathematicae 79 (1973), 101–106.
-- **[Foundational]** B. Dushnik, E. W. Miller. *Concerning similarity transformations of linearly ordered sets.* Bulletin of the American Mathematical Society 46 (1940), 322–326.
-- **[Foundational]** J. E. Baumgartner. *Applications of the Proper Forcing Axiom.* In: Handbook of Set-Theoretic Topology (K. Kunen, J. E. Vaughan, eds.), North-Holland, 1984, 913–959.
+- **[Foundational]** B. Dushnik, E. W. Miller. *Concerning similarity transformations of linearly ordered sets.* Bulletin of the American Mathematical Society 46 (1940), 322–326. [DOI](https://doi.org/10.1090/s0002-9904-1940-07213-1)
+- **[Foundational]** J. E. Baumgartner. *Applications of the Proper Forcing Axiom.* In: Handbook of Set-Theoretic Topology (K. Kunen, J. E. Vaughan, eds.), North-Holland, 1984, 913–959. [DOI](https://doi.org/10.1016/b978-0-444-86580-9.50024-0)
 - **[Independence]** U. Abraham, S. Shelah. *Martin's axiom does not imply that every two $\aleph_1$-dense sets of reals are isomorphic.* Israel Journal of Mathematics 38 (1981), 161–176.
-- **[Structure]** U. Abraham, M. Rubin, S. Shelah. *On the consistency of some partition theorems for continuous colorings, and the structure of $\aleph_1$-dense real order types.* Annals of Pure and Applied Logic 29 (1985), 123–206.
-- **[SOTA / Recent]** I. Neeman. *Forcing with sequences of models of two types.* Notre Dame Journal of Formal Logic 55 (2014), 265–298.
-- **[SOTA / Recent]** I. Neeman. *Two applications of finite side conditions at $\omega_2$.* Archive for Mathematical Logic 56 (2017), 983–1036.
-- **[SOTA / Recent]** J. T. Moore. *A five element basis for the uncountable linear orders.* Annals of Mathematics 163 (2006), 669–688.
-- **[Survey]** J. T. Moore. *The proper forcing axiom.* Proceedings of the International Congress of Mathematicians, Hyderabad 2010, Vol. II, 3–29.
-- **[Survey]** S. Todorcevic. *Partition Problems in Topology.* Contemporary Mathematics 84, American Mathematical Society, 1989.
-- **[Reference]** S. Shelah. *Proper and Improper Forcing*, 2nd ed. Perspectives in Mathematical Logic, Springer, 1998.
+- **[Structure]** U. Abraham, M. Rubin, S. Shelah. *On the consistency of some partition theorems for continuous colorings, and the structure of $\aleph_1$-dense real order types.* Annals of Pure and Applied Logic 29 (1985), 123–206. [DOI](https://doi.org/10.1016/0168-0072(84)90024-1)
+- **[SOTA / Recent]** I. Neeman. *Forcing with sequences of models of two types.* Notre Dame Journal of Formal Logic 55 (2014), 265–298. [DOI](https://doi.org/10.1215/00294527-2420666)
+- **[SOTA / Recent]** I. Neeman. *Two applications of finite side conditions at $\omega_2$.* Archive for Mathematical Logic 56 (2017), 983–1036. [DOI](https://doi.org/10.1007/s00153-017-0550-y)
+- **[SOTA / Recent]** J. T. Moore. *A five element basis for the uncountable linear orders.* Annals of Mathematics 163 (2006), 669–688. [DOI](https://doi.org/10.4007/annals.2006.163.669)
+- **[Survey]** J. T. Moore. *The proper forcing axiom.* Proceedings of the International Congress of Mathematicians, Hyderabad 2010, Vol. II, 3–29. [DOI](https://doi.org/10.1142/9789814324359_0038)
+- **[Survey]** S. Todorcevic. *Partition Problems in Topology.* Contemporary Mathematics 84, American Mathematical Society, 1989. [DOI](https://doi.org/10.1090/conm/084)
+- **[Reference]** S. Shelah. *Proper and Improper Forcing*, 2nd ed. Perspectives in Mathematical Logic, Springer, 1998. [DOI](https://doi.org/10.1007/978-3-662-12831-2)
+- **[SOTA]** Osvaldo Guzmán, Stevo B. Todorčević. *The P-ideal dichotomy, Martin’s axiom and entangled sets.* 2024. — [DOI](https://doi.org/10.1007/s11856-024-2651-8)
+- **[SOTA]** Ben de Bondt. *Stationary set preserving forcing, side conditions and games.* 2024. — [DOI](https://doi.org/10.70675/96e48302z41c0z4326zb5acz52938e06ed0f)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Nevanlinna Theory Extensions"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Nevanlinna Theory Extensions
@@ -86,13 +87,15 @@ Proven (§4): untruncated SMT for $\mathbb{P}^n$ and hypersurfaces (Ru), truncat
 
 The precise missing step is a **multiplicity-preserving replacement for the Wronskian on an arbitrary projective variety**: a canonical section, of order $k$ bounded in terms of $\dim X$, whose vanishing divisor along $f$ dominates $\sum_j (N_{D_j}-N^{(1)}_{D_j})$. Equivalently: upgrade Ru–Vojta's $\mathrm{Nev}_{\mathrm{bir}}(D)$ inequality to a truncated form. In the arithmetic dictionary this is exactly the step from Schmidt's subspace theorem to $abc$, which is also open.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Ru–Vojta programme.** Ongoing refinement of the birational Nevanlinna constant to handle non-general-position divisors and subvarieties; extensions to the "Cartan-type" setting and to moving targets. Groups: Houston (Ru), Berkeley (Vojta), and collaborators in Shanghai and Taipei.
 - **Effective Kobayashi bounds.** Demailly's school (Grenoble), Brotbek (Strasbourg), Deng (Wuhan/CAS), Diverio (Rome), Merker (Orsay) push the degree threshold for hyperbolic generic hypersurfaces downward; current published thresholds remain super-exponential in $n$, and reaching a polynomial bound in $n$ is the stated near-term target *(frontier — verify)*.
 - **Foliation and Ahlfors-current methods.** McQuillan-style tautological inequalities applied to higher-dimensional foliations, with recent attention to singular holomorphic foliations on threefolds *(frontier — verify)*.
 - **Nevanlinna theory over non-archimedean and adelic bases**, and over Kähler and parabolic Riemann surfaces (Păun–Sibony's theory of currents on parabolic leaves), aiming at SMTs for maps from covers of $\mathbb{C}$.
 - **Higher-dimensional sources.** SMT for $f:\mathbb{C}^m\to X$ with $m>1$ and for meromorphic maps of finite growth index; degeneracy statements for such maps into semi-abelian varieties.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Guo et al. (2025) on *Vojta's abc conjecture for algebraic tori and applications over function fields* ([DOI](https://doi.org/10.1016/j.aim.2025.110358)); and Xie et al. (2026) on *Partial heights, entire curves, and the geometric Bombieri-Lang conjecture* ([DOI](https://doi.org/10.4310/acta.2026.v236.n2.n2)).
 
 ## 8. Future Work
 
@@ -121,6 +124,8 @@ The precise missing step is a **multiplicity-preserving replacement for the Wron
 - **[Survey]** J. Noguchi, J. Winkelmann. *Nevanlinna Theory in Several Complex Variables and Diophantine Approximation.* Grundlehren der mathematischen Wissenschaften 350, Springer, 2014. [DOI](https://doi.org/10.1007/978-4-431-54571-2)
 - **[Survey]** M. Ru. *Nevanlinna Theory and Its Relation to Diophantine Approximation.* 2nd ed., World Scientific, 2021. [DOI](https://doi.org/10.1142/12188)
 - **[Survey]** J.-P. Demailly. *Algebraic criteria for Kobayashi hyperbolic projective varieties and jet differentials.* Proceedings of Symposia in Pure Mathematics 62, AMS, 1997, 285–360. [DOI](https://doi.org/10.1090/pspum/062.2/1492539)
+- **[SOTA]** Ji Guo, Khoa D. Nguyen, et al.. *Vojta's abc conjecture for algebraic tori and applications over function fields.* 2025. — [DOI](https://doi.org/10.1016/j.aim.2025.110358)
+- **[SOTA]** Junyi Xie, Xinyi Yuan. *Partial heights, entire curves, and the geometric Bombieri-Lang conjecture.* 2026. — [DOI](https://doi.org/10.4310/acta.2026.v236.n2.n2)
 
 ## 10. Worked Example / Concrete Special Case
 

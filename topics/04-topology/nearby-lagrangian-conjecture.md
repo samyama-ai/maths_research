@@ -4,10 +4,11 @@ title: "Nearby Lagrangian Conjecture"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Nearby Lagrangian Conjecture
@@ -73,13 +74,15 @@ Proven: $\pi|_L$ is a simple homotopy equivalence, $\mu_L = 0$, and the stable G
 1. **From homotopy to diffeomorphism.** One needs $L \cong N$ as smooth manifolds, i.e. that the class of $\pi|_L$ in the smooth structure set $\mathcal{S}^{\mathrm{Diff}}(N)$ is trivial. Currently no symplectic invariant obstructs a nontrivial class.
 2. **From diffeomorphism to Hamiltonian isotopy.** Even given $L \cong N$ smoothly, one must construct the isotopy. The plausible route is: show $L$ admits a generating function quadratic at infinity (untwisted), then apply Viterbo's spectral-invariant uniqueness. Abouzaid–Courte–Guillermou–Kragh produce a *twisted* generating function; removing the twist — a stable-homotopy-theoretic $J$-homomorphism problem — is the concrete open barrier.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Twisted generating functions.** Abouzaid–Courte–Guillermou–Kragh (arXiv:2011.13178) show every nearby Lagrangian admits a twisted generating function, recovering and strengthening the Gauss-map results. Work on untwisting via $J$-homomorphism vanishing is the most direct current attack. *(frontier — verify)*
 - **Microlocal sheaves.** Guillermou's programme (sheaf quantization of exact Lagrangians, *Astérisque*-length monograph, arXiv:1905.07341) plus Jin's "Microlocal sheaf categories and the $J$-homomorphism" (arXiv:2004.14270) recast the remaining obstruction as a question about $\mathrm{Pic}$-valued local systems and $U/O$-classifying maps. Groups: IMJ-PRG/Paris-Saclay (Guillermou, Viterbo, Courte), Northwestern (Nadler, Jin).
 - **Stable homotopy / Floer homotopy.** Kragh (Copenhagen/Oslo) and Abouzaid (Stanford) continue Viterbo-transfer-of-spectra methods; the target is spectral refinement of the structure-set obstruction.
 - **Low dimensions and holomorphic curves.** Dimitroglou Rizell, Evans, Hind and collaborators pursue $n=3$ cases ($T^*S^3$, $T^*T^3$) with neck-stretching and SFT. No $n=3$ case is closed. *(frontier — verify)*
 - **Arborealization.** Álvarez-Gavela–Eliashberg–Nadler's normal forms for Lagrangian skeleta feed combinatorial models of $\mathcal{F}(T^*N)$ that may make isotopy statements accessible. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Jin et al. (2024) on *Brane structures in microlocal sheaf theory* ([DOI](https://doi.org/10.1112/topo.12325)); and Asano et al. (2024) on *Completeness of derived interleaving distances and sheaf quantization of non-smooth objects* ([DOI](https://doi.org/10.1007/s00208-024-02815-x)).
 
 ## 8. Future Work
 
@@ -101,13 +104,15 @@ Proven: $\pi|_L$ is a simple homotopy equivalence, $\mu_L = 0$, and the stable G
 - **[Milestone]** M. Abouzaid. *Nearby Lagrangians with vanishing Maslov class are homotopy equivalent to the zero section.* Inventiones Mathematicae 189 (2012), 251–313.
 - **[Milestone]** M. Abouzaid. *Framed bordism and Lagrangian embeddings of exact Lagrangian spheres.* Annals of Mathematics 175 (2012), 71–185.
 - **[Milestone]** T. Kragh. *Parametrized ring-spectra and the nearby Lagrangian conjecture* (with an appendix by M. Abouzaid). Geometry & Topology 17 (2013), 639–731. [DOI](https://doi.org/10.2140/gt.2013.17.639)
-- **[SOTA]** M. Abouzaid, T. Kragh. *On the immersion classes of nearby Lagrangians.* Journal of Topology 9 (2016), 232–244.
+- **[SOTA]** M. Abouzaid, T. Kragh. *On the immersion classes of nearby Lagrangians.* Journal of Topology 9 (2016), 232–244. [DOI](https://doi.org/10.1112/jtopol/jtv041)
 - **[SOTA]** M. Abouzaid, T. Kragh. *Simple homotopy equivalence of nearby Lagrangians.* Acta Mathematica 220 (2018), 207–237. [DOI](https://doi.org/10.4310/acta.2018.v220.n2.a1)
 - **[SOTA]** G. Dimitroglou Rizell, E. Goodman, A. Ivrii. *Lagrangian isotopy of tori in $S^2\times S^2$ and $\mathbb{CP}^2$.* Geometric and Functional Analysis 26 (2016), 1297–1358.
 - **[SOTA]** T. Ekholm, T. Kragh, I. Smith. *Lagrangian exotic spheres.* Journal of Topology and Analysis 8 (2016), 375–397. [DOI](https://doi.org/10.1142/s1793525316500199)
 - **[Frontier]** M. Abouzaid, S. Courte, S. Guillermou, T. Kragh. *Twisted generating functions and the nearby Lagrangian conjecture.* arXiv:2011.13178, 2020.
-- **[Survey]** S. Guillermou. *Sheaves and symplectic geometry of cotangent bundles.* arXiv:1905.07341, 2019.
+- **[Survey]** S. Guillermou. *Sheaves and symplectic geometry of cotangent bundles.* arXiv:1905.07341, 2019. [DOI](https://doi.org/10.24033/ast.1199)
 - **[Survey]** S. Guillermou, M. Kashiwara, P. Schapira. *Sheaf quantization of Hamiltonian isotopies and applications to nondisplaceability problems.* Duke Mathematical Journal 161 (2012), 201–245. [DOI](https://doi.org/10.1215/00127094-1507367)
+- **[SOTA]** Xin Jin, David Treumann. *Brane structures in microlocal sheaf theory.* 2024. — [DOI](https://doi.org/10.1112/topo.12325)
+- **[SOTA]** Tomohiro Asano, Yuichi Ike. *Completeness of derived interleaving distances and sheaf quantization of non-smooth objects.* 2024. — [DOI](https://doi.org/10.1007/s00208-024-02815-x)
 
 ## 10. Worked Example / Concrete Special Case
 

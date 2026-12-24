@@ -4,10 +4,11 @@ title: "Nonlinear Wave Supercritical Regularity"
 topic: 06-pdes
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Global Regularity for Energy-Supercritical Defocusing Nonlinear Wave Equations
@@ -88,13 +89,15 @@ Everything hinges on one implication:
 $$T_{\max}<\infty \ \Longrightarrow\ \limsup_{t\uparrow T_{\max}}\big\|(u,\partial_t u)(t)\big\|_{\dot H^{s_c}\times\dot H^{s_c-1}}=\infty ?$$
 Killip–Visan proved the contrapositive is *sufficient*; the missing step is the **a priori bound**. Concretely, one needs a quantity $Q(u)$ that (a) is controlled by the smooth data, and (b) dominates $\|u(t)\|_{\dot H^{s_c}}$, or an "almost-conservation"/$I$-method-type propagation of a supercritical quantity upward through frequencies. No such $Q$ is known, and Tao's system shows that $Q$ cannot be built from energy + Morawetz + locality alone. Alternatively, the gap is closed from the other side by exhibiting a genuinely scalar, defocusing, finite-time singular solution — the MRRS spectral/self-similar route, not yet realised for $\Box$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Self-similar/implosion transfer.** Groups extending the Merle–Raphaël–Rodnianski–Szeftel front-compression method from NLS and compressible Euler to hyperbolic scalar equations; the obstruction is that the wave operator has no analogue of the NLS phase/modulus decomposition. *(frontier — verify)*
 - **Conditional theory sharpening.** Killip, Visan, Bulut, Dodson and collaborators refine the scattering-under-a-priori-bound statements to weaker norms ($L^\infty_t L^{d(p-1)/2}_x$-type) and to non-radial higher dimensions.
 - **Soliton resolution.** Duyckaerts–Kenig–Merle (radial energy-critical, all odd $d$, Acta 2023) and its non-radial extensions supply the rigidity technology that a supercritical proof would need to imitate.
 - **Numerical/spectral hunting for unstable blowup profiles** for $d=3$, $p=7$ and for supercritical wave maps (Bizoń, Biernat, Glogić, Schörkhuber), using stability analysis of self-similar solutions in similarity variables. *(frontier — verify)*
 - **Randomised data.** Almost-sure global well-posedness below the critical regularity (Burq–Tzvetkov programme) extended to supercritical exponents, giving generic-in-measure statements rather than deterministic ones.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Shao et al. (2025) on *On blow-up for the supercritical defocusing nonlinear wave equation* ([DOI](https://doi.org/10.1017/fmp.2025.7)); and Li et al. (2024) on *Explicit formula of radiation fields of free waves with applications on channel of energy* ([DOI](https://doi.org/10.2140/apde.2024.17.723)).
 
 ## 8. Future Work
 
@@ -109,16 +112,18 @@ Killip–Visan proved the contrapositive is *sufficient*; the missing step is th
 - **[Foundational]** M. Struwe. *Globally regular solutions to the $u^5$ Klein–Gordon equation.* Annali della Scuola Normale Superiore di Pisa, Cl. Sci. (4) 15 (1988), 495–513.
 - **[Foundational]** M. Grillakis. *Regularity and asymptotic behaviour of the wave equation with a critical nonlinearity.* Annals of Mathematics 132 (1990), 485–509.
 - **[Foundational]** J. Shatah, M. Struwe. *Well-posedness in the energy space for semilinear wave equations with critical growth.* International Mathematics Research Notices 1994, no. 7, 303–309.
-- **[Foundational]** H. Lindblad, C. D. Sogge. *On existence and scattering with minimal regularity for semilinear wave equations.* Journal of Functional Analysis 130 (1995), 357–426.
+- **[Foundational]** H. Lindblad, C. D. Sogge. *On existence and scattering with minimal regularity for semilinear wave equations.* Journal of Functional Analysis 130 (1995), 357–426. [DOI](https://doi.org/10.1006/jfan.1995.1075)
 - **[SOTA]** T. Tao. *Global regularity for a logarithmically supercritical defocusing nonlinear wave equation for spherically symmetric data.* Journal of Hyperbolic Differential Equations 4 (2007), 259–265.
-- **[SOTA]** R. Killip, M. Visan. *The defocusing energy-supercritical nonlinear wave equation in three space dimensions.* Transactions of the American Mathematical Society 363 (2011), 3893–3934.
+- **[SOTA]** R. Killip, M. Visan. *The defocusing energy-supercritical nonlinear wave equation in three space dimensions.* Transactions of the American Mathematical Society 363 (2011), 3893–3934. [DOI](https://doi.org/10.1090/s0002-9947-2011-05400-0)
 - **[SOTA]** R. Killip, M. Visan. *The radial defocusing energy-supercritical nonlinear wave equation in all space dimensions.* Proceedings of the American Mathematical Society 139 (2011), 1805–1817.
 - **[SOTA]** T. Tao. *Finite time blowup for a supercritical defocusing nonlinear wave system.* Analysis & PDE 9 (2016), 1999–2030.
 - **[SOTA]** F. Merle, P. Raphaël, I. Rodnianski, J. Szeftel. *On blow up for the energy super critical defocusing nonlinear Schrödinger equations.* Inventiones Mathematicae 227 (2022), 247–413.
-- **[SOTA]** C. Kenig, F. Merle. *Global well-posedness, scattering and blow-up for the energy-critical focusing non-linear wave equation.* Acta Mathematica 201 (2008), 147–212.
-- **[SOTA]** T. Duyckaerts, C. Kenig, F. Merle. *Soliton resolution for the radial critical wave equation in all odd space dimensions.* Acta Mathematica 230 (2023), 1–92.
+- **[SOTA]** C. Kenig, F. Merle. *Global well-posedness, scattering and blow-up for the energy-critical focusing non-linear wave equation.* Acta Mathematica 201 (2008), 147–212. [DOI](https://doi.org/10.1007/s11511-008-0031-6)
+- **[SOTA]** T. Duyckaerts, C. Kenig, F. Merle. *Soliton resolution for the radial critical wave equation in all odd space dimensions.* Acta Mathematica 230 (2023), 1–92. [DOI](https://doi.org/10.4310/acta.2023.v230.n1.a1)
 - **[Survey]** T. Tao. *Nonlinear Dispersive Equations: Local and Global Analysis.* CBMS Regional Conference Series in Mathematics 106, American Mathematical Society, 2006.
-- **[Survey]** C. Kenig. *Lectures on the Energy Critical Nonlinear Wave Equation.* CBMS Regional Conference Series in Mathematics 122, American Mathematical Society, 2015.
+- **[Survey]** C. Kenig. *Lectures on the Energy Critical Nonlinear Wave Equation.* CBMS Regional Conference Series in Mathematics 122, American Mathematical Society, 2015. [DOI](https://doi.org/10.1090/cbms/122)
+- **[SOTA]** Feng Shao, Dongyi Wei, Zhifei Zhang. *On blow-up for the supercritical defocusing nonlinear wave equation.* 2025. — [DOI](https://doi.org/10.1017/fmp.2025.7)
+- **[SOTA]** Liang Li, Ruipeng Shen, Lijuan Wei. *Explicit formula of radiation fields of free waves with applications on channel of energy.* 2024. — [DOI](https://doi.org/10.2140/apde.2024.17.723)
 
 ## 10. Worked Example / Concrete Special Case
 

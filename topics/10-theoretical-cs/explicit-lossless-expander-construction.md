@@ -4,10 +4,11 @@ title: "Explicit Constructions of Optimal Lossless Expanders"
 topic: 10-theoretical-cs
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Explicit Constructions of Optimal Lossless Expanders
@@ -96,12 +97,14 @@ $$\text{Optimum: } D = \Theta\!\left(\tfrac{\log(N/K)}{\epsilon}\right),\; M = \
 
 The precise missing step: a *composition or algebraic mechanism whose expansion loss is additive in $\epsilon$ rather than multiplicative across levels*, or a list-decodable code family with list size $O(1/\epsilon)$ at rate matching the optimal condenser output length. Equivalently: derandomize the union bound over $\binom{N}{K}$ sets using $O(\log(N/K)/\epsilon)$ bits of "seed" per vertex.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **New combinatorial routes.** Golowich's SODA 2024 construction is being extended toward smaller $\epsilon$-dependence and to the two-sided setting; groups at MIT, Berkeley/Simons, and CMU are active *(frontier — verify)*.
 - **Lossless vertex expanders in the regular setting.** Hsieh–Lin–Mohanty–O'Donnell–Zhang (2025) report explicit $d$-regular graphs with vertex expansion $(1-\epsilon)d$ on small sets, using free-group/tensoring constructions with non-spectral analysis; this is the first credible circumvention of the Kahale barrier for explicit families *(frontier — verify)*.
 - **Quantum LDPC feedback.** Good qLDPC codes (Panteleev–Kalachev, Dinur–Evra–Livne–Lubotzky–Mohanty) have imported product/HDX tools; researchers are testing whether the same products yield losslessness.
 - **Condenser side.** Improved seeded condensers with entropy loss $O(\log(1/\epsilon))$ and near-optimal output length remain the cleanest formulation of the open problem in the pseudorandomness community (Vadhan's monograph, Open Problem list).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hsieh et al. (2025) on *Explicit Lossless Vertex Expanders* ([DOI](https://doi.org/10.1109/focs63196.2025.00046)).
 
 ## 8. Future Work
 
@@ -113,18 +116,19 @@ The precise missing step: a *composition or algebraic mechanism whose expansion 
 
 ## 9. Key References
 
-- **[Foundational]** M. Capalbo, O. Reingold, S. Vadhan, A. Wigderson. *Randomness Conductors and Constant-Degree Lossless Expanders.* STOC 2002, pp. 659–668.
-- **[Foundational]** N. Kahale. *Eigenvalues and Expansion of Regular Graphs.* Journal of the ACM 42(5):1091–1106, 1995.
-- **[Foundational]** M. Sipser, D. Spielman. *Expander Codes.* IEEE Transactions on Information Theory 42(6):1710–1722, 1996.
-- **[Foundational]** J. Radhakrishnan, A. Ta-Shma. *Bounds for Dispersers, Extractors, and Depth-Two Superconcentrators.* SIAM Journal on Discrete Mathematics 13(1):2–24, 2000.
-- **[SOTA]** V. Guruswami, C. Umans, S. Vadhan. *Unbalanced Expanders and Randomness Extractors from Parvaresh–Vardy Codes.* Journal of the ACM 56(4):20, 2009.
-- **[SOTA]** A. Ta-Shma, C. Umans, D. Zuckerman. *Lossless Condensers, Unbalanced Expanders, and Extractors.* Combinatorica 27(2):213–240, 2007.
-- **[SOTA / Recent]** L. Golowich. *New Explicit Constant-Degree Lossless Expanders.* SODA 2024.
-- **[SOTA / Recent]** J.-T. Hsieh, T. McKenzie, S. Mohanty, P. Paredes. *Explicit Two-Sided Unique-Neighbor Expanders.* STOC 2024.
-- **[Recent]** N. Alon, M. Capalbo. *Explicit Unique-Neighbor Expanders.* FOCS 2002.
-- **[Survey]** S. Hoory, N. Linial, A. Wigderson. *Expander Graphs and Their Applications.* Bulletin of the AMS 43(4):439–561, 2006.
+- **[Foundational]** M. Capalbo, O. Reingold, S. Vadhan, A. Wigderson. *Randomness Conductors and Constant-Degree Lossless Expanders.* STOC 2002, pp. 659–668. [DOI](https://doi.org/10.1145/509907.510003)
+- **[Foundational]** N. Kahale. *Eigenvalues and Expansion of Regular Graphs.* Journal of the ACM 42(5):1091–1106, 1995. [DOI](https://doi.org/10.1145/210118.210136)
+- **[Foundational]** M. Sipser, D. Spielman. *Expander Codes.* IEEE Transactions on Information Theory 42(6):1710–1722, 1996. [DOI](https://doi.org/10.1109/18.556667)
+- **[Foundational]** J. Radhakrishnan, A. Ta-Shma. *Bounds for Dispersers, Extractors, and Depth-Two Superconcentrators.* SIAM Journal on Discrete Mathematics 13(1):2–24, 2000. [DOI](https://doi.org/10.1137/s0895480197329508)
+- **[SOTA]** V. Guruswami, C. Umans, S. Vadhan. *Unbalanced Expanders and Randomness Extractors from Parvaresh–Vardy Codes.* Journal of the ACM 56(4):20, 2009. [DOI](https://doi.org/10.1145/1538902.1538904)
+- **[SOTA]** A. Ta-Shma, C. Umans, D. Zuckerman. *Lossless Condensers, Unbalanced Expanders, and Extractors.* Combinatorica 27(2):213–240, 2007. [DOI](https://doi.org/10.1007/s00493-007-0053-2)
+- **[SOTA / Recent]** L. Golowich. *New Explicit Constant-Degree Lossless Expanders.* SODA 2024. [DOI](https://doi.org/10.1137/1.9781611977912.177)
+- **[SOTA / Recent]** J.-T. Hsieh, T. McKenzie, S. Mohanty, P. Paredes. *Explicit Two-Sided Unique-Neighbor Expanders.* STOC 2024. [DOI](https://doi.org/10.1145/3618260.3649705)
+- **[Recent]** N. Alon, M. Capalbo. *Explicit Unique-Neighbor Expanders.* FOCS 2002. [DOI](https://doi.org/10.1109/sfcs.2002.1181884)
+- **[Survey]** S. Hoory, N. Linial, A. Wigderson. *Expander Graphs and Their Applications.* Bulletin of the AMS 43(4):439–561, 2006. [DOI](https://doi.org/10.1090/s0273-0979-06-01126-8)
 - **[Survey]** S. Vadhan. *Pseudorandomness.* Foundations and Trends in Theoretical Computer Science, 2012.
-- **[Context]** O. Reingold, S. Vadhan, A. Wigderson. *Entropy Waves, the Zig-Zag Graph Product, and New Constant-Degree Expanders.* Annals of Mathematics 155(1):157–187, 2002.
+- **[Context]** O. Reingold, S. Vadhan, A. Wigderson. *Entropy Waves, the Zig-Zag Graph Product, and New Constant-Degree Expanders.* Annals of Mathematics 155(1):157–187, 2002. [DOI](https://doi.org/10.2307/3062153)
+- **[SOTA]** Jun-Ting Hsieh, Alexander Lubotzky, et al.. *Explicit Lossless Vertex Expanders.* 2025. — [DOI](https://doi.org/10.1109/focs63196.2025.00046)
 
 ## 10. Worked Example / Concrete Special Case
 

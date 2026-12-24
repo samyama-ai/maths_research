@@ -4,10 +4,11 @@ title: "Tait Alternating Knot Conjecture"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Tait Alternating Knot Conjecture
@@ -89,13 +90,15 @@ Tait's own three conjectures have no remaining gap. The residual programme is th
 2. **Beyond adequacy.** For a general knot $\operatorname{span}V_K\le c(K)$, but the deficit $c(K)-\operatorname{span}V_K$ is unbounded (e.g. knots with trivial Jones polynomial are not known to exist, but $(p,q)$-torus knots already have span far below $c$). Bridging requires a lower bound for $c$ from Khovanov or knot-Floer homology with controlled loss; current results (Turaev genus bounds, the Khovanov width inequality $w_{Kh}(K)\le g_T(K)+2$) lose too much.
 3. **Effectiveness of Greene–Howie.** The characterisations are existential over spanning surfaces; converting them into a polynomial-time recognition algorithm for alternation is open.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Definite-surface methods.** Greene's programme (Boston College) continues into lattice-embedding characterisations of alternating and of definite 4-manifolds; extensions to alternating links in thickened surfaces and to *checkerboard-definite* links are active.
 - **Alternating distance.** Groups at Boise State, Bryn Mawr and Trinity College Dublin (Lowrance, Kalfagianni, Champanerkar–Kofman) study alternation number, dealternating number and Turaev genus, and the inequalities among them; several remain conjecturally sharp. *(frontier — verify)*
 - **Recognition complexity.** Lackenby's line of work (Oxford) on knot-problem complexity — unknot recognition in $\mathsf{NP}\cap\mathsf{co\text{-}NP}$, and alternating-link recognition — is being pushed toward certified polynomial-time recognition of alternating diagrams. *(frontier — verify)*
 - **Virtual and surface-alternating links.** Boden, Karimi and collaborators extend Tait-type minimality and flyping to alternating links in thickened surfaces and to virtual knots, where a Kauffman-bracket span theorem holds with genus corrections. *(frontier — verify)*
 - **Categorified obstructions to additivity.** Attempts to build an additive lower bound for $c$ from Khovanov homology's thickness or from the HOMFLY homology's Poincaré polynomial remain the main hope for the crossing-number additivity conjecture.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Prisa et al. (2026) on *Turk’s head knots and links: A survey* ([DOI](https://doi.org/10.1016/j.exmath.2026.125777)); and Shimizu et al. (2026) on *A note on the unknotting number and the region unknotting number of weaving knots* ([DOI](https://doi.org/10.32917/h2024018)).
 
 ## 8. Future Work
 
@@ -118,9 +121,11 @@ Tait's own three conjectures have no remaining gap. The residual programme is th
 - **[SOTA / Recent]** J. Howie. *A characterisation of alternating knot exteriors.* Geometry & Topology 21 (2017), 2353–2371. [DOI](https://doi.org/10.2140/gt.2017.21.2353)
 - **[SOTA / Recent]** M. Lackenby. *The crossing number of composite knots.* Journal of Topology 2 (2009), 747–768. [DOI](https://doi.org/10.1112/jtopol/jtp028)
 - **[SOTA / Recent]** J. Hoste, M. Thistlethwaite, J. Weeks. *The first 1,701,936 knots.* The Mathematical Intelligencer 20 (1998), 33–48.
-- **[Survey]** W. B. R. Lickorish. *An Introduction to Knot Theory.* Graduate Texts in Mathematics 175, Springer, 1997.
+- **[Survey]** W. B. R. Lickorish. *An Introduction to Knot Theory.* Graduate Texts in Mathematics 175, Springer, 1997. [DOI](https://doi.org/10.1007/978-1-4612-0691-0)
 - **[Survey]** C. C. Adams. *The Knot Book.* W. H. Freeman, 1994; reprint AMS, 2004.
 - **[Survey]** A. Champanerkar, I. Kofman. *A survey on the Turaev genus of knots.* Acta Mathematica Vietnamica 39 (2014), 497–514. [DOI](https://doi.org/10.1007/s40306-014-0083-y)
+- **[SOTA]** Alessio Di Prisa, Oğuz Şavk. *Turk’s head knots and links: A survey.* 2026. — [DOI](https://doi.org/10.1016/j.exmath.2026.125777)
+- **[SOTA]** Ayaka Shimizu, Amrendra Gill, Sahil Joshi. *A note on the unknotting number and the region unknotting number of weaving knots.* 2026. — [DOI](https://doi.org/10.32917/h2024018)
 
 ## 10. Worked Example / Concrete Special Case
 

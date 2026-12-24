@@ -4,10 +4,11 @@ title: "Parabolic Anderson Model Intermittency Exponents"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Parabolic Anderson Model Intermittency Exponents
@@ -114,21 +115,21 @@ Not proven, and the precise boundary:
 
 ## 9. Key References
 
-- **[Foundational]** R. Carmona, S. A. Molchanov. *Parabolic Anderson Problem and Intermittency.* Memoirs of the American Mathematical Society 518, AMS, 1994.
+- **[Foundational]** R. Carmona, S. A. Molchanov. *Parabolic Anderson Problem and Intermittency.* Memoirs of the American Mathematical Society 518, AMS, 1994. [DOI](https://doi.org/10.1090/memo/0518)
 - **[Foundational]** J. Gärtner, S. A. Molchanov. *Parabolic problems for the Anderson model I. Intermittency and related topics.* Communications in Mathematical Physics 132, 1990.
-- **[Foundational]** J. Gärtner, S. A. Molchanov. *Parabolic problems for the Anderson model II. Second-order asymptotics and structure of high peaks.* Probability Theory and Related Fields 111, 1998.
-- **[Foundational]** L. Bertini, N. Cancrini. *The stochastic heat equation: Feynman–Kac formula and intermittence.* Journal of Statistical Physics 78, 1995.
+- **[Foundational]** J. Gärtner, S. A. Molchanov. *Parabolic problems for the Anderson model II. Second-order asymptotics and structure of high peaks.* Probability Theory and Related Fields 111, 1998. [DOI](https://doi.org/10.1007/s004400050161)
+- **[Foundational]** L. Bertini, N. Cancrini. *The stochastic heat equation: Feynman–Kac formula and intermittence.* Journal of Statistical Physics 78, 1995. [DOI](https://doi.org/10.1007/bf02180136)
 - **[SOTA]** X. Chen. *Precise intermittency for the parabolic Anderson equation with an $(1+1)$-dimensional time–space white noise.* Annales de l'Institut Henri Poincaré (B) 51, 2015.
-- **[SOTA]** R. van der Hofstad, W. König, P. Mörters. *The universality classes in the parabolic Anderson model.* Communications in Mathematical Physics 267, 2006.
-- **[SOTA]** W. König, H. Lacoin, P. Mörters, N. Sidorova. *A two cities theorem for the parabolic Anderson model.* Annals of Probability 37, 2009.
-- **[SOTA]** M. Hairer. *A theory of regularity structures.* Inventiones Mathematicae 198, 2014.
-- **[SOTA]** M. Foondun, D. Khoshnevisan. *Intermittence and nonlinear parabolic stochastic partial differential equations.* Electronic Journal of Probability 14, 2009.
-- **[Survey]** W. König. *The Parabolic Anderson Model: Random Walk in Random Potential.* Birkhäuser (Pathways in Mathematics), 2016.
-- **[Survey]** J. Gärtner, W. König. *The parabolic Anderson model.* In: Interacting Stochastic Systems, Springer, 2005.
+- **[SOTA]** R. van der Hofstad, W. König, P. Mörters. *The universality classes in the parabolic Anderson model.* Communications in Mathematical Physics 267, 2006. [DOI](https://doi.org/10.1007/s00220-006-0075-4)
+- **[SOTA]** W. König, H. Lacoin, P. Mörters, N. Sidorova. *A two cities theorem for the parabolic Anderson model.* Annals of Probability 37, 2009. [DOI](https://doi.org/10.1214/08-aop405)
+- **[SOTA]** M. Hairer. *A theory of regularity structures.* Inventiones Mathematicae 198, 2014. [DOI](https://doi.org/10.1007/s00222-014-0505-4)
+- **[SOTA]** M. Foondun, D. Khoshnevisan. *Intermittence and nonlinear parabolic stochastic partial differential equations.* Electronic Journal of Probability 14, 2009. [DOI](https://doi.org/10.1214/ejp.v14-614)
+- **[Survey]** W. König. *The Parabolic Anderson Model: Random Walk in Random Potential.* Birkhäuser (Pathways in Mathematics), 2016. [DOI](https://doi.org/10.1007/978-3-319-33596-4)
+- **[Survey]** J. Gärtner, W. König. *The parabolic Anderson model.* In: Interacting Stochastic Systems, Springer, 2005. [DOI](https://doi.org/10.1007/3-540-27110-4_8)
 - **[Survey]** X. Chen. *Random Walk Intersections: Large Deviations and Related Topics.* Mathematical Surveys and Monographs 157, AMS, 2010.
 - **[Related]** M. Cranston, T. S. Mountford, T. Shiga. *Lyapunov exponents for the parabolic Anderson model.* Acta Mathematica Universitatis Comenianae 71, 2002.
-- **[Related]** M. Biskup, W. König. *Long-time tails in the parabolic Anderson model with bounded potential.* Annals of Probability 29, 2001.
-- **[Related]** M. Ortgiese, M. I. Roberts. *Intermittency for branching random walk in Pareto environment.* Annals of Probability 44, 2016.
+- **[Related]** M. Biskup, W. König. *Long-time tails in the parabolic Anderson model with bounded potential.* Annals of Probability 29, 2001. [DOI](https://doi.org/10.1214/aop/1008956688)
+- **[Related]** M. Ortgiese, M. I. Roberts. *Intermittency for branching random walk in Pareto environment.* Annals of Probability 44, 2016. [DOI](https://doi.org/10.1214/15-aop1021)
 
 ## 10. Worked Example / Concrete Special Case
 

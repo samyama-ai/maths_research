@@ -4,10 +4,11 @@ title: "Marstrand Projection Generalizations"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Marstrand Projection Generalizations
@@ -90,13 +91,15 @@ The plane is closed. The gap is everything above it and off it:
 2. **Restricted families beyond curves in $\mathbb{R}^3$.** No general theorem for $m$-dimensional nondegenerate submanifolds of $G(n,k)$; even the correct nondegeneracy condition is conjectural (Fässler–Orponen).
 3. **Sharpness examples.** In several regimes it is not known whether the conjectured bound or the known bound is the truth, because no construction matches either.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Ren–Wang program.** Ren and Wang's Furstenberg resolution has been absorbed into a general "$\delta$-discretized projection" toolkit; extensions to $G(n,1)$ and to $\mathbb{C}^2$ are being pursued. *(frontier — verify)*
 - **Higher-rank Furstenberg.** Work of Zahl, Bruce–Ren, and Orponen's group on $(s,t)$-Furstenberg problems for $k$-planes in $\mathbb{R}^n$; partial results in $G(3,2)$. *(frontier — verify)*
 - **Decoupling-driven restricted projections.** Gan, Guth, Maldague and collaborators push cone/ moment-curve decoupling to restricted families in $\mathbb{R}^4$ and higher. *(frontier — verify)*
 - **Institutions.** Jyväskylä/Helsinki (Orponen, Mattila school), MIT (Guth, Wang), UBC (Pramanik, Zahl), UT Austin/Bar-Ilan (Shmerkin, Hochman).
 - **Applications** to the Falconer distance-set problem, Erdős-type incidence problems, and the continuum Beck theorem drive much of the current activity.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Orponen et al. (2026) on *Projections, Furstenberg sets, and the 𝐴𝐵𝐶 sum-product problem* ([DOI](https://doi.org/10.1090/jams/1073)); and Gan et al. (2024) on *A restricted projection problem for fractal sets in \mathbb{R}^n* ([DOI](https://doi.org/10.4310/cjm.240930233934)).
 
 ## 8. Future Work
 
@@ -109,7 +112,7 @@ The plane is closed. The gap is everything above it and off it:
 ## 9. Key References
 
 - **[Foundational]** J. M. Marstrand. *Some fundamental geometrical properties of plane sets of fractional dimensions.* Proc. London Math. Soc. (3) **4** (1954), 257–302. [DOI](https://doi.org/10.1112/plms/s3-4.1.257)
-- **[Foundational]** R. Kaufman. *On Hausdorff dimension of projections.* Mathematika **15** (1968), 153–155.
+- **[Foundational]** R. Kaufman. *On Hausdorff dimension of projections.* Mathematika **15** (1968), 153–155. [DOI](https://doi.org/10.1112/s0025579300002503)
 - **[Foundational]** P. Mattila. *Hausdorff dimension, orthogonal projections and intersections with planes.* Ann. Acad. Sci. Fenn. Ser. A I Math. **1** (1975), 227–244. [DOI](https://doi.org/10.5186/aasfm.1975.0110)
 - **[Foundational]** K. J. Falconer. *Hausdorff dimension and the exceptional set of projections.* Mathematika **29** (1982), 109–115. [DOI](https://doi.org/10.1112/s0025579300012201)
 - **[Structural]** Y. Peres, W. Schlag. *Smoothness of projections, Bernoulli convolutions, and the dimension of exceptions.* Duke Math. J. **102** (2000), 193–251. [DOI](https://doi.org/10.1215/s0012-7094-00-10222-0)
@@ -117,13 +120,15 @@ The plane is closed. The gap is everything above it and off it:
 - **[Structural]** M. Hochman, P. Shmerkin. *Local entropy averages and projections of fractal measures.* Ann. of Math. **175** (2012), 1001–1059. [DOI](https://doi.org/10.4007/annals.2012.175.3.1)
 - **[SOTA]** K. Ren, H. Wang. *Furstenberg sets estimate in the plane.* arXiv:2308.08819 (2023).
 - **[SOTA]** T. Orponen, P. Shmerkin, H. Wang. *Kaufman and Falconer estimates for radial projections and a continuum version of Beck's theorem.* Geom. Funct. Anal. (2024); arXiv:2209.00348. [DOI](https://doi.org/10.1007/s00039-024-00660-3)
-- **[SOTA]** S. Gan, S. Guo, L. Guth, T. L. J. Harris, D. Maldague, H. Wang. *On restricted projections to planes in $\mathbb{R}^3$.* arXiv:2207.13844 (2022).
-- **[SOTA]** M. Pramanik, T. Yang, J. Zahl. *A Furstenberg-type problem for circles, and a Kaufman-type restricted projection theorem in $\mathbb{R}^3$.* arXiv:2207.02259 (2022).
+- **[SOTA]** S. Gan, S. Guo, L. Guth, T. L. J. Harris, D. Maldague, H. Wang. *On restricted projections to planes in $\mathbb{R}^3$.* arXiv:2207.13844 (2022). [DOI](https://doi.org/10.1353/ajm.2026.a997135)
+- **[SOTA]** M. Pramanik, T. Yang, J. Zahl. *A Furstenberg-type problem for circles, and a Kaufman-type restricted projection theorem in $\mathbb{R}^3$.* arXiv:2207.02259 (2022). [DOI](https://doi.org/10.1353/ajm.2026.a1009268)
 - **[Related]** Z. Balogh, K. Fässler, P. Mattila, J. Tyson. *Projection and slicing theorems in Heisenberg groups.* Adv. Math. **231** (2012), 569–604. [DOI](https://doi.org/10.1016/j.aim.2012.03.037)
 - **[Related]** K. Falconer, J. Howroyd. *Projection theorems for box and packing dimensions.* Math. Proc. Cambridge Philos. Soc. **119** (1996), 287–295. [DOI](https://doi.org/10.1017/s0305004100074168)
 - **[Related]** R. Kenyon. *Projecting the one-dimensional Sierpinski gasket.* Israel J. Math. **97** (1997), 221–238. [DOI](https://doi.org/10.1007/bf02774038)
-- **[Survey]** P. Mattila. *Fourier Analysis and Hausdorff Dimension.* Cambridge University Press, 2015.
+- **[Survey]** P. Mattila. *Fourier Analysis and Hausdorff Dimension.* Cambridge University Press, 2015. [DOI](https://doi.org/10.1017/cbo9781316227619)
 - **[Survey]** K. Falconer, J. Fraser, X. Jin. *Sixty years of fractal projections.* In *Fractal Geometry and Stochastics V*, Birkhäuser, 2015, 3–25. [DOI](https://doi.org/10.1007/978-3-319-18660-3_1)
+- **[SOTA]** Tuomas Orponen, Pablo Shmerkin. *Projections, Furstenberg sets, and the 𝐴𝐵𝐶 sum-product problem.* 2026. — [DOI](https://doi.org/10.1090/jams/1073)
+- **[SOTA]** Shengwen Gan, Shaoming Guo, Hong Wang. *A restricted projection problem for fractal sets in \mathbb{R}^n.* 2024. — [DOI](https://doi.org/10.4310/cjm.240930233934)
 
 ## 10. Worked Example / Concrete Special Case
 

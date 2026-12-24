@@ -4,10 +4,11 @@ title: "Alspach's Conjecture"
 topic: 07-combinatorics
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Alspach's Conjecture
@@ -118,15 +119,15 @@ For the original conjecture there is no remaining gap: the necessary counting co
 - **[Foundational]** B. Alspach. *Research Problems, Problem 3.* Discrete Mathematics **36** (1981), 333.
 - **[Foundational]** T. P. Kirkman. *On a problem in combinations.* Cambridge and Dublin Mathematical Journal **2** (1847), 191–204.
 - **[Partial]** B. Alspach and H. Gavlas. *Cycle decompositions of $K_n$ and $K_n - I$.* Journal of Combinatorial Theory, Series B **81** (2001), 77–99.
-- **[Partial]** M. Šajna. *Cycle decompositions III: complete graphs and fixed length cycles.* Journal of Combinatorial Designs **10** (2002), 27–78.
-- **[Partial]** B. Alspach, H. Gavlas, M. Šajna and H. Vanden Eynden. *Cycle decompositions IV: complete directed graphs and fixed length directed cycles.* Journal of Combinatorial Theory, Series A **103** (2003), 165–208.
-- **[Partial]** D. Bryant and D. Horsley. *Decompositions of complete graphs into long cycles.* Bulletin of the London Mathematical Society **41** (2009), 927–934.
-- **[Partial]** D. Bryant and D. Horsley. *An asymptotic solution to the cycle decomposition problem for complete graphs.* Journal of Combinatorial Theory, Series A **117** (2010), 1258–1284.
+- **[Partial]** M. Šajna. *Cycle decompositions III: complete graphs and fixed length cycles.* Journal of Combinatorial Designs **10** (2002), 27–78. [DOI](https://doi.org/10.1002/jcd.1027)
+- **[Partial]** B. Alspach, H. Gavlas, M. Šajna and H. Vanden Eynden. *Cycle decompositions IV: complete directed graphs and fixed length directed cycles.* Journal of Combinatorial Theory, Series A **103** (2003), 165–208. [DOI](https://doi.org/10.1016/s0097-3165(03)00098-0)
+- **[Partial]** D. Bryant and D. Horsley. *Decompositions of complete graphs into long cycles.* Bulletin of the London Mathematical Society **41** (2009), 927–934. [DOI](https://doi.org/10.1112/blms/bdp069)
+- **[Partial]** D. Bryant and D. Horsley. *An asymptotic solution to the cycle decomposition problem for complete graphs.* Journal of Combinatorial Theory, Series A **117** (2010), 1258–1284. [DOI](https://doi.org/10.1016/j.jcta.2010.03.015)
 - **[SOTA / Solution]** D. Bryant, D. Horsley and W. Pettersson. *Cycle decompositions V: complete graphs into cycles of arbitrary lengths.* Proceedings of the London Mathematical Society **108** (2014), 1153–1192.
-- **[Related]** D. Bryant, D. Horsley, B. Maenhaut and B. R. Smith. *Cycle decompositions of complete multigraphs.* Journal of Combinatorial Designs **19** (2011), 42–69.
+- **[Related]** D. Bryant, D. Horsley, B. Maenhaut and B. R. Smith. *Cycle decompositions of complete multigraphs.* Journal of Combinatorial Designs **19** (2011), 42–69. [DOI](https://doi.org/10.1002/jcd.20263)
 - **[Related]** M. Tarsi. *Decomposition of a complete multigraph into simple paths: nonbalanced handcuffed designs.* Journal of Combinatorial Theory, Series A **34** (1983), 60–70.
-- **[Related]** D. G. Hoffman, C. C. Lindner and C. A. Rodger. *On the construction of odd cycle systems.* Journal of Graph Theory **13** (1989), 417–426.
-- **[Survey]** D. Bryant. *Cycle decompositions of complete graphs.* In *Surveys in Combinatorics 2007*, London Mathematical Society Lecture Note Series **346**, Cambridge University Press, 2007, 67–97.
+- **[Related]** D. G. Hoffman, C. C. Lindner and C. A. Rodger. *On the construction of odd cycle systems.* Journal of Graph Theory **13** (1989), 417–426. [DOI](https://doi.org/10.1002/jgt.3190130405)
+- **[Survey]** D. Bryant. *Cycle decompositions of complete graphs.* In *Surveys in Combinatorics 2007*, London Mathematical Society Lecture Note Series **346**, Cambridge University Press, 2007, 67–97. [DOI](https://doi.org/10.1017/cbo9780511666209.004)
 - **[Survey]** D. Bryant and C. A. Rodger. *Cycle decompositions.* In *Handbook of Combinatorial Designs*, 2nd edition (C. J. Colbourn and J. H. Dinitz, eds.), Chapman & Hall/CRC, 2007, 373–382.
 
 ## 10. Worked Example / Concrete Special Case

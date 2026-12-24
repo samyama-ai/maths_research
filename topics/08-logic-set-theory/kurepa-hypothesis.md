@@ -4,10 +4,11 @@ title: "Kurepa Hypothesis"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kurepa Hypothesis
@@ -99,13 +100,15 @@ Everything in Section 4 pins $\mathsf{KH}$ at $\omega_1$ and at inaccessibles. T
 
 The technical step to cross: a forcing that is sufficiently closed to preserve $\mathsf{CH}$ yet destroys *all* $\aleph_2$-sized almost-disjoint families of $\omega_2$-approximations — no known iteration or collapse achieves both simultaneously.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Prague school (Honzík, Stejskalová).** Systematic work on the coexistence of Kurepa trees with the tree property and with prescribed continuum functions; models where $\mathsf{KH}(\omega_2)$ fails while the tree property holds at $\omega_2$. *(frontier — verify)*
 - **Bar-Ilan / Rinot group.** Constructions of higher Souslin and Kurepa trees from $\square$-like and $\diamondsuit$-like parametrized principles ($P(\kappa,\mu,\mathcal{R},\theta)$ proxy principle), aimed at ZFC-provable existence at successors of singulars. *(frontier — verify)*
 - **$\Sigma$-Prikry framework (Poveda, Rinot, Sinapova).** Iteration schemes at singular cardinals that in principle allow killing trees at $\mu^+$ while preserving $\mathsf{GCH}$ below; application to $\neg\mathsf{KH}(\mu^+)$ is an active target. *(frontier — verify)*
 - **Forcing axioms.** Continued analysis of which fragments of $\mathsf{PFA}$ suffice for $\neg\mathsf{KH}$; Rado's Conjecture and Chang-type two-cardinal transfer are being used as intermediate principles, following Silver's original link between $\mathsf{KH}$ and two-cardinal model theory.
 - **Descriptive/definable variants.** Whether there is a $\Sigma^1_2$ or $L$-definable Kurepa tree in models of $\neg\diamondsuit^+$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Brodsky et al. (2025) on *Proxy principles in combinatorial set theory* ([DOI](https://doi.org/10.64191/zr24040410103)); and Kostana et al. (2026) on *Diamond on Kurepa trees* ([DOI](https://doi.org/10.1007/s00605-026-02176-4)).
 
 ## 8. Future Work
 
@@ -117,16 +120,18 @@ The technical step to cross: a forcing that is sufficiently closed to preserve $
 ## 9. Key References
 
 - **[Foundational]** Đ. Kurepa. *Ensembles ordonnés et ramifiés.* Publications mathématiques de l'Université de Belgrade, 4 (1935), 1–138.
-- **[Foundational]** J. Silver. *The independence of Kurepa's conjecture and two-cardinal conjectures in model theory.* In: Axiomatic Set Theory, Proceedings of Symposia in Pure Mathematics XIII, Part 1, American Mathematical Society, 1971, pp. 383–390.
+- **[Foundational]** J. Silver. *The independence of Kurepa's conjecture and two-cardinal conjectures in model theory.* In: Axiomatic Set Theory, Proceedings of Symposia in Pure Mathematics XIII, Part 1, American Mathematical Society, 1971, pp. 383–390. [DOI](https://doi.org/10.1090/pspum/013.1/0277379)
 - **[Foundational]** R. B. Jensen and K. Kunen. *Some combinatorial properties of $L$ and $V$.* Unpublished manuscript, 1969 (widely circulated; ineffability ⟺ no $\kappa$-Kurepa tree).
 - **[Foundational]** T. Jech. *Trees.* The Journal of Symbolic Logic, 36 (1971), 1–14.
 - **[Foundational]** D. H. Stewart. *The consistency of the Kurepa hypothesis.* M.Sc. thesis, University of Bristol, 1966.
-- **[Survey]** S. Todorčević. *Trees and linearly ordered sets.* In: Handbook of Set-Theoretic Topology (K. Kunen and J. Vaughan, eds.), North-Holland, 1984, pp. 235–293.
-- **[Survey]** K. Devlin. *Constructibility.* Perspectives in Mathematical Logic, Springer-Verlag, 1984.
+- **[Survey]** S. Todorčević. *Trees and linearly ordered sets.* In: Handbook of Set-Theoretic Topology (K. Kunen and J. Vaughan, eds.), North-Holland, 1984, pp. 235–293. [DOI](https://doi.org/10.1016/b978-0-444-86580-9.50009-4)
+- **[Survey]** K. Devlin. *Constructibility.* Perspectives in Mathematical Logic, Springer-Verlag, 1984. [DOI](https://doi.org/10.1007/978-3-662-21723-8)
 - **[Reference]** T. Jech. *Set Theory, The Third Millennium Edition.* Springer Monographs in Mathematics, Springer, 2003 (Chapters 9, 15, 28).
-- **[Reference]** K. Kunen. *Set Theory: An Introduction to Independence Proofs.* North-Holland, 1980.
-- **[SOTA / Recent]** A. Rinot. *Higher Souslin trees and the GCH, revisited.* Advances in Mathematics, 311 (2017), 510–531.
-- **[SOTA / Recent]** J. Baumgartner. *Applications of the Proper Forcing Axiom.* In: Handbook of Set-Theoretic Topology, North-Holland, 1984, pp. 913–959.
+- **[Reference]** K. Kunen. *Set Theory: An Introduction to Independence Proofs.* North-Holland, 1980. [DOI](https://doi.org/10.1016/s0049-237x(08)x7037-5)
+- **[SOTA / Recent]** A. Rinot. *Higher Souslin trees and the GCH, revisited.* Advances in Mathematics, 311 (2017), 510–531. [DOI](https://doi.org/10.1016/j.aim.2017.03.002)
+- **[SOTA / Recent]** J. Baumgartner. *Applications of the Proper Forcing Axiom.* In: Handbook of Set-Theoretic Topology, North-Holland, 1984, pp. 913–959. [DOI](https://doi.org/10.1016/b978-0-444-86580-9.50024-0)
+- **[SOTA]** Ari Meir Brodsky, Assaf Rinot, Shira Yadai. *Proxy principles in combinatorial set theory.* 2025. — [DOI](https://doi.org/10.64191/zr24040410103)
+- **[SOTA]** Ziemowit Kostana, Assaf Rinot, Saharon Shelah. *Diamond on Kurepa trees.* 2026. — [DOI](https://doi.org/10.1007/s00605-026-02176-4)
 
 ## 10. Worked Example / Concrete Special Case
 

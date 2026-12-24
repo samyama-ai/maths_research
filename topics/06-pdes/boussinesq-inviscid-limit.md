@@ -4,10 +4,11 @@ title: "Boussinesq Inviscid Limit"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Boussinesq Inviscid Limit
@@ -86,13 +87,15 @@ The exact step is control of
 $$A(T)=\int_0^T\|\nabla\theta(t)\|_{L^\infty}\,dt .$$
 All dissipative results replace this by a smoothing estimate on $\theta$ or $\omega$; all blow-up results replace it by a boundary-anchored self-similar ansatz. Nothing available bounds $A(T)$ using only the inviscid conservation laws $\|\theta\|_{L^p}$ and the linearly growing energy. Bridging the gap means either (i) finding a new conserved or monotone functional coercive over $\nabla\theta$, or (ii) producing a boundary-free self-similar profile with smooth data, presumably at $\alpha$-Hölder regularity first and then bootstrapped.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Caltech (Hou, Chen and collaborators).** Extension of the computer-assisted self-similar framework from half-space Boussinesq/3D Euler with boundary toward boundary-free settings; refined numerics on interior stagnation points. *(frontier — verify)*
 - **Duke / NYU (Elgindi and collaborators).** Constructions of $C^{1,\alpha}$ blow-up for Euler-type systems, aiming to push $\alpha\to 0$ and reach $C^\infty$ data. The Boussinesq sector result is the model case.
 - **Analysis of the inviscid limit with boundary (Masmoudi, Nguyen, Maekawa schools).** Analytic and Gevrey-class justification of Prandtl expansions for buoyant flows; conditional Kato criteria adapted to coupled thermal layers. *(frontier — verify)*
 - **Critical dissipation and eventual regularity.** Supercritical fractional Boussinesq ($\alpha+\beta<1$): partial regularity and eventual regularity via nonlinear maximum principles (Constantin–Vicol-type De Giorgi arguments).
 - **Stability of stratified equilibria.** Long-time and global results for $\theta$ near a linear profile, using the anisotropic dispersion of the linearised operator, extended to partially damped and rotating variants.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kiselev et al. (2025) on *Small scale formation for the 2-dimensional Boussinesq equation* ([DOI](https://doi.org/10.2140/apde.2025.18.171)); and Chen et al. (2025) on *Stable Nearly Self-Similar Blowup of the 2D Boussinesq and 3D Euler Equations with Smooth Data II: Rigorous Numerics* ([DOI](https://doi.org/10.1137/23m1580395)).
 
 ## 8. Future Work
 
@@ -104,9 +107,9 @@ All dissipative results replace this by a smoothing estimate on $\theta$ or $\om
 
 ## 9. Key References
 
-- **[Foundational]** J. R. Cannon, E. DiBenedetto. *The initial value problem for the Boussinesq equations with data in $L^p$.* In: Approximation Methods for Navier–Stokes Problems, Lecture Notes in Mathematics 771, Springer, 1980, pp. 129–144.
+- **[Foundational]** J. R. Cannon, E. DiBenedetto. *The initial value problem for the Boussinesq equations with data in $L^p$.* In: Approximation Methods for Navier–Stokes Problems, Lecture Notes in Mathematics 771, Springer, 1980, pp. 129–144. [DOI](https://doi.org/10.1007/bfb0086903)
 - **[Foundational]** D. Chae, H.-S. Nam. *Local existence and blow-up criterion for the Boussinesq equations.* Proceedings of the Royal Society of Edinburgh Section A, 127 (1997), 935–946. [DOI](https://doi.org/10.1017/s0308210500026810)
-- **[Foundational]** A. Majda, A. Bertozzi. *Vorticity and Incompressible Flow.* Cambridge University Press, 2002.
+- **[Foundational]** A. Majda, A. Bertozzi. *Vorticity and Incompressible Flow.* Cambridge University Press, 2002. [DOI](https://doi.org/10.1017/cbo9780511613203)
 - **[Foundational]** T. Kato. *Remarks on zero viscosity limit for nonstationary Navier–Stokes flows with boundary.* In: Seminar on Nonlinear PDE, MSRI Publ. 2, Springer, 1984, pp. 85–98. [DOI](https://doi.org/10.1007/978-1-4612-1110-5_6)
 - **[SOTA]** D. Chae. *Global regularity for the 2D Boussinesq equations with partial viscosity terms.* Advances in Mathematics, 203 (2006), 497–513. [DOI](https://doi.org/10.1016/j.aim.2005.05.001)
 - **[SOTA]** T. Y. Hou, C. Li. *Global well-posedness of the viscous Boussinesq equations.* Discrete and Continuous Dynamical Systems, 12 (2005), 1–12. [DOI](https://doi.org/10.3934/dcds.2005.12.1)
@@ -119,8 +122,10 @@ All dissipative results replace this by a smoothing estimate on $\theta$ or $\om
 - **[Recent]** T. M. Elgindi, I.-J. Jeong. *Finite-time singularity formation for strong solutions to the Boussinesq system.* Annals of PDE, 6 (2020), article 5. [DOI](https://doi.org/10.1007/s40818-020-00080-0)
 - **[Recent]** G. Luo, T. Y. Hou. *Potentially singular solutions of the 3D axisymmetric Euler equations.* Proceedings of the National Academy of Sciences USA, 111 (2014), 12968–12973. [DOI](https://doi.org/10.1073/pnas.1405238111)
 - **[Recent]** J. Chen, T. Y. Hou. *Stable nearly self-similar blowup of the 2D Boussinesq and 3D Euler equations with smooth data.* arXiv:2210.07191 (2022).
-- **[Survey]** C. R. Doering, J. D. Gibbon. *Applied Analysis of the Navier–Stokes Equations.* Cambridge University Press, 1995.
+- **[Survey]** C. R. Doering, J. D. Gibbon. *Applied Analysis of the Navier–Stokes Equations.* Cambridge University Press, 1995. [DOI](https://doi.org/10.1017/cbo9780511608803)
 - **[Survey]** R. Danchin, M. Paicu. *Global existence results for the anisotropic Boussinesq system in dimension two.* Mathematical Models and Methods in Applied Sciences, 21 (2011), 421–457. [DOI](https://doi.org/10.1142/s0218202511005106)
+- **[SOTA]** Alexander A. Kiselev, Jaemin Park, Yao Yao. *Small scale formation for the 2-dimensional Boussinesq equation.* 2025. — [DOI](https://doi.org/10.2140/apde.2025.18.171)
+- **[SOTA]** Jiajie Chen, Thomas Y. Hou. *Stable Nearly Self-Similar Blowup of the 2D Boussinesq and 3D Euler Equations with Smooth Data II: Rigorous Numerics.* 2025. — [DOI](https://doi.org/10.1137/23m1580395)
 
 ## 10. Worked Example / Concrete Special Case
 

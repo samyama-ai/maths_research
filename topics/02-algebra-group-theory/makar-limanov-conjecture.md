@@ -4,10 +4,11 @@ title: "Makar-Limanov Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Makar-Limanov Conjecture
@@ -117,8 +118,8 @@ The precise step to be crossed: show that any finitely generated division algebr
 - **[SOTA]** J. P. Bell, D. Rogalski. *Free subalgebras of quotient rings of Ore extensions.* Algebra & Number Theory 6 (2012), 1349–1367. [DOI](https://doi.org/10.2140/ant.2012.6.1349)
 - **[SOTA]** J. P. Bell, D. Rogalski. *Free subalgebras of division algebras over uncountable fields.* Mathematische Zeitschrift 277 (2014), 591–609. [DOI](https://doi.org/10.1007/s00209-013-1267-1)
 - **[Survey]** J. Z. Gonçalves, M. Shirvani. *A survey on free objects in division rings and in division rings with an involution.* Communications in Algebra 40 (2012), 1704–1723. [DOI](https://doi.org/10.1080/00927872.2011.554934)
-- **[Background]** P. M. Cohn. *Skew Fields: Theory of General Division Rings.* Cambridge University Press, 1995.
-- **[Background]** G. R. Krause, T. H. Lenagan. *Growth of Algebras and Gelfand–Kirillov Dimension.* Revised edition, AMS Graduate Studies in Mathematics 22, 2000.
+- **[Background]** P. M. Cohn. *Skew Fields: Theory of General Division Rings.* Cambridge University Press, 1995. [DOI](https://doi.org/10.1017/cbo9781139087193)
+- **[Background]** G. R. Krause, T. H. Lenagan. *Growth of Algebras and Gelfand–Kirillov Dimension.* Revised edition, AMS Graduate Studies in Mathematics 22, 2000. [DOI](https://doi.org/10.1090/gsm/022)
 
 ## 10. Worked Example / Concrete Special Case
 

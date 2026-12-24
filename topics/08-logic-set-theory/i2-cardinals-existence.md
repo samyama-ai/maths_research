@@ -4,10 +4,11 @@ title: "I2 Cardinals Existence"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # I2 Cardinals Existence
@@ -94,13 +95,15 @@ Unproven: whether the interval $[\mathrm{I3},\ V_{\lambda+2}\text{-closure})$ co
 
 Equivalently: is the second-order gap between "$j$ preserves $\Sigma^1_1$ facts about $V_\lambda$" (I2) and "$j$ preserves all second-order facts" (I1) a genuine consistency gap, or does one of the two collapse into contradiction?
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **I0 structure theory.** Woodin, Cramer (inverse-limit reflection, *JML* 2015), Shi (higher degree theory under I0, *JSL* 2015), Dimonte, Shi. Programme: transfer the $L(\mathbb R)$/$\mathrm{AD}$ dictionary down the hierarchy; consequences for I2 are being extracted by restricting to $\Sigma^1_1$ fragments. *(frontier — verify)*
 - **Choiceless Kunen boundary.** Goldberg, Schlutzenberg, Bagaria–Koellner–Woodin. Determining exactly which $j:V_\alpha\prec V_\alpha$ are $\mathrm{ZF}$-refutable is the most active line, and each new $\mathrm{ZF}$ refutation tightens the intuition about where an AC-free analogue of I2 sits. *(frontier — verify)*
 - **Forcing and independence.** Dimonte, Wu, Friedman: generalised Baire space $\lambda^\lambda$ at rank-into-rank $\lambda$; preservation of I1/I2 under $\lambda$-Prikry-like and Radin-like forcings; controlling $2^\lambda$, $\Diamond$-principles and trees at $\lambda^+$ while keeping I2.
 - **Algebraic/self-distributive.** Dehornoy, Lebed, and the Laver-table community: periodicity of $p(n)$ in $\mathrm{ZFC}$ remains the flagship open combinatorial shadow of I3/I2.
 - **Institutions.** Berkeley (Woodin, Goldberg), Udine/Torino (Dimonte), Beijing AMSS (Wu, Shi), Münster (Schlutzenberg), Barcelona ICREA (Bagaria).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Jeon et al. (2024) on *VERY LARGE SET AXIOMS OVER CONSTRUCTIVE SET THEORIES* ([DOI](https://doi.org/10.1017/bsl.2024.8)); and Dimonte et al. (2025) on *DESCRIPTIVE PROPERTIES OF I2-EMBEDDINGS* ([DOI](https://doi.org/10.1017/jsl.2024.75)).
 
 ## 8. Future Work
 
@@ -112,23 +115,25 @@ Equivalently: is the second-order gap between "$j$ preserves $\Sigma^1_1$ facts 
 
 ## 9. Key References
 
-- **[Foundational]** Kunen, K. *Elementary embeddings and infinitary combinatorics.* Journal of Symbolic Logic 36 (1971), 407–413.
-- **[Foundational]** Solovay, R. M., Reinhardt, W. N., Kanamori, A. *Strong axioms of infinity and elementary embeddings.* Annals of Mathematical Logic 13 (1978), 73–116.
-- **[Foundational]** Gaifman, H. *Elementary embeddings of models of set theory and certain subtheories.* In: Axiomatic Set Theory, Proc. Sympos. Pure Math. 13 II, AMS, 1974.
+- **[Foundational]** Kunen, K. *Elementary embeddings and infinitary combinatorics.* Journal of Symbolic Logic 36 (1971), 407–413. [DOI](https://doi.org/10.2307/2269948)
+- **[Foundational]** Solovay, R. M., Reinhardt, W. N., Kanamori, A. *Strong axioms of infinity and elementary embeddings.* Annals of Mathematical Logic 13 (1978), 73–116. [DOI](https://doi.org/10.1016/0003-4843(78)90031-1)
+- **[Foundational]** Gaifman, H. *Elementary embeddings of models of set theory and certain subtheories.* In: Axiomatic Set Theory, Proc. Sympos. Pure Math. 13 II, AMS, 1974. [DOI](https://doi.org/10.1090/pspum/013.2/0376347)
 - **[Survey]** Kanamori, A. *The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings.* 2nd ed., Springer, 2003 (§24: rank-into-rank axioms).
-- **[Survey]** Dimonte, V. *I0 and rank-into-rank axioms.* Bollettino dell'Unione Matematica Italiana 11 (2018), 315–361.
-- **[Foundational]** Laver, R. *The left distributive law and the freeness of an algebra of elementary embeddings.* Advances in Mathematics 91 (1992), 209–231.
-- **[SOTA]** Dougherty, R. *Critical points in an algebra of elementary embeddings.* Annals of Pure and Applied Logic 65 (1993), 211–241.
-- **[SOTA]** Dougherty, R., Jech, T. *Finite left-distributive algebras and embedding algebras.* Advances in Mathematics 130 (1997), 201–241.
-- **[SOTA]** Laver, R. *Implications between strong large cardinal axioms.* Annals of Pure and Applied Logic 90 (1997), 79–90.
-- **[SOTA]** Corazza, P. *The wholeness axiom and Laver sequences.* Annals of Pure and Applied Logic 105 (2000), 157–260.
+- **[Survey]** Dimonte, V. *I0 and rank-into-rank axioms.* Bollettino dell'Unione Matematica Italiana 11 (2018), 315–361. [DOI](https://doi.org/10.1007/s40574-017-0136-y)
+- **[Foundational]** Laver, R. *The left distributive law and the freeness of an algebra of elementary embeddings.* Advances in Mathematics 91 (1992), 209–231. [DOI](https://doi.org/10.1016/0001-8708(92)90016-e)
+- **[SOTA]** Dougherty, R. *Critical points in an algebra of elementary embeddings.* Annals of Pure and Applied Logic 65 (1993), 211–241. [DOI](https://doi.org/10.1016/0168-0072(93)90012-3)
+- **[SOTA]** Dougherty, R., Jech, T. *Finite left-distributive algebras and embedding algebras.* Advances in Mathematics 130 (1997), 201–241. [DOI](https://doi.org/10.1006/aima.1997.1655)
+- **[SOTA]** Laver, R. *Implications between strong large cardinal axioms.* Annals of Pure and Applied Logic 90 (1997), 79–90. [DOI](https://doi.org/10.1016/s0168-0072(97)00031-6)
+- **[SOTA]** Corazza, P. *The wholeness axiom and Laver sequences.* Annals of Pure and Applied Logic 105 (2000), 157–260. [DOI](https://doi.org/10.1016/s0168-0072(99)00052-4)
 - **[SOTA]** Hamkins, J. D. *The wholeness axioms and V=HOD.* Archive for Mathematical Logic 40 (2001), 1–8.
-- **[SOTA]** Woodin, W. H. *Suitable extender models I.* Journal of Mathematical Logic 10 (2010), 101–339.
+- **[SOTA]** Woodin, W. H. *Suitable extender models I.* Journal of Mathematical Logic 10 (2010), 101–339. [DOI](https://doi.org/10.1142/s021906131000095x)
 - **[SOTA]** Cramer, S. *Inverse limit reflection and the structure of $L(V_{\lambda+1})$.* Journal of Mathematical Logic 15 (2015).
-- **[SOTA]** Shi, X. *Axiom I0 and higher degree theory.* Journal of Symbolic Logic 80 (2015), 970–1021.
-- **[SOTA]** Dimonte, V., Wu, L. *A general tool for consistency results related to I1.* European Journal of Mathematics 2 (2016), 474–492.
-- **[Recent]** Bagaria, J., Koellner, P., Woodin, W. H. *Large cardinals beyond choice.* Bulletin of Symbolic Logic 25 (2019), 283–318.
+- **[SOTA]** Shi, X. *Axiom I0 and higher degree theory.* Journal of Symbolic Logic 80 (2015), 970–1021. [DOI](https://doi.org/10.1017/jsl.2015.15)
+- **[SOTA]** Dimonte, V., Wu, L. *A general tool for consistency results related to I1.* European Journal of Mathematics 2 (2016), 474–492. [DOI](https://doi.org/10.1007/s40879-015-0092-y)
+- **[Recent]** Bagaria, J., Koellner, P., Woodin, W. H. *Large cardinals beyond choice.* Bulletin of Symbolic Logic 25 (2019), 283–318. [DOI](https://doi.org/10.1017/bsl.2019.28)
 - **[Recent]** Goldberg, G. *Even ordinals and the Kunen inconsistency.* Journal of Mathematical Logic, 2024.
+- **[SOTA]** Hanul Jeon, Richard Matthews. *VERY LARGE SET AXIOMS OVER CONSTRUCTIVE SET THEORIES.* 2024. — [DOI](https://doi.org/10.1017/bsl.2024.8)
+- **[SOTA]** Vincenzo Dimonte, Martina Iannella, Philipp Moritz Lücke. *DESCRIPTIVE PROPERTIES OF I2-EMBEDDINGS.* 2025. — [DOI](https://doi.org/10.1017/jsl.2024.75)
 
 ## 10. Worked Example / Concrete Special Case
 

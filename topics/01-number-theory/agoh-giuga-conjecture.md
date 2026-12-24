@@ -4,10 +4,11 @@ title: "Agoh-Giuga Conjecture"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Agoh-Giuga Conjecture
@@ -93,7 +94,7 @@ Leading mathematicians outline the following pathways for future resolution:
 *   **[Foundational]** Giuga, G. *Su una presumibile proprietà caratteristica dei numeri primi.* Istituto Lombardo di Scienze e Lettere, Rendiconti, 1950.
 *   **[Foundational]** Agoh, T. *On Giuga's conjecture.* Manuscripta Mathematica, 1995.
 *   **[SOTA / Recent]** Borwein, D., Borwein, J. M., Borwein, P. B., & Girgensohn, R. *Giuga's Conjecture on Primality.* American Mathematical Monthly, 1996.
-*   **[SOTA / Recent]** Borwein, J. M., Maitland, C., & Skerritt, M. *Computation of an improved lower bound to Giuga's primality conjecture.* Integers, 2013.
+*   **[SOTA / Recent]** Borwein, J. M., Maitland, C., & Skerritt, M. *Computation of an improved lower bound to Giuga's primality conjecture.* Integers, 2013. [DOI](https://doi.org/10.1515/9783110298161.944)
 
 ## 10. Worked Example / Concrete Special Case
 

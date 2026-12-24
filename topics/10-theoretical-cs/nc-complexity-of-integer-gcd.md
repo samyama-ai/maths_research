@@ -4,10 +4,11 @@ title: "NC Complexity of Integer GCD"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # NC Complexity of Integer GCD
@@ -84,13 +85,15 @@ Proven: $\mathsf{TIME} = O(n/\log n)$ with $n^{1+\epsilon}$ processors (Chor–G
 
 The exact barrier: **produce a reduction map $R$ computable by poly-size, polylog-depth circuits, taking a pair $(a,b)$ of total bit-length $L$ to a pair of total bit-length $L - \Omega(L/\log^{c} L)$ while preserving $\gcd$ up to controllable spurious factors.** All known $R$ achieve drain $O(\log n)$ per poly-size step. Any improvement to drain $n^{\delta}$ per polylog-depth step immediately gives $\mathsf{NC}$ by $O(n^{1-\delta})$… and drain $L/\mathrm{polylog}$ gives it outright. The complementary gap: show that any such $R$ must encode a $\mathsf{P}$-hard computation.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Lattice-based multiplier search.** Refinements of Chor–Goldreich's 2D reduction to higher-dimensional $\ell$-term relations $\sum_{i\le \ell} x_i a_i \equiv 0 \pmod k$, aiming for larger drain per step; the cost of finding short vectors grows faster than the drain, and no crossing point has been found. *(frontier — verify)*
 - **Circuit lower bounds via algebraic proof complexity.** Attempts to show GCD requires $\Omega(n^{\epsilon})$ depth for restricted models (arithmetic circuits over $\mathbb{Z}$ with division, monotone-style restrictions) — active in the algebraic-complexity community (Tel Aviv, Rutgers, IIT Bombay). *(frontier — verify)*
 - **Uniform $\mathsf{TC}^0$ number theory.** Following Hesse–Allender–Barrington, work on which number-theoretic functions descend to $\mathsf{TC}^0$; GCD is the canonical remaining target. Groups at Rutgers (Allender) and Chicago.
 - **Quantum and smoothness hybrids.** Whether a smoothness-based approach can be derandomized or made poly-processor using ECM-style parallelism; no positive result.
 - **Practical parallel GCD.** GPU/SIMD implementations of Sorenson $k$-ary and half-GCD variants achieve constant-factor gains only; the $\Theta(n/\log n)$ depth is unmoved.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Andrews et al. (2024) on *Constant-Depth Arithmetic Circuits for Linear Algebra Problems* ([DOI](https://doi.org/10.1109/focs61266.2024.00138)).
 
 ## 8. Future Work
 
@@ -102,21 +105,22 @@ The exact barrier: **produce a reduction map $R$ computable by poly-size, polylo
 
 ## 9. Key References
 
-- **[Foundational]** Cook, S. A. *A taxonomy of problems with fast parallel algorithms.* Information and Control, 64(1–3):2–22, 1985.
-- **[Foundational]** Borodin, A., von zur Gathen, J., Hopcroft, J. *Fast parallel matrix and GCD computations.* Information and Control, 52(3):241–256, 1982.
-- **[Foundational]** von zur Gathen, J. *Parallel algorithms for algebraic problems.* SIAM Journal on Computing, 13(4):802–824, 1984.
-- **[SOTA]** Kannan, R., Miller, G., Rudolph, L. *Sublinear parallel algorithm for computing the greatest common divisor of two integers.* SIAM Journal on Computing, 16(1):7–16, 1987.
-- **[SOTA]** Chor, B., Goldreich, O. *An improved parallel algorithm for integer GCD.* Algorithmica, 5(1):1–10, 1990.
-- **[SOTA]** Adleman, L. M., Kompella, K. *Using smoothness to achieve parallelism.* Proc. 20th ACM Symposium on Theory of Computing (STOC), 528–538, 1988.
-- **[SOTA]** Sorenson, J. *Two fast GCD algorithms.* Journal of Algorithms, 16(1):110–144, 1994.
-- **[Recent]** Sedjelmaci, S. M. *A parallel extended GCD algorithm.* Journal of Discrete Algorithms, 6(3):526–538, 2008.
+- **[Foundational]** Cook, S. A. *A taxonomy of problems with fast parallel algorithms.* Information and Control, 64(1–3):2–22, 1985. [DOI](https://doi.org/10.1016/s0019-9958(85)80041-3)
+- **[Foundational]** Borodin, A., von zur Gathen, J., Hopcroft, J. *Fast parallel matrix and GCD computations.* Information and Control, 52(3):241–256, 1982. [DOI](https://doi.org/10.1016/s0019-9958(82)90766-5)
+- **[Foundational]** von zur Gathen, J. *Parallel algorithms for algebraic problems.* SIAM Journal on Computing, 13(4):802–824, 1984. [DOI](https://doi.org/10.1137/0213050)
+- **[SOTA]** Kannan, R., Miller, G., Rudolph, L. *Sublinear parallel algorithm for computing the greatest common divisor of two integers.* SIAM Journal on Computing, 16(1):7–16, 1987. [DOI](https://doi.org/10.1137/0216002)
+- **[SOTA]** Chor, B., Goldreich, O. *An improved parallel algorithm for integer GCD.* Algorithmica, 5(1):1–10, 1990. [DOI](https://doi.org/10.1007/bf01840374)
+- **[SOTA]** Adleman, L. M., Kompella, K. *Using smoothness to achieve parallelism.* Proc. 20th ACM Symposium on Theory of Computing (STOC), 528–538, 1988. [DOI](https://doi.org/10.1145/62212.62264)
+- **[SOTA]** Sorenson, J. *Two fast GCD algorithms.* Journal of Algorithms, 16(1):110–144, 1994. [DOI](https://doi.org/10.1006/jagm.1994.1006)
+- **[Recent]** Sedjelmaci, S. M. *A parallel extended GCD algorithm.* Journal of Discrete Algorithms, 6(3):526–538, 2008. [DOI](https://doi.org/10.1016/j.jda.2006.12.009)
 - **[Recent]** Cesari, G. *Parallel implementation of Schönhage's integer GCD algorithm.* Algorithmic Number Theory (ANTS-III), LNCS 1423, Springer, 1998.
-- **[Related]** Hesse, W., Allender, E., Barrington, D. A. M. *Uniform constant-depth threshold circuits for division and iterated multiplication.* Journal of Computer and System Sciences, 65(4):695–716, 2002.
-- **[Related]** Beame, P. W., Cook, S. A., Hoover, H. J. *Log depth circuits for division and related problems.* SIAM Journal on Computing, 15(4):994–1003, 1986.
-- **[Related]** Karloff, H. J., Ruzzo, W. L. *The iterated mod problem.* Information and Computation, 80(3):193–204, 1989.
+- **[Related]** Hesse, W., Allender, E., Barrington, D. A. M. *Uniform constant-depth threshold circuits for division and iterated multiplication.* Journal of Computer and System Sciences, 65(4):695–716, 2002. [DOI](https://doi.org/10.1016/s0022-0000(02)00025-9)
+- **[Related]** Beame, P. W., Cook, S. A., Hoover, H. J. *Log depth circuits for division and related problems.* SIAM Journal on Computing, 15(4):994–1003, 1986. [DOI](https://doi.org/10.1137/0215070)
+- **[Related]** Karloff, H. J., Ruzzo, W. L. *The iterated mod problem.* Information and Computation, 80(3):193–204, 1989. [DOI](https://doi.org/10.1016/0890-5401(89)90008-4)
 - **[Survey]** Greenlaw, R., Hoover, H. J., Ruzzo, W. L. *Limits to Parallel Computation: P-Completeness Theory.* Oxford University Press, 1995. (GCD listed among open problems.)
 - **[Survey]** Knuth, D. E. *The Art of Computer Programming, Vol. 2: Seminumerical Algorithms,* 3rd ed. Addison-Wesley, 1997, §4.5.2–4.5.3.
-- **[Foundational]** Schönhage, A. *Schnelle Berechnung von Kettenbruchentwicklungen.* Acta Informatica, 1(2):139–144, 1971.
+- **[Foundational]** Schönhage, A. *Schnelle Berechnung von Kettenbruchentwicklungen.* Acta Informatica, 1(2):139–144, 1971. [DOI](https://doi.org/10.1007/bf00289520)
+- **[SOTA]** Robert Andrews, Avi Wigderson. *Constant-Depth Arithmetic Circuits for Linear Algebra Problems.* 2024. — [DOI](https://doi.org/10.1109/focs61266.2024.00138)
 
 ## 10. Worked Example / Concrete Special Case
 

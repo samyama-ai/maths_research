@@ -4,10 +4,11 @@ title: "Global Well-posedness of the Chemotaxis–Navier–Stokes System in Thre
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Global Well-posedness of the Chemotaxis–Navier–Stokes System in Three Dimensions
@@ -98,13 +99,15 @@ supplying the a priori bounds $n\in L^\infty_{loc}(L\log L)$, $\nabla\sqrt{n}\in
 
 Everything proven falls on one side of a single threshold: a time-uniform bound on $\|n(\cdot,t)\|_{L^{p}}$ for some $p>3/2$, or equivalently $\|\nabla c(\cdot,t)\|_{L^{q}}$ for some $q>3$. Given such a bound, Moser iteration plus maximal Sobolev regularity for the Stokes operator upgrades the solution to $C^{2,1}$ and continuation is immediate (Chae–Kang–Lee criterion). Every large-data 3D theorem to date obtains either (a) $L^{3/2}$ *locally in time*, (b) $L^{p}$ *after* an unquantified waiting time $T_0$ (eventual smoothness), or (c) $L^p$ globally under smallness or after weakening the taxis nonlinearity. The missing step is a **global-in-time, large-data, scaling-critical estimate for $n$ in $L^{3/2}$ with a quantitative continuation criterion at $t=0^+$** — or a construction showing that the consumption structure $-nc$, though damping, cannot prevent a self-similar concentration of $n$ along a shrinking plume.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **The Winkler school (Paderborn)** and collaborators (Lankeit, Tao, Wang) continue the programme of identifying minimal structural weakenings — nonlinear diffusion exponents, saturation thresholds, rotational fluxes — that restore global boundedness, mapping the boundary of the blow-up region.
 - **Eventual-regularity refinements.** Attempts to quantify $T_0$ in Winkler's TAMS theorem in terms of $\|n_0\|_{L\log L}$, and to extend eventual smoothness from Stokes to Navier–Stokes. *(frontier — verify)*
 - **Critical-space Cauchy theory.** Groups working in $\mathbb{R}^3$ (Chae–Kang–Lee lineage, and Besov-space analysts) pursue well-posedness in scaling-invariant spaces $\dot B^{-2+3/p}_{p,\infty}$ for $n$ paired with $\dot B^{-1+3/q}_{q,\infty}$ for $u$, seeking the analogue of Koch–Tataru theory.
 - **Mixing and suppression of blow-up.** Following Kiselev–Ryzhik and Kiselev–Xu, the question of whether ambient or self-generated fluid advection can *suppress* chemotactic concentration in 3D is active; results exist for prescribed relaxation-enhancing flows, not for the self-consistent buoyancy coupling. *(frontier — verify)*
 - **Numerics.** Structure-preserving (positivity- and mass-preserving) finite-volume and IMEX schemes are used to probe plume formation; no computation to date exhibits credible finite-time blow-up in the consumption model, which is taken as weak evidence for global regularity.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhang et al. (2024) on *On the Keller-Segel models interacting with a stochastically forced incompressible viscous flow in R2* ([DOI](https://doi.org/10.1016/j.jde.2024.09.013)); and Ferreira et al. (2024) on *Global solutions for a 2D chemotaxis-fluid system with large measures as initial density and vorticity* ([DOI](https://doi.org/10.3934/dcdsb.2024112)).
 
 ## 8. Future Work
 
@@ -116,22 +119,24 @@ Everything proven falls on one side of a single threshold: a time-uniform bound 
 
 ## 9. Key References
 
-- **[Foundational]** I. Tuval, L. Cisneros, C. Dombrowski, C. W. Wolgemuth, J. O. Kessler, R. E. Goldstein. *Bacterial swimming and oxygen transport near contact lines.* Proc. Natl. Acad. Sci. USA 102 (2005), 2277–2282.
-- **[Foundational]** A. Lorz. *Coupled chemotaxis fluid model.* Math. Models Methods Appl. Sci. 20 (2010), 987–1004.
-- **[Foundational]** R. Duan, A. Lorz, P. Markowich. *Global solutions to the coupled chemotaxis-fluid equations.* Comm. Partial Differential Equations 35 (2010), 1635–1673.
-- **[Foundational]** J.-G. Liu, A. Lorz. *A coupled chemotaxis-fluid model: global existence.* Ann. Inst. H. Poincaré Anal. Non Linéaire 28 (2011), 643–652.
+- **[Foundational]** I. Tuval, L. Cisneros, C. Dombrowski, C. W. Wolgemuth, J. O. Kessler, R. E. Goldstein. *Bacterial swimming and oxygen transport near contact lines.* Proc. Natl. Acad. Sci. USA 102 (2005), 2277–2282. [DOI](https://doi.org/10.1073/pnas.0406724102)
+- **[Foundational]** A. Lorz. *Coupled chemotaxis fluid model.* Math. Models Methods Appl. Sci. 20 (2010), 987–1004. [DOI](https://doi.org/10.1142/s0218202510004507)
+- **[Foundational]** R. Duan, A. Lorz, P. Markowich. *Global solutions to the coupled chemotaxis-fluid equations.* Comm. Partial Differential Equations 35 (2010), 1635–1673. [DOI](https://doi.org/10.1080/03605302.2010.497199)
+- **[Foundational]** J.-G. Liu, A. Lorz. *A coupled chemotaxis-fluid model: global existence.* Ann. Inst. H. Poincaré Anal. Non Linéaire 28 (2011), 643–652. [DOI](https://doi.org/10.1016/j.anihpc.2011.04.005)
 - **[SOTA]** M. Winkler. *Global large-data solutions in a chemotaxis-(Navier–)Stokes system modeling cellular swimming in fluid drops.* Comm. Partial Differential Equations 37 (2012), 319–351.
 - **[SOTA]** M. Winkler. *Stabilization in a two-dimensional chemotaxis-Navier–Stokes system.* Arch. Ration. Mech. Anal. 211 (2014), 455–487.
 - **[SOTA]** M. Winkler. *Global weak solutions in a three-dimensional chemotaxis–Navier–Stokes system.* Ann. Inst. H. Poincaré Anal. Non Linéaire 33 (2016), 1329–1352.
-- **[SOTA]** M. Winkler. *How far do chemotaxis-driven forces influence regularity in the Navier–Stokes system?* Trans. Amer. Math. Soc. 369 (2017), 3067–3125.
+- **[SOTA]** M. Winkler. *How far do chemotaxis-driven forces influence regularity in the Navier–Stokes system?* Trans. Amer. Math. Soc. 369 (2017), 3067–3125. [DOI](https://doi.org/10.1090/tran/6733)
 - **[SOTA]** Y. Tao, M. Winkler. *Eventual smoothness and stabilization of large-data solutions in a three-dimensional chemotaxis system with consumption of oxygen.* J. Differential Equations 252 (2012), 2520–2543.
 - **[SOTA]** Y. Tao. *Boundedness in a chemotaxis model with oxygen consumption by bacteria.* J. Math. Anal. Appl. 381 (2011), 521–529.
 - **[SOTA]** X. Cao, J. Lankeit. *Global classical small-data solutions for a three-dimensional chemotaxis Navier–Stokes system involving matrix-valued sensitivities.* Calc. Var. Partial Differential Equations 55 (2016), art. 107.
-- **[SOTA]** D. Chae, K. Kang, J. Lee. *Existence of smooth solutions to coupled chemotaxis-fluid equations.* Discrete Contin. Dyn. Syst. 33 (2013), 2271–2297.
-- **[SOTA]** D. Chae, K. Kang, J. Lee. *Global existence and temporal decay in Keller–Segel models coupled to fluid equations.* Comm. Partial Differential Equations 39 (2014), 1205–1235.
-- **[SOTA]** Q. Zhang, Y. Zheng. *Global well-posedness for the two-dimensional incompressible chemotaxis–Navier–Stokes equations.* SIAM J. Math. Anal. 46 (2014), 3078–3105.
+- **[SOTA]** D. Chae, K. Kang, J. Lee. *Existence of smooth solutions to coupled chemotaxis-fluid equations.* Discrete Contin. Dyn. Syst. 33 (2013), 2271–2297. [DOI](https://doi.org/10.3934/dcds.2013.33.2271)
+- **[SOTA]** D. Chae, K. Kang, J. Lee. *Global existence and temporal decay in Keller–Segel models coupled to fluid equations.* Comm. Partial Differential Equations 39 (2014), 1205–1235. [DOI](https://doi.org/10.1080/03605302.2013.852224)
+- **[SOTA]** Q. Zhang, Y. Zheng. *Global well-posedness for the two-dimensional incompressible chemotaxis–Navier–Stokes equations.* SIAM J. Math. Anal. 46 (2014), 3078–3105. [DOI](https://doi.org/10.1137/130936920)
 - **[Survey]** N. Bellomo, A. Bellouquid, Y. Tao, M. Winkler. *Toward a mathematical theory of Keller–Segel models of pattern formation in biological tissues.* Math. Models Methods Appl. Sci. 25 (2015), 1663–1763.
-- **[Survey]** J. Lankeit, M. Winkler. *Facing low regularity in chemotaxis systems.* Jahresber. Dtsch. Math.-Ver. 122 (2020), 35–64.
+- **[Survey]** J. Lankeit, M. Winkler. *Facing low regularity in chemotaxis systems.* Jahresber. Dtsch. Math.-Ver. 122 (2020), 35–64. [DOI](https://doi.org/10.1365/s13291-019-00210-z)
+- **[SOTA]** Lei Zhang, Bin Liu. *On the Keller-Segel models interacting with a stochastically forced incompressible viscous flow in R2.* 2024. — [DOI](https://doi.org/10.1016/j.jde.2024.09.013)
+- **[SOTA]** Lucas C. F. Ferreira, Daniel P. A. Lima. *Global solutions for a 2D chemotaxis-fluid system with large measures as initial density and vorticity.* 2024. — [DOI](https://doi.org/10.3934/dcdsb.2024112)
 
 ## 10. Worked Example / Concrete Special Case
 

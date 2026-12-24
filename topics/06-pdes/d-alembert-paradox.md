@@ -4,10 +4,11 @@ title: "D Alembert Paradox"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # D'Alembert's Paradox
@@ -90,13 +91,15 @@ Wanted: a statement for **finite-regularity data on a bluff body**, where separa
 $$\liminf_{\nu\to 0} \; \nu \int_0^T\!\!\int_{\Gamma_{c\nu}} |\nabla u^\nu|^2 \, dx \, dt \; \geq \; c(B,U) > 0$$
 for a sphere or cylinder in uniform flow. Kato's theorem already says this is *equivalent* to failure of the Euler limit; nobody can prove either side. Equally open: whether the limit as $\nu\to0$ of $u^\nu$ even exists (in any subsequence-free sense) past a bluff body.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Gevrey-class inviscid limits.** Gérard-Varet, Maekawa, Masmoudi (Duke, 2020) prove stability of boundary layers in Gevrey-$\tfrac{3}{2}$; pushing the Gevrey index toward the Sobolev threshold identified by Grenier–Nguyen's instability is the sharp-threshold program. Groups at Paris (ENS/Sorbonne), NYU/NYU-Abu Dhabi, Kyoto.
 - **Anomalous dissipation constructions.** Explicit velocity fields (Drivas–Elgindi–Iyer–Jeong; Armstrong–Vicol, 2023–2025, for passive scalars and forced Navier–Stokes) exhibiting $\varepsilon^\nu \not\to 0$. These are advection or interior constructions, not wall-generated drag — the transfer to (P2) is the open step. *(frontier — verify)*
 - **Convex integration at boundaries.** Extending Isett/Buckmaster–De Lellis–Székelyhidi non-conservative Euler solutions to domains with boundary, aiming at rough Euler limits carrying drag. *(frontier — verify)*
 - **Separation blow-up.** Rigorous van Dommelen–Shen singularity formation (Collot–Ghoul–Ibrahim–Masmoudi; Kukavica–Vicol–Wang) — the analytic-category description of the moment potential flow ceases to describe reality.
 - **Hoffman–Johnson program.** Continued computational claims (KTH/Chalmers lineage) that the drag mechanism is 3D instability of the potential solution rather than a Prandtl layer. Not accepted as a proof; the numerics do not settle the $\nu\to0$ limit. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Iyer et al. (2026) on *Global inviscid limit of 2D, stationary Navier-Stokes and stability of Prandtl expansions* ([DOI](https://doi.org/10.1017/fmp.2026.10027)); and Gérard‐Varet et al. (2024) on *Optimal Prandtl expansion around a concave boundary layer* ([DOI](https://doi.org/10.2140/apde.2024.17.3125)).
 
 ## 8. Future Work
 
@@ -113,8 +116,8 @@ for a sphere or cylinder in uniform flow. Kato's theorem already says this is *e
 - **[Foundational]** G. Birkhoff. *Hydrodynamics: A Study in Logic, Fact and Similitude.* Princeton University Press, 1950.
 - **[Foundational]** T. Kato. *Remarks on zero viscosity limit for nonstationary Navier–Stokes flows with boundary.* In: Seminar on Nonlinear Partial Differential Equations (S. S. Chern, ed.), MSRI Publications 2, Springer, 1984, pp. 85–98. [DOI](https://doi.org/10.1007/978-1-4612-1110-5_6)
 - **[Survey]** K. Stewartson. *D'Alembert's paradox.* SIAM Review 23(3), 308–343, 1981.
-- **[Survey]** G. K. Batchelor. *An Introduction to Fluid Dynamics.* Cambridge University Press, 1967 (§6.4, §5.11).
-- **[Survey]** G. P. Galdi. *An Introduction to the Mathematical Theory of the Navier–Stokes Equations: Steady-State Problems.* 2nd ed., Springer, 2011.
+- **[Survey]** G. K. Batchelor. *An Introduction to Fluid Dynamics.* Cambridge University Press, 1967 (§6.4, §5.11). [DOI](https://doi.org/10.1016/0017-9310(68)90038-0)
+- **[Survey]** G. P. Galdi. *An Introduction to the Mathematical Theory of the Navier–Stokes Equations: Steady-State Problems.* 2nd ed., Springer, 2011. [DOI](https://doi.org/10.1007/978-0-387-09620-9)
 - **[Foundational]** R. Finn. *On the exterior stationary problem for the Navier–Stokes equations, and associated perturbation problems.* Archive for Rational Mechanics and Analysis 19, 363–406, 1965. [DOI](https://doi.org/10.1007/bf00253485)
 - **[SOTA]** M. Sammartino, R. E. Caflisch. *Zero viscosity limit for analytic solutions of the Navier–Stokes equation on a half-space, I & II.* Communications in Mathematical Physics 192, 433–461 and 463–491, 1998. [DOI](https://doi.org/10.1007/s002200050305)
 - **[SOTA]** E. Grenier. *On the nonlinear instability of Euler and Prandtl equations.* Communications on Pure and Applied Mathematics 53(9), 1067–1091, 2000. [DOI](https://doi.org/10.1002/1097-0312(200009)53:9<1067::aid-cpa1>3.0.co;2-q)
@@ -125,6 +128,8 @@ for a sphere or cylinder in uniform flow. Kato's theorem already says this is *e
 - **[SOTA]** J. P. Kelliher. *On Kato's conditions for vanishing viscosity limit.* Indiana University Mathematics Journal 56(4), 1711–1721, 2007.
 - **[Contested]** J. Hoffman, C. Johnson. *Resolution of d'Alembert's paradox.* Journal of Mathematical Fluid Mechanics 12, 321–334, 2010.
 - **[SOTA]** T. Buckmaster, V. Vicol. *Nonuniqueness of weak solutions to the Navier–Stokes equation.* Annals of Mathematics 189(1), 101–144, 2019. [DOI](https://doi.org/10.4007/annals.2019.189.1.3)
+- **[SOTA]** Sameer Iyer, Nader Masmoudi. *Global inviscid limit of 2D, stationary Navier-Stokes and stability of Prandtl expansions.* 2026. — [DOI](https://doi.org/10.1017/fmp.2026.10027)
+- **[SOTA]** David Gérard‐Varet, Yasunori Maekawa, Nader Masmoudi. *Optimal Prandtl expansion around a concave boundary layer.* 2024. — [DOI](https://doi.org/10.2140/apde.2024.17.3125)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Information Causality"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Information Causality
@@ -83,13 +84,15 @@ Proven: $\mathcal{Q}\subseteq\mathcal{IC}\subsetneq\mathcal{NS}$, with equality 
 
 The exact missing step: for every $P\in\mathcal{NS}\setminus\mathcal{Q}$, construct a random-access-code protocol (a wiring of finitely many copies of $P$ plus an $m$-bit message) with $\sum_k I(a_k:\beta|b=k)>m$. Equivalently, show that the NPA hierarchy's SDP certificate of non-membership can be converted into an entropic violation. Concretely, the first target is a single box in $\tilde{\mathcal{Q}}\setminus\mathcal{Q}$ — such boxes are explicitly constructible from the $1+AB$ SDP — for which IC fails. No conversion mechanism between SDP dual certificates and information-theoretic protocols is known.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Concatenation-free IC.** Following Miklin–Pawłowski (PRL 126, 220403, 2021), groups at Gdańsk (Pawłowski) work on single-shot IC inequalities whose violation region can be computed by convex optimization rather than protocol search.
 - **IC vs. almost quantum.** ICFO Barcelona (Acín, Navascués) and Vienna probe whether $\tilde{\mathcal{Q}}$ violates IC under high-$n$ adaptive protocols. Numerics to $n=4$ report no violation. *(frontier — verify)*
 - **Multipartite / causal-network IC.** Chaves, Majenz, Gross and successors develop entropic cones for causal structures (*Nat. Commun.* 6, 5766, 2015); the aim is an IC statement natural on networks rather than bipartitions.
 - **GPT-side characterization.** Work on which generalized probabilistic theories admit a Holevo bound, hence IC, continues (Barnum school, Perimeter, Vienna).
 - **Reported unconditional separations between $\mathcal{IC}$ and $\tilde{\mathcal{Q}}$ appearing in 2025–2026 preprints should be treated as unconfirmed.** *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Tavakoli et al. (2024) on *Semidefinite programming relaxations for quantum correlations* ([DOI](https://doi.org/10.1103/revmodphys.96.045006)); and Mironowicz (2024) on *Semi-definite programming and quantum information* ([DOI](https://doi.org/10.1088/1751-8121/ad2b85)).
 
 ## 8. Future Work
 
@@ -102,20 +105,22 @@ The exact missing step: for every $P\in\mathcal{NS}\setminus\mathcal{Q}$, constr
 ## 9. Key References
 
 - **[Foundational]** M. Pawłowski, T. Paterek, D. Kaszlikowski, V. Scarani, A. Winter, M. Żukowski. *Information causality as a physical principle.* Nature 461, 1101–1104, 2009.
-- **[Foundational]** S. Popescu, D. Rohrlich. *Quantum nonlocality as an axiom.* Foundations of Physics 24, 379–385, 1994.
+- **[Foundational]** S. Popescu, D. Rohrlich. *Quantum nonlocality as an axiom.* Foundations of Physics 24, 379–385, 1994. [DOI](https://doi.org/10.1007/bf02058098)
 - **[Foundational]** B. S. Tsirelson. *Quantum generalizations of Bell's inequality.* Letters in Mathematical Physics 4, 93–100, 1980.
 - **[Foundational]** W. van Dam. *Implausible consequences of superstrong nonlocality.* Natural Computing 12, 9–12, 2013 (circulated 2000).
-- **[Foundational]** G. Brassard, H. Buhrman, N. Linden, A. A. Méthot, A. Tapp, F. Unger. *Limit on nonlocality in any world in which communication complexity is not trivial.* Physical Review Letters 96, 250401, 2006.
-- **[SOTA / Recent]** M. Navascués, Y. Guryanova, M. J. Hoban, A. Acín. *Almost quantum correlations.* Nature Communications 6, 6288, 2015.
-- **[SOTA / Recent]** N. Miklin, M. Pawłowski. *Information causality without concatenation.* Physical Review Letters 126, 220403, 2021.
-- **[SOTA / Recent]** R. Gallego, L. E. Würflinger, A. Acín, M. Navascués. *Quantum correlations require multipartite information principles.* Physical Review Letters 107, 210403, 2011.
-- **[SOTA / Recent]** J. Allcock, N. Brunner, M. Pawłowski, V. Scarani. *Recovering part of the boundary between quantum and nonquantum correlations from information causality.* Physical Review A 80, 040103(R), 2009.
-- **[SOTA / Recent]** D. Cavalcanti, A. Salles, V. Scarani. *Macroscopically local correlations can violate information causality.* Nature Communications 1, 136, 2010.
+- **[Foundational]** G. Brassard, H. Buhrman, N. Linden, A. A. Méthot, A. Tapp, F. Unger. *Limit on nonlocality in any world in which communication complexity is not trivial.* Physical Review Letters 96, 250401, 2006. [DOI](https://doi.org/10.1103/physrevlett.96.250401)
+- **[SOTA / Recent]** M. Navascués, Y. Guryanova, M. J. Hoban, A. Acín. *Almost quantum correlations.* Nature Communications 6, 6288, 2015. [DOI](https://doi.org/10.1038/ncomms7288)
+- **[SOTA / Recent]** N. Miklin, M. Pawłowski. *Information causality without concatenation.* Physical Review Letters 126, 220403, 2021. [DOI](https://doi.org/10.1103/physrevlett.126.220403)
+- **[SOTA / Recent]** R. Gallego, L. E. Würflinger, A. Acín, M. Navascués. *Quantum correlations require multipartite information principles.* Physical Review Letters 107, 210403, 2011. [DOI](https://doi.org/10.1103/physrevlett.107.210403)
+- **[SOTA / Recent]** J. Allcock, N. Brunner, M. Pawłowski, V. Scarani. *Recovering part of the boundary between quantum and nonquantum correlations from information causality.* Physical Review A 80, 040103(R), 2009. [DOI](https://doi.org/10.1103/physreva.80.040103)
+- **[SOTA / Recent]** D. Cavalcanti, A. Salles, V. Scarani. *Macroscopically local correlations can violate information causality.* Nature Communications 1, 136, 2010. [DOI](https://doi.org/10.1038/ncomms1138)
 - **[SOTA / Recent]** S. W. Al-Safi, A. J. Short. *Information causality from an entropic and a probabilistic perspective.* Physical Review A 84, 042323, 2011.
-- **[SOTA / Recent]** H. Barnum, S. Beigi, S. Boixo, M. B. Elliott, S. Wehner. *Local quantum measurement and no-signaling imply quantum correlations.* Physical Review Letters 104, 140401, 2010.
-- **[Survey]** N. Brunner, D. Cavalcanti, S. Pironio, V. Scarani, S. Wehner. *Bell nonlocality.* Reviews of Modern Physics 86, 419–478, 2014.
-- **[Survey]** M. Pawłowski, V. Scarani. *Information Causality.* In *Quantum Theory: Informational Foundations and Foils*, G. Chiribella and R. W. Spekkens (eds.), Springer, 2016.
-- **[Survey]** S. Popescu. *Nonlocality beyond quantum mechanics.* Nature Physics 10, 264–270, 2014.
+- **[SOTA / Recent]** H. Barnum, S. Beigi, S. Boixo, M. B. Elliott, S. Wehner. *Local quantum measurement and no-signaling imply quantum correlations.* Physical Review Letters 104, 140401, 2010. [DOI](https://doi.org/10.1103/physrevlett.104.140401)
+- **[Survey]** N. Brunner, D. Cavalcanti, S. Pironio, V. Scarani, S. Wehner. *Bell nonlocality.* Reviews of Modern Physics 86, 419–478, 2014. [DOI](https://doi.org/10.1103/revmodphys.86.419)
+- **[Survey]** M. Pawłowski, V. Scarani. *Information Causality.* In *Quantum Theory: Informational Foundations and Foils*, G. Chiribella and R. W. Spekkens (eds.), Springer, 2016. [DOI](https://doi.org/10.1007/978-94-017-7303-4_12)
+- **[Survey]** S. Popescu. *Nonlocality beyond quantum mechanics.* Nature Physics 10, 264–270, 2014. [DOI](https://doi.org/10.1038/nphys2916)
+- **[SOTA]** Armin Tavakoli, Alejandro Pozas-Kerstjens, et al.. *Semidefinite programming relaxations for quantum correlations.* 2024. — [DOI](https://doi.org/10.1103/revmodphys.96.045006)
+- **[SOTA]** Piotr Mironowicz. *Semi-definite programming and quantum information.* 2024. — [DOI](https://doi.org/10.1088/1751-8121/ad2b85)
 
 ## 10. Worked Example / Concrete Special Case
 

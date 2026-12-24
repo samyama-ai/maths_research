@@ -4,10 +4,11 @@ title: "Gromov Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Gromov Conjecture (Filling Area Conjecture)
@@ -87,12 +88,14 @@ Proven: $g=0$ and $g=1$ with the sharp constant; all $g$ with a non-sharp consta
 
 The precise missing step is a mechanism converting a **genus-$g$ orientable filling** into either (i) a metric on $\mathbb{RP}^2$ with systole $\ge L/2$ and no area loss (the genus-$\le 1$ route: glue antipodal boundary points, use Pu), or (ii) a filling of smaller genus with area not larger. For $g\ge 2$, the antipodal gluing of $M$ produces a closed nonorientable surface of higher genus where the sharp Pu constant fails — the systolic ratio of $\mathbb{RP}^2$ is not attained on higher-genus nonorientable surfaces, and their optimal systolic constants are themselves unknown. Equivalently: **FAC in genus $g$ is at least as hard as a sharp systolic inequality on a nonorientable surface of genus $2g+1$**, which is open for every $g \ge 2$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Discretization.** Cossarini's *square-celled surfaces* encode Finsler metrics with a combinatorial "curve-crossing" area, turning FAC into a statement about minimal-area filling of a cyclic word by a surface of curves. Active at Université Paris-Est Créteil / IMPA circles. *(frontier — verify current status of the genus-$\ge2$ discrete case.)*
 - **Integral geometry / symplectic methods.** Ivanov and Burago's technique — comparing $\operatorname{vol}(B^*M)$ against a calibration built from the geodesic flow — is the only method that has yielded sharp constants outside genus $\le 1$; extending the calibration past the "minimizing geodesics" hypothesis of Cossarini–Sabourau is the main technical target.
 - **Boundary rigidity in higher dimensions.** Stefanov–Uhlmann–Vasy's local and global boundary rigidity results for foliated manifolds (Ann. of Math., 2021) feed the higher-dimensional filling volume programme; whether $\operatorname{FillVol}(S^n)=\tfrac12\operatorname{Vol}(S^{n+1})$ remains open for $n\ge 2$.
 - **Systolic geometry of nonorientable surfaces.** Sharp systolic constants for $N_k$, $k\ge 3$, studied by Katz–Sabourau and successors, are the direct obstruction identified in §6.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Stefanov (2024) on *The Lorentzian scattering rigidity problem and rigidity of stationary metrics* ([DOI](https://doi.org/10.1007/s12220-024-01723-5)).
 
 ## 8. Future Work
 
@@ -112,9 +115,10 @@ The precise missing step is a mechanism converting a **genus-$g$ orientable fill
 - **[SOTA / Recent]** M. Cossarini, S. Sabourau. *Minimal area of Finsler disks with minimizing geodesics.* Journal of the European Mathematical Society, 2023. [DOI](https://doi.org/10.4171/jems/1339)
 - **[Related]** C. Croke. *Rigidity and the distance between boundary points.* Journal of Differential Geometry **33** (1991), 445–464. [DOI](https://doi.org/10.4310/jdg/1214446326)
 - **[Related]** P. Stefanov, G. Uhlmann, A. Vasy. *Local and global boundary rigidity and the geodesic X-ray transform in the normal gauge.* Annals of Mathematics **194** (2021), 1–95. [DOI](https://doi.org/10.4007/annals.2021.194.1.1)
-- **[Survey]** M. Katz. *Systolic Geometry and Topology.* Mathematical Surveys and Monographs **137**, American Mathematical Society, 2007.
+- **[Survey]** M. Katz. *Systolic Geometry and Topology.* Mathematical Surveys and Monographs **137**, American Mathematical Society, 2007. [DOI](https://doi.org/10.1090/surv/137)
 - **[Survey]** M. Gromov. *Metric Structures for Riemannian and Non-Riemannian Spaces.* Birkhäuser, 2007 (with appendices by M. Katz, P. Pansu, S. Semmes). [DOI](https://doi.org/10.1007/978-0-8176-4583-0)
 - **[Survey]** L. Guth. *Notes on Gromov's systolic estimate.* Geometriae Dedicata **123** (2006), 113–129. [DOI](https://doi.org/10.1007/s10711-006-9111-y)
+- **[SOTA]** Plamen D. Stefanov. *The Lorentzian scattering rigidity problem and rigidity of stationary metrics.* 2024. — [DOI](https://doi.org/10.1007/s12220-024-01723-5)
 
 ## 10. Worked Example / Concrete Special Case
 

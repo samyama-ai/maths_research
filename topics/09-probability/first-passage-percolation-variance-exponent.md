@@ -4,10 +4,11 @@ title: "First-Passage Percolation Variance Exponent"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # First-Passage Percolation Variance Exponent
@@ -97,7 +98,7 @@ Conjectured: $\chi = 1/3$. The gap is therefore **the entire polynomial scale** 
 
 The precise missing step is a *quantitative geodesic-coalescence estimate*: a bound showing that geodesics from $0$ to $ne_1$ and from a nearby point coalesce within distance $n^{2/3+o(1)}$, with a power-law probability tail. Such an estimate would feed into the Chatterjee/Auffinger–Damron relation and into a chaos/superconcentration argument to upgrade $1/\log n$ to $n^{-1/3}$. Equivalently: transfer the KPZ scaling proven for the *directed landscape* (Dauvergne–Virág) to a model with no exact solvability.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Geodesic structure programme.** Dembin, Elboim and Peled (ETH Zürich / Weizmann / Tel Aviv & IAS) have driven the coalescence route: resolution of the BKS midpoint problem and quantitative coalescence in planar FPP, yielding variance bounds $O(n/\log n)$ improved by additional log factors and strong bounds on geodesic tree structure *(frontier — verify the exact exponent claimed in the latest version)*.
 - **Superconcentration and chaos.** Chatterjee's framework (Courant/Berkeley school) ties $\chi < 1/2$ to disorder chaos and multiple-valley structure; ongoing work seeks a spectral/Fourier-weight criterion for polynomial superconcentration.
@@ -105,6 +106,8 @@ The precise missing step is a *quantitative geodesic-coalescence estimate*: a bo
 - **Integrable-to-universal transfer.** Groups around Corwin (Columbia), Seppäläinen (Wisconsin), Virág and Dauvergne (Toronto), and Basu (ICTS Bengaluru) study the directed landscape as a universal limit; a major theme is proving KPZ exponents for *perturbations* of solvable models.
 - **General-distribution BKS refinements.** Damron, Hanson, Sosoe and collaborators (Georgia Tech / CUNY / Cornell) continue extending sublinearity, concentration and non-existence-of-bigeodesic results to minimal moment assumptions.
 - **Higher dimensions.** Almost nothing beyond $\chi \le 1/2$; numerical work suggests $\chi(3) \approx 0.18$–$0.24$, and whether $\chi(d) \to 0$ at finite $d$ (an upper critical dimension) is open.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Martin et al. (2025) on *Convergence of the environment seen from geodesics in exponential last-passage percolation* ([DOI](https://doi.org/10.4171/jems/1594)).
 
 ## 8. Future Work
 
@@ -117,25 +120,26 @@ The precise missing step is a *quantitative geodesic-coalescence estimate*: a bo
 
 ## 9. Key References
 
-- **[Foundational]** J. M. Hammersley and D. J. A. Welsh. *First-passage percolation, subadditive processes, stochastic networks, and generalized renewal theory.* In *Bernoulli–Bayes–Laplace Anniversary Volume*, Springer, 1965.
+- **[Foundational]** J. M. Hammersley and D. J. A. Welsh. *First-passage percolation, subadditive processes, stochastic networks, and generalized renewal theory.* In *Bernoulli–Bayes–Laplace Anniversary Volume*, Springer, 1965. [DOI](https://doi.org/10.1007/978-3-642-49750-6_7)
 - **[Foundational]** H. Kesten. *Aspects of first passage percolation.* École d'Été de Probabilités de Saint-Flour XIV, Lecture Notes in Mathematics 1180, Springer, 1986.
-- **[Foundational]** H. Kesten. *On the speed of convergence in first-passage percolation.* Annals of Applied Probability 3(2):296–338, 1993.
-- **[Foundational]** J. Wehr and M. Aizenman. *Fluctuations of extensive functions of quenched random couplings.* Journal of Statistical Physics 60:287–306, 1990.
-- **[Foundational]** C. M. Newman and M. S. T. Piza. *Divergence of shape fluctuations in two dimensions.* Annals of Probability 23(3):977–1005, 1995.
-- **[Foundational]** C. Licea, C. M. Newman and M. S. T. Piza. *Superdiffusivity in first-passage percolation.* Probability Theory and Related Fields 106:559–591, 1996.
-- **[SOTA]** I. Benjamini, G. Kalai and O. Schramm. *First passage percolation has sublinear distance variance.* Annals of Probability 31(4):1970–1978, 2003.
+- **[Foundational]** H. Kesten. *On the speed of convergence in first-passage percolation.* Annals of Applied Probability 3(2):296–338, 1993. [DOI](https://doi.org/10.1214/aoap/1177005426)
+- **[Foundational]** J. Wehr and M. Aizenman. *Fluctuations of extensive functions of quenched random couplings.* Journal of Statistical Physics 60:287–306, 1990. [DOI](https://doi.org/10.1007/bf01314921)
+- **[Foundational]** C. M. Newman and M. S. T. Piza. *Divergence of shape fluctuations in two dimensions.* Annals of Probability 23(3):977–1005, 1995. [DOI](https://doi.org/10.1214/aop/1176988171)
+- **[Foundational]** C. Licea, C. M. Newman and M. S. T. Piza. *Superdiffusivity in first-passage percolation.* Probability Theory and Related Fields 106:559–591, 1996. [DOI](https://doi.org/10.1007/s004400050075)
+- **[SOTA]** I. Benjamini, G. Kalai and O. Schramm. *First passage percolation has sublinear distance variance.* Annals of Probability 31(4):1970–1978, 2003. [DOI](https://doi.org/10.1214/aop/1068646373)
 - **[SOTA]** M. Benaïm and R. Rossignol. *Exponential concentration for first passage percolation through modified Poincaré inequalities.* Annales de l'IHP Probabilités et Statistiques 44(3):544–573, 2008.
-- **[SOTA]** M. Damron, J. Hanson and P. Sosoe. *Sublinear variance in first-passage percolation for general distributions.* Probability Theory and Related Fields 163:223–258, 2015.
-- **[SOTA]** S. Chatterjee. *The universal relation between scaling exponents in first-passage percolation.* Annals of Mathematics 177(2):663–697, 2013.
-- **[SOTA]** A. Auffinger and M. Damron. *A simplified proof of the relation between scaling exponents in first-passage percolation.* Annals of Probability 42(3):1197–1211, 2014.
-- **[SOTA]** K. Johansson. *Shape fluctuations and random matrices.* Communications in Mathematical Physics 209:437–476, 2000.
-- **[SOTA]** J. Baik, P. Deift and K. Johansson. *On the distribution of the length of the longest increasing subsequence of random permutations.* Journal of the AMS 12(4):1119–1178, 1999.
-- **[SOTA]** M. Balázs, E. Cator and T. Seppäläinen. *Cube root fluctuations for the corner growth model associated to the exclusion process.* Electronic Journal of Probability 11:1094–1132, 2006.
+- **[SOTA]** M. Damron, J. Hanson and P. Sosoe. *Sublinear variance in first-passage percolation for general distributions.* Probability Theory and Related Fields 163:223–258, 2015. [DOI](https://doi.org/10.1007/s00440-014-0591-7)
+- **[SOTA]** S. Chatterjee. *The universal relation between scaling exponents in first-passage percolation.* Annals of Mathematics 177(2):663–697, 2013. [DOI](https://doi.org/10.4007/annals.2013.177.2.7)
+- **[SOTA]** A. Auffinger and M. Damron. *A simplified proof of the relation between scaling exponents in first-passage percolation.* Annals of Probability 42(3):1197–1211, 2014. [DOI](https://doi.org/10.1214/13-aop854)
+- **[SOTA]** K. Johansson. *Shape fluctuations and random matrices.* Communications in Mathematical Physics 209:437–476, 2000. [DOI](https://doi.org/10.1007/s002200050027)
+- **[SOTA]** J. Baik, P. Deift and K. Johansson. *On the distribution of the length of the longest increasing subsequence of random permutations.* Journal of the AMS 12(4):1119–1178, 1999. [DOI](https://doi.org/10.1090/s0894-0347-99-00307-0)
+- **[SOTA]** M. Balázs, E. Cator and T. Seppäläinen. *Cube root fluctuations for the corner growth model associated to the exclusion process.* Electronic Journal of Probability 11:1094–1132, 2006. [DOI](https://doi.org/10.1214/ejp.v11-366)
 - **[SOTA]** T. Seppäläinen. *Scaling for a one-dimensional directed polymer with boundary conditions.* Annals of Probability 40(1):19–73, 2012.
-- **[Recent]** B. Dembin, D. Elboim and R. Peled. *Coalescence of geodesics and the BKS midpoint problem in planar first-passage percolation.* arXiv:2204.02332, 2022 *(frontier — verify final journal version)*.
-- **[Survey]** A. Auffinger, M. Damron and J. Hanson. *50 Years of First-Passage Percolation.* University Lecture Series 68, American Mathematical Society, 2017.
-- **[Survey]** S. Chatterjee. *Superconcentration and Related Topics.* Springer Monographs in Mathematics, 2014.
-- **[Survey]** K. Alexander. *Approximation of subadditive functions and convergence rates in limiting-shape results.* Annals of Probability 25(1):30–55, 1997.
+- **[Recent]** B. Dembin, D. Elboim and R. Peled. *Coalescence of geodesics and the BKS midpoint problem in planar first-passage percolation.* arXiv:2204.02332, 2022 *(frontier — verify final journal version)* — [DOI](https://doi.org/10.1007/s00039-024-00672-z)
+- **[Survey]** A. Auffinger, M. Damron and J. Hanson. *50 Years of First-Passage Percolation.* University Lecture Series 68, American Mathematical Society, 2017. [DOI](https://doi.org/10.1090/ulect/068)
+- **[Survey]** S. Chatterjee. *Superconcentration and Related Topics.* Springer Monographs in Mathematics, 2014. [DOI](https://doi.org/10.1007/978-3-319-03886-5)
+- **[Survey]** K. Alexander. *Approximation of subadditive functions and convergence rates in limiting-shape results.* Annals of Probability 25(1):30–55, 1997. [DOI](https://doi.org/10.1214/aop/1024404277)
+- **[SOTA]** James B. Martin, Allan Sly, Lingfu Zhang. *Convergence of the environment seen from geodesics in exponential last-passage percolation.* 2025. — [DOI](https://doi.org/10.4171/jems/1594)
 
 ## 10. Worked Example / Concrete Special Case
 

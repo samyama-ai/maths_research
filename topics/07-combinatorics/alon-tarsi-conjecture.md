@@ -4,10 +4,11 @@ title: "Alon-Tarsi Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Alon-Tarsi Conjecture
@@ -96,13 +97,15 @@ The precise missing step is a *characteristic-free* certificate. Every existing 
 
 None of the three is known even conditionally for $n=26$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Invariant theory / GCT.** Landsberg's circle continues to develop the Alon–Tarsi ↔ Hadamard–Howe ↔ Foulkes web; the working hypothesis is that a proof of stability for Hadamard–Howe coefficients would transfer. *(frontier — verify)*
 - **Latin square parity and autotopisms.** Wanless, Stones, Kotlar and collaborators refine congruences for $\Delta(n)$ modulo small primes and classify which symmetry groups can contribute; the emphasis since 2012 has been on *ruling out* method families as much as proving cases.
 - **Rota's basis conjecture.** Bucić–Kwan–Pokrovskiy–Sudakov's "halfway" theorem (IMRN 2020) shows $(1/2-o(1))n$ disjoint transversal bases exist, bypassing AT entirely; this weakens the incentive to prove AT for Rota's sake but sharpens the question of what AT alone encodes.
 - **Alon–Tarsi numbers of graphs.** Zhu, Grytczuk, Kaul and Mudrock have made the graph-side invariant a research programme in its own right (planar bounds, online list colouring, $AT$ vs. list chromatic number), which keeps the Eulerian-subgraph machinery active.
 - **Computation.** No published exact value of $\Delta(26)$ exists; the enumeration is far beyond current reach, and no serious claim of a randomized estimate with provable sign has appeared. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dutta et al. (2025) on *Geometric complexity theory for product-plus-power* ([DOI](https://doi.org/10.1016/j.jsc.2025.102458)).
 
 ## 8. Future Work
 
@@ -114,20 +117,21 @@ None of the three is known even conditionally for $n=26$.
 
 ## 9. Key References
 
-- **[Foundational]** N. Alon and M. Tarsi. *Colorings and orientations of graphs.* Combinatorica **12** (1992), 125–134.
-- **[Foundational]** R. Huang and G.-C. Rota. *On the relations of various conjectures on Latin squares and straightening coefficients.* Discrete Mathematics **128** (1994), 225–236.
+- **[Foundational]** N. Alon and M. Tarsi. *Colorings and orientations of graphs.* Combinatorica **12** (1992), 125–134. [DOI](https://doi.org/10.1007/bf01204715)
+- **[Foundational]** R. Huang and G.-C. Rota. *On the relations of various conjectures on Latin squares and straightening coefficients.* Discrete Mathematics **128** (1994), 225–236. [DOI](https://doi.org/10.1016/0012-365x(94)90114-7)
 - **[Key result]** A. A. Drisko. *On the number of even and odd Latin squares of order $p+1$.* Advances in Mathematics **128** (1997), 20–35.
-- **[Key result]** D. G. Glynn. *The conjectures of Alon–Tarsi and Rota in dimension prime minus one.* Advances in Applied Mathematics **46** (2011), 148–156.
+- **[Key result]** D. G. Glynn. *The conjectures of Alon–Tarsi and Rota in dimension prime minus one.* Advances in Applied Mathematics **46** (2011), 148–156. [DOI](https://doi.org/10.1137/090773751)
 - **[Foundational]** S. Onn. *A colorful determinantal identity, a conjecture of Rota, and Latin squares.* American Mathematical Monthly **104** (1997), 156–159.
-- **[Foundational]** P. Zappa. *The Cayley determinant of the determinant tensor and the Alon–Tarsi conjecture.* Advances in Applied Mathematics **19** (1997), 31–44.
+- **[Foundational]** P. Zappa. *The Cayley determinant of the determinant tensor and the Alon–Tarsi conjecture.* Advances in Applied Mathematics **19** (1997), 31–44. [DOI](https://doi.org/10.1006/aama.1996.0522)
 - **[Related]** F. Galvin. *The list chromatic index of a bipartite multigraph.* Journal of Combinatorial Theory, Series B **63** (1995), 153–158.
-- **[Method]** N. Alon. *Combinatorial Nullstellensatz.* Combinatorics, Probability and Computing **8** (1999), 7–29.
+- **[Method]** N. Alon. *Combinatorial Nullstellensatz.* Combinatorics, Probability and Computing **8** (1999), 7–29. [DOI](https://doi.org/10.1017/s0963548398003411)
 - **[SOTA]** L. Alpoge. *Square-root cancellation for the signs of Latin squares.* Combinatorica **37** (2017), 137–142.
-- **[SOTA]** S. Kumar and J. M. Landsberg. *Connections between conjectures of Alon–Tarsi, Hadamard–Howe, and integrals over the special unitary group.* Discrete Mathematics **338** (2015), 1232–1238.
-- **[Survey / negative results]** D. S. Stones and I. M. Wanless. *How not to prove the Alon–Tarsi conjecture.* Nagoya Mathematical Journal **205** (2012), 1–24.
-- **[Related]** D. Kotlar. *Parity types, cycle structures and autotopisms of Latin squares.* Electronic Journal of Combinatorics **19**(3) (2012), #P10.
+- **[SOTA]** S. Kumar and J. M. Landsberg. *Connections between conjectures of Alon–Tarsi, Hadamard–Howe, and integrals over the special unitary group.* Discrete Mathematics **338** (2015), 1232–1238. [DOI](https://doi.org/10.1016/j.disc.2015.01.027)
+- **[Survey / negative results]** D. S. Stones and I. M. Wanless. *How not to prove the Alon–Tarsi conjecture.* Nagoya Mathematical Journal **205** (2012), 1–24. [DOI](https://doi.org/10.1215/00277630-1543769)
+- **[Related]** D. Kotlar. *Parity types, cycle structures and autotopisms of Latin squares.* Electronic Journal of Combinatorics **19**(3) (2012), #P10. [DOI](https://doi.org/10.37236/2538)
 - **[Recent]** J. Grytczuk and X. Zhu. *The Alon–Tarsi number of planar graphs minus a matching.* Journal of Combinatorial Theory, Series B **145** (2020), 511–520.
 - **[Recent]** M. Bucić, M. Kwan, A. Pokrovskiy, B. Sudakov. *Halfway to Rota's basis conjecture.* International Mathematics Research Notices, 2020.
+- **[SOTA]** Pranjal Kumar Dutta, Fulvio Gesmundo, et al.. *Geometric complexity theory for product-plus-power.* 2025. — [DOI](https://doi.org/10.1016/j.jsc.2025.102458)
 
 ## 10. Worked Example / Concrete Special Case
 

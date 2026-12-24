@@ -4,10 +4,11 @@ title: "Kashaev's Volume Conjecture"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kashaev's Volume Conjecture
@@ -102,13 +103,15 @@ Missing: a *diagram-independent* mechanism. The exact step is:
 
 Yokota's construction supplies the potential in principle; what is missing is (i) control of the degenerate/non-geometric critical points, and (ii) a proof that the contour deformation is possible for all diagrams. No approach currently even gives a positive *lower* bound $\liminf \frac1N\log|\langle K\rangle_N| > 0$ for a generic hyperbolic knot.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Quantum modularity (Garoufalidis–Zagier, MPIM Bonn).** The $\hat{Z}$-invariants and the matrix-valued $q$-series $\mathbf{\Phi}(q)$ satisfy conjectural modular transformation laws under $\mathrm{SL}(2,\mathbb{Z})$ that *imply* the volume conjecture at all roots of unity, not just $e^{2\pi i/N}$. Proven for $4_1$ and $(-2,3,7)$ in restricted forms. *(frontier — verify)*
 - **Turaev–Viro route (Detcherry, Kalfagianni, Yang; Michigan State / Rennes).** The Chen–Yang conjecture is often more tractable because $TV_r$ is a positive-definite state sum; results now cover all links obtained from fundamental shadow links by cabling and some Dehn fillings.
 - **Resurgence and Borel summation (Gukov, Mariño, Putrov).** Treating the asymptotic series as a resurgent transseries whose Stokes data encodes the full character variety; predicts the exponentially small corrections from non-geometric flat connections.
 - **Teichmüller TQFT (Andersen–Kashaev).** An alternative TQFT whose partition function conjecturally has the volume as its leading asymptotics; proven for $4_1$ and $5_2$ and for infinite families of fibered knots.
 - **Machine-assisted numerics.** High-precision computations of $J_N$ for $N \le 10^3$ on knots up to 15 crossings continue to support the conjecture and its subleading terms.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Wong et al. (2025) on *On the volume conjecture for hyperbolic Dehn-filled 3-manifolds along the figure-eight knot* ([DOI](https://doi.org/10.4171/qt/240)); and Garoufalidis et al. (2024) on *Resurgence of Chern–Simons Theory at the Trivial Flat Connection* ([DOI](https://doi.org/10.1007/s00220-024-05149-6)).
 
 ## 8. Future Work
 
@@ -124,8 +127,8 @@ Yokota's construction supplies the potential in principle; what is missing is (i
 - **[Foundational]** R. M. Kashaev. *The hyperbolic volume of knots from the quantum dilogarithm.* Letters in Mathematical Physics **39** (1997), 269–275. [DOI](https://doi.org/10.1023/a:1007364912784)
 - **[Foundational]** H. Murakami, J. Murakami. *The colored Jones polynomials and the simplicial volume of a knot.* Acta Mathematica **186** (2001), 85–104. [DOI](https://doi.org/10.1007/bf02392716)
 - **[Foundational]** H. Murakami, J. Murakami, M. Okamoto, T. Takata, Y. Yokota. *Kashaev's conjecture and the Chern–Simons invariants of knots and links.* Experimental Mathematics **11** (2002), 427–435. [DOI](https://doi.org/10.1080/10586458.2002.10504485)
-- **[Partial result]** R. M. Kashaev, O. Tirkkonen. *A proof of the volume conjecture on torus knots.* Journal of Mathematical Sciences **115** (2003), 2033–2036.
-- **[Partial result]** R. van der Veen. *Proof of the volume conjecture for Whitehead chains.* Acta Mathematica Vietnamica **33** (2008), 421–431.
+- **[Partial result]** R. M. Kashaev, O. Tirkkonen. *A proof of the volume conjecture on torus knots.* Journal of Mathematical Sciences **115** (2003), 2033–2036. [DOI](https://doi.org/10.1023/a:1022608131142)
+- **[Partial result]** R. van der Veen. *Proof of the volume conjecture for Whitehead chains.* Acta Mathematica Vietnamica **33** (2008), 421–431. [arXiv:math/0611181](https://arxiv.org/abs/math/0611181)
 - **[Partial result]** J. E. Andersen, S. K. Hansen. *Asymptotics of the quantum invariants for surgeries on the figure 8 knot.* Journal of Knot Theory and Its Ramifications **15** (2006), 479–548. [DOI](https://doi.org/10.1142/s0218216506004555)
 - **[SOTA]** T. Ohtsuki. *On the asymptotic expansion of the Kashaev invariant of the $5_2$ knot.* Quantum Topology **7** (2016), 669–735. [DOI](https://doi.org/10.4171/qt/83)
 - **[SOTA]** T. Ohtsuki, Y. Yokota. *On the asymptotic expansions of the Kashaev invariant of the knots with 6 crossings.* Mathematical Proceedings of the Cambridge Philosophical Society **165** (2018), 287–339. [DOI](https://doi.org/10.1017/s0305004117000494)
@@ -135,8 +138,10 @@ Yokota's construction supplies the potential in principle; what is missing is (i
 - **[SOTA]** G. Belletti, R. Detcherry, E. Kalfagianni, T. Yang. *Growth of Turaev–Viro invariants and cabling.* Mathematical Proceedings of the Cambridge Philosophical Society (2020). [DOI](https://doi.org/10.1142/s021821651950041x)
 - **[Frontier]** S. Garoufalidis, D. Zagier. *Knots, perturbative series and quantum modularity.* SIGMA **20** (2024). [DOI](https://doi.org/10.3842/sigma.2024.055)
 - **[Context]** S. Gukov. *Three-dimensional quantum gravity, Chern–Simons theory, and the A-polynomial.* Communications in Mathematical Physics **255** (2005), 577–627. [DOI](https://doi.org/10.1007/s00220-005-1312-y)
-- **[Survey]** H. Murakami. *An introduction to the volume conjecture.* Contemporary Mathematics **541** (2011), 1–40.
+- **[Survey]** H. Murakami. *An introduction to the volume conjecture.* Contemporary Mathematics **541** (2011), 1–40. [DOI](https://doi.org/10.1090/conm/541/10677)
 - **[Survey]** H. Murakami, Y. Yokota. *Volume Conjecture for Knots.* SpringerBriefs in Mathematical Physics **30**, Springer, 2018. [DOI](https://doi.org/10.1007/978-981-13-1150-5)
+- **[SOTA]** Ka Ho Wong, Tian Yang. *On the volume conjecture for hyperbolic Dehn-filled 3-manifolds along the figure-eight knot.* 2025. — [DOI](https://doi.org/10.4171/qt/240)
+- **[SOTA]** Stavros Garoufalidis, Jie Gu, et al.. *Resurgence of Chern–Simons Theory at the Trivial Flat Connection.* 2024. — [DOI](https://doi.org/10.1007/s00220-024-05149-6)
 
 ## 10. Worked Example / Concrete Special Case
 

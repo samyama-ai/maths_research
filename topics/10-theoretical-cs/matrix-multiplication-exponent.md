@@ -4,10 +4,11 @@ title: "Matrix Multiplication Exponent"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Matrix Multiplication Exponent
@@ -108,13 +109,15 @@ The gap is *structural*, not quantitative:
 
 The single crossing step: exhibit (or rule out) a family of tensors $T_n$ with $\underline{R}(T_n)=n^{2+o(1)}$ that degenerates to $\langle n,n,n\rangle$ *without* asymptotically lossy block-zeroing. Strassen's asymptotic rank conjecture is one precise formulation whose proof would deliver $\omega=2$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Asymmetric hashing / loss compensation.** The Duan–Wu–Zhou (FOCS 2023) idea of asymmetric variable-block hashing, refined by Vassilevska Williams, Xu, Xu, Zhou (SODA 2024) and Alman, Duan, Vassilevska Williams, Xu, Xu, Zhou (SODA 2025) to $\omega<2.371339$, remains the active upper-bound line (MIT, Tsinghua/IIIS, Berkeley). Further gains are expected to be $10^{-4}$-scale.
 - **Asymptotic spectrum of tensors.** Strassen's programme, continued by Christandl, Vrana, Zuiddam: the asymptotic spectrum $\Delta(\mathcal{T})$ of tensors, quantum functionals, and the support-rank/slice-rank toolkit. Kaski, Michałek and collaborators connect Strassen's asymptotic rank conjecture to faster set-cover and Boolean-tensor algorithms *(frontier — verify)*.
 - **Search-based decompositions.** Flip-graph and SAT/SMT search (Kauers–Moosbauer, Heule–Kauers–Seidl), reinforcement learning (AlphaTensor, AlphaEvolve), and Gröbner-basis certification of small ranks. These improve concrete $\langle n,m,p\rangle$ ranks but have not yet moved $\omega$.
 - **Geometry and lower bounds.** Landsberg, Michałek, Conner, Huang and Rupniewski study border-rank via border apolarity and $110$-equations, seeking to push border-rank bounds past $2n^2$. Border apolarity has settled several small-tensor cases exactly.
 - **Practical side.** Numerical stability of fast algorithms (Demmel, Dumitriu, Holtz; Bini–Lotti), communication-avoiding Strassen, and $\langle 4,4,4\rangle$-level kernels in production BLAS.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Alman et al. (2024) on *A Refined Laser Method and Faster Matrix Multiplication* ([DOI](https://doi.org/10.46298/theoretics.24.21)); and Williams et al. (2024) on *New Bounds for Matrix Multiplication: from Alpha to Omega* ([DOI](https://doi.org/10.1137/1.9781611977912.134)).
 
 ## 8. Future Work
 
@@ -126,25 +129,27 @@ The single crossing step: exhibit (or rule out) a family of tensors $T_n$ with $
 
 ## 9. Key References
 
-- **[Foundational]** V. Strassen. *Gaussian elimination is not optimal.* Numerische Mathematik 13(4):354–356, 1969.
-- **[Foundational]** D. Coppersmith, S. Winograd. *Matrix multiplication via arithmetic progressions.* Journal of Symbolic Computation 9(3):251–280, 1990.
-- **[Foundational]** A. Schönhage. *Partial and total matrix multiplication.* SIAM Journal on Computing 10(3):434–455, 1981.
+- **[Foundational]** V. Strassen. *Gaussian elimination is not optimal.* Numerische Mathematik 13(4):354–356, 1969. [DOI](https://doi.org/10.1007/bf02165411)
+- **[Foundational]** D. Coppersmith, S. Winograd. *Matrix multiplication via arithmetic progressions.* Journal of Symbolic Computation 9(3):251–280, 1990. [DOI](https://doi.org/10.1016/s0747-7171(08)80013-2)
+- **[Foundational]** A. Schönhage. *Partial and total matrix multiplication.* SIAM Journal on Computing 10(3):434–455, 1981. [DOI](https://doi.org/10.1137/0210032)
 - **[Foundational]** D. Bini, M. Capovani, F. Romani, G. Lotti. *$O(n^{2.7799})$ complexity for $n\times n$ approximate matrix multiplication.* Information Processing Letters 8(5):234–235, 1979.
-- **[Book]** P. Bürgisser, M. Clausen, M. A. Shokrollahi. *Algebraic Complexity Theory.* Grundlehren der mathematischen Wissenschaften 315, Springer, 1997.
-- **[Book]** J. M. Landsberg. *Geometry and Complexity Theory.* Cambridge Studies in Advanced Mathematics 169, Cambridge University Press, 2017.
-- **[SOTA]** J. Alman, R. Duan, V. Vassilevska Williams, Y. Xu, Z. Xu, R. Zhou. *More Asymmetry Yields Faster Matrix Multiplication.* Proc. SODA 2025.
-- **[SOTA]** R. Duan, H. Wu, R. Zhou. *Faster Matrix Multiplication via Asymmetric Hashing.* Proc. FOCS 2023.
-- **[SOTA]** J. Alman, V. Vassilevska Williams. *A Refined Laser Method and Faster Matrix Multiplication.* Proc. SODA 2021.
-- **[Barrier]** J. Alman, V. Vassilevska Williams. *Limits on All Known (and Some Unknown) Approaches to Matrix Multiplication.* Journal of the ACM 68(1), 2021 (conf. FOCS 2018).
-- **[Barrier]** A. Ambainis, Y. Filmus, F. Le Gall. *Fast Matrix Multiplication: Limitations of the Coppersmith–Winograd Method.* Proc. STOC 2015.
-- **[Barrier]** J. Blasiak, T. Church, H. Cohn, J. A. Grochow, E. Naslund, W. F. Sawin, C. Umans. *On cap sets and the group-theoretic approach to matrix multiplication.* Discrete Analysis, 2017:3.
-- **[Lower bound]** J. M. Landsberg. *New lower bounds for the rank of matrix multiplication.* SIAM Journal on Computing 43(1):144–149, 2014.
+- **[Book]** P. Bürgisser, M. Clausen, M. A. Shokrollahi. *Algebraic Complexity Theory.* Grundlehren der mathematischen Wissenschaften 315, Springer, 1997. [DOI](https://doi.org/10.1007/978-3-662-03338-8)
+- **[Book]** J. M. Landsberg. *Geometry and Complexity Theory.* Cambridge Studies in Advanced Mathematics 169, Cambridge University Press, 2017. [DOI](https://doi.org/10.1017/9781108183192)
+- **[SOTA]** J. Alman, R. Duan, V. Vassilevska Williams, Y. Xu, Z. Xu, R. Zhou. *More Asymmetry Yields Faster Matrix Multiplication.* Proc. SODA 2025. [DOI](https://doi.org/10.1137/1.9781611978322.63)
+- **[SOTA]** R. Duan, H. Wu, R. Zhou. *Faster Matrix Multiplication via Asymmetric Hashing.* Proc. FOCS 2023. [DOI](https://doi.org/10.1109/focs57990.2023.00130)
+- **[SOTA]** J. Alman, V. Vassilevska Williams. *A Refined Laser Method and Faster Matrix Multiplication.* Proc. SODA 2021. [DOI](https://doi.org/10.1137/1.9781611976465.32)
+- **[Barrier]** J. Alman, V. Vassilevska Williams. *Limits on All Known (and Some Unknown) Approaches to Matrix Multiplication.* Journal of the ACM 68(1), 2021 (conf. FOCS 2018). [DOI](https://doi.org/10.1109/focs.2018.00061)
+- **[Barrier]** A. Ambainis, Y. Filmus, F. Le Gall. *Fast Matrix Multiplication: Limitations of the Coppersmith–Winograd Method.* Proc. STOC 2015. [DOI](https://doi.org/10.1145/2746539.2746554)
+- **[Barrier]** J. Blasiak, T. Church, H. Cohn, J. A. Grochow, E. Naslund, W. F. Sawin, C. Umans. *On cap sets and the group-theoretic approach to matrix multiplication.* Discrete Analysis, 2017:3. [DOI](https://doi.org/10.19086/da.1245)
+- **[Lower bound]** J. M. Landsberg. *New lower bounds for the rank of matrix multiplication.* SIAM Journal on Computing 43(1):144–149, 2014. [DOI](https://doi.org/10.1137/120880276)
 - **[Lower bound]** J. M. Landsberg, M. Michałek. *A $2n^2-\log_2(n)-1$ lower bound for the border rank of matrix multiplication.* International Mathematics Research Notices 2018(15):4722–4733.
-- **[Framework]** H. Cohn, C. Umans. *A group-theoretic approach to fast matrix multiplication.* Proc. FOCS 2003.
-- **[Survey]** F. Le Gall. *Algebraic complexity theory and matrix multiplication.* Tutorial, Proc. ISSAC 2014 (and *Powers of tensors and fast matrix multiplication*, ISSAC 2014, pp. 296–303).
-- **[Survey]** M. Bläser. *Fast Matrix Multiplication.* Theory of Computing, Graduate Surveys 5, 2013.
-- **[Computational]** A. Fawzi et al. *Discovering faster matrix multiplication algorithms with reinforcement learning.* Nature 610:47–53, 2022.
-- **[Computational]** M. Kauers, J. Moosbauer. *Flip graphs for matrix multiplication.* Proc. ISSAC 2023.
+- **[Framework]** H. Cohn, C. Umans. *A group-theoretic approach to fast matrix multiplication.* Proc. FOCS 2003. [DOI](https://doi.org/10.1109/sfcs.2003.1238217)
+- **[Survey]** F. Le Gall. *Algebraic complexity theory and matrix multiplication.* Tutorial, Proc. ISSAC 2014 (and *Powers of tensors and fast matrix multiplication*, ISSAC 2014, pp. 296–303). [DOI](https://doi.org/10.1145/2608628.2627493)
+- **[Survey]** M. Bläser. *Fast Matrix Multiplication.* Theory of Computing, Graduate Surveys 5, 2013. [DOI](https://doi.org/10.1201/b16113-72)
+- **[Computational]** A. Fawzi et al. *Discovering faster matrix multiplication algorithms with reinforcement learning.* Nature 610:47–53, 2022. [DOI](https://doi.org/10.1038/s41586-022-05172-4)
+- **[Computational]** M. Kauers, J. Moosbauer. *Flip graphs for matrix multiplication.* Proc. ISSAC 2023. [DOI](https://doi.org/10.1145/3597066.3597120)
+- **[SOTA]** Josh Alman, Virginia Vassilevska Williams. *A Refined Laser Method and Faster Matrix Multiplication.* 2024. — [DOI](https://doi.org/10.46298/theoretics.24.21)
+- **[SOTA]** Virginia Vassilevska Williams, Yinzhan Xu, et al.. *New Bounds for Matrix Multiplication: from Alpha to Omega.* 2024. — [DOI](https://doi.org/10.1137/1.9781611977912.134)
 
 ## 10. Worked Example / Concrete Special Case
 

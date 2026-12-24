@@ -4,10 +4,11 @@ title: "Exact Matching in Parallel"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Exact Matching in Parallel
@@ -101,11 +102,11 @@ Leading mathematicians suggest the following open pathways to resolve the Exact 
 
 ## 9. Key References
 
-- **[Foundational]** Edmonds, J. *Paths, trees, and flowers.* Canadian Journal of Mathematics, 1965.
-- **[Foundational]** Papadimitriou, C. H., & Yannakakis, M. *The complexity of restricted spanning tree problems.* Journal of the ACM, 1982.
-- **[Foundational]** Mulmuley, K., Vazirani, U. V., & Vazirani, V. V. *Matching is as easy as matrix inversion.* Combinatorica, 1987.
-- **[SOTA / Recent]** Fenner, S., Gurjar, R., & Thierauf, T. *Bipartite perfect matching is in quasi-NC.* Proceedings of the 48th Annual ACM SIGACT Symposium on Theory of Computing (STOC), 2016.
-- **[SOTA / Recent]** Svensson, O., & Tarnawski, J. *The matching problem in general graphs is in quasi-NC.* IEEE 58th Annual Symposium on Foundations of Computer Science (FOCS), 2017.
+- **[Foundational]** Edmonds, J. *Paths, trees, and flowers.* Canadian Journal of Mathematics, 1965. [DOI](https://doi.org/10.4153/cjm-1965-045-4)
+- **[Foundational]** Papadimitriou, C. H., & Yannakakis, M. *The complexity of restricted spanning tree problems.* Journal of the ACM, 1982. [DOI](https://doi.org/10.1145/322307.322309)
+- **[Foundational]** Mulmuley, K., Vazirani, U. V., & Vazirani, V. V. *Matching is as easy as matrix inversion.* Combinatorica, 1987. [DOI](https://doi.org/10.1007/bf02579206)
+- **[SOTA / Recent]** Fenner, S., Gurjar, R., & Thierauf, T. *Bipartite perfect matching is in quasi-NC.* Proceedings of the 48th Annual ACM SIGACT Symposium on Theory of Computing (STOC), 2016. [DOI](https://doi.org/10.1145/2897518.2897564)
+- **[SOTA / Recent]** Svensson, O., & Tarnawski, J. *The matching problem in general graphs is in quasi-NC.* IEEE 58th Annual Symposium on Foundations of Computer Science (FOCS), 2017. [DOI](https://doi.org/10.1109/focs.2017.70)
 - **[Partial Results]** Yuster, R. *Exact matching in graphs with a bounded number of red edges.* Theoretical Computer Science, 2012.
 - **[Survey]** Thomas, R. *A survey of Pfaffian orientations of graphs.* International Congress of Mathematicians, 2006.
 

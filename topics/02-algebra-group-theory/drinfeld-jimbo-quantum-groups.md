@@ -4,10 +4,11 @@ title: "Drinfeld-Jimbo Quantum Groups"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Drinfeld-Jimbo Quantum Groups
@@ -75,13 +76,15 @@ While the core structure of $U_q(\mathfrak{g})$ and its categorification for sym
 
 Furthermore, extending the theory of canonical bases to quantum groups defined at roots of unity requires $p$-adic geometric representation theory, which currently lacks the pristine unified diagrammatic approach available for generic $q$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Active research heavily focuses on expanding the boundary of the quantum group categorification program:
 - **Quantum Symmetric Pairs ($i$-quantum groups):** Developed by Bao and Wang, this extends canonical bases and KLR-style categorification to coideal subalgebras, representing quantum symmetric spaces. This is currently one of the most active subfields in Lie theory.
 - **Positive Representations of Split Real Quantum Groups:** Led by Frenkel and Ip, constructing continuous families of representations for quantum groups over $\mathbb{R}$ that form the backbone of quantum Teichmüller theory and cluster algebras.
 - **Coulomb Branches and 3D $\mathcal{N}=4$ Gauge Theories:** Following Braverman, Finkelberg, and Nakajima, a massive wave of research connects the representation theory of shifted quantum groups (and Yangians) to the geometry of Coulomb branches.
 - *(frontier — verify)* Extrapolating Webster’s diagrammatic categorification to provide explicit Khovanov-Rozansky homology for arbitrary link invariants in all simple Lie types.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Jang et al. (2026) on *Braid group action on quantum virtual Grothendieck ring through constructing presentations* ([DOI](https://doi.org/10.1016/j.aim.2026.111439)); and Evseev et al. (2024) on *Content systems and deformations of cyclotomic KLR algebras of type A and C* ([DOI](https://doi.org/10.5802/art.8)).
 
 ## 8. Future Work
 
@@ -92,14 +95,16 @@ Leading mathematicians suggest the following pathways to generalize and fully ex
 
 ## 9. Key References
 
-- **[Foundational]** Drinfeld, V. G. *Quantum Groups*. Proceedings of the International Congress of Mathematicians, Berkeley, 1986.
+- **[Foundational]** Drinfeld, V. G. *Quantum Groups*. Proceedings of the International Congress of Mathematicians, Berkeley, 1986. [DOI](https://doi.org/10.1007/bf01247086)
 - **[Foundational]** Jimbo, M. *A $q$-difference analogue of $U(\mathfrak{g})$ and the Yang-Baxter equation*. Letters in Mathematical Physics, 1985.
-- **[Foundational]** Lusztig, G. *Introduction to Quantum Groups*. Progress in Mathematics, Birkhäuser, 1993.
+- **[Foundational]** Lusztig, G. *Introduction to Quantum Groups*. Progress in Mathematics, Birkhäuser, 1993. [DOI](https://doi.org/10.1007/3-540-53503-9_39)
 - **[Foundational]** Kashiwara, M. *On crystal bases of the Q-analogue of universal enveloping algebras*. Duke Mathematical Journal, 1991. [DOI](https://doi.org/10.1215/s0012-7094-91-06321-0)
 - **[SOTA / Recent]** Khovanov, M., & Lauda, A. D. *A diagrammatic approach to categorification of quantum groups I*. Representation Theory of the American Mathematical Society, 2009. [DOI](https://doi.org/10.1090/s1088-4165-09-00346-x)
 - **[SOTA / Recent]** Rouquier, R. *2-Kac-Moody algebras*. arXiv:0812.5023 (published later in various forms), 2008.
 - **[Survey]** Chari, V., & Pressley, A. *A Guide to Quantum Groups*. Cambridge University Press, 1994.
 - **[Survey]** Brundan, J. *Quiver Hecke algebras and categorification*. Current Developments in Mathematics, 2013. [DOI](https://doi.org/10.4171/125-1/4)
+- **[SOTA]** Il-Seung Jang, Kyu‐Hwan Lee, Se‐jin Oh. *Braid group action on quantum virtual Grothendieck ring through constructing presentations.* 2026. — [DOI](https://doi.org/10.1016/j.aim.2026.111439)
+- **[SOTA]** Anton Evseev, Andrew Mathas. *Content systems and deformations of cyclotomic KLR algebras of type A and C.* 2024. — [DOI](https://doi.org/10.5802/art.8)
 
 ## 10. Worked Example / Concrete Special Case
 

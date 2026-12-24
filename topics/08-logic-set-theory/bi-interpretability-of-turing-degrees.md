@@ -4,10 +4,11 @@ title: "Bi Interpretability of Turing Degrees"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bi-Interpretability of the Turing Degrees
@@ -108,18 +109,18 @@ The precise missing step is a *parameter-uniform decoding below the double jump*
 
 ## 9. Key References
 
-- **[Foundational]** C. Spector. *On degrees of recursive unsolvability.* Annals of Mathematics 64 (1956), 581–592.
-- **[Foundational]** S. G. Simpson. *First-order theory of the degrees of recursive unsolvability.* Annals of Mathematics 105 (1977), 121–139.
-- **[Foundational]** A. Nerode, R. A. Shore. *Reducibility orderings: theories, definability and automorphisms.* Annals of Mathematical Logic 18 (1980), 61–89.
-- **[Foundational]** T. A. Slaman, W. H. Woodin. *Definability in the Turing degrees.* Illinois Journal of Mathematics 30 (1986), 320–334.
-- **[SOTA]** R. A. Shore, T. A. Slaman. *Defining the Turing jump.* Mathematical Research Letters 6 (1999), 711–722.
-- **[SOTA]** A. Nies, R. A. Shore, T. A. Slaman. *Interpretability and definability in the recursively enumerable degrees.* Proceedings of the London Mathematical Society (3) 77 (1998), 241–291.
-- **[SOTA]** R. A. Shore. *Biinterpretability up to double jump in the degrees below $\mathbf{0}'$.* Proceedings of the American Mathematical Society 142 (2014), 351–360.
-- **[SOTA]** M. I. Soskova. *The automorphism group of the enumeration degrees.* Annals of Pure and Applied Logic 167 (2016), 982–999.
-- **[Survey]** T. A. Slaman. *Global properties of the Turing degrees and the Turing jump.* In *Computational Prospects of Infinity, Part I: Tutorials*, IMS Lecture Notes Series vol. 14, World Scientific, 2008, 83–101.
-- **[Survey]** R. A. Shore. *The Turing degrees: an introduction.* In *Forcing, Iterated Ultrapowers, and Turing Degrees*, IMS Lecture Notes Series vol. 29, World Scientific, 2016, 39–121.
+- **[Foundational]** C. Spector. *On degrees of recursive unsolvability.* Annals of Mathematics 64 (1956), 581–592. [DOI](https://doi.org/10.2307/1969604)
+- **[Foundational]** S. G. Simpson. *First-order theory of the degrees of recursive unsolvability.* Annals of Mathematics 105 (1977), 121–139. [DOI](https://doi.org/10.2307/1971028)
+- **[Foundational]** A. Nerode, R. A. Shore. *Reducibility orderings: theories, definability and automorphisms.* Annals of Mathematical Logic 18 (1980), 61–89. [DOI](https://doi.org/10.1016/0003-4843(80)90004-2)
+- **[Foundational]** T. A. Slaman, W. H. Woodin. *Definability in the Turing degrees.* Illinois Journal of Mathematics 30 (1986), 320–334. [DOI](https://doi.org/10.1215/ijm/1256044641)
+- **[SOTA]** R. A. Shore, T. A. Slaman. *Defining the Turing jump.* Mathematical Research Letters 6 (1999), 711–722. [DOI](https://doi.org/10.4310/mrl.1999.v6.n6.a10)
+- **[SOTA]** A. Nies, R. A. Shore, T. A. Slaman. *Interpretability and definability in the recursively enumerable degrees.* Proceedings of the London Mathematical Society (3) 77 (1998), 241–291. [DOI](https://doi.org/10.1112/s002461159800046x)
+- **[SOTA]** R. A. Shore. *Biinterpretability up to double jump in the degrees below $\mathbf{0}'$.* Proceedings of the American Mathematical Society 142 (2014), 351–360. [DOI](https://doi.org/10.1090/s0002-9939-2013-11719-3)
+- **[SOTA]** M. I. Soskova. *The automorphism group of the enumeration degrees.* Annals of Pure and Applied Logic 167 (2016), 982–999. [DOI](https://doi.org/10.1016/j.apal.2014.01.007)
+- **[Survey]** T. A. Slaman. *Global properties of the Turing degrees and the Turing jump.* In *Computational Prospects of Infinity, Part I: Tutorials*, IMS Lecture Notes Series vol. 14, World Scientific, 2008, 83–101. [DOI](https://doi.org/10.1142/9789812794055_0002)
+- **[Survey]** R. A. Shore. *The Turing degrees: an introduction.* In *Forcing, Iterated Ultrapowers, and Turing Degrees*, IMS Lecture Notes Series vol. 29, World Scientific, 2016, 39–121. [DOI](https://doi.org/10.1142/9789814699952_0002)
 - **[Book]** M. Lerman. *Degrees of Unsolvability: Local and Global Theory.* Springer, 1983.
-- **[Book]** A. Montalbán. *Computable Structure Theory: Within the Arithmetic.* Cambridge University Press, 2021.
+- **[Book]** A. Montalbán. *Computable Structure Theory: Within the Arithmetic.* Cambridge University Press, 2021. [DOI](https://doi.org/10.1017/9781108525749)
 
 ## 10. Worked Example / Concrete Special Case
 

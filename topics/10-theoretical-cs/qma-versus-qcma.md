@@ -4,10 +4,11 @@ title: "QMA versus QCMA"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # QMA versus QCMA
@@ -102,13 +103,15 @@ Proven: separation holds when the verifier's access to the hard object is *restr
 
 The exact missing step in direction (1): given a random exponential-size structure (e.g. a random subgroup, or a hidden subset $S$), show that *no* $\mathrm{poly}(n)$-bit classical hint, combined with $\mathrm{poly}(n)$ quantum queries to $A$, lets the verifier certify membership — while the state $|S\rangle$ does. Current adversary bounds break because a classical hint can encode a random $\mathrm{poly}(n)$-size sample from $S$, which suffices for all known candidate hard instances.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Closing the oracle gap.** Follow-ups to Natarajan–Nirkhe and Li–Liu–Pelecanos–Yamakawa aim to convert classically-accessible-oracle separations into standard classical oracle separations; the technical target is a "distributional-to-standard" lifting theorem. *(frontier — verify)*
 - **Structured witness classes.** Extending Grilo–Kerenidis–Sikora: which subclasses of subset states (e.g. those with $\mathsf{poly}$-size classical circuits deciding membership in $S$) suffice for $\mathsf{QMA}$? Equality would follow if all do.
 - **Hamiltonian-side attacks.** Ground-state connectivity variants and commuting/stoquastic restrictions, where the classical-witness boundary is sharp (Gharibian–Sikora; Gosset–Mehta–Vidick).
 - **Pseudorandomness.** Pseudorandom-state constructions are used to argue that "quantum witnesses that look classical" cannot be efficiently recognized, feeding candidate separations. *(frontier — verify)*
 - **Groups.** Berkeley/Simons, IBM/MIT (Nirkhe, Natarajan), Maryland (Fefferman), CWI/QuSoft, and the Kyoto/NTT quantum complexity groups (Nishimura, Yamakawa).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Abbas et al. (2024) on *Challenges and opportunities in quantum optimization* ([DOI](https://doi.org/10.1038/s42254-024-00770-9)); and Baiguera et al. (2025) on *Quantum complexity in gravity, quantum field theory, and quantum information science* ([DOI](https://doi.org/10.1016/j.physrep.2025.11.001)).
 
 ## 8. Future Work
 
@@ -121,18 +124,20 @@ The exact missing step in direction (1): given a random exponential-size structu
 ## 9. Key References
 
 - **[Foundational]** Dorit Aharonov, Tomer Naveh. *Quantum NP — A Survey.* arXiv:quant-ph/0210077, 2002.
-- **[Foundational]** John Watrous. *Succinct Quantum Proofs for Properties of Finite Groups.* FOCS 2000.
-- **[Foundational]** A. Yu. Kitaev, A. H. Shen, M. N. Vyalyi. *Classical and Quantum Computation.* AMS Graduate Studies in Mathematics 47, 2002.
-- **[Foundational]** Chris Marriott, John Watrous. *Quantum Arthur–Merlin Games.* Computational Complexity 14(2), 2005.
-- **[Key separation]** Scott Aaronson, Greg Kuperberg. *Quantum versus Classical Proofs and Advice.* Theory of Computing 3, 2007.
+- **[Foundational]** John Watrous. *Succinct Quantum Proofs for Properties of Finite Groups.* FOCS 2000. [DOI](https://doi.org/10.1109/sfcs.2000.892141)
+- **[Foundational]** A. Yu. Kitaev, A. H. Shen, M. N. Vyalyi. *Classical and Quantum Computation.* AMS Graduate Studies in Mathematics 47, 2002. [DOI](https://doi.org/10.1090/gsm/047)
+- **[Foundational]** Chris Marriott, John Watrous. *Quantum Arthur–Merlin Games.* Computational Complexity 14(2), 2005. [DOI](https://doi.org/10.1007/s00037-005-0194-x)
+- **[Key separation]** Scott Aaronson, Greg Kuperberg. *Quantum versus Classical Proofs and Advice.* Theory of Computing 3, 2007. [DOI](https://doi.org/10.1109/ccc.2007.27)
 - **[SOTA]** Bill Fefferman, Shelby Kimmel. *Quantum vs. Classical Proofs and Subset Verification.* MFCS 2018.
-- **[SOTA]** Anand Natarajan, Chinmay Nirkhe. *A Distribution Testing Oracle Separation between QMA and QCMA.* CCC 2023.
-- **[SOTA]** Xingjian Li, Qipeng Liu, Angelos Pelecanos, Takashi Yamakawa. *Classical vs Quantum Advice and Proofs under Classically-Accessible Oracle.* ITCS 2024.
-- **[Structural]** Alex B. Grilo, Iordanis Kerenidis, Jamie Sikora. *QMA with Subset State Witnesses.* Chicago Journal of Theoretical Computer Science, 2016.
-- **[Structural]** Stephen P. Jordan, Hirotada Kobayashi, Daniel Nagaj, Harumichi Nishimura. *Achieving Perfect Completeness in Classical-Witness Quantum Merlin–Arthur Proof Systems.* Quantum Information and Computation 12, 2012.
-- **[Structural]** David Gosset, Jenish C. Mehta, Thomas Vidick. *QCMA Hardness of Ground Space Connectivity for Commuting Hamiltonians.* Quantum 1:16, 2017.
-- **[Structural]** Sergey Bravyi, Barbara Terhal. *Complexity of Stoquastic Frustration-Free Hamiltonians.* SIAM Journal on Computing 39(4), 2009.
-- **[Survey]** Sevag Gharibian, Yichen Huang, Zeph Landau, Seung Woo Shin. *Quantum Hamiltonian Complexity.* Foundations and Trends in Theoretical Computer Science 10(3), 2015.
+- **[SOTA]** Anand Natarajan, Chinmay Nirkhe. *A Distribution Testing Oracle Separation between QMA and QCMA.* CCC 2023. [DOI](https://doi.org/10.22331/q-2024-06-17-1377)
+- **[SOTA]** Xingjian Li, Qipeng Liu, Angelos Pelecanos, Takashi Yamakawa. *Classical vs Quantum Advice and Proofs under Classically-Accessible Oracle.* ITCS 2024. [DOI](https://doi.org/10.4230/lipics.itcs.2024.72)
+- **[Structural]** Alex B. Grilo, Iordanis Kerenidis, Jamie Sikora. *QMA with Subset State Witnesses.* Chicago Journal of Theoretical Computer Science, 2016. [DOI](https://doi.org/10.4086/cjtcs.2016.004)
+- **[Structural]** Stephen P. Jordan, Hirotada Kobayashi, Daniel Nagaj, Harumichi Nishimura. *Achieving Perfect Completeness in Classical-Witness Quantum Merlin–Arthur Proof Systems.* Quantum Information and Computation 12, 2012. [DOI](https://doi.org/10.26421/qic12.5-6-7)
+- **[Structural]** David Gosset, Jenish C. Mehta, Thomas Vidick. *QCMA Hardness of Ground Space Connectivity for Commuting Hamiltonians.* Quantum 1:16, 2017. [DOI](https://doi.org/10.22331/q-2017-07-14-16)
+- **[Structural]** Sergey Bravyi, Barbara Terhal. *Complexity of Stoquastic Frustration-Free Hamiltonians.* SIAM Journal on Computing 39(4), 2009. [DOI](https://doi.org/10.1137/08072689x)
+- **[Survey]** Sevag Gharibian, Yichen Huang, Zeph Landau, Seung Woo Shin. *Quantum Hamiltonian Complexity.* Foundations and Trends in Theoretical Computer Science 10(3), 2015. [DOI](https://doi.org/10.1561/0400000066)
+- **[SOTA]** Amira Abbas, Andris Ambainis, et al.. *Challenges and opportunities in quantum optimization.* 2024. — [DOI](https://doi.org/10.1038/s42254-024-00770-9)
+- **[SOTA]** Stefano Baiguera, Vijay Balasubramanian, et al.. *Quantum complexity in gravity, quantum field theory, and quantum information science.* 2025. — [DOI](https://doi.org/10.1016/j.physrep.2025.11.001)
 
 ## 10. Worked Example / Concrete Special Case
 

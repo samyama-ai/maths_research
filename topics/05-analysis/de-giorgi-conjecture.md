@@ -4,10 +4,11 @@ title: "De Giorgi Conjecture"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # De Giorgi Conjecture
@@ -106,13 +107,15 @@ The precise open statement is:
 
 The gap is entirely the passage **stable $\Rightarrow$ minimizing** (or the direct classification of stable solutions). Monotonicity gives stability for free; the limit hypothesis gives minimality. If one could show that every monotone bounded solution in $\mathbb{R}^n$ automatically satisfies the pointwise limit condition — equivalently, that $\bar u(x') = \lim_{x_n\to\infty} u$ solves the equation in $\mathbb{R}^{n-1}$ and equals $1$ identically (this is known for $n\le 3$ by induction, since the limit is then a stable solution in dimension $n-1$) — Savin's theorem would close the conjecture. The induction breaks at $n=4$ because a stable solution in $\mathbb{R}^3$ with no monotonicity is only known to be 1D under a finite-energy-growth hypothesis, which the limit $\bar u$ inherits only partially.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Stable Bernstein program.** Chodosh–Li (Stanford/Princeton) proved flatness of stable minimal hypersurfaces in $\mathbb{R}^4$; Chodosh–Li–Minter–Stryker announced $\mathbb{R}^5$ using stable-varifold sheeting and the Schoen–Yau $\mu$-bubble technique. Transferring these to the diffuse setting would yield De Giorgi in $n = 4, 5$ unconditionally. *(frontier — verify the diffuse transfer; the Allen–Cahn analogue requires uniform curvature estimates on level sets that are not yet established in $n=5$.)*
 - **Kelei Wang (Wuhan)** and collaborators: quantitative sheet-separation and clustering estimates for stable Allen–Cahn solutions with unbounded energy.
 - **Juncheng Wei (CUHK) and Manuel del Pino (Bath)**: refined gluing for higher-dimensional and vector-valued (Allen–Cahn system) analogues; classification of finite-Morse-index solutions.
 - **Nonlocal versions.** Cabré, Cinti, Serra, Dipierro–Valdinoci: De Giorgi for $(-\Delta)^s u + u - u^3 = 0$; the case $n=4$, $s<1/2$ remains open. Cabré–Figalli–Ros-Oton–Serra's "stable solutions are smooth up to dimension 9" (Acta 2020) is being adapted to interior estimates for Allen–Cahn.
 - **Numerics/computer-assisted.** Rigorous validated-numerics constructions of saddle-type solutions (Cabré–Terra saddle solutions in $\mathbb{R}^{2m}$, $2m \ge 8$) test whether monotone perturbations exist near $n=8$; no evidence of a counterexample below $9$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chan et al. (2026) on *Global stable solutions to the free boundary Allen–Cahn and Bernoulli problems in 3D are one-dimensional* ([DOI](https://doi.org/10.1090/jams/1074)); and Florit-Simon et al. (2025) on *On stable solutions to the Allen-Cahn equation with bounded energy density in \mathbb{R}^4* ([DOI](https://doi.org/10.3929/ethz-c-000794449)).
 
 ## 8. Future Work
 
@@ -138,9 +141,11 @@ The gap is entirely the passage **stable $\Rightarrow$ minimizing** (or the dire
 - **[SOTA]** K. Wang. *A new proof of Savin's theorem on Allen–Cahn equations.* Journal of the European Mathematical Society 19 (2017), 2997–3051. [DOI](https://doi.org/10.4171/jems/734)
 - **[SOTA]** K. Wang, J. Wei. *Finite Morse index implies finite ends.* Communications on Pure and Applied Mathematics 72 (2019), 1044–1119. [DOI](https://doi.org/10.1002/cpa.21812)
 - **[SOTA]** X. Cabré, A. Figalli, X. Ros-Oton, J. Serra. *Stable solutions to semilinear elliptic equations are smooth up to dimension 9.* Acta Mathematica 224 (2020), 187–252. [DOI](https://doi.org/10.4310/acta.2020.v224.n2.a1)
-- **[SOTA]** O. Chodosh, C. Li. *Stable minimal hypersurfaces in $\mathbb{R}^4$.* arXiv:2108.11462, 2021.
+- **[SOTA]** O. Chodosh, C. Li. *Stable minimal hypersurfaces in $\mathbb{R}^4$.* arXiv:2108.11462, 2021. [DOI](https://doi.org/10.4310/acta.2024.v233.n1.a1)
 - **[Survey]** H. Chan, J. Wei. *On De Giorgi's conjecture: recent progress and open problems.* Science China Mathematics 61 (2018), 1925–1946. [DOI](https://doi.org/10.1007/s11425-017-9307-4)
 - **[Survey]** A. Farina, E. Valdinoci. *The state of the art for a conjecture of De Giorgi and related problems.* In *Recent Progress on Reaction-Diffusion Systems and Viscosity Solutions*, World Scientific, 2009, 74–96. [DOI](https://doi.org/10.1142/9789812834744_0004)
+- **[SOTA]** Hardy Chan, Xavier Fernández‐Real, et al.. *Global stable solutions to the free boundary Allen–Cahn and Bernoulli problems in 3D are one-dimensional.* 2026. — [DOI](https://doi.org/10.1090/jams/1074)
+- **[SOTA]** Enric Florit-Simon, Joaquim Serra. *On stable solutions to the Allen-Cahn equation with bounded energy density in \mathbb{R}^4.* 2025. — [DOI](https://doi.org/10.3929/ethz-c-000794449)
 
 ## 10. Worked Example / Concrete Special Case
 

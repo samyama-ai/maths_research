@@ -4,10 +4,11 @@ title: "Geometric Langlands Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Geometric Langlands Conjecture
@@ -102,13 +103,15 @@ Concretely, three gaps remain between Section 4 and Section 1's program:
 2. **Betti and $\ell$-adic transfer.** The Betti conjecture is not formally implied by the de Rham theorem: Riemann–Hilbert does not preserve the relevant singular-support/nilpotence conditions on the automorphic side. The arithmetic $\ell$-adic statement over $\mathbb F_q$, which would feed classical Langlands, requires categorical trace machinery not yet complete.
 3. **Quantum deformation.** For $\kappa\neq\mathrm{crit}$ the conjectured equivalence $D_\kappa\text{-mod}(\mathrm{Bun}_G)\simeq D_{\check\kappa}\text{-mod}(\mathrm{Bun}_{\check G})$ (Gaitsgory, Aganagic–Frenkel–Okounkov) is open except for tori and $\mathrm{SL}_2$-type checks.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Verification of the 2024 proof.** Refereeing and seminar-level verification continues at IHES, Harvard, Yale, Chicago and Bonn; the "vanishing/ambidexterity" chapter (Part IV) is the most scrutinized *(frontier — verify)*.
 - **Arithmetic transfer.** Gaitsgory, Raskin, Xinwen Zhu and collaborators work on categorical trace of Frobenius on $\mathrm{Shv}(\mathrm{Bun}_G)$ to extract classical automorphic consequences; Zhu's "coherent sheaves on the stack of Langlands parameters" is the spectral-side model.
 - **Local Langlands geometrization.** Fargues–Scholze's geometrization over the Fargues–Fontaine curve gives a $p$-adic analogue; interaction with the function-field proof is an active frontier.
 - **Quantum/physics side.** Aganagic–Frenkel–Okounkov's analytic and $q$-deformed program; Kapustin–Witten-style approaches via boundary conditions and $\mathcal N=4$ SYM, pursued by Gaiotto, Witten, Elliott–Yoo.
 - **Betti program.** Ben-Zvi, Nadler, Yun: spectral action, character varieties, and links to skein modules and cluster structures.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhu (2025) on *Coherent sheaves on the stack of Langlands parameters* ([DOI](https://doi.org/10.1090/pspum/112.2/02064)).
 
 ## 8. Future Work
 
@@ -124,16 +127,17 @@ Concretely, three gaps remain between Section 4 and Section 1's program:
 - **[Foundational]** G. Laumon. *Correspondance de Langlands géométrique pour les corps de fonctions.* Duke Mathematical Journal 54 (1987), 309–359. [DOI](https://doi.org/10.1215/s0012-7094-87-05418-4)
 - **[Foundational]** A. Beilinson, V. Drinfeld. *Quantization of Hitchin's integrable system and Hecke eigensheaves.* Preprint, ca. 1991–2000 (unpublished manuscript).
 - **[Foundational]** I. Mirković, K. Vilonen. *Geometric Langlands duality and representations of algebraic groups over commutative rings.* Annals of Mathematics 166 (2007), 95–143. [DOI](https://doi.org/10.4007/annals.2007.166.95)
-- **[Key theorem]** E. Frenkel, D. Gaitsgory, K. Vilonen. *On the geometric Langlands conjecture.* Journal of the AMS 15 (2002), 367–417.
+- **[Key theorem]** E. Frenkel, D. Gaitsgory, K. Vilonen. *On the geometric Langlands conjecture.* Journal of the AMS 15 (2002), 367–417. [DOI](https://doi.org/10.1090/s0894-0347-01-00388-5)
 - **[Key theorem]** D. Gaitsgory. *On a vanishing conjecture appearing in the geometric Langlands correspondence.* Annals of Mathematics 160 (2004), 617–682. [DOI](https://doi.org/10.4007/annals.2004.160.617)
 - **[Formulation]** D. Arinkin, D. Gaitsgory. *Singular support of coherent sheaves and the geometric Langlands conjecture.* Selecta Mathematica 21 (2015), 1–199. [DOI](https://doi.org/10.1007/s00029-014-0167-5)
 - **[SOTA / Recent]** D. Arinkin, D. Beraldo, J. Campbell, L. Chen, J. Færgeman, D. Gaitsgory, K. Lin, S. Raskin, N. Rozenblyum. *Proof of the geometric Langlands conjecture, I–V.* Preprint series, 2024.
 - **[Physics]** A. Kapustin, E. Witten. *Electric-magnetic duality and the geometric Langlands program.* Communications in Number Theory and Physics 1 (2007), 1–236. [DOI](https://doi.org/10.4310/cntp.2007.v1.n1.a1)
 - **[Positive characteristic]** R. Bezrukavnikov, A. Braverman. *Geometric Langlands correspondence for D-modules in prime characteristic: the $\mathrm{GL}(n)$ case.* Pure and Applied Mathematics Quarterly 3 (2007), 153–179. [DOI](https://doi.org/10.4310/pamq.2007.v3.n1.a5)
 - **[Betti]** D. Ben-Zvi, D. Nadler. *Betti geometric Langlands.* Proceedings of Symposia in Pure Mathematics 97.2 (2018), 3–41. [DOI](https://doi.org/10.1090/pspum/097.2/01)
-- **[Survey]** E. Frenkel. *Lectures on the Langlands program and conformal field theory.* In *Frontiers in Number Theory, Physics and Geometry II*, Springer, 2007, 387–533.
+- **[Survey]** E. Frenkel. *Lectures on the Langlands program and conformal field theory.* In *Frontiers in Number Theory, Physics and Geometry II*, Springer, 2007, 387–533. [DOI](https://doi.org/10.1007/978-3-540-30308-4_11)
 - **[Related]** D. Gaitsgory, J. Lurie. *Weil's Conjecture for Function Fields I.* Annals of Mathematics Studies 199, Princeton University Press, 2019. [DOI](https://doi.org/10.23943/princeton/9780691182148.001.0001)
 - **[Local, $p$-adic]** L. Fargues, P. Scholze. *Geometrization of the local Langlands correspondence.* Preprint, arXiv:2102.13459, 2021.
+- **[SOTA]** Xinwen Zhu. *Coherent sheaves on the stack of Langlands parameters.* 2025. — [DOI](https://doi.org/10.1090/pspum/112.2/02064)
 
 ## 10. Worked Example / Concrete Special Case
 

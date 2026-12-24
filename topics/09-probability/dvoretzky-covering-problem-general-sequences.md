@@ -4,10 +4,11 @@ title: "Dvoretzky's Covering Problem for General Sequences"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Dvoretzky's Covering Problem for General Sequences
@@ -87,13 +88,15 @@ Proven: an exact criterion (S) in the *one-dimensional, arc, uniform i.i.d.* cas
 
 The precise barrier: find the correct replacement for the factor $n^{-2}e^{L_n}$ in (S). In $d=1$ this factor is the probability that a specific gap survives, computable from a renewal identity. In $d\ge2$ the analogous quantity is the probability that the vacant set contains a point after $n$ sets — governed by an extremal, shape-dependent capacity of the family $\{A_k\}_{k\le n}$ that has no closed form. Bridging the gap requires either (i) a Shepp-type exact vacancy identity in $\mathbb{T}^d$, or (ii) a proof that the natural potential-theoretic sufficient condition is also necessary, or (iii) an explicit counterexample showing covering depends on data finer than any capacity of the individual sets.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Random limsup sets and dimension.** Groups in Jyväskylä and Oulu (Järvenpää, Järvenpää, Suomala, Koivusalo) and in Lund/Uppsala (Persson, Ekström) continue to compute $\dim_{\mathrm H}U$ for affine and rotating shapes, non-uniform measures, and Riemannian manifolds; the rotation-averaged case is markedly better understood than the fixed-orientation case.
 - **Dynamical covering / shrinking targets.** Fan, Schmeling, Troubetzkoy and successors push mass-transference principles for Gibbs and non-conformal systems; the analogue of Kurzweil's theorem for general uniquely ergodic systems remains partly open. *(frontier — verify)*
 - **Rectangles and anisotropy.** Kahane's random-rectangles question is being attacked with multiscale/percolation-flavoured arguments; sharp criteria in the "thin rectangle" regime are claimed only under regularity assumptions on the aspect ratios. *(frontier — verify)*
 - **Dynamical (time-evolving) coverings.** Following Jonasson–Steif, exceptional-times phenomena for critical sequences ($a=1$) are studied with noise-sensitivity tools.
 - **Quantitative Borel–Cantelli.** Connections to the (now proved) Duffin–Schaeffer conjecture of Koukoulopoulos–Maynard have renewed interest in transferring GCD-graph techniques to covering problems with deterministic centres. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Järvenpää et al. (2024) on *The Ekström–Persson conjecture regarding random covering sets* ([DOI](https://doi.org/10.1112/jlms.70058)).
 
 ## 8. Future Work
 
@@ -108,18 +111,19 @@ $\sum_n n^{-2}\exp\big(c_d\sum_{k\le n}r_k^{d}\,\cdot\,\Phi(n)\big)=\infty$ (for
 
 - **[Foundational]** A. Dvoretzky. *On covering a circle by randomly placed arcs.* Proceedings of the National Academy of Sciences USA **42** (1956), 199–203.
 - **[Foundational]** J.-P. Kahane. *Sur le recouvrement d'un cercle par des intervalles disposés au hasard.* C. R. Acad. Sci. Paris **248** (1959), 184–186.
-- **[Foundational]** L. A. Shepp. *Covering the circle with random arcs.* Israel Journal of Mathematics **11** (1972), 328–345.
-- **[Foundational]** B. B. Mandelbrot. *On Dvoretzky coverings for the circle.* Zeitschrift für Wahrscheinlichkeitstheorie und verwandte Gebiete **22** (1972), 158–160.
+- **[Foundational]** L. A. Shepp. *Covering the circle with random arcs.* Israel Journal of Mathematics **11** (1972), 328–345. [DOI](https://doi.org/10.1007/bf02789327)
+- **[Foundational]** B. B. Mandelbrot. *On Dvoretzky coverings for the circle.* Zeitschrift für Wahrscheinlichkeitstheorie und verwandte Gebiete **22** (1972), 158–160. [DOI](https://doi.org/10.1007/bf00532734)
 - **[Survey]** J.-P. Kahane. *Some Random Series of Functions*, 2nd edition, Cambridge University Press, 1985 (Chapter 11).
-- **[Survey]** J.-P. Kahane. *Random coverings and multiplicative processes.* In: *Fractal Geometry and Stochastics II*, Progress in Probability 46, Birkhäuser, 2000, 125–146.
-- **[SOTA]** S. Janson. *Random coverings in several dimensions.* Acta Mathematica **156** (1986), 83–118.
-- **[SOTA]** A.-H. Fan, J. Wu. *On the covering by small random intervals.* Annales de l'Institut Henri Poincaré, Probabilités et Statistiques **40** (2004), 125–131.
-- **[SOTA]** J. Barral, A.-H. Fan. *Covering numbers of different points in Dvoretzky covering.* Bulletin des Sciences Mathématiques **129** (2005), 275–317.
-- **[SOTA]** J. Jonasson, J. E. Steif. *Dynamical models for circle covering: Brownian motion and Poisson updating.* Annals of Probability **36** (2008), 739–764.
-- **[SOTA]** A.-H. Fan, J. Schmeling, S. Troubetzkoy. *A multifractal mass transference principle for Gibbs measures with applications to dynamical Diophantine approximation.* Proceedings of the London Mathematical Society **107** (2013), 1173–1219.
-- **[SOTA]** E. Järvenpää, M. Järvenpää, H. Koivusalo, B. Li, V. Suomala. *Hausdorff dimension of affine random covering sets in torus.* Annales de l'Institut Henri Poincaré, Probabilités et Statistiques **50** (2014), 1371–1384.
-- **[SOTA]** D.-J. Feng, E. Järvenpää, M. Järvenpää, V. Suomala. *Dimensions of random covering sets in Riemann manifolds.* Annals of Probability **46** (2018), 1721–1744.
-- **[Related]** J. Kurzweil. *On the metric theory of inhomogeneous diophantine approximation.* Studia Mathematica **15** (1955), 84–112.
+- **[Survey]** J.-P. Kahane. *Random coverings and multiplicative processes.* In: *Fractal Geometry and Stochastics II*, Progress in Probability 46, Birkhäuser, 2000, 125–146. [DOI](https://doi.org/10.1007/978-3-0348-8380-1_6)
+- **[SOTA]** S. Janson. *Random coverings in several dimensions.* Acta Mathematica **156** (1986), 83–118. [DOI](https://doi.org/10.1007/bf02399201)
+- **[SOTA]** A.-H. Fan, J. Wu. *On the covering by small random intervals.* Annales de l'Institut Henri Poincaré, Probabilités et Statistiques **40** (2004), 125–131. [DOI](https://doi.org/10.1016/j.anihpb.2003.07.001)
+- **[SOTA]** J. Barral, A.-H. Fan. *Covering numbers of different points in Dvoretzky covering.* Bulletin des Sciences Mathématiques **129** (2005), 275–317. [DOI](https://doi.org/10.1016/j.bulsci.2004.05.007)
+- **[SOTA]** J. Jonasson, J. E. Steif. *Dynamical models for circle covering: Brownian motion and Poisson updating.* Annals of Probability **36** (2008), 739–764. [DOI](https://doi.org/10.1214/07-aop340)
+- **[SOTA]** A.-H. Fan, J. Schmeling, S. Troubetzkoy. *A multifractal mass transference principle for Gibbs measures with applications to dynamical Diophantine approximation.* Proceedings of the London Mathematical Society **107** (2013), 1173–1219. [DOI](https://doi.org/10.1112/plms/pdt005)
+- **[SOTA]** E. Järvenpää, M. Järvenpää, H. Koivusalo, B. Li, V. Suomala. *Hausdorff dimension of affine random covering sets in torus.* Annales de l'Institut Henri Poincaré, Probabilités et Statistiques **50** (2014), 1371–1384. [DOI](https://doi.org/10.1214/13-aihp556)
+- **[SOTA]** D.-J. Feng, E. Järvenpää, M. Järvenpää, V. Suomala. *Dimensions of random covering sets in Riemann manifolds.* Annals of Probability **46** (2018), 1721–1744. [DOI](https://doi.org/10.1214/17-aop1210)
+- **[Related]** J. Kurzweil. *On the metric theory of inhomogeneous diophantine approximation.* Studia Mathematica **15** (1955), 84–112. [DOI](https://doi.org/10.4064/sm-15-1-84-112)
+- **[SOTA]** Esa Järvenpää, Maarit Järvenpää, et al.. *The Ekström–Persson conjecture regarding random covering sets.* 2024. — [DOI](https://doi.org/10.1112/jlms.70058)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "1-2-3 Conjecture"
 topic: 10-theoretical-cs
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # 1-2-3 Conjecture
@@ -89,13 +90,15 @@ $$\text{proved: } \forall G \text{ nice, } \exists\, w:E\to\{1,2,3\}\ \text{prop
 
 Keusch's argument fixes the weight *values* $1,2,3$ and exploits their arithmetic (differences $1$ and $2$, parity of partial sums) in the shifting step; with arbitrary lists $\{a_e,b_e,c_e\}$ these relations vanish. The precise missing step is either (i) a list-robust version of the flexible-vertex shifting scheme, or (ii) a proof that $P_G$ has a nonzero coefficient on some monomial with all exponents at most $2$. Neither is currently in reach. Secondary gaps: reducing Przybyło's $\delta\ge 10^8$-type thresholds in strengthened variants, and the exact characterisation of $\mu(G)\le 2$ (NP-hard, hence structural only).
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **List 1-2-3 Conjecture.** The main open descendant. Best published bound: lists of size $4$ (Keusch, 2023). Work continues on hybrid schemes combining Nullstellensatz certificates for dense parts with shifting on sparse parts. *(frontier — verify)*
 - **1-2 Conjecture (total version).** Weights on vertices and edges from $\{1,2\}$; total-weight-choosability results have driven progress here, and post-2023 work asks whether Keusch's technique transfers. *(frontier — verify)*
 - **Directed, hypergraph and group-valued analogues.** Neighbour-sum distinguishing weightings with weights in $\mathbb{Z}_k$ or on oriented edges; connections to Tutte's $3$-flow conjecture via the Thomassen–Wu–Zhang framework remain the most promising structural bridge.
 - **Algorithmics.** Keusch's proof is constructive and polynomial-time; explicit near-linear-time implementations and distributed/LOCAL-model versions are of active interest in the distributed-computing community. *(frontier — verify)*
 - **Groups.** Kraków (Przybyło, Woźniak and collaborators, AGH), ETH Zürich (Keusch), Université Côte d'Azur (Bensmail and coauthors, who maintain the broadest survey activity on distinguishing labellings), and Chinese groups working on total weight choosability.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Deng et al. (2025) on *The 1-2 conjecture holds for regular graphs* ([DOI](https://doi.org/10.1016/j.jctb.2025.05.002)); and Bensmail et al. (2025) on *Pushing Vertices to Make Graphs Irregular* ([DOI](https://doi.org/10.46298/dmtcs.14963)).
 
 ## 8. Future Work
 
@@ -107,20 +110,22 @@ Keusch's argument fixes the weight *values* $1,2,3$ and exploits their arithmeti
 
 ## 9. Key References
 
-- **[Foundational]** M. Karoński, T. Łuczak, A. Thomason. *Edge weights and vertex colours.* Journal of Combinatorial Theory, Series B, 91(1):151–157, 2004.
-- **[SOTA / Solution]** R. Keusch. *A solution to the 1-2-3 conjecture.* Journal of Combinatorial Theory, Series B, 2024 (arXiv:2303.02611, 2023).
+- **[Foundational]** M. Karoński, T. Łuczak, A. Thomason. *Edge weights and vertex colours.* Journal of Combinatorial Theory, Series B, 91(1):151–157, 2004. [DOI](https://doi.org/10.1016/j.jctb.2003.12.001)
+- **[SOTA / Solution]** R. Keusch. *A solution to the 1-2-3 conjecture.* Journal of Combinatorial Theory, Series B, 2024 (arXiv:2303.02611, 2023). [DOI](https://doi.org/10.1016/j.jctb.2024.01.002)
 - **[SOTA]** R. Keusch. *Vertex-coloring graphs with 4-edge-weightings.* Combinatorica, 43:651–658, 2023.
 - **[Key milestone]** M. Kalkowski, M. Karoński, F. Pfender. *Vertex-coloring edge-weightings: towards the 1-2-3 conjecture.* Journal of Combinatorial Theory, Series B, 100(3):347–349, 2010.
-- **[Milestone]** L. Addario-Berry, K. Dalal, C. McDiarmid, B. A. Reed, A. Thomason. *Vertex-colouring edge-weightings.* Combinatorica, 27(1):1–12, 2007.
-- **[Milestone]** L. Addario-Berry, K. Dalal, B. A. Reed. *Degree constrained subgraphs.* Discrete Applied Mathematics, 156(7):1168–1174, 2008.
-- **[Large degree]** J. Przybyło. *The 1-2-3 Conjecture holds for graphs with large enough minimum degree.* Combinatorica, 2022.
+- **[Milestone]** L. Addario-Berry, K. Dalal, C. McDiarmid, B. A. Reed, A. Thomason. *Vertex-colouring edge-weightings.* Combinatorica, 27(1):1–12, 2007. [DOI](https://doi.org/10.1007/s00493-007-0041-6)
+- **[Milestone]** L. Addario-Berry, K. Dalal, B. A. Reed. *Degree constrained subgraphs.* Discrete Applied Mathematics, 156(7):1168–1174, 2008. [DOI](https://doi.org/10.1016/j.dam.2007.05.059)
+- **[Large degree]** J. Przybyło. *The 1-2-3 Conjecture holds for graphs with large enough minimum degree.* Combinatorica, 2022. [DOI](https://doi.org/10.1007/s00493-021-4822-0)
 - **[Structural]** C. Thomassen, Y. Wu, C.-Q. Zhang. *The 3-flow conjecture, factors modulo k, and the 1-2-3-conjecture.* Journal of Combinatorial Theory, Series B, 121:308–325, 2016.
-- **[List version]** T. Bartnicki, J. Grytczuk, S. Niwczyk. *Weight choosability of graphs.* Journal of Graph Theory, 60(3):242–256, 2009.
-- **[Complexity]** A. Dudek, D. Wajc. *On the complexity of vertex-coloring edge-weightings.* Discrete Mathematics and Theoretical Computer Science, 13(3):45–50, 2011.
+- **[List version]** T. Bartnicki, J. Grytczuk, S. Niwczyk. *Weight choosability of graphs.* Journal of Graph Theory, 60(3):242–256, 2009. [DOI](https://doi.org/10.1002/jgt.20354)
+- **[Complexity]** A. Dudek, D. Wajc. *On the complexity of vertex-coloring edge-weightings.* Discrete Mathematics and Theoretical Computer Science, 13(3):45–50, 2011. [DOI](https://doi.org/10.46298/dmtcs.548)
 - **[Two weights]** H. Lu, Q. Yu, C.-Q. Zhang. *Vertex-coloring 2-edge-weighting of graphs.* European Journal of Combinatorics, 32(1):21–27, 2011.
 - **[Origin of the family]** G. Chartrand, M. S. Jacobson, J. Lehel, O. R. Oellermann, S. Ruiz, F. Saba. *Irregular networks.* Congressus Numerantium, 64:197–210, 1988.
 - **[Survey]** B. Seamone. *The 1-2-3 Conjecture and related problems: a survey.* arXiv:1211.5122, 2012.
-- **[Tool]** N. Alon. *Combinatorial Nullstellensatz.* Combinatorics, Probability and Computing, 8(1–2):7–29, 1999.
+- **[Tool]** N. Alon. *Combinatorial Nullstellensatz.* Combinatorics, Probability and Computing, 8(1–2):7–29, 1999. [DOI](https://doi.org/10.1017/s0963548398003411)
+- **[SOTA]** Kecai Deng, Hongyuan Qiu. *The 1-2 conjecture holds for regular graphs.* 2025. — [DOI](https://doi.org/10.1016/j.jctb.2025.05.002)
+- **[SOTA]** Julien Bensmail, Clara Marcille, Mano Orenga. *Pushing Vertices to Make Graphs Irregular.* 2025. — [DOI](https://doi.org/10.46298/dmtcs.14963)
 
 ## 10. Worked Example / Concrete Special Case
 

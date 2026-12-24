@@ -4,10 +4,11 @@ title: "P versus NP Problem"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # P versus NP Problem
@@ -103,17 +104,17 @@ Quantitatively the gap is stark: current explicit general lower bound $\approx 3
 
 ## 9. Key References
 
-- **[Foundational]** Stephen A. Cook. *The Complexity of Theorem-Proving Procedures.* Proceedings of the 3rd Annual ACM Symposium on Theory of Computing (STOC), 151–158, 1971.
+- **[Foundational]** Stephen A. Cook. *The Complexity of Theorem-Proving Procedures.* Proceedings of the 3rd Annual ACM Symposium on Theory of Computing (STOC), 151–158, 1971. [DOI](https://doi.org/10.1145/800157.805047)
 - **[Foundational]** Leonid A. Levin. *Universal Sequential Search Problems.* Problems of Information Transmission 9(3), 265–266, 1973.
-- **[Foundational]** Richard M. Karp. *Reducibility Among Combinatorial Problems.* In *Complexity of Computer Computations*, Plenum Press, 85–103, 1972.
+- **[Foundational]** Richard M. Karp. *Reducibility Among Combinatorial Problems.* In *Complexity of Computer Computations*, Plenum Press, 85–103, 1972. [DOI](https://doi.org/10.1007/978-1-4684-2001-2_9)
 - **[Foundational]** Michael R. Garey and David S. Johnson. *Computers and Intractability: A Guide to the Theory of NP-Completeness.* W. H. Freeman, 1979.
 - **[Barrier]** Theodore Baker, John Gill, Robert Solovay. *Relativizations of the P =? NP Question.* SIAM Journal on Computing 4(4), 431–442, 1975.
-- **[Barrier]** Alexander A. Razborov and Steven Rudich. *Natural Proofs.* Journal of Computer and System Sciences 55(1), 24–35, 1997 (STOC 1994).
+- **[Barrier]** Alexander A. Razborov and Steven Rudich. *Natural Proofs.* Journal of Computer and System Sciences 55(1), 24–35, 1997 (STOC 1994). [DOI](https://doi.org/10.1145/195058.195134)
 - **[Barrier]** Scott Aaronson and Avi Wigderson. *Algebrization: A New Barrier in Complexity Theory.* ACM Transactions on Computation Theory 1(1), 2009.
-- **[SOTA / Recent]** Ryan Williams. *Non-Uniform ACC Circuit Lower Bounds.* Journal of the ACM 61(1), Article 2, 2014 (CCC 2011).
+- **[SOTA / Recent]** Ryan Williams. *Non-Uniform ACC Circuit Lower Bounds.* Journal of the ACM 61(1), Article 2, 2014 (CCC 2011). [DOI](https://doi.org/10.1109/ccc.2011.36)
 - **[SOTA / Recent]** Cody D. Murray and R. Ryan Williams. *Circuit Lower Bounds for Nondeterministic Quasi-Polytime.* STOC 2018, 890–901.
-- **[SOTA / Recent]** Peter Bürgisser, Christian Ikenmeyer, Greta Panova. *No Occurrence Obstructions in Geometric Complexity Theory.* Journal of the AMS 32, 163–193, 2019.
-- **[SOTA / Recent]** Magnus Gausdal Find, Alexander Golovnev, Edward A. Hirsch, Alexander S. Kulikov. *A Better-Than-3n Lower Bound for the Circuit Complexity of an Explicit Function.* FOCS 2016, 89–98.
+- **[SOTA / Recent]** Peter Bürgisser, Christian Ikenmeyer, Greta Panova. *No Occurrence Obstructions in Geometric Complexity Theory.* Journal of the AMS 32, 163–193, 2019. [DOI](https://doi.org/10.1090/jams/908)
+- **[SOTA / Recent]** Magnus Gausdal Find, Alexander Golovnev, Edward A. Hirsch, Alexander S. Kulikov. *A Better-Than-3n Lower Bound for the Circuit Complexity of an Explicit Function.* FOCS 2016, 89–98. [DOI](https://doi.org/10.1109/focs.2016.19)
 - **[Survey]** Stephen Cook. *The P versus NP Problem.* Official Clay Mathematics Institute Millennium Problem description, 2000.
 - **[Survey]** Lance Fortnow. *The Status of the P versus NP Problem.* Communications of the ACM 52(9), 78–86, 2009.
 - **[Survey]** Avi Wigderson. *Mathematics and Computation: A Theory Revolutionizing Technology and Science.* Princeton University Press, 2019.

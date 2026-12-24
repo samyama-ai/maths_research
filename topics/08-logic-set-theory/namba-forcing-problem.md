@@ -4,10 +4,11 @@ title: "Namba Forcing Problem"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Namba Forcing Problem
@@ -104,13 +105,13 @@ Missing, precisely:
 
 - **[Foundational]** K. Namba. *Independence proof of $(\omega,\omega_1)$-WDL from $(\omega,\omega_1)$-DL.* Commentarii Mathematici Universitatis Sancti Pauli, vol. 19, 1971, pp. 1–12.
 - **[Foundational]** L. Bukovský. *Changing cofinality of $\aleph_2$.* In: Set Theory and Hierarchy Theory (Bierutowice 1975), Lecture Notes in Mathematics 537, Springer, 1976.
-- **[Foundational]** S. Shelah. *Proper and Improper Forcing*, 2nd edition. Perspectives in Mathematical Logic, Springer, 1998. (Chapters XI–XII: Namba forcing, semiproperness, RCS iteration.)
-- **[Foundational]** T. Jech. *Set Theory*, 3rd millennium edition. Springer Monographs in Mathematics, 2003. (Namba forcing and $\omega_1$-preservation.)
-- **[SOTA / Recent]** J. Krueger. *Namba forcing and no good scale.* The Journal of Symbolic Logic, vol. 78, 2013.
-- **[SOTA / Recent]** S. Cox and J. Krueger. *Namba forcing, weak approximation, and guessing.* The Journal of Symbolic Logic, vol. 83, 2018.
-- **[SOTA / Recent]** M. Foreman, M. Magidor, S. Shelah. *Martin's Maximum, saturated ideals, and non-regular ultrafilters. Part I.* Annals of Mathematics, vol. 127, 1988, pp. 1–47.
-- **[Survey]** L. Bukovský and E. Copláková-Hájková. *Minimal collapsing extensions of models of ZFC.* Annals of Pure and Applied Logic, vol. 46, 1990.
-- **[Survey]** H.-D. Donder and J.-P. Levinski. *Some principles related to Chang's conjecture.* Annals of Pure and Applied Logic, vol. 45, 1989.
+- **[Foundational]** S. Shelah. *Proper and Improper Forcing*, 2nd edition. Perspectives in Mathematical Logic, Springer, 1998. (Chapters XI–XII: Namba forcing, semiproperness, RCS iteration.). [DOI](https://doi.org/10.1007/978-3-662-12831-2)
+- **[Foundational]** T. Jech. *Set Theory*, 3rd millennium edition. Springer Monographs in Mathematics, 2003. (Namba forcing and $\omega_1$-preservation.). [DOI](https://doi.org/10.1007/3-540-44761-x)
+- **[SOTA / Recent]** J. Krueger. *Namba forcing and no good scale.* The Journal of Symbolic Logic, vol. 78, 2013. [DOI](https://doi.org/10.2178/jsl.7803050)
+- **[SOTA / Recent]** S. Cox and J. Krueger. *Namba forcing, weak approximation, and guessing.* The Journal of Symbolic Logic, vol. 83, 2018. [DOI](https://doi.org/10.1017/jsl.2018.30)
+- **[SOTA / Recent]** M. Foreman, M. Magidor, S. Shelah. *Martin's Maximum, saturated ideals, and non-regular ultrafilters. Part I.* Annals of Mathematics, vol. 127, 1988, pp. 1–47. [DOI](https://doi.org/10.2307/1971415)
+- **[Survey]** L. Bukovský and E. Copláková-Hájková. *Minimal collapsing extensions of models of ZFC.* Annals of Pure and Applied Logic, vol. 46, 1990. [DOI](https://doi.org/10.1016/0168-0072(90)90006-n)
+- **[Survey]** H.-D. Donder and J.-P. Levinski. *Some principles related to Chang's conjecture.* Annals of Pure and Applied Logic, vol. 45, 1989. [DOI](https://doi.org/10.1016/0168-0072(89)90030-4)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Farrell-Jones Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Farrell-Jones Conjecture
@@ -113,13 +114,15 @@ Known cases are exactly the groups admitting a *finitely $\mathcal{F}$-amenable 
 
 No interpolation exists between (1) and (3): every group is either in the flow-space regime or entirely untouched.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Bonn school (Lück, Bartels/Münster).** Ongoing extension of the finitely-$\mathcal{F}$-amenable criterion; Lück's book-length treatment *Isomorphism Conjectures in K- and L-Theory* remains the reference in progress.
 - **$\mathrm{Out}(F_n)$ and free-by-cyclic groups.** Bestvina–Fujiwara–Wigglesworth established FJC for hyperbolic-by-cyclic and free-by-cyclic groups (arXiv, 2021) using train-track dynamics as a substitute flow. Extending this to all of $\mathrm{Out}(F_n)$ is the flagship open case *(frontier — verify)*.
 - **Cube complexes and Helly groups.** Groups acting properly cocompactly on Helly complexes / injective metric spaces are being pushed into the CAT(0) framework via bicombings.
 - **Higher/relative assembly.** Kasprowski, Winges and collaborators study the assembly map for finite-dimensionality and "$K$-theory of the Farrell–Jones assembly as a localizing invariant" (Bunke–Kasprowski–Winges), reformulating assembly in terms of coarse homology theories.
 - **Counterexample hunting.** A minority program looks at Gromov monsters and lacunary hyperbolic groups; nothing conclusive *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bunke et al. (2026) on *On the Farrell–Jones conjecture for localising invariants* ([DOI](https://doi.org/10.1016/j.aim.2026.110788)); and Lück (2025) on *Survey on the Farrell–Jones conjecture* ([DOI](https://doi.org/10.1090/bull/1876)).
 
 ## 8. Future Work
 
@@ -143,6 +146,8 @@ No interpolation exists between (1) and (3): every group is either in the flow-s
 - **[Survey]** A. Bartels. *On proofs of the Farrell–Jones conjecture.* In: Topology and Geometric Group Theory, Springer Proceedings in Mathematics & Statistics 184, 2016, 1–31. [DOI](https://doi.org/10.1007/978-3-319-43674-6_1)
 - **[Context]** N. Higson, V. Lafforgue, G. Skandalis. *Counterexamples to the Baum–Connes conjecture.* Geometric and Functional Analysis 12 (2002), 330–354. [DOI](https://doi.org/10.1007/s00039-002-8249-5)
 - **[Recent]** B. Brück, D. Kielak, X. Wu. *The Farrell–Jones Conjecture for normally poly-free groups.* Proceedings of the AMS 149 (2021), 2349–2356. [DOI](https://doi.org/10.1090/proc/15357)
+- **[SOTA]** Ulrich Bunke, Daniel Kasprowski, Christoph Winges. *On the Farrell–Jones conjecture for localising invariants.* 2026. — [DOI](https://doi.org/10.1016/j.aim.2026.110788)
+- **[SOTA]** Wolfgang Lück. *Survey on the Farrell–Jones conjecture.* 2025. — [DOI](https://doi.org/10.1090/bull/1876)
 
 ## 10. Worked Example / Concrete Special Case
 

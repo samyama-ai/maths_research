@@ -4,10 +4,11 @@ title: "Grimm's Conjecture"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Grimm's Conjecture
@@ -65,12 +66,14 @@ To fully resolve the conjecture, one must cross the barrier of showing that for 
 
 Because Cramér's conjecture suggests prime gaps can be as large as $k \approx \log^2 p$, one must unconditionally prove that a distinct prime mapping can survive gaps of logarithmic size. Current unconditional bounds (like $O(n^{0.45})$) are macroscopic polynomial scales, whereas Grimm's conjecture requires microscopic precision over intervals of size $\log^2 n$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Current research is largely focused on the intersection of probabilistic number theory and extremal combinatorics.
 - **Smooth Numbers in Short Intervals:** Researchers attempt to bound the number of smooth numbers that can exist in an interval of length $k$. If an interval contains too many smooth numbers, Hall's condition fails. Proving rigorous upper bounds on the density of smooth numbers in short intervals is the most active strategy.
 - **Combinatorial Sieves:** Finding structural algebraic properties of subsets of $U$ (from the bipartite graph) that would restrict how small $|N(A)|$ can get.
 - *(frontier — verify)* Recent preprints explore using connections to the ABC conjecture to bound the prime factors of adjacent integers to strictly forbid dense topological clusters of smooth numbers.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ross (2026) on *Minimal Repair of Largest Prime Factors in Grimm's Conjecture* ([DOI](https://doi.org/10.5281/zenodo.24700136)); and Kawane (2026) on *Unconditional Fixed-Length Closure of Grimm's Conjecture Through k = 121 and Exhaustive Prime-Gap Verification to 2 × 10^12 for Erdős Problem 375* ([DOI](https://doi.org/10.5281/zenodo.24901244)).
 
 ## 8. Future Work
 
@@ -83,6 +86,8 @@ Leading mathematicians suggest two primary pathways for future work:
 - **[Foundational]** C. A. Grimm. *A conjecture on consecutive composite numbers.* The American Mathematical Monthly, 1969. [DOI](https://doi.org/10.1080/00029890.1969.12000430)
 - **[Foundational]** P. Erdős and J. L. Selfridge. *Some problems on the prime factors of consecutive integers II.* Proceedings of the Washington State University Conference on Number Theory, 1971.
 - **[SOTA / Recent]** S. Laishram and M. Ram Murty. *Grimm's Conjecture and Smooth Numbers.* Michigan Mathematical Journal, 2012. [DOI](https://doi.org/10.1307/mmj/1331222852)
+- **[SOTA]** Michael M. Ross. *Minimal Repair of Largest Prime Factors in Grimm's Conjecture.* 2026. — [DOI](https://doi.org/10.5281/zenodo.24700136)
+- **[SOTA]** Reid Kawane. *Unconditional Fixed-Length Closure of Grimm's Conjecture Through k = 121 and Exhaustive Prime-Gap Verification to 2 × 10^12 for Erdős Problem 375.* 2026. — [DOI](https://doi.org/10.5281/zenodo.24901244)
 
 ## 10. Worked Example / Concrete Special Case
 

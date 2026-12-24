@@ -4,10 +4,11 @@ title: "Consistency of Positive Set Theory"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Consistency of Positive Set Theory
@@ -105,13 +106,13 @@ The exact step required: either (a) build a model of generalized positive compre
 ## 9. Key References
 
 - **[Foundational]** R. J. Malitz. *Set Theory in Which the Axiom of Foundation Fails.* PhD thesis, University of California, Los Angeles, 1976.
-- **[Foundational]** M. Forti, R. Hinnion. *The Consistency Problem for Positive Comprehension Principles.* The Journal of Symbolic Logic, 54(4):1401–1418, 1989.
+- **[Foundational]** M. Forti, R. Hinnion. *The Consistency Problem for Positive Comprehension Principles.* The Journal of Symbolic Logic, 54(4):1401–1418, 1989. [DOI](https://doi.org/10.2307/2274822)
 - **[Foundational]** E. Weydert. *How to Approximate the Naive Comprehension Scheme Inside of Classical Logic.* Dissertation, Universität Bonn; Bonner Mathematische Schriften 194, 1989.
 - **[SOTA]** O. Esser. *On the Consistency of a Positive Theory.* Mathematical Logic Quarterly, 45(1):105–116, 1999.
 - **[SOTA]** O. Esser. *Inconsistency of the Axiom of Choice with the Positive Theory $\mathsf{GPK}^+_\infty$.* The Journal of Symbolic Logic, 65(4):1911–1916, 2000.
-- **[SOTA]** O. Esser. *On the Axiom of Extensionality in the Positive Set Theory.* Mathematical Logic Quarterly, 49(1):97–100, 2003.
-- **[Structural]** M. Forti, F. Honsell. *A General Construction of Hyperuniverses.* Theoretical Computer Science, 156(1–2):203–215, 1996.
-- **[Recent]** R. Hinnion, T. Libert. *Positive Abstraction and Extensionality.* The Journal of Symbolic Logic, 68(3):828–836, 2003.
+- **[SOTA]** O. Esser. *On the Axiom of Extensionality in the Positive Set Theory.* Mathematical Logic Quarterly, 49(1):97–100, 2003. [DOI](https://doi.org/10.1002/malq.200310009)
+- **[Structural]** M. Forti, F. Honsell. *A General Construction of Hyperuniverses.* Theoretical Computer Science, 156(1–2):203–215, 1996. [DOI](https://doi.org/10.1016/0304-3975(95)00087-9)
+- **[Recent]** R. Hinnion, T. Libert. *Positive Abstraction and Extensionality.* The Journal of Symbolic Logic, 68(3):828–836, 2003. [DOI](https://doi.org/10.2178/jsl/1058448441)
 - **[Survey]** O. Esser. *Une théorie positive des ensembles.* Cahiers du Centre de Logique 13, Academia-Bruylant, Louvain-la-Neuve, 2004.
 - **[Survey]** M. R. Holmes. *Alternative Axiomatic Set Theories.* Stanford Encyclopedia of Philosophy, revised edition.
 

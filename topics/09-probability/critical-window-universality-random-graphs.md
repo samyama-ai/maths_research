@@ -4,10 +4,11 @@ title: "Erdos–Renyi Critical Window Universality for Inhomogeneous Random Grap
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Erdős–Rényi Critical Window Universality for Inhomogeneous Random Graphs
@@ -93,12 +94,14 @@ Not proven: (a) a **general-kernel theorem** — an if-and-only-if analytic cond
 
 The precise step to be crossed: replace "the exploration walk of the model converges to a Lévy-type process by a martingale FCLT" with a spectral-theoretic statement about $T_\kappa$ near $\|T_\kappa\|=1$ that forces the same convergence without an i.i.d. weight representation.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Eindhoven / Amsterdam (van der Hofstad and collaborators).** Programme extending the moment dichotomy to spatial and geometric IRGs; volume 2 of *Random Graphs and Complex Networks* consolidates the critical-window machinery.
 - **UNC Chapel Hill (Bhamidi) and collaborators (Sen, Wang, Broutin).** "Basin of attraction" programme: identifying which dynamic graph processes converge to the standard multiplicative coalescent, and computing the corresponding continuum limits.
 - **Oxford / Paris (Goldschmidt, Broutin, Marzouk).** Continuum-limit side: GHP compactness criteria for critical graphs with surplus, and the scaling limit of critical graphs with prescribed degrees. *(frontier — verify)* Recent preprints aim at a unified "critical graph $\Rightarrow$ inhomogeneous continuum random tree with identifications" statement covering all $\tau>3$.
 - **Percolation-on-graphs route.** Critical percolation on high-dimensional tori and on expanders shows ER-window behaviour; transferring these triangle-condition arguments to IRGs is an active line. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hutchcroft (2025) on *Critical cluster volumes in hierarchical percolation* ([DOI](https://doi.org/10.1112/plms.70023)).
 
 ## 8. Future Work
 
@@ -111,21 +114,22 @@ The precise step to be crossed: replace "the exploration walk of the model conve
 ## 9. Key References
 
 - **[Foundational]** P. Erdős, A. Rényi. *On the evolution of random graphs.* Publ. Math. Inst. Hungar. Acad. Sci., 1960.
-- **[Foundational]** B. Bollobás. *The evolution of random graphs.* Transactions of the AMS 286, 1984.
-- **[Foundational]** S. Janson, D. E. Knuth, T. Łuczak, B. Pittel. *The birth of the giant component.* Random Structures & Algorithms 4, 1993.
-- **[Foundational]** D. Aldous. *Brownian excursions, critical random graphs and the multiplicative coalescent.* Annals of Probability 25(2), 1997.
-- **[Foundational]** D. Aldous, V. Limic. *The entrance boundary of the multiplicative coalescent.* Electronic Journal of Probability 3, 1998.
-- **[Foundational]** B. Bollobás, S. Janson, O. Riordan. *The phase transition in inhomogeneous random graphs.* Random Structures & Algorithms 31(1), 2007.
-- **[SOTA]** S. Bhamidi, R. van der Hofstad, J. van Leeuwaarden. *Scaling limits for critical inhomogeneous random graphs with finite third moments.* Electronic Journal of Probability 15, 2010.
-- **[SOTA]** S. Bhamidi, R. van der Hofstad, J. van Leeuwaarden. *Novel scaling limits for critical inhomogeneous random graphs.* Annals of Probability 40(6), 2012.
-- **[SOTA]** L. Addario-Berry, N. Broutin, C. Goldschmidt. *The continuum limit of critical random graphs.* Probability Theory and Related Fields 152, 2012.
-- **[SOTA]** S. Dhara, R. van der Hofstad, J. van Leeuwaarden, S. Sen. *Critical window for the configuration model: finite third moment degrees.* Electronic Journal of Probability 22, 2017.
-- **[SOTA]** S. Dhara, R. van der Hofstad, J. van Leeuwaarden, S. Sen. *Heavy-tailed configuration models at criticality.* Annales de l'IHP Probabilités et Statistiques 56(3), 2020.
+- **[Foundational]** B. Bollobás. *The evolution of random graphs.* Transactions of the AMS 286, 1984. [DOI](https://doi.org/10.1090/s0002-9947-1984-0756039-5)
+- **[Foundational]** S. Janson, D. E. Knuth, T. Łuczak, B. Pittel. *The birth of the giant component.* Random Structures & Algorithms 4, 1993. [DOI](https://doi.org/10.1002/rsa.3240040303)
+- **[Foundational]** D. Aldous. *Brownian excursions, critical random graphs and the multiplicative coalescent.* Annals of Probability 25(2), 1997. [DOI](https://doi.org/10.1214/aop/1024404421)
+- **[Foundational]** D. Aldous, V. Limic. *The entrance boundary of the multiplicative coalescent.* Electronic Journal of Probability 3, 1998. [DOI](https://doi.org/10.1214/ejp.v3-25)
+- **[Foundational]** B. Bollobás, S. Janson, O. Riordan. *The phase transition in inhomogeneous random graphs.* Random Structures & Algorithms 31(1), 2007. [DOI](https://doi.org/10.1002/rsa.20168)
+- **[SOTA]** S. Bhamidi, R. van der Hofstad, J. van Leeuwaarden. *Scaling limits for critical inhomogeneous random graphs with finite third moments.* Electronic Journal of Probability 15, 2010. [DOI](https://doi.org/10.1214/ejp.v15-817)
+- **[SOTA]** S. Bhamidi, R. van der Hofstad, J. van Leeuwaarden. *Novel scaling limits for critical inhomogeneous random graphs.* Annals of Probability 40(6), 2012. [DOI](https://doi.org/10.1214/11-aop680)
+- **[SOTA]** L. Addario-Berry, N. Broutin, C. Goldschmidt. *The continuum limit of critical random graphs.* Probability Theory and Related Fields 152, 2012. [DOI](https://doi.org/10.1007/s00440-010-0325-4)
+- **[SOTA]** S. Dhara, R. van der Hofstad, J. van Leeuwaarden, S. Sen. *Critical window for the configuration model: finite third moment degrees.* Electronic Journal of Probability 22, 2017. [DOI](https://doi.org/10.1214/17-ejp29)
+- **[SOTA]** S. Dhara, R. van der Hofstad, J. van Leeuwaarden, S. Sen. *Heavy-tailed configuration models at criticality.* Annales de l'IHP Probabilités et Statistiques 56(3), 2020. [DOI](https://doi.org/10.1214/19-aihp980)
 - **[SOTA]** S. Bhamidi, R. van der Hofstad, S. Sen. *The multiplicative coalescent, inhomogeneous continuum random trees, and new universality classes.* Probability Theory and Related Fields 170, 2018.
-- **[Recent]** S. Bhamidi, S. Dhara, R. van der Hofstad, S. Sen. *Universality for critical heavy-tailed network models: metric structure of maximal components.* Electronic Journal of Probability 25, 2020.
-- **[Survey]** R. van der Hofstad. *Random Graphs and Complex Networks, Vol. 1.* Cambridge University Press, 2017.
-- **[Survey]** S. Janson, T. Łuczak, A. Ruciński. *Random Graphs.* Wiley, 2000.
-- **[Related]** T. Turova. *Diffusion approximation for the components in critical inhomogeneous random graphs of rank 1.* Random Structures & Algorithms 43, 2013.
+- **[Recent]** S. Bhamidi, S. Dhara, R. van der Hofstad, S. Sen. *Universality for critical heavy-tailed network models: metric structure of maximal components.* Electronic Journal of Probability 25, 2020. [DOI](https://doi.org/10.1214/19-ejp408)
+- **[Survey]** R. van der Hofstad. *Random Graphs and Complex Networks, Vol. 1.* Cambridge University Press, 2017. [DOI](https://doi.org/10.1017/9781316779422)
+- **[Survey]** S. Janson, T. Łuczak, A. Ruciński. *Random Graphs.* Wiley, 2000. [DOI](https://doi.org/10.1017/cbo9780511814068)
+- **[Related]** T. Turova. *Diffusion approximation for the components in critical inhomogeneous random graphs of rank 1.* Random Structures & Algorithms 43, 2013. [DOI](https://doi.org/10.1002/rsa.20503)
+- **[SOTA]** Tom Hutchcroft. *Critical cluster volumes in hierarchical percolation.* 2025. — [DOI](https://doi.org/10.1112/plms.70023)
 
 ## 10. Worked Example / Concrete Special Case
 

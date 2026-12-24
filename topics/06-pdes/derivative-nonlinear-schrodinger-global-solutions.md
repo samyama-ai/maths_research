@@ -4,10 +4,11 @@ title: "Derivative Nonlinear Schrodinger Global Solutions"
 topic: 06-pdes
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Global Solutions of the Derivative Nonlinear Schrödinger Equation
@@ -106,13 +107,15 @@ Between §4 and §1 the remaining gap on the line has closed for **existence and
 3. **Below $L^2$.** For $s<0$, the equation is expected to be ill-posed in the norm-inflation sense; a proof at every negative $s$ is not complete.
 4. **Non-integrable robustness.** Both proofs use complete integrability. No purely PDE argument (energy/virial/Morawetz) currently gives large-data global existence, so perturbations of DNLS remain open.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Commuting-flow school** (UCLA/UCSD: Killip, Vișan, Harrop-Griffiths, Ntekoume). Extension of the $L^2$ argument to modified/Chen–Lee–Liu variants of DNLS and to sharp low-regularity thresholds; work on the same method for the periodic problem. *(frontier — verify)*
 - **Bahouri–Perelman program** (Paris / Johns Hopkins). Refinement of the profile decomposition to yield quantitative growth bounds and to handle non-generic scattering data. *(frontier — verify)*
 - **Riemann–Hilbert analysis** (Perry, Sulem, Pelinovsky, Saalmann). Long-time asymptotics through soliton–soliton and soliton–radiation interaction regimes, including the algebraic-soliton limit and $\bar\partial$-steepest-descent methods at low regularity.
 - **Stability theory.** Multi-soliton stability and the degenerate endpoint $c=2\sqrt\omega$; interaction of the $4\pi$ threshold with orbital stability constants (Ohta, Kwon, Wu, Ning).
 - **Blow-up for gDNLS.** Numerical and analytical study of finite-time singularity formation for $\sigma>1$, including rate and profile, where the integrable structure is absent (Liu–Simpson–Sulem; Hayashi–Ozawa follow-ups).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Pineau et al. (2025) on *Global well-posedness for the generalized derivative nonlinear Schrödinger equation* ([DOI](https://doi.org/10.1088/1361-6544/add076)); and Badreddine (2024) on *On the global well-posedness of the Calogero–Sutherland derivative nonlinear Schrödinger equation* ([DOI](https://doi.org/10.2140/paa.2024.6.379)).
 
 ## 8. Future Work
 
@@ -136,9 +139,11 @@ Between §4 and §1 the remaining gap on the line has closed for **existence and
 - **[Integrable methods]** R. Jenkins, J. Liu, P. Perry, C. Sulem. *Global well-posedness for the derivative nonlinear Schrödinger equation.* Communications in Partial Differential Equations **43** (2018), 1151–1195.
 - **[Integrable methods]** D. Pelinovsky, Y. Shimabukuro. *Existence of global solutions to the derivative NLS equation with the inverse scattering transform method.* International Mathematics Research Notices **2018**, 5663–5728. [DOI](https://doi.org/10.1093/imrn/rnx051)
 - **[Resolution]** H. Bahouri, G. Perelman. *Global well-posedness for the derivative nonlinear Schrödinger equation.* Inventiones Mathematicae **229** (2022), 639–688. [DOI](https://doi.org/10.1007/s00222-022-01113-0)
-- **[Resolution, critical space]** B. Harrop-Griffiths, R. Killip, M. Ntekoume, M. Vișan. *Global well-posedness for the derivative nonlinear Schrödinger equation in $L^2(\mathbb{R})$.* arXiv:2204.12548 (2022).
+- **[Resolution, critical space]** B. Harrop-Griffiths, R. Killip, M. Ntekoume, M. Vișan. *Global well-posedness for the derivative nonlinear Schrödinger equation in $L^2(\mathbb{R})$.* arXiv:2204.12548 (2022). [DOI](https://doi.org/10.4171/jems/1490)
 - **[Stability]** M. Colin, M. Ohta. *Stability of solitary waves for derivative nonlinear Schrödinger equation.* Annales de l'IHP – Analyse Non Linéaire **23** (2006), 753–764.
 - **[Blow-up, generalized]** X. Liu, G. Simpson, C. Sulem. *Stability of solitary waves for a generalized derivative nonlinear Schrödinger equation.* Journal of Nonlinear Science **23** (2013), 557–583. [DOI](https://doi.org/10.1007/s00332-012-9161-2)
+- **[SOTA]** Ben Pineau, Mitchell A. Taylor. *Global well-posedness for the generalized derivative nonlinear Schrödinger equation.* 2025. — [DOI](https://doi.org/10.1088/1361-6544/add076)
+- **[SOTA]** Rana Badreddine. *On the global well-posedness of the Calogero–Sutherland derivative nonlinear Schrödinger equation.* 2024. — [DOI](https://doi.org/10.2140/paa.2024.6.379)
 
 ## 10. Worked Example / Concrete Special Case
 

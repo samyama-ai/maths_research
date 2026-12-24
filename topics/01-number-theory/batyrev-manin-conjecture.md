@@ -4,10 +4,11 @@ title: "Batyrev-Manin Conjecture"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Batyrev-Manin Conjecture
@@ -67,12 +68,14 @@ The conjecture has been proven for several highly symmetric and specific low-dim
 
 The central frontier lies between varieties that admit an embedding into a highly structured space with large symmetries (where analytic number theory and representation theory succeed) and structurally "generic" varieties (where point counting behaves quasi-randomly but is governed by deep geometric invariants). Bridging this gap requires the development of fundamentally new non-abelian Diophantine counting methods or systematic frameworks to break general Fano varieties into fibrations of analytically tractable varieties (leveraging the Minimal Model Program).
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Universal Torsors and Descent:** Researchers continue to expand the descent method, lifting the counting problem from $X$ to its universal torsor $\mathcal{T}_X$ (a higher-dimensional variety with simpler geometry). This structurally converts a problem of rational points into a problem of integral points on an affine variety.
 - **Minimal Model Program (MMP) in Arithmetic:** A major active direction led by Lehmann, Sengupta, Tanimoto, and others leverages the MMP to theoretically predict the geometry of accumulating subvarieties using movable cones and pseudo-effective cones of divisors.
 - **Function Field Analogues:** Extensive work is being done on the Geometric Manin's Conjecture over $\mathbb{C}(t)$ by studying the homological stability of the moduli spaces of rational curves on Fano varieties. *(frontier — verify)*
 - **Fibrations:** Applying sieve methods and the circle method to Fano varieties structured as conic bundles or Del Pezzo fibrations over computationally simpler base spaces like $\mathbb{P}^1$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lehmann et al. (2026) on *Non-Free Sections of Fano Fibrations* ([DOI](https://doi.org/10.1090/memo/1626)); and Pierce et al. (2026) on *A guide to Tauberian theorems for arithmetic applications* ([DOI](https://doi.org/10.2140/ent.2026.5.271)).
 
 ## 8. Future Work
 
@@ -86,9 +89,11 @@ Leading mathematicians have proposed the following open pathways:
 - **[Foundational]** Franke, J., Manin, Y. I., & Tschinkel, Y. *Rational points of bounded height on Fano varieties.* Inventiones mathematicae, 1989. [DOI](https://doi.org/10.1007/bf01233436)
 - **[Foundational]** Batyrev, V. V., & Manin, Y. I. *Sur le nombre des points rationnels de hauteur borné des variétés algébriques.* Mathematische Annalen, 1990. [DOI](https://doi.org/10.1007/bf01453564)
 - **[Foundational]** Peyre, E. *Hauteurs et nombres de Tamagawa sur les variétés de Fano.* Duke Mathematical Journal, 1995. [DOI](https://doi.org/10.1215/s0012-7094-95-07904-6)
-- **[Foundational]** Batyrev, V. V., & Tschinkel, Y. *Rational points on some Fano cubic bundles.* Comptes Rendus de l'Académie des Sciences, Série I, 1996.
+- **[Foundational]** Batyrev, V. V., & Tschinkel, Y. *Rational points on some Fano cubic bundles.* Comptes Rendus de l'Académie des Sciences, Série I, 1996. [arXiv:alg-geom/9602013](https://arxiv.org/abs/alg-geom/9602013)
 - **[SOTA / Recent]** Lehmann, B., Sengupta, A., & Tanimoto, S. *Geometric properties of exceptional sets in Manin's conjecture.* Duke Mathematical Journal, 2018.
 - **[Survey]** Browning, T. D. *Quantitative Arithmetic of Projective Varieties.* Progress in Mathematics, Vol. 277. Birkhäuser, 2009. [DOI](https://doi.org/10.1007/978-3-0346-0129-0)
+- **[SOTA]** Brian Lehmann, Eric Riedl, Sho Tanimoto. *Non-Free Sections of Fano Fibrations.* 2026. — [DOI](https://doi.org/10.1090/memo/1626)
+- **[SOTA]** Lillian B. Pierce, Caroline L. Turnage‐Butterbaugh, Asif Zaman. *A guide to Tauberian theorems for arithmetic applications.* 2026. — [DOI](https://doi.org/10.2140/ent.2026.5.271)
 
 ## 10. Worked Example / Concrete Special Case
 

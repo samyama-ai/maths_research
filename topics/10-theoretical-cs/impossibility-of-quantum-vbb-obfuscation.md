@@ -4,10 +4,11 @@ title: "Impossibility of Quantum Virtual Black Box Obfuscation"
 topic: 10-theoretical-cs
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Impossibility of Quantum Virtual Black Box Obfuscation
@@ -90,12 +91,14 @@ Two precise steps separate them.
 1. **Remove the assumption.** ABDS's adversary needs a way to evaluate $\rho_C$ on an input hidden from the program. QFHE is the only known mechanism. An unconditional proof needs an information-theoretic input-hiding gadget — or a proof that none exists, which would show impossibility of quantum VBB is *equivalent* to a cryptographic assumption. Note the barrier: if one-way functions do not exist, many obfuscation notions become trivially satisfiable in restricted settings, so some assumption may be unavoidable.
 2. **Cross to quantum programs.** The attack requires a "checker" circuit $D$ that tests whether a ciphertext decrypts to $\beta$ — a classical predicate on a classical output. For a quantum circuit whose output is a state $|\psi\rangle$, equality testing is only possible via SWAP test with constant soundness and consumes copies. No known family of quantum circuits has both (i) a hard-to-learn secret and (ii) an efficiently checkable relation on quantum outputs robust to one-shot access.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Ideal obfuscation for quantum programs.** Bartusek–Brakerski–Vaikuntanathan (STOC 2024) obfuscate pseudodeterministic quantum programs relative to a classical oracle, achieving full VBB-style security in that model; Bartusek–Kitagawa–Nishimaki–Yamakawa (STOC 2024) do so for pseudodeterministic circuits under LWE plus indistinguishability obfuscation. These are *positive* results that co-exist with ABDS precisely because the obfuscated object is a quantum state whose evaluation is pseudodeterministic and the model is idealized. Delimiting exactly which quantum classes escape is the active frontier.
 - **Quantum iO.** Coladangelo–Gunn (STOC 2024) develop applications of "quantum state iO"; whether any candidate is secure remains open. *(frontier — verify)*
 - **Copy-protection / unclonable cryptography.** Ananth–La Placa (EUROCRYPT 2021) rule out general quantum copy-protection using techniques close in spirit to ABDS; the shared toolkit (QFHE + compute-and-compare obfuscation) is being pushed toward broader no-go theorems. Groups at QuICS/Maryland (Alagic), Weizmann (Brakerski), QuSoft/Amsterdam (Schaffner, Dulek), NTT/AIST (Nishimaki, Yamakawa) and Berkeley/NYU are the principal centers.
 - **Unconditional variants.** Attempts to derive impossibility from the no-cloning theorem alone, without LWE, have so far produced only results for restricted evaluator interfaces. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Coladangelo et al. (2024) on *How to Use Quantum Indistinguishability Obfuscation* ([DOI](https://doi.org/10.1145/3618260.3649779)); and Coladangelo et al. (2024) on *Quantum copy-protection of compute-and-compare programs in the quantum random oracle model* ([DOI](https://doi.org/10.22331/q-2024-05-02-1330)).
 
 ## 8. Future Work
 
@@ -107,19 +110,21 @@ Two precise steps separate them.
 
 ## 9. Key References
 
-- **[Foundational]** B. Barak, O. Goldreich, R. Impagliazzo, S. Rudich, A. Sahai, S. Vadhan, K. Yang. *On the (Im)possibility of Obfuscating Programs.* CRYPTO 2001; journal version, Journal of the ACM 59(2), Article 6, 2012.
+- **[Foundational]** B. Barak, O. Goldreich, R. Impagliazzo, S. Rudich, A. Sahai, S. Vadhan, K. Yang. *On the (Im)possibility of Obfuscating Programs.* CRYPTO 2001; journal version, Journal of the ACM 59(2), Article 6, 2012. [DOI](https://doi.org/10.1145/2160158.2160159)
 - **[Foundational]** G. Alagic, B. Fefferman. *On Quantum Obfuscation.* arXiv:1602.01771, 2016.
-- **[SOTA]** G. Alagic, Z. Brakerski, Y. Dulek, C. Schaffner. *Impossibility of Quantum Virtual Black-Box Obfuscation of Classical Circuits.* CRYPTO 2021, LNCS 12825, Springer.
-- **[SOTA / Recent]** J. Bartusek, Z. Brakerski, V. Vaikuntanathan. *Quantum State Obfuscation from Classical Oracles.* STOC 2024.
-- **[SOTA / Recent]** J. Bartusek, F. Kitagawa, R. Nishimaki, T. Yamakawa. *Obfuscation of Pseudo-Deterministic Quantum Circuits.* STOC 2024.
-- **[Tools]** U. Mahadev. *Classical Homomorphic Encryption for Quantum Circuits.* FOCS 2018; SIAM Journal on Computing 52(6), 2020.
-- **[Tools]** Z. Brakerski. *Quantum FHE (Almost) As Secure As Classical.* CRYPTO 2018, LNCS 10993.
-- **[Related]** P. Ananth, R. L. La Placa. *Secure Software Leasing.* EUROCRYPT 2021, LNCS 12697.
-- **[Related]** J. Bartusek, G. Malavolta. *Indistinguishability Obfuscation of Null Quantum Circuits and Applications.* ITCS 2022.
+- **[SOTA]** G. Alagic, Z. Brakerski, Y. Dulek, C. Schaffner. *Impossibility of Quantum Virtual Black-Box Obfuscation of Classical Circuits.* CRYPTO 2021, LNCS 12825, Springer. [DOI](https://doi.org/10.1007/978-3-030-84242-0_18)
+- **[SOTA / Recent]** J. Bartusek, Z. Brakerski, V. Vaikuntanathan. *Quantum State Obfuscation from Classical Oracles.* STOC 2024. [DOI](https://doi.org/10.1145/3618260.3649673)
+- **[SOTA / Recent]** J. Bartusek, F. Kitagawa, R. Nishimaki, T. Yamakawa. *Obfuscation of Pseudo-Deterministic Quantum Circuits.* STOC 2024. [DOI](https://doi.org/10.1145/3564246.3585179)
+- **[Tools]** U. Mahadev. *Classical Homomorphic Encryption for Quantum Circuits.* FOCS 2018; SIAM Journal on Computing 52(6), 2020. [DOI](https://doi.org/10.1137/18m1231055)
+- **[Tools]** Z. Brakerski. *Quantum FHE (Almost) As Secure As Classical.* CRYPTO 2018, LNCS 10993. [DOI](https://doi.org/10.1007/978-3-319-96878-0_3)
+- **[Related]** P. Ananth, R. L. La Placa. *Secure Software Leasing.* EUROCRYPT 2021, LNCS 12697. [DOI](https://doi.org/10.1007/978-3-030-77886-6_17)
+- **[Related]** J. Bartusek, G. Malavolta. *Indistinguishability Obfuscation of Null Quantum Circuits and Applications.* ITCS 2022. [DOI](https://doi.org/10.4230/lipics.itcs.2022.15)
 - **[Related]** A. Broadbent, R. A. Kazmi. *Indistinguishability Obfuscation for Quantum Circuits of Low T-count.* IACR ePrint 2020/639.
-- **[Related]** A. Jain, H. Lin, A. Sahai. *Indistinguishability Obfuscation from Well-Founded Assumptions.* STOC 2021.
-- **[Survey]** B. Barak. *Hopes, Fears, and Software Obfuscation.* Communications of the ACM 59(3), 2016.
-- **[Survey]** S. Goldwasser, G. N. Rothblum. *On Best-Possible Obfuscation.* TCC 2007; Journal of Cryptology 27(3), 2014.
+- **[Related]** A. Jain, H. Lin, A. Sahai. *Indistinguishability Obfuscation from Well-Founded Assumptions.* STOC 2021. [DOI](https://doi.org/10.1145/3406325.3451093)
+- **[Survey]** B. Barak. *Hopes, Fears, and Software Obfuscation.* Communications of the ACM 59(3), 2016. [DOI](https://doi.org/10.1145/2757276)
+- **[Survey]** S. Goldwasser, G. N. Rothblum. *On Best-Possible Obfuscation.* TCC 2007; Journal of Cryptology 27(3), 2014. [DOI](https://doi.org/10.1007/s00145-013-9151-z)
+- **[SOTA]** Andrea Coladangelo, Sam Gunn. *How to Use Quantum Indistinguishability Obfuscation.* 2024. — [DOI](https://doi.org/10.1145/3618260.3649779)
+- **[SOTA]** Andrea Coladangelo, Christian Majenz, Alexander Poremba. *Quantum copy-protection of compute-and-compare programs in the quantum random oracle model.* 2024. — [DOI](https://doi.org/10.22331/q-2024-05-02-1330)
 
 ## 10. Worked Example / Concrete Special Case
 

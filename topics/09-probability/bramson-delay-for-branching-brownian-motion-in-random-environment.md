@@ -4,10 +4,11 @@ title: "Bramson Delay in Random Environments"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bramson Delay in Random Environments
@@ -107,12 +108,14 @@ $$\log \mathbb E_\omega\Big[\sum_{v} e^{\lambda^* X_v(t)}\mathbf 1_{\{X_v(s) \le
 
 with the $O(1)$ uniform in $\omega$ on a set of full measure, for barriers $\gamma$ within $O(\log t)$ of the front. Every known route to this identity uses either an exact eigenfunction (homogeneous/periodic) or a smooth deterministic profile (time-inhomogeneous). Bridging the gap means proving an ergodic-theorem error bound of order $O(1)$ — not $o(t)$ — for the constrained tilted partition function, or exhibiting an environment where it fails.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **PDE school (Roquejoffre, Ryzhik, Hamel, Nolen; Toulouse/Stanford/Marseille).** Extension of the periodic-medium delay proof to almost-periodic and quasi-periodic $\beta$, where Diophantine conditions substitute for compactness. Refined-asymptotics techniques (the $O(t^{-1/2})$ expansion beyond the log in the homogeneous case) are being adapted to slowly varying media. *(frontier — verify)*
 - **Probabilistic school (Zeitouni, Maillard, Mallein, Miłoś; Weizmann/NYU, Paris, Warsaw).** Multi-scale second-moment and barrier methods for time-inhomogeneous and random-in-time environments; the working expectation is that a *spatially* random medium behaves like the periodic case (log delay) while a *temporally* random one produces $t^{1/3}$. Establishing this dichotomy rigorously is the stated goal. *(frontier — verify)*
 - **PAM / BRWRE school (Drewitz, Černý, Schmitz, König; Cologne, Prague, Berlin).** Front stability results in random media at $O(1)$ precision, and transition-front (un)boundedness for the randomized F-KPP equation, aimed at identifying which disorder classes admit a deterministic recentring.
 - **Physics heuristics (Brunet–Derrida lineage).** Front-equation phenomenology predicting that quenched disorder shifts the delay coefficient only if the environment correlations are long-range (non-summable), with $t^{1/3}$ appearing when the environment has a persistent drift.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Černý et al. (2025) on *On the tightness of the maximum of branching Brownian motion in random environment* ([DOI](https://doi.org/10.1214/24-aop1713)); and Roquejoffre (2024) on *The Dynamics of Front Propagation in Nonlocal Reaction–Diffusion Equations* ([DOI](https://doi.org/10.1007/978-3-031-77772-1)).
 
 ## 8. Future Work
 
@@ -125,24 +128,26 @@ with the $O(1)$ uniform in $\omega$ on a set of full measure, for barriers $\gam
 
 ## 9. Key References
 
-- **[Foundational]** M. Bramson. *Maximal displacement of branching Brownian motion.* Communications on Pure and Applied Mathematics 31 (1978), 531–581.
-- **[Foundational]** M. Bramson. *Convergence of solutions of the Kolmogorov equation to travelling waves.* Memoirs of the American Mathematical Society 44, no. 285 (1983).
+- **[Foundational]** M. Bramson. *Maximal displacement of branching Brownian motion.* Communications on Pure and Applied Mathematics 31 (1978), 531–581. [DOI](https://doi.org/10.1002/cpa.3160310502)
+- **[Foundational]** M. Bramson. *Convergence of solutions of the Kolmogorov equation to travelling waves.* Memoirs of the American Mathematical Society 44, no. 285 (1983). [DOI](https://doi.org/10.1090/memo/0285)
 - **[Foundational]** M. Freidlin, J. Gärtner. *On the propagation of concentration waves in periodic and random media.* Soviet Mathematics Doklady 20 (1979), 1282–1286.
 - **[Foundational]** S. Lalley, T. Sellke. *A conditional limit theorem for the frontier of a branching Brownian motion.* Annals of Probability 15 (1987), 1052–1061.
 - **[SOTA]** F. Hamel, J. Nolen, J.-M. Roquejoffre, L. Ryzhik. *The logarithmic delay of KPP fronts in a periodic medium.* Journal of the European Mathematical Society 18 (2016), 465–505.
 - **[SOTA]** E. Lubetzky, C. Thornett, O. Zeitouni. *Maximum of branching Brownian motion in a periodic environment.* Annales de l'Institut Henri Poincaré Probabilités et Statistiques 58 (2022), 32–51.
-- **[SOTA]** P. Maillard, O. Zeitouni. *Slowdown in branching Brownian motion with inhomogeneous variance.* Annales de l'IHP Probabilités et Statistiques 52 (2016), 1144–1160.
-- **[SOTA]** M. Fang, O. Zeitouni. *Slowdown for time inhomogeneous branching Brownian motion.* Journal of Statistical Physics 149 (2012), 1–9.
-- **[SOTA]** M. Fang, O. Zeitouni. *Branching random walks in time inhomogeneous environments.* Electronic Journal of Probability 17 (2012), paper 67.
-- **[SOTA]** A. Bovier, L. Hartung. *The extremal process of two-speed branching Brownian motion.* Electronic Journal of Probability 19 (2014), paper 18.
-- **[SOTA]** J. Černý, A. Drewitz. *Quenched invariance principles for the maximal particle in branching random walk in random environment and the parabolic Anderson model.* Annals of Probability 48 (2020), 94–146.
+- **[SOTA]** P. Maillard, O. Zeitouni. *Slowdown in branching Brownian motion with inhomogeneous variance.* Annales de l'IHP Probabilités et Statistiques 52 (2016), 1144–1160. [DOI](https://doi.org/10.1214/15-aihp675)
+- **[SOTA]** M. Fang, O. Zeitouni. *Slowdown for time inhomogeneous branching Brownian motion.* Journal of Statistical Physics 149 (2012), 1–9. [DOI](https://doi.org/10.1007/s10955-012-0581-z)
+- **[SOTA]** M. Fang, O. Zeitouni. *Branching random walks in time inhomogeneous environments.* Electronic Journal of Probability 17 (2012), paper 67. [DOI](https://doi.org/10.1214/ejp.v17-2253)
+- **[SOTA]** A. Bovier, L. Hartung. *The extremal process of two-speed branching Brownian motion.* Electronic Journal of Probability 19 (2014), paper 18. [DOI](https://doi.org/10.1214/ejp.v19-2982)
+- **[SOTA]** J. Černý, A. Drewitz. *Quenched invariance principles for the maximal particle in branching random walk in random environment and the parabolic Anderson model.* Annals of Probability 48 (2020), 94–146. [DOI](https://doi.org/10.1214/19-aop1347)
 - **[SOTA]** A. Drewitz, L. Schmitz. *Invariance principles and log-distance of F-KPP fronts in a random medium.* Archive for Rational Mechanics and Analysis 246 (2022), 877–955.
 - **[SOTA]** B. Mallein, P. Miłoś. *Maximal displacement of a supercritical branching random walk in a time-inhomogeneous random environment.* Stochastic Processes and their Applications 129 (2019), 3239–3260.
-- **[SOTA]** L.-P. Arguin, A. Bovier, N. Kistler. *The extremal process of branching Brownian motion.* Probability Theory and Related Fields 157 (2013), 535–574.
-- **[SOTA]** E. Aïdékon, J. Berestycki, É. Brunet, Z. Shi. *Branching Brownian motion seen from its tip.* Probability Theory and Related Fields 157 (2013), 405–451.
-- **[Survey]** Z. Shi. *Branching Random Walks.* École d'Été de Probabilités de Saint-Flour XLII, Lecture Notes in Mathematics 2151, Springer, 2015.
-- **[Survey]** J. Engländer. *Branching diffusions, superdiffusions and random media.* Probability Surveys 4 (2007), 303–364.
-- **[Survey]** J. Nolen, J.-M. Roquejoffre, L. Ryzhik. *Refined long-time asymptotics for Fisher–KPP fronts.* Communications in Contemporary Mathematics 21 (2019), 1850072.
+- **[SOTA]** L.-P. Arguin, A. Bovier, N. Kistler. *The extremal process of branching Brownian motion.* Probability Theory and Related Fields 157 (2013), 535–574. [DOI](https://doi.org/10.1007/s00440-012-0464-x)
+- **[SOTA]** E. Aïdékon, J. Berestycki, É. Brunet, Z. Shi. *Branching Brownian motion seen from its tip.* Probability Theory and Related Fields 157 (2013), 405–451. [DOI](https://doi.org/10.1007/s00440-012-0461-0)
+- **[Survey]** Z. Shi. *Branching Random Walks.* École d'Été de Probabilités de Saint-Flour XLII, Lecture Notes in Mathematics 2151, Springer, 2015. [DOI](https://doi.org/10.1007/978-3-319-25372-5)
+- **[Survey]** J. Engländer. *Branching diffusions, superdiffusions and random media.* Probability Surveys 4 (2007), 303–364. [DOI](https://doi.org/10.1214/07-ps120)
+- **[Survey]** J. Nolen, J.-M. Roquejoffre, L. Ryzhik. *Refined long-time asymptotics for Fisher–KPP fronts.* Communications in Contemporary Mathematics 21 (2019), 1850072. [DOI](https://doi.org/10.1142/s0219199718500724)
+- **[SOTA]** Jǐŕı Černý, Alexander Drewitz, Pascal Oswald. *On the tightness of the maximum of branching Brownian motion in random environment.* 2025. — [DOI](https://doi.org/10.1214/24-aop1713)
+- **[SOTA]** Jean‐Michel Roquejoffre. *The Dynamics of Front Propagation in Nonlocal Reaction–Diffusion Equations.* 2024. — [DOI](https://doi.org/10.1007/978-3-031-77772-1)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Cap Set Problem"
 topic: 07-combinatorics
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cap Set Problem
@@ -100,9 +101,9 @@ Leading additive combinatorialists have suggested the following pathways to full
 
 ## 9. Key References
 
-- **[Foundational]** Meshulam, R. *On subsets of finite abelian groups with no 3-term arithmetic progressions.* Journal of Combinatorial Theory, Series A, 1995. 
+- **[Foundational]** Meshulam, R. *On subsets of finite abelian groups with no 3-term arithmetic progressions.* Journal of Combinatorial Theory, Series A, 1995.
 - **[Foundational]** Ellenberg, J. S., & Gijswijt, D. *On large subsets of $\mathbb{F}_q^n$ with no three-term arithmetic progression.* Annals of Mathematics, 2017.
-- **[SOTA / Recent]** Romera-Paredes, B., et al. *Mathematical discoveries from program search with large language models.* Nature, 2023.
+- **[SOTA / Recent]** Romera-Paredes, B., et al. *Mathematical discoveries from program search with large language models.* Nature, 2023. [DOI](https://doi.org/10.1038/s41586-023-06924-6)
 - **[Survey]** Tao, T. *A symmetric formulation of the Croot-Lev-Pach-Ellenberg-Gijswijt capset bound.* Blog post / Preprint, 2016.
 - **[Survey]** Lovett, S. *The algebraic method in additive combinatorics and computer science.* Bulletin of the American Mathematical Society, 2017.
 

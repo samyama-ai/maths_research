@@ -4,10 +4,11 @@ title: "3-SUM Conjecture"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # 3-SUM Conjecture
@@ -106,13 +107,15 @@ The precise gap has two faces:
 1. **Algorithmic.** All known speedups are of the form "sort a structured $O(n^{3/2})$-size subset of $X+Y$ using Fredman's trick, then batch-process with table lookup". This yields savings of $\mathrm{polylog}$ only, because the decision-tree gain ($n^{1/2}$) cannot be converted to running time: the $O(n^{3/2})$ queries are not *computable* in $O(n^{3/2})$ time. **Closing the gap means making the Grønlund–Pettie decision tree constructive.** That single step would disprove the conjecture.
 2. **Lower bound.** Between $\Omega(n\log n)$ (trivial, comparison-based) and $n^{2-o(1)}$ (conjectured) there is no intermediate technique. The gap is the entire distance between "sorting-style arguments" and "polynomial lower bounds for a problem in $\mathsf{P}$".
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Additive-combinatorial reductions.** Abboud–Bringmann–Fischer and Jin–Xu (both STOC 2023) established the technique of removing additive structure from 3SUM-hard instances; follow-up work extends it to approximate distance oracles, dynamic problems, and string problems. Groups: Weizmann (Abboud), MPI-INF / Saarland (Bringmann, Fischer), MIT (Xu, Jin). This is the most active line.
 - **Log-shaving.** Chan (UIUC) and collaborators continue to push $n^2/\log^c n$; the open question of whether $c$ can be made arbitrarily large — or whether $n^2/2^{\Theta(\sqrt{\log n})}$ is reachable — is a live target. *(frontier — verify)*
 - **3SUM counting and APSP links.** Chan–Vassilevska Williams–Xu (STOC 2023) unify Fredman's trick with dominance products; ongoing work asks whether 3SUM and APSP hardness can be tied together beyond the current one-way reductions. Groups: MIT (Vassilevska Williams), UIUC.
 - **Quantum and preprocessing models.** Ambainis-style quantum walk gives $\tilde O(n)$ for 3SUM in the quantum query model, so the classical conjecture has no quantum analogue at exponent 2; interest has shifted to quantum fine-grained hypotheses for $k$-SUM. *(frontier — verify)*
 - **Space-bounded and streaming 3SUM**, and 3SUM with preprocessing (following Golovnev et al. 2020), remain open on the trade-off frontier.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Abboud et al. (2024) on *New Graph Decompositions and Combinatorial Boolean Matrix Multiplication Algorithms* ([DOI](https://doi.org/10.1145/3618260.3649696)); and Dalirrooyfard et al. (2024) on *Towards Optimal Output-Sensitive Clique Listing or: Listing Cliques from Smaller Cliques* ([DOI](https://doi.org/10.1145/3618260.3649663)).
 
 ## 8. Future Work
 
@@ -125,19 +128,21 @@ The precise gap has two faces:
 ## 9. Key References
 
 - **[Foundational]** A. Gajentaan and M. H. Overmars. *On a class of $O(n^2)$ problems in computational geometry.* Computational Geometry: Theory and Applications, 5(3):165–185, 1995.
-- **[Foundational]** M. L. Fredman. *How good is the information theory bound in sorting?* Theoretical Computer Science, 1(4):355–361, 1976.
+- **[Foundational]** M. L. Fredman. *How good is the information theory bound in sorting?* Theoretical Computer Science, 1(4):355–361, 1976. [DOI](https://doi.org/10.1016/0304-3975(76)90078-5)
 - **[Foundational]** J. Erickson. *Lower bounds for linear satisfiability problems.* Chicago Journal of Theoretical Computer Science, 1999 (preliminary version SODA 1995).
-- **[Foundational]** N. Ailon and B. Chazelle. *Lower bounds for linear degeneracy testing.* Journal of the ACM, 52(2):157–171, 2005.
-- **[SOTA / Recent]** A. Grønlund and S. Pettie. *Threesomes, degenerates, and love triangles.* Journal of the ACM, 65(4):22, 2018 (FOCS 2014).
-- **[SOTA / Recent]** T. M. Chan. *More logarithmic-factor speedups for 3SUM, (median,+)-convolution, and some geometric 3SUM-hard problems.* ACM Transactions on Algorithms, 16(1):7, 2020 (SODA 2018).
+- **[Foundational]** N. Ailon and B. Chazelle. *Lower bounds for linear degeneracy testing.* Journal of the ACM, 52(2):157–171, 2005. [DOI](https://doi.org/10.1145/1059513.1059515)
+- **[SOTA / Recent]** A. Grønlund and S. Pettie. *Threesomes, degenerates, and love triangles.* Journal of the ACM, 65(4):22, 2018 (FOCS 2014). [DOI](https://doi.org/10.1109/focs.2014.72)
+- **[SOTA / Recent]** T. M. Chan. *More logarithmic-factor speedups for 3SUM, (median,+)-convolution, and some geometric 3SUM-hard problems.* ACM Transactions on Algorithms, 16(1):7, 2020 (SODA 2018). [DOI](https://doi.org/10.1145/3363541)
 - **[SOTA / Recent]** D. M. Kane, S. Lovett, S. Moran. *Near-optimal linear decision trees for k-SUM and related problems.* Journal of the ACM, 66(3):16, 2019 (STOC 2018).
-- **[SOTA / Recent]** T. M. Chan and M. Lewenstein. *Clustered integer 3SUM via additive combinatorics.* STOC 2015, pp. 31–40.
+- **[SOTA / Recent]** T. M. Chan and M. Lewenstein. *Clustered integer 3SUM via additive combinatorics.* STOC 2015, pp. 31–40. [DOI](https://doi.org/10.1145/2746539.2746568)
 - **[SOTA / Recent]** A. Abboud, K. Bringmann, N. Fischer. *Stronger 3-SUM lower bounds for approximate distance oracles via additive combinatorics.* STOC 2023.
-- **[SOTA / Recent]** C. Jin and Y. Xu. *Removing additive structure in 3SUM-based reductions.* STOC 2023.
-- **[SOTA / Recent]** I. Baran, E. D. Demaine, M. Pătraşcu. *Subquadratic algorithms for 3SUM.* Algorithmica, 50(4):584–596, 2008 (WADS 2005).
-- **[SOTA / Recent]** M. Pătraşcu. *Towards polynomial lower bounds for dynamic problems.* STOC 2010, pp. 603–610.
-- **[SOTA / Recent]** T. Kopelowitz, S. Pettie, E. Porat. *Higher lower bounds from the 3SUM conjecture.* SODA 2016, pp. 1272–1287.
-- **[Survey]** V. Vassilevska Williams. *On some fine-grained questions in algorithms and complexity.* Proceedings of the International Congress of Mathematicians (ICM 2018), Vol. IV, pp. 3447–3487, World Scientific, 2019.
+- **[SOTA / Recent]** C. Jin and Y. Xu. *Removing additive structure in 3SUM-based reductions.* STOC 2023. [DOI](https://doi.org/10.1145/3564246.3585157)
+- **[SOTA / Recent]** I. Baran, E. D. Demaine, M. Pătraşcu. *Subquadratic algorithms for 3SUM.* Algorithmica, 50(4):584–596, 2008 (WADS 2005). [DOI](https://doi.org/10.1007/s00453-007-9036-3)
+- **[SOTA / Recent]** M. Pătraşcu. *Towards polynomial lower bounds for dynamic problems.* STOC 2010, pp. 603–610. [DOI](https://doi.org/10.1145/1806689.1806772)
+- **[SOTA / Recent]** T. Kopelowitz, S. Pettie, E. Porat. *Higher lower bounds from the 3SUM conjecture.* SODA 2016, pp. 1272–1287. [DOI](https://doi.org/10.1137/1.9781611974331.ch89)
+- **[Survey]** V. Vassilevska Williams. *On some fine-grained questions in algorithms and complexity.* Proceedings of the International Congress of Mathematicians (ICM 2018), Vol. IV, pp. 3447–3487, World Scientific, 2019. [DOI](https://doi.org/10.1142/9789813272880_0188)
+- **[SOTA]** Amir Abboud, Nick Fischer, et al.. *New Graph Decompositions and Combinatorial Boolean Matrix Multiplication Algorithms.* 2024. — [DOI](https://doi.org/10.1145/3618260.3649696)
+- **[SOTA]** Mina Dalirrooyfard, Surya Mathialagan, et al.. *Towards Optimal Output-Sensitive Clique Listing or: Listing Cliques from Smaller Cliques.* 2024. — [DOI](https://doi.org/10.1145/3618260.3649663)
 
 ## 10. Worked Example / Concrete Special Case
 

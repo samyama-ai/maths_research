@@ -4,10 +4,11 @@ title: "Hausdorff Dimension of the Zero Set of Fractional Brownian Motion"
 topic: 09-probability
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hausdorff Dimension of the Zero Set of Fractional Brownian Motion
@@ -137,19 +138,19 @@ which requires decoupling the fBm field across a geometric sequence of scales wi
 
 ## 9. Key References
 
-- **[Foundational]** Mandelbrot, B. B. and Van Ness, J. W. *Fractional Brownian motions, fractional noises and applications.* SIAM Review 10 (1968), 422–437.
+- **[Foundational]** Mandelbrot, B. B. and Van Ness, J. W. *Fractional Brownian motions, fractional noises and applications.* SIAM Review 10 (1968), 422–437. [DOI](https://doi.org/10.1137/1010093)
 - **[Foundational]** Taylor, S. J. and Wendel, J. G. *The exact Hausdorff measure of the zero set of a stable process.* Z. Wahrscheinlichkeitstheorie verw. Gebiete 6 (1966), 170–180.
-- **[Foundational]** Berman, S. M. *Local nondeterminism and local times of Gaussian processes.* Indiana University Mathematics Journal 23 (1973), 69–94.
+- **[Foundational]** Berman, S. M. *Local nondeterminism and local times of Gaussian processes.* Indiana University Mathematics Journal 23 (1973), 69–94. [DOI](https://doi.org/10.1512/iumj.1974.23.23006)
 - **[Foundational]** Pitt, L. D. *Local times for Gaussian vector fields.* Indiana University Mathematics Journal 27 (1978), 309–330.
 - **[Foundational]** Kahane, J.-P. *Some Random Series of Functions*, 2nd ed. Cambridge University Press, 1985 (Chapter 18).
-- **[Foundational]** Adler, R. J. *The Geometry of Random Fields.* Wiley, 1981.
-- **[SOTA]** Talagrand, M. *Hausdorff measure of trajectories of multiparameter fractional Brownian motion.* Annals of Probability 23 (1995), 767–775.
-- **[SOTA]** Talagrand, M. *Multiple points of trajectories of multiparameter fractional Brownian motion.* Probability Theory and Related Fields 112 (1998), 545–563.
-- **[SOTA]** Xiao, Y. *Hausdorff measure of the graph of fractional Brownian motion.* Mathematical Proceedings of the Cambridge Philosophical Society 122 (1997), 565–576.
-- **[SOTA]** Xiao, Y. *Packing measure of the sample paths of fractional Brownian motion.* Transactions of the American Mathematical Society 348 (1996), 3193–3213.
-- **[SOTA]** Ayache, A. and Xiao, Y. *Asymptotic properties and Hausdorff dimensions of fractional Brownian sheets.* Journal of Fourier Analysis and Applications 11 (2005), 407–439.
-- **[SOTA]** Monrad, D. and Pitt, L. D. *Local nondeterminism and Hausdorff dimension.* In: Seminar on Stochastic Processes 1986, Progress in Probability 13, Birkhäuser, 1987, 163–189.
-- **[Survey]** Xiao, Y. *Sample path properties of anisotropic Gaussian random fields.* In: A Minicourse on Stochastic Partial Differential Equations, Lecture Notes in Mathematics 1962, Springer, 2009, 145–212.
+- **[Foundational]** Adler, R. J. *The Geometry of Random Fields.* Wiley, 1981. [DOI](https://doi.org/10.2307/2287334)
+- **[SOTA]** Talagrand, M. *Hausdorff measure of trajectories of multiparameter fractional Brownian motion.* Annals of Probability 23 (1995), 767–775. [DOI](https://doi.org/10.1214/aop/1176988288)
+- **[SOTA]** Talagrand, M. *Multiple points of trajectories of multiparameter fractional Brownian motion.* Probability Theory and Related Fields 112 (1998), 545–563. [DOI](https://doi.org/10.1007/s004400050200)
+- **[SOTA]** Xiao, Y. *Hausdorff measure of the graph of fractional Brownian motion.* Mathematical Proceedings of the Cambridge Philosophical Society 122 (1997), 565–576. [DOI](https://doi.org/10.1017/s0305004197001783)
+- **[SOTA]** Xiao, Y. *Packing measure of the sample paths of fractional Brownian motion.* Transactions of the American Mathematical Society 348 (1996), 3193–3213. [DOI](https://doi.org/10.1090/s0002-9947-96-01712-6)
+- **[SOTA]** Ayache, A. and Xiao, Y. *Asymptotic properties and Hausdorff dimensions of fractional Brownian sheets.* Journal of Fourier Analysis and Applications 11 (2005), 407–439. [DOI](https://doi.org/10.1007/s00041-005-4048-3)
+- **[SOTA]** Monrad, D. and Pitt, L. D. *Local nondeterminism and Hausdorff dimension.* In: Seminar on Stochastic Processes 1986, Progress in Probability 13, Birkhäuser, 1987, 163–189. [DOI](https://doi.org/10.1007/978-1-4684-6751-2_12)
+- **[Survey]** Xiao, Y. *Sample path properties of anisotropic Gaussian random fields.* In: A Minicourse on Stochastic Partial Differential Equations, Lecture Notes in Mathematics 1962, Springer, 2009, 145–212. [DOI](https://doi.org/10.1007/978-3-540-85994-9_5)
 - **[Survey]** Khoshnevisan, D. *Multiparameter Processes: An Introduction to Random Fields.* Springer, 2002.
 - **[Survey]** Falconer, K. *Fractal Geometry: Mathematical Foundations and Applications*, 3rd ed. Wiley, 2014.
 

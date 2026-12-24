@@ -4,10 +4,11 @@ title: "Green's Conjecture"
 topic: 02-algebra-group-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Green's Conjecture
@@ -79,12 +80,14 @@ Proven: the conjecture on a Zariski-dense open subset of $\mathcal{M}_g$, on the
 
 Missing: the *every curve* statement for $\operatorname{Cliff}(C)\ge 5$ in the loci where $C$ is special within its gonality stratum — most sharply, curves of even genus $g=2k+2$ with $\operatorname{Cliff}(C)=k$ that are not general, and curves whose Clifford index is computed by a $g^r_d$ with $r\ge 2$ rather than a pencil (e.g. plane curves and their degenerations, where the linear-growth hypothesis of Aprodu fails). The exact step needed: a criterion for $K_{p,2}(C,\omega_C)=0$ that is stated in terms of $C$ alone — not of a general deformation, not of an ambient K3 — and that is stable under specialization inside a fixed Brill–Noether stratum.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Koszul modules and representation theory** (Aprodu, Farkas, Papadima †, Raicu, Weyman; Humboldt Berlin, Notre Dame, Wisconsin). The bi-graded Koszul module machinery of Raicu–Sam has become the default engine; work continues on non-generic Koszul modules attached to specific gonality strata and on the resolution of Weyman modules over $\mathbf{Z}$.
 - **Syzygies of degenerate and reducible curves.** Eisenbud–Schreyer's analysis of K3 carpets and unions of scrolls (Acta Math. Vietnam. **44**, 2019) supplies degenerate models with computable Betti tables; extending them to carpets over higher-genus base curves is an active line.
 - **Positive characteristic.** Bopp–Schreyer (Exp. Math. **30**, 2021) give a characteristic-$p$ formulation and computational evidence, including anomalies in small characteristic. Pinning down the exact set of bad primes is open *(frontier — verify)*.
 - **Neighbouring conjectures.** Farkas–Kemeny's proof of the generic Green–Lazarsfeld secant conjecture (Invent. Math. **203**, 2016) and the Ein–Lazarsfeld gonality conjecture for line bundles of large degree (Publ. IHÉS **122**, 2015) supply techniques — vector-bundle and Hilbert-scheme methods — being pushed back toward the canonical case.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Park (2025) on *Syzygies of tangent-developable surfaces and K3 carpets via secant varieties* ([DOI](https://doi.org/10.2140/ant.2025.19.1029)); and Aprodu et al. (2024) on *Koszul modules with vanishing resonance in algebraic geometry* ([DOI](https://doi.org/10.1007/s00029-023-00912-4)).
 
 ## 8. Future Work
 
@@ -103,11 +106,13 @@ Missing: the *every curve* statement for $\operatorname{Cliff}(C)\ge 5$ in the l
 - **[Milestone]** C. Voisin. *Green's canonical syzygy conjecture for generic curves of odd genus.* Compositio Math. **141** (2005), 1163–1190. [DOI](https://doi.org/10.1112/s0010437x05001387)
 - **[SOTA]** M. Aprodu, G. Farkas, Ş. Papadima, C. Raicu, J. Weyman. *Koszul modules and Green's conjecture.* Invent. Math. **218** (2019), 657–720. [DOI](https://doi.org/10.1007/s00222-019-00894-1)
 - **[SOTA]** C. Raicu, S. V. Sam. *Bi-graded Koszul modules, K3 carpets, and Green's conjecture.* Compositio Math. **157** (2021), 883–911. [DOI](https://doi.org/10.1112/s0010437x21007703)
-- **[SOTA]** M. Aprodu, G. Farkas. *Green's conjecture for curves on arbitrary K3 surfaces.* Compositio Math. **147** (2011), 839–851.
+- **[SOTA]** M. Aprodu, G. Farkas. *Green's conjecture for curves on arbitrary K3 surfaces.* Compositio Math. **147** (2011), 839–851. [DOI](https://doi.org/10.1112/s0010437x10005099)
 - **[Related]** M. Teixidor i Bigas. *Green's conjecture for the generic $r$-gonal curve of genus $g \ge 3r-7$.* Duke Math. J. **111** (2002), 195–222. [DOI](https://doi.org/10.1215/s0012-7094-02-11121-1)
 - **[Related]** M. Aprodu. *Remarks on syzygies of $d$-gonal curves.* Math. Res. Lett. **12** (2005), 387–400. [DOI](https://doi.org/10.4310/mrl.2005.v12.n3.a9)
 - **[Survey]** M. Aprodu, J. Nagel. *Koszul Cohomology and Algebraic Geometry.* AMS University Lecture Series **52**, 2010. [DOI](https://doi.org/10.1090/ulect/052)
 - **[Survey]** D. Eisenbud. *The Geometry of Syzygies.* Graduate Texts in Mathematics **229**, Springer, 2005. [DOI](https://doi.org/10.1007/b137572)
+- **[SOTA]** Jinhyung Park. *Syzygies of tangent-developable surfaces and K3 carpets via secant varieties.* 2025. — [DOI](https://doi.org/10.2140/ant.2025.19.1029)
+- **[SOTA]** Marian Aprodu, Gavril Farkas, et al.. *Koszul modules with vanishing resonance in algebraic geometry.* 2024. — [DOI](https://doi.org/10.1007/s00029-023-00912-4)
 
 ## 10. Worked Example / Concrete Special Case
 

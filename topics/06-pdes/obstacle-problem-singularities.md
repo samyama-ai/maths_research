@@ -4,10 +4,11 @@ title: "Obstacle Problem Singularities"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Obstacle Problem Singularities
@@ -86,12 +87,14 @@ For fixed (non-generic) solutions the bound $\dim\Sigma_k=k$ is **sharp**: expli
 
 Proven: for a.e. $t$, $\dim_{\mathcal H}\Sigma(u_t)\le n-4$ in dimensions $n\le 4$, and unconditionally $\dim_{\mathcal H}\Sigma \le n-1$. Conjectured: the same $n-4$ bound in **all** dimensions. The missing step is quantitative control of *how fast* a singular point of stratum $\Sigma_k$ dissolves under the monotone perturbation $t\mapsto u_t$. Current arguments consume roughly one "dimension" per unit of expansion order recovered; getting from the unconditional $n-1$ to $n-4$ in general $n$ needs three extra orders of the expansion $u-p_{x_0}-q_{x_0}-\dots$, uniformly along the stratum. Equivalently: prove a **$C^{1,\alpha}$ (or $C^{1,1}$) regularity theorem for every stratum $\Sigma_k$ with no anomalous exceptional set** — that would feed directly into the FRS measure count and close the gap.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **ETH Zürich / Figalli's group and Barcelona (Ros-Oton, ICREA–UB; Fernández-Real, EPFL)** continue the generic-regularity programme: extending the $n-4$ bound past $n=4$, and transferring it to the thin obstacle (Signorini), parabolic Stefan, and fully nonlinear settings. *(frontier — verify)*
 - **Epiperimetric inequalities.** Colombo, Spolaor (UCSD), Velichkov (Pisa) and collaborators develop log-epiperimetric inequalities for other free boundaries (one-phase Bernoulli, thin obstacle, Alt–Caffarelli), aiming at a unified variational proof of stratum regularity.
 - **Sharp examples.** Construction of solutions whose singular set is generically of dimension exactly $n-4$ in some high dimension would settle optimality; no such example is known, and it is not excluded that the true generic bound is smaller. *(frontier — verify)*
 - **Nonlocal analogues.** Obstacle problems for $(-\Delta)^s$ and for integro-differential operators (Caffarelli–Ros-Oton–Serra) raise the same singular-set questions with an extra parameter $s$; recent work studies whether the singular strata depend on $s$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Franceschini et al. (2025) on *C∞ partial regularity of the singular set in the obstacle problem* ([DOI](https://doi.org/10.2140/apde.2025.18.199)); and Restrepo et al. (2025) on *C^\infty regularity in semilinear free boundary problems* ([DOI](https://doi.org/10.1007/s00208-025-03135-4)).
 
 ## 8. Future Work
 
@@ -103,21 +106,23 @@ Proven: for a.e. $t$, $\dim_{\mathcal H}\Sigma(u_t)\le n-4$ in dimensions $n\le 
 
 ## 9. Key References
 
-- **[Foundational]** L. A. Caffarelli. *The regularity of free boundaries in higher dimensions.* Acta Mathematica 139 (1977), 155–184.
+- **[Foundational]** L. A. Caffarelli. *The regularity of free boundaries in higher dimensions.* Acta Mathematica 139 (1977), 155–184. [DOI](https://doi.org/10.1007/bf02392236)
 - **[Foundational]** L. A. Caffarelli, N. M. Rivière. *Asymptotic behaviour of free boundaries at their singular points.* Annals of Mathematics 106 (1977), 309–317.
 - **[Foundational]** D. G. Schaeffer. *Some examples of singularities in a free boundary.* Annali della Scuola Normale Superiore di Pisa, Cl. Sci. (4) 4 (1977), 133–144.
 - **[Foundational]** D. Kinderlehrer, L. Nirenberg. *Regularity in free boundary problems.* Annali della Scuola Normale Superiore di Pisa, Cl. Sci. (4) 4 (1977), 373–391.
-- **[Foundational]** L. A. Caffarelli. *The obstacle problem revisited.* Journal of Fourier Analysis and Applications 4 (1998), 383–402.
-- **[Foundational]** G. S. Weiss. *A homogeneity improvement approach to the obstacle problem.* Inventiones Mathematicae 138 (1999), 23–50.
-- **[Foundational]** R. Monneau. *On the number of singularities for the obstacle problem in two dimensions.* Journal of Geometric Analysis 13 (2003), 359–389.
-- **[SOTA / Recent]** M. Colombo, L. Spolaor, B. Velichkov. *A logarithmic epiperimetric inequality for the obstacle problem.* Geometric and Functional Analysis 28 (2018), 1029–1061.
-- **[SOTA / Recent]** A. Figalli, J. Serra. *On the fine structure of the free boundary for the classical obstacle problem.* Inventiones Mathematicae 215 (2019), 311–366.
-- **[SOTA / Recent]** A. Figalli, X. Ros-Oton, J. Serra. *Generic regularity of free boundaries for the obstacle problem.* Publications mathématiques de l'IHÉS 132 (2020), 181–292.
-- **[SOTA / Recent]** A. Figalli, X. Ros-Oton, J. Serra. *The singular set in the Stefan problem.* Journal of the American Mathematical Society 37 (2024), 305–389.
-- **[SOTA / Recent]** X. Fernández-Real, X. Ros-Oton. *Free boundary regularity for almost every solution to the Signorini problem.* Archive for Rational Mechanics and Analysis 240 (2021), 419–466.
-- **[Survey]** A. Petrosyan, H. Shahgholian, N. Uraltseva. *Regularity of Free Boundaries in Obstacle-Type Problems.* AMS Graduate Studies in Mathematics 136, 2012.
-- **[Survey]** X. Fernández-Real, X. Ros-Oton. *Regularity Theory for Elliptic PDE.* EMS Press, Zurich Lectures in Advanced Mathematics, 2022.
+- **[Foundational]** L. A. Caffarelli. *The obstacle problem revisited.* Journal of Fourier Analysis and Applications 4 (1998), 383–402. [DOI](https://doi.org/10.1007/bf02498216)
+- **[Foundational]** G. S. Weiss. *A homogeneity improvement approach to the obstacle problem.* Inventiones Mathematicae 138 (1999), 23–50. [DOI](https://doi.org/10.1007/s002220050340)
+- **[Foundational]** R. Monneau. *On the number of singularities for the obstacle problem in two dimensions.* Journal of Geometric Analysis 13 (2003), 359–389. [DOI](https://doi.org/10.1007/bf02930701)
+- **[SOTA / Recent]** M. Colombo, L. Spolaor, B. Velichkov. *A logarithmic epiperimetric inequality for the obstacle problem.* Geometric and Functional Analysis 28 (2018), 1029–1061. [DOI](https://doi.org/10.1007/s00039-018-0451-1)
+- **[SOTA / Recent]** A. Figalli, J. Serra. *On the fine structure of the free boundary for the classical obstacle problem.* Inventiones Mathematicae 215 (2019), 311–366. [DOI](https://doi.org/10.1007/s00222-018-0827-8)
+- **[SOTA / Recent]** A. Figalli, X. Ros-Oton, J. Serra. *Generic regularity of free boundaries for the obstacle problem.* Publications mathématiques de l'IHÉS 132 (2020), 181–292. [DOI](https://doi.org/10.1007/s10240-020-00119-9)
+- **[SOTA / Recent]** A. Figalli, X. Ros-Oton, J. Serra. *The singular set in the Stefan problem.* Journal of the American Mathematical Society 37 (2024), 305–389. [DOI](https://doi.org/10.1090/jams/1026)
+- **[SOTA / Recent]** X. Fernández-Real, X. Ros-Oton. *Free boundary regularity for almost every solution to the Signorini problem.* Archive for Rational Mechanics and Analysis 240 (2021), 419–466. [DOI](https://doi.org/10.1007/s00205-021-01617-8)
+- **[Survey]** A. Petrosyan, H. Shahgholian, N. Uraltseva. *Regularity of Free Boundaries in Obstacle-Type Problems.* AMS Graduate Studies in Mathematics 136, 2012. [DOI](https://doi.org/10.1090/gsm/136)
+- **[Survey]** X. Fernández-Real, X. Ros-Oton. *Regularity Theory for Elliptic PDE.* EMS Press, Zurich Lectures in Advanced Mathematics, 2022. [DOI](https://doi.org/10.4171/zlam/28)
 - **[Survey]** A. Figalli. *Regularity of interfaces in phase transitions via obstacle problems.* Proceedings of the ICM 2018, Rio de Janeiro, Vol. I, 225–247.
+- **[SOTA]** Federico Franceschini, Wiktoria Zatoń. *C∞ partial regularity of the singular set in the obstacle problem.* 2025. — [DOI](https://doi.org/10.2140/apde.2025.18.199)
+- **[SOTA]** Daniel Restrepo, Xavier Ros‐Oton. *C^\infty regularity in semilinear free boundary problems.* 2025. — [DOI](https://doi.org/10.1007/s00208-025-03135-4)
 
 ## 10. Worked Example / Concrete Special Case
 

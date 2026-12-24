@@ -4,10 +4,11 @@ title: "P-ideal Dichotomy Consistency"
 topic: 08-logic-set-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # P-ideal Dichotomy Consistency
@@ -85,12 +86,14 @@ Not proven: any statement of the form
 $$\mathrm{Con}(\mathrm{ZFC}+\mathrm{PID}) \Longleftrightarrow \mathrm{Con}(\mathrm{ZFC}+\Phi)$$
 for a natural large-cardinal hypothesis $\Phi$. The precise missing steps: (a) a core model induction showing $\mathrm{PID} \Rightarrow \mathrm{AD}^{L(\mathbb{R})}$ without the extra PFA consequences Steel uses; (b) a forcing construction producing PID from something strictly weaker than supercompact — e.g. from a strongly compact or from a proper class of Woodins; (c) settling Todorcevic's question **does $\mathrm{PID}$ imply $2^{\aleph_0} \le \aleph_2$?**, and the dual question of $\mathrm{PID} + \mathrm{CH}$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Core model induction.** Groups around Münster (Schindler and collaborators) and Berkeley/UC Irvine continue pushing $\mathrm{AD}^{L(\mathbb R)}$-and-beyond lower bounds from fragments of forcing axioms; extending these to PID alone is an announced target *(frontier — verify)*.
 - **Guessing models and $\mathrm{ISP}$.** Viale's Torino school studies guessing-model principles as strength-calibrated surrogates for PFA; whether PID follows from a guessing-model axiom of strictly sub-supercompact strength is actively studied *(frontier — verify)*.
 - **PID and cardinal arithmetic.** Continued analysis of PID's covering consequences beyond SCH, including PID + weak reflection at $\aleph_2$ and interaction with Rado's Conjecture (Todorcevic, Torres Pérez, and successors).
 - **Definable versions.** Extending the ZFC theorem from analytic to universally Baire P-ideals on $\omega$ under determinacy hypotheses *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lambie‐Hanson et al. (2025) on *Guessing models, trees and cardinal arithmetic* ([DOI](https://doi.org/10.1007/s11856-025-2793-3)); and Guzmán et al. (2024) on *The P-ideal dichotomy, Martin’s axiom and entangled sets* ([DOI](https://doi.org/10.1007/s11856-024-2651-8)).
 
 ## 8. Future Work
 
@@ -104,16 +107,18 @@ for a natural large-cardinal hypothesis $\Phi$. The precise missing steps: (a) a
 
 - **[Foundational]** U. Abraham, S. Todorcevic. *Partition properties of $\omega_1$ compatible with CH.* Fundamenta Mathematicae 152 (1997), 165–181.
 - **[Foundational]** S. Todorcevic. *A dichotomy for P-ideals of countable sets.* Fundamenta Mathematicae 166 (2000), 251–267.
-- **[Foundational]** S. Solecki. *Analytic ideals and their applications.* Annals of Pure and Applied Logic 99 (1999), 51–72.
-- **[Foundational]** J. E. Baumgartner. *Applications of the proper forcing axiom.* In: Handbook of Set-Theoretic Topology, North-Holland, 1984, 913–959.
-- **[SOTA / Recent]** M. Viale. *The proper forcing axiom and the singular cardinal hypothesis.* Journal of Symbolic Logic 71 (2006), 473–479.
-- **[SOTA / Recent]** M. Viale. *A family of covering properties.* Mathematical Research Letters 15 (2008), 221–238.
-- **[SOTA / Recent]** M. Viale, C. Weiß. *On the consistency strength of the proper forcing axiom.* Advances in Mathematics 228 (2011), 2672–2687.
+- **[Foundational]** S. Solecki. *Analytic ideals and their applications.* Annals of Pure and Applied Logic 99 (1999), 51–72. [DOI](https://doi.org/10.1016/s0168-0072(98)00051-7)
+- **[Foundational]** J. E. Baumgartner. *Applications of the proper forcing axiom.* In: Handbook of Set-Theoretic Topology, North-Holland, 1984, 913–959. [DOI](https://doi.org/10.1016/b978-0-444-86580-9.50024-0)
+- **[SOTA / Recent]** M. Viale. *The proper forcing axiom and the singular cardinal hypothesis.* Journal of Symbolic Logic 71 (2006), 473–479. [DOI](https://doi.org/10.2178/jsl/1146620153)
+- **[SOTA / Recent]** M. Viale. *A family of covering properties.* Mathematical Research Letters 15 (2008), 221–238. [DOI](https://doi.org/10.4310/mrl.2008.v15.n2.a2)
+- **[SOTA / Recent]** M. Viale, C. Weiß. *On the consistency strength of the proper forcing axiom.* Advances in Mathematics 228 (2011), 2672–2687. [DOI](https://doi.org/10.1016/j.aim.2011.07.016)
 - **[SOTA / Recent]** J. R. Steel. *PFA implies $\mathrm{AD}^{L(\mathbb{R})}$.* Journal of Symbolic Logic 70 (2005), 1255–1296.
-- **[SOTA / Recent]** E. Schimmerling, J. R. Steel. *The maximality of the core model.* Transactions of the American Mathematical Society 351 (1999), 3119–3141.
-- **[SOTA / Recent]** S. Todorcevic, V. Torres Pérez. *Conjectures of Rado and Chang and special Aronszajn trees.* Mathematical Logic Quarterly 58 (2012), 342–347.
-- **[Survey]** S. Todorcevic. *Notes on Forcing Axioms.* IMS Lecture Notes Series, Vol. 26, World Scientific, 2014.
-- **[Survey]** M. Hrušák. *Combinatorics of filters and ideals.* Contemporary Mathematics 533 (2011), 29–69.
+- **[SOTA / Recent]** E. Schimmerling, J. R. Steel. *The maximality of the core model.* Transactions of the American Mathematical Society 351 (1999), 3119–3141. [DOI](https://doi.org/10.1090/s0002-9947-99-02411-3)
+- **[SOTA / Recent]** S. Todorcevic, V. Torres Pérez. *Conjectures of Rado and Chang and special Aronszajn trees.* Mathematical Logic Quarterly 58 (2012), 342–347. [DOI](https://doi.org/10.1002/malq.201110037)
+- **[Survey]** S. Todorcevic. *Notes on Forcing Axioms.* IMS Lecture Notes Series, Vol. 26, World Scientific, 2014. [DOI](https://doi.org/10.1142/9013)
+- **[Survey]** M. Hrušák. *Combinatorics of filters and ideals.* Contemporary Mathematics 533 (2011), 29–69. [DOI](https://doi.org/10.1090/conm/533/10503)
+- **[SOTA]** Chris Lambie‐Hanson, Šárka Stejskalová. *Guessing models, trees and cardinal arithmetic.* 2025. — [DOI](https://doi.org/10.1007/s11856-025-2793-3)
+- **[SOTA]** Osvaldo Guzmán, Stevo B. Todorčević. *The P-ideal dichotomy, Martin’s axiom and entangled sets.* 2024. — [DOI](https://doi.org/10.1007/s11856-024-2651-8)
 
 ## 10. Worked Example / Concrete Special Case
 

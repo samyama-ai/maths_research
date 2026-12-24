@@ -4,10 +4,11 @@ title: "Exponential Improvement for Diagonal Ramsey Numbers"
 topic: 07-combinatorics
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Exponential Improvement for Diagonal Ramsey Numbers
@@ -94,13 +95,15 @@ The gap is a factor of about $2.69^k$ — still exponential. The specific missin
 2. **Which end moves.** Erdős himself was reportedly undecided whether the truth is nearer $\sqrt2$ or $4$; there is no consensus conjecture. Most modern opinion leans toward the lower bound being closer to the truth, which would require driving $\varepsilon$ in $(4-\varepsilon)^k$ from $0.2$ to $2.6$ — a qualitative, not quantitative, leap.
 3. **A construction barrier.** Producing any explicit family of colourings of $K_n$, $n=(\sqrt2+\delta)^k$, with no monochromatic $K_k$ would be the first genuinely new source of Ramsey lower bounds at two colours.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Cambridge / IMPA / Birmingham (Campos, Griffiths, Morris, Sahasrabudhe).** Refinement of the book algorithm; the same team's *(frontier — verify)* 2025 lower-bound preprint claims $R(k)\ge(\sqrt2+\delta)^k$ via a Rödl-nibble-like/algorithmic construction analogous to their sphere-packing result.
 - **McGill (Norin, Wei, Gupta, Ndiaye).** Systematic parameter optimisation of CGMS; a stated goal is to determine the exact infimum constant the book-algorithm framework can reach.
 - **MIT / Stanford (Sah, Sawhney, Conlon).** Entropy and container methods for Ramsey-type counting; sharp thresholds for Ramsey properties of random graphs.
 - **UCSD / Vienna (Verstraëte, Mattheus).** Algebraic-geometric constructions (pseudorandom hypergraph covers, generalized quadrangles) for off-diagonal $R(s,t)$, $s\ge5$, with the hope of eventually reaching the diagonal.
 - **Computational (McKay, Angeltveit, Exoo, Radziszowski).** Incremental exact bounds; Radziszowski's *Small Ramsey Numbers* dynamic survey (revision \#18, 2024) is the reference ledger.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Balister et al. (2026) on *Upper bounds for multicolour Ramsey numbers* ([DOI](https://doi.org/10.1090/jams/1069)); and Morris (2026) on *Some Recent Results in Ramsey Theory* ([DOI](https://doi.org/10.1137/25m1833369)).
 
 ## 8. Future Work
 
@@ -114,19 +117,21 @@ The gap is a factor of about $2.69^k$ — still exponential. The specific missin
 
 - **[Foundational]** F. P. Ramsey. *On a Problem of Formal Logic.* Proceedings of the London Mathematical Society, 30:264–286, 1930.
 - **[Foundational]** P. Erdős and G. Szekeres. *A combinatorial problem in geometry.* Compositio Mathematica, 2:463–470, 1935.
-- **[Foundational]** P. Erdős. *Some remarks on the theory of graphs.* Bulletin of the American Mathematical Society, 53:292–294, 1947.
-- **[Foundational]** R. E. Greenwood and A. M. Gleason. *Combinatorial relations and chromatic graphs.* Canadian Journal of Mathematics, 7:1–7, 1955.
+- **[Foundational]** P. Erdős. *Some remarks on the theory of graphs.* Bulletin of the American Mathematical Society, 53:292–294, 1947. [DOI](https://doi.org/10.1090/s0002-9904-1947-08785-1)
+- **[Foundational]** R. E. Greenwood and A. M. Gleason. *Combinatorial relations and chromatic graphs.* Canadian Journal of Mathematics, 7:1–7, 1955. [DOI](https://doi.org/10.4153/cjm-1955-001-4)
 - **[Classical]** J. Spencer. *Ramsey's theorem — a new lower bound.* Journal of Combinatorial Theory, Series A, 18:108–115, 1975.
-- **[Classical]** A. Thomason. *An upper bound for some Ramsey numbers.* Journal of Graph Theory, 12:509–517, 1988.
-- **[Milestone]** D. Conlon. *A new upper bound for diagonal Ramsey numbers.* Annals of Mathematics, 170(2):941–960, 2009.
-- **[SOTA]** M. Campos, S. Griffiths, R. Morris and J. Sahasrabudhe. *An exponential improvement for diagonal Ramsey.* arXiv:2303.09521, 2023.
+- **[Classical]** A. Thomason. *An upper bound for some Ramsey numbers.* Journal of Graph Theory, 12:509–517, 1988. [DOI](https://doi.org/10.1002/jgt.3190120406)
+- **[Milestone]** D. Conlon. *A new upper bound for diagonal Ramsey numbers.* Annals of Mathematics, 170(2):941–960, 2009. [DOI](https://doi.org/10.4007/annals.2009.170.941)
+- **[SOTA]** M. Campos, S. Griffiths, R. Morris and J. Sahasrabudhe. *An exponential improvement for diagonal Ramsey.* arXiv:2303.09521, 2023. [DOI](https://doi.org/10.4007/annals.2026.203.3.4)
 - **[SOTA]** P. Gupta, N. Ndiaye, S. Norin and L. Wei. *Optimizing the CGMS upper bound on Ramsey numbers.* arXiv:2407.19026, 2024.
-- **[SOTA]** S. Mattheus and J. Verstraëte. *The asymptotics of $r(4,t)$.* Annals of Mathematics, 199(2):919–941, 2024.
-- **[Related]** D. Conlon and A. Ferber. *Lower bounds for multicolor Ramsey numbers.* Advances in Mathematics, 378:107528, 2021.
+- **[SOTA]** S. Mattheus and J. Verstraëte. *The asymptotics of $r(4,t)$.* Annals of Mathematics, 199(2):919–941, 2024. [DOI](https://doi.org/10.4007/annals.2024.199.2.8)
+- **[Related]** D. Conlon and A. Ferber. *Lower bounds for multicolor Ramsey numbers.* Advances in Mathematics, 378:107528, 2021. [DOI](https://doi.org/10.1016/j.aim.2020.107528)
 - **[Related]** V. Angeltveit and B. D. McKay. *$R(5,5)\le 46$.* Journal of Graph Theory, 2024.
 - **[Survey]** S. Radziszowski. *Small Ramsey Numbers.* Electronic Journal of Combinatorics, Dynamic Survey DS1, revision \#18, 2024.
 - **[Book]** R. Graham, B. Rothschild and J. Spencer. *Ramsey Theory*, 2nd ed. Wiley, 1990.
 - **[Book]** N. Alon and J. Spencer. *The Probabilistic Method*, 4th ed. Wiley, 2016.
+- **[SOTA]** Paul Balister, Béla Bollobás, et al.. *Upper bounds for multicolour Ramsey numbers.* 2026. — [DOI](https://doi.org/10.1090/jams/1069)
+- **[SOTA]** Robert Morris. *Some Recent Results in Ramsey Theory.* 2026. — [DOI](https://doi.org/10.1137/25m1833369)
 
 ## 10. Worked Example / Concrete Special Case
 

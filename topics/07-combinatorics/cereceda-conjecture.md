@@ -4,10 +4,11 @@ title: "Cereceda's Conjecture on Recoloring Diameter"
 topic: 07-combinatorics
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cereceda's Conjecture on Recoloring Diameter
@@ -77,13 +78,15 @@ The gap is the interval
 $$d+2 \ \le\ k \ <\ \tfrac{3}{2}(d+1),$$
 where the best known bound is $O(n^{d+1})$ and the conjectured bound is $O(n^2)$ — a polynomial gap of degree $d-1$. Concretely, for planar graphs ($d = 5$) the conjecture predicts $O(n^2)$ for $k \ge 7$, while the proven bound at $k=7$ is $O(n^6)$; quadratic is known only from $k = 9$ onward. The exact step needed: a recoloring strategy at $k = d+2$ in which the total number of recolorings of the $i$-th back-neighbour layer does not multiply by $n$, i.e. an amortization showing each vertex is touched $O(n)$ times overall rather than $O(n^{\text{depth}})$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **French school (Bousquet, Bartier, Heinrich, Perarnau, Bonamy; LIRMM / G-SCOP / LIP).** Refining the polynomial-to-quadratic ladder; targets are $k \ge d+3$ and the planar case at $k=7$. *(frontier — verify)* Improvements of the threshold below $\tfrac32(d+1)$ for structured sparse classes have circulated as preprints.
 - **Sparse-density approaches (Feghali and coauthors).** Replacing degeneracy by maximum average degree $\mathrm{mad}(G)$, where discharging arguments give near-linear bounds; the hope is that a $\mathrm{mad}$-based proof can be lifted to degeneracy via a decomposition.
 - **Optimal-constant program (Cambie, Cames van Batenburg, Cranston).** Determining exact leading constants for list- and correspondence-coloring reconfiguration, which sharpens the extremal examples that any proof must handle.
 - **Complexity side.** Whether $\mathrm{d}_{d+2}(c,c')$ is computable in polynomial time for $d$-degenerate graphs; a positive answer at $k=3$ (Cereceda–van den Heuvel–Johnson) has not been extended.
 - **Related thresholds.** Bousquet–Feuilloley–Heinrich–Rabie study *short and local* transformations between $(\Delta+1)$-colorings, importing distributed-computing techniques into the diameter question.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lei et al. (2025) on *Reconfiguration Graphs for Vertex Colorings of P_5-Free Graphs* ([DOI](https://doi.org/10.4208/aam.oa-2024-0024)); and Guruswami et al. (2026) on *On Inapproximability of Reconfiguration Problems: PSPACE-Hardness and some Tight NP-Hardness Results* ([DOI](https://doi.org/10.1145/3872960)).
 
 ## 8. Future Work
 
@@ -96,20 +99,22 @@ where the best known bound is $O(n^{d+1})$ and the conjectured bound is $O(n^2)$
 ## 9. Key References
 
 - **[Foundational]** Luis Cereceda. *Mixing graph colourings.* PhD thesis, London School of Economics and Political Science, 2007.
-- **[Foundational]** L. Cereceda, J. van den Heuvel, M. Johnson. *Connectedness of the graph of vertex-colourings.* Discrete Mathematics 308 (2008), 913–919.
+- **[Foundational]** L. Cereceda, J. van den Heuvel, M. Johnson. *Connectedness of the graph of vertex-colourings.* Discrete Mathematics 308 (2008), 913–919. [DOI](https://doi.org/10.1016/j.disc.2007.07.028)
 - **[Foundational]** L. Cereceda, J. van den Heuvel, M. Johnson. *Finding paths between 3-colourings.* Journal of Graph Theory 67 (2011), 69–82.
 - **[Foundational]** M. Dyer, A. Flaxman, A. Frieze, E. Vigoda. *Randomly colouring sparse random graphs with fewer colours than the maximum degree.* Random Structures & Algorithms 29 (2006), 450–465.
-- **[Complexity]** P. Bonsma, L. Cereceda. *Finding paths between graph colourings: PSPACE-completeness and superpolynomial distances.* Theoretical Computer Science 410 (2009), 5215–5226.
-- **[Partial]** M. Bonamy, M. Johnson, I. Lignos, V. Patel, D. Paulusma. *Reconfiguration graphs for vertex colourings of chordal and chordal bipartite graphs.* Journal of Combinatorial Optimization 27 (2014), 132–143.
+- **[Complexity]** P. Bonsma, L. Cereceda. *Finding paths between graph colourings: PSPACE-completeness and superpolynomial distances.* Theoretical Computer Science 410 (2009), 5215–5226. [DOI](https://doi.org/10.1016/j.tcs.2009.08.023)
+- **[Partial]** M. Bonamy, M. Johnson, I. Lignos, V. Patel, D. Paulusma. *Reconfiguration graphs for vertex colourings of chordal and chordal bipartite graphs.* Journal of Combinatorial Optimization 27 (2014), 132–143. [DOI](https://doi.org/10.1007/s10878-012-9490-y)
 - **[Partial]** N. Bousquet, G. Perarnau. *Fast recolouring of sparse graphs.* European Journal of Combinatorics 52 (2016), 1–11.
-- **[Partial]** M. Bonamy, N. Bousquet. *Recoloring graphs via tree decompositions.* European Journal of Combinatorics 69 (2018), 200–213.
-- **[Partial]** C. Feghali. *Paths between colourings of sparse graphs.* European Journal of Combinatorics 75 (2019), 169–171.
-- **[Partial]** E. Eiben, C. Feghali. *Toward Cereceda's conjecture for planar graphs.* Journal of Graph Theory 94 (2020), 267–277.
+- **[Partial]** M. Bonamy, N. Bousquet. *Recoloring graphs via tree decompositions.* European Journal of Combinatorics 69 (2018), 200–213. [DOI](https://doi.org/10.1016/j.ejc.2017.10.010)
+- **[Partial]** C. Feghali. *Paths between colourings of sparse graphs.* European Journal of Combinatorics 75 (2019), 169–171. [DOI](https://doi.org/10.1016/j.ejc.2018.09.001)
+- **[Partial]** E. Eiben, C. Feghali. *Toward Cereceda's conjecture for planar graphs.* Journal of Graph Theory 94 (2020), 267–277. [DOI](https://doi.org/10.1002/jgt.22518)
 - **[SOTA]** N. Bousquet, M. Heinrich. *A polynomial version of Cereceda's conjecture.* Journal of Combinatorial Theory, Series B 155 (2022), 1–16.
-- **[Recent]** S. Cambie, W. Cames van Batenburg, D. W. Cranston. *Optimally reconfiguring list and correspondence colourings.* Electronic Journal of Combinatorics, 2023.
-- **[Survey]** J. van den Heuvel. *The complexity of change.* In *Surveys in Combinatorics 2013*, London Math. Soc. Lecture Note Series 409, Cambridge University Press, 2013, 127–160.
-- **[Survey]** N. Nishimura. *Introduction to reconfiguration.* Algorithms 11 (2018), article 52.
+- **[Recent]** S. Cambie, W. Cames van Batenburg, D. W. Cranston. *Optimally reconfiguring list and correspondence colourings.* Electronic Journal of Combinatorics, 2023. [DOI](https://doi.org/10.1016/j.ejc.2023.103798)
+- **[Survey]** J. van den Heuvel. *The complexity of change.* In *Surveys in Combinatorics 2013*, London Math. Soc. Lecture Note Series 409, Cambridge University Press, 2013, 127–160. [DOI](https://doi.org/10.1017/cbo9781139506748.005)
+- **[Survey]** N. Nishimura. *Introduction to reconfiguration.* Algorithms 11 (2018), article 52. [DOI](https://doi.org/10.3390/a11040052)
 - **[Survey]** N. Bousquet, A. Bonamy, M. Heinrich, M. Rabie et al. *Recolouring graphs: a survey.* (see Nishimura and van den Heuvel above for the standard entry points).
+- **[SOTA]** Hui Lei, Yulai Ma, et al.. *Reconfiguration Graphs for Vertex Colorings of P_5-Free Graphs.* 2025. — [DOI](https://doi.org/10.4208/aam.oa-2024-0024)
+- **[SOTA]** Venkatesan Guruswami, C. S. Karthik, et al.. *On Inapproximability of Reconfiguration Problems: PSPACE-Hardness and some Tight NP-Hardness Results.* 2026. — [DOI](https://doi.org/10.1145/3872960)
 
 ## 10. Worked Example / Concrete Special Case
 

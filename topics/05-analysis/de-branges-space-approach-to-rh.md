@@ -4,10 +4,11 @@ title: "Zeros of the Riemann Xi Function and de Branges Spaces"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Zeros of the Riemann Xi Function and de Branges Spaces
@@ -98,13 +99,13 @@ Proven: $\Xi$ is real, even, order 1, genus 1, with $\sum \rho^{-2}$ convergent 
 ## 9. Key References
 
 - **[Foundational]** L. de Branges. *Hilbert Spaces of Entire Functions.* Prentice-Hall, 1968.
-- **[Foundational]** L. de Branges. *The Riemann hypothesis for Hilbert spaces of entire functions.* Bulletin of the AMS 15 (1986), 1–17.
+- **[Foundational]** L. de Branges. *The Riemann hypothesis for Hilbert spaces of entire functions.* Bulletin of the AMS 15 (1986), 1–17. [DOI](https://doi.org/10.1090/s0273-0979-1986-15429-7)
 - **[Foundational]** G. Pólya. *Bemerkung über die Integraldarstellung der Riemannschen $\xi$-Funktion.* Acta Mathematica 48 (1926), 305–317.
 - **[Key negative result]** J. B. Conrey, X.-J. Li. *A note on some positivity conditions related to zeta and L-functions.* International Mathematics Research Notices 2000, no. 18, 929–940.
 - **[Survey]** J. C. Lagarias. *Hilbert spaces of entire functions and Dirichlet L-functions.* In *Frontiers in Number Theory, Physics and Geometry I*, Springer, 2006, 365–377.
-- **[Foundational]** H. Dym, H. P. McKean. *Gaussian Processes, Function Theory, and the Inverse Spectral Problem.* Academic Press, 1976.
-- **[SOTA]** B. Rodgers, T. Tao. *The de Bruijn–Newman constant is non-negative.* Forum of Mathematics, Pi 8 (2020), e6.
-- **[SOTA]** D. H. J. Polymath. *Effective approximation of heat flow evolution of the Riemann $\xi$ function, and a new upper bound for the de Bruijn–Newman constant.* Research in the Mathematical Sciences 6 (2019), article 31.
+- **[Foundational]** H. Dym, H. P. McKean. *Gaussian Processes, Function Theory, and the Inverse Spectral Problem.* Academic Press, 1976. [DOI](https://doi.org/10.2307/2286686)
+- **[SOTA]** B. Rodgers, T. Tao. *The de Bruijn–Newman constant is non-negative.* Forum of Mathematics, Pi 8 (2020), e6. [DOI](https://doi.org/10.1017/fmp.2020.6)
+- **[SOTA]** D. H. J. Polymath. *Effective approximation of heat flow evolution of the Riemann $\xi$ function, and a new upper bound for the de Bruijn–Newman constant.* Research in the Mathematical Sciences 6 (2019), article 31. [DOI](https://doi.org/10.1007/s40687-019-0193-1)
 - **[SOTA]** C. Remling. *Schrödinger operators and de Branges spaces.* Journal of Functional Analysis 196 (2002), 323–394.
 - **[SOTA]** J.-F. Burnol. *Sur les "espaces de Sonine" associés par de Branges à la transformation de Fourier.* C. R. Acad. Sci. Paris 335 (2002), 689–692.
 - **[Related criterion]** X.-J. Li. *The positivity of a sequence of numbers and the Riemann hypothesis.* Journal of Number Theory 65 (1997), 325–333.

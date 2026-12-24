@@ -4,10 +4,11 @@ title: "Polya-Carlson Theorem Extensions"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Pólya–Carlson Theorem Extensions
@@ -115,12 +116,12 @@ The exact step: produce a **scale-invariant arithmetic lower bound** playing the
 - **[SOTA / Recent]** J. P. Bell, R. Miles, T. Ward. *Towards a Pólya–Carlson dichotomy for algebraic dynamics.* Indagationes Mathematicae 25 (2014), 652–668. [DOI](https://doi.org/10.1016/j.indag.2014.04.005)
 - **[SOTA / Recent]** J. Byszewski, G. Cornelissen. *Dynamics on abelian varieties in positive characteristic* (with an appendix by R. Royals and T. Ward). Algebra & Number Theory 12 (2018), 2185–2235. [DOI](https://doi.org/10.2140/ant.2018.12.2185)
 - **[SOTA / Recent]** G. Everest, R. Miles, S. Stevens, T. Ward. *Orbit-counting in non-hyperbolic dynamical systems.* Journal für die reine und angewandte Mathematik 608 (2007), 155–182. [DOI](https://doi.org/10.1515/crelle.2007.056)
-- **[SOTA / Recent]** J. P. Bell, M. Coons, E. Rowland. *The rational-transcendental dichotomy of Mahler functions.* Journal of Integer Sequences 16 (2013), Article 13.2.10.
+- **[SOTA / Recent]** J. P. Bell, M. Coons, E. Rowland. *The rational-transcendental dichotomy of Mahler functions.* Journal of Integer Sequences 16 (2013), Article 13.2.10. [arXiv:1210.2070](https://arxiv.org/abs/1210.2070)
 - **[SOTA / Recent]** N. Kurokawa. *On the meromorphy of Euler products, I & II.* Proceedings of the London Mathematical Society (3) 53 (1986), 1–47 and 209–236. [DOI](https://doi.org/10.1112/plms/s3-53.2.209)
 - **[SOTA / Recent]** B. Dwork, P. Robba. *On natural radii of $p$-adic convergence.* Transactions of the American Mathematical Society 256 (1979), 199–213. [DOI](https://doi.org/10.2307/1998108)
 - **[SOTA / Recent]** J. P. Bell, K. Nguyen, U. Zannier. *D-finiteness, rationality, and height.* Transactions of the American Mathematical Society 373 (2020), 4889–4906. [DOI](https://doi.org/10.1090/tran/8046)
 - **[Survey]** S. L. Segal. *Nine Introductions in Complex Analysis*, revised edition. North-Holland/Elsevier, 2008 (chapter on natural boundaries and the Pólya–Carlson theorem). [DOI](https://doi.org/10.1016/s0304-0208(08)x8001-6)
-- **[Survey]** J.-P. Allouche, J. Shallit. *Automatic Sequences: Theory, Applications, Generalizations.* Cambridge University Press, 2003.
+- **[Survey]** J.-P. Allouche, J. Shallit. *Automatic Sequences: Theory, Applications, Generalizations.* Cambridge University Press, 2003. [DOI](https://doi.org/10.1017/cbo9780511546563)
 - **[Related]** B. Nickel. *On the singularity structure of the 2D Ising model susceptibility.* Journal of Physics A 32 (1999), 3889–3906. [DOI](https://doi.org/10.1088/0305-4470/32/21/303)
 
 ## 10. Worked Example / Concrete Special Case

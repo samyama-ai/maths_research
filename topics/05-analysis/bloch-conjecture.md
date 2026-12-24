@@ -4,10 +4,11 @@ title: "Bloch Conjecture"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bloch Conjecture (Ahlfors–Grunsky Conjecture on Bloch's Constant)
@@ -95,12 +96,14 @@ Proven: $B\ge \sqrt3/4+2\times10^{-4}$. Conjectured: $B=0.4718617\ldots$. The ga
 
 The precise missing step: **upgrade the Schwarz–Ahlfors comparison from a pointwise curvature inequality to a rigidity statement that identifies the extremal branching pattern.** Ahlfors' argument only uses $K\le-1$ near each branch point; it never uses the *global* incompatibility of a dense branch set with a schlicht disk of subcritical radius. One needs an inequality of the form: if $b(f)<r$ then the branch set of $f$ must be at least as dense as the equilateral lattice, and any such density forces $\|f\|_{\mathcal B}$ below the normalization $f'(0)=1$. Equivalently, one needs existence plus uniqueness of an extremal function; either half alone would be a major advance.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Sharp curvature comparison.** The Bonk–Eremenko programme — replacing pointwise curvature bounds by sharp geometric comparison with a model surface — remains the most promising template. Groups working in geometric function theory at Michigan/Purdue (Bonk, Eremenko school) and in Chinese universities (Chen Huaihui's school, Nanjing) continue to pursue sharp forms.
 - **Incremental distortion estimates.** Improvements to Bonk's distortion theorem for Bloch functions continue to appear; reported increments remain in the $10^{-3}$–$10^{-4}$ range and do not change the leading digits. *(frontier — verify)*
 - **Computer-assisted variational study.** Interval-arithmetic exploration of finite-branch-point trial surfaces, testing local minimality of the Ahlfors–Grunsky configuration numerically. No certified global bound has emerged. *(frontier — verify)*
 - **Harmonic, quasiregular and higher-dimensional analogues.** Sharp Bloch constants for planar harmonic mappings and $K$-quasiregular maps are an active side channel, on the hypothesis that a solvable relative may reveal the right mechanism.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bétermin et al. (2026) on *A variational principle for Gaussian lattice sums* ([DOI](https://doi.org/10.1017/fmp.2026.10040)); and Allu et al. (2025) on *The Landau–Bloch type theorems for certain class of holomorphic and pluriharmonic mappings in C^n* ([DOI](https://doi.org/10.54330/afm.160790)).
 
 ## 8. Future Work
 
@@ -128,6 +131,8 @@ The precise missing step: **upgrade the Schwarz–Ahlfors comparison from a poin
 - **[Survey]** C. D. Minda. *Bloch constants.* Journal d'Analyse Mathématique 41 (1982), 54–84. [DOI](https://doi.org/10.1007/bf02803394)
 - **[Textbook]** J. B. Conway. *Functions of One Complex Variable II.* Springer GTM 159, 1995 (Chapter on Bloch's theorem). [DOI](https://doi.org/10.1007/978-1-4612-0817-4)
 - **[Textbook]** Ch. Pommerenke. *Univalent Functions.* Vandenhoeck & Ruprecht, Göttingen, 1975.
+- **[SOTA]** Laurent Bétermin, Markus Faulhuber, Stefan Steinerberger. *A variational principle for Gaussian lattice sums.* 2026. — [DOI](https://doi.org/10.1017/fmp.2026.10040)
+- **[SOTA]** Vasudevarao Allu, Rohit Kumar. *The Landau–Bloch type theorems for certain class of holomorphic and pluriharmonic mappings in C^n.* 2025. — [DOI](https://doi.org/10.54330/afm.160790)
 
 ## 10. Worked Example / Concrete Special Case
 

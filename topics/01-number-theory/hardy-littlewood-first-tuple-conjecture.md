@@ -4,10 +4,11 @@ title: "Hardy-Littlewood First Tuple Conjecture"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hardy-Littlewood First Tuple Conjecture
@@ -65,13 +66,15 @@ Furthermore, the Hardy-Littlewood circle method, which successfully proves the a
 
 The exact boundary of human mathematical knowledge is the gap between the *Maynard-Tao existence theorem* and *tuple-specific asymptotics*. We know that for any large integer $m$, there is *some* admissible tuple of length $k \gg m e^{2m}$ that generates infinitely many prime tuples. However, we cannot pinpoint *which* tuple it is, nor can we prove that a *specific* narrow tuple like $\mathcal{H}=(0, 2)$ (twin primes) operates infinitely often. The gap requires a fundamentally new analytic or algebraic method that bypasses the parity problem to isolate individual primes rather than weight-averaged clusters of primes.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Current research operates along several highly technical fronts:
 - **Higher-order Fourier Analysis:** Expanding on the Green-Tao theorem (which established arbitrarily long arithmetic progressions in primes), researchers are using nilsequences and Gowers uniformity norms to capture the behavior of the von Mangoldt function $\Lambda(n)$ in linear systems. 
 - **Sieve Refinements:** Generalizations of the Maynard-Tao multi-dimensional sieve weights are continuously optimized to lower the upper bound for bounded prime gaps. 
 - **Connections to $L$-functions:** Proving subconvexity bounds and zero-density estimates for Dirichlet $L$-functions.
 - *(frontier — verify)* Recent preprints explore using algebraic geometry over $\mathbb{F}_p(t)$ (function fields) to identify geometric analogues of the parity barrier, hoping to pull structural insights back to the integers $\mathbb{Z}$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bhowmik et al. (2026) on *The exceptional set of the Goldbach problem* ([DOI](https://doi.org/10.1007/s10476-026-00191-z)); and Zhou et al. (2026) on *K Phase Transition Constraint C: Critical State Diagnosis of Prime Percolation — Goldbach's Conjecture and Twin Prime Conjecture* ([DOI](https://doi.org/10.5281/zenodo.21785647)).
 
 ## 8. Future Work
 
@@ -81,10 +84,12 @@ Leading analytic number theorists point toward the Elliott-Halberstam (EH) conje
 
 - **[Foundational]** Hardy, G. H., & Littlewood, J. E. *Some problems of ‘Partitio numerorum’; III: On the expression of a number as a sum of primes.* Acta Mathematica, 1923. [DOI](https://doi.org/10.1007/bf02403921)
 - **[Foundational]** Bateman, P. T., & Horn, R. A. *A heuristic asymptotic formula concerning the distribution of prime numbers.* Mathematics of Computation, 1962. [DOI](https://doi.org/10.1090/s0025-5718-1962-0148632-7)
-- **[SOTA / Recent]** Zhang, Y. *Bounded gaps between primes.* Annals of Mathematics, 2014.
+- **[SOTA / Recent]** Zhang, Y. *Bounded gaps between primes.* Annals of Mathematics, 2014. [DOI](https://doi.org/10.4007/annals.2014.179.3.7)
 - **[SOTA / Recent]** Maynard, J. *Small gaps between primes.* Annals of Mathematics, 2015. [DOI](https://doi.org/10.4007/annals.2015.181.1.7)
 - **[Survey]** Granville, A. *Primes in intervals of bounded length.* Bulletin of the American Mathematical Society, 2015. [DOI](https://doi.org/10.1090/s0273-0979-2015-01480-1)
 - **[Survey]** Soundararajan, K. *Small gaps between prime numbers: The work of Goldston-Pintz-Yıldırım.* Bulletin of the American Mathematical Society, 2007.
+- **[SOTA]** Gautami Bhowmik, Lasse Grimmelt. *The exceptional set of the Goldbach problem.* 2026. — [DOI](https://doi.org/10.1007/s10476-026-00191-z)
+- **[SOTA]** Changzheng Zhou, ZIQING zhou. *K Phase Transition Constraint C: Critical State Diagnosis of Prime Percolation — Goldbach's Conjecture and Twin Prime Conjecture.* 2026. — [DOI](https://doi.org/10.5281/zenodo.21785647)
 
 ## 10. Worked Example / Concrete Special Case
 

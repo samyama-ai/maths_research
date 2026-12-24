@@ -4,10 +4,11 @@ title: "Oort Conjecture"
 topic: 03-geometry
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Oort Conjecture
@@ -96,13 +97,15 @@ Before 2012 the gap was exactly this: Obus–Wewers solved the local lifting pro
 
 Pop closed the gap not by solving those cases directly, but by a **degeneration/specialization argument**: any $\mathbb{Z}/p^n$-extension of $k[[t]]$ can be realized as a specialization of an extension defined over a larger (non-algebraically-closed, "generic") base for which the ramification is of no-essential type, and liftability propagates from the generic member of such a family to its specializations. Combined with the Katz–Gabber canonical globalization of a local extension, this yields the full local Oort conjecture, hence the global one.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Classification of local Oort groups.** The remaining question is: is every group on the KGB list (cyclic, $D_{p^n}$, $A_4$ for $p=2$) actually a local Oort group? Cyclic — yes; $D_p$ — yes; $A_4$, $p=2$ — yes (Obus 2016). Higher dihedral $D_{p^n}$, $n \ge 2$, is largely open. Dang–Das–Karemaker–Obus–Thatte introduced the *isolated differential data criterion* and settled further small dihedral cases in characteristic $2$ *(frontier — verify)*.
 - **Generalized/weak Oort groups.** Groups that lift for *some* but not all actions; Obus's "generalization of the Oort conjecture" (2017) covers $\mathbb{Z}/p^n\rtimes\mathbb{Z}/m$ and is being pushed to metacyclic $G$ *(frontier — verify)*.
 - **Effective and arithmetic refinements.** Determining the minimal ring $R$ (ramification of $R/W(k)$) needed for a given jump sequence; expected to relate to the Hurwitz-tree metric.
 - **Moduli interpretation.** Lifting statements as smoothness/irreducibility statements for the moduli stack of $G$-covers over $\mathbb{Z}_p$, connected to work on the special fibres of Hurwitz spaces.
 - **Groups/centres.** Obus (Baruch College/CUNY), Wewers (Ulm), Pop (Penn), Matignon (Bordeaux), Karemaker (Utrecht), Dang (Virginia/Versailles).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dang (2026) on *Deforming cyclic covers in towers* ([DOI](https://doi.org/10.14231/ag-2026-010)); and Yang (2024) on *Lifting elementary Abelian covers of curves* ([DOI](https://doi.org/10.1016/j.jalgebra.2024.09.007)).
 
 ## 8. Future Work
 
@@ -128,7 +131,9 @@ Pop closed the gap not by solving those cases directly, but by a **degeneration/
 - **[Structural]** T. Chinburg, R. Guralnick, D. Harbater. *The local lifting problem for actions of finite groups on curves.* Ann. Sci. Éc. Norm. Supér. (4) 44 (2011), 537–605. [DOI](https://doi.org/10.24033/asens.2150)
 - **[Structural]** I. Bouw, S. Wewers. *The local lifting problem for dihedral groups.* Duke Math. J. 134 (2006), 421–452. [DOI](https://doi.org/10.1215/s0012-7094-06-13431-2)
 - **[Structural]** L. Brewis, S. Wewers. *Artin characters, Hurwitz trees and the lifting problem.* Math. Ann. 345 (2009), 711–730. [DOI](https://doi.org/10.1007/s00208-009-0374-0)
-- **[Survey]** A. Obus. *The (local) lifting problem.* Survey, arXiv:1105.1530, 2011.
+- **[Survey]** A. Obus. *The (local) lifting problem.* Survey, arXiv:1105.1530, 2011. [DOI](https://doi.org/10.2969/aspm/06310359)
+- **[SOTA]** Huy Dang. *Deforming cyclic covers in towers.* 2026. — [DOI](https://doi.org/10.14231/ag-2026-010)
+- **[SOTA]** J. S. Yang. *Lifting elementary Abelian covers of curves.* 2024. — [DOI](https://doi.org/10.1016/j.jalgebra.2024.09.007)
 
 ## 10. Worked Example / Concrete Special Case
 

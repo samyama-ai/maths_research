@@ -4,10 +4,11 @@ title: "Convergence of Random Maps in High Genus"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Convergence of Random Maps in High Genus
@@ -94,13 +95,15 @@ The precise missing step is a **transfer from local to mesoscopic scales**. Sinc
 1. **Cycle-counting for maps with faces.** Janson–Louf's Poisson short-cycle theorem is proved only for unicellular maps ($F=1$), where the CMS bijection reduces the problem to trees. For $F=2n$ there is no such reduction.
 2. **Uniformization.** Even with matched cycle statistics, no theorem converts a discrete map with mean degree $6/(1-2\theta)$ into a hyperbolic metric with controlled distortion, uniformly in $g$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Paris school (Curien, Budzinski, Louf, Marzouk).** Extending the ratio-estimate method to non-bipartite maps and to $\theta\to1/2$; quantitative peeling with genus-tracking. *(frontier — verify)* Preprints claiming $O(\log n)$ two-sided diameter bounds at $\theta>0$ circulate but the lower bound remains the harder half.
 - **Uppsala/Paris (Janson, Louf).** Poisson-cycle statistics beyond unicellular maps, via mixed-face-count interpolation.
 - **Random hyperbolic surfaces (Mirzakhani school: Petri, Wu, Xue, Lipnowski, Wright, Anantharaman, Monk).** Spectral gap of $\mathrm{WP}_g$: $\lambda_1>3/16-\varepsilon$ (Wu–Xue; Lipnowski–Wright), with subsequent work pushing towards $1/4-\varepsilon$ *(frontier — verify)*. A discrete analogue — spectral gap of high-genus maps — is the natural test of Conjecture A.
 - **Enumerative geometry (Aggarwal, Delecroix–Goujard–Zograf–Zorich).** Large-genus asymptotics of intersection numbers and strata volumes, supplying uniform-in-$g$ constants that the map side lacks.
 - **Topological recursion / matrix models.** The $1/N$ expansion of one-matrix models resums to a "double-scaling in genus" regime that physicists identify with JT gravity; making this rigorous is an active line. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Budzinski et al. (2025) on *Distances and isoperimetric inequalities in random triangulations of high genus* ([DOI](https://doi.org/10.1214/24-aop1746)); and Cao et al. (2025) on *Random surfaces and lattice Yang-Mills* ([DOI](https://doi.org/10.1090/cams/59)).
 
 ## 8. Future Work
 
@@ -112,24 +115,26 @@ The precise missing step is a **transfer from local to mesoscopic scales**. Sinc
 
 ## 9. Key References
 
-- **[Foundational]** O. Angel, O. Schramm. *Uniform infinite planar triangulations.* Communications in Mathematical Physics 241 (2003), 191–213.
+- **[Foundational]** O. Angel, O. Schramm. *Uniform infinite planar triangulations.* Communications in Mathematical Physics 241 (2003), 191–213. [DOI](https://doi.org/10.1007/s00220-003-0932-3)
 - **[Foundational]** E. A. Bender, E. R. Canfield. *The asymptotic number of rooted maps on a surface.* Journal of Combinatorial Theory, Series A 43 (1986), 244–257.
-- **[Foundational]** G. Chapuy, M. Marcus, G. Schaeffer. *A bijection for rooted maps on orientable surfaces.* SIAM Journal on Discrete Mathematics 23 (2009), 1587–1611.
-- **[Foundational]** N. Curien. *Planar stochastic hyperbolic triangulations.* Probability Theory and Related Fields 165 (2016), 509–540.
-- **[SOTA]** T. Budzinski, B. Louf. *Local limits of uniform triangulations in high genus.* Inventiones Mathematicae 223 (2021), 1–47.
-- **[SOTA]** T. Budzinski, B. Louf. *Local limits of bipartite maps with prescribed face degrees in high genus.* Annals of Probability 50 (2022), 1059–1126.
-- **[SOTA]** S. Janson, B. Louf. *Unicellular maps vs. hyperbolic surfaces in large genus: simple closed curves.* Annals of Probability 50 (2022), 1322–1349.
-- **[SOTA]** S. Janson, B. Louf. *Short cycles in high genus unicellular maps.* Annales de l'IHP Probabilités et Statistiques 57 (2021), 1547–1564.
-- **[SOTA]** O. Angel, G. Chapuy, N. Curien, G. Ray. *The local limit of unicellular maps in high genus.* Electronic Communications in Probability 18 (2013), no. 86.
-- **[SOTA]** T. Budzinski, N. Curien, B. Petri. *Universality for random surfaces in unconstrained genus.* Electronic Journal of Combinatorics 26 (2019), \#P4.2.
-- **[SOTA]** M. Mirzakhani, B. Petri. *Lengths of closed geodesics on random surfaces of large genus.* Commentarii Mathematici Helvetici 94 (2019), 869–889.
-- **[SOTA]** M. Mirzakhani, P. Zograf. *Towards large genus asymptotics of intersection numbers on moduli spaces of curves.* GAFA 25 (2015), 1258–1289.
+- **[Foundational]** G. Chapuy, M. Marcus, G. Schaeffer. *A bijection for rooted maps on orientable surfaces.* SIAM Journal on Discrete Mathematics 23 (2009), 1587–1611. [DOI](https://doi.org/10.1137/080720097)
+- **[Foundational]** N. Curien. *Planar stochastic hyperbolic triangulations.* Probability Theory and Related Fields 165 (2016), 509–540. [DOI](https://doi.org/10.1007/s00440-015-0638-4)
+- **[SOTA]** T. Budzinski, B. Louf. *Local limits of uniform triangulations in high genus.* Inventiones Mathematicae 223 (2021), 1–47. [DOI](https://doi.org/10.1007/s00222-020-00986-3)
+- **[SOTA]** T. Budzinski, B. Louf. *Local limits of bipartite maps with prescribed face degrees in high genus.* Annals of Probability 50 (2022), 1059–1126. [DOI](https://doi.org/10.1214/21-aop1554)
+- **[SOTA]** S. Janson, B. Louf. *Unicellular maps vs. hyperbolic surfaces in large genus: simple closed curves.* Annals of Probability 50 (2022), 1322–1349. [DOI](https://doi.org/10.1214/22-aop1601)
+- **[SOTA]** S. Janson, B. Louf. *Short cycles in high genus unicellular maps.* Annales de l'IHP Probabilités et Statistiques 57 (2021), 1547–1564. [DOI](https://doi.org/10.1214/21-aihp1218)
+- **[SOTA]** O. Angel, G. Chapuy, N. Curien, G. Ray. *The local limit of unicellular maps in high genus.* Electronic Communications in Probability 18 (2013), no. 86. [DOI](https://doi.org/10.1214/ecp.v18-3037)
+- **[SOTA]** T. Budzinski, N. Curien, B. Petri. *Universality for random surfaces in unconstrained genus.* Electronic Journal of Combinatorics 26 (2019), \#P4.2. [DOI](https://doi.org/10.37236/8623)
+- **[SOTA]** M. Mirzakhani, B. Petri. *Lengths of closed geodesics on random surfaces of large genus.* Commentarii Mathematici Helvetici 94 (2019), 869–889. [DOI](https://doi.org/10.4171/cmh/477)
+- **[SOTA]** M. Mirzakhani, P. Zograf. *Towards large genus asymptotics of intersection numbers on moduli spaces of curves.* GAFA 25 (2015), 1258–1289. [DOI](https://doi.org/10.1007/s00039-015-0336-5)
 - **[SOTA]** A. Aggarwal. *Large genus asymptotics for intersection numbers and principal strata volumes.* Inventiones Mathematicae 226 (2021), 897–1010.
 - **[SOTA]** Y. Wu, Y. Xue. *Random hyperbolic surfaces of large genus have first eigenvalues greater than $\frac{3}{16}-\epsilon$.* GAFA 32 (2022), 340–410.
-- **[Related]** J. Bettinelli. *Scaling limits for random quadrangulations of positive genus.* Electronic Journal of Probability 15 (2010), 1594–1644.
-- **[Related]** L. Guth, H. Parlier, R. Young. *Pants decompositions of random surfaces.* GAFA 21 (2011), 1069–1090.
+- **[Related]** J. Bettinelli. *Scaling limits for random quadrangulations of positive genus.* Electronic Journal of Probability 15 (2010), 1594–1644. [DOI](https://doi.org/10.1214/ejp.v15-810)
+- **[Related]** L. Guth, H. Parlier, R. Young. *Pants decompositions of random surfaces.* GAFA 21 (2011), 1069–1090. [DOI](https://doi.org/10.1007/s00039-011-0131-x)
 - **[Survey]** N. Curien. *Peeling Random Planar Maps.* École d'Été de Probabilités de Saint-Flour, Lecture Notes in Mathematics 2335, Springer, 2023.
 - **[Survey]** G. Miermont. *Aspects of random maps.* Saint-Flour lecture notes, 2014.
+- **[SOTA]** Thomas Budzinski, Guillaume Chapuy, Baptiste Louf. *Distances and isoperimetric inequalities in random triangulations of high genus.* 2025. — [DOI](https://doi.org/10.1214/24-aop1746)
+- **[SOTA]** Sky Cao, M.-K. Park, Scott Sheffield⋆. *Random surfaces and lattice Yang-Mills.* 2025. — [DOI](https://doi.org/10.1090/cams/59)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "The Dimension of Besicovitch Sets in Four Dimensions"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # The Dimension of Besicovitch Sets in Four Dimensions
@@ -89,13 +90,15 @@ Proven: $\dim_H E \ge 3.025$. Conjectured: $\dim_H E = 4$. The gap is $0.975$ �
 
 The precise barrier: current arguments extract a lower bound of the form $\frac{n+2}{2} + \varepsilon$, i.e. they exploit *one* auxiliary object (a line, a plane) of dimension $\le 2$ inside the configuration. Reaching $4$ requires a genuine $k$-plane induction: an estimate quantifying how a Besicovitch set in $\mathbb{R}^4$ concentrates near $2$- and $3$-planes at *every* scale simultaneously, plus a classification of the $\mathbb{R}^4$ line families that are extremal for each such concentration (the analogue of the SL$_2$ example). Equivalently: prove the $L^4(S^3)$ Kakeya maximal bound, or an $\mathbb{R}^4$ volume estimate for unions of "grains" (convex sets in a multi-scale family) matching what Wang–Zahl proved in $\mathbb{R}^3$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Wang–Zahl programme (NYU / UBC).** Extending the 3D convex-set volume estimates and the sticky reduction to $\mathbb{R}^4$. The stated intermediate goal is a structure theorem for sticky Kakeya sets in $\mathbb{R}^4$; several partial preprints circulate. *(frontier — verify)*
 - **Higher-dimensional polynomial Wolff axioms.** Hickman–Rogers–Zhang-style verification combined with Guth–Zahl's $\mathbb{R}^4$ estimates, aiming at an unconditional $\mathbb{R}^4$ bound above $3.1$. *(frontier — verify)*
 - **Projection theory input.** Ren–Wang's resolution of the Furstenberg set problem in the plane supplies sharp $L^p$ projection/exceptional-set estimates now being pushed into $\mathbb{R}^3\to\mathbb{R}^4$ slicing arguments.
 - **SL$_2$-type and group-theoretic examples.** Katz–Wu–Zahl's construction is being generalised to $\mathbb{R}^4$ to locate the true extremisers; if a $4$-dimensional analogue is more efficient than expected, it constrains any prospective proof.
 - **Adjacent conjectures.** Local smoothing and restriction in $\mathbb{R}^4$ (Guth–Wang–Zhang methodology) feed back into Kakeya via decoupling.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhou et al. (2026) on *The Ladder of Truncation E: Bookkeeping Recalculation of the Four-Dimensional Kakeya Combinatorial Ceiling—Lattice Extremality Conjecture, Fixed-Order Scheme Classes, and the Information Kernel Criterion* ([DOI](https://doi.org/10.5281/zenodo.23179660)); and Wang et al. (2025) on *Sticky Kakeya sets and the sticky Kakeya conjecture* ([DOI](https://doi.org/10.1090/jams/1067)).
 
 ## 8. Future Work
 
@@ -107,23 +110,25 @@ The precise barrier: current arguments extract a lower bound of the form $\frac{
 
 ## 9. Key References
 
-- **[Foundational]** A. S. Besicovitch. *On Kakeya's problem and a similar one.* Mathematische Zeitschrift 27, 312–320, 1928.
-- **[Foundational]** R. O. Davies. *Some remarks on the Kakeya problem.* Proc. Cambridge Philos. Soc. 69, 417–421, 1971.
-- **[Foundational]** C. Fefferman. *The multiplier problem for the ball.* Annals of Mathematics 94, 330–336, 1971.
-- **[Foundational]** J. Bourgain. *Besicovitch type maximal operators and applications to Fourier analysis.* Geom. Funct. Anal. 1, 147–187, 1991.
-- **[Foundational]** T. Wolff. *An improved bound for Kakeya type maximal functions.* Revista Matemática Iberoamericana 11, 651–674, 1995.
-- **[Foundational]** N. H. Katz, I. Łaba, T. Tao. *An improved bound on the Minkowski dimension of Besicovitch sets in $\mathbb{R}^3$.* Annals of Mathematics 152, 383–446, 2000.
-- **[Foundational]** I. Łaba, T. Tao. *An improved bound on the Minkowski dimension of Besicovitch sets in medium dimension.* Geom. Funct. Anal. 11, 773–806, 2001.
-- **[Foundational]** N. H. Katz, T. Tao. *New bounds for Kakeya problems.* Journal d'Analyse Mathématique 87, 231–263, 2002.
-- **[SOTA / Recent]** N. H. Katz, J. Zahl. *A Kakeya maximal function estimate in four dimensions using planebrushes.* Revista Matemática Iberoamericana 37, 317–359, 2021.
+- **[Foundational]** A. S. Besicovitch. *On Kakeya's problem and a similar one.* Mathematische Zeitschrift 27, 312–320, 1928. [DOI](https://doi.org/10.1007/bf01171101)
+- **[Foundational]** R. O. Davies. *Some remarks on the Kakeya problem.* Proc. Cambridge Philos. Soc. 69, 417–421, 1971. [DOI](https://doi.org/10.1017/s0305004100046867)
+- **[Foundational]** C. Fefferman. *The multiplier problem for the ball.* Annals of Mathematics 94, 330–336, 1971. [DOI](https://doi.org/10.2307/1970864)
+- **[Foundational]** J. Bourgain. *Besicovitch type maximal operators and applications to Fourier analysis.* Geom. Funct. Anal. 1, 147–187, 1991. [DOI](https://doi.org/10.1007/bf01896376)
+- **[Foundational]** T. Wolff. *An improved bound for Kakeya type maximal functions.* Revista Matemática Iberoamericana 11, 651–674, 1995. [DOI](https://doi.org/10.4171/rmi/188)
+- **[Foundational]** N. H. Katz, I. Łaba, T. Tao. *An improved bound on the Minkowski dimension of Besicovitch sets in $\mathbb{R}^3$.* Annals of Mathematics 152, 383–446, 2000. [DOI](https://doi.org/10.2307/2661389)
+- **[Foundational]** I. Łaba, T. Tao. *An improved bound on the Minkowski dimension of Besicovitch sets in medium dimension.* Geom. Funct. Anal. 11, 773–806, 2001. [DOI](https://doi.org/10.1007/pl00001685)
+- **[Foundational]** N. H. Katz, T. Tao. *New bounds for Kakeya problems.* Journal d'Analyse Mathématique 87, 231–263, 2002. [DOI](https://doi.org/10.1007/bf02868476)
+- **[SOTA / Recent]** N. H. Katz, J. Zahl. *A Kakeya maximal function estimate in four dimensions using planebrushes.* Revista Matemática Iberoamericana 37, 317–359, 2021. [DOI](https://doi.org/10.4171/rmi/1219)
 - **[SOTA / Recent]** L. Guth, J. Zahl. *Polynomial Wolff axioms and Kakeya-type estimates in $\mathbb{R}^4$.* Proc. London Math. Soc. 117, 192–220, 2018.
-- **[SOTA / Recent]** J. Hickman, K. M. Rogers, R. Zhang. *Improved bounds for the Kakeya maximal conjecture in higher dimensions.* American Journal of Mathematics 144, 2022.
+- **[SOTA / Recent]** J. Hickman, K. M. Rogers, R. Zhang. *Improved bounds for the Kakeya maximal conjecture in higher dimensions.* American Journal of Mathematics 144, 2022. [DOI](https://doi.org/10.1353/ajm.2022.0037)
 - **[SOTA / Recent]** N. H. Katz, J. Zahl. *An improved bound on the Hausdorff dimension of Besicovitch sets in $\mathbb{R}^3$.* J. Amer. Math. Soc. 32, 195–259, 2019.
 - **[SOTA / Recent]** H. Wang, J. Zahl. *Volume estimates for unions of convex sets, and the Kakeya set conjecture in three dimensions.* arXiv:2502.17655, 2025.
 - **[SOTA / Recent]** N. H. Katz, S. Wu, J. Zahl. *Kakeya sets from lines in $\mathrm{SL}_2$.* Ars Inveniendi Analytica, 2023.
 - **[Survey]** T. Wolff. *Recent work connected with the Kakeya problem.* In *Prospects in Mathematics*, AMS, 129–162, 1999.
-- **[Survey]** T. Tao. *From rotating needles to stability of waves: emerging connections between combinatorics, analysis, and PDE.* Notices of the AMS 48, 294–303, 2001.
-- **[Survey]** P. Mattila. *Fourier Analysis and Hausdorff Dimension.* Cambridge University Press, 2015.
+- **[Survey]** T. Tao. *From rotating needles to stability of waves: emerging connections between combinatorics, analysis, and PDE.* Notices of the AMS 48, 294–303, 2001. [arXiv:math/0008098](https://arxiv.org/abs/math/0008098)
+- **[Survey]** P. Mattila. *Fourier Analysis and Hausdorff Dimension.* Cambridge University Press, 2015. [DOI](https://doi.org/10.1017/cbo9781316227619)
+- **[SOTA]** Changzheng Zhou, ZIQING zhou. *The Ladder of Truncation E: Bookkeeping Recalculation of the Four-Dimensional Kakeya Combinatorial Ceiling—Lattice Extremality Conjecture, Fixed-Order Scheme Classes, and the Information Kernel Criterion.* 2026. — [DOI](https://doi.org/10.5281/zenodo.23179660)
+- **[SOTA]** Hong Wang, Joshua Zahl. *Sticky Kakeya sets and the sticky Kakeya conjecture.* 2025. — [DOI](https://doi.org/10.1090/jams/1067)
 
 ## 10. Worked Example / Concrete Special Case
 

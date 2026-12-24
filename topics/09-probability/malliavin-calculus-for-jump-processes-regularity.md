@@ -4,10 +4,11 @@ title: "Malliavin Calculus for Jump Processes Regularity"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Malliavin Calculus for Jump Processes: Regularity of Densities
@@ -104,19 +105,19 @@ for an explicit $\kappa(\alpha,\text{bracket depth})$. On Wiener space this is N
 
 ## 9. Key References
 
-- **[Foundational]** J.-M. Bismut. *Calcul des variations stochastique et processus de sauts.* Zeitschrift für Wahrscheinlichkeitstheorie und verwandte Gebiete, **63**, 147–235, 1983.
+- **[Foundational]** J.-M. Bismut. *Calcul des variations stochastique et processus de sauts.* Zeitschrift für Wahrscheinlichkeitstheorie und verwandte Gebiete, **63**, 147–235, 1983. [DOI](https://doi.org/10.1007/bf00538963)
 - **[Foundational]** K. Bichteler, J.-B. Gravereaux, J. Jacod. *Malliavin Calculus for Processes with Jumps.* Stochastics Monographs 2, Gordon and Breach, 1987.
-- **[Foundational]** D. Nualart, J. Vives. *Anticipative calculus for the Poisson process based on the Fock space.* Séminaire de Probabilités XXIV, Lecture Notes in Math. 1426, Springer, 1990.
-- **[Foundational]** J. Picard. *On the existence of smooth densities for jump processes.* Probability Theory and Related Fields, **105**, 481–511, 1996.
-- **[SOTA]** Y. Ishikawa, H. Kunita. *Malliavin calculus on the Wiener–Poisson space and its application to canonical SDE with jumps.* Stochastic Processes and their Applications, **116**(12), 1743–1769, 2006.
-- **[SOTA]** T. Cass. *Smooth densities for solutions to stochastic differential equations with jumps.* Stochastic Processes and their Applications, **119**(5), 1416–1435, 2009.
+- **[Foundational]** D. Nualart, J. Vives. *Anticipative calculus for the Poisson process based on the Fock space.* Séminaire de Probabilités XXIV, Lecture Notes in Math. 1426, Springer, 1990. [DOI](https://doi.org/10.1007/bfb0083763)
+- **[Foundational]** J. Picard. *On the existence of smooth densities for jump processes.* Probability Theory and Related Fields, **105**, 481–511, 1996. [DOI](https://doi.org/10.1007/bf01191910)
+- **[SOTA]** Y. Ishikawa, H. Kunita. *Malliavin calculus on the Wiener–Poisson space and its application to canonical SDE with jumps.* Stochastic Processes and their Applications, **116**(12), 1743–1769, 2006. [DOI](https://doi.org/10.1016/j.spa.2006.04.013)
+- **[SOTA]** T. Cass. *Smooth densities for solutions to stochastic differential equations with jumps.* Stochastic Processes and their Applications, **119**(5), 1416–1435, 2009. [DOI](https://doi.org/10.1016/j.spa.2008.07.005)
 - **[SOTA]** A. Debussche, N. Fournier. *Existence of densities for stable-like driven SDEs with Hölder continuous coefficients.* Journal of Functional Analysis, **264**(8), 1757–1778, 2013.
-- **[SOTA]** X. Zhang. *Densities for SDEs driven by degenerate $\alpha$-stable processes.* The Annals of Probability, **42**(5), 1885–1910, 2014.
+- **[SOTA]** X. Zhang. *Densities for SDEs driven by degenerate $\alpha$-stable processes.* The Annals of Probability, **42**(5), 1885–1910, 2014. [DOI](https://doi.org/10.1214/13-aop900)
 - **[Book]** N. Bouleau, L. Denis. *Dirichlet Forms Methods for Poisson Point Measures and Lévy Processes.* Probability Theory and Stochastic Modelling 76, Springer, 2015.
 - **[Book]** G. Di Nunno, B. Øksendal, F. Proske. *Malliavin Calculus for Lévy Processes with Applications to Finance.* Springer, 2009.
-- **[Book / Survey]** Y. Ishikawa. *Stochastic Calculus of Variations for Jump Processes.* De Gruyter Studies in Mathematics 54, 2nd ed., 2016.
-- **[Survey]** V. Bally, L. Caramellino. *On the distances between probability density functions.* Electronic Journal of Probability, **19**, no. 110, 1–33, 2014.
-- **[Background]** D. Nualart. *The Malliavin Calculus and Related Topics.* 2nd ed., Springer, 2006.
+- **[Book / Survey]** Y. Ishikawa. *Stochastic Calculus of Variations for Jump Processes.* De Gruyter Studies in Mathematics 54, 2nd ed., 2016. [DOI](https://doi.org/10.1515/9783110378078)
+- **[Survey]** V. Bally, L. Caramellino. *On the distances between probability density functions.* Electronic Journal of Probability, **19**, no. 110, 1–33, 2014. [DOI](https://doi.org/10.1214/ejp.v19-3175)
+- **[Background]** D. Nualart. *The Malliavin Calculus and Related Topics.* 2nd ed., Springer, 2006. [DOI](https://doi.org/10.1007/3-540-28329-3)
 
 ## 10. Worked Example / Concrete Special Case
 

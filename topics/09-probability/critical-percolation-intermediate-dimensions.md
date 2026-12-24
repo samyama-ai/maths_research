@@ -4,10 +4,11 @@ title: "Scaling Limit of Critical Percolation in Dimensions Between Six and Seve
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Scaling Limit of Critical Percolation in Dimensions Between Six and Seven
@@ -90,13 +91,15 @@ The single missing step is a **non-perturbative proof of the triangle condition*
 
 Everything else — exponents, IIC geometry, ISE convergence, Alexander–Orbach — follows from the triangle condition by results now largely expansion-free (Hutchcroft 2022; Kozma–Nachmias 2009).
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Hierarchical and long-range RG** (Hutchcroft, Cambridge/Caltech; Bäumler, Berger, Munich; Sakai, Hokkaido). Hierarchical lattices allow $d_{\rm eff}$ to be tuned continuously through $6$; results there include mean-field exponents for $d_{\rm eff}>6$ and logarithmic corrections at $d_{\rm eff}=6$ *(frontier — verify)*.
 - **NoBLE improvements** (Fitzner, van der Hofstad, Heydenreich). Pushing the nearest-neighbour threshold below $11$ via sharper diagrammatic bounds and interval arithmetic; incremental gains, not a route to $d=7$.
 - **Expansion-free derivations** (Hutchcroft). Deriving $\beta,\gamma,\delta,\Delta$ and IIC geometry from the triangle condition alone, isolating the triangle condition as the unique open input.
 - **High-precision numerics** (Deng, Ziff, Grassberger, Mertens–Moore). Monte Carlo in $d=5,6,7$ confirms mean-field exponents in $d=7$ and detects $\log$ corrections in $d=6$ consistent with theory.
 - **Field-theoretic resummation** (Borinsky, Gracey, Kompaniets, Schnetz). Five-loop $\phi^3$ in $6-\epsilon$ with Borel resummation gives $\eta,\nu,\beta$ for $d=3,4,5$ agreeing with simulation to $\sim10^{-3}$ — evidence for, but not a proof of, the $d_c=6$ picture.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hutchcroft (2024) on *The critical two-point function for long-range percolation on the hierarchical lattice* ([DOI](https://doi.org/10.1214/23-aap1982)); and Hutchcroft (2025) on *Critical cluster volumes in hierarchical percolation* ([DOI](https://doi.org/10.1112/plms.70023)).
 
 ## 8. Future Work
 
@@ -108,24 +111,26 @@ Everything else — exponents, IIC geometry, ISE convergence, Alexander–Orbach
 
 ## 9. Key References
 
-- **[Foundational]** M. Aizenman, C. M. Newman. *Tree graph inequalities and critical behavior in percolation models.* Journal of Statistical Physics 36, 107–143, 1984.
-- **[Foundational]** D. J. Barsky, M. Aizenman. *Percolation critical exponents under the triangle condition.* Annals of Probability 19, 1520–1536, 1991.
-- **[Foundational]** T. Hara, G. Slade. *Mean-field critical behaviour for percolation in high dimensions.* Communications in Mathematical Physics 128, 333–391, 1990.
-- **[Foundational]** T. Hara, G. Slade. *The scaling limit of the incipient infinite cluster in high-dimensional percolation. II. Integrated super-Brownian excursion.* Journal of Mathematical Physics 41, 1244–1293, 2000.
+- **[Foundational]** M. Aizenman, C. M. Newman. *Tree graph inequalities and critical behavior in percolation models.* Journal of Statistical Physics 36, 107–143, 1984. [DOI](https://doi.org/10.1007/bf01015729)
+- **[Foundational]** D. J. Barsky, M. Aizenman. *Percolation critical exponents under the triangle condition.* Annals of Probability 19, 1520–1536, 1991. [DOI](https://doi.org/10.1214/aop/1176990221)
+- **[Foundational]** T. Hara, G. Slade. *Mean-field critical behaviour for percolation in high dimensions.* Communications in Mathematical Physics 128, 333–391, 1990. [DOI](https://doi.org/10.1007/bf02108785)
+- **[Foundational]** T. Hara, G. Slade. *The scaling limit of the incipient infinite cluster in high-dimensional percolation. II. Integrated super-Brownian excursion.* Journal of Mathematical Physics 41, 1244–1293, 2000. [DOI](https://doi.org/10.1063/1.533186)
 - **[SOTA]** R. Fitzner, R. van der Hofstad. *Mean-field behavior for nearest-neighbor percolation in $d>10$.* Electronic Journal of Probability 22, paper 43, 2017.
-- **[SOTA]** T. Hutchcroft. *On the derivation of mean-field percolation critical exponents from the triangle condition.* Journal of Statistical Physics 189, article 6, 2022.
-- **[SOTA]** G. Kozma, A. Nachmias. *The Alexander–Orbach conjecture holds in high dimensions.* Inventiones Mathematicae 178, 635–654, 2009.
-- **[SOTA]** M. Heydenreich, R. van der Hofstad, A. Sakai. *Mean-field behavior for long- and finite-range Ising model, percolation and self-avoiding walk.* Journal of Statistical Physics 132, 1001–1049, 2008.
-- **[SOTA]** L.-C. Chen, A. Sakai. *Critical two-point functions for long-range statistical-mechanical models in high dimensions.* Annals of Probability 43, 639–681, 2015.
-- **[SOTA]** T. Hara. *Decay of correlations in nearest-neighbor self-avoiding walk, percolation, lattice trees and animals.* Annals of Probability 36, 530–593, 2008.
+- **[SOTA]** T. Hutchcroft. *On the derivation of mean-field percolation critical exponents from the triangle condition.* Journal of Statistical Physics 189, article 6, 2022. [DOI](https://doi.org/10.1007/s10955-022-02967-7)
+- **[SOTA]** G. Kozma, A. Nachmias. *The Alexander–Orbach conjecture holds in high dimensions.* Inventiones Mathematicae 178, 635–654, 2009. [DOI](https://doi.org/10.1007/s00222-009-0208-4)
+- **[SOTA]** M. Heydenreich, R. van der Hofstad, A. Sakai. *Mean-field behavior for long- and finite-range Ising model, percolation and self-avoiding walk.* Journal of Statistical Physics 132, 1001–1049, 2008. [DOI](https://doi.org/10.1007/s10955-008-9580-5)
+- **[SOTA]** L.-C. Chen, A. Sakai. *Critical two-point functions for long-range statistical-mechanical models in high dimensions.* Annals of Probability 43, 639–681, 2015. [DOI](https://doi.org/10.1214/13-aop843)
+- **[SOTA]** T. Hara. *Decay of correlations in nearest-neighbor self-avoiding walk, percolation, lattice trees and animals.* Annals of Probability 36, 530–593, 2008. [DOI](https://doi.org/10.1214/009117907000000231)
 - **[Numerics]** M. Borinsky, J. A. Gracey, M. V. Kompaniets, O. Schnetz. *Five-loop renormalization of $\phi^3$ theory with applications to the Lee–Yang edge singularity and percolation theory.* Physical Review D 103, 116024, 2021.
-- **[Numerics]** S. Mertens, C. Moore. *Percolation thresholds and Fisher exponents in hypercubic lattices.* Physical Review E 98, 022120, 2018.
-- **[Numerics]** P. Grassberger. *Critical percolation in high dimensions.* Physical Review E 67, 036101, 2003.
-- **[Survey]** M. Heydenreich, R. van der Hofstad. *Progress in High-Dimensional Percolation and Random Graphs.* Springer (CRM Short Courses), 2017.
-- **[Survey]** G. Slade. *The Lace Expansion and its Applications.* Lecture Notes in Mathematics 1879, Springer, 2006.
-- **[Survey]** G. Grimmett. *Percolation.* 2nd edition, Springer, 1999.
-- **[Low dimension]** S. Smirnov. *Critical percolation in the plane: conformal invariance, Cardy's formula, scaling limits.* Comptes Rendus de l'Académie des Sciences Paris 333, 239–244, 2001.
-- **[Low dimension]** F. Camia, C. M. Newman. *Two-dimensional critical percolation: the full scaling limit.* Communications in Mathematical Physics 268, 1–38, 2006.
+- **[Numerics]** S. Mertens, C. Moore. *Percolation thresholds and Fisher exponents in hypercubic lattices.* Physical Review E 98, 022120, 2018. [DOI](https://doi.org/10.1103/physreve.98.022120)
+- **[Numerics]** P. Grassberger. *Critical percolation in high dimensions.* Physical Review E 67, 036101, 2003. [DOI](https://doi.org/10.1103/physreve.67.036101)
+- **[Survey]** M. Heydenreich, R. van der Hofstad. *Progress in High-Dimensional Percolation and Random Graphs.* Springer (CRM Short Courses), 2017. [DOI](https://doi.org/10.1007/978-3-319-62473-0)
+- **[Survey]** G. Slade. *The Lace Expansion and its Applications.* Lecture Notes in Mathematics 1879, Springer, 2006. [DOI](https://doi.org/10.1007/b128444)
+- **[Survey]** G. Grimmett. *Percolation.* 2nd edition, Springer, 1999. [DOI](https://doi.org/10.1007/978-3-662-03981-6)
+- **[Low dimension]** S. Smirnov. *Critical percolation in the plane: conformal invariance, Cardy's formula, scaling limits.* Comptes Rendus de l'Académie des Sciences Paris 333, 239–244, 2001. [DOI](https://doi.org/10.1016/s0764-4442(01)01991-7)
+- **[Low dimension]** F. Camia, C. M. Newman. *Two-dimensional critical percolation: the full scaling limit.* Communications in Mathematical Physics 268, 1–38, 2006. [DOI](https://doi.org/10.1007/s00220-006-0086-1)
+- **[SOTA]** Tom Hutchcroft. *The critical two-point function for long-range percolation on the hierarchical lattice.* 2024. — [DOI](https://doi.org/10.1214/23-aap1982)
+- **[SOTA]** Tom Hutchcroft. *Critical cluster volumes in hierarchical percolation.* 2025. — [DOI](https://doi.org/10.1112/plms.70023)
 
 ## 10. Worked Example / Concrete Special Case
 

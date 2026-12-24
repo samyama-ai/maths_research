@@ -4,10 +4,11 @@ title: "Intersection Equivalence of Brownian Paths"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Intersection Equivalence of Brownian Paths
@@ -100,22 +101,22 @@ uniformly in $n$. The upper bound follows from a first-moment/capacity argument;
 
 ## 9. Key References
 
-- **[Foundational]** S. Kakutani. *Two-dimensional Brownian motion and harmonic functions.* Proc. Imp. Acad. Tokyo 20, 1944.
+- **[Foundational]** S. Kakutani. *Two-dimensional Brownian motion and harmonic functions.* Proc. Imp. Acad. Tokyo 20, 1944. [DOI](https://doi.org/10.3792/pia/1195572706)
 - **[Foundational]** A. Dvoretzky, P. Erdős, S. Kakutani. *Double points of paths of Brownian motion in $n$-space.* Acta Sci. Math. (Szeged) 12, 75–81, 1950.
 - **[Foundational]** A. Dvoretzky, P. Erdős, S. Kakutani, S. J. Taylor. *Triple points of Brownian paths in 3-space.* Proc. Cambridge Philos. Soc. 53, 856–862, 1957.
-- **[Foundational]** R. Lyons. *Random walks and percolation on trees.* Annals of Probability 18, 931–958, 1990.
-- **[Foundational]** R. Lyons. *Random walks, capacity and percolation on trees.* Annals of Probability 20, 2043–2088, 1992.
-- **[SOTA]** Y. Peres. *Intersection-equivalence of Brownian paths and certain branching processes.* Communications in Mathematical Physics 177, 417–434, 1996.
+- **[Foundational]** R. Lyons. *Random walks and percolation on trees.* Annals of Probability 18, 931–958, 1990. [DOI](https://doi.org/10.1214/aop/1176990730)
+- **[Foundational]** R. Lyons. *Random walks, capacity and percolation on trees.* Annals of Probability 20, 2043–2088, 1992. [DOI](https://doi.org/10.1214/aop/1176989540)
+- **[SOTA]** Y. Peres. *Intersection-equivalence of Brownian paths and certain branching processes.* Communications in Mathematical Physics 177, 417–434, 1996. [DOI](https://doi.org/10.1007/bf02101900)
 - **[SOTA]** Y. Peres. *Remarks on intersection-equivalence and capacity-equivalence.* Annales de l'Institut Henri Poincaré, Physique Théorique 64, 339–347, 1996.
-- **[SOTA]** R. Pemantle, Y. Peres, J. W. Shapiro. *The trace of spatial Brownian motion is capacity-equivalent to the unit square.* Probability Theory and Related Fields 106, 379–399, 1996.
-- **[SOTA]** I. Benjamini, R. Pemantle, Y. Peres. *Martin capacity for Markov chains.* Annals of Probability 23, 1332–1346, 1995.
-- **[Foundational]** J. T. Chayes, L. Chayes, R. Durrett. *Connectivity properties of Mandelbrot's percolation process.* Probability Theory and Related Fields 77, 307–324, 1988.
+- **[SOTA]** R. Pemantle, Y. Peres, J. W. Shapiro. *The trace of spatial Brownian motion is capacity-equivalent to the unit square.* Probability Theory and Related Fields 106, 379–399, 1996. [DOI](https://doi.org/10.1007/s004400050070)
+- **[SOTA]** I. Benjamini, R. Pemantle, Y. Peres. *Martin capacity for Markov chains.* Annals of Probability 23, 1332–1346, 1995. [DOI](https://doi.org/10.1214/aop/1176988187)
+- **[Foundational]** J. T. Chayes, L. Chayes, R. Durrett. *Connectivity properties of Mandelbrot's percolation process.* Probability Theory and Related Fields 77, 307–324, 1988. [DOI](https://doi.org/10.1007/bf00319291)
 - **[Foundational]** P. J. Fitzsimmons, T. S. Salisbury. *Capacity and energy for multiparameter Markov processes.* Annales de l'IHP Probabilités et Statistiques 25, 325–350, 1989.
-- **[Survey]** Y. Peres. *Probability on trees: an introductory climb.* In: Lectures on Probability Theory and Statistics (École d'Été de St-Flour XXVII), Lecture Notes in Mathematics 1717, Springer, 1999.
-- **[Survey]** R. Lyons, Y. Peres. *Probability on Trees and Networks.* Cambridge University Press, 2016.
+- **[Survey]** Y. Peres. *Probability on trees: an introductory climb.* In: Lectures on Probability Theory and Statistics (École d'Été de St-Flour XXVII), Lecture Notes in Mathematics 1717, Springer, 1999. [DOI](https://doi.org/10.1007/978-3-540-48115-7_3)
+- **[Survey]** R. Lyons, Y. Peres. *Probability on Trees and Networks.* Cambridge University Press, 2016. [DOI](https://doi.org/10.1017/9781316672815)
 - **[Survey]** P. Mörters, Y. Peres. *Brownian Motion.* Cambridge University Press, 2010.
 - **[Survey]** D. Khoshnevisan. *Multiparameter Processes: An Introduction to Random Fields.* Springer, 2002.
-- **[Survey]** G. F. Lawler. *Intersections of Random Walks.* Birkhäuser, 1991.
+- **[Survey]** G. F. Lawler. *Intersections of Random Walks.* Birkhäuser, 1991. [DOI](https://doi.org/10.1007/978-1-4612-0771-9)
 
 ## 10. Worked Example / Concrete Special Case
 

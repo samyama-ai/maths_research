@@ -4,10 +4,11 @@ title: "KPZ Equation Analysis"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # KPZ Equation Analysis
@@ -85,13 +86,15 @@ Precisely:
 - For $d\ge2$: the gap is the absence of *any* nontrivial construction of KPZ at fixed coupling. The critical 2D stochastic heat flow is a genuine limit object, but $\log$ of it is not known to define a height function; the transfer from SHE to KPZ requires strict positivity and moment control that are unavailable at criticality.
 - For $d\ge3$: whether a phase transition in $\beta$ separating the proven Gaussian phase from a rough strong-coupling phase actually exists is open; numerics support $\chi\approx0.18$ in $d=3$, but no rigorous lower bound on roughness exceeding the Edwards–Wilkinson prediction is known.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Bonn/Berlin (Gubinelli, Perkowski, Hairer at EPFL/Imperial).** Paracontrolled and regularity-structure machinery pushed toward critical and quasi-critical equations; multi-scale/flow-equation approaches to renormalization aiming at logarithmic scaling. *(frontier — verify)*
 - **Milan/Warwick (Caravenna, Sun, Zygouras).** Structure of the critical 2D stochastic heat flow: whether it is singular with respect to Gaussian multiplicative chaos, its moments, and whether a $d=2$ KPZ height field can be extracted. *(frontier — verify)*
 - **Columbia/Toronto/Budapest (Corwin, Quastel, Virág, Dauvergne).** Metric-geometry properties of the directed landscape — geodesics, exceptional times, dimension of the geodesic tree — and universality of convergence to it from non-integrable polymers.
 - **Kyoto/Tokyo/Munich (Sasamoto, Spohn, Funaki).** Multi-component KPZ, nonlinear fluctuating hydrodynamics, and KPZ in random environments and on trees.
 - **Stochastic quantization crossover.** Techniques from $\Phi^4_3$ global well-posedness (Gubinelli–Hofmanová, Moinat–Weber) reused for a priori bounds on KPZ-type equations without the Cole–Hopf transform. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zygouras (2024) on *Directed polymers in a random environment: A review of the phase transitions* ([DOI](https://doi.org/10.1016/j.spa.2024.104431)); and Tsai (2026) on *Stochastic heat flow by moments* ([DOI](https://doi.org/10.1090/jams/1099)).
 
 ## 8. Future Work
 
@@ -112,13 +115,15 @@ Precisely:
 - **[SOTA / Recent]** M. Gubinelli, N. Perkowski. *Energy solutions of KPZ are unique.* Journal of the American Mathematical Society 31, 427–471, 2018. [DOI](https://doi.org/10.1090/jams/889)
 - **[SOTA / Recent]** M. Hairer, J. Quastel. *A class of growth models rescaling to KPZ.* Forum of Mathematics, Pi 6, e3, 2018. [DOI](https://doi.org/10.1017/fmp.2018.2)
 - **[SOTA / Recent]** K. Matetski, J. Quastel, D. Remenik. *The KPZ fixed point.* Acta Mathematica 227(1), 115–203, 2021. [DOI](https://doi.org/10.4310/acta.2021.v227.n1.a3)
-- **[SOTA / Recent]** D. Dauvergne, J. Ortmann, B. Virág. *The directed landscape.* Acta Mathematica 229(2), 201–285, 2022.
+- **[SOTA / Recent]** D. Dauvergne, J. Ortmann, B. Virág. *The directed landscape.* Acta Mathematica 229(2), 201–285, 2022. [DOI](https://doi.org/10.4310/acta.2022.v229.n2.a1)
 - **[SOTA / Recent]** J. Quastel, S. Sarkar. *Convergence of exclusion processes and the KPZ equation to the KPZ fixed point.* Journal of the American Mathematical Society 36, 251–289, 2023. [DOI](https://doi.org/10.1090/jams/999)
 - **[SOTA / Recent]** F. Caravenna, R. Sun, N. Zygouras. *The critical 2d Stochastic Heat Flow.* Inventiones Mathematicae 233, 325–460, 2023. [DOI](https://doi.org/10.1007/s00222-023-01184-7)
 - **[SOTA / Recent]** A. Dunlap, Y. Gu, L. Ryzhik, O. Zeitouni. *Fluctuations of the solutions to the KPZ equation in dimensions three and higher.* Probability Theory and Related Fields 176, 1217–1258, 2020. [DOI](https://doi.org/10.1007/s00440-019-00938-w)
 - **[Survey]** I. Corwin. *The Kardar–Parisi–Zhang equation and universality class.* Random Matrices: Theory and Applications 1(1), 1130001, 2012. [DOI](https://doi.org/10.1142/9789814449243_0007)
 - **[Survey]** J. Quastel. *Introduction to KPZ.* Current Developments in Mathematics 2011, 125–194, 2012. [DOI](https://doi.org/10.4310/cdm.2011.v2011.n1.a3)
 - **[Survey]** T. Halpin-Healy, K. A. Takeuchi. *A KPZ Cocktail — Shaken, not Stirred.* Journal of Statistical Physics 160, 794–814, 2015. [DOI](https://doi.org/10.1007/s10955-015-1282-1)
+- **[SOTA]** Nikos Zygouras. *Directed polymers in a random environment: A review of the phase transitions.* 2024. — [DOI](https://doi.org/10.1016/j.spa.2024.104431)
+- **[SOTA]** Li‐Cheng Tsai. *Stochastic heat flow by moments.* 2026. — [DOI](https://doi.org/10.1090/jams/1099)
 
 ## 10. Worked Example / Concrete Special Case
 

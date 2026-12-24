@@ -4,10 +4,11 @@ title: "Ordinal Analysis of Pi-1-2 Comprehension"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Ordinal Analysis of Π¹₂ Comprehension
@@ -118,21 +119,21 @@ The precise step: extend collapsing from ordinals reflecting first-order propert
 
 ## 9. Key References
 
-- **[Foundational]** W. Buchholz, S. Feferman, W. Pohlers, W. Sieg. *Iterated Inductive Definitions and Subsystems of Analysis: Recent Proof-Theoretical Studies.* Lecture Notes in Mathematics 897, Springer, 1981.
+- **[Foundational]** W. Buchholz, S. Feferman, W. Pohlers, W. Sieg. *Iterated Inductive Definitions and Subsystems of Analysis: Recent Proof-Theoretical Studies.* Lecture Notes in Mathematics 897, Springer, 1981. [DOI](https://doi.org/10.1007/bfb0091894)
 - **[Foundational]** G. Takeuti. *Proof Theory*, 2nd edition. North-Holland, 1987.
-- **[Foundational]** J. Barwise. *Admissible Sets and Structures.* Springer, 1975.
+- **[Foundational]** J. Barwise. *Admissible Sets and Structures.* Springer, 1975. [DOI](https://doi.org/10.1007/978-3-662-11035-5)
 - **[Foundational]** G. Jäger. *Theories for Admissible Sets: A Unifying Approach to Proof Theory.* Bibliopolis, 1986.
-- **[SOTA]** M. Rathjen. *An ordinal analysis of stability.* Archive for Mathematical Logic 44(1), 1–62, 2005.
+- **[SOTA]** M. Rathjen. *An ordinal analysis of stability.* Archive for Mathematical Logic 44(1), 1–62, 2005. [DOI](https://doi.org/10.1007/s00153-004-0226-2)
 - **[SOTA]** M. Rathjen. *An ordinal analysis of parameter free $\Pi^1_2$-comprehension.* Archive for Mathematical Logic 44(3), 263–362, 2005.
-- **[SOTA]** M. Rathjen. *Proof theory of reflection.* Annals of Pure and Applied Logic 68(2), 181–224, 1994.
-- **[SOTA]** M. Rathjen. *Proof-theoretic analysis of KPM.* Archive for Mathematical Logic 30, 377–403, 1991.
-- **[SOTA / Recent]** T. Arai. *A simplified ordinal analysis of first-order reflection.* Journal of Symbolic Logic 85(3), 1163–1185, 2020.
-- **[SOTA / Recent]** T. Arai. *Wellfoundedness proof with the maximal distinguished set.* Archive for Mathematical Logic, 2023.
+- **[SOTA]** M. Rathjen. *Proof theory of reflection.* Annals of Pure and Applied Logic 68(2), 181–224, 1994. [DOI](https://doi.org/10.1016/0168-0072(94)90074-4)
+- **[SOTA]** M. Rathjen. *Proof-theoretic analysis of KPM.* Archive for Mathematical Logic 30, 377–403, 1991. [DOI](https://doi.org/10.1007/bf01621475)
+- **[SOTA / Recent]** T. Arai. *A simplified ordinal analysis of first-order reflection.* Journal of Symbolic Logic 85(3), 1163–1185, 2020. [DOI](https://doi.org/10.1017/jsl.2020.23)
+- **[SOTA / Recent]** T. Arai. *Wellfoundedness proof with the maximal distinguished set.* Archive for Mathematical Logic, 2023. [DOI](https://doi.org/10.1007/s00153-022-00840-8)
 - **[Survey]** M. Rathjen. *The realm of ordinal analysis.* In S. B. Cooper, J. K. Truss (eds.), *Sets and Proofs*, LMS Lecture Note Series 258, Cambridge University Press, 219–279, 1999.
-- **[Survey]** W. Pohlers. *Proof Theory: The First Step into Impredicativity.* Springer, 2009.
-- **[Survey]** S. G. Simpson. *Subsystems of Second Order Arithmetic*, 2nd edition. Cambridge University Press, 2009.
-- **[Technical]** W. Buchholz. *A simplified version of local predicativity.* In P. Aczel, H. Simmons, S. Wainer (eds.), *Proof Theory*, Cambridge University Press, 115–147, 1992.
-- **[Technical]** T. J. Carlson. *Elementary patterns of resemblance.* Annals of Pure and Applied Logic 108, 19–77, 2001.
+- **[Survey]** W. Pohlers. *Proof Theory: The First Step into Impredicativity.* Springer, 2009. [DOI](https://doi.org/10.5860/choice.47-2060)
+- **[Survey]** S. G. Simpson. *Subsystems of Second Order Arithmetic*, 2nd edition. Cambridge University Press, 2009. [DOI](https://doi.org/10.1017/cbo9780511581007)
+- **[Technical]** W. Buchholz. *A simplified version of local predicativity.* In P. Aczel, H. Simmons, S. Wainer (eds.), *Proof Theory*, Cambridge University Press, 115–147, 1992. [DOI](https://doi.org/10.1017/cbo9780511896262.006)
+- **[Technical]** T. J. Carlson. *Elementary patterns of resemblance.* Annals of Pure and Applied Logic 108, 19–77, 2001. [DOI](https://doi.org/10.1016/s0168-0072(00)00040-3)
 
 ## 10. Worked Example / Concrete Special Case
 

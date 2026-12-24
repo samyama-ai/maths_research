@@ -4,10 +4,11 @@ title: "Erdős-Faber-Lovász Conjecture"
 topic: 07-combinatorics
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Erdős-Faber-Lovász Conjecture
@@ -111,7 +112,7 @@ Two gaps remain after 2023.
 - **[Breakthrough]** J. Kahn. *Coloring nearly-disjoint hypergraphs with $n+o(n)$ colors.* Journal of Combinatorial Theory, Series A **59** (1992), 31–39.
 - **[Fractional]** J. Kahn, P. D. Seymour. *A fractional version of the Erdős–Faber–Lovász conjecture.* Combinatorica **12** (1992), 155–160.
 - **[SOTA / Recent]** D. Y. Kang, T. Kelly, D. Kühn, A. Methuku, D. Osthus. *A proof of the Erdős–Faber–Lovász conjecture.* Annals of Mathematics **198** (2023), no. 2, 537–618.
-- **[Recent]** V. Faber, D. G. Harris. *Edge-coloring linear hypergraphs with medium-sized edges.* Random Structures & Algorithms **55** (2019), 153–159.
+- **[Recent]** V. Faber, D. G. Harris. *Edge-coloring linear hypergraphs with medium-sized edges.* Random Structures & Algorithms **55** (2019), 153–159. [DOI](https://doi.org/10.1002/rsa.20843)
 - **[Survey]** D. Romero, A. Sánchez-Arroyo. *Advances on the Erdős–Faber–Lovász conjecture.* In: Combinatorics, Complexity and Chance (G. Grimmett, C. McDiarmid, eds.), Oxford University Press, 2007, pp. 285–298.
 - **[Survey]** D. Y. Kang, T. Kelly, D. Kühn, A. Methuku, D. Osthus. *Graph and hypergraph colouring via nibble methods: a survey.* Proceedings of the 8th European Congress of Mathematics, EMS Press, 2023.
 

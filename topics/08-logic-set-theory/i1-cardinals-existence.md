@@ -4,10 +4,11 @@ title: "I1 Cardinals Existence"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # I1 Cardinals Existence
@@ -97,13 +98,15 @@ Proven: no $j : V_{\lambda+2} \prec V_{\lambda+2}$ (ZFC). Asserted: $j : V_{\lam
 
 Secondarily: does **ZF alone** refute $j : V_{\lambda+2}\prec V_{\lambda+2}$? This is the choiceless half of the same one-level gap.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Choiceless set theory (Schlutzenberg, Goldberg; Münster, Berkeley/Oxford).** Schlutzenberg has shown that $\mathrm{ZF} + \exists j:V_{\lambda+2}\prec V_{\lambda+2}$ is not refuted by the known arguments and analysed its consequences; Goldberg's *even ordinals* method derives Kunen-type contradictions from weak fragments of choice. *(frontier — verify)*
 - **Structure of $L(V_{\lambda+1})$ under I0 (Dimonte, Cramer, Shi; Udine, NYU, Beijing Normal).** Transfer of AD-theoretic facts ($\Theta$-analysis, perfect set property, Wadge-type hierarchies) from $L(\mathbb{R})$ to $L(V_{\lambda+1})$, with I1 as the "$V_{\lambda+1}$ shadow" of the theory.
 - **Generic embeddings at $\aleph_\omega$.** Forcing rank-into-rank-like embeddings onto small cardinals to obtain singular-cardinal combinatorics (failures of SCH, tree properties) from I0-strength hypotheses.
 - **Very large cardinals and HOD.** Woodin's suitable extender models and the HOD Dichotomy give a program in which I1-type axioms would sit inside an ultimate $L$; whether such a model can hold an I1 embedding is a leading open test question. *(frontier — verify)*
 - **Laver tables and LD-algebras (Dehornoy school, Paris).** Continued search for a ZFC proof that $\mathrm{per}(n)\to\infty$, which would remove the last purely-combinatorial dependence on I3.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dimonte et al. (2025) on *DESCRIPTIVE PROPERTIES OF I2-EMBEDDINGS* ([DOI](https://doi.org/10.1017/jsl.2024.75)); and Schlutzenberg (2024) on *On the consistency of ZF with an elementary embedding from Vλ+2 into Vλ+2* ([DOI](https://doi.org/10.1142/s0219061324500132)).
 
 ## 8. Future Work
 
@@ -115,16 +118,18 @@ Secondarily: does **ZF alone** refute $j : V_{\lambda+2}\prec V_{\lambda+2}$? Th
 
 ## 9. Key References
 
-- **[Foundational]** Kenneth Kunen. *Elementary embeddings and infinitary combinatorics.* Journal of Symbolic Logic 36(3), 407–413, 1971.
+- **[Foundational]** Kenneth Kunen. *Elementary embeddings and infinitary combinatorics.* Journal of Symbolic Logic 36(3), 407–413, 1971. [DOI](https://doi.org/10.2307/2269948)
 - **[Foundational]** Akihiro Kanamori. *The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings.* Springer, 2nd ed., 2003. (Chapter 24: rank-into-rank axioms.)
-- **[Foundational]** Richard Laver. *The left distributive law and the freeness of an algebra of elementary embeddings.* Advances in Mathematics 91(2), 209–231, 1992.
-- **[SOTA]** Richard Laver. *Implications between strong large cardinal axioms.* Annals of Pure and Applied Logic 90(1–3), 79–90, 1997.
-- **[SOTA]** Randall Dougherty and Thomas Jech. *Finite left-distributive algebras and embedding algebras.* Advances in Mathematics 130(2), 201–241, 1997.
+- **[Foundational]** Richard Laver. *The left distributive law and the freeness of an algebra of elementary embeddings.* Advances in Mathematics 91(2), 209–231, 1992. [DOI](https://doi.org/10.1016/0001-8708(92)90016-e)
+- **[SOTA]** Richard Laver. *Implications between strong large cardinal axioms.* Annals of Pure and Applied Logic 90(1–3), 79–90, 1997. [DOI](https://doi.org/10.1016/s0168-0072(97)00031-6)
+- **[SOTA]** Randall Dougherty and Thomas Jech. *Finite left-distributive algebras and embedding algebras.* Advances in Mathematics 130(2), 201–241, 1997. [DOI](https://doi.org/10.1006/aima.1997.1655)
 - **[SOTA]** Scott Cramer. *Inverse limit reflection and the structure of $L(V_{\lambda+1})$.* Journal of Mathematical Logic 15(1), 2015.
-- **[SOTA]** Xianghui Shi. *Axiom I0 and higher degree theory.* Journal of Symbolic Logic 80(3), 970–1021, 2015.
-- **[SOTA]** W. Hugh Woodin. *Suitable extender models I.* Journal of Mathematical Logic 10(1–2), 101–339, 2010.
-- **[Survey]** Vincenzo Dimonte. *I0 and rank-into-rank axioms.* Bollettino dell'Unione Matematica Italiana 11, 315–361, 2018.
-- **[Survey]** Patrick Dehornoy. *Braids and Self-Distributivity.* Progress in Mathematics 192, Birkhäuser, 2000.
+- **[SOTA]** Xianghui Shi. *Axiom I0 and higher degree theory.* Journal of Symbolic Logic 80(3), 970–1021, 2015. [DOI](https://doi.org/10.1017/jsl.2015.15)
+- **[SOTA]** W. Hugh Woodin. *Suitable extender models I.* Journal of Mathematical Logic 10(1–2), 101–339, 2010. [DOI](https://doi.org/10.1142/s021906131000095x)
+- **[Survey]** Vincenzo Dimonte. *I0 and rank-into-rank axioms.* Bollettino dell'Unione Matematica Italiana 11, 315–361, 2018. [DOI](https://doi.org/10.1007/s40574-017-0136-y)
+- **[Survey]** Patrick Dehornoy. *Braids and Self-Distributivity.* Progress in Mathematics 192, Birkhäuser, 2000. [DOI](https://doi.org/10.1007/978-3-0348-8442-6)
+- **[SOTA]** Vincenzo Dimonte, Martina Iannella, Philipp Moritz Lücke. *DESCRIPTIVE PROPERTIES OF I2-EMBEDDINGS.* 2025. — [DOI](https://doi.org/10.1017/jsl.2024.75)
+- **[SOTA]** Farmer Schlutzenberg. *On the consistency of ZF with an elementary embedding from Vλ+2 into Vλ+2.* 2024. — [DOI](https://doi.org/10.1142/s0219061324500132)
 
 ## 10. Worked Example / Concrete Special Case
 

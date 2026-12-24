@@ -4,10 +4,11 @@ title: "Graph Reconstruction Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Graph Reconstruction Conjecture
@@ -102,13 +103,15 @@ The precise boundary: everything expressible as a count of *proper* induced subg
 $$s^*(F,G) = s^*(F,H) \quad \text{for all } F \not\cong G,\ |V(F)| = n,$$
 and the missing step is to force $s^*(G,G) = s^*(G,H)$, i.e. to show $H$ contains a spanning copy of $G$. Equivalently: **prove that no non-isomorphic pair can agree on all spanning-subgraph counts except their own.** The linear algebra of the Kelly–Nash-Williams system is rank-deficient by exactly one dimension, and no known argument supplies the missing equation without extra structural input (2-connectivity, degree bounds, density).
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Quantitative reconstruction ($k$-decks).** Kostochka and West (Illinois) and collaborators study the least $k$ for which the $k$-deck determines $G$ in given classes; e.g. graphs with maximum degree 2, caterpillars, and graphs of bounded treewidth. Kostochka–West (IEEE Trans. Inform. Theory, 2021) connect this to reconstruction of sequences from subsequences, tying the problem to coding theory and DNA-storage trace reconstruction.
 - **Oxford/Birmingham school.** Groenland, Guggiari, Johnston, Scott and Tan have produced probabilistic and entropy-based bounds: *size reconstructibility* (the number of edges is determined by the $k$-deck for $k \ge$ roughly $\tfrac{1}{2}n$ ranges), and trees from $\Theta(n)$-sized cards.
 - **Trace reconstruction crossover.** Techniques from string trace reconstruction (complex-analytic moment methods) are being imported to graph decks *(frontier — verify)*.
 - **Formalization.** Partial formal verification of Kelly's lemma and the tree case in Lean/mathlib is under way *(frontier — verify)*.
 - **Computation.** No published extension of McKay's $n\le 11$ verification; the bottleneck is canonical-form enumeration at $n=12$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Johnston et al. (2025) on *Shotgun assembly of random graphs* ([DOI](https://doi.org/10.1007/s00440-025-01380-x)).
 
 ## 8. Future Work
 
@@ -120,23 +123,24 @@ and the missing step is to force $s^*(G,G) = s^*(G,H)$, i.e. to show $H$ contain
 
 ## 9. Key References
 
-- **[Foundational]** P. J. Kelly. *A congruence theorem for trees.* Pacific Journal of Mathematics 7 (1957), 961–968.
+- **[Foundational]** P. J. Kelly. *A congruence theorem for trees.* Pacific Journal of Mathematics 7 (1957), 961–968. [DOI](https://doi.org/10.2140/pjm.1957.7.961)
 - **[Foundational]** S. M. Ulam. *A Collection of Mathematical Problems.* Interscience Publishers, New York, 1960.
 - **[Foundational]** F. Harary. *On the reconstruction of a graph from a collection of subgraphs.* In: Theory of Graphs and its Applications (Prague, 1964), 47–52.
-- **[Foundational]** L. Lovász. *A note on the line reconstruction problem.* Journal of Combinatorial Theory, Series B 13 (1972), 309–310.
+- **[Foundational]** L. Lovász. *A note on the line reconstruction problem.* Journal of Combinatorial Theory, Series B 13 (1972), 309–310. [DOI](https://doi.org/10.1016/0095-8956(72)90068-8)
 - **[Foundational]** V. Müller. *The edge reconstruction hypothesis is true for graphs with more than $n\log_2 n$ edges.* Journal of Combinatorial Theory, Series B 22 (1977), 281–283.
-- **[Foundational]** P. K. Stockmeyer. *The falsity of the reconstruction conjecture for tournaments.* Journal of Graph Theory 1 (1977), 19–25.
+- **[Foundational]** P. K. Stockmeyer. *The falsity of the reconstruction conjecture for tournaments.* Journal of Graph Theory 1 (1977), 19–25. [DOI](https://doi.org/10.1002/jgt.3190010108)
 - **[Foundational]** W. T. Tutte. *All the king's horses. A guide to reconstruction.* In: Graph Theory and Related Topics, Academic Press, 1979, 15–33.
 - **[Foundational]** Yang Yongzhi. *The reconstruction conjecture is true if all 2-connected graphs are reconstructible.* Journal of Graph Theory 12 (1988), 237–243.
-- **[SOTA / Recent]** B. Bollobás. *Almost every graph has reconstruction number three.* Journal of Graph Theory 14 (1990), 1–4.
+- **[SOTA / Recent]** B. Bollobás. *Almost every graph has reconstruction number three.* Journal of Graph Theory 14 (1990), 1–4. [DOI](https://doi.org/10.1002/jgt.3190140102)
 - **[SOTA / Recent]** B. D. McKay. *Small graphs are reconstructible.* Australasian Journal of Combinatorics 15 (1997), 123–126.
-- **[SOTA / Recent]** V. Nýdl. *Graph reconstruction from subgraphs.* Discrete Mathematics 235 (2001), 335–341.
-- **[SOTA / Recent]** H. Spinoza and D. B. West. *Reconstruction from the deck of $k$-vertex induced subgraphs.* Journal of Graph Theory 90 (2019), 497–522.
+- **[SOTA / Recent]** V. Nýdl. *Graph reconstruction from subgraphs.* Discrete Mathematics 235 (2001), 335–341. [DOI](https://doi.org/10.1016/s0012-365x(00)00287-9)
+- **[SOTA / Recent]** H. Spinoza and D. B. West. *Reconstruction from the deck of $k$-vertex induced subgraphs.* Journal of Graph Theory 90 (2019), 497–522. [DOI](https://doi.org/10.1002/jgt.22409)
 - **[SOTA / Recent]** A. V. Kostochka and D. B. West. *On reconstruction of graphs from the multiset of subgraphs obtained by deleting $\ell$ vertices.* IEEE Transactions on Information Theory 67 (2021), 3278–3286.
-- **[SOTA / Recent]** C. Groenland, H. Guggiari and A. Scott. *Size reconstructibility of graphs.* Journal of Graph Theory 96 (2021), 326–337.
+- **[SOTA / Recent]** C. Groenland, H. Guggiari and A. Scott. *Size reconstructibility of graphs.* Journal of Graph Theory 96 (2021), 326–337. [DOI](https://doi.org/10.1002/jgt.22616)
 - **[Survey]** J. A. Bondy and R. L. Hemminger. *Graph reconstruction — a survey.* Journal of Graph Theory 1 (1977), 227–268.
-- **[Survey]** J. A. Bondy. *A graph reconstructor's manual.* In: Surveys in Combinatorics 1991, LMS Lecture Note Series 166, Cambridge University Press, 221–252.
+- **[Survey]** J. A. Bondy. *A graph reconstructor's manual.* In: Surveys in Combinatorics 1991, LMS Lecture Note Series 166, Cambridge University Press, 221–252. [DOI](https://doi.org/10.1017/cbo9780511666216.009)
 - **[Survey]** C. St. J. A. Nash-Williams. *The reconstruction problem.* In: Selected Topics in Graph Theory (L. W. Beineke, R. J. Wilson, eds.), Academic Press, 1978, 205–236.
+- **[SOTA]** Tom Johnston, Gal Kronenberg, et al.. *Shotgun assembly of random graphs.* 2025. — [DOI](https://doi.org/10.1007/s00440-025-01380-x)
 
 ## 10. Worked Example / Concrete Special Case
 

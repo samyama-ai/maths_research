@@ -4,10 +4,11 @@ title: "Optimal Stopping Problem for Fractional Brownian Motion"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Stopping Problem for Fractional Brownian Motion
@@ -92,13 +93,15 @@ Proven: existence of $\tau^\ast$, sharp maximal inequalities, exact scaling expo
 
 Missing: any *closed-form or PDE-characterized* description of $\partial C$. The precise step is to produce a **verification theorem without a semimartingale decomposition** — either (a) a Markovian lift $Y_t = (B^H_t, (\text{Volterra state}))$ on a Banach space together with a well-posed variational inequality for $V$ *and* a proof that the value of the lifted problem equals the original, or (b) a proof that no finite-dimensional lift exists, forcing genuinely infinite-dimensional methods. Even the constant $K_H$ in $V(c) = K_H c^{-H/(1-H)}$ is unknown for a single $H \neq 1/2$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Signature methods.** Bayer, Hager, Riedel, Schoenmakers and collaborators (WIAS Berlin, TU Berlin) extend the signature-LP framework of Ann. Appl. Probab. 2023 to give dual (upper) bounds for fBm stopping with explicit truncation error in the signature depth. *(frontier — verify)*
 - **Deep optimal stopping.** Cheridito, Becker, Jentzen and successors (ETH Zürich, Münster) — neural stopping-time parameterizations plus dual martingale bounds; the fBm example is now a standard benchmark.
 - **Markovian lifts / rough volatility.** Abi Jaber (École Polytechnique), Cuchiero–Teichmann (Vienna/ETH), Bayer–Breneis (WIAS): finite-dimensional approximations of the fractional kernel $t^{H-1/2}$ by sums of exponentials, converting American pricing into a moderate-dimensional free-boundary problem with quantified kernel-approximation error.
 - **Path-dependent PDEs and viscosity theory.** Extensions of Cont–Fournié functional Itô calculus to Volterra/rough settings, aiming at a viscosity characterization of $V$. *(frontier — verify)*
 - **Fine properties of fBm.** Continued work on persistence exponents, first-passage densities, and Gaussian-process hitting times feeds directly into any exact boundary computation.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bayer et al. (2025) on *Primal and dual optimal stopping with signatures* ([DOI](https://doi.org/10.1007/s00780-025-00570-8)).
 
 ## 8. Future Work
 
@@ -110,23 +113,24 @@ Missing: any *closed-form or PDE-characterized* description of $\partial C$. The
 
 ## 9. Key References
 
-- **[Foundational]** B. B. Mandelbrot, J. W. Van Ness. *Fractional Brownian motions, fractional noises and applications.* SIAM Review 10(4), 422–437, 1968.
-- **[Foundational]** L. C. G. Rogers. *Arbitrage with fractional Brownian motion.* Mathematical Finance 7(1), 95–105, 1997.
+- **[Foundational]** B. B. Mandelbrot, J. W. Van Ness. *Fractional Brownian motions, fractional noises and applications.* SIAM Review 10(4), 422–437, 1968. [DOI](https://doi.org/10.1137/1010093)
+- **[Foundational]** L. C. G. Rogers. *Arbitrage with fractional Brownian motion.* Mathematical Finance 7(1), 95–105, 1997. [DOI](https://doi.org/10.1111/1467-9965.00025)
 - **[Foundational]** N. El Karoui. *Les aspects probabilistes du contrôle stochastique.* Lecture Notes in Mathematics 876, Springer, 1981.
-- **[Foundational]** G. Peskir, A. Shiryaev. *Optimal Stopping and Free-Boundary Problems.* Birkhäuser (Lectures in Mathematics, ETH Zürich), 2006.
-- **[Key tool]** A. Novikov, E. Valkeila. *On some maximal inequalities for fractional Brownian motions.* Statistics & Probability Letters 44(1), 47–54, 1999.
-- **[Structural]** P. Cheridito. *Mixed fractional Brownian motion.* Bernoulli 7(6), 913–934, 2001.
-- **[Structural]** P. Guasoni. *No arbitrage under transaction costs, with fractional Brownian motion and beyond.* Mathematical Finance 16(3), 569–582, 2006.
+- **[Foundational]** G. Peskir, A. Shiryaev. *Optimal Stopping and Free-Boundary Problems.* Birkhäuser (Lectures in Mathematics, ETH Zürich), 2006. [DOI](https://doi.org/10.1007/978-3-7643-7390-0)
+- **[Key tool]** A. Novikov, E. Valkeila. *On some maximal inequalities for fractional Brownian motions.* Statistics & Probability Letters 44(1), 47–54, 1999. [DOI](https://doi.org/10.1016/s0167-7152(98)00290-9)
+- **[Structural]** P. Cheridito. *Mixed fractional Brownian motion.* Bernoulli 7(6), 913–934, 2001. [DOI](https://doi.org/10.2307/3318626)
+- **[Structural]** P. Guasoni. *No arbitrage under transaction costs, with fractional Brownian motion and beyond.* Mathematical Finance 16(3), 569–582, 2006. [DOI](https://doi.org/10.1111/j.1467-9965.2006.00283.x)
 - **[Calculus]** T. E. Duncan, Y. Hu, B. Pasik-Duncan. *Stochastic calculus for fractional Brownian motion I. Theory.* SIAM Journal on Control and Optimization 38(2), 582–612, 2000.
-- **[Calculus]** Y. Hu, B. Øksendal. *Fractional white noise calculus and applications to finance.* Infinite Dimensional Analysis, Quantum Probability and Related Topics 6(1), 1–32, 2003.
-- **[Critique]** T. Björk, H. Hult. *A note on Wick products and the fractional Black–Scholes model.* Finance and Stochastics 9(2), 197–209, 2005.
-- **[SOTA / Recent]** S. Becker, P. Cheridito, A. Jentzen. *Deep optimal stopping.* Journal of Machine Learning Research 20(74), 1–25, 2019.
-- **[SOTA / Recent]** C. Bayer, P. Hager, S. Riedel, J. Schoenmakers. *Optimal stopping with signatures.* Annals of Applied Probability 33(1), 238–273, 2023.
-- **[SOTA / Recent]** E. Abi Jaber, O. El Euch. *Multifactor approximation of rough volatility models.* SIAM Journal on Financial Mathematics 10(2), 309–349, 2019.
-- **[SOTA / Recent]** E. Chevalier, S. Pulido, E. Zúñiga. *American options in the Volterra Heston model.* SIAM Journal on Financial Mathematics 13(2), 426–458, 2022.
-- **[Survey / Book]** F. Biagini, Y. Hu, B. Øksendal, T. Zhang. *Stochastic Calculus for Fractional Brownian Motion and Applications.* Springer, 2008.
-- **[Survey / Book]** Y. Mishura. *Stochastic Calculus for Fractional Brownian Motion and Related Processes.* Lecture Notes in Mathematics 1929, Springer, 2008.
-- **[Survey]** I. Nourdin. *Selected Aspects of Fractional Brownian Motion.* Bocconi & Springer Series, 2012.
+- **[Calculus]** Y. Hu, B. Øksendal. *Fractional white noise calculus and applications to finance.* Infinite Dimensional Analysis, Quantum Probability and Related Topics 6(1), 1–32, 2003. [DOI](https://doi.org/10.1142/s0219025703001110)
+- **[Critique]** T. Björk, H. Hult. *A note on Wick products and the fractional Black–Scholes model.* Finance and Stochastics 9(2), 197–209, 2005. [DOI](https://doi.org/10.1007/s00780-004-0144-5)
+- **[SOTA / Recent]** S. Becker, P. Cheridito, A. Jentzen. *Deep optimal stopping.* Journal of Machine Learning Research 20(74), 1–25, 2019. [DOI](https://doi.org/10.3929/ethz-b-000344707)
+- **[SOTA / Recent]** C. Bayer, P. Hager, S. Riedel, J. Schoenmakers. *Optimal stopping with signatures.* Annals of Applied Probability 33(1), 238–273, 2023. [DOI](https://doi.org/10.1214/22-aap1814)
+- **[SOTA / Recent]** E. Abi Jaber, O. El Euch. *Multifactor approximation of rough volatility models.* SIAM Journal on Financial Mathematics 10(2), 309–349, 2019. [DOI](https://doi.org/10.1137/18m1170236)
+- **[SOTA / Recent]** E. Chevalier, S. Pulido, E. Zúñiga. *American options in the Volterra Heston model.* SIAM Journal on Financial Mathematics 13(2), 426–458, 2022. [DOI](https://doi.org/10.1137/21m140674x)
+- **[Survey / Book]** F. Biagini, Y. Hu, B. Øksendal, T. Zhang. *Stochastic Calculus for Fractional Brownian Motion and Applications.* Springer, 2008. [DOI](https://doi.org/10.1007/978-1-84628-797-8)
+- **[Survey / Book]** Y. Mishura. *Stochastic Calculus for Fractional Brownian Motion and Related Processes.* Lecture Notes in Mathematics 1929, Springer, 2008. [DOI](https://doi.org/10.1007/978-3-540-75873-0)
+- **[Survey]** I. Nourdin. *Selected Aspects of Fractional Brownian Motion.* Bocconi & Springer Series, 2012. [DOI](https://doi.org/10.1007/978-88-470-2823-4)
+- **[SOTA]** Christian Bayer, Luca Pelizzari, John G. M. Schoenmakers. *Primal and dual optimal stopping with signatures.* 2025. — [DOI](https://doi.org/10.1007/s00780-025-00570-8)
 
 ## 10. Worked Example / Concrete Special Case
 

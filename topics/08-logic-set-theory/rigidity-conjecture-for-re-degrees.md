@@ -4,10 +4,11 @@ title: "Rigidity Conjecture for RE Degrees"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Rigidity Conjecture for RE Degrees
@@ -103,11 +104,11 @@ Leading logicians suggest two actionable pathways to eventually resolve the conj
 
 ## 9. Key References
 
-- **[Foundational]** Slaman, T. A., & Woodin, W. H. *Definability in the Turing degrees.* Illinois Journal of Mathematics, 1986.
-- **[Foundational]** Nies, A., Shore, R. A., & Slaman, T. A. *Interpretability and definability in the recursively enumerable degrees.* Proceedings of the London Mathematical Society, 1998.
-- **[Survey]** Shore, R. A. *The recursively enumerable degrees.* Handbook of Computability Theory, 1999.
+- **[Foundational]** Slaman, T. A., & Woodin, W. H. *Definability in the Turing degrees.* Illinois Journal of Mathematics, 1986. [DOI](https://doi.org/10.1215/ijm/1256044641)
+- **[Foundational]** Nies, A., Shore, R. A., & Slaman, T. A. *Interpretability and definability in the recursively enumerable degrees.* Proceedings of the London Mathematical Society, 1998. [DOI](https://doi.org/10.1112/s002461159800046x)
+- **[Survey]** Shore, R. A. *The recursively enumerable degrees.* Handbook of Computability Theory, 1999. [DOI](https://doi.org/10.1016/s0049-237x(99)80022-6)
 - **[SOTA / Recent]** Soare, R. I. *Turing Computability: Theory and Applications.* Springer, 2016. (Contains detailed accounts of the automorphism problem and coding methodologies).
-- **[SOTA / Recent]** Nies, A. *Computability and Randomness.* Oxford University Press, 2009.
+- **[SOTA / Recent]** Nies, A. *Computability and Randomness.* Oxford University Press, 2009. [DOI](https://doi.org/10.1093/acprof:oso/9780199230761.001.0001)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Cherlin-Zilber Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cherlin-Zilber Conjecture
@@ -104,13 +105,15 @@ The conjecture reduces, modulo the completed even and mixed cases, to two irredu
 
 Orthogonally, the rank-graded attack stalls at **rank $5$**: Deloro–Wiscons show a simple group of Morley rank $5$ must be bad, so ruling out rank-$5$ bad groups (Frécon's rank-$3$ argument does not lift) is the next concrete step. Frécon's method exploited a rank-$2$ "pseudoplane" of Borel cosets; in rank $5$ the corresponding geometry has rank $3$ or $4$ and the combinatorial identity that forced the contradiction has no known analogue.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Manchester / Lyon / Rutgers axis.** Borovik, Cherlin, Deloro, Frécon and Wiscons continue the rank-by-rank and permutation-group approach: bounding $\mathrm{RM}(G)$ for a group acting definably and faithfully on a set of rank $n$ (the conjectured bound is $\mathrm{RM}(G)\le n(n+2)$, attained by $\mathrm{PGL}_{n+1}$).
 - **Frécon-style geometric arguments.** Attempts to axiomatize the rank-$3$ contradiction as a statement about definable "generic planes" in ranked groups, aiming at all bad groups. *(frontier — verify)*
 - **Burdges' unipotence theory** ($U_{0,r}$-groups, torsion-free unipotence in characteristic $0$) is the standing substitute for $p$-local analysis in degenerate type; recent work targets a signalizer-functor theorem valid without involutions. *(frontier — verify)*
 - **Group actions and representations.** Deloro's programme on minimal ranked representations ($\mathrm{SL}_2$-modules of small rank) supplies identification tools for odd type of small Prüfer rank.
 - **Model-theoretic side.** Study of groups definable in $o$-minimal, geometric and NIP structures continues to sharpen what "field-like" means; Hrushovski-construction experts (Hils, Martin-Pizarro, Baudisch, Wagner) probe whether a *bad group* can be built by collapse, which would refute the conjecture.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Berkman et al. (2025) on *Primitive permutation groups of finite Morley rank and affine type* ([DOI](https://doi.org/10.1090/conm/830/16557)); and Borovik (2024) on *Finite group actions on abelian groups of finite Morley rank* ([DOI](https://doi.org/10.2140/mt.2024.3.539)).
 
 ## 8. Future Work
 
@@ -126,13 +129,13 @@ Orthogonally, the rank-graded attack stalls at **rank $5$**: Deloro–Wiscons sh
 - **[Foundational]** B. Zilber. *Groups and rings whose theory is categorical.* Fundamenta Mathematicae 95 (1977), 173–188.
 - **[Foundational]** G. Cherlin. *Groups of small Morley rank.* Annals of Mathematical Logic 17 (1979), 1–28. [DOI](https://doi.org/10.1016/0003-4843(79)90019-6)
 - **[Foundational]** A. Macintyre. *On $\omega_1$-categorical theories of fields.* Fundamenta Mathematicae 71 (1971), 1–25. [DOI](https://doi.org/10.4064/fm-71-1-1-25)
-- **[Monograph]** A. Borovik, A. Nesin. *Groups of Finite Morley Rank.* Oxford Logic Guides 26, Oxford University Press, 1994.
+- **[Monograph]** A. Borovik, A. Nesin. *Groups of Finite Morley Rank.* Oxford Logic Guides 26, Oxford University Press, 1994. [DOI](https://doi.org/10.1093/oso/9780198534457.001.0001)
 - **[Monograph]** B. Poizat. *Stable Groups.* Mathematical Surveys and Monographs 87, American Mathematical Society, 2001 (French original *Groupes stables*, 1987).
 - **[SOTA]** T. Altınel, A. Borovik, G. Cherlin. *Simple Groups of Finite Morley Rank.* Mathematical Surveys and Monographs 145, American Mathematical Society, 2008. [DOI](https://doi.org/10.1017/cbo9780511546464.007)
 - **[SOTA]** T. Altınel, A. Borovik, G. Cherlin. *Groups of mixed type.* Journal of Algebra 192 (1997), 524–571. [DOI](https://doi.org/10.1006/jabr.1996.6950)
 - **[SOTA]** A. Borovik, J. Burdges, G. Cherlin. *Involutions in groups of finite Morley rank of degenerate type.* Inventiones Mathematicae 167 (2007), 155–220. [DOI](https://doi.org/10.1007/s00029-007-0030-z)
 - **[SOTA]** O. Frécon. *Simple groups of Morley rank 3 are algebraic.* Journal of the American Mathematical Society 31 (2018), 643–659. [DOI](https://doi.org/10.1090/jams/892)
-- **[SOTA]** J. Wiscons. *Groups of Morley rank 4.* Journal of Symbolic Logic 81 (2016), 65–79.
+- **[SOTA]** J. Wiscons. *Groups of Morley rank 4.* Journal of Symbolic Logic 81 (2016), 65–79. [DOI](https://doi.org/10.1017/jsl.2014.81)
 - **[SOTA]** A. Deloro, J. Wiscons. *Simple groups of Morley rank 5 are bad.* Journal of Symbolic Logic 83 (2018), 1217–1229. [DOI](https://doi.org/10.1017/jsl.2017.86)
 - **[SOTA]** J. Burdges. *A signalizer functor theorem for groups of finite Morley rank.* Journal of Algebra 274 (2004), 215–229. [DOI](https://doi.org/10.1016/j.jalgebra.2003.08.015)
 - **[SOTA]** G. Cherlin, E. Jaligot. *Tame minimal simple groups of finite Morley rank.* Journal of Algebra 276 (2004), 13–79. [DOI](https://doi.org/10.1016/j.jalgebra.2003.12.027)
@@ -140,6 +143,8 @@ Orthogonally, the rank-graded attack stalls at **rank $5$**: Deloro–Wiscons sh
 - **[Related]** E. Hrushovski. *A new strongly minimal set.* Annals of Pure and Applied Logic 62 (1993), 147–166. [DOI](https://doi.org/10.1016/0168-0072(93)90171-9)
 - **[Related]** F. O. Wagner. *Fields of finite Morley rank.* Journal of Symbolic Logic 66 (2001), 703–706. [DOI](https://doi.org/10.2307/2695038)
 - **[Survey]** A. Borovik, G. Cherlin. *Permutation groups of finite Morley rank.* In *Model Theory with Applications to Algebra and Analysis, Vol. 2*, LMS Lecture Note Series 350, Cambridge University Press, 2008, 59–124. [DOI](https://doi.org/10.1017/cbo9780511735219.003)
+- **[SOTA]** Ayşe Berkman, Alexandre V Borovik. *Primitive permutation groups of finite Morley rank and affine type.* 2025. — [DOI](https://doi.org/10.1090/conm/830/16557)
+- **[SOTA]** Alexandre V Borovik. *Finite group actions on abelian groups of finite Morley rank.* 2024. — [DOI](https://doi.org/10.2140/mt.2024.3.539)
 
 ## 10. Worked Example / Concrete Special Case
 

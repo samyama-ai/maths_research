@@ -4,10 +4,11 @@ title: "Campana Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Campana Conjecture
@@ -89,13 +90,15 @@ Missing, precisely:
 2. **Degeneracy for orbifold pairs of general type**, unconditionally, already for $(\mathbb{P}^1,\Delta)$ over $\mathbb{Q}$ — an $abc$-strength input.
 3. **Stability of specialness under fibration**: it is known that special is preserved under smooth morphisms with special fibres in many cases, but the general "special fibres + special base $\Rightarrow$ special total space" statement (the $C_{n,m}$-type orbifold additivity $\kappa(X,\Delta)\ge \kappa(F,\Delta_F)+\kappa(Y,\Delta_f)$) is open in the orbifold category and is the technical hinge of the whole programme.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Quantitative Campana points.** Manin-type counting for Campana points, following Pieropan–Smeets–Tanimoto–Várilly-Alvarado; extensions to toric varieties (Pieropan–Schindler, hyperbola method), norm-form orbifolds (Streeter), and equivariant compactifications. Nakahara–Streeter study weak approximation and the Hilbert property in this setting. Groups: Hannover, Bath/Bristol, Osaka, Leiden.
 - **Orbifold hyperbolicity.** Cadorel, Deng, Rousseau, Brotbek and collaborators develop orbifold jet differentials and Viehweg–Zuo sheaves to prove hyperbolicity of base spaces of maximal-variation families — a direct analytic case of the conjecture. *(frontier — verify)*
 - **Positivity and the core.** Continuation of Campana–Păun: orbifold foliation theory, orbifold $C_{n,m}$, and the MMP for pairs with non-reduced boundary (Nancy, Strasbourg, Freiburg, Bonn).
 - **Function-field and $p$-adic analogues.** Isotriviality statements over function fields, where Vojta-type inequalities are theorems, giving unconditional evidence for the arithmetic conjecture. *(frontier — verify)*
 - **Potential density experiments.** Explicit search for dense orbits on Calabi–Yau and hyperkähler varieties via rational curves and dynamics (Hassett–Tschinkel style constructions).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Mitankin et al. (2024) on *Semi-integral Brauer–Manin obstruction and quadric orbifold pairs* ([DOI](https://doi.org/10.1090/tran/9170)); and Chen et al. (2026) on *Campana rational connectedness and weak approximation* ([DOI](https://doi.org/10.14231/ag-2026-021)).
 
 ## 8. Future Work
 
@@ -117,8 +120,10 @@ Missing, precisely:
 - **[SOTA]** S. Streeter. *Campana points and powerful values of norm forms.* Mathematische Zeitschrift **301** (2022), 627–664. [DOI](https://doi.org/10.1007/s00209-021-02922-4)
 - **[Related]** F. Bogomolov, Y. Tschinkel. *Density of rational points on elliptic K3 surfaces.* Geometric and Functional Analysis **10** (2000), 1101–1133. [DOI](https://doi.org/10.4310/ajm.2000.v4.n2.a6)
 - **[Related]** F. Campana, B. Claudon, P. Eyssidieux. *Représentations linéaires des groupes kählériens: factorisations et conjecture de Shafarevich linéaire.* Compositio Mathematica **151** (2015), 351–376. [DOI](https://doi.org/10.1112/s0010437x14007751)
-- **[Survey]** D. Abramovich. *Birational geometry for number theorists.* In *Arithmetic Geometry*, Clay Mathematics Proceedings **8**, AMS, 2009, 335–373.
+- **[Survey]** D. Abramovich. *Birational geometry for number theorists.* In *Arithmetic Geometry*, Clay Mathematics Proceedings **8**, AMS, 2009, 335–373. [arXiv:math/0701105](https://arxiv.org/abs/math/0701105)
 - **[Survey]** F. Campana. *Special orbifolds and birational classification: a survey.* In *Classification of Algebraic Varieties*, EMS Series of Congress Reports, 2011, 123–170. [DOI](https://doi.org/10.4171/007-1/6)
+- **[SOTA]** Vladimir Mitankin, Masahiro Nakahara, Sam Streeter. *Semi-integral Brauer–Manin obstruction and quadric orbifold pairs.* 2024. — [DOI](https://doi.org/10.1090/tran/9170)
+- **[SOTA]** Qile Chen, Brian Lehmann, Sho Tanimoto. *Campana rational connectedness and weak approximation.* 2026. — [DOI](https://doi.org/10.14231/ag-2026-021)
 
 ## 10. Worked Example / Concrete Special Case
 

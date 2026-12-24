@@ -4,10 +4,11 @@ title: "Convergence of the On Model Loop Soup"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Convergence of the O(n) Model Loop Soup
@@ -85,13 +86,15 @@ Missing, in order of increasing difficulty:
 2. **A discrete primitive.** For $\sigma\ne 1/2$ there is no known discrete function whose "derivative" is $F_\sigma^2$, so the observable cannot be shown to converge to a conformal map — the sharp technical step separating $n=1$ from every other $n$.
 3. **Rotational invariance** of subsequential limits for the loop $O(n)$ model itself (currently proved only for random-cluster-type models with an integrable structure).
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Geneva/IHES school (Duminil-Copin and collaborators).** Extending the rotational-invariance machinery, built from the Yang–Baxter-integrable random-cluster and six-vertex models, toward the loop $O(n)$ family; a transfer to $n\in(1,2)$ via the associated six-vertex representation is the stated goal *(frontier — verify)*.
 - **Discrete stress-energy tensor.** Chelkak–Glazman–Smirnov's construction of a discrete stress-energy tensor in the loop $O(n)$ model aims to supply the Ward identities that replace the missing primitive; the outstanding step is a convergence theorem for this tensor at $n\ne 1$ *(frontier — verify)*.
 - **s-embeddings (Chelkak).** The perturbed-Ising / s-embedding technology has universalized the $n=1$ case to non-isoradial and random geometries; whether an analogue exists for fractional spin remains open.
 - **Loop-soup side (Camia, Werner, Lupu, van de Brug–Camia–Lis).** Coupling arguments between Brownian loop soups, Markovian loop soups on graphs, and CLE nesting continue to sharpen the target: any proven limit must be reconcilable with the $c=(3\kappa-8)(6-\kappa)/2\kappa$ parametrization.
 - **Non-critical regimes (Peled, Spinka, Glazman, Taggi).** Refinements of the exponential-decay region for $n>2$ and quantitative macroscopic-loop bounds at $n=2$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chelkak (2025) on *Ising model and s-embeddings of planar graphs* ([DOI](https://doi.org/10.24033/asens.2591)); and Duminil‐Copin et al. (2024) on *Delocalization of the height function of the six-vertex model* ([DOI](https://doi.org/10.4171/jems/1436)).
 
 ## 8. Future Work
 
@@ -105,19 +108,21 @@ Missing, in order of increasing difficulty:
 
 - **[Foundational]** B. Nienhuis. *Exact Critical Point and Critical Exponents of $O(n)$ Models in Two Dimensions.* Physical Review Letters 49 (1982), 1062–1065.
 - **[Foundational]** W. Kager, B. Nienhuis. *A Guide to Stochastic Löwner Evolution and Its Applications.* Journal of Statistical Physics 115 (2004), 1149–1229.
-- **[Foundational]** S. Smirnov. *Towards conformal invariance of 2D lattice models.* Proceedings of the ICM Madrid, Vol. II (2006), 1421–1451.
+- **[Foundational]** S. Smirnov. *Towards conformal invariance of 2D lattice models.* Proceedings of the ICM Madrid, Vol. II (2006), 1421–1451. [DOI](https://doi.org/10.4171/022-2/68)
 - **[SOTA]** H. Duminil-Copin, S. Smirnov. *The connective constant of the honeycomb lattice equals $\sqrt{2+\sqrt2}$.* Annals of Mathematics 175 (2012), 1653–1665.
-- **[SOTA]** D. Chelkak, S. Smirnov. *Universality in the 2D Ising model and conformal invariance of fermionic observables.* Inventiones Mathematicae 189 (2012), 515–580.
-- **[SOTA]** S. Benoist, C. Hongler. *The scaling limit of critical Ising interfaces is $\mathrm{CLE}_3$.* Annals of Probability 47 (2019), 2049–2086.
+- **[SOTA]** D. Chelkak, S. Smirnov. *Universality in the 2D Ising model and conformal invariance of fermionic observables.* Inventiones Mathematicae 189 (2012), 515–580. [DOI](https://doi.org/10.1007/s00222-011-0371-2)
+- **[SOTA]** S. Benoist, C. Hongler. *The scaling limit of critical Ising interfaces is $\mathrm{CLE}_3$.* Annals of Probability 47 (2019), 2049–2086. [DOI](https://doi.org/10.1214/18-aop1301)
 - **[SOTA]** H. Duminil-Copin, A. Glazman, R. Peled, Y. Spinka. *Macroscopic loops in the loop $O(n)$ model at Nienhuis' critical point.* Journal of the European Mathematical Society 23 (2021), 315–347.
 - **[SOTA]** H. Duminil-Copin, R. Peled, W. Samotij, Y. Spinka. *Exponential decay of loop lengths in the loop $O(n)$ model with large $n$.* Communications in Mathematical Physics 349 (2017), 777–817.
-- **[SOTA]** A. Glazman, I. Manolescu. *Uniform Lipschitz functions on the triangular lattice have logarithmic variations.* Communications in Mathematical Physics 381 (2021), 1153–1221.
+- **[SOTA]** A. Glazman, I. Manolescu. *Uniform Lipschitz functions on the triangular lattice have logarithmic variations.* Communications in Mathematical Physics 381 (2021), 1153–1221. [DOI](https://doi.org/10.1007/s00220-020-03920-z)
 - **[SOTA]** S. Sheffield, W. Werner. *Conformal loop ensembles: the Markovian characterization and the loop-soup construction.* Annals of Mathematics 176 (2012), 1827–1917.
-- **[SOTA]** F. Camia, C. M. Newman. *Two-dimensional critical percolation: the full scaling limit.* Communications in Mathematical Physics 268 (2006), 1–38.
+- **[SOTA]** F. Camia, C. M. Newman. *Two-dimensional critical percolation: the full scaling limit.* Communications in Mathematical Physics 268 (2006), 1–38. [DOI](https://doi.org/10.1007/s00220-006-0086-1)
 - **[Frontier]** H. Duminil-Copin, K. K. Kozlowski, D. Krachun, I. Manolescu, M. Oulamara. *Rotational invariance in critical planar lattice models.* arXiv:2012.11672 (2020).
 - **[Frontier]** D. Chelkak, A. Glazman, S. Smirnov. *Discrete stress-energy tensor in the loop $O(n)$ model.* arXiv:1604.06339 (2016).
 - **[Survey]** R. Peled, Y. Spinka. *Lectures on the spin and loop $O(n)$ models.* In: Sojourns in Probability Theory and Statistical Physics I, Springer PROMS 298 (2019), 246–320.
-- **[Survey]** H. Duminil-Copin, S. Smirnov. *Conformal invariance of lattice models.* Clay Mathematics Proceedings 15 (2012), 213–276.
+- **[Survey]** H. Duminil-Copin, S. Smirnov. *Conformal invariance of lattice models.* Clay Mathematics Proceedings 15 (2012), 213–276. [arXiv:1109.1549](https://arxiv.org/abs/1109.1549)
+- **[SOTA]** Dmitry Chelkak. *Ising model and s-embeddings of planar graphs.* 2025. — [DOI](https://doi.org/10.24033/asens.2591)
+- **[SOTA]** Hugo Duminil‐Copin, Alex M. Karrila, et al.. *Delocalization of the height function of the six-vertex model.* 2024. — [DOI](https://doi.org/10.4171/jems/1436)
 
 ## 10. Worked Example / Concrete Special Case
 

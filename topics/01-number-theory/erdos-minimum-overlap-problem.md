@@ -4,10 +4,11 @@ title: "Erdos Minimum Overlap Problem"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Erdős Minimum Overlap Problem
@@ -117,9 +118,9 @@ Current lower bounds come from finite relaxations (a dual certificate supported 
 - **[Foundational]** P. Erdős. *Some remarks on number theory* (Hebrew, English summary). Riveon Lematematika 9 (1955), 45–48. — Original statement; $c \ge 1/4$.
 - **[Foundational]** P. Erdős and R. L. Graham. *Old and New Problems and Results in Combinatorial Number Theory.* Monographies de L'Enseignement Mathématique 28, Genève, 1980. — Problem restated with the history of bounds.
 - **[Foundational]** S. Świerczkowski. *On the intersection of a linear set with the translation of its complement.* Colloquium Mathematicum 5 (1958), 185–197. — Lower bound $\approx 0.354$; the continuous formulation.
-- **[SOTA / Recent]** J. K. Haugland. *Advances in the minimum overlap problem.* Journal of Number Theory 58 (1996), no. 1, 71–78. — Existence of $\lim M(n)/n$; upper bound $c < 0.385694$.
-- **[SOTA / Recent]** J. K. Haugland. *The minimum overlap problem revisited.* arXiv preprint, 2016. — Certified bounds $0.379005 < c < 0.380927$.
-- **[Survey]** R. K. Guy. *Unsolved Problems in Number Theory.* 3rd edition, Springer, 2004. — Section C on additive number theory; tabulates the history of bounds for the minimum overlap problem.
+- **[SOTA / Recent]** J. K. Haugland. *Advances in the minimum overlap problem.* Journal of Number Theory 58 (1996), no. 1, 71–78. — Existence of $\lim M(n)/n$; upper bound $c < 0.385694$ — [DOI](https://doi.org/10.1006/jnth.1996.0064)
+- **[SOTA / Recent]** J. K. Haugland. *The minimum overlap problem revisited.* arXiv preprint, 2016. — Certified bounds $0.379005 < c < 0.380927$ — [arXiv:1609.08000](https://arxiv.org/abs/1609.08000)
+- **[Survey]** R. K. Guy. *Unsolved Problems in Number Theory.* 3rd edition, Springer, 2004. — Section C on additive number theory; tabulates the history of bounds for the minimum overlap problem — [DOI](https://doi.org/10.1017/s0025557200178817)
 - **[Survey]** T. Bloom. *Erdős Problems* (online database of Erdős's problems, with status and references), ongoing.
 
 ## 10. Worked Example / Concrete Special Case

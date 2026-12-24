@@ -4,10 +4,11 @@ title: "Fremlin's Problem on Measure Extension and the Control Measure Problem"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Fremlin's Problem on Measure Extension and the Control Measure Problem
@@ -110,16 +111,16 @@ Proven: uniformly exhaustive $\Rightarrow$ measure; exhaustive $\not\Rightarrow$
 
 ## 9. Key References
 
-- **[Foundational]** D. Maharam. *An algebraic characterization of measure algebras.* Annals of Mathematics 48 (1947), 154–167.
-- **[Foundational]** W. Herer, J. P. R. Christensen. *On the existence of pathological submeasures and the construction of exotic topological groups.* Mathematische Annalen 213 (1975), 203–210.
-- **[Foundational]** J. Diestel, J. J. Uhl Jr. *Vector Measures.* Mathematical Surveys 15, American Mathematical Society, 1977.
-- **[Foundational]** N. J. Kalton, J. W. Roberts. *Uniformly exhaustive submeasures and nearly additive set functions.* Transactions of the American Mathematical Society 278 (1983), 803–816.
-- **[Foundational]** M. Talagrand. *A simple example of a pathological submeasure.* Mathematische Annalen 252 (1980), 97–102.
-- **[SOTA / Recent]** M. Talagrand. *Maharam's problem.* Annals of Mathematics 168 (2008), 981–1009.
-- **[SOTA / Recent]** S. Todorcevic. *A problem of von Neumann and Maharam about algebras supporting continuous submeasures.* Fundamenta Mathematicae 183 (2004), 169–183.
+- **[Foundational]** D. Maharam. *An algebraic characterization of measure algebras.* Annals of Mathematics 48 (1947), 154–167. [DOI](https://doi.org/10.2307/1969222)
+- **[Foundational]** W. Herer, J. P. R. Christensen. *On the existence of pathological submeasures and the construction of exotic topological groups.* Mathematische Annalen 213 (1975), 203–210. [DOI](https://doi.org/10.1007/bf01350870)
+- **[Foundational]** J. Diestel, J. J. Uhl Jr. *Vector Measures.* Mathematical Surveys 15, American Mathematical Society, 1977. [DOI](https://doi.org/10.1090/surv/015)
+- **[Foundational]** N. J. Kalton, J. W. Roberts. *Uniformly exhaustive submeasures and nearly additive set functions.* Transactions of the American Mathematical Society 278 (1983), 803–816. [DOI](https://doi.org/10.1090/s0002-9947-1983-0701524-4)
+- **[Foundational]** M. Talagrand. *A simple example of a pathological submeasure.* Mathematische Annalen 252 (1980), 97–102. [DOI](https://doi.org/10.1007/bf01420116)
+- **[SOTA / Recent]** M. Talagrand. *Maharam's problem.* Annals of Mathematics 168 (2008), 981–1009. [DOI](https://doi.org/10.4007/annals.2008.168.981)
+- **[SOTA / Recent]** S. Todorcevic. *A problem of von Neumann and Maharam about algebras supporting continuous submeasures.* Fundamenta Mathematicae 183 (2004), 169–183. [DOI](https://doi.org/10.4064/fm183-2-7)
 - **[SOTA / Recent]** B. Balcar, T. Jech, T. Pazák. *Complete ccc Boolean algebras, the order sequential topology, and a problem of von Neumann.* Bulletin of the London Mathematical Society 37 (2005), 885–898.
-- **[SOTA / Recent]** B. Veličković. *ccc forcing and splitting reals.* Israel Journal of Mathematics 147 (2005), 209–220.
-- **[SOTA / Recent]** I. Farah, B. Veličković. *Maharam algebras and Cohen reals.* Proceedings of the American Mathematical Society 135 (2007), 2283–2290.
+- **[SOTA / Recent]** B. Veličković. *ccc forcing and splitting reals.* Israel Journal of Mathematics 147 (2005), 209–220. [DOI](https://doi.org/10.1007/bf02785365)
+- **[SOTA / Recent]** I. Farah, B. Veličković. *Maharam algebras and Cohen reals.* Proceedings of the American Mathematical Society 135 (2007), 2283–2290. [DOI](https://doi.org/10.1090/s0002-9939-07-08759-x)
 - **[Survey]** D. H. Fremlin. *Measure Theory, Volume 3: Measure Algebras.* Torres Fremlin, 2002 — §393, "The control measure problem".
 - **[Survey]** B. Balcar, T. Jech. *Weak distributivity, a problem of von Neumann and the mystery of measurability.* Bulletin of Symbolic Logic 12 (2006), 241–266.
 - **[Survey]** J. W. Roberts. *Maharam's problem.* In: Proceedings of the Orlicz Memorial Conference (P. Kranz, I. Labuda, eds.), University of Mississippi, 1991.

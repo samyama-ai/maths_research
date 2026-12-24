@@ -4,10 +4,11 @@ title: "Law of the Iterated Logarithm for Stochastic Heat Equations"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Law of the Iterated Logarithm for Stochastic Heat Equations
@@ -87,13 +88,15 @@ Proved: correct **normalisations** in all regimes ($\varepsilon^{1/4}$, $h^{1/2}
 - a **localisation theorem** showing $u(t+\varepsilon,x)-u(t,x)$ is, to leading order, $\sigma(u(t,x))$ times an independent copy of the additive-noise increment, with error $o(\varepsilon^{1/4}(\log\log)^{1/2})$ *uniformly along a geometric sequence* $\varepsilon_n=\theta^n$ — currently available only in $L^p$, not a.s.; or
 - a **sharp large-deviation rate** for $\log u(t,x)+t/24$ with matching upper and lower tail constants, at the second-order scale, which would follow from a KPZ-fixed-point-level control of the $t\to\infty$ fluctuations $t^{1/3}$ jointly in $t$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Utah/Michigan school (Khoshnevisan, Kim, Xiao and collaborators):** macroscopic multifractal analysis extended to $\sigma$ merely Lipschitz, and to coloured noise; goal is a full "LIL spectrum" replacing single constants.
 - **X. Chen (Tennessee) and Le Chen (Auburn):** high-moment asymptotics and spatial ergodicity for SHE with rough/measure initial data; spatial CLTs (Huang–Nualart–Viitasaari) now give the fluctuation *distribution*, an ingredient for sharp Borel–Cantelli.
 - **KPZ-integrability route (Corwin, Ghosal, Tsai and co-workers):** exact tail bounds for the KPZ equation give upper-tail rate $\exp(-\tfrac{4}{3}s^{3/2})$ and lower-tail rate $s^{5/2}$; combining these with a chaining argument is the most promising path to an exact temporal LIL constant for the PAM. *(frontier — verify)*
 - **Regularity structures / paracontrolled route (Hairer school):** LILs for singular SPDEs such as PAM in $d=2$ and $\Phi^4_3$; here even the correct normalisation is partly conjectural. *(frontier — verify)*
 - **Chung-type problems:** small-ball probabilities for solutions of nonlinear SPDEs, via Malliavin-calculus lower bounds on densities. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dalang et al. (2026) on *Stochastic Partial Differential Equations, Space-Time White Noise and Random Fields* ([DOI](https://doi.org/10.1007/978-3-032-01650-8)); and Chen (2024) on *Delta-Bose gas from the viewpoint of the two-dimensional stochastic heat equation* ([DOI](https://doi.org/10.1214/23-aop1649)).
 
 ## 8. Future Work
 
@@ -106,17 +109,19 @@ Proved: correct **normalisations** in all regimes ($\varepsilon^{1/4}$, $h^{1/2}
 ## 9. Key References
 
 - **[Foundational]** John B. Walsh. *An Introduction to Stochastic Partial Differential Equations.* École d'été de Probabilités de Saint-Flour XIV, Lecture Notes in Mathematics 1180, Springer, 1986.
-- **[Foundational]** Robert C. Dalang. *Extending the martingale measure stochastic integral with applications to spatially homogeneous s.p.d.e.'s.* Electronic Journal of Probability, 4(6), 1999.
-- **[Foundational]** Lorenzo Bertini and Nicoletta Cancrini. *The stochastic heat equation: Feynman–Kac formula and intermittence.* Journal of Statistical Physics, 78:1377–1401, 1995.
+- **[Foundational]** Robert C. Dalang. *Extending the martingale measure stochastic integral with applications to spatially homogeneous s.p.d.e.'s.* Electronic Journal of Probability, 4(6), 1999. [DOI](https://doi.org/10.1214/ejp.v4-43)
+- **[Foundational]** Lorenzo Bertini and Nicoletta Cancrini. *The stochastic heat equation: Feynman–Kac formula and intermittence.* Journal of Statistical Physics, 78:1377–1401, 1995. [DOI](https://doi.org/10.1007/bf02180136)
 - **[Foundational]** Jason Swanson. *Variations of the solution to a stochastic heat equation.* Annals of Probability, 35(6):2122–2159, 2007.
-- **[SOTA]** Pedro Lei and David Nualart. *A decomposition of the bifractional Brownian motion and some applications.* Statistics & Probability Letters, 79(5):619–624, 2009.
+- **[SOTA]** Pedro Lei and David Nualart. *A decomposition of the bifractional Brownian motion and some applications.* Statistics & Probability Letters, 79(5):619–624, 2009. [DOI](https://doi.org/10.1016/j.spl.2008.10.009)
 - **[SOTA]** Daniel Conus, Mathew Joseph and Davar Khoshnevisan. *On the chaotic character of the stochastic heat equation, before the onset of intermittency.* Annals of Probability, 41(3B):2225–2260, 2013.
 - **[SOTA]** Xia Chen. *Precise intermittency for the parabolic Anderson equation with an $(1+1)$-dimensional time–space white noise.* Annales de l'Institut Henri Poincaré Probabilités et Statistiques, 51(4):1486–1499, 2015.
-- **[SOTA]** Xia Chen. *Spatial asymptotics for the parabolic Anderson models with generalized time–space Gaussian noise.* Annals of Probability, 44(2):1535–1598, 2016.
+- **[SOTA]** Xia Chen. *Spatial asymptotics for the parabolic Anderson models with generalized time–space Gaussian noise.* Annals of Probability, 44(2):1535–1598, 2016. [DOI](https://doi.org/10.1214/15-aop1006)
 - **[SOTA]** Davar Khoshnevisan, Kunwoo Kim and Yimin Xiao. *Intermittency and multifractality: a case study via parabolic stochastic PDEs.* Annals of Probability, 45(6A):3697–3751, 2017.
-- **[SOTA]** Ciprian A. Tudor and Yimin Xiao. *Sample path properties of bifractional Brownian motion.* Bernoulli, 13(4):1023–1052, 2007.
-- **[Survey]** Davar Khoshnevisan. *Analysis of Stochastic Partial Differential Equations.* CBMS Regional Conference Series in Mathematics 119, American Mathematical Society, 2014.
-- **[Survey]** Ivan Corwin. *The Kardar–Parisi–Zhang equation and universality class.* Random Matrices: Theory and Applications, 1(1), 2012.
+- **[SOTA]** Ciprian A. Tudor and Yimin Xiao. *Sample path properties of bifractional Brownian motion.* Bernoulli, 13(4):1023–1052, 2007. [DOI](https://doi.org/10.3150/07-bej6110)
+- **[Survey]** Davar Khoshnevisan. *Analysis of Stochastic Partial Differential Equations.* CBMS Regional Conference Series in Mathematics 119, American Mathematical Society, 2014. [DOI](https://doi.org/10.1090/cbms/119)
+- **[Survey]** Ivan Corwin. *The Kardar–Parisi–Zhang equation and universality class.* Random Matrices: Theory and Applications, 1(1), 2012. [DOI](https://doi.org/10.1142/9789814449243_0007)
+- **[SOTA]** Robert C. Dalang, Marta Sanz–Solé. *Stochastic Partial Differential Equations, Space-Time White Noise and Random Fields.* 2026. — [DOI](https://doi.org/10.1007/978-3-032-01650-8)
+- **[SOTA]** Yu-Ting Chen. *Delta-Bose gas from the viewpoint of the two-dimensional stochastic heat equation.* 2024. — [DOI](https://doi.org/10.1214/23-aop1649)
 
 ## 10. Worked Example / Concrete Special Case
 

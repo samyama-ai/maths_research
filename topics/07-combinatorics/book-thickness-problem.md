@@ -4,10 +4,11 @@ title: "Book Thickness of Graphs"
 topic: 07-combinatorics
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Book Thickness of Graphs
@@ -90,13 +91,15 @@ Proven: constant bounds for planar ($=4$), bounded genus ($O(\sqrt g)$), bounded
 
 The precise missing step is a bound of the form $\mathrm{bt}(G) \le f(t)$ for $K_t$-minor-free $G$. By the graph-minor structure theorem, such $G$ decompose into clique-sums of graphs almost-embeddable in a surface of bounded genus, with bounded apex sets and bounded-width vortices. Each piece is handled: bounded-genus pieces by Malitz, bounded-width vortices by treewidth bounds. What is missing is a **composition lemma**: book thickness is not known to be bounded under clique-sums, apex addition, or vortex insertion, because merging two book embeddings requires reconciling two spine orders, and no known amalgamation uses only $O(1)$ extra pages. Closing the gap means either such a lemma or a family of $K_t$-minor-free graphs with unbounded pagenumber.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Beyond-planar layouts.** Groups at Würzburg (Kaufmann, Wolff), Tübingen, Perugia (Di Battista, Montecchiani), and Athens (Bekos) study book thickness of $k$-planar, fan-planar, and $k$-quasi-planar graphs. Best known bounds for $k$-planar remain exponential in $k$; whether $O(k)$ pages suffice is open *(frontier — verify)*.
 - **Stack vs queue separations.** Following the 2022 proof that stack number is unbounded on graphs of queue number 4 (Dujmović, Eppstein, Hickingbotham, Morin, Wood and coauthors), work continues on which layout parameters *do* bound stack number.
 - **Subdivisions.** Every graph admits a $3$-page subdivision with $O(\log n)$ division vertices per edge (Enomoto–Miyauchi); the Blankenship–Oporowski question of whether $\mathrm{bt}(G)$ is bounded by a function of $\mathrm{bt}(G')$ for the single subdivision $G'$ remains a focal point, with recent negative partial evidence *(frontier — verify)*.
 - **Exact computation.** SAT/ILP pipelines (Pupyrev; Klute) settle pagenumber for named families — snarks, Kneser and generalised Petersen graphs, Cayley graphs of small groups — feeding conjectures on bounded-degree lower bounds.
 - **Bounded degree.** Whether cubic graphs have $\mathrm{bt}\le 2$ in general, and whether any bounded-degree family needs $\omega(1)$ pages, are both actively pursued; the $O(\sqrt m)$ bound is the only general tool.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lozzo et al. (2026) on *Upward Book Embeddings of Partitioned Digraphs* ([DOI](https://doi.org/10.4230/lipics.socg.2026.36)); and Hickingbotham et al. (2024) on *Treewidth, Circle Graphs, and Circular Drawings* ([DOI](https://doi.org/10.1137/22m1542854)).
 
 ## 8. Future Work
 
@@ -110,16 +113,18 @@ The precise missing step is a bound of the form $\mathrm{bt}(G) \le f(t)$ for $K
 
 - **[Foundational]** F. Bernhart, P. C. Kainen. *The book thickness of a graph.* Journal of Combinatorial Theory, Series B, 27(3):320–331, 1979.
 - **[Foundational]** F. R. K. Chung, F. T. Leighton, A. L. Rosenberg. *Embedding graphs in books: a layout problem with applications to VLSI design.* SIAM Journal on Algebraic and Discrete Methods, 8(1):33–58, 1987.
-- **[Foundational]** M. Yannakakis. *Embedding planar graphs in four pages.* Journal of Computer and System Sciences, 38(1):36–67, 1989.
-- **[SOTA / Recent]** M. A. Bekos, M. Kaufmann, F. Klute, S. Pupyrev, C. Raftopoulou, T. Ueckerdt. *Four pages are indeed necessary for planar graphs.* Journal of Computational Geometry, 11(1):332–353, 2020.
-- **[SOTA / Recent]** M. Yannakakis. *Planar graphs that need four pages.* Journal of Combinatorial Theory, Series B, 145:241–263, 2020.
+- **[Foundational]** M. Yannakakis. *Embedding planar graphs in four pages.* Journal of Computer and System Sciences, 38(1):36–67, 1989. [DOI](https://doi.org/10.1016/0022-0000(89)90032-9)
+- **[SOTA / Recent]** M. A. Bekos, M. Kaufmann, F. Klute, S. Pupyrev, C. Raftopoulou, T. Ueckerdt. *Four pages are indeed necessary for planar graphs.* Journal of Computational Geometry, 11(1):332–353, 2020. [DOI](https://doi.org/10.20382/jocg.v11i1a12)
+- **[SOTA / Recent]** M. Yannakakis. *Planar graphs that need four pages.* Journal of Combinatorial Theory, Series B, 145:241–263, 2020. [DOI](https://doi.org/10.1016/j.jctb.2020.05.008)
 - **[Classical bound]** S. M. Malitz. *Genus $g$ graphs have pagenumber $O(\sqrt g)$.* Journal of Algorithms, 17(1):85–109, 1994. (Companion: *Graphs with $E$ edges have pagenumber $O(\sqrt E)$*, same volume, 71–84.)
-- **[Bipartite]** D. J. Muder, M. L. Weaver, D. B. West. *Pagenumber of complete bipartite graphs.* Journal of Graph Theory, 12(4):469–489, 1988.
-- **[Bipartite]** H. Enomoto, T. Nakamigawa, K. Ota. *On the pagenumber of complete bipartite graphs.* Journal of Combinatorial Theory, Series B, 71(1):111–120, 1997.
+- **[Bipartite]** D. J. Muder, M. L. Weaver, D. B. West. *Pagenumber of complete bipartite graphs.* Journal of Graph Theory, 12(4):469–489, 1988. [DOI](https://doi.org/10.1002/jgt.3190120403)
+- **[Bipartite]** H. Enomoto, T. Nakamigawa, K. Ota. *On the pagenumber of complete bipartite graphs.* Journal of Combinatorial Theory, Series B, 71(1):111–120, 1997. [DOI](https://doi.org/10.1006/jctb.1997.1773)
 - **[Treewidth]** J. L. Ganley, L. S. Heath. *The pagenumber of $k$-trees is $O(k)$.* Discrete Applied Mathematics, 109(3):215–221, 2001.
-- **[Treewidth]** V. Dujmović, D. R. Wood. *Graph treewidth and geometric thickness parameters.* Discrete & Computational Geometry, 37(4):641–670, 2007.
-- **[Survey]** L. S. Heath, S. V. Pemmaraju, A. N. Trenk. *Stack and queue layouts of directed acyclic graphs.* SIAM Journal on Computing, 28(4):1510–1539, 1999.
-- **[Survey]** V. Dujmović, D. R. Wood. *On linear layouts of graphs.* Discrete Mathematics and Theoretical Computer Science, 6(2):339–358, 2004.
+- **[Treewidth]** V. Dujmović, D. R. Wood. *Graph treewidth and geometric thickness parameters.* Discrete & Computational Geometry, 37(4):641–670, 2007. [DOI](https://doi.org/10.1007/s00454-007-1318-7)
+- **[Survey]** L. S. Heath, S. V. Pemmaraju, A. N. Trenk. *Stack and queue layouts of directed acyclic graphs.* SIAM Journal on Computing, 28(4):1510–1539, 1999. [DOI](https://doi.org/10.1137/s0097539795280287)
+- **[Survey]** V. Dujmović, D. R. Wood. *On linear layouts of graphs.* Discrete Mathematics and Theoretical Computer Science, 6(2):339–358, 2004. [DOI](https://doi.org/10.46298/dmtcs.317)
+- **[SOTA]** Giordano Da Lozzo, Fabrizio Frati, Ignaz Rutter. *Upward Book Embeddings of Partitioned Digraphs.* 2026. — [DOI](https://doi.org/10.4230/lipics.socg.2026.36)
+- **[SOTA]** Robert Hickingbotham, Freddie Illingworth, et al.. *Treewidth, Circle Graphs, and Circular Drawings.* 2024. — [DOI](https://doi.org/10.1137/22m1542854)
 
 ## 10. Worked Example / Concrete Special Case
 

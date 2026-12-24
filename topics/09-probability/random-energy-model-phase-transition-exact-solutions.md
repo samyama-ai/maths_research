@@ -4,10 +4,11 @@ title: "Random Energy Model Phase Transition Exact Solutions"
 topic: 09-probability
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Random Energy Model Phase Transition Exact Solutions
@@ -98,13 +99,15 @@ The gap is no longer in the REM's own statics. It is:
 2. **Universality criterion.** A checkable condition on a correlated Gaussian field $(H_\sigma)$ — beyond "$A$ is concave" for the CREM — implying REM-type free energy and Poissonian extremes. Kistler's multiscale refinement of the second-moment method gives sufficient conditions but no dichotomy.
 3. **Freezing beyond toy models.** Proving the full Fyodorov–Hiary–Keating prediction — the $O(1)$ limiting law of $\max_{|h|\le1}\log|\zeta(\tfrac12+i(t+h))|$ and the freezing of $\lim N^{-1}\log \sum e^{\beta H}$ for $\beta>\beta_c$ — for zeta and for characteristic polynomials of CUE.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Bonn (Bovier, Kistler and students).** Multiscale second-moment method; REM-like universality classes for correlated fields; "Derrida's random energy models" as an organising survey.
 - **Aix-Marseille / Bonn (Gayrard, Hartung).** Dynamic phase diagram of the REM: extension of ageing results to broader time scales and to the $p$-spin case. *(frontier — verify)*
 - **Montréal / NYU / Zürich (Arguin, Bourgade, Belius).** Extremes of log-correlated fields, zeta on short intervals, subleading-order results; branching-random-walk decorations.
 - **Paris/Princeton (Panchenko school).** Ruelle cascades and ultrametricity as the "GREM-ification" of general mean-field models; extensions to multi-species and vector spin models.
 - **Algorithmic side.** Sampling and optimisation thresholds in REM-like landscapes (overlap gap property; Gamarnik and coauthors): the REM is the extreme case where local algorithms provably fail above $\beta_c$. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Subag (2024) on *Free energy landscapes in spherical spin glasses* ([DOI](https://doi.org/10.1215/00127094-2023-0033)); and Dominguez et al. (2024) on *Statistical Mechanics of Mean-Field Disordered Systems: A Hamilton–Jacobi Approach* ([DOI](https://doi.org/10.4171/zlam/32)).
 
 ## 8. Future Work
 
@@ -116,22 +119,24 @@ The gap is no longer in the REM's own statics. It is:
 ## 9. Key References
 
 - **[Foundational]** B. Derrida. *Random-Energy Model: Limit of a Family of Disordered Models.* Physical Review Letters **45**, 79–82, 1980.
-- **[Foundational]** B. Derrida. *Random-energy model: An exactly solvable model of disordered systems.* Physical Review B **24**, 2613–2626, 1981.
+- **[Foundational]** B. Derrida. *Random-energy model: An exactly solvable model of disordered systems.* Physical Review B **24**, 2613–2626, 1981. [DOI](https://doi.org/10.1103/physrevb.24.2613)
 - **[Foundational]** T. Eisele. *On a third-order phase transition.* Communications in Mathematical Physics **90**, 125–159, 1983.
-- **[Foundational]** E. Olivieri, P. Picco. *On the existence of thermodynamics for the random energy model.* Communications in Mathematical Physics **96**, 125–144, 1984.
-- **[Foundational]** D. Ruelle. *A mathematical reformulation of Derrida's REM and GREM.* Communications in Mathematical Physics **108**, 225–239, 1987.
-- **[Foundational]** B. Derrida, E. Gardner. *Solution of the generalised random energy model.* Journal of Physics C **19**, 2253–2274, 1986.
+- **[Foundational]** E. Olivieri, P. Picco. *On the existence of thermodynamics for the random energy model.* Communications in Mathematical Physics **96**, 125–144, 1984. [DOI](https://doi.org/10.1007/bf01217351)
+- **[Foundational]** D. Ruelle. *A mathematical reformulation of Derrida's REM and GREM.* Communications in Mathematical Physics **108**, 225–239, 1987. [DOI](https://doi.org/10.1007/bf01210613)
+- **[Foundational]** B. Derrida, E. Gardner. *Solution of the generalised random energy model.* Journal of Physics C **19**, 2253–2274, 1986. [DOI](https://doi.org/10.1088/0022-3719/19/13/015)
 - **[SOTA]** A. Bovier, I. Kurkova, M. Löwe. *Fluctuations of the free energy in the REM and the $p$-spin SK models.* Annals of Probability **30**, 605–651, 2002.
 - **[SOTA]** A. Bovier, I. Kurkova. *Derrida's generalised random energy models I & II.* Annales de l'IHP Probabilités et Statistiques **40**, 439–480 and 481–495, 2004.
 - **[SOTA]** G. Ben Arous, A. Bovier, V. Gayrard. *Glauber dynamics of the random energy model. I & II.* Communications in Mathematical Physics **235**, 379–425 and **236**, 1–54, 2003.
 - **[SOTA]** V. Gayrard. *Aging in Metropolis dynamics of the REM: a proof.* Probability Theory and Related Fields **174**, 501–551, 2019.
 - **[SOTA]** L.-P. Arguin, D. Belius, P. Bourgade, M. Radziwiłł, K. Soundararajan. *Maximum of the Riemann zeta function on a short interval of the critical line.* Communications on Pure and Applied Mathematics **72**, 500–535, 2019.
-- **[SOTA]** Y. V. Fyodorov, G. A. Hiary, J. P. Keating. *Freezing transition, characteristic polynomials of random matrices, and the Riemann zeta function.* Physical Review Letters **108**, 170601, 2012.
+- **[SOTA]** Y. V. Fyodorov, G. A. Hiary, J. P. Keating. *Freezing transition, characteristic polynomials of random matrices, and the Riemann zeta function.* Physical Review Letters **108**, 170601, 2012. [DOI](https://doi.org/10.1103/physrevlett.108.170601)
 - **[Survey]** A. Bovier. *Statistical Mechanics of Disordered Systems: A Mathematical Perspective.* Cambridge University Press, 2006.
-- **[Survey]** N. Kistler. *Derrida's random energy models: from spin glasses to the extremes of correlated random fields.* In *Correlated Random Systems: Five Different Methods*, Lecture Notes in Mathematics 2143, Springer, 2015.
+- **[Survey]** N. Kistler. *Derrida's random energy models: from spin glasses to the extremes of correlated random fields.* In *Correlated Random Systems: Five Different Methods*, Lecture Notes in Mathematics 2143, Springer, 2015. [DOI](https://doi.org/10.1007/978-3-319-17674-1_3)
 - **[Survey]** M. Talagrand. *Mean Field Models for Spin Glasses, Volumes I–II.* Springer, 2011.
-- **[Survey]** S. Chatterjee. *Superconcentration and Related Topics.* Springer, 2014.
-- **[Foundational]** E. Bolthausen, A.-S. Sznitman. *On Ruelle's probability cascades and an abstract cavity method.* Communications in Mathematical Physics **197**, 247–276, 1998.
+- **[Survey]** S. Chatterjee. *Superconcentration and Related Topics.* Springer, 2014. [DOI](https://doi.org/10.1007/978-3-319-03886-5)
+- **[Foundational]** E. Bolthausen, A.-S. Sznitman. *On Ruelle's probability cascades and an abstract cavity method.* Communications in Mathematical Physics **197**, 247–276, 1998. [DOI](https://doi.org/10.1007/s002200050450)
+- **[SOTA]** Eliran Subag. *Free energy landscapes in spherical spin glasses.* 2024. — [DOI](https://doi.org/10.1215/00127094-2023-0033)
+- **[SOTA]** Tomas Dominguez, Jean-Christophe Mourrat. *Statistical Mechanics of Mean-Field Disordered Systems: A Hamilton–Jacobi Approach.* 2024. — [DOI](https://doi.org/10.4171/zlam/32)
 
 ## 10. Worked Example / Concrete Special Case
 

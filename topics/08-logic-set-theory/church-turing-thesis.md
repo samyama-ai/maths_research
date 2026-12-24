@@ -4,10 +4,11 @@ title: "Church Turing Thesis"
 topic: 08-logic-set-theory
 status: empirically-supported
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # The Church–Turing Thesis
@@ -117,22 +118,22 @@ For CT-physical the gap is sharper and empirical: exhibit or exclude a finite ph
 
 ## 9. Key References
 
-- **[Foundational]** Alonzo Church. *An Unsolvable Problem of Elementary Number Theory.* American Journal of Mathematics, 58(2):345–363, 1936.
-- **[Foundational]** Alan M. Turing. *On Computable Numbers, with an Application to the Entscheidungsproblem.* Proceedings of the London Mathematical Society, s2-42:230–265, 1937 (read 1936); correction s2-43:544–546, 1938.
+- **[Foundational]** Alonzo Church. *An Unsolvable Problem of Elementary Number Theory.* American Journal of Mathematics, 58(2):345–363, 1936. [DOI](https://doi.org/10.2307/2371045)
+- **[Foundational]** Alan M. Turing. *On Computable Numbers, with an Application to the Entscheidungsproblem.* Proceedings of the London Mathematical Society, s2-42:230–265, 1937 (read 1936); correction s2-43:544–546, 1938. [DOI](https://doi.org/10.1112/plms/s2-42.1.230)
 - **[Foundational]** Alan M. Turing. *Computability and $\lambda$-Definability.* Journal of Symbolic Logic, 2(4):153–163, 1937.
-- **[Foundational]** Stephen C. Kleene. *General Recursive Functions of Natural Numbers.* Mathematische Annalen, 112:727–742, 1936.
+- **[Foundational]** Stephen C. Kleene. *General Recursive Functions of Natural Numbers.* Mathematische Annalen, 112:727–742, 1936. [DOI](https://doi.org/10.1007/bf01565439)
 - **[Foundational]** Stephen C. Kleene. *Introduction to Metamathematics.* North-Holland, 1952.
-- **[Foundational]** Emil L. Post. *Formal Reductions of the General Combinatorial Decision Problem.* American Journal of Mathematics, 65(2):197–215, 1943.
+- **[Foundational]** Emil L. Post. *Formal Reductions of the General Combinatorial Decision Problem.* American Journal of Mathematics, 65(2):197–215, 1943. [DOI](https://doi.org/10.2307/2371809)
 - **[Key theorem]** Robin Gandy. *Church's Thesis and Principles for Mechanisms.* In *The Kleene Symposium*, North-Holland, 1980, pp. 123–148.
-- **[SOTA]** Nachum Dershowitz and Yuri Gurevich. *A Natural Axiomatization of Computability and Proof of Church's Thesis.* Bulletin of Symbolic Logic, 14(3):299–350, 2008.
-- **[SOTA]** Yuri Gurevich. *Sequential Abstract-State Machines Capture Sequential Algorithms.* ACM Transactions on Computational Logic, 1(1):77–111, 2000.
-- **[SOTA]** Olivier Bournez, Daniel S. Graça, Amaury Pouly. *Polynomial Time Corresponds to Solutions of Polynomial Ordinary Differential Equations of Polynomial Length.* Journal of the ACM, 64(6):38, 2017.
-- **[SOTA]** Joel D. Hamkins and Andy Lewis. *Infinite Time Turing Machines.* Journal of Symbolic Logic, 65(2):567–604, 2000.
+- **[SOTA]** Nachum Dershowitz and Yuri Gurevich. *A Natural Axiomatization of Computability and Proof of Church's Thesis.* Bulletin of Symbolic Logic, 14(3):299–350, 2008. [DOI](https://doi.org/10.2178/bsl/1231081370)
+- **[SOTA]** Yuri Gurevich. *Sequential Abstract-State Machines Capture Sequential Algorithms.* ACM Transactions on Computational Logic, 1(1):77–111, 2000. [DOI](https://doi.org/10.1145/343369.343384)
+- **[SOTA]** Olivier Bournez, Daniel S. Graça, Amaury Pouly. *Polynomial Time Corresponds to Solutions of Polynomial Ordinary Differential Equations of Polynomial Length.* Journal of the ACM, 64(6):38, 2017. [DOI](https://doi.org/10.1145/3127496)
+- **[SOTA]** Joel D. Hamkins and Andy Lewis. *Infinite Time Turing Machines.* Journal of Symbolic Logic, 65(2):567–604, 2000. [DOI](https://doi.org/10.2307/2586556)
 - **[SOTA]** Peter W. Shor. *Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer.* SIAM Journal on Computing, 26(5):1484–1509, 1997.
-- **[SOTA]** David Deutsch. *Quantum Theory, the Church–Turing Principle and the Universal Quantum Computer.* Proceedings of the Royal Society of London A, 400:97–117, 1985.
-- **[Survey]** Robert I. Soare. *Computability and Recursion.* Bulletin of Symbolic Logic, 2(3):284–321, 1996.
-- **[Survey]** Wilfried Sieg. *Church Without Dogma: Axioms for Computability.* In *New Computational Paradigms*, Springer, 2008, pp. 139–152.
-- **[Survey]** B. Jack Copeland. *The Church–Turing Thesis.* Stanford Encyclopedia of Philosophy (revised edition).
+- **[SOTA]** David Deutsch. *Quantum Theory, the Church–Turing Principle and the Universal Quantum Computer.* Proceedings of the Royal Society of London A, 400:97–117, 1985. [DOI](https://doi.org/10.1098/rspa.1985.0070)
+- **[Survey]** Robert I. Soare. *Computability and Recursion.* Bulletin of Symbolic Logic, 2(3):284–321, 1996. [DOI](https://doi.org/10.2307/420992)
+- **[Survey]** Wilfried Sieg. *Church Without Dogma: Axioms for Computability.* In *New Computational Paradigms*, Springer, 2008, pp. 139–152. [DOI](https://doi.org/10.1007/978-0-387-68546-5_7)
+- **[Survey]** B. Jack Copeland. *The Church–Turing Thesis.* Stanford Encyclopedia of Philosophy (revised edition). [DOI](https://doi.org/10.14704/nq.2004.2.2.40)
 - **[Survey]** Odifreddi, Piergiorgio. *Classical Recursion Theory.* North-Holland, 1989.
 - **[Book]** Robert I. Soare. *Turing Computability: Theory and Applications.* Springer, 2016.
 

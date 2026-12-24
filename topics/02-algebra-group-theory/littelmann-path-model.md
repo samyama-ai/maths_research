@@ -4,10 +4,11 @@ title: "Littelmann Path Model"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Littelmann Path Model
@@ -81,12 +82,14 @@ Section 4's theorems hold exactly on the symmetrizable, characteristic-zero, int
 2. **Canonical vs. crystal.** The path model gives the crystal $B(\lambda)$; lifting it to an explicit basis of $V(\lambda)$ with positive structure constants (Lusztig positivity) is open outside symmetric type.
 3. **Level zero / semi-infinite.** For quantum affine $U_q'(\widehat{\mathfrak g})$, uniform path models for *all* Kirillov–Reshetikhin crystals $B^{r,s}$ exist only conditional on the existence of $B^{r,s}$ itself, which is open for several non-simply-laced/twisted $(r,s)$ *(frontier — verify)*.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Quantum and semi-infinite LS paths.** Lenart, Naito, Sagaki, Schilling, Shimozono continue the program identifying quantum LS paths with semi-infinite Lakshmibai–Seshadri paths and with specializations of Macdonald polynomials at $t=0$; connections to Chevalley formulas in the $K$-theory of semi-infinite flag manifolds (Kato, Naito, Sagaki) are the most active front *(frontier — verify)*.
 - **Buildings and galleries.** Gaussent, Littelmann (Köln), Ciubotaru/Schwer, and Hitzelberger's school study Hecke-path and gallery models over local fields, including affine Deligne–Lusztig varieties.
 - **Categorification.** Khovanov–Lauda–Rouquier algebra module categories give a second uniform "model"; comparing crystal structures on simple KLR modules with LS paths for arbitrary symmetrizable type is ongoing (Kleshchev, Lauda, Tingley).
 - **Beyond Kac–Moody.** Path/gallery combinatorics for Borcherds–Kac–Moody algebras and for hyperbolic types with imaginary root data; also Kashiwara–Kim–Oh–Park style crystal combinatorics for quiver Hecke superalgebras.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Fujita et al. (2025) on *Newton–Okounkov polytopes of Schubert varieties arising from cluster structures* ([DOI](https://doi.org/10.1090/btran/231)).
 
 ## 8. Future Work
 
@@ -110,7 +113,8 @@ Section 4's theorems hold exactly on the symmetrizable, characteristic-zero, int
 - **[SOTA / Recent]** S. Naito, D. Sagaki. *Path model for a level-zero extremal weight module over a quantum affine algebra.* International Mathematics Research Notices **2003**, no. 32, 1731–1754.
 - **[SOTA / Recent]** M. Kapovich, J. J. Millson. *A path model for geodesics in Euclidean buildings and its applications to representation theory.* Groups, Geometry, and Dynamics **2** (2008), 405–480. [DOI](https://doi.org/10.4171/ggd/46)
 - **[Survey]** D. Bump, A. Schilling. *Crystal Bases: Representations and Combinatorics.* World Scientific, 2017.
-- **[Survey]** S. Kumar. *Kac–Moody Groups, their Flag Varieties and Representation Theory.* Progress in Mathematics 204, Birkhäuser, 2002.
+- **[Survey]** S. Kumar. *Kac–Moody Groups, their Flag Varieties and Representation Theory.* Progress in Mathematics 204, Birkhäuser, 2002. [DOI](https://doi.org/10.1007/978-1-4612-0105-2)
+- **[SOTA]** Naoki Fujita, Hironori Oya. *Newton–Okounkov polytopes of Schubert varieties arising from cluster structures.* 2025. — [DOI](https://doi.org/10.1090/btran/231)
 
 ## 10. Worked Example / Concrete Special Case
 

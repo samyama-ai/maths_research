@@ -4,10 +4,11 @@ title: "Bouchet's 6-Flow Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bouchet's 6-Flow Conjecture
@@ -113,21 +114,21 @@ Bridging the connectivity gap is the second front: extending Xu–Zhang from $\l
 ## 9. Key References
 
 - **[Foundational]** A. Bouchet. *Nowhere-zero integral flows on a bidirected graph.* Journal of Combinatorial Theory, Series B, 34(3):279–292, 1983.
-- **[Foundational]** T. Zaslavsky. *Signed graphs.* Discrete Applied Mathematics, 4(1):47–74, 1982.
+- **[Foundational]** T. Zaslavsky. *Signed graphs.* Discrete Applied Mathematics, 4(1):47–74, 1982. [DOI](https://doi.org/10.1016/0166-218x(82)90033-6)
 - **[Foundational]** P. D. Seymour. *Nowhere-zero 6-flows.* Journal of Combinatorial Theory, Series B, 30(2):130–135, 1981.
-- **[Milestone]** A. Khelladi. *Nowhere-zero integral chains and flows in bidirected graphs.* Journal of Combinatorial Theory, Series B, 43(1):95–115, 1987.
+- **[Milestone]** A. Khelladi. *Nowhere-zero integral chains and flows in bidirected graphs.* Journal of Combinatorial Theory, Series B, 43(1):95–115, 1987. [DOI](https://doi.org/10.1016/0095-8956(87)90032-3)
 - **[Milestone]** O. Zýka. *Nowhere-zero 30-flow on bidirected graphs.* KAM Series 87-26, Charles University, Prague, 1987.
-- **[Milestone]** R. Xu and C.-Q. Zhang. *On flows in bidirected graphs.* Discrete Mathematics, 299(1–3):335–343, 2005.
+- **[Milestone]** R. Xu and C.-Q. Zhang. *On flows in bidirected graphs.* Discrete Mathematics, 299(1–3):335–343, 2005. [DOI](https://doi.org/10.1016/j.disc.2004.06.023)
 - **[SOTA]** M. DeVos. *Flows on bidirected graphs.* arXiv:1310.8406, 2013.
 - **[SOTA / Recent]** E. Rollová, M. Schubert, E. Steffen. *Signed graphs with two negative edges.* The Electronic Journal of Combinatorics, 25(1):#P1.9, 2018.
 - **[SOTA / Recent]** Y. Wu, D. Ye, W. Zang, C.-Q. Zhang. *Nowhere-zero 3-flow in signed graphs.* SIAM Journal on Discrete Mathematics, 28(3):1628–1637, 2014.
-- **[Recent]** E. Máčajová and M. Škoviera. *Remarks on nowhere-zero flows in signed cubic graphs.* Discrete Mathematics, 338(5):809–815, 2015.
-- **[Recent]** E. Máčajová and M. Škoviera. *Nowhere-zero flows on signed eulerian graphs.* SIAM Journal on Discrete Mathematics, 31(3):1937–1952, 2017.
-- **[Recent]** M. Schubert and E. Steffen. *Nowhere-zero flows on signed regular graphs.* European Journal of Combinatorics, 48:34–47, 2015.
-- **[Structure]** A. Raspaud and X. Zhu. *Circular flow on signed graphs.* Journal of Combinatorial Theory, Series B, 101(6):464–479, 2011.
-- **[Counting]** M. Beck and T. Zaslavsky. *The number of nowhere-zero flows on graphs and signed graphs.* Journal of Combinatorial Theory, Series B, 96(6):901–918, 2006.
-- **[Survey]** C.-Q. Zhang. *Circuit Double Cover of Graphs.* London Mathematical Society Lecture Note Series 399, Cambridge University Press, 2012.
-- **[Survey]** T. Zaslavsky. *A Mathematical Bibliography of Signed and Gain Graphs and Allied Areas.* Electronic Journal of Combinatorics, Dynamic Survey DS8 (updated editions).
+- **[Recent]** E. Máčajová and M. Škoviera. *Remarks on nowhere-zero flows in signed cubic graphs.* Discrete Mathematics, 338(5):809–815, 2015. [DOI](https://doi.org/10.1016/j.disc.2014.12.018)
+- **[Recent]** E. Máčajová and M. Škoviera. *Nowhere-zero flows on signed eulerian graphs.* SIAM Journal on Discrete Mathematics, 31(3):1937–1952, 2017. [DOI](https://doi.org/10.1137/16m1080586)
+- **[Recent]** M. Schubert and E. Steffen. *Nowhere-zero flows on signed regular graphs.* European Journal of Combinatorics, 48:34–47, 2015. [DOI](https://doi.org/10.1016/j.ejc.2015.02.007)
+- **[Structure]** A. Raspaud and X. Zhu. *Circular flow on signed graphs.* Journal of Combinatorial Theory, Series B, 101(6):464–479, 2011. [DOI](https://doi.org/10.1016/j.jctb.2011.02.007)
+- **[Counting]** M. Beck and T. Zaslavsky. *The number of nowhere-zero flows on graphs and signed graphs.* Journal of Combinatorial Theory, Series B, 96(6):901–918, 2006. [DOI](https://doi.org/10.1016/j.jctb.2006.02.011)
+- **[Survey]** C.-Q. Zhang. *Circuit Double Cover of Graphs.* London Mathematical Society Lecture Note Series 399, Cambridge University Press, 2012. [DOI](https://doi.org/10.1017/cbo9780511863158)
+- **[Survey]** T. Zaslavsky. *A Mathematical Bibliography of Signed and Gain Graphs and Allied Areas.* Electronic Journal of Combinatorics, Dynamic Survey DS8 (updated editions). [DOI](https://doi.org/10.37236/29)
 
 ## 10. Worked Example / Concrete Special Case
 

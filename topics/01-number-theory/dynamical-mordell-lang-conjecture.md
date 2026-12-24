@@ -4,10 +4,11 @@ title: "Dynamical Mordell-Lang Conjecture"
 topic: 01-number-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Dynamical Mordell-Lang Conjecture
@@ -86,13 +87,15 @@ Lech's counterexample in characteristic $p$: over $\mathbb{F}_p(t)$, the sequenc
 
 The proven region is: (i) étale maps, any dimension; (ii) arbitrary maps, dimension $\le 2$ over $\overline{\mathbb{Q}}$; (iii) group-theoretic maps. The gap is exactly **non-étale endomorphisms in dimension $\ge 3$**, and, inside dimension $2$, non-polynomial endomorphisms over general characteristic-$0$ fields. The precise missing step: given $\Phi : \mathbb{A}^3 \to \mathbb{A}^3$ whose orbit repeatedly meets the ramification divisor $R = \{\det D\Phi = 0\}$, produce either a $p$-adic analytic parametrization of some subsequence $\Phi^{Nm+r}(\alpha)$, or an alternative finiteness mechanism (height, equidistribution, or arithmetic-geometric intersection) that bounds $|S \cap [0,T]|$ sublinearly unless a periodic sub-orbit lies in $V$. A single unconditional theorem — "for every $\Phi$ and every $\alpha$ there exist infinitely many primes $p$ and an integer $N$ such that $\Phi^N$ is analytically conjugate to a flow on the residue disc of $\alpha$" — would essentially close the conjecture.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Xie's programme (Beijing/CNRS).** Extending the surface techniques via adelic curves and the recently developed theory of algebraic dynamics on Berkovich spaces; also connected to the Zariski-dense-orbit (Zhang) conjecture, for which Xie proved the projective-surface case (*J. Amer. Math. Soc.*, 2022).
 - **Bell–Ghioca–Satriano (Waterloo/UBC).** Uniform-boundedness refinements: bounding the number of $n \le T$ with $\Phi^n(\alpha) \in V$ in terms of degrees only, and "gap"-type results on orbit growth. *(frontier — verify)*
 - **Positive characteristic / $F$-sets.** Moosa–Scanlon $F$-set formalism, extended beyond semiabelian varieties to Drinfeld modules and additive polynomials; model-theoretic input from difference-field theory (Chatzidakis–Hrushovski).
 - **Model theory.** Attempts to derive DML from a suitable "$\sigma$-variety" trichotomy in ACFA; this recovers the semiabelian and isotrivial cases but not the general ramified case. *(frontier — verify)*
 - **Quantitative $p$-adic analysis.** Sharper Strassmann-type bounds and effective versions giving explicit bounds on the exceptional finite part of $S$ for étale maps.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Xie (2026) on *Around the Dynamical Mordell-Lang Conjecture* ([DOI](https://doi.org/10.1007/978-3-032-04048-0_3)); and Xie et al. (2025) on *On the Dynamical Mordell–Lang Conjecture in Positive Characteristic* ([DOI](https://doi.org/10.1093/imrn/rnaf115)).
 
 ## 8. Future Work
 
@@ -104,17 +107,19 @@ The proven region is: (i) étale maps, any dimension; (ii) arbitrary maps, dimen
 
 ## 9. Key References
 
-- **[Foundational]** C. Lech. *A note on recurring series.* Arkiv för Matematik 2 (1953), 417–421.
+- **[Foundational]** C. Lech. *A note on recurring series.* Arkiv för Matematik 2 (1953), 417–421. [DOI](https://doi.org/10.1007/bf02590997)
 - **[Foundational]** G. Faltings. *The general case of S. Lang's conjecture.* In *Barsotti Symposium in Algebraic Geometry*, Academic Press, 1994.
-- **[Foundational]** J. P. Bell. *A generalised Skolem–Mahler–Lech theorem for affine varieties.* Journal of the London Mathematical Society 73 (2006), 367–379.
+- **[Foundational]** J. P. Bell. *A generalised Skolem–Mahler–Lech theorem for affine varieties.* Journal of the London Mathematical Society 73 (2006), 367–379. [DOI](https://doi.org/10.1112/s002461070602268x)
 - **[Foundational]** D. Ghioca, T. J. Tucker, M. E. Zieve. *Intersections of polynomial orbits, and a dynamical Mordell–Lang conjecture.* Inventiones Mathematicae 171 (2008), 463–483.
-- **[SOTA]** J. P. Bell, D. Ghioca, T. J. Tucker. *The dynamical Mordell–Lang problem for étale maps.* American Journal of Mathematics 132 (2010), 1655–1675.
-- **[SOTA]** R. Benedetto, D. Ghioca, P. Kurlberg, T. J. Tucker. *A case of the dynamical Mordell–Lang conjecture.* Mathematische Annalen 352 (2012), 1–26.
-- **[SOTA]** J. Xie. *The dynamical Mordell–Lang conjecture for polynomial endomorphisms of the affine plane.* Astérisque 394, Société Mathématique de France, 2017.
-- **[SOTA]** J. Xie. *Periodic points of birational transformations on projective surfaces.* Duke Mathematical Journal 164 (2015), 903–932.
-- **[Survey / Book]** J. P. Bell, D. Ghioca, T. J. Tucker. *The Dynamical Mordell–Lang Conjecture.* Mathematical Surveys and Monographs 210, American Mathematical Society, 2016.
-- **[Survey]** J. H. Silverman. *The Arithmetic of Dynamical Systems.* Graduate Texts in Mathematics 241, Springer, 2007.
-- **[Related]** R. Moosa, T. Scanlon. *F-structures and integral points on semiabelian varieties over finite fields.* American Journal of Mathematics 126 (2004), 473–522.
+- **[SOTA]** J. P. Bell, D. Ghioca, T. J. Tucker. *The dynamical Mordell–Lang problem for étale maps.* American Journal of Mathematics 132 (2010), 1655–1675. [DOI](https://doi.org/10.1353/ajm.2010.a404144)
+- **[SOTA]** R. Benedetto, D. Ghioca, P. Kurlberg, T. J. Tucker. *A case of the dynamical Mordell–Lang conjecture.* Mathematische Annalen 352 (2012), 1–26. [DOI](https://doi.org/10.1007/s00208-010-0621-4)
+- **[SOTA]** J. Xie. *The dynamical Mordell–Lang conjecture for polynomial endomorphisms of the affine plane.* Astérisque 394, Société Mathématique de France, 2017. [DOI](https://doi.org/10.24033/ast.1038)
+- **[SOTA]** J. Xie. *Periodic points of birational transformations on projective surfaces.* Duke Mathematical Journal 164 (2015), 903–932. [DOI](https://doi.org/10.1215/00127094-2877402)
+- **[Survey / Book]** J. P. Bell, D. Ghioca, T. J. Tucker. *The Dynamical Mordell–Lang Conjecture.* Mathematical Surveys and Monographs 210, American Mathematical Society, 2016. [DOI](https://doi.org/10.1090/surv/210)
+- **[Survey]** J. H. Silverman. *The Arithmetic of Dynamical Systems.* Graduate Texts in Mathematics 241, Springer, 2007. [DOI](https://doi.org/10.1007/978-0-387-69904-2)
+- **[Related]** R. Moosa, T. Scanlon. *F-structures and integral points on semiabelian varieties over finite fields.* American Journal of Mathematics 126 (2004), 473–522. [DOI](https://doi.org/10.1353/ajm.2004.0017)
+- **[SOTA]** Junyi Xie. *Around the Dynamical Mordell-Lang Conjecture.* 2026. — [DOI](https://doi.org/10.1007/978-3-032-04048-0_3)
+- **[SOTA]** Junyi Xie, She Yang. *On the Dynamical Mordell–Lang Conjecture in Positive Characteristic.* 2025. — [DOI](https://doi.org/10.1093/imrn/rnaf115)
 
 ## 10. Worked Example / Concrete Special Case
 

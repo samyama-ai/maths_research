@@ -4,10 +4,11 @@ title: "Nadirashvili's Conjecture"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Nadirashvili's Conjecture
@@ -91,13 +92,15 @@ Open, and the precise barrier:
 2. **From $\lambda^{\alpha}$, $\alpha>1/2$, to $\lambda^{1/2}$.** The gap is the loss $\alpha(n)-\tfrac12 > 0$ produced by Logunov's cube counting; closing it requires an upper bound on nodal measure that is *linear* in the doubling index at every scale, not merely polynomially controlled.
 3. **From non-effective to sharp.** Extract an explicit $c(n)$ and prove rigidity: equality iff $u$ is linear.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 * **Rough-coefficient nodal geometry.** Groups around Naber and Valtorta (Northwestern; Milan) push quantitative stratification and Minkowski estimates for critical sets of $\operatorname{div}(A\nabla u)=0$; the lower-bound direction with Lipschitz $A$ is the announced target. *(frontier — verify)*
 * **Harmonic-measure / Remez methods.** Logunov, Malinnikova and collaborators continue the combinatorial programme; the survey *Review of Yau's conjecture on zero sets of Laplace eigenfunctions* remains the reference blueprint and lists the Lipschitz-coefficient extension as Problem 1.
 * **Two-dimensional sharp upper bounds.** Work by Logunov, Malinnikova, Nadirashvili and Nazarov on Dirichlet eigenfunctions in planar domains aims at $\lambda^{3/4}$-type bounds being sharp or improvable for specific boundary geometry. *(frontier — verify)*
 * **Uniform rectifiability route.** Tolsa, Puliatti and coauthors (Barcelona) study nodal/singular sets of elliptic measures with Dini or Hölder coefficients; a Remez inequality in that category would be immediately relevant. *(frontier — verify)*
 * **Numerics.** Direct computation is of limited value: any attempted counterexample must have unbounded doubling index, so finite-degree harmonic polynomials always satisfy the bound with room to spare.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Decio (2024) on *Hausdorff measure bounds for nodal sets of Steklov eigenfunctions* ([DOI](https://doi.org/10.2140/apde.2024.17.1237)); and Logunov et al. (2024) on *Almost sharp lower bound for the nodal volume of harmonic functions* ([DOI](https://doi.org/10.1002/cpa.22207)).
 
 ## 8. Future Work
 
@@ -121,6 +124,8 @@ Open, and the precise barrier:
 - **[Related]** R.-T. Dong. *Nodal sets of eigenfunctions on Riemann surfaces.* Journal of Differential Geometry 36 (1992), 493–506. [DOI](https://doi.org/10.4310/jdg/1214448750)
 - **[Survey]** A. Logunov, E. Malinnikova. *Review of Yau's conjecture on zero sets of Laplace eigenfunctions.* Current Developments in Mathematics 2018, International Press, 2020. [DOI](https://doi.org/10.4310/cdm.2018.v2018.n1.a4)
 - **[Survey]** Q. Han, F.-H. Lin. *Nodal Sets of Solutions of Elliptic Differential Equations.* Book manuscript, 2007 (widely circulated lecture notes).
+- **[SOTA]** Stefano Decio. *Hausdorff measure bounds for nodal sets of Steklov eigenfunctions.* 2024. — [DOI](https://doi.org/10.2140/apde.2024.17.1237)
+- **[SOTA]** Alexander Logunov, Lakshmi Priya M. E., Andrea Sartori. *Almost sharp lower bound for the nodal volume of harmonic functions.* 2024. — [DOI](https://doi.org/10.1002/cpa.22207)
 
 ## 10. Worked Example / Concrete Special Case
 

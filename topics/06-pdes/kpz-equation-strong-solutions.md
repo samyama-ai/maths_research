@@ -4,10 +4,11 @@ title: "KPZ Equation Strong Solutions"
 topic: 06-pdes
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # KPZ Equation Strong Solutions
@@ -90,13 +91,15 @@ In $d=1$ there is no gap: the problem in Section 1 is a theorem. The frontier ha
 - **Between weak and strong coupling in $d\ge3$.** Proven: Gaussian fluctuations for $\lambda<\lambda_c$. Missing: existence of $\lambda_c<\infty$ as a genuine phase transition point with non-Gaussian behaviour above it.
 - **Between "the equation" and "the class".** In $d=1$ the fixed-point convergence (Quastel–Sarkar) is proven for KPZ and for exclusion; missing is a universality theorem covering non-integrable models with no exact solvability and no stationary measure known in closed form.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Regularity structures at scale.** Chandra, Hairer, and collaborators (Imperial College London, EPFL) continue extending the BPHZ black box to systems with gauge symmetry and to non-Gaussian noises; the analytic BPHZ theorem (Chandra–Hairer) is the operative tool.
 - **Energy solutions and non-integrable models.** Gubinelli, Perkowski (Bonn, FU Berlin), Gonçalves, Jara (Lisbon, IMPA) push the martingale-problem approach to systems without product-form invariant measures.
 - **Critical 2D.** Caravenna, Sun, Zygouras (Milan, NUS, Warwick) study the fine structure of the stochastic heat flow — its multifractal spectrum, its non-Gaussianity, its scaling limits. *(frontier — verify)* Claims of a full characterisation of the critical flow's law and of a matching non-existence result for the 2D height field circulate as preprints.
 - **KPZ fixed point universality.** Quastel, Remenik, Matetski, Virág, Dauvergne: extending convergence to the directed landscape beyond integrable models; Virág's "heat and the landscape" programme.
 - **Global well-posedness for generalised nonlinearities.** Work on $\partial_th=\partial_x^2h+F(\partial_xh)+\xi$ with non-quadratic $F$: local theory is standard, global theory is open because Cole–Hopf fails.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Tsai (2026) on *Stochastic heat flow by moments* ([DOI](https://doi.org/10.1090/jams/1099)); and Wu (2026) on *The KPZ equation and the directed landscape* ([DOI](https://doi.org/10.1214/25-aop1788)).
 
 ## 8. Future Work
 
@@ -108,20 +111,22 @@ In $d=1$ there is no gap: the problem in Section 1 is a theorem. The frontier ha
 
 ## 9. Key References
 
-- **[Foundational]** M. Kardar, G. Parisi, Y.-C. Zhang. *Dynamic Scaling of Growing Interfaces.* Physical Review Letters 56, 889–892, 1986.
-- **[Foundational]** L. Bertini, G. Giacomin. *Stochastic Burgers and KPZ equations from particle systems.* Communications in Mathematical Physics 183, 571–607, 1997.
-- **[Foundational]** M. Hairer. *Solving the KPZ equation.* Annals of Mathematics 178(2), 559–664, 2013.
-- **[Foundational]** M. Hairer. *A theory of regularity structures.* Inventiones Mathematicae 198(2), 269–504, 2014.
-- **[SOTA]** M. Gubinelli, P. Imkeller, N. Perkowski. *Paracontrolled distributions and singular PDEs.* Forum of Mathematics, Pi 3, e6, 2015.
-- **[SOTA]** M. Gubinelli, N. Perkowski. *Energy solutions of KPZ are unique.* Journal of the AMS 31(2), 427–471, 2018.
-- **[SOTA]** M. Hairer, J. Quastel. *A class of growth models rescaling to KPZ.* Forum of Mathematics, Pi 6, e3, 2018.
-- **[SOTA]** K. Matetski, J. Quastel, D. Remenik. *The KPZ fixed point.* Acta Mathematica 227(1), 115–203, 2021.
-- **[SOTA]** D. Dauvergne, J. Ortmann, B. Virág. *The directed landscape.* Acta Mathematica 229(2), 201–285, 2022.
-- **[SOTA]** F. Caravenna, R. Sun, N. Zygouras. *The critical 2d Stochastic Heat Flow.* Inventiones Mathematicae, 2024.
-- **[SOTA]** J. Quastel, S. Sarkar. *Convergence of exclusion processes and the KPZ equation to the KPZ fixed point.* Journal of the AMS 36, 251–289, 2023.
-- **[Survey]** I. Corwin. *The Kardar–Parisi–Zhang equation and universality class.* Random Matrices: Theory and Applications 1(1), 1130001, 2012.
-- **[Survey]** M. Gubinelli, N. Perkowski. *KPZ reloaded.* Communications in Mathematical Physics 349, 165–269, 2017.
+- **[Foundational]** M. Kardar, G. Parisi, Y.-C. Zhang. *Dynamic Scaling of Growing Interfaces.* Physical Review Letters 56, 889–892, 1986. [DOI](https://doi.org/10.1103/physrevlett.56.889)
+- **[Foundational]** L. Bertini, G. Giacomin. *Stochastic Burgers and KPZ equations from particle systems.* Communications in Mathematical Physics 183, 571–607, 1997. [DOI](https://doi.org/10.1007/s002200050044)
+- **[Foundational]** M. Hairer. *Solving the KPZ equation.* Annals of Mathematics 178(2), 559–664, 2013. [DOI](https://doi.org/10.1142/9789814449243_0037)
+- **[Foundational]** M. Hairer. *A theory of regularity structures.* Inventiones Mathematicae 198(2), 269–504, 2014. [DOI](https://doi.org/10.1007/s00222-014-0505-4)
+- **[SOTA]** M. Gubinelli, P. Imkeller, N. Perkowski. *Paracontrolled distributions and singular PDEs.* Forum of Mathematics, Pi 3, e6, 2015. [DOI](https://doi.org/10.1017/fmp.2015.2)
+- **[SOTA]** M. Gubinelli, N. Perkowski. *Energy solutions of KPZ are unique.* Journal of the AMS 31(2), 427–471, 2018. [DOI](https://doi.org/10.1090/jams/889)
+- **[SOTA]** M. Hairer, J. Quastel. *A class of growth models rescaling to KPZ.* Forum of Mathematics, Pi 6, e3, 2018. [DOI](https://doi.org/10.1017/fmp.2018.2)
+- **[SOTA]** K. Matetski, J. Quastel, D. Remenik. *The KPZ fixed point.* Acta Mathematica 227(1), 115–203, 2021. [DOI](https://doi.org/10.4310/acta.2021.v227.n1.a3)
+- **[SOTA]** D. Dauvergne, J. Ortmann, B. Virág. *The directed landscape.* Acta Mathematica 229(2), 201–285, 2022. [DOI](https://doi.org/10.4310/acta.2022.v229.n2.a1)
+- **[SOTA]** F. Caravenna, R. Sun, N. Zygouras. *The critical 2d Stochastic Heat Flow.* Inventiones Mathematicae, 2024. [DOI](https://doi.org/10.1007/s00222-023-01184-7)
+- **[SOTA]** J. Quastel, S. Sarkar. *Convergence of exclusion processes and the KPZ equation to the KPZ fixed point.* Journal of the AMS 36, 251–289, 2023. [DOI](https://doi.org/10.1090/jams/999)
+- **[Survey]** I. Corwin. *The Kardar–Parisi–Zhang equation and universality class.* Random Matrices: Theory and Applications 1(1), 1130001, 2012. [DOI](https://doi.org/10.1142/9789814449243_0007)
+- **[Survey]** M. Gubinelli, N. Perkowski. *KPZ reloaded.* Communications in Mathematical Physics 349, 165–269, 2017. [DOI](https://doi.org/10.1007/s00220-016-2788-3)
 - **[Book]** M. Hairer. *An Introduction to Stochastic PDEs.* Lecture notes, 2009 (arXiv:0907.4178).
+- **[SOTA]** Li‐Cheng Tsai. *Stochastic heat flow by moments.* 2026. — [DOI](https://doi.org/10.1090/jams/1099)
+- **[SOTA]** Xuan Wu. *The KPZ equation and the directed landscape.* 2026. — [DOI](https://doi.org/10.1214/25-aop1788)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Hayman Conjecture"
 topic: 05-analysis
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hayman Conjecture
@@ -96,12 +97,14 @@ For the conjecture as literally stated by Hayman there is **no gap**: $n\ge 3$ (
 2. **Difference analogue at small $n$.** For meromorphic finite-order $f$, thresholds of $n\ge 6$ (or $n\ge2$ for entire) are proved; the conjectured sharp threshold is $n \ge 2$ meromorphic and the case $n=1$, $f(z)f(z+c)-a$, is false in general (e.g. $f$ with $f(z)f(z+c)$ a Picard-exceptional pattern), so the exact boundary is unsettled.
 3. **Infinite order in the difference setting**, where the logarithmic-difference lemma is unavailable.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Normal families / Bloch's principle.** The Pang–Zalcman rescaling framework (Bar-Ilan; Fang's school in Nanjing/Shanghai) continues to be the tool of choice for sharpening $f^nf'$-type results to shared-value and small-function versions ($a$ replaced by $a(z)$ with $T(r,a)=S(r,f)$).
 - **Singularities of inverse functions.** Bergweiler (Kiel) and Eremenko (Purdue) developed the direct/logarithmic-singularity counting that gave the finite-order $n=1$ case; extensions target $f'-af^2$ for classes with controlled singular values (Speiser and Eremenko–Lyubich class $\mathcal{B}$). *(frontier — verify)*
 - **Difference and $q$-difference value distribution.** Groups around Korhonen (Eastern Finland), Laine, and several Chinese groups push thresholds for $f^n f(z+c)$, $f^n \Delta_c f$, and $q$-shifts downward; recent preprints claim $n \ge 2$ meromorphic under a deficiency assumption $\delta(\infty,f)>0$. *(frontier — verify)*
 - **Tropical and non-Archimedean analogues.** Nevanlinna theory over $p$-adic fields and tropical Nevanlinna theory (Halburd–Southall, Korhonen–Tohge) yield Hayman-type theorems where the counterexample structure is more rigid.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Huang et al. (2024) on *A note on Hayman’s problem* ([DOI](https://doi.org/10.4153/s000843952400095x)); and Bharti (2024) on *A NORMAL CRITERION CONCERNING SEQUENCE OF FUNCTIONS AND THEIR DIFFERENTIAL POLYNOMIALS* ([DOI](https://doi.org/10.15393/j3.art.2024.15810)).
 
 ## 8. Future Work
 
@@ -121,11 +124,13 @@ For the conjecture as literally stated by Hayman there is **no gap**: $n\ge 3$ (
 - **[SOTA]** H. Chen and M. Fang. *The value distribution of $f^n f'$.* Science in China Series A **38** (1995), 789–798.
 - **[Method]** L. Zalcman. *A heuristic principle in complex function theory.* American Mathematical Monthly **82** (1975), 813–817. [DOI](https://doi.org/10.1080/00029890.1975.11993942)
 - **[Survey]** L. Zalcman. *Normal families: new perspectives.* Bulletin of the American Mathematical Society **35** (1998), 215–230. [DOI](https://doi.org/10.1090/s0273-0979-98-00755-1)
-- **[Survey]** W. Bergweiler. *Bloch's principle.* Computational Methods and Function Theory **6** (2006), 77–108.
-- **[Method]** X. Pang and L. Zalcman. *Normal families and shared values.* Bulletin of the London Mathematical Society **32** (2000), 325–331.
+- **[Survey]** W. Bergweiler. *Bloch's principle.* Computational Methods and Function Theory **6** (2006), 77–108. [DOI](https://doi.org/10.1007/bf03321119)
+- **[Method]** X. Pang and L. Zalcman. *Normal families and shared values.* Bulletin of the London Mathematical Society **32** (2000), 325–331. [DOI](https://doi.org/10.1112/s002460939900644x)
 - **[Difference]** R. G. Halburd and R. J. Korhonen. *Difference analogue of the lemma on the logarithmic derivative with applications to difference equations.* Journal of Mathematical Analysis and Applications **314** (2006), 477–487. [DOI](https://doi.org/10.1016/j.jmaa.2005.04.010)
-- **[Difference]** I. Laine and C.-C. Yang. *Value distribution of difference polynomials.* Proceedings of the Japan Academy, Series A **83** (2007), 148–151.
-- **[Survey]** W. K. Hayman and E. F. Lingham. *Research Problems in Function Theory: Fiftieth Anniversary Edition.* Springer, 2019.
+- **[Difference]** I. Laine and C.-C. Yang. *Value distribution of difference polynomials.* Proceedings of the Japan Academy, Series A **83** (2007), 148–151. [DOI](https://doi.org/10.3792/pjaa.83.148)
+- **[Survey]** W. K. Hayman and E. F. Lingham. *Research Problems in Function Theory: Fiftieth Anniversary Edition.* Springer, 2019. [DOI](https://doi.org/10.1007/978-3-030-25165-9)
+- **[SOTA]** Jiaxing Huang, Yuefei Wang. *A note on Hayman’s problem.* 2024. — [DOI](https://doi.org/10.4153/s000843952400095x)
+- **[SOTA]** Nikhil Bharti. *A NORMAL CRITERION CONCERNING SEQUENCE OF FUNCTIONS AND THEIR DIFFERENTIAL POLYNOMIALS.* 2024. — [DOI](https://doi.org/10.15393/j3.art.2024.15810)
 
 ## 10. Worked Example / Concrete Special Case
 

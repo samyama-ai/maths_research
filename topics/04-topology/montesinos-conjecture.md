@@ -4,10 +4,11 @@ title: "Montesinos Conjecture"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Montesinos Conjecture
@@ -85,12 +86,14 @@ The gap is a *uniformity* gap. Every known positive proof supplies, for a specif
 
 Equivalently: prove that the class of universal knots is closed under the operations that generate all non-torus knots from $4_1$, or find the first non-universal hyperbolic knot.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Orbifold/arithmetic school (Madrid — UCM/UNED, continuing the Hilden–Lozano–Montesinos programme).** Classification of arithmetic 2-bridge knot and link orbifolds, and identification of which orbifold groups are universal. The working hypothesis is that universality of $\Gamma$ is generic among cocompact-by-cusped arithmetic Kleinian groups. *(frontier — verify)*
 - **Computational branched-cover search.** SnapPy/Regina-based enumeration of low-degree transitive representations $\pi_1(S^3\setminus K)\to S_n$ for $n\le 8$ and census manifolds, testing which census 3-manifolds arise over a fixed candidate knot. No systematic published census exists yet. *(frontier — verify)*
 - **Special-cube-complex methods.** Attempts to leverage virtual specialness to produce covers of $S^3\setminus K$ with prescribed peripheral behaviour, so that Fox completion realises a prescribed Dehn filling. The obstruction is control of the induced slopes. *(frontier — verify)*
 - **Quantitative universality.** Bounds relating the minimal covering degree $n(M,K)$ to $\|M\|$ (Gromov norm) and to the volume of $\mathcal{O}(K,n)$; universality with a computable degree function would be strictly stronger than the conjecture.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Blair et al. (2024) on *Note on three-fold branched covers of S 4* ([DOI](https://doi.org/10.5802/aif.3588)).
 
 ## 8. Future Work
 
@@ -106,14 +109,15 @@ Equivalently: prove that the class of universal knots is closed under the operat
 - **[Foundational]** H. M. Hilden. *Every closed orientable 3-manifold is a 3-fold branched covering space of $S^3$.* Bulletin of the American Mathematical Society 80 (1974), 1243–1244. [DOI](https://doi.org/10.1090/s0002-9904-1974-13699-2)
 - **[Foundational]** J. M. Montesinos. *A representation of closed orientable 3-manifolds as 3-fold branched coverings of $S^3$.* Bulletin of the American Mathematical Society 80 (1974), 845–846. [DOI](https://doi.org/10.1090/s0002-9904-1974-13535-4)
 - **[Foundational]** W. P. Thurston. *Universal links.* Preprint, Princeton University, 1982.
-- **[SOTA]** H. M. Hilden, M. T. Lozano, J. M. Montesinos. *Universal knots.* Bulletin of the American Mathematical Society (N.S.) 8 (1983), 449–450.
-- **[SOTA]** H. M. Hilden, M. T. Lozano, J. M. Montesinos. *On knots that are universal.* Topology 24 (1985), 499–504.
-- **[SOTA]** H. M. Hilden, M. T. Lozano, J. M. Montesinos. *Universal knots.* In *Knot Theory and Manifolds* (D. Rolfsen, ed.), Lecture Notes in Mathematics 1144, Springer, 1985, 25–59.
+- **[SOTA]** H. M. Hilden, M. T. Lozano, J. M. Montesinos. *Universal knots.* Bulletin of the American Mathematical Society (N.S.) 8 (1983), 449–450. [DOI](https://doi.org/10.1007/bfb0075011)
+- **[SOTA]** H. M. Hilden, M. T. Lozano, J. M. Montesinos. *On knots that are universal.* Topology 24 (1985), 499–504. [DOI](https://doi.org/10.1016/0040-9383(85)90019-9)
+- **[SOTA]** H. M. Hilden, M. T. Lozano, J. M. Montesinos. *Universal knots.* In *Knot Theory and Manifolds* (D. Rolfsen, ed.), Lecture Notes in Mathematics 1144, Springer, 1985, 25–59. [DOI](https://doi.org/10.1007/bfb0075011)
 - **[SOTA]** H. M. Hilden, M. T. Lozano, J. M. Montesinos. *On the Borromean orbifolds: geometry and arithmetic.* In *Topology '90*, de Gruyter, 1992, 133–167. [DOI](https://doi.org/10.1515/9783110857726.133)
 - **[Survey / Book]** J. M. Montesinos. *Classical Tessellations and Three-Manifolds.* Universitext, Springer-Verlag, 1987. [DOI](https://doi.org/10.1007/978-3-642-61572-6)
 - **[Survey]** J. M. Montesinos. *Representing 3-manifolds by a universal branching set.* Mathematical Proceedings of the Cambridge Philosophical Society 94 (1983), 109–123. [DOI](https://doi.org/10.1017/s0305004100060941)
 - **[Related, resolved]** M. K. Dąbkowski, J. H. Przytycki. *Burnside obstructions to the Montesinos–Nakanishi 3-move conjecture.* Geometry & Topology 6 (2002), 355–360. [DOI](https://doi.org/10.2140/gt.2002.6.355)
 - **[Context]** R. H. Fox. *Covering spaces with singularities.* In *Algebraic Geometry and Topology: A Symposium in Honor of S. Lefschetz*, Princeton University Press, 1957, 243–257. [DOI](https://doi.org/10.1515/9781400879915-019)
+- **[SOTA]** Ryan Blair, Patricia Cahn, et al.. *Note on three-fold branched covers of S 4.* 2024. — [DOI](https://doi.org/10.5802/aif.3588)
 
 ## 10. Worked Example / Concrete Special Case
 

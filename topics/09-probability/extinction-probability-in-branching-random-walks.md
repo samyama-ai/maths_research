@@ -4,10 +4,11 @@ title: "Extinction Probability in Branching Random Walks"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Extinction Probability in Branching Random Walks
@@ -93,13 +94,15 @@ Not proven, and the exact boundary:
 3. **Curved barriers.** For a barrier $-a n^{\alpha}$ with $\alpha \in (0,1)$, survival/extinction is governed by an integral test analogous to Kolmogorov's; only $\alpha = 1$ and $\alpha = 1/3$ (Faber–Krahn boundary) are understood.
 4. **Criticality on general graphs.** Whether $\lambda_s$-strong-local-survival can hold on some infinite graph is open outside the quasi-transitive class.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Genealogy at criticality.** The Berestycki–Berestycki–Schweinsberg programme (Oxford, Cambridge, UC San Diego) — the Bolthausen–Sznitman coalescent limit for BBM with absorption — is being pushed to lattice BRW and to multitype systems. *(frontier — verify)*
 - **$N$-particle systems.** The $N$-BBM / $N$-BRW selection model of Brunet–Derrida, with rigorous work by Bérard–Gouéré, Maillard, and Schweinsberg, treats extinction as a finite-$N$ metastability question; the $\pi^2/(\log N)^2$ speed correction is the finite-$N$ mirror of the $\pi/\sqrt{2\varepsilon}$ survival exponent.
 - **Random environment.** BRW in i.i.d. random environment (Comets–Popov; Mallein–Miłoś) has phase transitions in which the quenched and annealed extinction probabilities differ; sharp near-critical asymptotics are open. *(frontier — verify)*
 - **Graph BRW.** Bertacchi–Zucca and collaborators (Milano-Bicocca, Politecnico di Milano) continue the classification of strong local survival on non-quasi-transitive and weighted graphs.
 - **Multitype and non-lattice extensions.** Mallein and Mallein–Miłoś extend the $\tfrac32\log n$ and barrier results to time-inhomogeneous and multitype BRW, where the critical barrier becomes concave rather than linear.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Grama et al. (2025) on *The extremal position of a branching random walk on the general linear group* ([DOI](https://doi.org/10.1214/24-aihp1486)); and Tourniaire (2024) on *A branching particle system as a model of semipushed fronts* ([DOI](https://doi.org/10.1214/24-aop1691)).
 
 ## 8. Future Work
 
@@ -111,22 +114,24 @@ Not proven, and the exact boundary:
 
 ## 9. Key References
 
-- **[Foundational]** J. F. C. Kingman. *The first birth problem for an age-dependent branching process.* Annals of Probability 3 (1975), 790–801.
+- **[Foundational]** J. F. C. Kingman. *The first birth problem for an age-dependent branching process.* Annals of Probability 3 (1975), 790–801. [DOI](https://doi.org/10.1214/aop/1176996266)
 - **[Foundational]** J. D. Biggins. *The first- and last-birth problems for a multitype age-dependent branching process.* Advances in Applied Probability 8 (1976), 446–459.
-- **[Foundational]** H. Kesten. *Branching Brownian motion with absorption.* Stochastic Processes and their Applications 7 (1978), 9–47.
-- **[Foundational]** J. Neveu. *Multiplicative martingales for spatial branching processes.* In *Seminar on Stochastic Processes 1987*, Birkhäuser, 1988.
-- **[Structural]** J. D. Biggins, A. E. Kyprianou. *Fixed points of the smoothing transform: the boundary case.* Electronic Journal of Probability 10 (2005), 609–631.
-- **[SOTA]** Y. Hu, Z. Shi. *Minimal position and critical martingale convergence in branching random walks, and directed polymers on disordered trees.* Annals of Probability 37 (2009), 742–789.
+- **[Foundational]** H. Kesten. *Branching Brownian motion with absorption.* Stochastic Processes and their Applications 7 (1978), 9–47. [DOI](https://doi.org/10.1016/0304-4149(78)90035-2)
+- **[Foundational]** J. Neveu. *Multiplicative martingales for spatial branching processes.* In *Seminar on Stochastic Processes 1987*, Birkhäuser, 1988. [DOI](https://doi.org/10.1007/978-1-4684-0550-7_10)
+- **[Structural]** J. D. Biggins, A. E. Kyprianou. *Fixed points of the smoothing transform: the boundary case.* Electronic Journal of Probability 10 (2005), 609–631. [DOI](https://doi.org/10.1214/ejp.v10-255)
+- **[SOTA]** Y. Hu, Z. Shi. *Minimal position and critical martingale convergence in branching random walks, and directed polymers on disordered trees.* Annals of Probability 37 (2009), 742–789. [DOI](https://doi.org/10.1214/08-aop419)
 - **[SOTA]** N. Gantert, Y. Hu, Z. Shi. *Asymptotics for the survival probability in a killed branching random walk.* Annales de l'Institut Henri Poincaré (B) 47 (2011), 111–129.
-- **[SOTA]** E. Aïdékon. *Tail asymptotics for the total progeny of the critical killed branching random walk.* Electronic Communications in Probability 15 (2010), 522–533.
-- **[SOTA]** J. Berestycki, N. Berestycki, J. Schweinsberg. *Survival of near-critical branching Brownian motion.* Journal of Statistical Physics 143 (2011), 833–854.
-- **[SOTA]** J. Berestycki, N. Berestycki, J. Schweinsberg. *The genealogy of branching Brownian motion with absorption.* Annals of Probability 41 (2013), 527–618.
+- **[SOTA]** E. Aïdékon. *Tail asymptotics for the total progeny of the critical killed branching random walk.* Electronic Communications in Probability 15 (2010), 522–533. [DOI](https://doi.org/10.1214/ecp.v15-1583)
+- **[SOTA]** J. Berestycki, N. Berestycki, J. Schweinsberg. *Survival of near-critical branching Brownian motion.* Journal of Statistical Physics 143 (2011), 833–854. [DOI](https://doi.org/10.1007/s10955-011-0224-9)
+- **[SOTA]** J. Berestycki, N. Berestycki, J. Schweinsberg. *The genealogy of branching Brownian motion with absorption.* Annals of Probability 41 (2013), 527–618. [DOI](https://doi.org/10.1214/11-aop728)
 - **[SOTA]** E. Aïdékon. *Convergence in law of the minimum of a branching random walk.* Annals of Probability 41 (2013), 1362–1426.
-- **[Graphs]** D. Bertacchi, F. Zucca. *Critical behaviors and critical values of branching random walks on multigraphs.* Journal of Applied Probability 45 (2008), 481–497.
-- **[Graphs]** D. Bertacchi, F. Zucca. *Strong local survival of branching random walks is not monotone.* Advances in Applied Probability 46 (2014), 400–421.
-- **[Graphs]** T. M. Liggett. *Branching random walks and contact processes on homogeneous trees.* Probability Theory and Related Fields 106 (1996), 495–519.
-- **[Survey]** Z. Shi. *Branching Random Walks.* École d'Été de Probabilités de Saint-Flour XLII (2012), Lecture Notes in Mathematics 2151, Springer, 2015.
-- **[Survey]** D. Bertacchi, F. Zucca. *Recent results on branching random walks.* In *Statistical Mechanics and Random Walks: Principles, Processes and Applications*, Nova Science Publishers, 2012.
+- **[Graphs]** D. Bertacchi, F. Zucca. *Critical behaviors and critical values of branching random walks on multigraphs.* Journal of Applied Probability 45 (2008), 481–497. [DOI](https://doi.org/10.1017/s002190020000437x)
+- **[Graphs]** D. Bertacchi, F. Zucca. *Strong local survival of branching random walks is not monotone.* Advances in Applied Probability 46 (2014), 400–421. [DOI](https://doi.org/10.1239/aap/1401369700)
+- **[Graphs]** T. M. Liggett. *Branching random walks and contact processes on homogeneous trees.* Probability Theory and Related Fields 106 (1996), 495–519. [DOI](https://doi.org/10.1007/s004400050073)
+- **[Survey]** Z. Shi. *Branching Random Walks.* École d'Été de Probabilités de Saint-Flour XLII (2012), Lecture Notes in Mathematics 2151, Springer, 2015. [DOI](https://doi.org/10.1007/978-3-319-25372-5)
+- **[Survey]** D. Bertacchi, F. Zucca. *Recent results on branching random walks.* In *Statistical Mechanics and Random Walks: Principles, Processes and Applications*, Nova Science Publishers, 2012. [arXiv:1104.5085](https://arxiv.org/abs/1104.5085)
+- **[SOTA]** Ion G. Grama, Sebastian Mentemeier, Hui Xiao. *The extremal position of a branching random walk on the general linear group.* 2025. — [DOI](https://doi.org/10.1214/24-aihp1486)
+- **[SOTA]** Julie Tourniaire. *A branching particle system as a model of semipushed fronts.* 2024. — [DOI](https://doi.org/10.1214/24-aop1691)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Mixing Time of Adjacent Transposition Walks on Trees"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Mixing Time of Adjacent Transposition Walks on Trees
@@ -107,18 +108,18 @@ Missing: (a) removal of one $\log n$ from the upper bound, i.e. a comparison the
 ## 9. Key References
 
 - **[Foundational]** Diaconis, P. and Shahshahani, M. *Generating a random permutation with random transpositions.* Z. Wahrscheinlichkeitstheorie verw. Gebiete **57** (1981), 159–179.
-- **[Foundational]** Flatto, L., Odlyzko, A. M. and Wales, D. B. *Random shuffles and group representations.* Annals of Probability **13** (1985), 154–178.
-- **[Foundational]** Diaconis, P. *Group Representations in Probability and Statistics.* IMS Lecture Notes–Monograph Series 11, 1988.
-- **[Foundational]** Handjani, S. and Jungreis, D. *Rate of convergence for shuffling cards by transpositions.* Journal of Theoretical Probability **9** (1996), 983–993.
-- **[Foundational]** Diaconis, P. and Saloff-Coste, L. *Comparison theorems for reversible Markov chains.* Annals of Applied Probability **3** (1993), 696–730.
-- **[SOTA]** Wilson, D. B. *Mixing times of lozenge tiling and card shuffling Markov chains.* Annals of Applied Probability **14** (2004), 274–325.
-- **[SOTA]** Caputo, P., Liggett, T. M. and Richthammer, T. *Proof of Aldous' spectral gap conjecture.* Journal of the American Mathematical Society **23** (2010), 831–851.
-- **[SOTA]** Oliveira, R. I. *Mixing of the symmetric exclusion process in terms of the corresponding single-particle random walk.* Annals of Probability **41** (2013), 871–913.
+- **[Foundational]** Flatto, L., Odlyzko, A. M. and Wales, D. B. *Random shuffles and group representations.* Annals of Probability **13** (1985), 154–178. [DOI](https://doi.org/10.1214/aop/1176993073)
+- **[Foundational]** Diaconis, P. *Group Representations in Probability and Statistics.* IMS Lecture Notes–Monograph Series 11, 1988. [DOI](https://doi.org/10.1214/lnms/1215467407)
+- **[Foundational]** Handjani, S. and Jungreis, D. *Rate of convergence for shuffling cards by transpositions.* Journal of Theoretical Probability **9** (1996), 983–993. [DOI](https://doi.org/10.1007/bf02214260)
+- **[Foundational]** Diaconis, P. and Saloff-Coste, L. *Comparison theorems for reversible Markov chains.* Annals of Applied Probability **3** (1993), 696–730. [DOI](https://doi.org/10.1214/aoap/1177005359)
+- **[SOTA]** Wilson, D. B. *Mixing times of lozenge tiling and card shuffling Markov chains.* Annals of Applied Probability **14** (2004), 274–325. [DOI](https://doi.org/10.1214/aoap/1075828054)
+- **[SOTA]** Caputo, P., Liggett, T. M. and Richthammer, T. *Proof of Aldous' spectral gap conjecture.* Journal of the American Mathematical Society **23** (2010), 831–851. [DOI](https://doi.org/10.1090/s0894-0347-10-00659-4)
+- **[SOTA]** Oliveira, R. I. *Mixing of the symmetric exclusion process in terms of the corresponding single-particle random walk.* Annals of Probability **41** (2013), 871–913. [DOI](https://doi.org/10.1214/11-aop714)
 - **[SOTA]** Lacoin, H. *Mixing time and cutoff for the adjacent transposition shuffle and the simple exclusion process.* Annals of Probability **44** (2016), 1426–1487.
-- **[SOTA]** Hermon, J. and Pymar, R. *The exclusion process mixes (almost) faster than independent particles.* Annals of Probability **48** (2020), 3077–3123.
-- **[Related]** Alon, G. and Kozma, G. *The probability of long cycles in interchange processes.* Duke Mathematical Journal **162** (2013), 1567–1585.
-- **[Survey]** Levin, D. A. and Peres, Y. *Markov Chains and Mixing Times*, 2nd edition. American Mathematical Society, 2017.
-- **[Survey]** Morris, B. *The mixing time for simple exclusion.* Annals of Applied Probability **16** (2006), 615–635.
+- **[SOTA]** Hermon, J. and Pymar, R. *The exclusion process mixes (almost) faster than independent particles.* Annals of Probability **48** (2020), 3077–3123. [DOI](https://doi.org/10.1214/20-aop1455)
+- **[Related]** Alon, G. and Kozma, G. *The probability of long cycles in interchange processes.* Duke Mathematical Journal **162** (2013), 1567–1585. [DOI](https://doi.org/10.1215/00127094-2266018)
+- **[Survey]** Levin, D. A. and Peres, Y. *Markov Chains and Mixing Times*, 2nd edition. American Mathematical Society, 2017. [DOI](https://doi.org/10.1090/mbk/107)
+- **[Survey]** Morris, B. *The mixing time for simple exclusion.* Annals of Applied Probability **16** (2006), 615–635. [DOI](https://doi.org/10.1214/105051605000000728)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Bourgain Slicing Problem"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bourgain Slicing Problem
@@ -105,13 +106,15 @@ The remaining gap after the resolution is **quantitative**:
 2. **Extremal body.** It is still unproven that the regular simplex maximizes $L_K$ in each dimension, and that the cube minimizes among symmetric bodies.
 3. **KLS conjecture.** $\psi_n\le C$ remains open; the best bound is $\psi_n\lesssim\sqrt{\log n}$ (Klartag 2023). Slicing was implied by KLS, not conversely, so KLS is strictly harder and survives.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Constant-chasing.** Several groups are optimizing the Guan–Klartag–Lehec pipeline to extract a small explicit $C$; reported values in the low single digits circulate in preprints *(frontier — verify)*.
 - **KLS via Guan's estimate.** The central question is whether the same heat-flow Hessian bound can be iterated to remove the last $\sqrt{\log n}$ in the Cheeger constant (Klartag and Lehec; Chen; Lee–Vempala; Jambulapati) *(frontier — verify)*.
 - **Structural consequences.** Boundedness of $L_n$ upgrades many conditional theorems to unconditional ones: isomorphic Busemann–Petty, random-matrix covariance estimation for log-concave samples, and volume-distribution results in the Brazitikos–Giannopoulos–Valettas–Vritsiou program.
 - **Institutions.** Weizmann Institute (Klartag), Université Côte d'Azur / IUF (Lehec), Duke (Chen), Georgia Tech (Vempala), Athens (Giannopoulos), Tel Aviv, Technion.
 - **Algorithmic side.** Improved sampling and volume-computation guarantees for convex bodies follow from any KLS progress; this keeps theoretical CS engaged.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Klartag et al. (2025) on *Isoperimetric inequalities in high-dimensional convex sets* ([DOI](https://doi.org/10.1090/bull/1869)); and Lee et al. (2024) on *Eldan's stochastic localization and the KLS conjecture: Isoperimetry, concentration and mixing* ([DOI](https://doi.org/10.4007/annals.2024.199.3.2)).
 
 ## 8. Future Work
 
@@ -124,11 +127,11 @@ The remaining gap after the resolution is **quantitative**:
 ## 9. Key References
 
 - **[Foundational]** J. Bourgain. *On high-dimensional maximal functions associated to convex bodies.* American Journal of Mathematics 108 (1986), 1467–1476. [DOI](https://doi.org/10.2307/2374532)
-- **[Foundational]** J. Bourgain. *On the distribution of polynomials on high-dimensional convex sets.* In: Geometric Aspects of Functional Analysis (GAFA Seminar 1989–90), Lecture Notes in Math. 1469, Springer, 1991, 127–137.
+- **[Foundational]** J. Bourgain. *On the distribution of polynomials on high-dimensional convex sets.* In: Geometric Aspects of Functional Analysis (GAFA Seminar 1989–90), Lecture Notes in Math. 1469, Springer, 1991, 127–137. [DOI](https://doi.org/10.1007/bfb0089219)
 - **[Foundational]** K. Ball. *Logarithmically concave functions and sections of convex sets in $\mathbb{R}^n$.* Studia Mathematica 88 (1988), 69–84. [DOI](https://doi.org/10.4064/sm-88-1-69-84)
 - **[Foundational]** K. Ball. *Cube slicing in $\mathbb{R}^n$.* Proceedings of the AMS 97 (1986), 465–473.
 - **[Foundational]** D. Hensley. *Slicing convex bodies — bounds for slice area in terms of the body's covariance.* Proceedings of the AMS 79 (1980), 619–625. [DOI](https://doi.org/10.2307/2042510)
-- **[Foundational]** V. Milman, A. Pajor. *Isotropic position and inertia ellipsoids and zonoids of the unit ball of a normed $n$-dimensional space.* GAFA Seminar 1987–88, Lecture Notes in Math. 1376, Springer, 1989, 64–104.
+- **[Foundational]** V. Milman, A. Pajor. *Isotropic position and inertia ellipsoids and zonoids of the unit ball of a normed $n$-dimensional space.* GAFA Seminar 1987–88, Lecture Notes in Math. 1376, Springer, 1989, 64–104. [DOI](https://doi.org/10.1007/bfb0090049)
 - **[Foundational]** R. Kannan, L. Lovász, M. Simonovits. *Isoperimetric problems for convex bodies and a localization lemma.* Discrete & Computational Geometry 13 (1995), 541–559. [DOI](https://doi.org/10.1007/bf02574061)
 - **[SOTA]** B. Klartag. *On convex perturbations with a bounded isotropic constant.* Geometric and Functional Analysis 16 (2006), 1274–1290. [DOI](https://doi.org/10.1007/s00039-006-0588-1)
 - **[SOTA]** B. Klartag, G. Kozma. *On the hyperplane conjecture for random convex sets.* Israel Journal of Mathematics 170 (2009), 253–268. [DOI](https://doi.org/10.1007/s11856-009-0028-7)
@@ -141,6 +144,8 @@ The remaining gap after the resolution is **quantitative**:
 - **[SOTA / Resolution]** Q. Guan. *A note on Bourgain's slicing problem.* arXiv:2412.09075, 2024.
 - **[SOTA / Resolution]** B. Klartag, J. Lehec. *Affirmative Resolution of Bourgain's Slicing Problem using Guan's Bound.* arXiv:2412.15044, 2024. [DOI](https://doi.org/10.1007/s00039-025-00718-w)
 - **[Survey]** S. Brazitikos, A. Giannopoulos, P. Valettas, B.-H. Vritsiou. *Geometry of Isotropic Convex Bodies.* Mathematical Surveys and Monographs 196, American Mathematical Society, 2014. [DOI](https://doi.org/10.1090/surv/196)
+- **[SOTA]** Bo’az Klartag, Joseph Lehec. *Isoperimetric inequalities in high-dimensional convex sets.* 2025. — [DOI](https://doi.org/10.1090/bull/1869)
+- **[SOTA]** Yin Tat Lee, Santosh Vempala. *Eldan's stochastic localization and the KLS conjecture: Isoperimetry, concentration and mixing.* 2024. — [DOI](https://doi.org/10.4007/annals.2024.199.3.2)
 
 ## 10. Worked Example / Concrete Special Case
 

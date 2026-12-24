@@ -4,10 +4,11 @@ title: "Ahlfors Measure Conjecture"
 topic: 05-analysis
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Ahlfors Measure Conjecture
@@ -94,12 +95,14 @@ is complete. The residual gaps are:
 2. **A direct proof.** No proof of the $n=2$ case avoids $3$-manifold topology. An analytic proof — from Poincaré series, quasiconformal deformation theory, or the Patterson–Sullivan density alone — is not known and would likely be the route to higher dimensions.
 3. **Quantitative form.** Even in $n=2$ there is no effective statement: given a generating set with bounded geometry, no bound is known on the scale at which $m(\Lambda \cap B(x,r))/m(B(x,r))$ becomes small in the measure-zero case.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Higher-dimensional Kleinian groups.** Groups around Kapovich, Potyagailo, and Kim study finitely generated subgroups of $\mathrm{Isom}(\mathbb{H}^4)$; the working expectation is that a counterexample to the $n \ge 3$ measure dichotomy, if it exists, will come from a Kleinian group with a wild end built from a non-finitely-presented finitely generated subgroup. *(frontier — verify)*
 - **Anosov and higher-rank analogues.** For Anosov representations into higher-rank Lie groups, the analogue of the dichotomy for limit sets in flag manifolds — zero or full Haar measure — is being studied via Patterson–Sullivan densities and the Lebesgue-vs-conformal-density comparison (work in the circle of Kapovich–Leeb–Porti, Sambarino, Pozzetti–Sambarino–Wienhard). *(frontier — verify)*
 - **Effective/quantitative geometry.** Groups at Michigan (Canary), Yale, Warwick and IHES continue to use tameness + the covering theorem as an input to classification and deformation-space problems rather than revisiting the measure statement itself.
 - **Random and infinitely generated groups.** For infinitely generated $\Gamma$ (where the conjecture is false), the structure of the set of possible values $m(\Lambda)/m(S^2) \in (0,1)$ is being probed by explicit constructions.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kim et al. (2024) on *Conformal measure rigidity for representations via self-joinings* ([DOI](https://doi.org/10.1016/j.aim.2024.109992)); and Haïssinsky et al. (2026) on *Quasi-Isometric Rigidity of Three-Manifold Groups* ([DOI](https://doi.org/10.56994/jamr.004.002.002)).
 
 ## 8. Future Work
 
@@ -120,9 +123,11 @@ is complete. The residual gaps are:
 - **[SOTA]** I. Agol. *Tameness of hyperbolic 3-manifolds.* arXiv:math/0405568, 2004.
 - **[SOTA]** D. Calegari and D. Gabai. *Shrinkwrapping and the taming of hyperbolic 3-manifolds.* Journal of the AMS **19** (2006), 385–446. [DOI](https://doi.org/10.1090/s0894-0347-05-00513-8)
 - **[SOTA]** C. J. Bishop and P. W. Jones. *Hausdorff dimension and Kleinian groups.* Acta Mathematica **179** (1997), 1–39. [DOI](https://doi.org/10.1007/bf02392718)
-- **[Survey]** R. D. Canary. *Marden's tameness conjecture: history and applications.* In *Geometry, Analysis and Topology of Discrete Groups*, ALM 6, International Press, 2008, 137–162.
+- **[Survey]** R. D. Canary. *Marden's tameness conjecture: history and applications.* In *Geometry, Analysis and Topology of Discrete Groups*, ALM 6, International Press, 2008, 137–162. [arXiv:1008.0118](https://arxiv.org/abs/1008.0118)
 - **[Book]** A. Marden. *Hyperbolic Manifolds: An Introduction in 2 and 3 Dimensions.* Cambridge University Press, 2016.
-- **[Book]** P. J. Nicholls. *The Ergodic Theory of Discrete Groups.* LMS Lecture Note Series 143, Cambridge University Press, 1989.
+- **[Book]** P. J. Nicholls. *The Ergodic Theory of Discrete Groups.* LMS Lecture Note Series 143, Cambridge University Press, 1989. [DOI](https://doi.org/10.1017/cbo9780511600678)
+- **[SOTA]** Dongryul M. Kim, Hee Oh. *Conformal measure rigidity for representations via self-joinings.* 2024. — [DOI](https://doi.org/10.1016/j.aim.2024.109992)
+- **[SOTA]** Peter Haïssinsky, Cyril Lecuire. *Quasi-Isometric Rigidity of Three-Manifold Groups.* 2026. — [DOI](https://doi.org/10.56994/jamr.004.002.002)
 
 ## 10. Worked Example / Concrete Special Case
 

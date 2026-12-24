@@ -4,10 +4,11 @@ title: "Erdos-Szemeredi Sum-Product Conjecture"
 topic: 01-number-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Erdős-Szemerédi Sum-Product Conjecture
@@ -70,13 +71,15 @@ The exact mathematical barrier is moving from bounding the exponent to $\approx 
 
 Current techniques successfully demonstrate that if a set $A$ has an extraordinarily small product set, its additive energy must be constrained, implying a larger sum set. The gap lies in capturing the *simultaneous* global behavior of the sets. There is currently no known mathematical invariant or technique that perfectly intertwines the additive structure (translates of elements) and multiplicative structure (dilates of elements) without losing immense amounts of information to geometric inequalities. 
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Active research on the sum-product phenomenon follows a few dominant tracks:
 - **Higher-Dimensional Incidence Bounds:** Researchers are working on applying Guth-Katz algebraic polynomial partitioning methods in $\mathbb{R}^3$ and $\mathbb{R}^4$ to bypass the planar limitations. 
 - **Graph Theoretic and Expansion Methods:** Examining the expansion properties of Cayley graphs over the affine group to yield sum-product bounds. 
 - **Variants in Other Rings:** Strong interest remains in establishing sharp bounds in $\mathbb{C}$, quaternions, and over matrices, where non-commutativity introduces different structural behaviors.
 - **Prime Fields:** Improving explicit exponents for the Bourgain-Katz-Tao theorem over $\mathbb{F}_p$, largely driven by groups centered around the University of Bristol and researchers in combinatorial number theory.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cushman (2026) on *A note on the sum-product problem and the convex sumset problem* ([DOI](https://doi.org/10.1016/j.jnt.2026.09.007)); and Orponen et al. (2026) on *Projections, Furstenberg sets, and the 𝐴𝐵𝐶 sum-product problem* ([DOI](https://doi.org/10.1090/jams/1073)).
 
 ## 8. Future Work
 
@@ -87,10 +90,12 @@ A major stepping stone suggested for future work is to unequivocally prove an ex
 ## 9. Key References
 
 - **[Foundational]** P. Erdős, E. Szemerédi. *On sums and products of integers.* Studies in Pure Mathematics, Birkhäuser, 1983. [DOI](https://doi.org/10.1007/978-3-0348-5438-2_19)
-- **[Foundational]** G. Elekes. *On the number of sums and products.* Acta Arithmetica, 1997.
+- **[Foundational]** G. Elekes. *On the number of sums and products.* Acta Arithmetica, 1997. [DOI](https://doi.org/10.4064/aa-81-4-365-367)
 - **[SOTA / Recent]** J. Solymosi. *Bounding multiplicative energy by the sumset.* Advances in Mathematics, 2009. [DOI](https://doi.org/10.1016/j.aim.2009.04.006)
 - **[SOTA / Recent]** M. Rudnev, S. Stevens. *An update on the sum-product problem.* Mathematical Proceedings of the Cambridge Philosophical Society, 2022. [DOI](https://doi.org/10.1017/s0305004121000633)
-- **[Survey]** T. Tao, V. Vu. *Additive Combinatorics.* Cambridge University Press, 2006.
+- **[Survey]** T. Tao, V. Vu. *Additive Combinatorics.* Cambridge University Press, 2006. [DOI](https://doi.org/10.1017/cbo9780511755149)
+- **[SOTA]** Adam Cushman. *A note on the sum-product problem and the convex sumset problem.* 2026. — [DOI](https://doi.org/10.1016/j.jnt.2026.09.007)
+- **[SOTA]** Tuomas Orponen, Pablo Shmerkin. *Projections, Furstenberg sets, and the 𝐴𝐵𝐶 sum-product problem.* 2026. — [DOI](https://doi.org/10.1090/jams/1073)
 
 ## 10. Worked Example / Concrete Special Case
 

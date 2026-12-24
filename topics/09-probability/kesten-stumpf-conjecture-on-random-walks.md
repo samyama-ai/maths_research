@@ -4,10 +4,11 @@ title: "Kesten-Stumpf Conjecture on Conditioned Random Walks"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kesten-Stumpf Conjecture on Conditioned Random Walks
@@ -96,13 +97,15 @@ The precise missing step is a **two-sided estimate that separates the "diffusive
 $$\mathbb{P}(\tau_x>n) \;\asymp\; V_{\text{trunc}}(x)\,n^{-p/2} \;+\; n\,\mathbb{P}\big(|X| > \sqrt{n},\; \text{jump lands deep in } K\big).$$
 The lower bound is straightforward (condition on one big jump); the **upper bound is the barrier**: it requires ruling out survival strategies built from many moderate jumps, which needs a maximal inequality for $u(S_{n\wedge\tau})$ valid without $p$-th moments. For (C), the gap is between "a positive harmonic function exists (Denisov–Wachtel construction)" and "the cone of positive harmonic functions is one-dimensional" without exponential moments.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Augsburg / Bielefeld (Wachtel and collaborators)** continue the program on harmonic functions for killed walks: alternative constructions, integrated random walks, and walks with dependent increments. Extensions to Markov-modulated and self-interacting walks are active. *(frontier — verify)*
 - **Tours / CNRS (Raschel and coauthors)** work on exact asymptotics for walks in cones via analytic combinatorics and boundary value problems, providing exactly solvable benchmarks against which conjectured constants $\varkappa$ can be tested.
 - **Heavy-tail school (Aachen/Munich/Moscow).** Big-jump principles for constrained functionals of random walks are being adapted to cone-exit problems; the "one big jump" description in Part (B) is the natural target. *(frontier — verify)*
 - **Martin boundary program (Ignatiouk-Robert and school).** Extension of boundary identification beyond Cramér-type assumptions, using $t$-Martin boundaries and Harnack inequalities at the boundary of cones. *(frontier — verify)*
 - **Numerical/simulation work.** Monte Carlo estimates of $\mathbb{P}(\tau>n)$ for Pareto-$\alpha$ increments in Weyl chambers ($p=3,6$) are consistent with the $n^{-\alpha/2}$ prediction of Part (B) for $2<\alpha<p$; no published proof matches it. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Costa et al. (2025) on *Passage-times for partially-homogeneous reflected random walks on the quadrant* ([DOI](https://doi.org/10.1214/25-ejp1313)).
 
 ## 8. Future Work
 
@@ -113,20 +116,21 @@ The lower bound is straightforward (condition on one big jump); the **upper boun
 
 ## 9. Key References
 
-- **[Foundational]** H. Kesten. *Ratio theorems for random walks II.* Journal d'Analyse Mathématique 11 (1963), 323–379.
+- **[Foundational]** H. Kesten. *Ratio theorems for random walks II.* Journal d'Analyse Mathématique 11 (1963), 323–379. [DOI](https://doi.org/10.1007/bf02789990)
 - **[Foundational]** F. Spitzer. *Principles of Random Walk.* 2nd ed., Springer, 1976.
 - **[Foundational]** J. Bertoin, R. A. Doney. *On conditioning a random walk to stay nonnegative.* Annals of Probability 22 (1994), 2152–2167.
-- **[SOTA]** D. Denisov, V. Wachtel. *Random walks in cones.* Annals of Probability 43 (2015), no. 3, 992–1044.
+- **[SOTA]** D. Denisov, V. Wachtel. *Random walks in cones.* Annals of Probability 43 (2015), no. 3, 992–1044. [DOI](https://doi.org/10.1214/13-aop867)
 - **[SOTA]** D. Denisov, V. Wachtel. *Alternative constructions of a harmonic function for a random walk in a cone.* Electronic Journal of Probability 24 (2019), paper no. 92.
-- **[SOTA]** J. Duraj, V. Wachtel. *Invariance principles for random walks in cones.* Stochastic Processes and their Applications 130 (2020), 3920–3942.
-- **[Recent]** J. Duraj. *Random walks in cones: the case of nonzero drift.* Stochastic Processes and their Applications 124 (2014), 1503–1518.
+- **[SOTA]** J. Duraj, V. Wachtel. *Invariance principles for random walks in cones.* Stochastic Processes and their Applications 130 (2020), 3920–3942. [DOI](https://doi.org/10.1016/j.spa.2019.11.004)
+- **[Recent]** J. Duraj. *Random walks in cones: the case of nonzero drift.* Stochastic Processes and their Applications 124 (2014), 1503–1518. [DOI](https://doi.org/10.1016/j.spa.2013.12.003)
 - **[Recent]** R. Garbit, K. Raschel. *On the exit time from a cone for random walks with drift.* Revista Matemática Iberoamericana 32 (2016), 511–532.
-- **[Recent]** V. A. Vatutin, V. Wachtel. *Local probabilities for random walks conditioned to stay positive.* Probability Theory and Related Fields 143 (2009), 177–217.
-- **[Recent]** F. Caravenna, L. Chaumont. *Invariance principles for random walks conditioned to stay positive.* Annales de l'IHP Probabilités et Statistiques 44 (2008), 170–190.
-- **[Recent]** P. Eichelsbacher, W. König. *Ordered random walks.* Electronic Journal of Probability 13 (2008), 1307–1336.
-- **[Survey]** G. Fayolle, R. Iasnogorodski, V. Malyshev. *Random Walks in the Quarter Plane: Algebraic Methods, Boundary Value Problems, Applications to Queueing Systems and Analytic Combinatorics.* 2nd ed., Springer, 2017.
-- **[Survey]** K. Raschel. *Random walks in the quarter plane, discrete harmonic functions and conformal mappings.* Stochastic Processes and their Applications 124 (2014), 3147–3178.
+- **[Recent]** V. A. Vatutin, V. Wachtel. *Local probabilities for random walks conditioned to stay positive.* Probability Theory and Related Fields 143 (2009), 177–217. [DOI](https://doi.org/10.1007/s00440-007-0124-8)
+- **[Recent]** F. Caravenna, L. Chaumont. *Invariance principles for random walks conditioned to stay positive.* Annales de l'IHP Probabilités et Statistiques 44 (2008), 170–190. [DOI](https://doi.org/10.1214/07-aihp119)
+- **[Recent]** P. Eichelsbacher, W. König. *Ordered random walks.* Electronic Journal of Probability 13 (2008), 1307–1336. [DOI](https://doi.org/10.1214/ejp.v13-539)
+- **[Survey]** G. Fayolle, R. Iasnogorodski, V. Malyshev. *Random Walks in the Quarter Plane: Algebraic Methods, Boundary Value Problems, Applications to Queueing Systems and Analytic Combinatorics.* 2nd ed., Springer, 2017. [DOI](https://doi.org/10.1007/978-3-319-50930-3)
+- **[Survey]** K. Raschel. *Random walks in the quarter plane, discrete harmonic functions and conformal mappings.* Stochastic Processes and their Applications 124 (2014), 3147–3178. [DOI](https://doi.org/10.1016/j.spa.2014.04.013)
 - **[Related]** I. Ignatiouk-Robert. *Martin boundary of a killed random walk on a half-space.* Journal of Theoretical Probability 21 (2008), 35–68.
+- **[SOTA]** Conrado da Costa, Mikhail V. Menshikov, Andrew R. Wade. *Passage-times for partially-homogeneous reflected random walks on the quadrant.* 2025. — [DOI](https://doi.org/10.1214/25-ejp1313)
 
 ## 10. Worked Example / Concrete Special Case
 

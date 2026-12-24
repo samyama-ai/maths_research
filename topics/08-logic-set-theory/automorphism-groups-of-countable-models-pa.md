@@ -4,10 +4,11 @@ title: "The Hartmanis–Stearns Style Problem for Nonstandard Models: Kaye's Que
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # The Hartmanis–Stearns Style Problem for Nonstandard Models: Kaye's Question
@@ -94,20 +95,20 @@ This is exactly SIP (or any weaker automatic-continuity statement) for $\mathrm{
 
 ## 9. Key References
 
-- **[Foundational]** R. Kaye. *Models of Peano Arithmetic.* Oxford Logic Guides 15, Oxford University Press, 1991.
-- **[Foundational]** R. Kaye, R. Kossak, H. Kotlarski. *Automorphisms of recursively saturated models of arithmetic.* Annals of Pure and Applied Logic 55 (1991), 67–99.
-- **[Foundational]** G. Wilmers. *Minimally saturated models.* In *Model Theory of Algebra and Arithmetic*, Lecture Notes in Mathematics 834, Springer, 1980, 370–380.
+- **[Foundational]** R. Kaye. *Models of Peano Arithmetic.* Oxford Logic Guides 15, Oxford University Press, 1991. [DOI](https://doi.org/10.1093/oso/9780198532132.001.0001)
+- **[Foundational]** R. Kaye, R. Kossak, H. Kotlarski. *Automorphisms of recursively saturated models of arithmetic.* Annals of Pure and Applied Logic 55 (1991), 67–99. [DOI](https://doi.org/10.1016/0168-0072(91)90098-7)
+- **[Foundational]** G. Wilmers. *Minimally saturated models.* In *Model Theory of Algebra and Arithmetic*, Lecture Notes in Mathematics 834, Springer, 1980, 370–380. [DOI](https://doi.org/10.1007/bfb0090175)
 - **[Foundational]** C. Smoryński. *Back-and-forth inside a recursively saturated model of arithmetic.* In *Logic Colloquium '80*, North-Holland, 1982.
-- **[SOTA]** R. Kossak, J. H. Schmerl. *The automorphism group of an arithmetically saturated model of Peano arithmetic.* Journal of the London Mathematical Society 52 (1995), 235–244.
+- **[SOTA]** R. Kossak, J. H. Schmerl. *The automorphism group of an arithmetically saturated model of Peano arithmetic.* Journal of the London Mathematical Society 52 (1995), 235–244. [DOI](https://doi.org/10.1112/jlms/52.2.235)
 - **[SOTA]** R. Kossak, H. Kotlarski, J. H. Schmerl. *On maximal subgroups of the automorphism group of a countable recursively saturated model of PA.* Annals of Pure and Applied Logic 65 (1993), 125–148.
-- **[SOTA]** J. H. Schmerl. *Automorphism groups of models of Peano arithmetic.* Journal of Symbolic Logic 67 (2002), 1249–1264.
-- **[SOTA]** R. Kossak, J. H. Schmerl. *Arithmetically saturated models of arithmetic.* Notre Dame Journal of Formal Logic 36 (1995), 531–546.
+- **[SOTA]** J. H. Schmerl. *Automorphism groups of models of Peano arithmetic.* Journal of Symbolic Logic 67 (2002), 1249–1264. [DOI](https://doi.org/10.2178/jsl/1190150283)
+- **[SOTA]** R. Kossak, J. H. Schmerl. *Arithmetically saturated models of arithmetic.* Notre Dame Journal of Formal Logic 36 (1995), 531–546. [DOI](https://doi.org/10.1305/ndjfl/1040136914)
 - **[SOTA]** A. Enayat. *Automorphisms of models of arithmetic: a unified view.* Annals of Pure and Applied Logic 145 (2007), 16–36.
-- **[Survey]** R. Kossak, J. H. Schmerl. *The Structure of Models of Peano Arithmetic.* Oxford Logic Guides 50, Oxford University Press, 2006.
-- **[Survey]** R. Kossak. *Four problems concerning recursively saturated models of arithmetic.* Notre Dame Journal of Formal Logic 36 (1995), 519–530.
+- **[Survey]** R. Kossak, J. H. Schmerl. *The Structure of Models of Peano Arithmetic.* Oxford Logic Guides 50, Oxford University Press, 2006. [DOI](https://doi.org/10.1093/acprof:oso/9780198568278.001.0001)
+- **[Survey]** R. Kossak. *Four problems concerning recursively saturated models of arithmetic.* Notre Dame Journal of Formal Logic 36 (1995), 519–530. [DOI](https://doi.org/10.1305/ndjfl/1040136913)
 - **[Context]** D. Lascar. *Autour de la propriété du petit indice.* Proceedings of the London Mathematical Society 62 (1991), 25–53.
 - **[Context]** W. Hodges, I. Hodkinson, D. Lascar, S. Shelah. *The small index property for $\omega$-stable $\omega$-categorical structures and for the random graph.* Journal of the London Mathematical Society 48 (1993), 204–218.
-- **[Context]** J. Hartmanis, R. E. Stearns. *On the computational complexity of algorithms.* Transactions of the American Mathematical Society 117 (1965), 285–306.
+- **[Context]** J. Hartmanis, R. E. Stearns. *On the computational complexity of algorithms.* Transactions of the American Mathematical Society 117 (1965), 285–306. [DOI](https://doi.org/10.1090/s0002-9947-1965-0170805-7)
 
 ## 10. Worked Example / Concrete Special Case
 

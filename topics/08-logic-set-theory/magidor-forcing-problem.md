@@ -4,10 +4,11 @@ title: "Magidor Forcing Problem"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Magidor Forcing Problem
@@ -85,12 +86,14 @@ Proven: classification and Mathias-style criteria for $o^{\vec U}(\kappa)$ **bel
 
 The precise step to cross: produce, for arbitrary $\vec U$, a **decomposition lemma** stating that every $X\subseteq\mathrm{Ord}$ in $V[C]$ satisfies $V[X]=V[C\restriction A]$ for some $A\in V[C]$ — equivalently, that no set in $V[C]$ codes "half" of the information carried by a single point of $C$ of high Mitchell rank. All existing proofs of this lemma use a rank-induction on $o^{\vec U}$ that requires the induction hypothesis at $\kappa$ itself, which is exactly what fails when $o^{\vec U}(\kappa)\ge\kappa$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Benhamou (Rutgers / Illinois–Chicago) and Gitik (Tel Aviv)** continue the intermediate-model program; extensions to *tree Prikry*, *Prikry with non-normal ultrafilters*, and the interaction with the Galvin property are the active line. *(frontier — verify)*
 - **Merimovich (Open University of Israel)** develops *supercompact extender-based Magidor–Radin forcing*, where the analogous classification is wide open; the extender-based setting is where SCH failures at $\aleph_{\omega_1}$ with large gaps are engineered.
 - **Ben-Neria, Hayut, Unger** and collaborators study which combinatorial principles (tree property, stationary reflection, Galvin's property) survive Magidor forcing — a proxy for how much structure the generic club carries. *(frontier — verify)*
 - **Descriptive/definability angle:** Mathias-style criteria are being recast as "genericity is a $\Sigma^0_2$-type condition over $\vec U$", connecting to the theory of ultrafilters on $\kappa$ and Tukey order. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Benhamou et al. (2026) on *Stationary reflection and the failure of SCH at ℵ_{𝜔₁}* ([DOI](https://doi.org/10.1090/tran/9801)); and Benhamou et al. (2024) on *Transferring compactness* ([DOI](https://doi.org/10.1112/jlms.12940)).
 
 ## 8. Future Work
 
@@ -102,20 +105,22 @@ The precise step to cross: produce, for arbitrary $\vec U$, a **decomposition le
 
 ## 9. Key References
 
-- **[Foundational]** Menachem Magidor. *Changing cofinality of cardinals.* Fundamenta Mathematicae 99 (1978), 61–71.
-- **[Foundational]** Menachem Magidor. *On the singular cardinals problem I.* Israel Journal of Mathematics 28 (1977), 1–31.
-- **[Foundational]** Menachem Magidor. *On the singular cardinals problem II.* Annals of Mathematics 106 (1977), 517–547.
-- **[Foundational]** William J. Mitchell. *Sets constructible from sequences of ultrafilters.* Journal of Symbolic Logic 39 (1974), 57–66.
-- **[Foundational]** Lon B. Radin. *Adding closed cofinal sequences to large cardinals.* Annals of Mathematical Logic 22 (1982), 243–261.
-- **[Foundational]** A. R. D. Mathias. *On sequences generic in the sense of Prikry.* Journal of the Australian Mathematical Society 15 (1973), 409–414.
-- **[Survey]** Moti Gitik. *Prikry-type forcings.* In: Handbook of Set Theory (M. Foreman, A. Kanamori, eds.), Springer, 2010, 1351–1447.
+- **[Foundational]** Menachem Magidor. *Changing cofinality of cardinals.* Fundamenta Mathematicae 99 (1978), 61–71. [DOI](https://doi.org/10.4064/fm-99-1-61-71)
+- **[Foundational]** Menachem Magidor. *On the singular cardinals problem I.* Israel Journal of Mathematics 28 (1977), 1–31. [DOI](https://doi.org/10.1007/bf02759779)
+- **[Foundational]** Menachem Magidor. *On the singular cardinals problem II.* Annals of Mathematics 106 (1977), 517–547. [DOI](https://doi.org/10.2307/1971065)
+- **[Foundational]** William J. Mitchell. *Sets constructible from sequences of ultrafilters.* Journal of Symbolic Logic 39 (1974), 57–66. [DOI](https://doi.org/10.2307/2272343)
+- **[Foundational]** Lon B. Radin. *Adding closed cofinal sequences to large cardinals.* Annals of Mathematical Logic 22 (1982), 243–261. [DOI](https://doi.org/10.1016/0003-4843(82)90023-7)
+- **[Foundational]** A. R. D. Mathias. *On sequences generic in the sense of Prikry.* Journal of the Australian Mathematical Society 15 (1973), 409–414. [DOI](https://doi.org/10.1017/s1446788700028755)
+- **[Survey]** Moti Gitik. *Prikry-type forcings.* In: Handbook of Set Theory (M. Foreman, A. Kanamori, eds.), Springer, 2010, 1351–1447. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_17)
 - **[Survey]** Akihiro Kanamori. *The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings.* 2nd ed., Springer, 2003.
-- **[SOTA / Recent]** Tom Benhamou, Moti Gitik. *Intermediate models of Magidor–Radin forcing — Part I.* Israel Journal of Mathematics 252 (2022), 47–94.
-- **[SOTA / Recent]** Tom Benhamou, Moti Gitik. *Intermediate models of Magidor–Radin forcing — Part II.* Annals of Pure and Applied Logic 173 (2022), 103107.
-- **[SOTA / Recent]** Tom Benhamou, Moti Gitik. *Sets in Prikry and Magidor generic extensions.* Annals of Pure and Applied Logic 172 (2021), 102926.
-- **[SOTA / Recent]** Carmi Merimovich. *Supercompact extender based Magidor–Radin forcing.* Annals of Pure and Applied Logic 168 (2017), 1571–1602.
+- **[SOTA / Recent]** Tom Benhamou, Moti Gitik. *Intermediate models of Magidor–Radin forcing — Part I.* Israel Journal of Mathematics 252 (2022), 47–94 — [DOI](https://doi.org/10.1016/j.apal.2022.103107)
+- **[SOTA / Recent]** Tom Benhamou, Moti Gitik. *Intermediate models of Magidor–Radin forcing — Part II.* Annals of Pure and Applied Logic 173 (2022), 103107 — [DOI](https://doi.org/10.1016/j.apal.2022.103107)
+- **[SOTA / Recent]** Tom Benhamou, Moti Gitik. *Sets in Prikry and Magidor generic extensions.* Annals of Pure and Applied Logic 172 (2021), 102926. [DOI](https://doi.org/10.1016/j.apal.2020.102926)
+- **[SOTA / Recent]** Carmi Merimovich. *Supercompact extender based Magidor–Radin forcing.* Annals of Pure and Applied Logic 168 (2017), 1571–1602. [DOI](https://doi.org/10.1016/j.apal.2017.02.006)
 - **[SOTA / Recent]** Gunter Fuchs. *A characterization of generalized Příkrý sequences.* Archive for Mathematical Logic 44 (2005), 935–971.
 - **[SOTA / Recent]** Peter Koepke, Karen Räsch, Philipp Schlicht. *A minimal Prikry-type forcing for singularizing a measurable cardinal.* Journal of Symbolic Logic 78 (2013), 85–100.
+- **[SOTA]** Tom Benhamou, Dima Sinapova. *Stationary reflection and the failure of SCH at ℵ_{𝜔₁}.* 2026. — [DOI](https://doi.org/10.1090/tran/9801)
+- **[SOTA]** Tom Benhamou, Jing Zhang. *Transferring compactness.* 2024. — [DOI](https://doi.org/10.1112/jlms.12940)
 
 ## 10. Worked Example / Concrete Special Case
 

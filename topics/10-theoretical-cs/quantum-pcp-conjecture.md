@@ -4,10 +4,11 @@ title: "Quantum PCP Conjecture"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Quantum PCP Conjecture
@@ -85,13 +86,15 @@ Conjectured: hardness at gap $\Omega(1)$ for a *single bounded-size* Hamiltonian
 
 The precise missing step is a **gap-amplification-preserving encoding**: a map $H \mapsto H'$, poly-time computable, with $H'$ $O(1)$-local on a bounded-degree graph, such that $\lambda_{\min}(H)=0 \Rightarrow \lambda_{\min}(H')=0$ and $\lambda_{\min}(H)\ge \delta \Rightarrow \lambda_{\min}(H') \ge \alpha$ for a fixed $\alpha$ independent of $\delta$. Equivalently, on the coding side: a family of $[[n,k,d]]$ **quantum locally testable codes with $k,d = \Theta(n)$, $O(1)$ locality and $\Omega(1)$ soundness**, plus a way to *compute* inside such codes. NLTS supplies only the "hard witness exists" half; it says nothing about hardness of *deciding*, as the qLDPC no-go result illustrates.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **qLTC program.** High-dimensional expanders and cubical/sheaf complexes are the leading route; Dinur–Lin–Vidick (FOCS 2024) construct qLTCs with improved soundness–distance trade-offs from expanding cubical complexes, still short of the $c^3$ regime *(frontier — verify)*. Groups: Weizmann (Dinur), Caltech/Weizmann (Vidick), TU Delft/Munich (Breuckmann), Bordeaux (Leverrier, Zémor).
 - **Sharpening the no-go frontier.** Anshu, Breuckmann and collaborators push polynomial-time energy estimators to broader qLDPC and expander-based families, mapping out which structures *cannot* witness qPCP *(frontier — verify)*.
 - **NLTS strengthenings.** Beyond constant depth: ruling out $\mathrm{polylog}$-depth, stabilizer, matrix-product and neural-network witnesses; each closes another candidate $\mathsf{NP}$ witness class.
 - **Games-to-Hamiltonians transfer.** Attempts to compile $\mathsf{MIP}^*$ soundness into single-system Hamiltonian hardness (via cryptographic compilation, Kalai–Lombardi–Vaikuntanathan-style) yield *computational* rather than information-theoretic hardness; whether this can give qPCP-like statements under $\mathsf{LWE}$ is actively debated.
 - **Physics side.** Consequences for the quantum PCP-vs-thermalization question: qPCP would imply local Hamiltonians whose low-temperature physics is computationally intractable to describe, tension with ETH-based expectations.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Abbas et al. (2024) on *Challenges and opportunities in quantum optimization* ([DOI](https://doi.org/10.1038/s42254-024-00770-9)).
 
 ## 8. Future Work
 
@@ -103,19 +106,20 @@ The precise missing step is a **gap-amplification-preserving encoding**: a map $
 
 ## 9. Key References
 
-- **[Foundational]** A. Yu. Kitaev, A. H. Shen, M. N. Vyalyi. *Classical and Quantum Computation.* Graduate Studies in Mathematics 47, American Mathematical Society, 2002.
+- **[Foundational]** A. Yu. Kitaev, A. H. Shen, M. N. Vyalyi. *Classical and Quantum Computation.* Graduate Studies in Mathematics 47, American Mathematical Society, 2002. [DOI](https://doi.org/10.1090/gsm/047)
 - **[Foundational]** S. Arora, S. Safra. *Probabilistic Checking of Proofs: A New Characterization of NP.* Journal of the ACM 45(1):70–122, 1998.
-- **[Foundational]** I. Dinur. *The PCP Theorem by Gap Amplification.* Journal of the ACM 54(3):12, 2007.
-- **[Survey]** D. Aharonov, I. Arad, T. Vidick. *Guest Column: The Quantum PCP Conjecture.* ACM SIGACT News 44(2):47–79, 2013.
-- **[Foundational]** D. Aharonov, I. Arad, Z. Landau, U. Vazirani. *The Detectability Lemma and Quantum Gap Amplification.* STOC 2009, pp. 417–426.
-- **[Structural]** M. H. Freedman, M. B. Hastings. *Quantum Systems on Non-$k$-Hyperfinite Complexes: A Generalization of Classical Statistical Mechanics on Expander Graphs.* Quantum Information & Computation 14(1–2):144–180, 2014.
-- **[SOTA]** A. Anshu, N. P. Breuckmann, C. Nirkhe. *NLTS Hamiltonians from Good Quantum Codes.* STOC 2023, pp. 1090–1096.
-- **[SOTA]** P. Panteleev, G. Kalachev. *Asymptotically Good Quantum and Locally Testable Classical LDPC Codes.* STOC 2022, pp. 375–388.
-- **[No-go]** F. G. S. L. Brandão, A. W. Harrow. *Product-State Approximations to Quantum States.* Communications in Mathematical Physics 342(1):47–80, 2016.
-- **[No-go]** S. Bravyi, M. Vyalyi. *Commutative Version of the Local Hamiltonian Problem and Common Eigenspace Problem.* Quantum Information & Computation 5(3):187–215, 2005.
-- **[Related]** Z. Ji, A. Natarajan, T. Vidick, J. Wright, H. Yuen. *MIP\* = RE.* Communications of the ACM 64(11):131–138, 2021.
-- **[Related]** L. Eldar, A. W. Harrow. *Local Hamiltonians Whose Ground States Are Hard to Approximate.* FOCS 2017, pp. 427–438.
-- **[Codes]** D. Aharonov, L. Eldar. *Quantum Locally Testable Codes.* SIAM Journal on Computing 44(5):1230–1262, 2015.
+- **[Foundational]** I. Dinur. *The PCP Theorem by Gap Amplification.* Journal of the ACM 54(3):12, 2007. [DOI](https://doi.org/10.1145/1236457.1236459)
+- **[Survey]** D. Aharonov, I. Arad, T. Vidick. *Guest Column: The Quantum PCP Conjecture.* ACM SIGACT News 44(2):47–79, 2013. [DOI](https://doi.org/10.1145/2491533.2491549)
+- **[Foundational]** D. Aharonov, I. Arad, Z. Landau, U. Vazirani. *The Detectability Lemma and Quantum Gap Amplification.* STOC 2009, pp. 417–426. [DOI](https://doi.org/10.1145/1536414.1536472)
+- **[Structural]** M. H. Freedman, M. B. Hastings. *Quantum Systems on Non-$k$-Hyperfinite Complexes: A Generalization of Classical Statistical Mechanics on Expander Graphs.* Quantum Information & Computation 14(1–2):144–180, 2014. [DOI](https://doi.org/10.26421/qic14.1-2-9)
+- **[SOTA]** A. Anshu, N. P. Breuckmann, C. Nirkhe. *NLTS Hamiltonians from Good Quantum Codes.* STOC 2023, pp. 1090–1096. [DOI](https://doi.org/10.1145/3564246.3585114)
+- **[SOTA]** P. Panteleev, G. Kalachev. *Asymptotically Good Quantum and Locally Testable Classical LDPC Codes.* STOC 2022, pp. 375–388. [DOI](https://doi.org/10.1145/3519935.3520017)
+- **[No-go]** F. G. S. L. Brandão, A. W. Harrow. *Product-State Approximations to Quantum States.* Communications in Mathematical Physics 342(1):47–80, 2016. [DOI](https://doi.org/10.1007/s00220-016-2575-1)
+- **[No-go]** S. Bravyi, M. Vyalyi. *Commutative Version of the Local Hamiltonian Problem and Common Eigenspace Problem.* Quantum Information & Computation 5(3):187–215, 2005. [DOI](https://doi.org/10.26421/qic5.3-2)
+- **[Related]** Z. Ji, A. Natarajan, T. Vidick, J. Wright, H. Yuen. *MIP\* = RE.* Communications of the ACM 64(11):131–138, 2021. [arXiv:2001.04383](https://arxiv.org/abs/2001.04383)
+- **[Related]** L. Eldar, A. W. Harrow. *Local Hamiltonians Whose Ground States Are Hard to Approximate.* FOCS 2017, pp. 427–438. [DOI](https://doi.org/10.1109/focs.2017.46)
+- **[Codes]** D. Aharonov, L. Eldar. *Quantum Locally Testable Codes.* SIAM Journal on Computing 44(5):1230–1262, 2015. [DOI](https://doi.org/10.1137/140975498)
+- **[SOTA]** Amira Abbas, Andris Ambainis, et al.. *Challenges and opportunities in quantum optimization.* 2024. — [DOI](https://doi.org/10.1038/s42254-024-00770-9)
 
 ## 10. Worked Example / Concrete Special Case
 

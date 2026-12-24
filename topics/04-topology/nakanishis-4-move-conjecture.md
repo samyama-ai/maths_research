@@ -4,10 +4,11 @@ title: "Nakanishi's 4-move Conjecture"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Nakanishi's 4-move Conjecture
@@ -99,7 +100,7 @@ The precise barrier is the passage from **3-strand to 4-strand tangle complexity
 
 ## 9. Key References
 
-- **[Foundational]** R. H. Fox. *Congruence classes of knots.* Osaka Mathematical Journal 10 (1958), 37–41.
+- **[Foundational]** R. H. Fox. *Congruence classes of knots.* Osaka Mathematical Journal 10 (1958), 37–41. [DOI](https://doi.org/10.18910/12853)
 - **[Foundational]** Y. Nakanishi. *On Fox's congruence classes of knots.* Osaka Journal of Mathematics 24 (1987), 217–225.
 - **[Foundational]** Y. Nakanishi. *On generalized unknotting operations.* Journal of Knot Theory and Its Ramifications 3 (1994), 197–209. [DOI](https://doi.org/10.1142/s0218216594000150)
 - **[Foundational]** H. S. M. Coxeter. *Factor groups of the braid group.* Proceedings of the Fourth Canadian Mathematical Congress, Banff 1957, 95–122.

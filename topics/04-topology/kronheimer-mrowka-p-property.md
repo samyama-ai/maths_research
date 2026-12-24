@@ -4,10 +4,11 @@ title: "Kronheimer-Mrowka P-property"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kronheimer-Mrowka P-property
@@ -84,13 +85,15 @@ Known SU(2)-cyclic examples exist and bound the possible theorem: $S^3_{5}(T_{2,
 
 Proven: irreducibility for all $|r| \le 2$. General target: a classification of SU(2)-cyclic slopes for arbitrary nontrivial $K$. The precise unbridged step is the passage from the surgery exact triangle at distance-$1$ slopes to *arbitrary* rational slopes. Concretely, one wants an instanton-theoretic invariant $\mathcal{I}(K,r)$ whose nonvanishing certifies an irreducible $SU(2)$ character and which is computable for all $r$, in the way $\widehat{HF}$ rank behaves under rational surgery. The Heegaard Floer surgery formula supplies exactly this bookkeeping but sees only abelian information; instanton theory sees $SU(2)$ but lacks the formula.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Instanton knot homology and detection** (Kronheimer–Mrowka; Baldwin–Sivek, Boston College / Imperial): $KHI$, $I^\natural$, and detection results for the trefoils, figure-eight, cinquefoil. The technology that proves detection is the same that constrains SU(2)-cyclic surgeries.
 - **Pillowcase / holonomy perturbation methods** (Sivek, Zentner, Hedden–Herald–Kirk): counting traceless $SU(2)$ representations of tangles via immersed curves in the pillowcase $\mathcal{P} = T^2/\pm 1$; used to bound the number of SU(2)-cyclic slopes of a nontrivial knot by a small constant. *(frontier — verify)*
 - **Instanton L-space program** (Baldwin–Sivek): conjecture that instanton L-spaces coincide with Heegaard Floer L-spaces and with non-left-orderable / no-taut-foliation manifolds; would tie SU(2)-cyclicity to the L-space conjecture. *(frontier — verify)*
 - **$SL(2,\mathbb{C})$ side** (Zentner, Regensburg): extending irreducibility from homology spheres to all rational homology spheres and to links.
 - **Property P for links** remains open in general; partial results via sutured instanton homology of links. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Baldwin et al. (2025) on *Floer homology and non-fibered knot detection* ([DOI](https://doi.org/10.1017/fmp.2024.28)); and Dowlin (2024) on *A Spectral Sequence from Khovanov Homology to Knot Floer Homology* ([DOI](https://doi.org/10.1090/jams/1039)).
 
 ## 8. Future Work
 
@@ -103,7 +106,7 @@ Proven: irreducibility for all $|r| \le 2$. General target: a classification of 
 ## 9. Key References
 
 - **[Foundational]** R. H. Bing and J. M. Martin. *Cubes with knotted holes.* Transactions of the AMS 155 (1971), 217–231. [DOI](https://doi.org/10.1090/s0002-9947-1971-0278287-4)
-- **[Foundational]** M. Culler, C. McA. Gordon, J. Luecke, P. B. Shalen. *Dehn surgery on knots.* Annals of Mathematics 125 (1987), 237–300.
+- **[Foundational]** M. Culler, C. McA. Gordon, J. Luecke, P. B. Shalen. *Dehn surgery on knots.* Annals of Mathematics 125 (1987), 237–300. [DOI](https://doi.org/10.2307/1971311)
 - **[Foundational]** C. McA. Gordon and J. Luecke. *Knots are determined by their complements.* Journal of the AMS 2 (1989), 371–415. [DOI](https://doi.org/10.1090/s0273-0979-1989-15706-6)
 - **[Foundational]** D. Gabai. *Foliations and the topology of 3-manifolds. II, III.* Journal of Differential Geometry 26 (1987), 461–478 and 479–536. [DOI](https://doi.org/10.4310/jdg/1214441488)
 - **[Foundational]** A. Floer. *Instanton homology and Dehn surgery.* In *The Floer Memorial Volume*, Birkhäuser, 1995, 77–97. [DOI](https://doi.org/10.1007/978-3-0348-9217-9_4)
@@ -118,6 +121,8 @@ Proven: irreducibility for all $|r| \le 2$. General target: a classification of 
 - **[Recent]** J. A. Baldwin and S. Sivek. *Khovanov homology detects the trefoils.* Duke Mathematical Journal 171 (2022), 885–956. [DOI](https://doi.org/10.1215/00127094-2021-0034)
 - **[Survey]** P. Ozsváth and Z. Szabó. *Holomorphic disks and genus bounds.* Geometry & Topology 8 (2004), 311–334. [DOI](https://doi.org/10.2140/gt.2004.8.311)
 - **[Survey]** S. Boyer. *Dehn surgery on knots.* In *Handbook of Geometric Topology*, North-Holland, 2002, 165–218. [DOI](https://doi.org/10.1016/b978-044482432-5/50005-6)
+- **[SOTA]** John A. Baldwin, Steven Sivek. *Floer homology and non-fibered knot detection.* 2025. — [DOI](https://doi.org/10.1017/fmp.2024.28)
+- **[SOTA]** Nathan Dowlin. *A Spectral Sequence from Khovanov Homology to Knot Floer Homology.* 2024. — [DOI](https://doi.org/10.1090/jams/1039)
 
 ## 10. Worked Example / Concrete Special Case
 

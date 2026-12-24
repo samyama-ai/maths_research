@@ -4,10 +4,11 @@ title: "The Elementary Equivalence Problem for Finitely Generated Nilpotent Grou
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # The Elementary Equivalence Problem for Finitely Generated Nilpotent Groups
@@ -116,15 +117,15 @@ Proven: $\equiv$ on f.g. nilpotent groups equals "$\cong$ after $\times\mathbb{Z
 - **[Foundational]** A. I. Mal'cev. *On a correspondence between rings and groups.* American Mathematical Society Translations, Series 2, vol. 45, 1965 (Russian original 1960).
 - **[Foundational]** B. Zilber. *An example of two elementarily equivalent but non-isomorphic finitely generated nilpotent groups of class 2.* Algebra and Logic 10 (1971), 173–188.
 - **[Foundational]** F. Grunewald, D. Segal. *Some general algorithms. I: Arithmetic groups.* Annals of Mathematics 112 (1980), 531–583.
-- **[Foundational]** R. B. Warfield, Jr. *Genus and cancellation for groups with finite commutator subgroup.* Journal of Pure and Applied Algebra 6 (1975), 125–132.
-- **[Key result]** F. Oger. *Cancellation and elementary equivalence of finitely generated finite-by-nilpotent groups.* Journal of the London Mathematical Society (2) 44 (1991), 173–183.
-- **[Key result]** F. Oger, G. Sabbagh. *Quasi-finitely axiomatizable nilpotent groups.* Journal of Mathematical Logic 6 (2006), 45–58.
-- **[Key result]** O. V. Belegradek. *The model theory of unitriangular groups.* Annals of Pure and Applied Logic 68 (1994), 225–261.
+- **[Foundational]** R. B. Warfield, Jr. *Genus and cancellation for groups with finite commutator subgroup.* Journal of Pure and Applied Algebra 6 (1975), 125–132. [DOI](https://doi.org/10.1016/0022-4049(75)90002-x)
+- **[Key result]** F. Oger. *Cancellation and elementary equivalence of finitely generated finite-by-nilpotent groups.* Journal of the London Mathematical Society (2) 44 (1991), 173–183. [DOI](https://doi.org/10.1112/jlms/s2-44.1.173)
+- **[Key result]** F. Oger, G. Sabbagh. *Quasi-finitely axiomatizable nilpotent groups.* Journal of Mathematical Logic 6 (2006), 45–58. [DOI](https://doi.org/10.1515/jgt.2006.005)
+- **[Key result]** O. V. Belegradek. *The model theory of unitriangular groups.* Annals of Pure and Applied Logic 68 (1994), 225–261. [DOI](https://doi.org/10.1016/0168-0072(94)90022-1)
 - **[SOTA / Recent]** A. Myasnikov, M. Sohrabi. *Groups elementarily equivalent to a free nilpotent group of finite rank.* Annals of Pure and Applied Logic 162 (2011), 916–933.
-- **[SOTA / Recent]** A. Nies. *Separating classes of groups by first-order sentences.* International Journal of Algebra and Computation 13 (2003), 287–302.
+- **[SOTA / Recent]** A. Nies. *Separating classes of groups by first-order sentences.* International Journal of Algebra and Computation 13 (2003), 287–302. [DOI](https://doi.org/10.1142/s0218196703001286)
 - **[Context]** G. A. Noskov. *On the elementary theory of a finitely generated almost solvable group.* Mathematics of the USSR–Izvestiya 22 (1984), 465–482.
-- **[Survey / Book]** D. Segal. *Polycyclic Groups.* Cambridge University Press, 1983.
-- **[Survey / Book]** W. Hodges. *Model Theory.* Cambridge University Press, 1993.
+- **[Survey / Book]** D. Segal. *Polycyclic Groups.* Cambridge University Press, 1983. [DOI](https://doi.org/10.1017/cbo9780511565953)
+- **[Survey / Book]** W. Hodges. *Model Theory.* Cambridge University Press, 1993. [DOI](https://doi.org/10.1017/cbo9780511551574)
 
 ## 10. Worked Example / Concrete Special Case
 

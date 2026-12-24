@@ -4,10 +4,11 @@ title: "Infinitude of Regular Primes"
 topic: 01-number-theory
 status: empirically-supported
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Infinitude of Regular Primes
@@ -84,7 +85,7 @@ Leading number theorists have suggested several intermediate milestones:
 - **[Foundational]** Kummer, E. E. *Allgemeiner Beweis des Fermat'schen Satzes, dass die Gleichung $x^\lambda + y^\lambda = z^\lambda$ durch ganze Zahlen unlösbar ist...* Journal für die reine und angewandte Mathematik, 1850.
 - **[Foundational]** Jensen, K. L. *Om talteoretiske Egenskaber ved de Bernoulliske Tal.* Nyt Tidsskrift for Matematik B, 1915.
 - **[Foundational]** Siegel, C. L. *Zu zwei Bemerkungen Kummers.* Nachrichten der Akademie der Wissenschaften in Göttingen, 1964.
-- **[Survey]** Washington, L. C. *Introduction to Cyclotomic Fields (2nd Edition).* Springer, 1997.
+- **[Survey]** Washington, L. C. *Introduction to Cyclotomic Fields (2nd Edition).* Springer, 1997. [DOI](https://doi.org/10.1007/978-1-4612-1934-7)
 - **[SOTA / Recent]** Buhler, J., Harvey, D. *Irregular primes to 163 million.* Mathematics of Computation, 2011. [DOI](https://doi.org/10.1090/s0025-5718-2011-02461-0)
 
 ## 10. Worked Example / Concrete Special Case

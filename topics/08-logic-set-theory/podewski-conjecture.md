@@ -4,10 +4,11 @@ title: "Podewski Conjecture"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Podewski Conjecture
@@ -89,13 +90,15 @@ Open: characteristic $0$. Reduced to a sharp statement:
 
 Equivalently: exclude the possibility that $G_K$ is an infinite profinite group all of whose finite quotients are realized by extensions generated over $K(\zeta_\ell)$ rather than over $K$. The missing step is a **descent principle**: some mechanism transporting the minimality of $K$ to finite algebraic extensions $L/K$, or an interpretation of $L^\times/(L^\times)^\ell$ inside a definable subset of $K^{1}$ where the coset lemma bites. No such mechanism is known without a rank or a tameness hypothesis.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Lyon (Institut Camille Jordan, Wagner's school).** Continued work on fields with restricted definable subgroup lattices; the characteristic-$p$ proof is treated as the template, with attempts to substitute a definable-Galois-cohomology argument for $\wp$.
 - **Wrocław (Krupiński and collaborators).** Rosy/small-field techniques and definable topological-dynamics methods, aimed at supplying the missing dimension theory. *(frontier — verify)*
 - **Fudan / Berkeley lineage (Johnson).** The dp-finite classification programme continues to sharpen "no definable valuation $\Rightarrow$ algebraically closed" statements; the open task is to remove finiteness-of-dp-rank. *(frontier — verify)*
 - **NIP fields programme (Halevi–Hasson–Jahnke and others).** Under the conjectural classification of strongly dependent fields, minimality plus NIP forces algebraic closure. Whether *every* minimal field is NIP is itself open and is currently the most-discussed intermediate target. *(frontier — verify)*
 - **Quasi-minimal analogues.** Zilber-style quasi-minimal classes (pseudo-exponentiation) supply characteristic-$0$ minimal-like fields that *are* algebraically closed, taken as weak evidence for the conjecture.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Anscombe et al. (2024) on *Characterizing NIP henselian fields* ([DOI](https://doi.org/10.1112/jlms.12868)).
 
 ## 8. Future Work
 
@@ -108,19 +111,20 @@ Equivalently: exclude the possibility that $G_K$ is an infinite profinite group 
 ## 9. Key References
 
 - **[Foundational]** K.-P. Podewski. *Minimale Ringe.* Mathematisch-Physikalische Semesterberichte, 1973. (Origin of the conjecture.)
-- **[Foundational]** J. Reineke. *Minimale Gruppen.* Zeitschrift für Mathematische Logik und Grundlagen der Mathematik 21 (1975), 357–359.
-- **[Foundational]** A. Macintyre. *On $\omega_1$-categorical theories of fields.* Fundamenta Mathematicae 71 (1971), 1–25.
-- **[Foundational]** G. Cherlin, S. Shelah. *Superstable fields and groups.* Annals of Mathematical Logic 18 (1980), 227–270.
+- **[Foundational]** J. Reineke. *Minimale Gruppen.* Zeitschrift für Mathematische Logik und Grundlagen der Mathematik 21 (1975), 357–359. [DOI](https://doi.org/10.1002/malq.19750210145)
+- **[Foundational]** A. Macintyre. *On $\omega_1$-categorical theories of fields.* Fundamenta Mathematicae 71 (1971), 1–25. [DOI](https://doi.org/10.4064/fm-71-1-1-25)
+- **[Foundational]** G. Cherlin, S. Shelah. *Superstable fields and groups.* Annals of Mathematical Logic 18 (1980), 227–270. [DOI](https://doi.org/10.1016/0003-4843(80)90006-6)
 - **[SOTA]** F. O. Wagner. *Minimal fields.* The Journal of Symbolic Logic 65 (2000), 1833–1835.
-- **[SOTA]** F. O. Wagner. *Small fields.* The Journal of Symbolic Logic 63 (1998), 995–1002.
+- **[SOTA]** F. O. Wagner. *Small fields.* The Journal of Symbolic Logic 63 (1998), 995–1002. [DOI](https://doi.org/10.2307/2586722)
 - **[Recent]** M. Junker, J. Koenigsmann. *Schlanke Körper (Slim fields).* The Journal of Symbolic Logic 75 (2010), 481–500.
-- **[Recent]** I. Kaplan, T. Scanlon, F. O. Wagner. *Artin–Schreier extensions in NIP and simple fields.* Israel Journal of Mathematics 185 (2011), 141–153.
+- **[Recent]** I. Kaplan, T. Scanlon, F. O. Wagner. *Artin–Schreier extensions in NIP and simple fields.* Israel Journal of Mathematics 185 (2011), 141–153. [DOI](https://doi.org/10.1007/s11856-011-0104-7)
 - **[Recent]** W. Johnson. *Fun with Fields.* PhD thesis, University of California, Berkeley, 2016.
-- **[Recent]** K. Krupiński, A. Pillay. *Superrosy fields and valuations.* Annals of Pure and Applied Logic 165 (2014), 1256–1273.
-- **[Recent]** Y. Halevi, A. Hasson, F. Jahnke. *A conjectural classification of strongly dependent fields.* The Bulletin of Symbolic Logic 25 (2019), 182–195.
-- **[Survey]** F. O. Wagner. *Simple Theories.* Kluwer Academic Publishers, 2000.
-- **[Survey]** D. Marker. *Model Theory: An Introduction.* Springer GTM 217, 2002. (Minimality, strong minimality, ACF.)
-- **[Context]** E. Hrushovski. *A new strongly minimal set.* Annals of Pure and Applied Logic 62 (1993), 147–166.
+- **[Recent]** K. Krupiński, A. Pillay. *Superrosy fields and valuations.* Annals of Pure and Applied Logic 165 (2014), 1256–1273. [DOI](https://doi.org/10.1016/j.apal.2014.11.006)
+- **[Recent]** Y. Halevi, A. Hasson, F. Jahnke. *A conjectural classification of strongly dependent fields.* The Bulletin of Symbolic Logic 25 (2019), 182–195. [DOI](https://doi.org/10.1017/bsl.2019.13)
+- **[Survey]** F. O. Wagner. *Simple Theories.* Kluwer Academic Publishers, 2000. [DOI](https://doi.org/10.1007/978-94-017-3002-0)
+- **[Survey]** D. Marker. *Model Theory: An Introduction.* Springer GTM 217, 2002. (Minimality, strong minimality, ACF.). [DOI](https://doi.org/10.1007/b98860)
+- **[Context]** E. Hrushovski. *A new strongly minimal set.* Annals of Pure and Applied Logic 62 (1993), 147–166. [DOI](https://doi.org/10.1016/0168-0072(93)90171-9)
+- **[SOTA]** Sylvy Anscombe, Franziska Jahnke. *Characterizing NIP henselian fields.* 2024. — [DOI](https://doi.org/10.1112/jlms.12868)
 
 ## 10. Worked Example / Concrete Special Case
 

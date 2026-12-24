@@ -4,10 +4,11 @@ title: "Kervaire-Laudenbach Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kervaire-Laudenbach Conjecture
@@ -97,13 +98,15 @@ Wanted: all $G$, all $w$ with $\sigma(w)\neq 0$.
 
 The boundary is a single missing mechanism: a combinatorial or analytic invariant of a minimal spherical diagram over $\langle G, t \mid w\rangle$ that is (i) insensitive to torsion in the coefficient group and (ii) sensitive to $\sigma(w)\ne 0$ rather than only to $\sigma(w)=\pm1$. Concretely, two crossings would suffice for the general case: pass from degree-$1$ to degree-$\sigma$ curve systems in the car-crash argument, and replace "finite quotient" by "approximate unitary representation" in the Gerstenhaber–Rothaus degree computation.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Topological/homological methods (Klyachko, Thom, and collaborators; Moscow State University, TU Dresden).** Reformulating solvability via chain complexes attached to relative presentations, seeking degree invariants valid for $|\sigma|\ge 2$.
 - **Metric approximation route.** Attempts to run the unitary degree argument for hyperlinear or sofic groups, replacing exact finite quotients by almost-representations into $U(n)$ with the Hilbert–Schmidt metric. *(frontier — verify)* claims that the conjecture holds for all hyperlinear groups should be checked against the exact hypotheses of the cited preprints.
 - **Length-by-length extension (Edjvet, Williams, Ivanov; Nottingham, Essex).** Pushing the unrestricted-$G$ bound past $\ell(w)=4$ and the torsion-free bound past $\ell(w)=6$ by computer-assisted curvature distribution.
 - **Relative asphericity programme (Bogley, Edjvet, Williams).** Classifying which relative presentations $\langle G,t\mid w\rangle$ are aspherical; each new aspherical family gives injectivity for free.
 - **Orderability.** Determining whether right-orderability (weaker than local indicability) already suffices; Bergman's right-orderable non-locally-indicable examples are the test cases.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Mikheenko (2025) on *Infinite systems of equations in abelian and nilpotent groups* ([DOI](https://doi.org/10.1515/jgth-2024-0210)); and Chen (2025) on *The Kervaire conjecture and the minimal complexity of surfaces* ([DOI](https://doi.org/10.1090/tran/9490)).
 
 ## 8. Future Work
 
@@ -116,8 +119,8 @@ The boundary is a single missing mechanism: a combinatorial or analytic invarian
 
 ## 9. Key References
 
-- **[Foundational]** M. Gerstenhaber and O. S. Rothaus. *The solution of sets of equations in groups.* Proceedings of the National Academy of Sciences USA 48 (1962), 1531–1533.
-- **[Foundational]** M. Kervaire. *On higher dimensional knots.* In: Differential and Combinatorial Topology (A Symposium in Honor of Marston Morse), Princeton University Press, 1965, 105–119.
+- **[Foundational]** M. Gerstenhaber and O. S. Rothaus. *The solution of sets of equations in groups.* Proceedings of the National Academy of Sciences USA 48 (1962), 1531–1533. [DOI](https://doi.org/10.1073/pnas.48.9.1531)
+- **[Foundational]** M. Kervaire. *On higher dimensional knots.* In: Differential and Combinatorial Topology (A Symposium in Honor of Marston Morse), Princeton University Press, 1965, 105–119. [DOI](https://doi.org/10.1515/9781400874842-008)
 - **[Foundational]** W. Magnus. *Über diskontinuierliche Gruppen mit einer definierenden Relation (Der Freiheitssatz).* Journal für die reine und angewandte Mathematik 163 (1930), 141–165. [DOI](https://doi.org/10.1515/crll.1930.163.141)
 - **[Foundational]** S. D. Brodskii. *Equations over groups and groups with one defining relation.* Siberian Mathematical Journal 25 (1984), 235–251. [DOI](https://doi.org/10.1007/bf00971461)
 - **[Foundational]** J. Howie. *On pairs of 2-complexes and systems of equations over groups.* Journal für die reine und angewandte Mathematik 324 (1981), 165–174. [DOI](https://doi.org/10.1515/crll.1981.324.165)
@@ -129,8 +132,10 @@ The boundary is a single missing mechanism: a combinatorial or analytic invarian
 - **[Method]** R. Fenn and C. Rourke. *Klyachko's methods and the solution of equations over torsion-free groups.* L'Enseignement Mathématique 42 (1996), 49–74.
 - **[Method]** S. M. Gersten. *Reducible diagrams and equations over groups.* In: Essays in Group Theory (S. M. Gersten, ed.), MSRI Publications 8, Springer, 1987, 15–73. [DOI](https://doi.org/10.1007/978-1-4613-9586-7_2)
 - **[Survey]** V. A. Roman'kov. *Equations over groups.* Groups, Complexity, Cryptology 4 (2012), 191–239. [DOI](https://doi.org/10.1515/gcc-2012-0015)
-- **[Survey]** W. A. Bogley, M. Edjvet and G. Williams. *Aspherical relative presentations all over again.* In: Groups St Andrews 2017 in Birmingham, LMS Lecture Note Series 455, Cambridge University Press, 2019, 169–199.
-- **[Background]** R. C. Lyndon and P. E. Schupp. *Combinatorial Group Theory.* Springer, 1977 (Chapter on equations over groups and small cancellation).
+- **[Survey]** W. A. Bogley, M. Edjvet and G. Williams. *Aspherical relative presentations all over again.* In: Groups St Andrews 2017 in Birmingham, LMS Lecture Note Series 455, Cambridge University Press, 2019, 169–199. [DOI](https://doi.org/10.1017/9781108692397.008)
+- **[Background]** R. C. Lyndon and P. E. Schupp. *Combinatorial Group Theory.* Springer, 1977 (Chapter on equations over groups and small cancellation). [DOI](https://doi.org/10.1016/0001-8708(78)90048-8)
+- **[SOTA]** Mikhail Alexandrovich Mikheenko. *Infinite systems of equations in abelian and nilpotent groups.* 2025. — [DOI](https://doi.org/10.1515/jgth-2024-0210)
+- **[SOTA]** Lvzhou Chen. *The Kervaire conjecture and the minimal complexity of surfaces.* 2025. — [DOI](https://doi.org/10.1090/tran/9490)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Babai's Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Babai's Conjecture
@@ -94,13 +95,15 @@ Two separate gaps.
 
 Closing either gap alone would not prove the conjecture; by the classification of finite simple groups, both families (plus high-rank Lie type over unbounded $q$) must be handled.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Explicit and effective growth.** Making $\varepsilon$ and $C$ explicit for $\mathrm{SL}_2$, $\mathrm{SL}_3$ and $\mathrm{SL}_n$ over $\mathbb{F}_q$ — work of Kowalski, Dona, Rudnev–Shkredov, and the Hungarian school (Pyber, Maróti, Halasi, Szabó). The aim is to see whether the explicit $\varepsilon(r)$ can be pushed to a constant. *(frontier — verify)*
 - **Additive-combinatorial input.** Improved sum–product and incidence estimates over $\mathbb{F}_q$ (Rudnev, Shkredov, Murphy, Petridis) feed directly into growth constants; several groups are testing whether the new incidence bounds give rank-independent growth for $\mathrm{SL}_2$-type subvarieties inside high-rank groups. *(frontier — verify)*
 - **Random generators.** Following Helfgott–Seress–Zuk and Eberhard–Jezernik, the goal is a polynomial diameter bound for $\mathrm{Alt}(n)$ with two random generators with an explicit small exponent, and a unified statement covering all simple groups with random $S$.
 - **Alternating groups via structure trees.** Continuation of Helfgott–Seress: reduce the exponent $4$ using better splitting/orbit-refinement arguments, or prove a "growth in $\mathrm{Alt}(n)$" theorem relativized to Young-subgroup-like obstructions. Helfgott (Göttingen), Spiga (Milano-Bicocca), Pyber (Rényi Institute) are the visible centres.
 - **Algorithmic motivation.** Babai's conjecture underpins the analysis of nearly-linear-time algorithms in computational group theory (Seress' book, GAP/Magma black-box algorithms); a proof would remove heuristics from permutation-group algorithms.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chervov et al. (2026) on *CayleyPy RL: Pathfinding and reinforcement learning on Cayley graphs* ([DOI](https://doi.org/10.4310/atmp.260413005111)); and Ellis et al. (2024) on *Product Mixing in Compact Lie Groups* ([DOI](https://doi.org/10.1145/3618260.3649626)).
 
 ## 8. Future Work
 
@@ -112,21 +115,23 @@ Closing either gap alone would not prove the conjecture; by the classification o
 
 ## 9. Key References
 
-- **[Foundational]** L. Babai, Á. Seress. *On the diameter of Cayley graphs of the symmetric group.* Journal of Combinatorial Theory Series A, 49 (1988), 175–179.
-- **[Foundational]** L. Babai, Á. Seress. *On the diameter of permutation groups.* European Journal of Combinatorics, 13 (1992), 231–243.
-- **[Foundational]** L. Babai, W. M. Kantor, A. Lubotzky. *Small-diameter Cayley graphs for finite simple groups.* European Journal of Combinatorics, 10 (1989), 507–522.
+- **[Foundational]** L. Babai, Á. Seress. *On the diameter of Cayley graphs of the symmetric group.* Journal of Combinatorial Theory Series A, 49 (1988), 175–179. [DOI](https://doi.org/10.1016/0097-3165(88)90033-7)
+- **[Foundational]** L. Babai, Á. Seress. *On the diameter of permutation groups.* European Journal of Combinatorics, 13 (1992), 231–243. [DOI](https://doi.org/10.1016/s0195-6698(05)80029-0)
+- **[Foundational]** L. Babai, W. M. Kantor, A. Lubotzky. *Small-diameter Cayley graphs for finite simple groups.* European Journal of Combinatorics, 10 (1989), 507–522. [DOI](https://doi.org/10.1016/s0195-6698(89)80067-8)
 - **[Breakthrough]** H. A. Helfgott. *Growth and generation in $SL_2(\mathbb{Z}/p\mathbb{Z})$.* Annals of Mathematics, 167 (2008), 601–623.
 - **[Breakthrough]** H. A. Helfgott. *Growth in $SL_3(\mathbb{Z}/p\mathbb{Z})$.* Journal of the European Mathematical Society, 13 (2011), 761–851.
-- **[SOTA]** E. Breuillard, B. Green, T. Tao. *Approximate subgroups of linear groups.* Geometric and Functional Analysis, 21 (2011), 774–819.
-- **[SOTA]** L. Pyber, E. Szabó. *Growth in finite simple groups of Lie type.* Journal of the American Mathematical Society, 29 (2016), 95–146.
-- **[SOTA]** H. A. Helfgott, Á. Seress. *On the diameter of permutation groups.* Annals of Mathematics, 179 (2014), 611–658.
-- **[SOTA]** Z. Halasi, A. Maróti, L. Pyber, Y. Qiao. *An improved diameter bound for finite simple groups of Lie type.* Bulletin of the London Mathematical Society, 51 (2019), 645–657.
-- **[SOTA]** A. Biswas, Y. Yang. *A diameter bound for finite simple groups of large rank.* Journal of the London Mathematical Society, 95 (2017), 455–474.
-- **[Recent]** S. Eberhard, U. Jezernik. *Babai's conjecture for high-rank classical groups with random generators.* Inventiones Mathematicae, 227 (2022).
-- **[Recent]** H. A. Helfgott, Á. Seress, A. Zuk. *Random generators of the symmetric group: diameter, mixing time and spectral gap.* Journal of Algebra, 421 (2015), 349–368.
-- **[Computational]** J. Bamberg, N. Gill, T. P. Hayes, H. A. Helfgott, Á. Seress, P. Spiga. *Bounds on the diameter of Cayley graphs of the symmetric group.* Journal of Algebraic Combinatorics, 40 (2014), 1–22.
-- **[Survey]** H. A. Helfgott. *Growth in groups: ideas and perspectives.* Bulletin of the American Mathematical Society, 52 (2015), 357–413.
-- **[Book]** Á. Seress. *Permutation Group Algorithms.* Cambridge University Press, 2003.
+- **[SOTA]** E. Breuillard, B. Green, T. Tao. *Approximate subgroups of linear groups.* Geometric and Functional Analysis, 21 (2011), 774–819. [DOI](https://doi.org/10.1007/s00039-011-0122-y)
+- **[SOTA]** L. Pyber, E. Szabó. *Growth in finite simple groups of Lie type.* Journal of the American Mathematical Society, 29 (2016), 95–146. [DOI](https://doi.org/10.1090/s0894-0347-2014-00821-3)
+- **[SOTA]** H. A. Helfgott, Á. Seress. *On the diameter of permutation groups.* Annals of Mathematics, 179 (2014), 611–658. [DOI](https://doi.org/10.4007/annals.2014.179.2.4)
+- **[SOTA]** Z. Halasi, A. Maróti, L. Pyber, Y. Qiao. *An improved diameter bound for finite simple groups of Lie type.* Bulletin of the London Mathematical Society, 51 (2019), 645–657. [DOI](https://doi.org/10.1112/blms.12257)
+- **[SOTA]** A. Biswas, Y. Yang. *A diameter bound for finite simple groups of large rank.* Journal of the London Mathematical Society, 95 (2017), 455–474. [DOI](https://doi.org/10.1112/jlms.12018)
+- **[Recent]** S. Eberhard, U. Jezernik. *Babai's conjecture for high-rank classical groups with random generators.* Inventiones Mathematicae, 227 (2022). [DOI](https://doi.org/10.1007/s00222-021-01065-x)
+- **[Recent]** H. A. Helfgott, Á. Seress, A. Zuk. *Random generators of the symmetric group: diameter, mixing time and spectral gap.* Journal of Algebra, 421 (2015), 349–368. [DOI](https://doi.org/10.1016/j.jalgebra.2014.08.033)
+- **[Computational]** J. Bamberg, N. Gill, T. P. Hayes, H. A. Helfgott, Á. Seress, P. Spiga. *Bounds on the diameter of Cayley graphs of the symmetric group.* Journal of Algebraic Combinatorics, 40 (2014), 1–22. [DOI](https://doi.org/10.1007/s10801-013-0476-3)
+- **[Survey]** H. A. Helfgott. *Growth in groups: ideas and perspectives.* Bulletin of the American Mathematical Society, 52 (2015), 357–413. [DOI](https://doi.org/10.1090/s0273-0979-2015-01475-8)
+- **[Book]** Á. Seress. *Permutation Group Algorithms.* Cambridge University Press, 2003. [DOI](https://doi.org/10.1017/cbo9780511546549)
+- **[SOTA]** Alexander Chervov, Mark Obozov, et al.. *CayleyPy RL: Pathfinding and reinforcement learning on Cayley graphs.* 2026. — [DOI](https://doi.org/10.4310/atmp.260413005111)
+- **[SOTA]** David Ellis, Guy Kindler, et al.. *Product Mixing in Compact Lie Groups.* 2024. — [DOI](https://doi.org/10.1145/3618260.3649626)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Kobayashi Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kobayashi Conjecture
@@ -88,7 +89,7 @@ Proven: hyperbolicity for $d \gtrsim (en)^{2n+2}/5$; for $n=3$, $d \geq 18$. Con
 
 The gap is quantitative in every dimension and qualitative in method. Concretely, the missing step is a *sharp* positivity statement: production of enough sections of $E_{k,m}T_{X}^* \otimes \mathcal{O}_X(-1)$ on a generic $X_d$ with $d = 2n-1$ and $k$ of order $n$ — the Morse-inequality count currently goes negative there. The known reductions sharpen the target: by Riedl–Yang, proving Green–Griffiths algebraic degeneracy for generic hypersurfaces of degree $d$ in $\mathbb{P}^{2n-1}$ delivers full hyperbolicity in $\mathbb{P}^n$ at the same degree. So the effective content of the conjecture reduces to *degeneracy at degree $2n-1$ in ambient dimension $2n-1$*, currently far out of reach.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Wronskian / Brotbek-style constructions.** Explicit jet differentials built from Wronskians of the defining equations, deformed to Fermat-type models. Groups around Brotbek (Strasbourg/IRMA) and Deng (Sorbonne/CNRS) continue to push effectivity downward. *(frontier — verify current record bounds)*
 - **Effective Nevanlinna theory.** Second Main Theorem with truncated counting functions for maps into $\mathbb{P}^n$ omitting hypersurfaces (Ru, Vojta-style), aimed at the complement conjecture with sharp $2n+1$.
@@ -96,6 +97,8 @@ The gap is quantitative in every dimension and qualitative in method. Concretely
 - **Orbifold and logarithmic pairs.** Campana's orbifold framework recasts both versions of the conjecture as a single statement about pairs $(\mathbb{P}^n, \tfrac{c}{d}X)$; interpolation in $c$ is being used to transfer bounds between the compact and complement cases.
 - **Hyperbolicity of moduli and Viehweg–Zuo sheaves.** Techniques from Popa–Schnell and Deng's work on Viehweg hyperbolicity feeding back into jet-differential positivity.
 - **Explicit low-degree examples.** Ongoing search for hyperbolic surfaces in $\mathbb{P}^3$ of degree $5$; degree $6$ examples are known (Duval), degree $5$ remains unresolved even for a single explicit surface. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bei et al. (2024) on *Weakly Kähler hyperbolic manifolds and the Green–Griffiths–Lang conjecture* ([DOI](https://doi.org/10.1515/crelle-2023-0094)).
 
 ## 8. Future Work
 
@@ -108,7 +111,7 @@ The gap is quantitative in every dimension and qualitative in method. Concretely
 ## 9. Key References
 
 - **[Foundational]** S. Kobayashi. *Hyperbolic Manifolds and Holomorphic Mappings.* Marcel Dekker, New York, 1970.
-- **[Foundational]** S. Kobayashi. *Hyperbolic Complex Spaces.* Grundlehren der mathematischen Wissenschaften 318, Springer, 1998.
+- **[Foundational]** S. Kobayashi. *Hyperbolic Complex Spaces.* Grundlehren der mathematischen Wissenschaften 318, Springer, 1998. [DOI](https://doi.org/10.1007/978-3-662-03582-5)
 - **[Foundational]** R. Brody. *Compact manifolds and hyperbolicity.* Transactions of the American Mathematical Society 235 (1978), 213–219. [DOI](https://doi.org/10.2307/1998216)
 - **[Foundational]** M. Green, P. Griffiths. *Two applications of algebraic geometry to entire holomorphic mappings.* In: The Chern Symposium 1979, Springer, 1980, 41–74. [DOI](https://doi.org/10.1007/978-1-4613-8109-9_4)
 - **[Foundational]** J.-P. Demailly. *Algebraic criteria for Kobayashi hyperbolic projective varieties and jet differentials.* Proceedings of Symposia in Pure Mathematics 62.2, AMS, 1997, 285–360. [DOI](https://doi.org/10.1090/pspum/062.2/1492539)
@@ -123,7 +126,8 @@ The gap is quantitative in every dimension and qualitative in method. Concretely
 - **[SOTA]** D. Brotbek, Y. Deng. *Hyperbolicity of the complements of general hypersurfaces of high degree.* Geometric and Functional Analysis 29 (2019), 690–750. [DOI](https://doi.org/10.1007/s00039-019-00496-2)
 - **[SOTA]** E. Riedl, D. Yang. *Applications of a Grassmannian technique to hyperbolicity, Chow equivalency, and Seshadri constants.* Journal of Algebraic Geometry 31 (2022). [DOI](https://doi.org/10.1090/jag/786)
 - **[Survey]** J.-P. Demailly. *Recent results on the Kobayashi and Green–Griffiths–Lang conjectures.* Japanese Journal of Mathematics 15 (2020), 1–120. [DOI](https://doi.org/10.1007/s11537-019-1566-3)
-- **[Survey]** S. Diverio, E. Rousseau. *A Survey on Hyperbolicity of Projective Hypersurfaces.* Publicações Matemáticas do IMPA, 2011.
+- **[Survey]** S. Diverio, E. Rousseau. *A Survey on Hyperbolicity of Projective Hypersurfaces.* Publicações Matemáticas do IMPA, 2011. [arXiv:1107.1263](https://arxiv.org/abs/1107.1263)
+- **[SOTA]** Francesco Bei, Simone Diverio, et al.. *Weakly Kähler hyperbolic manifolds and the Green–Griffiths–Lang conjecture.* 2024. — [DOI](https://doi.org/10.1515/crelle-2023-0094)
 
 ## 10. Worked Example / Concrete Special Case
 

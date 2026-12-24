@@ -4,10 +4,11 @@ title: "NEXP versus ACC0"
 topic: 10-theoretical-cs
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # NEXP versus ACC0
@@ -79,13 +80,15 @@ Proven (Section 4): a *nondeterministic* class with quasipolynomial or larger ti
 
 The exact step is quantitative. To get $\mathsf{NP} \not\subseteq \mathsf{ACC}^0$ from the algorithmic method one needs $\mathsf{ACC}^0$-SAT (or a suitable gap-UNSAT/derandomization task) in time $2^{n}/2^{n^{\Omega(1)}}$ *uniformly in the depth $d$* — i.e. a saving $\delta$ that does not degrade as $d$ grows — together with an easy-witness lemma for $\mathsf{NTIME}[n^k]$ with $k$ fixed. Present depth reduction costs $2^{(\log s)^{O(d)}}$, and this tower-in-$d$ blowup is the barrier: it forces $\delta = \delta(d) \to 0$. Removing nondeterminism entirely (getting $\mathsf{EXP} \not\subseteq \mathsf{ACC}^0$) requires replacing the nondeterministic hierarchy step, for which no substitute is known.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Derandomization-to-lower-bounds pipeline (MIT, Tsinghua/IIIS, Berkeley).** Chen, Ren, Lyu, Williams: nontrivial derandomization of $\mathsf{CAPP}$ (circuit acceptance probability problem) for a class $\mathcal{C}$ yields average-case and almost-everywhere lower bounds against $\mathcal{C}$. Current frontier: strengthening the $1/2 + 1/\mathrm{polylog}$ correlation bound for $\mathsf{ACC}^0$ toward $1/2 + 2^{-n^{\Omega(1)}}$ *(frontier — verify)*.
 - **Improved depth reduction.** Attempts to replace the $2^{\log^{O(d)} s}$ blowup with $2^{\tilde O(\log s \cdot d)}$; a depth-independent reduction would immediately push the lower bound toward $\mathsf{NP}$ *(frontier — verify)*.
 - **Beyond $\mathsf{ACC}^0$.** Lower bounds against $\mathsf{ACC}^0 \circ \mathsf{THR}$ and small-depth threshold circuits; connections to matrix rigidity (Alman–Chen; Chen–Lyu) where $\mathsf{ACC}^0$-flavored techniques produce explicit rigid matrices.
 - **Barriers.** Vyas–Williams-style oracle separations for algorithmic methods; ongoing work on whether $\mathsf{ACC}^0$ supports pseudorandom functions, which would impose a natural-proofs barrier where none is currently proven.
 - **Constructivity.** Search for a constructive easy-witness lemma that would name an explicit hard function rather than argue by hierarchy contradiction.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2024) on *Hardness of Range Avoidance and Remote Point for Restricted Circuits via Cryptography* ([DOI](https://doi.org/10.1145/3618260.3649602)); and Hatami et al. (2024) on *Paradigms for Unconditional Pseudorandom Generators* ([DOI](https://doi.org/10.1561/0400000109)).
 
 ## 8. Future Work
 
@@ -98,21 +101,23 @@ The exact step is quantitative. To get $\mathsf{NP} \not\subseteq \mathsf{ACC}^0
 ## 9. Key References
 
 - **[Foundational]** A. A. Razborov. *Lower bounds on the size of bounded depth circuits over a complete basis with logical addition.* Matematicheskie Zametki 41(4):598–607, 1987.
-- **[Foundational]** R. Smolensky. *Algebraic methods in the theory of lower bounds for Boolean circuit complexity.* STOC 1987, 77–82.
+- **[Foundational]** R. Smolensky. *Algebraic methods in the theory of lower bounds for Boolean circuit complexity.* STOC 1987, 77–82. [DOI](https://doi.org/10.1145/28395.28404)
 - **[Foundational]** A. C.-C. Yao. *On ACC and threshold circuits.* FOCS 1990, 619–627.
 - **[Foundational]** R. Beigel, J. Tarui. *On ACC.* Computational Complexity 4(4):350–366, 1994.
-- **[Foundational]** R. Impagliazzo, V. Kabanets, A. Wigderson. *In search of an easy witness: exponential time vs. probabilistic polynomial time.* Journal of Computer and System Sciences 65(4):672–694, 2002.
-- **[Foundational]** A. A. Razborov, S. Rudich. *Natural proofs.* Journal of Computer and System Sciences 55(1):24–35, 1997.
-- **[SOTA]** R. Williams. *Improving exhaustive search implies superpolynomial lower bounds.* STOC 2010; SIAM Journal on Computing 42(3):1218–1244, 2013.
+- **[Foundational]** R. Impagliazzo, V. Kabanets, A. Wigderson. *In search of an easy witness: exponential time vs. probabilistic polynomial time.* Journal of Computer and System Sciences 65(4):672–694, 2002. [DOI](https://doi.org/10.1016/s0022-0000(02)00024-7)
+- **[Foundational]** A. A. Razborov, S. Rudich. *Natural proofs.* Journal of Computer and System Sciences 55(1):24–35, 1997. [DOI](https://doi.org/10.1006/jcss.1997.1494)
+- **[SOTA]** R. Williams. *Improving exhaustive search implies superpolynomial lower bounds.* STOC 2010; SIAM Journal on Computing 42(3):1218–1244, 2013. [DOI](https://doi.org/10.1137/10080703x)
 - **[SOTA]** R. Williams. *Non-uniform ACC circuit lower bounds.* CCC 2011; Journal of the ACM 61(1), Article 2, 2014.
 - **[SOTA]** R. Williams. *New algorithms and lower bounds for circuits with linear threshold gates.* STOC 2014; Theory of Computing 14(17), 2018.
-- **[SOTA]** S. Chen, P. A. Papakonstantinou. *Depth reduction for composites.* FOCS 2016; SIAM Journal on Computing 48(2), 2019.
-- **[SOTA]** C. D. Murray, R. R. Williams. *Circuit lower bounds for nondeterministic quasi-polytime: an easy witness lemma for NP and NQP.* STOC 2018; SIAM Journal on Computing 49(5), 2020.
-- **[SOTA]** L. Chen, H. Ren. *Strong average-case circuit lower bounds from nontrivial derandomization.* STOC 2020.
-- **[SOTA]** L. Chen, X. Lyu, R. R. Williams. *Almost-everywhere circuit lower bounds from non-trivial derandomization.* FOCS 2020.
+- **[SOTA]** S. Chen, P. A. Papakonstantinou. *Depth reduction for composites.* FOCS 2016; SIAM Journal on Computing 48(2), 2019. [DOI](https://doi.org/10.1137/17m1129672)
+- **[SOTA]** C. D. Murray, R. R. Williams. *Circuit lower bounds for nondeterministic quasi-polytime: an easy witness lemma for NP and NQP.* STOC 2018; SIAM Journal on Computing 49(5), 2020. [DOI](https://doi.org/10.1145/3188745.3188910)
+- **[SOTA]** L. Chen, H. Ren. *Strong average-case circuit lower bounds from nontrivial derandomization.* STOC 2020. [DOI](https://doi.org/10.1137/20m1364886)
+- **[SOTA]** L. Chen, X. Lyu, R. R. Williams. *Almost-everywhere circuit lower bounds from non-trivial derandomization.* FOCS 2020. [DOI](https://doi.org/10.1109/focs46700.2020.00009)
 - **[Recent]** N. Vyas, R. Williams. *On oracles and algorithmic methods for proving lower bounds.* ITCS 2023.
-- **[Survey]** I. C. Oliveira. *Algorithms versus circuit lower bounds.* ECCC Technical Report TR13-117, 2013.
+- **[Survey]** I. C. Oliveira. *Algorithms versus circuit lower bounds.* ECCC Technical Report TR13-117, 2013. [arXiv:1309.0249](https://arxiv.org/abs/1309.0249)
 - **[Survey]** D. A. M. Barrington. *Bounded-width polynomial-size branching programs recognize exactly those languages in NC¹.* Journal of Computer and System Sciences 38(1):150–164, 1989.
+- **[SOTA]** Yilei Chen, Jiatu Li. *Hardness of Range Avoidance and Remote Point for Restricted Circuits via Cryptography.* 2024. — [DOI](https://doi.org/10.1145/3618260.3649602)
+- **[SOTA]** Pooya Hatami, William M. Hoza. *Paradigms for Unconditional Pseudorandom Generators.* 2024. — [DOI](https://doi.org/10.1561/0400000109)
 
 ## 10. Worked Example / Concrete Special Case
 

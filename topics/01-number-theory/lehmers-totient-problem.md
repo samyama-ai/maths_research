@@ -4,10 +4,11 @@ title: "Lehmer's Totient Problem"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Lehmer's Totient Problem
@@ -92,7 +93,7 @@ Leading mathematicians suggest the following pathways for future breakthroughs:
 - **[Foundational]** C. Pomerance. *On composite $n$ for which $\phi(n) \mid n-1$, II.* Pacific Journal of Mathematics, 69 (1977): 177-186.
 - **[SOTA / Recent]** G. L. Cohen and P. Hagis Jr. *On the number of prime factors of $n$ if $\phi(n)$ divides $n-1$.* Nieuw Archief voor Wiskunde, 28 (1980): 177-185.
 - **[SOTA / Recent]** F. Luca and C. Pomerance. *On composite integers $n$ for which $\varphi(n) \mid n-1$.* Revista Matemática Iberoamericana, 23 (2007): 273-288.
-- **[Survey]** R. K. Guy. *Unsolved Problems in Number Theory.* Springer, 3rd Edition, 2004 (Section B37).
+- **[Survey]** R. K. Guy. *Unsolved Problems in Number Theory.* Springer, 3rd Edition, 2004 (Section B37). [DOI](https://doi.org/10.1017/s0025557200178817)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Grünbaum's Conjecture"
 topic: 07-combinatorics
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Grünbaum's Conjecture
@@ -105,14 +106,14 @@ Crossing the gap means either a genus-2/3/4 analogue of the Four Colour Theorem'
 - **[Foundational]** B. Grünbaum. *Conjecture 6.* In W. T. Tutte (ed.), *Recent Progress in Combinatorics*, Academic Press, 1969, p. 343.
 - **[Foundational]** P. G. Tait. *Remarks on the colouring of maps.* Proceedings of the Royal Society of Edinburgh 10 (1880), 729.
 - **[Foundational]** K. Appel and W. Haken. *Every planar map is four colorable, Part I: Discharging;* with J. Koch, *Part II: Reducibility.* Illinois Journal of Mathematics 21 (1977), 429–490, 491–567.
-- **[SOTA / Recent]** M. Kochol. *Polyhedral embeddings of snarks in orientable surfaces.* Proceedings of the American Mathematical Society 137 (2009), 1613–1619.
-- **[SOTA / Recent]** B. Mohar and A. Vodopivec. *On polyhedral embeddings of cubic graphs.* Combinatorics, Probability and Computing 15 (2006), 877–893.
+- **[SOTA / Recent]** M. Kochol. *Polyhedral embeddings of snarks in orientable surfaces.* Proceedings of the American Mathematical Society 137 (2009), 1613–1619. [DOI](https://doi.org/10.1090/s0002-9939-08-09698-6)
+- **[SOTA / Recent]** B. Mohar and A. Vodopivec. *On polyhedral embeddings of cubic graphs.* Combinatorics, Probability and Computing 15 (2006), 877–893. [DOI](https://doi.org/10.1017/s0963548306007607)
 - **[SOTA / Recent]** A. Vodopivec. *On embeddings of snarks in the torus.* Discrete Mathematics 308 (2008), 1847–1849.
-- **[SOTA / Recent]** N. Robertson, D. Sanders, P. Seymour, R. Thomas. *The four-colour theorem.* Journal of Combinatorial Theory Series B 70 (1997), 2–44.
-- **[SOTA / Recent]** K. Edwards, D. P. Sanders, P. Seymour, R. Thomas. *Three-edge-colouring doublecross cubic graphs.* Journal of Combinatorial Theory Series B 119 (2016), 66–95.
-- **[Survey]** B. Mohar and C. Thomassen. *Graphs on Surfaces.* Johns Hopkins University Press, 2001.
-- **[Survey]** G. Brinkmann, J. Goedgebeur, J. Hägglund, K. Markström. *Generation and properties of snarks.* Journal of Combinatorial Theory Series B 103 (2013), 468–488.
-- **[Background]** I. Holyer. *The NP-completeness of edge-coloring.* SIAM Journal on Computing 10 (1981), 718–720.
+- **[SOTA / Recent]** N. Robertson, D. Sanders, P. Seymour, R. Thomas. *The four-colour theorem.* Journal of Combinatorial Theory Series B 70 (1997), 2–44. [DOI](https://doi.org/10.1006/jctb.1997.1750)
+- **[SOTA / Recent]** K. Edwards, D. P. Sanders, P. Seymour, R. Thomas. *Three-edge-colouring doublecross cubic graphs.* Journal of Combinatorial Theory Series B 119 (2016), 66–95. [DOI](https://doi.org/10.1016/j.jctb.2015.12.006)
+- **[Survey]** B. Mohar and C. Thomassen. *Graphs on Surfaces.* Johns Hopkins University Press, 2001. [DOI](https://doi.org/10.56021/9780801866890)
+- **[Survey]** G. Brinkmann, J. Goedgebeur, J. Hägglund, K. Markström. *Generation and properties of snarks.* Journal of Combinatorial Theory Series B 103 (2013), 468–488. [DOI](https://doi.org/10.1016/j.jctb.2013.05.001)
+- **[Background]** I. Holyer. *The NP-completeness of edge-coloring.* SIAM Journal on Computing 10 (1981), 718–720. [DOI](https://doi.org/10.1137/0210055)
 
 ## 10. Worked Example / Concrete Special Case
 

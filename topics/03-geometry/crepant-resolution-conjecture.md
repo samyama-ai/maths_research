@@ -4,10 +4,11 @@ title: "Crepant Resolution Conjecture"
 topic: 03-geometry
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Crepant Resolution Conjecture
@@ -80,13 +81,15 @@ The exact mathematical barrier separating the verified cases from the general st
 
 We possess robust theorems (such as the Bridgeland-King-Reid theorem) which state that the bounded derived categories of coherent sheaves are equivalent: $D^b(Y) \simeq D^b(\mathcal{X})$. However, Gromov-Witten invariants are not directly extracted from the derived category (unlike Donaldson-Thomas invariants). The gap is the absence of a "Gromov-Witten Mirror Theorem" for general Calabi-Yau threefolds that systematically maps Fourier-Mukai transforms in derived geometry to symplectic transformations in Givental's Lagrangian cone. Until we can algebraically bypass the need for analytic continuation—perhaps via a fully developed theory of Categorical Enumerative Invariants—the conjecture will remain stubbornly open for non-toric compact Calabi-Yau manifolds.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Active research on the CRC is converging on several sophisticated frameworks:
 
 - **Gauged Linear Sigma Models (GLSM):** Led by researchers like Ciocan-Fontanine, Kim, and Sabbah, GLSMs construct a master moduli space of "phases". Here, both $Y$ and $\mathcal{X}$ appear as different stability conditions (GIT quotients) of a single gauge theory. Researchers are using quasimap invariants to track wall-crossing formulas precisely as one varies the stability parameter from the geometric phase ($Y$) to the orbifold phase ($\mathcal{X}$).
 - **Categorical and K-Theoretic GW Theory:** Efforts are shifting from singular cohomology to K-theory (Givental, Tonita) to bridge the gap with derived categories. 
 - ***(frontier — verify)* Complete Intersections in Toric Varieties:** Recent preprints attempt to generalize the CCIT toric proofs to non-toric compact targets by embedding them as complete intersections inside toric varieties and utilizing the Quantum Lefschetz hyperplane theorem combined with GLSM wall-crossing.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Yu (2025) on *The Open Crepant Transformation Conjecture for toric Calabi-Yau 3-orbifolds* ([DOI](https://doi.org/10.4310/jdg/1747062764)).
 
 ## 8. Future Work
 
@@ -97,10 +100,11 @@ Leading mathematicians have outlined clear strategic pathways to finally conquer
 
 ## 9. Key References
 
-- **[Foundational]** Y. Ruan. *Stringy Geometry and Topology of Orbifolds.* Contemporary Mathematics, 2001.
-- **[Foundational]** J. Bryan, T. Graber. *The Crepant Resolution Conjecture.* Algebraic Geometry—Seattle 2005, Proceedings of Symposia in Pure Mathematics, 2009.
-- **[SOTA / Recent]** T. Coates, A. Corti, H. Iritani, H.-H. Tseng. *The Crepant Resolution Conjecture for Type A Surface Singularities.* Inventiones mathematicae, 2009.
+- **[Foundational]** Y. Ruan. *Stringy Geometry and Topology of Orbifolds.* Contemporary Mathematics, 2001. [DOI](https://doi.org/10.1090/conm/312/05384)
+- **[Foundational]** J. Bryan, T. Graber. *The Crepant Resolution Conjecture.* Algebraic Geometry—Seattle 2005, Proceedings of Symposia in Pure Mathematics, 2009. [DOI](https://doi.org/10.1090/pspum/080.1/2483931)
+- **[SOTA / Recent]** T. Coates, A. Corti, H. Iritani, H.-H. Tseng. *The Crepant Resolution Conjecture for Type A Surface Singularities.* Inventiones mathematicae, 2009. [arXiv:0704.2034](https://arxiv.org/abs/0704.2034)
 - **[Survey]** T. Coates, Y. Ruan. *Quantum Cohomology and Crepant Resolutions: A Conjecture.* Annales de l'Institut Fourier, 2013. [DOI](https://doi.org/10.5802/aif.2766)
+- **[SOTA]** Song Nian Yu. *The Open Crepant Transformation Conjecture for toric Calabi-Yau 3-orbifolds.* 2025. — [DOI](https://doi.org/10.4310/jdg/1747062764)
 
 ## 10. Worked Example / Concrete Special Case
 

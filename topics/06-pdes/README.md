@@ -123,3 +123,4 @@ Existence/uniqueness of solutions, regularity, Navier-Stokes smoothness, dispers
 * 🟡 [Prandtl Separation Point](./prandtl-separation-point.md) — Mathematically pinpoint where viscous boundary layers detach from curved object surfaces.
 * 🟡 [Proudman–Johnson Equation Singularities](./proudman-johnson-singularities.md) — Studies infinite energy stagnation point flows and their temporal singularity structures.
 * 🟡 [Rayleigh-Taylor Instability](./rayleigh-taylor-instability.md) — Quantify nonlinear mixing when heavy fluids rest on lighter ones.
+* 🔴 [Yang–Mills Existence and Mass Gap](./yang-mills-existence-and-mass-gap.md) — Construct four-dimensional non-abelian quantum Yang–Mills theory satisfying Wightman/Osterwalder–Schrader axioms with a strictly positive spectral mass gap.

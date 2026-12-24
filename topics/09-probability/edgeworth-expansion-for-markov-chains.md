@@ -4,10 +4,11 @@ title: "Edgeworth Expansion for Markov Chains"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Edgeworth Expansion for Markov Chains
@@ -94,12 +95,12 @@ Leading probabilists suggest three primary research strategies for the next deca
 
 ## 9. Key References
 
-- **[Foundational]** Nagaev, S. V. *Some limit theorems for stationary Markov chains.* Theory of Probability & Its Applications, 2(4): 378-406, 1957.
-- **[Foundational]** Götze, F., and Hipp, C. *Asymptotic expansions for sums of weakly dependent random vectors.* Zeitschrift für Wahrscheinlichkeitstheorie und Verwandte Gebiete, 64(2): 211-239, 1983.
+- **[Foundational]** Nagaev, S. V. *Some limit theorems for stationary Markov chains.* Theory of Probability & Its Applications, 2(4): 378-406, 1957. [DOI](https://doi.org/10.1137/1102029)
+- **[Foundational]** Götze, F., and Hipp, C. *Asymptotic expansions for sums of weakly dependent random vectors.* Zeitschrift für Wahrscheinlichkeitstheorie und Verwandte Gebiete, 64(2): 211-239, 1983. [DOI](https://doi.org/10.1007/bf01844607)
 - **[SOTA / Recent]** Hervé, L., and Pène, F. *The Nagaev-Guivarc'h method via the Keller-Liverani theorem.* Bulletin de la Société Mathématique de France, 138(3): 415-489, 2010.
 - **[SOTA / Recent]** Bertail, P., and Clémençon, S. *Edgeworth expansions of suitably normalized sample mean statistics for Markov chains.* Probability Theory and Related Fields, 130(3): 388-414, 2004.
-- **[Survey]** Malinovskii, V. K. *Limit theorems for Harris Markov chains: I.* Theory of Probability & Its Applications, 31(2): 269-285, 1987.
-- **[Survey]** Meyn, S. P., and Tweedie, R. L. *Markov Chains and Stochastic Stability.* Springer, 1993. 
+- **[Survey]** Malinovskii, V. K. *Limit theorems for Harris Markov chains: I.* Theory of Probability & Its Applications, 31(2): 269-285, 1987. [DOI](https://doi.org/10.1137/1131033)
+- **[Survey]** Meyn, S. P., and Tweedie, R. L. *Markov Chains and Stochastic Stability.* Springer, 1993. [DOI](https://doi.org/10.1007/978-1-4471-3267-7)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Atiyah Conjecture on L2-Betti Numbers"
 topic: 04-topology
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Atiyah Conjecture on L2-Betti Numbers
@@ -86,13 +87,15 @@ Proven: SAC for groups admitting a hierarchy of the Linnell/Hughes type (locally
 
 The gap is exactly the class of torsion-free groups with **no indicability and no hierarchy**: torsion-free hyperbolic groups with property (T), torsion-free lattices in higher-rank Lie groups (e.g. torsion-free finite-index subgroups of $\mathrm{SL}_3(\mathbb{Z})$), Burnside-adjacent torsion-free monsters, and simple torsion-free groups. Concretely, the missing step is: *produce, for every torsion-free $G$, a division ring $\mathcal D$ with $\mathbb{Q}G \subseteq \mathcal D \subseteq \mathcal U(G)$* — or equivalently show $\mathbb{Q}G$ has no zero divisors and its Ore-like localization is division closed. No candidate mechanism exists that is insensitive to indicability.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Madrid school (Jaikin-Zapirain, López-Álvarez, and collaborators, ICMAT/UAM).** Hughes-freeness, uniqueness of Hughes-free division rings, and base change between $\mathbb{Q}$, $\overline{\mathbb{Q}}$, and function fields; extension of SAC to fields of positive characteristic and links with the Lück approximation conjecture.
 - **Bonn/Oxford (Lück, Kielak, and coauthors).** Agrarian invariants and $\ell^2$-torsion for free-by-cyclic and RFRS groups; fibring criteria that convert integrality into topological fibring statements. *(frontier — verify)* Ongoing work reducing SAC for $3$-manifold groups with boundary to Thurston-norm computations.
 - **Sofic and approximation programme.** Quantitative Lück approximation, character-variety and mod-$p$ approximations (Bergeron–Linnell–Lück–Sauer style) probing whether denominators stabilize.
 - **Counterexample engineering.** Grabowski-style Turing-dynamical encodings pushed toward *smaller* torsion; the open question is whether any bounded-torsion or torsion-free encoding is possible. *(frontier — verify)*
 - **Operator-algebraic side.** Atomicity of spectral measures of random walk operators on non-amenable groups; connections to the Connes embedding problem's demise (MIP*=RE) and its consequences for approximation of von Neumann dimensions.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kirstein et al. (2025) on *Some problems and conjectures about 𝐿²-invariants* ([DOI](https://doi.org/10.1090/conm/816/16349)); and Sánchez-Peralta (2025) on *Universal Localizations, Atiyah Conjectures and Graphs of Groups* ([DOI](https://doi.org/10.1007/s00039-025-00710-4)).
 
 ## 8. Future Work
 
@@ -118,7 +121,9 @@ The gap is exactly the class of torsion-free groups with **no indicability and n
 - **[Counterexample]** M. Pichot, T. Schick, A. Żuk. *Closed manifolds with transcendental $L^2$-Betti numbers.* Journal of the London Mathematical Society 92 (2015), 371–392.
 - **[SOTA]** A. Jaikin-Zapirain. *The base change in the Atiyah and Lück approximation conjectures.* Geometric and Functional Analysis 29 (2019), 464–538. [DOI](https://doi.org/10.1007/s00039-019-00487-3)
 - **[SOTA]** A. Jaikin-Zapirain and D. López-Álvarez. *The strong Atiyah and Lück approximation conjectures for one-relator groups.* Mathematische Annalen 376 (2020), 1741–1793. [DOI](https://doi.org/10.1007/s00208-019-01926-0)
-- **[Survey]** A. Jaikin-Zapirain. *$L^2$-Betti numbers and their analogues in positive characteristic.* In *Groups St Andrews 2017*, LMS Lecture Note Series 455, Cambridge University Press, 2019, 346–405.
+- **[Survey]** A. Jaikin-Zapirain. *$L^2$-Betti numbers and their analogues in positive characteristic.* In *Groups St Andrews 2017*, LMS Lecture Note Series 455, Cambridge University Press, 2019, 346–405. [DOI](https://doi.org/10.1017/9781108692397.015)
+- **[SOTA]** Dominik Kirstein, Christian Kremer, Wolfgang Lück. *Some problems and conjectures about 𝐿²-invariants.* 2025. — [DOI](https://doi.org/10.1090/conm/816/16349)
+- **[SOTA]** Pablo Sánchez-Peralta. *Universal Localizations, Atiyah Conjectures and Graphs of Groups.* 2025. — [DOI](https://doi.org/10.1007/s00039-025-00710-4)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Brualdi–Ryser–Stein Conjecture on Latin Square Transversals"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Brualdi–Ryser–Stein Conjecture on Latin Square Transversals
@@ -78,7 +79,7 @@ Proven: (i) the deficiency bound $n - O(\log n/\log\log n)$ for every $n$; (ii) 
 
 Missing: closing the interval $9 < n < n_0$ with an *effective* argument, and (independently) a proof of (B) that removes the last $O(\log n/\log\log n)$ symbols by a method with explicit constants. The precise barrier is the **final-deficiency step**: given a rainbow matching of size $n - k$ with $k$ small, produce an augmenting structure of bounded length that increases the size by one. All current augmentation arguments need $k = \Omega(\log n/\log\log n)$ spare symbols to guarantee a switching path exists; at $k = O(1)$ the switching digraph can be shown to have no short cycle in adversarial instances, and the Stein counterexample shows no purely counting-based fix can work.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Montgomery (Birmingham)** — large-$n$ resolution of (R) and (B) via a hierarchical absorption scheme combining rainbow-matching switchings with a distributive absorber; verification and simplification of the argument is ongoing *(frontier — verify)*.
 - **Pokrovskiy (UCL), Sudakov (ETH Zürich), Keevash (Oxford), Yepremyan (Emory)** — extremal rainbow structures: rainbow Hamilton cycles, rainbow spanning trees, and the "many disjoint transversals" problem (does every odd-order Latin square have $n - o(n)$ disjoint transversals?).
@@ -86,6 +87,8 @@ Missing: closing the interval $9 < n < n_0$ with an *effective* argument, and (i
 - **Wanless, Best, Hendrey, Wood (Monash)** — transversals in general Latin arrays and row-Latin arrays; computational classification of transversal-free structures.
 - **Eberhard, Manners, Mrazović (Durham/Oxford/Zagreb)** — analytic number theory methods (circle method over groups) for counting complete mappings, extended toward quasigroups.
 - **Effective versions.** A stated goal is an explicit $n_0$, or an SAT/SMT-assisted verification of (B) for $10 \le n \le 12$ using symmetry-reduced isotopy class representatives.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Montgomery (2024) on *Transversals in Latin Squares* ([DOI](https://doi.org/10.1017/9781009490559.006)); and Sudakov (2026) on *Restricted subgraphs of edge-colored graphs and applications* ([DOI](https://doi.org/10.4171/9ecm/3)).
 
 ## 8. Future Work
 
@@ -98,20 +101,22 @@ Missing: closing the interval $9 < n < n_0$ with an *effective* argument, and (i
 ## 9. Key References
 
 - **[Foundational]** H. J. Ryser. *Neuere Probleme der Kombinatorik.* In: Vorträge über Kombinatorik, Oberwolfach, Mathematisches Forschungsinstitut Oberwolfach, 1967, pp. 69–91.
-- **[Foundational]** S. K. Stein. *Transversals of Latin squares and their generalizations.* Pacific Journal of Mathematics, 59(2):567–575, 1975.
-- **[Foundational]** M. Hall and L. J. Paige. *Complete mappings of finite groups.* Pacific Journal of Mathematics, 5(4):541–549, 1955.
+- **[Foundational]** S. K. Stein. *Transversals of Latin squares and their generalizations.* Pacific Journal of Mathematics, 59(2):567–575, 1975. [DOI](https://doi.org/10.2140/pjm.1975.59.567)
+- **[Foundational]** M. Hall and L. J. Paige. *Complete mappings of finite groups.* Pacific Journal of Mathematics, 5(4):541–549, 1955. [DOI](https://doi.org/10.2140/pjm.1955.5.541)
 - **[Classical bound]** A. E. Brouwer, A. J. de Vries, R. M. A. Wieringa. *A lower bound for the length of partial transversals in a Latin square.* Nieuw Archief voor Wiskunde, 24(3):330–332, 1978.
 - **[Classical bound]** D. E. Woolbright. *An $n \times n$ Latin square has a transversal with at least $n-\sqrt{n}$ distinct symbols.* Journal of Combinatorial Theory, Series A, 24(2):235–237, 1978.
 - **[Classical bound]** P. W. Shor. *A lower bound for the length of a partial transversal in a Latin square.* Journal of Combinatorial Theory, Series A, 33(1):1–8, 1982.
 - **[Correction]** P. Hatami and P. W. Shor. *A lower bound for the length of a partial transversal in a Latin square.* Journal of Combinatorial Theory, Series A, 115(7):1103–1113, 2008.
-- **[SOTA]** P. Keevash, A. Pokrovskiy, B. Sudakov, L. Yepremyan. *New bounds for Ryser's conjecture and related problems.* Transactions of the American Mathematical Society, Series B, 9:288–321, 2022.
+- **[SOTA]** P. Keevash, A. Pokrovskiy, B. Sudakov, L. Yepremyan. *New bounds for Ryser's conjecture and related problems.* Transactions of the American Mathematical Society, Series B, 9:288–321, 2022. [DOI](https://doi.org/10.1090/btran/92)
 - **[SOTA]** A. Pokrovskiy and B. Sudakov. *A counterexample to Stein's Equi-$n$-square Conjecture.* Proceedings of the American Mathematical Society, 147(6):2281–2287, 2019.
-- **[SOTA]** M. Kwan. *Almost all Steiner triple systems have perfect matchings.* Proceedings of the London Mathematical Society, 121(6):1468–1495, 2020. (Companion methods applied to Latin transversals.)
+- **[SOTA]** M. Kwan. *Almost all Steiner triple systems have perfect matchings.* Proceedings of the London Mathematical Society, 121(6):1468–1495, 2020. (Companion methods applied to Latin transversals.). [DOI](https://doi.org/10.1112/plms.12373)
 - **[Algebraic]** J. N. Bray, S. M. Wilcox, A. B. Evans. *The Hall–Paige conjecture, and synchronization for affine and diagonal groups* (and predecessors: S. M. Wilcox, *Reduction of the Hall–Paige conjecture to sporadic simple groups*, Journal of Algebra, 321(5):1407–1428, 2009).
 - **[Computation]** B. D. McKay, J. C. McLeod, I. M. Wanless. *The number of transversals in a Latin square.* Designs, Codes and Cryptography, 40(3):269–284, 2006.
 - **[Counting]** A. Taranenko. *Upper bounds on the numbers of 1-factors and 1-factorizations of hypergraphs.* Journal of Combinatorial Designs, 24(9):413–431, 2016.
 - **[Survey]** I. M. Wanless. *Transversals in Latin squares: a survey.* In: Surveys in Combinatorics 2011, London Mathematical Society Lecture Note Series 392, Cambridge University Press, 2011, pp. 403–437.
 - **[Frontier]** R. Montgomery. *A solution to Ryser's conjecture.* arXiv preprint, 2023 *(frontier — verify)*.
+- **[SOTA]** Richard Montgomery. *Transversals in Latin Squares.* 2024. — [DOI](https://doi.org/10.1017/9781009490559.006)
+- **[SOTA]** Benny Sudakov. *Restricted subgraphs of edge-colored graphs and applications.* 2026. — [DOI](https://doi.org/10.4171/9ecm/3)
 
 ## 10. Worked Example / Concrete Special Case
 

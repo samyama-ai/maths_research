@@ -4,10 +4,11 @@ title: "Abhyankar's Conjecture"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Abhyankar's Conjecture
@@ -86,13 +87,15 @@ For the original statement, no gap remains: Sections 1 and 4 coincide since 1994
 2. **Group vs. quotients.** Proved: the set of finite quotients of $\pi_1(U)$ is determined by $(g,n,p)$. Open: $\pi_1(U)$ itself. Two affine curves over $\overline{\mathbb{F}}_p$ with the same $(g,n)$ have the same finite quotients, yet Tamagawa-type results show $\pi_1$ can distinguish them — the group is *not* determined by the numerical invariants, and no presentation is known.
 3. **Moduli.** Proved: existence. Open: the genus, $p$-rank, and dimension of the space of such covers.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Inertia Conjecture programme.** Andrew Obus, Rachel Pries, Manish Kumar, and Soumyadip Das have established sufficiency for growing families: $p$-group inertia, alternating groups $A_p$ and neighbours, and certain $\mathrm{PSL}_2$ and $\mathrm{SL}_2$ cases, typically via deformation of Artin–Schreier–Witt covers plus formal patching. *(frontier — verify)*
 - **Purely Wild Inertia Conjecture** ($I$ a $p$-group, $m=1$): reduced to statements about the $p$-rank and the existence of degenerating families; active in the Das–Kumar line of work. *(frontier — verify)*
 - **Structure of $\pi_1$.** Following Pop's embedding-problem theorem, work continues on whether $\pi_1(U)$ for $k$ of cardinality $\kappa$ is determined by $\kappa$ and the quasi-$p$ embedding data; the commutator subgroup and pro-$p$ quotients are studied by Kumar and by Harbater–Stevenson.
 - **Anabelian side.** Tamagawa-style reconstruction of affine curves over $\overline{\mathbb{F}}_p$ from $\pi_1$ — a sharp contrast with the coarseness of the quotient set that Abhyankar's conjecture describes.
 - **Institutions.** Penn (Harbater), CUNY/Baruch (Obus), Colorado State (Pries), IISER Mohali (Kumar), Heidelberg (Pop's school), IHES/Orsay tradition from Raynaud.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Katz et al. (2025) on *Rigid Local Systems and Sporadic Simple Groups* ([DOI](https://doi.org/10.1090/memo/1559)); and Das (2024) on *Galois covers of singular curves in positive characteristics* ([DOI](https://doi.org/10.1007/s11856-024-2629-6)).
 
 ## 8. Future Work
 
@@ -109,13 +112,15 @@ For the original statement, no gap remains: Sections 1 and 4 coincide since 1994
 - **[Milestone]** J.-P. Serre. *Construction de revêtements étales de la droite affine en caractéristique $p$.* C. R. Acad. Sci. Paris, Sér. I Math. **311** (1990), 341–346.
 - **[Milestone]** M. Raynaud. *Revêtements de la droite affine en caractéristique $p>0$ et conjecture d'Abhyankar.* Inventiones Mathematicae **116** (1994), 425–462.
 - **[Milestone]** D. Harbater. *Abhyankar's conjecture on Galois groups over curves.* Inventiones Mathematicae **117** (1994), 1–25. [DOI](https://doi.org/10.1007/bf01232232)
-- **[SOTA]** F. Pop. *Étale Galois covers of affine smooth curves. The geometric case of a conjecture of Shafarevich. On Abhyankar's conjecture.* Inventiones Mathematicae **120** (1995), 555–578.
+- **[SOTA]** F. Pop. *Étale Galois covers of affine smooth curves. The geometric case of a conjecture of Shafarevich. On Abhyankar's conjecture.* Inventiones Mathematicae **120** (1995), 555–578. [DOI](https://doi.org/10.1007/bf01241142)
 - **[SOTA]** D. Harbater. *Abhyankar's conjecture and embedding problems.* Journal für die reine und angewandte Mathematik (Crelle) **559** (2003), 1–24.
 - **[SOTA]** I. Bouw. *The $p$-rank of ramified covers of curves.* Compositio Mathematica **126** (2001), 295–322. [DOI](https://doi.org/10.1023/a:1017513122376)
 - **[Survey]** D. Harbater, A. Obus, R. Pries, K. Stevenson. *Abhyankar's conjectures in Galois theory: current status and future directions.* Bulletin of the American Mathematical Society **55** (2018), 239–287. [DOI](https://doi.org/10.1090/bull/1594)
 - **[Survey]** J.-P. Serre. *Revêtements de courbes algébriques.* Séminaire Bourbaki, exp. 749, Astérisque **206** (1992), 167–182.
 - **[Explicit]** S. S. Abhyankar. *Galois theory on the line in nonzero characteristic.* Bulletin of the AMS **27** (1992), 68–133. [DOI](https://doi.org/10.1090/s0273-0979-1992-00270-7)
-- **[Background]** D. Harbater. *Galois coverings of the arithmetic line.* Number Theory (New York 1984–85), Lecture Notes in Math. 1240, Springer (1987), 165–195.
+- **[Background]** D. Harbater. *Galois coverings of the arithmetic line.* Number Theory (New York 1984–85), Lecture Notes in Math. 1240, Springer (1987), 165–195. [DOI](https://doi.org/10.1007/bfb0072980)
+- **[SOTA]** Nicholas M. Katz, Antonio Rojas‐León, Pham Huu Tiep. *Rigid Local Systems and Sporadic Simple Groups.* 2025. — [DOI](https://doi.org/10.1090/memo/1559)
+- **[SOTA]** Soumyadip Das. *Galois covers of singular curves in positive characteristics.* 2024. — [DOI](https://doi.org/10.1007/s11856-024-2629-6)
 
 ## 10. Worked Example / Concrete Special Case
 

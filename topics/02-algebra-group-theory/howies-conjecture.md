@@ -4,10 +4,11 @@ title: "Howie's Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Howie's Conjecture
@@ -84,13 +85,15 @@ Two gaps, in different directions.
 1. **Class gap ($n = 1$ already closed, $n \geq 2$ open).** For $n=1$ the passage from *locally indicable* (Howie/Brodskii) to *torsion-free* (Klyachko) was crossed by a new combinatorial invariant on spherical diagrams. For $n \geq 2$ the corresponding step is unmade: what is required is a curvature or counting argument on reduced spherical diagrams over $n$ relator classes that consumes the hypothesis $\det M \neq 0$ rather than merely $\sigma \neq 0$ for one relator.
 2. **Approximation gap.** Klyachko–Thom settle all $n$ for hyperlinear groups. Since no group is known to be non-hyperlinear, the conjecture is "true for every group anyone can exhibit". Closing the gap therefore means either proving every group is hyperlinear (Connes-embedding-flavoured, and now known false in the operator-algebraic form MIP*=RE addresses) or producing a solvability argument free of any finite-dimensional approximation.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Moscow (Klyachko and collaborators).** Continued refinement of car-crash/diagram techniques toward two-equation systems and toward equations over groups with torsion; the target is a non-singular $2 \times 2$ system over an arbitrary torsion-free group. *(frontier — verify)*
 - **Dresden (Thom's group) and operator-algebraic approaches.** After the collapse of the Connes embedding problem, the status of "every group is hyperlinear" is the live question; work by Thom and coauthors on universal solvability of group equations pushes the Gerstenhaber–Rothaus degree method into ultraproduct and sofic settings, and asks which weakened approximation properties still support a degree. *(frontier — verify)*
 - **Nottingham / Heriot-Watt tradition (Edjvet, Howie's students).** Curvature-distribution proofs of asphericity for specific relative presentations, extending the length-based hierarchy for single equations past length six.
 - **Whitehead-asphericity school (Bogley, Harlander, Rosebrock).** Work on DR complexes, weight tests and labelled oriented trees; positive results there transfer to the $n=1$ case of this conjecture.
 - **Orderability.** Refinements of Burns–Hale and locally indicable/left-orderable separation, aiming to enlarge Howie's 1981 theorem to left-orderable or diffusely orderable groups.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Mikheenko (2025) on *Infinite systems of equations in abelian and nilpotent groups* ([DOI](https://doi.org/10.1515/jgth-2024-0210)); and Chen (2025) on *The Kervaire conjecture and the minimal complexity of surfaces* ([DOI](https://doi.org/10.1090/tran/9490)).
 
 ## 8. Future Work
 
@@ -102,7 +105,7 @@ Two gaps, in different directions.
 
 ## 9. Key References
 
-- **[Foundational]** M. Gerstenhaber and O. S. Rothaus. *The solution of sets of equations in groups.* Proceedings of the National Academy of Sciences USA 48 (1962), 1531–1533.
+- **[Foundational]** M. Gerstenhaber and O. S. Rothaus. *The solution of sets of equations in groups.* Proceedings of the National Academy of Sciences USA 48 (1962), 1531–1533. [DOI](https://doi.org/10.1073/pnas.48.9.1531)
 - **[Foundational]** F. Levin. *Solutions of equations over groups.* Bulletin of the American Mathematical Society 68 (1962), 603–604. [DOI](https://doi.org/10.1090/s0002-9904-1962-10868-4)
 - **[Foundational]** J. Howie. *On pairs of 2-complexes and systems of equations over groups.* Journal für die reine und angewandte Mathematik 324 (1981), 165–174. [DOI](https://doi.org/10.1515/crll.1981.324.165)
 - **[Foundational]** S. D. Brodskii. *Equations over groups and groups with one defining relation.* Siberian Mathematical Journal 25 (1984), 235–251. [DOI](https://doi.org/10.1007/bf00971461)
@@ -114,6 +117,8 @@ Two gaps, in different directions.
 - **[Survey]** S. M. Gersten. *Reducible diagrams and equations over groups.* In: Essays in Group Theory (ed. S. M. Gersten), MSRI Publications 8, Springer, 1987, 15–73. [DOI](https://doi.org/10.1007/978-1-4613-9586-7_2)
 - **[Survey]** W. A. Bogley. *J. H. C. Whitehead's asphericity question.* In: Two-Dimensional Homotopy and Combinatorial Group Theory, LMS Lecture Note Series 197, Cambridge University Press, 1993, 309–334. [DOI](https://doi.org/10.1017/cbo9780511629358.012)
 - **[Context]** J. Howie. *Some remarks on a problem of J. H. C. Whitehead.* Topology 22 (1983), 475–485. [DOI](https://doi.org/10.1016/0040-9383(83)90038-1)
+- **[SOTA]** Mikhail Alexandrovich Mikheenko. *Infinite systems of equations in abelian and nilpotent groups.* 2025. — [DOI](https://doi.org/10.1515/jgth-2024-0210)
+- **[SOTA]** Lvzhou Chen. *The Kervaire conjecture and the minimal complexity of surfaces.* 2025. — [DOI](https://doi.org/10.1090/tran/9490)
 
 ## 10. Worked Example / Concrete Special Case
 

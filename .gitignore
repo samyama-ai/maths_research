@@ -7,3 +7,6 @@ catalog-run.log
 catalog-run.nohup
 *.md.tmp
 refs-run.log
+*.log
+*.nohup
+*.watch

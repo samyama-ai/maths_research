@@ -4,10 +4,11 @@ title: "Genericity Problem for Turing Degrees"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Genericity Problem for Turing Degrees
@@ -103,17 +104,17 @@ which is *true* for $n=0$ below $\mathbf{0}'$ (Haught) and *false* in general ab
 
 ## 9. Key References
 
-- **[Foundational]** C. G. Jockusch, Jr. *Degrees of generic sets.* In *Recursion Theory: its Generalisations and Applications*, LMS Lecture Note Series 45, Cambridge University Press, 1980, pp. 110–139.
+- **[Foundational]** C. G. Jockusch, Jr. *Degrees of generic sets.* In *Recursion Theory: its Generalisations and Applications*, LMS Lecture Note Series 45, Cambridge University Press, 1980, pp. 110–139. [DOI](https://doi.org/10.1017/cbo9780511629181.004)
 - **[Foundational]** C. A. Haught. *The degrees below a 1-generic degree $< \mathbf{0}'$.* Journal of Symbolic Logic 51 (1986), 770–777.
 - **[Key result]** M. Kumabe. *A 1-generic degree which bounds a minimal degree.* Journal of Symbolic Logic 55 (1990), 733–743.
 - **[Key result]** M. Kumabe. *A 1-generic degree with a strong minimal cover.* Journal of Symbolic Logic 65 (2000), 1395–1442.
-- **[Survey]** M. Kumabe. *Degrees of generic sets.* In *Computability, Enumerability, Unsolvability: Directions in Recursion Theory*, LMS Lecture Note Series 224, Cambridge University Press, 1996, pp. 167–183.
-- **[SOTA / Recent]** G. Barmpalias, A. R. Day, A. E. M. Lewis-Pye. *The typical Turing degree.* Proceedings of the London Mathematical Society 109 (2014), 1–39.
-- **[Related notion]** C. G. Jockusch, Jr., P. E. Schupp. *Generic computability, Turing degrees, and asymptotic density.* Journal of the London Mathematical Society 85 (2012), 472–490.
+- **[Survey]** M. Kumabe. *Degrees of generic sets.* In *Computability, Enumerability, Unsolvability: Directions in Recursion Theory*, LMS Lecture Note Series 224, Cambridge University Press, 1996, pp. 167–183. [DOI](https://doi.org/10.1017/cbo9780511629167.009)
+- **[SOTA / Recent]** G. Barmpalias, A. R. Day, A. E. M. Lewis-Pye. *The typical Turing degree.* Proceedings of the London Mathematical Society 109 (2014), 1–39. [DOI](https://doi.org/10.1112/plms/pdt065)
+- **[Related notion]** C. G. Jockusch, Jr., P. E. Schupp. *Generic computability, Turing degrees, and asymptotic density.* Journal of the London Mathematical Society 85 (2012), 472–490. [DOI](https://doi.org/10.1112/jlms/jdr051)
 - **[Textbook]** M. Lerman. *Degrees of Unsolvability: Local and Global Theory.* Perspectives in Mathematical Logic, Springer, 1983.
 - **[Textbook]** P. Odifreddi. *Classical Recursion Theory, Volume II.* Studies in Logic 143, North-Holland, 1999 (Chapter on forcing and genericity).
-- **[Textbook]** R. I. Soare. *Recursively Enumerable Sets and Degrees.* Perspectives in Mathematical Logic, Springer, 1987.
-- **[Context]** R. Downey, D. Hirschfeldt. *Algorithmic Randomness and Complexity.* Springer, 2010 (Chapter 8: genericity and weak genericity).
+- **[Textbook]** R. I. Soare. *Recursively Enumerable Sets and Degrees.* Perspectives in Mathematical Logic, Springer, 1987. [DOI](https://doi.org/10.1007/978-3-662-02460-7)
+- **[Context]** R. Downey, D. Hirschfeldt. *Algorithmic Randomness and Complexity.* Springer, 2010 (Chapter 8: genericity and weak genericity). [DOI](https://doi.org/10.1007/978-0-387-68441-3)
 
 ## 10. Worked Example / Concrete Special Case
 

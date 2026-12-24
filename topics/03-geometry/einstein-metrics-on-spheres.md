@@ -4,10 +4,11 @@ title: "Existence of Einstein Metrics on Spheres and Sphere Theorem Rigidity (Be
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Existence of Einstein Metrics on Spheres and Sphere Theorem Rigidity (Besse Problem)
@@ -95,7 +96,7 @@ Section 4 gives uniqueness on $S^4$ only under an extra curvature hypothesis: pi
 
 For even $n\ge 10$ the gap is constructional: known ansätze (cohomogeneity one, Sasakian, homogeneous) have each been pushed to their structural limits without yielding a single non-round metric, and no obstruction has been proved either. Both a construction and a non-existence theorem are plausible.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **4-dimensional gap theorems.** Work continuing from LeBrun's curvature-functional programme on $\int|W^+|^2$ and Einstein moduli in dimension 4, seeking a Weyl-energy gap for positive-scalar-curvature Einstein metrics. No unconditional gap has been established.
 - **K-stability transfer.** Following Chen–Donaldson–Sun and Collins–Székelyhidi, existence of Sasakian–Einstein metrics on links is now tied to K-stability of the affine cone; this yields further families on odd spheres and finer moduli descriptions. *(frontier — verify)* Extensions to weighted / irregular Sasakian structures on high-dimensional spheres remain in preprint form.
@@ -104,6 +105,8 @@ For even $n\ge 10$ the gap is constructional: known ansätze (cohomogeneity one,
 - **Sub-$1/4$ pinching for Einstein metrics.** Attempts to lower $\delta_4\approx0.1023$ via refined Weitzenböck/Bochner formulas, aiming for the conjectural $\delta_4=0$.
 
 Active groups: Stanford (Brendle school, Ricci flow), Stony Brook (LeBrun, 4-manifold curvature functionals), Münster (Böhm, Wilking, cohomogeneity-one and Ricci flow), New Mexico/Auckland (Boyer–Galicki lineage, Sasakian geometry), Imperial/Oxford (K-stability).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Colding et al. (2025) on *Singularities of Ricci flow and diffeomorphisms* ([DOI](https://doi.org/10.1007/s10240-025-00157-1)); and Nienhaus et al. (2025) on *Einstein metrics on the ten-sphere* ([DOI](https://doi.org/10.4171/jems/1668)).
 
 ## 8. Future Work
 
@@ -115,23 +118,25 @@ Active groups: Stanford (Brendle school, Ricci flow), Stony Brook (LeBrun, 4-man
 
 ## 9. Key References
 
-- **[Foundational]** A. L. Besse. *Einstein Manifolds.* Ergebnisse der Mathematik und ihrer Grenzgebiete 10, Springer-Verlag, 1987.
-- **[Foundational]** G. R. Jensen. *Einstein metrics on principal fibre bundles.* Journal of Differential Geometry 8 (1973), 599–614.
-- **[Foundational]** N. Hitchin. *Compact four-dimensional Einstein manifolds.* Journal of Differential Geometry 9 (1974), 435–441.
-- **[Foundational]** M. Obata. *The conjectures on conformal transformations of Riemannian manifolds.* Journal of Differential Geometry 6 (1971), 247–258.
-- **[Foundational]** N. Koiso. *Rigidity and stability of Einstein metrics — the case of compact symmetric spaces.* Osaka Journal of Mathematics 17 (1980), 51–73.
-- **[SOTA]** C. Böhm. *Inhomogeneous Einstein metrics on low-dimensional spheres and other low-dimensional spaces.* Inventiones Mathematicae 134 (1998), 145–176.
-- **[SOTA]** C. P. Boyer, K. Galicki, J. Kollár. *Einstein metrics on spheres.* Annals of Mathematics (2) 162 (2005), 557–580.
+- **[Foundational]** A. L. Besse. *Einstein Manifolds.* Ergebnisse der Mathematik und ihrer Grenzgebiete 10, Springer-Verlag, 1987. [DOI](https://doi.org/10.1007/978-3-540-74311-8)
+- **[Foundational]** G. R. Jensen. *Einstein metrics on principal fibre bundles.* Journal of Differential Geometry 8 (1973), 599–614. [DOI](https://doi.org/10.4310/jdg/1214431962)
+- **[Foundational]** N. Hitchin. *Compact four-dimensional Einstein manifolds.* Journal of Differential Geometry 9 (1974), 435–441. [DOI](https://doi.org/10.4310/jdg/1214432419)
+- **[Foundational]** M. Obata. *The conjectures on conformal transformations of Riemannian manifolds.* Journal of Differential Geometry 6 (1971), 247–258. [DOI](https://doi.org/10.4310/jdg/1214430407)
+- **[Foundational]** N. Koiso. *Rigidity and stability of Einstein metrics — the case of compact symmetric spaces.* Osaka Journal of Mathematics 17 (1980), 51–73 — [DOI](https://doi.org/10.18910/11783)
+- **[SOTA]** C. Böhm. *Inhomogeneous Einstein metrics on low-dimensional spheres and other low-dimensional spaces.* Inventiones Mathematicae 134 (1998), 145–176. [DOI](https://doi.org/10.1007/s002220050261)
+- **[SOTA]** C. P. Boyer, K. Galicki, J. Kollár. *Einstein metrics on spheres.* Annals of Mathematics (2) 162 (2005), 557–580. [DOI](https://doi.org/10.4007/annals.2005.162.557)
 - **[SOTA]** C. P. Boyer, K. Galicki, J. Kollár, E. Thomas. *Einstein metrics on exotic spheres in dimensions 7, 11, and 15.* Experimental Mathematics 14 (2005), 59–64.
-- **[SOTA]** M. Gursky, C. LeBrun. *On Einstein manifolds of positive sectional curvature.* Annals of Global Analysis and Geometry 17 (1999), 315–328.
+- **[SOTA]** M. Gursky, C. LeBrun. *On Einstein manifolds of positive sectional curvature.* Annals of Global Analysis and Geometry 17 (1999), 315–328. [DOI](https://doi.org/10.1023/a:1006597912184)
 - **[SOTA]** S. Brendle, R. Schoen. *Manifolds with 1/4-pinched curvature are space forms.* Journal of the American Mathematical Society 22 (2009), 287–307.
 - **[SOTA]** S. Brendle, R. Schoen. *Classification of manifolds with weakly 1/4-pinched curvatures.* Acta Mathematica 200 (2008), 1–13.
-- **[SOTA]** S. Brendle. *Einstein manifolds with nonnegative isotropic curvature are locally symmetric.* Duke Mathematical Journal 151 (2010), 1–21.
+- **[SOTA]** S. Brendle. *Einstein manifolds with nonnegative isotropic curvature are locally symmetric.* Duke Mathematical Journal 151 (2010), 1–21. [DOI](https://doi.org/10.1215/00127094-2009-061)
 - **[SOTA]** D. Yang. *Rigidity of Einstein 4-manifolds with positive curvature.* Inventiones Mathematicae 142 (2000), 435–450.
-- **[SOTA]** C. Böhm, M. Wang, W. Ziller. *A variational approach for compact homogeneous Einstein manifolds.* Geometric and Functional Analysis 14 (2004), 681–733.
-- **[Survey]** C. P. Boyer, K. Galicki. *Sasakian Geometry.* Oxford Mathematical Monographs, Oxford University Press, 2008.
+- **[SOTA]** C. Böhm, M. Wang, W. Ziller. *A variational approach for compact homogeneous Einstein manifolds.* Geometric and Functional Analysis 14 (2004), 681–733. [DOI](https://doi.org/10.1007/s00039-004-0471-x)
+- **[Survey]** C. P. Boyer, K. Galicki. *Sasakian Geometry.* Oxford Mathematical Monographs, Oxford University Press, 2008. [DOI](https://doi.org/10.1093/acprof:oso/9780198564959.001.0001)
 - **[Survey]** M. Wang. *Einstein metrics from symmetry and bundle constructions: a survey.* In *Surveys in Differential Geometry* Vol. 17, International Press, 2012.
-- **[Survey]** S. Brendle, R. Schoen. *Sphere theorems in geometry.* In *Surveys in Differential Geometry* Vol. 13, International Press, 2009, 49–84.
+- **[Survey]** S. Brendle, R. Schoen. *Sphere theorems in geometry.* In *Surveys in Differential Geometry* Vol. 13, International Press, 2009, 49–84. [DOI](https://doi.org/10.4310/sdg.2008.v13.n1.a2)
+- **[SOTA]** Tobias Holck Colding, William P. Minicozzi. *Singularities of Ricci flow and diffeomorphisms.* 2025. — [DOI](https://doi.org/10.1007/s10240-025-00157-1)
+- **[SOTA]** Jan Nienhaus, Matthias Wink. *Einstein metrics on the ten-sphere.* 2025. — [DOI](https://doi.org/10.4171/jems/1668)
 
 ## 10. Worked Example / Concrete Special Case
 

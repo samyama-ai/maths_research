@@ -4,10 +4,11 @@ title: "Ginibre Ensemble Circular Law"
 topic: 09-probability
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Ginibre Ensemble Circular Law
@@ -106,13 +107,15 @@ The general statement demands the same conclusions **without** those auxiliary h
 $$\mathbb{P}\Big(s_n\big(n^{-1/2}A_n - z\big) \le n^{-C}\Big) \;=\; o(1)$$
 for $A_n$ the adjacency matrix of a random $d$-regular digraph with $d$ fixed, uniformly over $z$ in compact sets. Every proof of the circular law reduces to such an estimate; none of the existing techniques (Rudelson–Vershynin least common denominator, Tao–Vu inverse Littlewood–Offord, Basak–Rudelson sparse arguments, Tikhomirov's method for singularity of Bernoulli matrices) delivers it below $d\sim\log n$. Crossing that gap is the exact missing step.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **IST Austria (Erdős group; Cipolloni, Schröder).** Non-Hermitian local laws, eigenvector overlaps, and the "$\log$-correlated field" description of $\log|\det(X-z)|$. Recent work extends CLT and edge universality to inhomogeneous and deformed models. *(frontier — verify)* extensions to matrices with jointly dependent entries.
 - **Princeton/NYU (Bourgade, Yau).** Dynamical approach: the **Ginibre flow** (Ornstein–Uhlenbeck evolution of non-Hermitian matrices) plus a "coupling + local relaxation" argument for eigenvalue statistics; the goal is removing four-moment matching entirely.
 - **Sparse and combinatorial models (Cook, Basak, Rudelson, Tikhomirov, Litvak–Tikhomirov).** Pushing the circular law for $d$-regular digraphs toward $d=O(1)$; the bounded-degree case is expected to have a *non-circular* limit for very small $d$ due to atoms and cycle structure. *(frontier — verify)* claimed progress at $d\gtrsim \log n/\log\log n$.
 - **Coulomb-gas / large-deviations school (Chafaï, Bordenave, Serfaty, Leblé).** Large deviations for $\mu_n$ at speed $n^2$ with the logarithmic-energy rate functional; fluctuation theory for general $\beta$ two-dimensional gases.
 - **Applications-driven.** Non-Hermitian random matrices in neural-network dynamics (May–Wigner stability, spectral radius criteria) and in non-Hermitian quantum mechanics / open-system Lindbladians, where the circular law is the reference null model.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Byun et al. (2024) on *Progress on the Study of the Ginibre Ensembles* ([DOI](https://doi.org/10.1007/978-981-97-5173-0)); and Cipolloni et al. (2024) on *Optimal lower bound on eigenvector overlaps for non-Hermitian random matrices* ([DOI](https://doi.org/10.1016/j.jfa.2024.110495)).
 
 ## 8. Future Work
 
@@ -124,25 +127,27 @@ for $A_n$ the adjacency matrix of a random $d$-regular digraph with $d$ fixed, u
 
 ## 9. Key References
 
-- **[Foundational]** J. Ginibre. *Statistical Ensembles of Complex, Quaternion, and Real Matrices.* Journal of Mathematical Physics **6** (1965), 440–449.
+- **[Foundational]** J. Ginibre. *Statistical Ensembles of Complex, Quaternion, and Real Matrices.* Journal of Mathematical Physics **6** (1965), 440–449. [DOI](https://doi.org/10.1063/1.1704292)
 - **[Foundational]** M. L. Mehta. *Random Matrices.* Academic Press, 1967; 3rd ed., Elsevier, 2004.
-- **[Foundational]** V. L. Girko. *Circular Law.* Theory of Probability and Its Applications **29** (1984), 694–706.
-- **[Foundational]** Z. D. Bai. *Circular Law.* Annals of Probability **25** (1997), 494–529.
+- **[Foundational]** V. L. Girko. *Circular Law.* Theory of Probability and Its Applications **29** (1984), 694–706. [DOI](https://doi.org/10.1137/1129095)
+- **[Foundational]** Z. D. Bai. *Circular Law.* Annals of Probability **25** (1997), 494–529. [DOI](https://doi.org/10.1214/aop/1024404298)
 - **[SOTA]** T. Tao, V. Vu (with an appendix by M. Krishnapur). *Random matrices: Universality of ESDs and the circular law.* Annals of Probability **38** (2010), 2023–2065.
-- **[SOTA]** F. Götze, A. Tikhomirov. *The circular law for random matrices.* Annals of Probability **38** (2010), 1444–1491.
-- **[SOTA]** M. Rudelson, R. Vershynin. *The Littlewood–Offord problem and invertibility of random matrices.* Advances in Mathematics **218** (2008), 600–633.
-- **[SOTA]** P. Bourgade, H.-T. Yau, J. Yin. *Local circular law for random matrices.* Probability Theory and Related Fields **159** (2014), 545–595.
-- **[SOTA]** T. Tao, V. Vu. *Random matrices: Universality of local spectral statistics of non-Hermitian matrices.* Annals of Probability **43** (2015), 782–874.
-- **[SOTA]** J. Alt, L. Erdős, T. Krüger. *Local inhomogeneous circular law.* Annals of Applied Probability **28** (2018), 148–203.
-- **[SOTA]** G. Cipolloni, L. Erdős, D. Schröder. *Edge universality for non-Hermitian random matrices.* Probability Theory and Related Fields **179** (2021), 1–28.
-- **[SOTA]** G. Cipolloni, L. Erdős, D. Schröder. *Central limit theorem for linear eigenvalue statistics of non-Hermitian random matrices.* Communications on Pure and Applied Mathematics **76** (2023), 946–1034.
-- **[SOTA]** M. Rudelson, K. Tikhomirov. *The sparse circular law under minimal assumptions.* Geometric and Functional Analysis **29** (2019), 561–637.
-- **[SOTA]** N. Cook. *The circular law for random regular digraphs.* Annales de l'Institut Henri Poincaré, Probabilités et Statistiques **55** (2019), 2111–2167.
-- **[Survey]** C. Bordenave, D. Chafaï. *Around the circular law.* Probability Surveys **9** (2012), 1–89.
+- **[SOTA]** F. Götze, A. Tikhomirov. *The circular law for random matrices.* Annals of Probability **38** (2010), 1444–1491. [DOI](https://doi.org/10.1214/09-aop522)
+- **[SOTA]** M. Rudelson, R. Vershynin. *The Littlewood–Offord problem and invertibility of random matrices.* Advances in Mathematics **218** (2008), 600–633. [DOI](https://doi.org/10.1016/j.aim.2008.01.010)
+- **[SOTA]** P. Bourgade, H.-T. Yau, J. Yin. *Local circular law for random matrices.* Probability Theory and Related Fields **159** (2014), 545–595. [DOI](https://doi.org/10.1007/s00440-013-0514-z)
+- **[SOTA]** T. Tao, V. Vu. *Random matrices: Universality of local spectral statistics of non-Hermitian matrices.* Annals of Probability **43** (2015), 782–874. [DOI](https://doi.org/10.1214/13-aop876)
+- **[SOTA]** J. Alt, L. Erdős, T. Krüger. *Local inhomogeneous circular law.* Annals of Applied Probability **28** (2018), 148–203. [DOI](https://doi.org/10.1214/17-aap1302)
+- **[SOTA]** G. Cipolloni, L. Erdős, D. Schröder. *Edge universality for non-Hermitian random matrices.* Probability Theory and Related Fields **179** (2021), 1–28. [DOI](https://doi.org/10.1007/s00440-020-01003-7)
+- **[SOTA]** G. Cipolloni, L. Erdős, D. Schröder. *Central limit theorem for linear eigenvalue statistics of non-Hermitian random matrices.* Communications on Pure and Applied Mathematics **76** (2023), 946–1034. [DOI](https://doi.org/10.1002/cpa.22028)
+- **[SOTA]** M. Rudelson, K. Tikhomirov. *The sparse circular law under minimal assumptions.* Geometric and Functional Analysis **29** (2019), 561–637. [DOI](https://doi.org/10.1007/s00039-019-00492-6)
+- **[SOTA]** N. Cook. *The circular law for random regular digraphs.* Annales de l'Institut Henri Poincaré, Probabilités et Statistiques **55** (2019), 2111–2167. [DOI](https://doi.org/10.1214/18-aihp943)
+- **[Survey]** C. Bordenave, D. Chafaï. *Around the circular law.* Probability Surveys **9** (2012), 1–89. [DOI](https://doi.org/10.1214/11-ps183)
 - **[Related]** A. Edelman, E. Kostlan, M. Shub. *How many eigenvalues of a random matrix are real?* Journal of the American Mathematical Society **7** (1994), 247–267.
 - **[Related]** B. Rider. *A limit theorem at the edge of a non-Hermitian random matrix ensemble.* Journal of Physics A **36** (2003), 3401–3409.
 - **[Related]** B. Rider, B. Virág. *The noise in the circular law and the Gaussian free field.* International Mathematics Research Notices, 2007.
-- **[Related]** A. Borodin, C. D. Sinclair. *The Ginibre ensemble of real random matrices and its scaling limits.* Communications in Mathematical Physics **291** (2009), 177–224.
+- **[Related]** A. Borodin, C. D. Sinclair. *The Ginibre ensemble of real random matrices and its scaling limits.* Communications in Mathematical Physics **291** (2009), 177–224. [DOI](https://doi.org/10.1007/s00220-009-0874-5)
+- **[SOTA]** Sung‐Soo Byun, Peter J. Forrester. *Progress on the Study of the Ginibre Ensembles.* 2024. — [DOI](https://doi.org/10.1007/978-981-97-5173-0)
+- **[SOTA]** Giorgio Cipolloni, László Erdős, et al.. *Optimal lower bound on eigenvector overlaps for non-Hermitian random matrices.* 2024. — [DOI](https://doi.org/10.1016/j.jfa.2024.110495)
 
 ## 10. Worked Example / Concrete Special Case
 

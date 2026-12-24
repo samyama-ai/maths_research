@@ -4,10 +4,11 @@ title: "Isomorphism Problem for Torsion-Free Abelian Groups"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Isomorphism Problem for Torsion-Free Abelian Groups
@@ -95,13 +96,15 @@ The precise barrier is a single implication in either direction:
 
 This is a single missing invariant, not a chain of steps — which is why the question has stood essentially unchanged since 2003.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Rigidity-driven lower bounds.** Continued exploitation of Popa-type superrigidity and Ioana's cocycle theorems to separate CBERs (Thomas; Ioana; Adams–Kechris lineage). Applied to $\cong_n$ these keep producing strictness but not non-universality.
 - **The Paolini–Shelah program.** After Borel completeness for torsion-free abelian groups, Paolini and Shelah and coauthors have pushed Borel completeness to further algebraic classes (e.g. abelian $p$-groups of bounded Ulm data, torsion-free modules over specific rings). Whether their coding technique can be localized to bounded rank is under active study *(frontier — verify)*.
 - **Anti-classification via Baire category and generic ergodicity** rather than measure — an approach that avoids the measure-preserving restrictions that block cost arguments *(frontier — verify)*.
 - **Groups/institutions.** Rutgers (Thomas's school and successors), Caltech/UCLA descriptive set theory (Kechris and students, Marks, Tucker-Drob), Jerusalem (Shelah), Torino/Vienna (Paolini, Motto Ros), UIC and Notre Dame (computable structure theory: Montalbán, Downey's collaborators).
 - **Computable-structure angle.** Refinement of the Downey–Montalbán $\Sigma^1_1$-completeness to bounded-rank and effective-Borel settings; degree-spectra of rank-$n$ groups.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bergfalk et al. (2024) on *The definable content of homological invariants I: Ext\mathrm{Ext} and lim1\mathrm{lim}^1* ([DOI](https://doi.org/10.1112/plms.12631)); and Shani (2024) on *Strong ergodicity around countable products of countable equivalence relations* ([DOI](https://doi.org/10.1007/s11856-024-2654-5)).
 
 ## 8. Future Work
 
@@ -113,21 +116,23 @@ This is a single missing invariant, not a chain of steps — which is why the qu
 
 ## 9. Key References
 
-- **[Foundational]** Reinhold Baer. *Abelian groups without elements of finite order.* Duke Mathematical Journal, 3 (1937), 68–122.
-- **[Foundational]** A. G. Kurosh. *Primitive torsionsfreie abelsche Gruppen vom endlichen Range.* Annals of Mathematics, 38 (1937), 175–203.
+- **[Foundational]** Reinhold Baer. *Abelian groups without elements of finite order.* Duke Mathematical Journal, 3 (1937), 68–122. [DOI](https://doi.org/10.1215/s0012-7094-37-00308-9)
+- **[Foundational]** A. G. Kurosh. *Primitive torsionsfreie abelsche Gruppen vom endlichen Range.* Annals of Mathematics, 38 (1937), 175–203. [DOI](https://doi.org/10.2307/1968518)
 - **[Foundational]** A. I. Malcev. *Torsion-free abelian groups of finite rank* (Russian). Matematicheskii Sbornik, 4 (1938), 45–68.
 - **[Foundational]** László Fuchs. *Infinite Abelian Groups*, Vols. I–II. Academic Press, 1970/1973. (See also Fuchs, *Abelian Groups*, Springer Monographs in Mathematics, 2015.)
-- **[Foundational]** A. L. S. Corner. *Every countable reduced torsion-free ring is an endomorphism ring.* Proceedings of the London Mathematical Society, 13 (1963), 687–710.
-- **[Foundational]** R. Dougherty, S. Jackson, A. S. Kechris. *The structure of hyperfinite Borel equivalence relations.* Transactions of the AMS, 341 (1994), 193–225.
+- **[Foundational]** A. L. S. Corner. *Every countable reduced torsion-free ring is an endomorphism ring.* Proceedings of the London Mathematical Society, 13 (1963), 687–710. [DOI](https://doi.org/10.1112/plms/s3-13.1.687)
+- **[Foundational]** R. Dougherty, S. Jackson, A. S. Kechris. *The structure of hyperfinite Borel equivalence relations.* Transactions of the AMS, 341 (1994), 193–225. [DOI](https://doi.org/10.1090/s0002-9947-1994-1149121-0)
 - **[Foundational]** H. Friedman, L. Stanley. *A Borel reducibility theory for classes of countable structures.* Journal of Symbolic Logic, 54 (1989), 894–914.
-- **[SOTA]** Simon Thomas. *The classification problem for torsion-free abelian groups of finite rank.* Journal of the American Mathematical Society, 16 (2003), 233–258.
-- **[SOTA]** Greg Hjorth. *Around nonclassifiability for countable torsion free abelian groups.* In *Abelian Groups and Modules* (Dublin, 1998), Trends in Mathematics, Birkhäuser, 1999, 269–292.
+- **[SOTA]** Simon Thomas. *The classification problem for torsion-free abelian groups of finite rank.* Journal of the American Mathematical Society, 16 (2003), 233–258. [DOI](https://doi.org/10.1090/s0894-0347-02-00409-5)
+- **[SOTA]** Greg Hjorth. *Around nonclassifiability for countable torsion free abelian groups.* In *Abelian Groups and Modules* (Dublin, 1998), Trends in Mathematics, Birkhäuser, 1999, 269–292. [DOI](https://doi.org/10.1007/978-3-0348-7591-2_22)
 - **[SOTA]** Simon Thomas. *The classification problem for $S$-local torsion-free abelian groups of finite rank.* Advances in Mathematics, 226 (2011), 3699–3723.
-- **[SOTA / Recent]** Gianluca Paolini, Saharon Shelah. *Torsion-free abelian groups are Borel complete.* arXiv:2102.12371; Annals of Mathematics, 2025.
-- **[SOTA]** Rodney G. Downey, Antonio Montalbán. *The isomorphism problem for torsion-free abelian groups is analytic complete.* Journal of Algebra, 320 (2008), 2291–2300.
-- **[Survey]** Simon Thomas. *Superrigidity and countable Borel equivalence relations.* Annals of Pure and Applied Logic, 120 (2003), 237–262.
-- **[Survey]** Su Gao. *Invariant Descriptive Set Theory.* CRC Press, Pure and Applied Mathematics 293, 2009.
-- **[Survey]** A. S. Kechris. *The theory of countable Borel equivalence relations.* Cambridge Tracts in Mathematics, Cambridge University Press, 2024.
+- **[SOTA / Recent]** Gianluca Paolini, Saharon Shelah. *Torsion-free abelian groups are Borel complete.* arXiv:2102.12371; Annals of Mathematics, 2025. [DOI](https://doi.org/10.4007/annals.2024.199.3.4)
+- **[SOTA]** Rodney G. Downey, Antonio Montalbán. *The isomorphism problem for torsion-free abelian groups is analytic complete.* Journal of Algebra, 320 (2008), 2291–2300. [DOI](https://doi.org/10.1016/j.jalgebra.2008.06.007)
+- **[Survey]** Simon Thomas. *Superrigidity and countable Borel equivalence relations.* Annals of Pure and Applied Logic, 120 (2003), 237–262. [DOI](https://doi.org/10.1016/s0168-0072(02)00068-4)
+- **[Survey]** Su Gao. *Invariant Descriptive Set Theory.* CRC Press, Pure and Applied Mathematics 293, 2009. [DOI](https://doi.org/10.1201/9781584887942)
+- **[Survey]** A. S. Kechris. *The theory of countable Borel equivalence relations.* Cambridge Tracts in Mathematics, Cambridge University Press, 2024. [DOI](https://doi.org/10.1017/9781009562256)
+- **[SOTA]** Jeffrey Bergfalk, Martino Lupini, Aristotelis Panagiotopoulos. *The definable content of homological invariants I: Ext\mathrm{Ext} and lim1\mathrm{lim}^1.* 2024. — [DOI](https://doi.org/10.1112/plms.12631)
+- **[SOTA]** Assaf Shani. *Strong ergodicity around countable products of countable equivalence relations.* 2024. — [DOI](https://doi.org/10.1007/s11856-024-2654-5)
 
 ## 10. Worked Example / Concrete Special Case
 

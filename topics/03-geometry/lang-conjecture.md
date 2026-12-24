@@ -4,10 +4,11 @@ title: "Lang Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Lang Conjecture
@@ -94,13 +95,15 @@ Proven: (i) $n=1$; (ii) subvarieties of (semi)abelian varieties, where a group l
 
 Missing: any statement about a **single explicitly given** variety of general type of dimension $\ge 2$ that is not embedded in an abelian variety. Concretely, it is unknown whether the Fermat quintic surface $x^5+y^5+z^5+w^5=0$ has Zariski-dense rational points over some number field, and unknown whether some general-type surface in $\mathbb{P}^3$ carries a Zariski-dense entire curve. The step to be crossed is the passage from *existence* of a nonzero jet differential to *effective control of its base locus* for arbitrary (non-generic) $X$, together with a mechanism converting analytic degeneracy into arithmetic degeneracy.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Hodge-theoretic Diophantine geometry.** The Lawrence–Venkatesh $p$-adic period-map method proves non-density of rational points for families with large monodromy; extensions to hypersurfaces of large degree and to Shimura-type settings are the most active arithmetic route to (L1). *(frontier — verify)* claims of Lang-type degeneracy for new classes of complete intersections via variational Hodge theory appear in 2025–26 preprints.
 - **Effective hyperbolicity.** Groups around Demailly's school (Grenoble), Brotbek (Strasbourg), Deng (Chinese Academy of Sciences), Cadorel, Rousseau (Brest/IRL) push degree bounds toward the conjecturally optimal $d\ge 2n+1$ for hypersurfaces in $\mathbb{P}^{n+1}$; Riedl–Yang's Grassmannian technique reduces the Kobayashi conjecture in dimension $n$ to a statement in dimension $2n$-ish, giving polynomial rather than exponential targets.
 - **Nonabelian Hodge / representation-theoretic hyperbolicity.** Brunebarbe, Cadorel–Deng–Yamanoi prove pseudo-Kobayashi hyperbolicity for varieties admitting big representations of $\pi_1$ — the largest non-generic class currently reachable.
 - **Uniformity and counting.** Explicit verification programs (Mordell–Weil sieve, quadratic Chabauty, Balakrishnan–Dogra–Müller–Tuitman–Vonk) test the Caporaso–Harris–Mazur uniformity predictions on curves and surfaces.
 - **Model theory.** Function-field analogues (Hrushovski's proof of Mordell–Lang in positive characteristic) remain a source of structural analogies.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bei et al. (2024) on *Weakly Kähler hyperbolic manifolds and the Green–Griffiths–Lang conjecture* ([DOI](https://doi.org/10.1515/crelle-2023-0094)).
 
 ## 8. Future Work
 
@@ -115,7 +118,7 @@ Missing: any statement about a **single explicitly given** variety of general ty
 - **[Foundational]** S. Lang. *Higher dimensional Diophantine problems.* Bulletin of the AMS 80 (1974), 779–787. [DOI](https://doi.org/10.1090/s0002-9904-1974-13516-0)
 - **[Foundational]** S. Lang. *Hyperbolic and Diophantine analysis.* Bulletin of the AMS (N.S.) 14 (1986), 159–205. [DOI](https://doi.org/10.1007/978-1-4612-2116-6_15)
 - **[Foundational]** M. Green, P. Griffiths. *Two applications of algebraic geometry to entire holomorphic mappings.* In: The Chern Symposium 1979, Springer, 1980, 41–74. [DOI](https://doi.org/10.1007/978-1-4613-8109-9_4)
-- **[Foundational]** G. Faltings. *Diophantine approximation on abelian varieties.* Annals of Mathematics 133 (1991), 549–576.
+- **[Foundational]** G. Faltings. *Diophantine approximation on abelian varieties.* Annals of Mathematics 133 (1991), 549–576. [DOI](https://doi.org/10.2307/2944319)
 - **[Foundational]** G. Faltings. *The general case of S. Lang's conjecture.* In: Barsotti Symposium in Algebraic Geometry, Academic Press, 1994, 175–182.
 - **[SOTA]** P. Vojta. *Integral points on subvarieties of semiabelian varieties, I.* Inventiones Mathematicae 126 (1996), 133–181. [DOI](https://doi.org/10.1007/s002220050092)
 - **[SOTA]** M. McQuillan. *Diophantine approximations and foliations.* Publications Mathématiques de l'IHÉS 87 (1998), 121–174. [DOI](https://doi.org/10.1007/bf02698862)
@@ -131,6 +134,7 @@ Missing: any statement about a **single explicitly given** variety of general ty
 - **[Survey]** S. Lang. *Number Theory III: Diophantine Geometry.* Encyclopaedia of Mathematical Sciences 60, Springer, 1991.
 - **[Survey]** J.-P. Demailly. *Recent results on the Kobayashi and Green–Griffiths–Lang conjectures.* Japanese Journal of Mathematics 15 (2020), 1–120. [DOI](https://doi.org/10.1007/s11537-019-1566-3)
 - **[Survey]** A. Javanpeykar. *The Lang–Vojta conjectures on projective pseudo-hyperbolic varieties.* In: Arithmetic Geometry of Logarithmic Pairs and Hyperbolicity of Moduli Spaces, CRM Short Courses, Springer, 2020. [DOI](https://doi.org/10.1007/978-3-030-49864-1_3)
+- **[SOTA]** Francesco Bei, Simone Diverio, et al.. *Weakly Kähler hyperbolic manifolds and the Green–Griffiths–Lang conjecture.* 2024. — [DOI](https://doi.org/10.1515/crelle-2023-0094)
 
 ## 10. Worked Example / Concrete Special Case
 

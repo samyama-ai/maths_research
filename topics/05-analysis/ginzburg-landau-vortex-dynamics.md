@@ -4,10 +4,11 @@ title: "Ginzburg-Landau Vortex Dynamics"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Ginzburg-Landau Vortex Dynamics
@@ -106,10 +107,10 @@ Leading analysts articulate several strategic pathways for future resolution:
 
 ## 9. Key References
 
-- **[Foundational]** Bethuel, F., Brezis, H., & Hélein, C. *Ginzburg-Landau Vortices*. Progress in Nonlinear Differential Equations and Their Applications, Vol. 13, Birkhäuser, 1994.
+- **[Foundational]** Bethuel, F., Brezis, H., & Hélein, C. *Ginzburg-Landau Vortices*. Progress in Nonlinear Differential Equations and Their Applications, Vol. 13, Birkhäuser, 1994. [DOI](https://doi.org/10.1007/978-1-4612-0287-5)
 - **[Foundational]** Jerrard, R. L., & Soner, H. M. "Dynamics of Ginzburg-Landau vortices." *Archive for Rational Mechanics and Analysis*, 150(4), 1999.
 - **[Foundational]** Lin, F.-H. "Some dynamical properties of Ginzburg-Landau vortices." *Communications on Pure and Applied Mathematics*, 49(4), 1996.
-- **[Survey]** Sandier, S., & Serfaty, S. *Vortices in the Magnetic Ginzburg-Landau Model*. Progress in Nonlinear Differential Equations and Their Applications, Vol. 70, Birkhäuser, 2007.
+- **[Survey]** Sandier, S., & Serfaty, S. *Vortices in the Magnetic Ginzburg-Landau Model*. Progress in Nonlinear Differential Equations and Their Applications, Vol. 70, Birkhäuser, 2007. [DOI](https://doi.org/10.1007/978-0-8176-4550-2)
 - **[SOTA / Recent]** Jerrard, R. L., & Smets, D. "Vortex dynamics for CGLE in $\mathbb{R}^2$." *Annales Scientifiques de l'École Normale Supérieure*, 48(2), 2015.
 - **[SOTA / Recent]** Kurzke, M., Melcher, C., Moser, R., & Spirn, D. "Ginzburg-Landau vortices driven by the Landau-Lifshitz-Gilbert equation." *Archive for Rational Mechanics and Analysis*, 199(3), 2011.
 

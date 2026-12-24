@@ -4,10 +4,11 @@ title: "Kakeya Conjecture"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kakeya Conjecture
@@ -89,13 +90,15 @@ Proven: $\dim_H K \ge \max\{\frac{n+2}{2},\ (2-\sqrt2)(n-4)+3\}$ for $n \ge 4$; 
 
 The precise barrier: current arguments bound the multiplicity of a tube family by counting incidences at a single scale and then inducting. Closing the gap requires a **structure theorem**: any $\delta$-tube family in $\mathbb{R}^n$ with $|\bigcup T| \le \delta^{\varepsilon}$ must be sticky (i.e. the map direction $\mapsto$ tube is Lipschitz after refinement) and hence, by a Wang–Zahl-type induction, self-similar and contradictory. Sticky reduction is known in $\mathbb{R}^3$; extending it to $\mathbb{R}^n$ is the open step. Separately, the maximal conjecture demands a bound uniform over all tube multiplicities, not just for tube families arising from an actual Kakeya set — the set-to-maximal upgrade is not formal.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Wang–Zahl programme.** Hong Wang (NYU/IHES) and Joshua Zahl (UBC) posted *Volume estimates for unions of convex sets, and the Kakeya set conjecture in three dimensions* (arXiv:2502.17655, Feb 2025), proving $\dim K = 3$ in $\mathbb{R}^3$; accepted at *Annals of Mathematics* *(frontier — verify)*. Follow-up work targets the $\mathbb{R}^3$ maximal function and $\mathbb{R}^4$ via a higher-dimensional sticky reduction *(frontier — verify)*.
 - **Restriction consequences.** Wang–Zahl's improved restriction estimate in $\mathbb{R}^3$ and Guth–Wang–Zhang's local smoothing theorem for the 2+1-dimensional wave equation (Annals 2020) feed back into Kakeya-type estimates.
 - **Polynomial partitioning / algebraic methods.** Guth (MIT), Zahl, Katz (Rice), Zhang, Ou; Gromov's algebraic lemma and semialgebraic-set bounds as the engine for $n \ge 4$.
 - **Furstenberg-set and projection theory.** Orponen, Shmerkin, Ren–Wang (the $\mathbb{R}^2$ Furstenberg set conjecture, resolved 2023) provide the incidence toolkit that Wang–Zahl reuse.
 - **Finite-field and $p$-adic analogues, Assouad/packing variants**, and Keleti's line-segment extension conjecture, as tests for what dimension-theoretic phenomena are real.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhou et al. (2026) on *Kakeya Truncation Phase Transition I: A Conditional Closure Framework for the Four-Dimensional Kakeya Conjecture—Plane Concentration Lemma, Local Extendibility, and Global Accumulation* ([DOI](https://doi.org/10.5281/zenodo.21768183)); and Wang et al. (2025) on *The Assouad dimension of Kakeya sets in \mathbb{R}^{3}* ([DOI](https://doi.org/10.1007/s00222-025-01336-x)).
 
 ## 8. Future Work
 
@@ -114,7 +117,7 @@ The precise barrier: current arguments bound the multiplicity of a tube family b
 - **[Foundational]** J. Bourgain. *Besicovitch type maximal operators and applications to Fourier analysis.* Geometric and Functional Analysis 1 (1991), 147–187. [DOI](https://doi.org/10.1007/bf01896376)
 - **[Foundational]** T. Wolff. *An improved bound for Kakeya type maximal functions.* Revista Matemática Iberoamericana 11 (1995), 651–674. [DOI](https://doi.org/10.4171/rmi/188)
 - **[Survey]** T. Wolff. *Recent work connected with the Kakeya problem.* In *Prospects in Mathematics* (H. Rossi, ed.), Amer. Math. Soc., 1999, 129–162.
-- **[Survey]** P. Mattila. *Fourier Analysis and Hausdorff Dimension.* Cambridge University Press, 2015.
+- **[Survey]** P. Mattila. *Fourier Analysis and Hausdorff Dimension.* Cambridge University Press, 2015. [DOI](https://doi.org/10.1017/cbo9781316227619)
 - **[Milestone]** N. Katz, I. Łaba, T. Tao. *An improved bound on the Minkowski dimension of Besicovitch sets in $\mathbb{R}^3$.* Annals of Mathematics 152 (2000), 383–446. [DOI](https://doi.org/10.2307/2661389)
 - **[Milestone]** N. Katz, T. Tao. *New bounds for Kakeya problems.* Journal d'Analyse Mathématique 87 (2002), 231–263. [DOI](https://doi.org/10.1007/bf02868476)
 - **[Milestone]** J. Bennett, A. Carbery, T. Tao. *On the multilinear restriction and Kakeya conjectures.* Acta Mathematica 196 (2006), 261–302. [DOI](https://doi.org/10.1007/s11511-006-0006-4)
@@ -122,9 +125,11 @@ The precise barrier: current arguments bound the multiplicity of a tube family b
 - **[Milestone]** L. Guth. *The endpoint case of the Bennett–Carbery–Tao multilinear Kakeya conjecture.* Acta Mathematica 205 (2010), 263–286. [DOI](https://doi.org/10.1007/s11511-010-0055-6)
 - **[SOTA]** N. Katz, J. Zahl. *An improved bound on the Hausdorff dimension of Besicovitch sets in $\mathbb{R}^3$.* J. Amer. Math. Soc. 32 (2019), 195–259.
 - **[SOTA]** J. Zahl. *New Kakeya estimates using Gromov's algebraic lemma.* Advances in Mathematics 380 (2021), 107596. [DOI](https://doi.org/10.1016/j.aim.2021.107596)
-- **[SOTA]** H. Wang, J. Zahl. *Sticky Kakeya sets and the sticky Kakeya conjecture.* arXiv:2210.09581 (2022).
+- **[SOTA]** H. Wang, J. Zahl. *Sticky Kakeya sets and the sticky Kakeya conjecture.* arXiv:2210.09581 (2022). [DOI](https://doi.org/10.1090/jams/1067)
 - **[SOTA]** H. Wang, J. Zahl. *Volume estimates for unions of convex sets, and the Kakeya set conjecture in three dimensions.* arXiv:2502.17655 (2025).
-- **[Textbook]** L. Guth. *Polynomial Methods in Combinatorics.* University Lecture Series 64, Amer. Math. Soc., 2016.
+- **[Textbook]** L. Guth. *Polynomial Methods in Combinatorics.* University Lecture Series 64, Amer. Math. Soc., 2016. [DOI](https://doi.org/10.1090/ulect/064)
+- **[SOTA]** Changzheng Zhou, ZIQING zhou. *Kakeya Truncation Phase Transition I: A Conditional Closure Framework for the Four-Dimensional Kakeya Conjecture—Plane Concentration Lemma, Local Extendibility, and Global Accumulation.* 2026. — [DOI](https://doi.org/10.5281/zenodo.21768183)
+- **[SOTA]** Hong Wang, Joshua Zahl. *The Assouad dimension of Kakeya sets in \mathbb{R}^{3}.* 2025. — [DOI](https://doi.org/10.1007/s00222-025-01336-x)
 
 ## 10. Worked Example / Concrete Special Case
 

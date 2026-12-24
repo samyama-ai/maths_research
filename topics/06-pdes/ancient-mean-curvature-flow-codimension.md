@@ -4,10 +4,11 @@ title: "Rigidity of Ancient Solutions to the Mean Curvature Flow in Higher Codim
 topic: 06-pdes
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Rigidity of Ancient Solutions to the Mean Curvature Flow in Higher Codimension
@@ -93,7 +94,7 @@ The exact barrier is threefold:
 2. **Codimension reduction with sharp constants.** Naff's estimate $|A^-|^2\le\varepsilon|H|^2+C_\varepsilon$ is proved inside the Andrews–Baker range using the same algebra; extending it to the sharp range is a coupled problem.
 3. **Replacing Harnack.** Even granted (1) and (2), the noncompact case needs an eternal-solution rigidity mechanism. In codimension one this is Harnack plus noncollapsing; both inputs are missing for $m\ge2$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Lynch–Nguyen programme (Tübingen / Queen Mary London).** High-codimension MCF with surgery, cylindrical and convexity estimates for pinched flows; the ancient rigidity theorem is a corollary of the same estimates. Continuing work targets surgery beyond the $c_n$ threshold.
 - **Naff (Princeton / MIT circle).** Codimension estimates and classification of singularity models of pinched flows; extension to ancient solutions in spheres and to Ricci-flow analogues. *(frontier — verify)* Ongoing attempts to prove a Harnack-type estimate for the scalar $|H|$ under pinching.
@@ -101,6 +102,8 @@ The exact barrier is threefold:
 - **Lei–Xu and collaborators (Zhejiang).** Sharp differentiable-sphere-theorem style pinching constants for MCF of arbitrary codimension, with claimed improvements towards $\frac1{n-1}$ for large $n$. *(frontier — verify)*
 - **Brendle–Choi–Daskalopoulos–Sesum school.** Codimension-one ancient classification (ovals, bowls) as the model to be transplanted; the ancient-oval uniqueness proof's Poincaré-inequality method is the main candidate for import.
 - **Lagrangian and symplectic MCF (Neves, Wood, Su).** Ancient solutions with the Lagrangian condition — a natural higher-codimension class where the normal bundle is identified with $T^*M$, giving extra structure not available in general.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chodosh et al. (2024) on *Mean curvature flow with generic initial data* ([DOI](https://doi.org/10.1007/s00222-024-01258-0)); and Choi et al. (2025) on *Classification of bubble-sheet ovals in ℝ4* ([DOI](https://doi.org/10.2140/gt.2025.29.931)).
 
 ## 8. Future Work
 
@@ -113,20 +116,22 @@ The exact barrier is threefold:
 
 ## 9. Key References
 
-- **[Foundational]** G. Huisken. *Flow by mean curvature of convex surfaces into spheres.* Journal of Differential Geometry 20 (1984), 237–266.
-- **[Foundational]** R. S. Hamilton. *Harnack estimate for the mean curvature flow.* Journal of Differential Geometry 41 (1995), 215–226.
-- **[Foundational]** B. Andrews, C. Baker. *Mean curvature flow of pinched submanifolds to spheres.* Journal of Differential Geometry 85 (2010), 357–395.
+- **[Foundational]** G. Huisken. *Flow by mean curvature of convex surfaces into spheres.* Journal of Differential Geometry 20 (1984), 237–266. [DOI](https://doi.org/10.4310/jdg/1214438998)
+- **[Foundational]** R. S. Hamilton. *Harnack estimate for the mean curvature flow.* Journal of Differential Geometry 41 (1995), 215–226. [DOI](https://doi.org/10.4310/jdg/1214456010)
+- **[Foundational]** B. Andrews, C. Baker. *Mean curvature flow of pinched submanifolds to spheres.* Journal of Differential Geometry 85 (2010), 357–395. [DOI](https://doi.org/10.4310/jdg/1292940688)
 - **[Foundational]** C. Baker. *The mean curvature flow of submanifolds of high codimension.* PhD thesis, Australian National University, 2010 (arXiv:1104.4409).
-- **[Foundational]** M.-T. Wang. *Long-time existence and convergence of graphic mean curvature flow in arbitrary codimension.* Inventiones Mathematicae 148 (2002), 525–543.
-- **[SOTA / Recent]** S. Lynch, H. T. Nguyen. *Pinched ancient solutions to the high codimension mean curvature flow.* Calculus of Variations and Partial Differential Equations 60 (2021), Paper No. 29.
-- **[SOTA / Recent]** K. Naff. *Codimension estimates in mean curvature flow.* arXiv:1906.03340 (2019).
-- **[SOTA / Recent]** S. Risa, C. Sinestrari. *Ancient solutions of geometric flows with curvature pinching.* Journal of Geometric Analysis 29 (2019), 1206–1232.
-- **[SOTA / Recent]** G. Huisken, C. Sinestrari. *Convex ancient solutions of the mean curvature flow.* Journal of Differential Geometry 101 (2015), 267–287.
-- **[SOTA / Recent]** S. Angenent, P. Daskalopoulos, N. Sesum. *Uniqueness of two-convex closed ancient solutions to the mean curvature flow.* Annals of Mathematics (2) 192 (2020), 353–436.
-- **[SOTA / Recent]** S. Brendle, K. Choi. *Uniqueness of convex ancient solutions to mean curvature flow in $\mathbb{R}^3$.* Inventiones Mathematicae 217 (2019), 35–76.
-- **[SOTA / Recent]** P. Bryan, J. Louie. *Classification of convex ancient solutions to curve shortening flow on the sphere.* Journal of Geometric Analysis 26 (2016), 858–872.
-- **[Survey]** C. Mantegazza. *Lecture Notes on Mean Curvature Flow.* Progress in Mathematics 290, Birkhäuser, 2011.
+- **[Foundational]** M.-T. Wang. *Long-time existence and convergence of graphic mean curvature flow in arbitrary codimension.* Inventiones Mathematicae 148 (2002), 525–543. [DOI](https://doi.org/10.1007/s002220100201)
+- **[SOTA / Recent]** S. Lynch, H. T. Nguyen. *Pinched ancient solutions to the high codimension mean curvature flow.* Calculus of Variations and Partial Differential Equations 60 (2021), Paper No. 29. [DOI](https://doi.org/10.1007/s00526-020-01888-1)
+- **[SOTA / Recent]** K. Naff. *Convexity estimates for high codimension mean curvature flow.* Math. Ann. 385, 2023 ([arXiv:2006.05227](https://arxiv.org/abs/2006.05227)). [DOI](https://doi.org/10.1007/s00208-022-02545-y)
+- **[SOTA / Recent]** S. Risa, C. Sinestrari. *Ancient solutions of geometric flows with curvature pinching.* Journal of Geometric Analysis 29 (2019), 1206–1232. [DOI](https://doi.org/10.1007/s12220-018-0036-0)
+- **[SOTA / Recent]** G. Huisken, C. Sinestrari. *Convex ancient solutions of the mean curvature flow.* Journal of Differential Geometry 101 (2015), 267–287. [DOI](https://doi.org/10.4310/jdg/1442364652)
+- **[SOTA / Recent]** S. Angenent, P. Daskalopoulos, N. Sesum. *Uniqueness of two-convex closed ancient solutions to the mean curvature flow.* Annals of Mathematics (2) 192 (2020), 353–436. [DOI](https://doi.org/10.4007/annals.2020.192.2.2)
+- **[SOTA / Recent]** S. Brendle, K. Choi. *Uniqueness of convex ancient solutions to mean curvature flow in $\mathbb{R}^3$.* Inventiones Mathematicae 217 (2019), 35–76. [DOI](https://doi.org/10.1007/s00222-019-00859-4)
+- **[SOTA / Recent]** P. Bryan, J. Louie. *Classification of convex ancient solutions to curve shortening flow on the sphere.* Journal of Geometric Analysis 26 (2016), 858–872. [DOI](https://doi.org/10.1007/s12220-015-9574-x)
+- **[Survey]** C. Mantegazza. *Lecture Notes on Mean Curvature Flow.* Progress in Mathematics 290, Birkhäuser, 2011. [DOI](https://doi.org/10.1007/978-3-0348-0145-4)
 - **[Survey]** R. Haslhofer. *Lectures on curve shortening flow* / K. Ecker. *Regularity Theory for Mean Curvature Flow.* Progress in Nonlinear Differential Equations 57, Birkhäuser, 2004.
+- **[SOTA]** Otis Chodosh, Kyeongsu Choi, et al.. *Mean curvature flow with generic initial data.* 2024. — [DOI](https://doi.org/10.1007/s00222-024-01258-0)
+- **[SOTA]** Beomjun Choi, Panagiota Daskalopoulos, et al.. *Classification of bubble-sheet ovals in ℝ4.* 2025. — [DOI](https://doi.org/10.2140/gt.2025.29.931)
 
 ## 10. Worked Example / Concrete Special Case
 

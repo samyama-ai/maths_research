@@ -4,10 +4,11 @@ title: "Brualdi–Hollingsworth Conjecture on Rainbow Spanning Trees"
 topic: 07-combinatorics
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Brualdi–Hollingsworth Conjecture on Rainbow Spanning Trees
@@ -91,12 +92,14 @@ Two distinct barriers must be crossed:
 1. **Effectivise $n_0$.** Glock–Kühn–Montgomery–Osthus use iterative absorption with an unquantified reservoir; extracting an explicit $n_0$ (even $10^{10}$) would reduce the conjecture to a finite — if presently infeasible — computation and to a bridging argument.
 2. **A finite-$n$ argument.** No induction from $K_{2n}$ to $K_{2n+2}$ is known: deleting two vertices from a one-factorization of $K_{2n+2}$ does not yield a one-factorization of $K_{2n}$ (it yields a near-one-factorization with $2n+1$ classes of size $n-1$ or $n$), so the natural recursion breaks at the first step.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Birmingham / Warwick school (Kühn, Osthus, Glock, Montgomery).** Continued development of iterative absorption for rainbow decompositions; the same machinery resolved Ringel's conjecture and the Oberwolfach problem. Current effort targets quantitative absorption with explicit thresholds. *(frontier — verify)*
 - **ETH / Zurich (Sudakov, Pokrovskiy and collaborators).** Rainbow structures in *bounded* rather than proper colourings: results for colourings where each colour appears at most $(1-\varepsilon)n/2$ times generalise the one-factorization case and are the natural next target.
 - **Latin-square viewpoint.** The Brualdi–Hollingsworth problem is a symmetric analogue of the Ryser–Brualdi–Stein transversal problem; transfer of the recent full resolution of Ryser–Brualdi–Stein for large orders to the tree setting is actively pursued. *(frontier — verify)*
 - **Computational.** Exhaustive/SAT-based verification for $2n = 8, 10, 12$ over all non-isomorphic one-factorizations (6 for $K_8$, 396 for $K_{10}$, 526\,915\,620 for $K_{12}$) is feasible up to $2n=10$ and reported consistent with the conjecture; $2n = 12$ is at the edge of exhaustive search. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hörsch et al. (2024) on *Rainbow Bases in Matroids* ([DOI](https://doi.org/10.1137/22m1516750)).
 
 ## 8. Future Work
 
@@ -108,16 +111,17 @@ Two distinct barriers must be crossed:
 
 ## 9. Key References
 
-- **[Foundational]** R. A. Brualdi, S. Hollingsworth. *Multicolored trees in complete graphs.* Journal of Combinatorial Theory, Series B, 68(2):310–313, 1996.
+- **[Foundational]** R. A. Brualdi, S. Hollingsworth. *Multicolored trees in complete graphs.* Journal of Combinatorial Theory, Series B, 68(2):310–313, 1996. [DOI](https://doi.org/10.1006/jctb.1996.0071)
 - **[Foundational]** J. Krussel, S. Marshall, H. Verrall. *Spanning trees orthogonal to one-factorizations of $K_{2n}$.* Ars Combinatoria, 57:77–82, 2000.
 - **[Foundational]** G. M. Constantine. *Multicolored parallelisms of isomorphic spanning trees.* Discrete Mathematics and Theoretical Computer Science, 5:121–125, 2002.
-- **[Partial]** S. Akbari, A. Alipour, H.-L. Fu, Y.-H. Lo. *Multicolored parallelisms of isomorphic spanning trees.* SIAM Journal on Discrete Mathematics, 20(3):564–567, 2006.
-- **[Partial]** J. Carraher, S. G. Hartke, P. Horn. *Edge-disjoint rainbow spanning trees in complete graphs.* European Journal of Combinatorics, 57:71–84, 2016.
-- **[Partial]** P. Horn. *Rainbow spanning trees in complete graphs colored by one-factorizations.* Journal of Graph Theory, 87(3):333–346, 2018.
-- **[SOTA]** R. Montgomery, A. Pokrovskiy, B. Sudakov. *Decompositions into spanning rainbow structures.* Proceedings of the London Mathematical Society, 119(4):899–959, 2019.
-- **[SOTA]** S. Glock, D. Kühn, R. Montgomery, D. Osthus. *Decompositions into isomorphic rainbow spanning trees.* Journal of Combinatorial Theory, Series B, 146:439–484, 2021.
-- **[Survey]** A. Pokrovskiy. *Rainbow subgraphs and their applications.* In *Surveys in Combinatorics 2022*, London Mathematical Society Lecture Note Series, Cambridge University Press, 2022.
-- **[Background]** J. Edmonds. *Matroid intersection.* Annals of Discrete Mathematics, 4:39–49, 1979.
+- **[Partial]** S. Akbari, A. Alipour, H.-L. Fu, Y.-H. Lo. *Multicolored parallelisms of isomorphic spanning trees.* SIAM Journal on Discrete Mathematics, 20(3):564–567, 2006. [DOI](https://doi.org/10.1137/s0895480104446015)
+- **[Partial]** J. Carraher, S. G. Hartke, P. Horn. *Edge-disjoint rainbow spanning trees in complete graphs.* European Journal of Combinatorics, 57:71–84, 2016. [DOI](https://doi.org/10.1016/j.ejc.2016.04.003)
+- **[Partial]** P. Horn. *Rainbow spanning trees in complete graphs colored by one-factorizations.* Journal of Graph Theory, 87(3):333–346, 2018. [DOI](https://doi.org/10.1002/jgt.22160)
+- **[SOTA]** R. Montgomery, A. Pokrovskiy, B. Sudakov. *Decompositions into spanning rainbow structures.* Proceedings of the London Mathematical Society, 119(4):899–959, 2019. [DOI](https://doi.org/10.1112/plms.12245)
+- **[SOTA]** S. Glock, D. Kühn, R. Montgomery, D. Osthus. *Decompositions into isomorphic rainbow spanning trees.* Journal of Combinatorial Theory, Series B, 146:439–484, 2021. [DOI](https://doi.org/10.1016/j.jctb.2020.03.002)
+- **[Survey]** A. Pokrovskiy. *Rainbow subgraphs and their applications.* In *Surveys in Combinatorics 2022*, London Mathematical Society Lecture Note Series, Cambridge University Press, 2022. [DOI](https://doi.org/10.1017/9781009093927.007)
+- **[Background]** J. Edmonds. *Matroid intersection.* Annals of Discrete Mathematics, 4:39–49, 1979. [DOI](https://doi.org/10.1016/s0167-5060(08)70817-3)
+- **[SOTA]** Florian Hörsch, Tomáš Kaiser, Matthias Kriesell. *Rainbow Bases in Matroids.* 2024. — [DOI](https://doi.org/10.1137/22m1516750)
 
 ## 10. Worked Example / Concrete Special Case
 

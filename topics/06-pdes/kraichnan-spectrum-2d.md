@@ -4,10 +4,11 @@ title: "Kraichnan Spectrum 2D"
 topic: 06-pdes
 status: empirically-supported
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # The Kraichnan Spectrum for Two-Dimensional Turbulence
@@ -83,13 +84,15 @@ Between Section 4 and Section 1 lie two distinct steps.
 
 Even granting both, universality of $C_\epsilon$ and the presence or absence of the $[\ln(k/k_f)]^{-1/3}$ factor remain open at the level of numerics: no simulation has the decade count to distinguish $k^{-3}$ from $k^{-3}(\ln k)^{-1/3}$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Stochastic-PDE school** (Bedrossian, Punshon-Smith, Coti Zelati, Weber; Northwestern / Maryland / EPFL / GSSI). Programme: use Lyapunov-exponent and Malliavin-calculus machinery — the same that proved the Batchelor spectrum — to attack the 2D velocity field itself. Effort is concentrated on the *inverse* cascade, where non-intermittency makes Gaussian-like closures plausible. *(frontier — verify)*
 - **Onsager-type flexibility.** Convex integration has produced non-conservative 2D Euler solutions with vorticity in $L^p$ (Buckmaster–De Lellis–Székelyhidi lineage; Giri–Radu 2023 for the 3D Onsager endpoint). Whether such solutions can be exhibited as $\nu\to0$ limits of *forced stationary* 2D flows — the object the conjecture concerns — is the live question. *(frontier — verify)*
 - **Ultra-high-resolution DNS** on GPU clusters, targeting three clean decades in the enstrophy range to test the log correction; groups at Torino (Boffetta, Musacchio), St Andrews (Dritschel, Scott), and KTH (Lindborg).
 - **Oceanic/atmospheric validation**: submesoscale-permitting models and altimetry continue to test whether observed $k^{-3}$-to-$k^{-5/3}$ transitions are KBL or a distinct wave–vortex decomposition (Bühler, Callies, Ferrari).
 - **Wave-turbulence rigor**: Deng–Hani's derivation of the wave kinetic equation raises the prospect of a first-principles kinetic derivation for weakly nonlinear 2D systems, though 2D Navier–Stokes is strongly nonlinear and not directly covered.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Eyink (2024) on *Onsager's ‘ideal turbulence’ theory* ([DOI](https://doi.org/10.1017/jfm.2024.415)); and Alexakis et al. (2024) on *Large-scale self-organization in dry turbulent atmospheres* ([DOI](https://doi.org/10.1126/science.adg8269)).
 
 ## 8. Future Work
 
@@ -101,23 +104,25 @@ Even granting both, universality of $C_\epsilon$ and the presence or absence of 
 
 ## 9. Key References
 
-- **[Foundational]** R. H. Kraichnan. *Inertial ranges in two-dimensional turbulence.* Physics of Fluids **10**, 1417–1423, 1967.
-- **[Foundational]** G. K. Batchelor. *Computation of the energy spectrum in homogeneous two-dimensional turbulence.* Physics of Fluids **12**, Suppl. II, 233–239, 1969.
-- **[Foundational]** C. E. Leith. *Diffusion approximation for two-dimensional turbulence.* Physics of Fluids **11**, 671–673, 1968.
-- **[Foundational]** R. H. Kraichnan. *Inertial-range transfer in two- and three-dimensional turbulence.* Journal of Fluid Mechanics **47**, 525–535, 1971.
-- **[Theory]** G. L. Eyink. *Exact results on stationary turbulence in 2D: consequences of vorticity conservation.* Physica D **91**, 97–142, 1996.
-- **[Theory]** D. Bernard. *Three-point velocity correlation functions in two-dimensional forced turbulence.* Physical Review E **60**, 6184–6187, 1999.
-- **[Rigorous]** P. Constantin, W. E, E. S. Titi. *Onsager's conjecture on the energy conservation for solutions of Euler's equation.* Communications in Mathematical Physics **165**, 207–209, 1994.
-- **[Rigorous]** P. Constantin, F. Ramos. *Inviscid limit for damped and driven incompressible Navier–Stokes equations in $\mathbb{R}^2$.* Communications in Mathematical Physics **275**, 529–551, 2007.
+- **[Foundational]** R. H. Kraichnan. *Inertial ranges in two-dimensional turbulence.* Physics of Fluids **10**, 1417–1423, 1967. [DOI](https://doi.org/10.1063/1.1762301)
+- **[Foundational]** G. K. Batchelor. *Computation of the energy spectrum in homogeneous two-dimensional turbulence.* Physics of Fluids **12**, Suppl. II, 233–239, 1969. [DOI](https://doi.org/10.1063/1.1692443)
+- **[Foundational]** C. E. Leith. *Diffusion approximation for two-dimensional turbulence.* Physics of Fluids **11**, 671–673, 1968. [DOI](https://doi.org/10.1063/1.1691968)
+- **[Foundational]** R. H. Kraichnan. *Inertial-range transfer in two- and three-dimensional turbulence.* Journal of Fluid Mechanics **47**, 525–535, 1971. [DOI](https://doi.org/10.1017/s0022112071001216)
+- **[Theory]** G. L. Eyink. *Exact results on stationary turbulence in 2D: consequences of vorticity conservation.* Physica D **91**, 97–142, 1996. [DOI](https://doi.org/10.1016/0167-2789(95)00250-2)
+- **[Theory]** D. Bernard. *Three-point velocity correlation functions in two-dimensional forced turbulence.* Physical Review E **60**, 6184–6187, 1999. [DOI](https://doi.org/10.1103/physreve.60.6184)
+- **[Rigorous]** P. Constantin, W. E, E. S. Titi. *Onsager's conjecture on the energy conservation for solutions of Euler's equation.* Communications in Mathematical Physics **165**, 207–209, 1994. [DOI](https://doi.org/10.1007/bf02099744)
+- **[Rigorous]** P. Constantin, F. Ramos. *Inviscid limit for damped and driven incompressible Navier–Stokes equations in $\mathbb{R}^2$.* Communications in Mathematical Physics **275**, 529–551, 2007. [DOI](https://doi.org/10.1007/s00220-007-0310-7)
 - **[Rigorous]** C. Foias, M. S. Jolly, O. P. Manley, R. Rosa. *Statistical estimates for the Navier–Stokes equations and the Kraichnan theory of 2-D fully developed turbulence.* Journal of Statistical Physics **108**, 591–645, 2002.
-- **[SOTA / Recent]** J. Bedrossian, M. Coti Zelati, S. Punshon-Smith, F. Weber. *Sufficient conditions for dual cascade flux laws in the stochastic 2d Navier–Stokes equations.* Archive for Rational Mechanics and Analysis **244**, 1–58, 2022.
-- **[SOTA / Recent]** J. Bedrossian, A. Blumenthal, S. Punshon-Smith. *The Batchelor spectrum of passive scalar turbulence in stochastic fluid mechanics at fixed Reynolds number.* Communications on Pure and Applied Mathematics **75**, 1237–1291, 2022.
-- **[Numerics]** G. Boffetta. *Energy and enstrophy fluxes in the double cascade of two-dimensional turbulence.* Journal of Fluid Mechanics **589**, 253–260, 2007.
-- **[Numerics]** G. Boffetta, S. Musacchio. *Evidence for the double cascade scenario in two-dimensional turbulence.* Physical Review E **82**, 016307, 2010.
-- **[Numerics]** D. G. Dritschel, R. K. Scott, C. Macaskill, G. A. Gottwald, C. V. Tran. *Unifying scaling theory for vortex dynamics in two-dimensional turbulence.* Physical Review Letters **101**, 094501, 2008.
-- **[Survey]** G. Boffetta, R. E. Ecke. *Two-dimensional turbulence.* Annual Review of Fluid Mechanics **44**, 427–451, 2012.
+- **[SOTA / Recent]** J. Bedrossian, M. Coti Zelati, S. Punshon-Smith, F. Weber. *Sufficient conditions for dual cascade flux laws in the stochastic 2d Navier–Stokes equations.* Archive for Rational Mechanics and Analysis **244**, 1–58, 2022. [DOI](https://doi.org/10.1007/s00205-020-01503-9)
+- **[SOTA / Recent]** J. Bedrossian, A. Blumenthal, S. Punshon-Smith. *The Batchelor spectrum of passive scalar turbulence in stochastic fluid mechanics at fixed Reynolds number.* Communications on Pure and Applied Mathematics **75**, 1237–1291, 2022. [DOI](https://doi.org/10.1002/cpa.22022)
+- **[Numerics]** G. Boffetta. *Energy and enstrophy fluxes in the double cascade of two-dimensional turbulence.* Journal of Fluid Mechanics **589**, 253–260, 2007. [DOI](https://doi.org/10.1017/s0022112007008014)
+- **[Numerics]** G. Boffetta, S. Musacchio. *Evidence for the double cascade scenario in two-dimensional turbulence.* Physical Review E **82**, 016307, 2010. [DOI](https://doi.org/10.1103/physreve.82.016307)
+- **[Numerics]** D. G. Dritschel, R. K. Scott, C. Macaskill, G. A. Gottwald, C. V. Tran. *Unifying scaling theory for vortex dynamics in two-dimensional turbulence.* Physical Review Letters **101**, 094501, 2008. [DOI](https://doi.org/10.1103/physrevlett.101.094501)
+- **[Survey]** G. Boffetta, R. E. Ecke. *Two-dimensional turbulence.* Annual Review of Fluid Mechanics **44**, 427–451, 2012. [DOI](https://doi.org/10.1146/annurev-fluid-120710-101240)
 - **[Survey]** P. Tabeling. *Two-dimensional turbulence: a physicist approach.* Physics Reports **362**, 1–62, 2002.
-- **[Book]** C. Foias, O. Manley, R. Rosa, R. Temam. *Navier–Stokes Equations and Turbulence.* Cambridge University Press, 2001.
+- **[Book]** C. Foias, O. Manley, R. Rosa, R. Temam. *Navier–Stokes Equations and Turbulence.* Cambridge University Press, 2001. [DOI](https://doi.org/10.1017/cbo9780511546754)
+- **[SOTA]** Gregory L. Eyink. *Onsager's ‘ideal turbulence’ theory.* 2024. — [DOI](https://doi.org/10.1017/jfm.2024.415)
+- **[SOTA]** Alexandros Alexakis, Raffaele Marino, et al.. *Large-scale self-organization in dry turbulent atmospheres.* 2024. — [DOI](https://doi.org/10.1126/science.adg8269)
 
 ## 10. Worked Example / Concrete Special Case
 

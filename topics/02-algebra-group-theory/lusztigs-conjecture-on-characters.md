@@ -4,10 +4,11 @@ title: "Lusztig's Conjecture on Characters"
 topic: 02-algebra-group-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Lusztig's Conjecture on Characters
@@ -72,13 +73,15 @@ $$\chi(\lambda)=\sum_{\mu \le \lambda} [\Delta(\lambda):L(\mu)] \operatorname{ch
 
 Proved: the formula for $p \ge N(\Phi)$, $N$ explicit but enormous; and a *replacement* formula, valid for all $p > h$, expressed in $^p h_{y,w}$. Open: (i) the true threshold $N_{\min}(\Phi)$ — the smallest $p_0$ such that the classical formula holds for all $p \ge p_0$ — is unknown for every type of rank $\ge 4$, with the gap between Williamson's exponential lower bound and Fiebig's super-exponential upper bound spanning many orders of magnitude; (ii) no algorithm computes $^pP_{y,w}$ faster than brute-force diagrammatic calculation, so the "solved" formula does not yield numbers. The barrier to cross is a mod-$p$ substitute for hard Lefschetz that would bound torsion in $IC$ stalks in terms of $\ell(w)$ and $h$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Diagrammatic Hecke categories.** Elias–Williamson calculus, Smith–Treumann localization (Riche–Williamson; Ciappara) and Frobenius-kernel-equivariant methods are the main computational engine; groups at Sydney (Williamson), Clermont-Ferrand (Riche), MIT (Bezrukavnikov), Bonn/MPIM.
 - **Explicit $^pP$ tables.** Ongoing machine computation of $p$-canonical bases for affine $A_2$–$A_4$ and $\widetilde{B}_2$; patterns suggest sparse but unbounded deviations from $P_{y,w}$. *(frontier — verify)*
 - **Bounds on exceptional primes.** Attempts to reduce Fiebig's bound to something singly exponential in the rank using torsion-explosion duality. *(frontier — verify)*
 - **Tilting-first approach.** Donkin's tilting conjecture and $\operatorname{ch} T(\lambda)$ as the primary unknown, with $\operatorname{ch}L(\lambda)$ derived — now the standard reformulation.
 - **Categorical Langlands.** Bezrukavnikov–Riche's modular affine Hecke category and regular unipotent centralizer program, aiming to make the antispherical module computable via local geometric Langlands. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Braden et al. (2026) on *Intersection Cohomology Without Spaces* ([DOI](https://doi.org/10.1137/25m1806053)); and Achar et al. (2026) on *Free-Monodromic Mixed Tilting Sheaves on Flag Varieties* ([DOI](https://doi.org/10.1090/memo/1652)).
 
 ## 8. Future Work
 
@@ -101,6 +104,8 @@ Proved: the formula for $p \ge N(\Phi)$, $N$ explicit but enormous; and a *repla
 - **[Survey]** J. C. Jantzen. *Representations of Algebraic Groups*, 2nd ed. Math. Surveys and Monographs 107, AMS, 2003.
 - **[Survey]** G. Williamson. *Algebraic representations and constructible sheaves.* Jpn. J. Math. 12 (2017), 211–259. [DOI](https://doi.org/10.1007/s11537-017-1646-1)
 - **[Survey]** W. Soergel. *On the relation between intersection cohomology and representation theory in positive characteristic.* J. Pure Appl. Algebra 152 (2000), 311–335. [DOI](https://doi.org/10.1016/s0022-4049(99)00138-3)
+- **[SOTA]** Tom Braden, Nicholas J. Proudfoot. *Intersection Cohomology Without Spaces.* 2026. — [DOI](https://doi.org/10.1137/25m1806053)
+- **[SOTA]** Pramod N. Achar, Shotaro Makisumi, et al.. *Free-Monodromic Mixed Tilting Sheaves on Flag Varieties.* 2026. — [DOI](https://doi.org/10.1090/memo/1652)
 
 ## 10. Worked Example / Concrete Special Case
 

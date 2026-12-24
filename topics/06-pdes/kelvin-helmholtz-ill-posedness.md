@@ -4,10 +4,11 @@ title: "Kelvin-Helmholtz Ill Posedness"
 topic: 06-pdes
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kelvin–Helmholtz Ill-Posedness for Vortex Sheets
@@ -95,13 +96,15 @@ Proven: (i) ill-posedness in $H^s$; (ii) well-posedness in analytic data up to t
 2. Between "infinitely many dissipating weak solutions exist" and "one distinguished solution is the physical one." The precise missing object is an admissibility functional $\mathcal{A}$ on weak solutions with (a) $\mathcal{A}$-minimizers unique, (b) $\mathcal{A}$-minimizers = limits of Navier–Stokes as $\nu\to 0$.
 3. Between the 2D theory and 3D: even the analytic local theory in 3D lacks a global or singularity-formation counterpart, and the geometry of 3D sheet folding is unmapped.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Convex-integration school** (Leipzig / MPI MiS, Székelyhidi Jr. and collaborators; Mengual, Bern/Basel). Subsolution constructions with prescribed mixing-zone growth; current effort targets *sharp* turbulent-zone rates matched to the linear Kelvin–Helmholtz rate $|k|t/2$ and to Rayleigh–Taylor mixing-layer exponents. *(frontier — verify)* Recent work claims subsolutions with maximal dissipation among self-similar profiles.
 - **Regularized-limit analysis** (Ambrose, Drexel; Cerfon/Hou-style numerics). Quantitative $\sigma\to0$ asymptotics for capillary vortex sheets, aiming to show that $\sigma$-solutions converge to Birkhoff–Rott before $t_c$ and to a specific mixing solution after.
 - **Compressible / MHD stability** (Coulombel, Secchi, Trakhinin, Morando; Wang–Yu, Chinese groups). Extension of the $M>\sqrt2$ well-posedness to non-flat reference sheets, to relativistic MHD, and to elastic interfaces; a stabilizing tangential magnetic field is the model regularization.
 - **Water-wave interfaces** (Lannes, Bordeaux; Bresch, Grenoble). The Lannes criterion quantifies how surface tension tames Kelvin–Helmholtz in a gravity-capillary two-fluid problem; ongoing work treats internal waves with density stratification.
 - **Singularity formation** (self-similar / computer-assisted analysis groups following the Chen–Hou program). Attempts to transplant computer-assisted fixed-point proofs of blow-up to the Birkhoff–Rott cusp. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cieślak et al. (2024) on *Well-posedness of logarithmic spiral vortex sheets* ([DOI](https://doi.org/10.1016/j.jde.2024.02.019)).
 
 ## 8. Future Work
 
@@ -114,25 +117,26 @@ Proven: (i) ill-posedness in $H^s$; (ii) well-posedness in analytic data up to t
 ## 9. Key References
 
 - **[Foundational]** H. von Helmholtz. *Über discontinuirliche Flüssigkeitsbewegungen.* Monatsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin, 1868.
-- **[Foundational]** W. Thomson (Lord Kelvin). *Hydrokinetic solutions and observations.* Philosophical Magazine, Series 4, 42:362–377, 1871.
-- **[Foundational]** G. Birkhoff. *Helmholtz and Taylor instability.* Proceedings of Symposia in Applied Mathematics XIII, AMS, 1962, pp. 55–76.
+- **[Foundational]** W. Thomson (Lord Kelvin). *Hydrokinetic solutions and observations.* Philosophical Magazine, Series 4, 42:362–377, 1871. [DOI](https://doi.org/10.1080/14786447108640585)
+- **[Foundational]** G. Birkhoff. *Helmholtz and Taylor instability.* Proceedings of Symposia in Applied Mathematics XIII, AMS, 1962, pp. 55–76. [DOI](https://doi.org/10.1090/psapm/013/0137423)
 - **[Foundational]** D. W. Moore. *The spontaneous appearance of a singularity in the shape of an evolving vortex sheet.* Proceedings of the Royal Society of London A, 365:105–119, 1979.
-- **[Foundational]** C. Sulem, P.-L. Sulem, C. Bardos, U. Frisch. *Finite time analyticity for the two and three dimensional Kelvin–Helmholtz instability.* Communications in Mathematical Physics, 80:485–516, 1981.
-- **[Foundational]** J. Duchon, R. Robert. *Global vortex sheet solutions of Euler equations in the plane.* Journal of Differential Equations, 73:215–224, 1988.
-- **[Foundational]** R. E. Caflisch, O. F. Orellana. *Singular solutions and ill-posedness for the evolution of vortex sheets.* SIAM Journal on Mathematical Analysis, 20(2):293–307, 1989.
-- **[Foundational]** D. G. Ebin. *Ill-posedness of the Rayleigh–Taylor and Helmholtz problems for incompressible fluids.* Communications in Partial Differential Equations, 13(10):1265–1295, 1988.
-- **[Foundational]** J.-M. Delort. *Existence de nappes de tourbillon en dimension deux.* Journal of the American Mathematical Society, 4:553–586, 1991.
+- **[Foundational]** C. Sulem, P.-L. Sulem, C. Bardos, U. Frisch. *Finite time analyticity for the two and three dimensional Kelvin–Helmholtz instability.* Communications in Mathematical Physics, 80:485–516, 1981. [DOI](https://doi.org/10.1007/bf01941659)
+- **[Foundational]** J. Duchon, R. Robert. *Global vortex sheet solutions of Euler equations in the plane.* Journal of Differential Equations, 73:215–224, 1988. [DOI](https://doi.org/10.1016/0022-0396(88)90105-2)
+- **[Foundational]** R. E. Caflisch, O. F. Orellana. *Singular solutions and ill-posedness for the evolution of vortex sheets.* SIAM Journal on Mathematical Analysis, 20(2):293–307, 1989. [DOI](https://doi.org/10.1137/0520020)
+- **[Foundational]** D. G. Ebin. *Ill-posedness of the Rayleigh–Taylor and Helmholtz problems for incompressible fluids.* Communications in Partial Differential Equations, 13(10):1265–1295, 1988. [DOI](https://doi.org/10.1080/03605308808820576)
+- **[Foundational]** J.-M. Delort. *Existence de nappes de tourbillon en dimension deux.* Journal of the American Mathematical Society, 4:553–586, 1991. [DOI](https://doi.org/10.1090/s0894-0347-1991-1102579-6)
 - **[SOTA]** G. Lebeau. *Régularité du problème de Kelvin–Helmholtz pour l'équation d'Euler 2d.* ESAIM: Control, Optimisation and Calculus of Variations, 8:801–825, 2002.
-- **[SOTA]** S. Wu. *Mathematical analysis of vortex sheets.* Communications on Pure and Applied Mathematics, 59(8):1065–1206, 2006.
-- **[SOTA]** D. M. Ambrose. *Well-posedness of vortex sheets with surface tension.* SIAM Journal on Mathematical Analysis, 35(1):211–244, 2003.
-- **[SOTA]** D. M. Ambrose, N. Masmoudi. *Well-posedness of 3D vortex sheets with surface tension.* Communications in Mathematical Sciences, 5(2):391–430, 2007.
-- **[SOTA]** J.-F. Coulombel, P. Secchi. *Nonlinear compressible vortex sheets in two space dimensions.* Annales Scientifiques de l'École Normale Supérieure, 41(1):85–139, 2008.
+- **[SOTA]** S. Wu. *Mathematical analysis of vortex sheets.* Communications on Pure and Applied Mathematics, 59(8):1065–1206, 2006. [DOI](https://doi.org/10.1002/cpa.20110)
+- **[SOTA]** D. M. Ambrose. *Well-posedness of vortex sheets with surface tension.* SIAM Journal on Mathematical Analysis, 35(1):211–244, 2003. [DOI](https://doi.org/10.1137/s0036141002403869)
+- **[SOTA]** D. M. Ambrose, N. Masmoudi. *Well-posedness of 3D vortex sheets with surface tension.* Communications in Mathematical Sciences, 5(2):391–430, 2007. [DOI](https://doi.org/10.4310/cms.2007.v5.n2.a9)
+- **[SOTA]** J.-F. Coulombel, P. Secchi. *Nonlinear compressible vortex sheets in two space dimensions.* Annales Scientifiques de l'École Normale Supérieure, 41(1):85–139, 2008. [DOI](https://doi.org/10.24033/asens.2064)
 - **[SOTA]** L. Székelyhidi Jr. *Weak solutions to the equations of incompressible Euler with vortex sheet initial data.* Comptes Rendus Mathématique, 349(19–20):1063–1066, 2011.
 - **[SOTA / Recent]** F. Mengual, L. Székelyhidi Jr. *Dissipative Euler flows for vortex sheet evolution.* Archive for Rational Mechanics and Analysis, 247, article 40, 2023.
-- **[SOTA]** D. Lannes. *A stability criterion for two-fluid interfaces and applications.* Archive for Rational Mechanics and Analysis, 208:481–567, 2013.
-- **[Computational]** R. Krasny. *Desingularization of periodic vortex sheet roll-up.* Journal of Computational Physics, 65(2):292–313, 1986.
-- **[Survey]** A. J. Majda, A. L. Bertozzi. *Vorticity and Incompressible Flow.* Cambridge University Press, 2002 (Chapters 9–11).
-- **[Survey]** J.-F. Coulombel, A. Morando, P. Secchi, P. Trakhinin. *A priori estimates for 3D incompressible current-vortex sheets.* Communications in Mathematical Physics, 311:247–275, 2012.
+- **[SOTA]** D. Lannes. *A stability criterion for two-fluid interfaces and applications.* Archive for Rational Mechanics and Analysis, 208:481–567, 2013. [DOI](https://doi.org/10.1007/s00205-012-0604-6)
+- **[Computational]** R. Krasny. *Desingularization of periodic vortex sheet roll-up.* Journal of Computational Physics, 65(2):292–313, 1986. [DOI](https://doi.org/10.1016/0021-9991(86)90210-x)
+- **[Survey]** A. J. Majda, A. L. Bertozzi. *Vorticity and Incompressible Flow.* Cambridge University Press, 2002 (Chapters 9–11). [DOI](https://doi.org/10.1017/cbo9780511613203)
+- **[Survey]** J.-F. Coulombel, A. Morando, P. Secchi, P. Trakhinin. *A priori estimates for 3D incompressible current-vortex sheets.* Communications in Mathematical Physics, 311:247–275, 2012. [DOI](https://doi.org/10.1007/s00220-011-1340-8)
+- **[SOTA]** Tomasz Cieślak, Piotr Kokocki, Wojciech S. Ożański. *Well-posedness of logarithmic spiral vortex sheets.* 2024. — [DOI](https://doi.org/10.1016/j.jde.2024.02.019)
 
 ## 10. Worked Example / Concrete Special Case
 

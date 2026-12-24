@@ -4,10 +4,11 @@ title: "Goresky-MacPherson Conjecture"
 topic: 03-geometry
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Goresky–MacPherson Conjecture
@@ -121,8 +122,8 @@ Two gaps, of different kinds.
 
 ## 9. Key References
 
-- **[Foundational]** M. Goresky, R. MacPherson. *Intersection homology theory.* Topology 19 (1980), 135–162.
-- **[Foundational]** M. Goresky, R. MacPherson. *Intersection homology II.* Inventiones Mathematicae 72 (1983), 77–129.
+- **[Foundational]** M. Goresky, R. MacPherson. *Intersection homology theory.* Topology 19 (1980), 135–162. [DOI](https://doi.org/10.1016/0040-9383(80)90003-8)
+- **[Foundational]** M. Goresky, R. MacPherson. *Intersection homology II.* Inventiones Mathematicae 72 (1983), 77–129. [DOI](https://doi.org/10.1007/bf01389130)
 - **[Foundational]** A. Borel, J.-P. Serre. *Corners and arithmetic groups.* Commentarii Mathematici Helvetici 48 (1973), 436–491. [DOI](https://doi.org/10.1007/bf02566134)
 - **[Foundational]** W. Baily, A. Borel. *Compactification of arithmetic quotients of bounded symmetric domains.* Annals of Mathematics 84 (1966), 442–528. [DOI](https://doi.org/10.2307/1970457)
 - **[Origin]** M. Rapoport. *On the shape of the contribution of a fixed point on the boundary: the case of $\mathbb{Q}$-rank one* (with an appendix by L. Saper and M. Stern), in *The Zeta Functions of Picard Modular Surfaces*, R. Langlands and D. Ramakrishnan (eds.), CRM, Montréal, 1992, 479–488.
@@ -133,7 +134,7 @@ Two gaps, of different kinds.
 - **[SOTA]** L. Saper. *$\mathcal{L}$-modules and the conjecture of Rapoport and Goresky–MacPherson.* Astérisque 298 (2005), 319–334 (Automorphic Forms I).
 - **[SOTA]** L. Saper. *$\mathcal{L}$-modules and micro-support.* Preprint, arXiv:math/0112251.
 - **[SOTA]** A. Nair. *Weighted cohomology of arithmetic groups.* Annals of Mathematics 150 (1999), 1–31. [DOI](https://doi.org/10.2307/121096)
-- **[Survey]** A. Borel, L. Ji. *Compactifications of Symmetric and Locally Symmetric Spaces.* Birkhäuser, 2006.
+- **[Survey]** A. Borel, L. Ji. *Compactifications of Symmetric and Locally Symmetric Spaces.* Birkhäuser, 2006. [DOI](https://doi.org/10.1007/0-8176-4466-0)
 - **[Survey]** F. Hirzebruch. *Hilbert modular surfaces.* L'Enseignement Mathématique 19 (1973), 183–281.
 
 ## 10. Worked Example / Concrete Special Case

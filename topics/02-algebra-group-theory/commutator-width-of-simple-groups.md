@@ -4,10 +4,11 @@ title: "Ore's Conjecture on Commutators in Infinite Simple Groups"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Ore's Conjecture on Commutators in Infinite Simple Groups
@@ -117,24 +118,24 @@ The gap is the middle band: **finitely presented** infinite simple groups (Thomp
 
 ## 9. Key References
 
-- **[Foundational]** O. Ore. *Some remarks on commutators.* Proc. Amer. Math. Soc. 2 (1951), 307–314.
+- **[Foundational]** O. Ore. *Some remarks on commutators.* Proc. Amer. Math. Soc. 2 (1951), 307–314. [DOI](https://doi.org/10.1090/s0002-9939-1951-0040298-4)
 - **[Foundational]** K. Shoda. *Einige Sätze über Matrizen.* Japan. J. Math. 13 (1936), 361–365.
-- **[Foundational]** R. C. Thompson. *Commutators in the special and general linear groups.* Trans. Amer. Math. Soc. 101 (1961), 16–33.
-- **[Foundational]** R. Ree. *Commutators in semi-simple algebraic groups.* Proc. Amer. Math. Soc. 15 (1964), 457–460.
-- **[Foundational]** R. D. Anderson. *The algebraic simplicity of certain groups of homeomorphisms.* Amer. J. Math. 80 (1958), 955–963.
+- **[Foundational]** R. C. Thompson. *Commutators in the special and general linear groups.* Trans. Amer. Math. Soc. 101 (1961), 16–33. [DOI](https://doi.org/10.1090/s0002-9947-1961-0130917-7)
+- **[Foundational]** R. Ree. *Commutators in semi-simple algebraic groups.* Proc. Amer. Math. Soc. 15 (1964), 457–460. [DOI](https://doi.org/10.1090/s0002-9939-1964-0161944-x)
+- **[Foundational]** R. D. Anderson. *The algebraic simplicity of certain groups of homeomorphisms.* Amer. J. Math. 80 (1958), 955–963. [DOI](https://doi.org/10.2307/2372842)
 - **[SOTA]** E. W. Ellers, N. Gordeev. *On the conjectures of J. Thompson and O. Ore.* Trans. Amer. Math. Soc. 350 (1998), 3657–3671.
-- **[SOTA]** M. Liebeck, E. A. O'Brien, A. Shalev, P. H. Tiep. *The Ore conjecture.* J. Eur. Math. Soc. 12 (2010), 939–1008.
-- **[SOTA]** A. Muranov. *Finitely generated infinite simple groups of infinite square width and vanishing stable commutator length.* J. Topol. Anal. 2 (2010), 341–384.
-- **[SOTA]** R. Hazrat, N. Vavilov, Z. Zhang. *Relative commutator calculus in Chevalley groups.* J. Algebra 385 (2013), 262–293.
-- **[SOTA]** Ś. Gal, J. Kędra. *On bi-invariant word metrics.* J. Topol. Anal. 3 (2011), 161–175.
-- **[SOTA]** L. Bartholdi, T. Groth, I. Lysenok. *Commutator width in the first Grigorchuk group.* Groups Geom. Dyn. 16 (2022), 493–522.
-- **[Survey]** D. Segal. *Words: Notes on Verbal Width in Groups.* LMS Lecture Note Series 361, Cambridge Univ. Press, 2009.
+- **[SOTA]** M. Liebeck, E. A. O'Brien, A. Shalev, P. H. Tiep. *The Ore conjecture.* J. Eur. Math. Soc. 12 (2010), 939–1008. [DOI](https://doi.org/10.4171/jems/220)
+- **[SOTA]** A. Muranov. *Finitely generated infinite simple groups of infinite square width and vanishing stable commutator length.* J. Topol. Anal. 2 (2010), 341–384. [DOI](https://doi.org/10.1142/s1793525310000380)
+- **[SOTA]** R. Hazrat, N. Vavilov, Z. Zhang. *Relative commutator calculus in Chevalley groups.* J. Algebra 385 (2013), 262–293. [DOI](https://doi.org/10.1016/j.jalgebra.2013.03.011)
+- **[SOTA]** Ś. Gal, J. Kędra. *On bi-invariant word metrics.* J. Topol. Anal. 3 (2011), 161–175. [DOI](https://doi.org/10.1142/s1793525311000556)
+- **[SOTA]** L. Bartholdi, T. Groth, I. Lysenok. *Commutator width in the first Grigorchuk group.* Groups Geom. Dyn. 16 (2022), 493–522. [DOI](https://doi.org/10.4171/ggd/666)
+- **[Survey]** D. Segal. *Words: Notes on Verbal Width in Groups.* LMS Lecture Note Series 361, Cambridge Univ. Press, 2009. [DOI](https://doi.org/10.1017/cbo9781139107082)
 - **[Survey]** D. Calegari. *scl.* MSJ Memoirs 20, Mathematical Society of Japan, 2009.
 - **[Survey]** C. Bavard. *Longueur stable des commutateurs.* Enseign. Math. 37 (1991), 109–150.
-- **[Related]** N. Nikolov. *On the commutator width of perfect groups.* Bull. London Math. Soc. 36 (2004), 30–36.
-- **[Related]** M. Bestvina, K. Fujiwara. *Bounded cohomology of subgroups of mapping class groups.* Geom. Topol. 6 (2002), 69–89.
+- **[Related]** N. Nikolov. *On the commutator width of perfect groups.* Bull. London Math. Soc. 36 (2004), 30–36. [DOI](https://doi.org/10.1112/s0024609303002601)
+- **[Related]** M. Bestvina, K. Fujiwara. *Bounded cohomology of subgroups of mapping class groups.* Geom. Topol. 6 (2002), 69–89. [DOI](https://doi.org/10.2140/gt.2002.6.69)
 - **[Related]** D. Burago, S. Ivanov, L. Polterovich. *Conjugation-invariant norms on groups of geometric origin.* Adv. Stud. Pure Math. 52 (2008), 221–250.
-- **[Related]** M. Culler. *Using surfaces to solve equations in free groups.* Topology 20 (1981), 133–145.
+- **[Related]** M. Culler. *Using surfaces to solve equations in free groups.* Topology 20 (1981), 133–145. [DOI](https://doi.org/10.1016/0040-9383(81)90033-1)
 
 ## 10. Worked Example / Concrete Special Case
 

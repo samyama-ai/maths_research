@@ -4,10 +4,11 @@ title: "Analytic Capacity and the Cauchy Transform Semiadditivity Constants"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Analytic Capacity and the Cauchy Transform Semiadditivity Constants
@@ -98,13 +99,15 @@ Proved: $\gamma_+ \le \gamma \le C\gamma_+$ and $\gamma(\bigcup E_i) \le C\sum \
 
 The precise barrier is the **direction $\gamma \le C\gamma_+$**. Given an Ahlfors function $f$ for $E$ with $|f|\le 1$, one must produce a *positive* measure $\mu$ on $E$ with $\|\mathcal{C}\mu\|_\infty \lesssim 1$ and $\mu(E) \gtrsim |f'(\infty)|$. Tolsa's construction does this by decomposing $E$ into pieces where $\mathcal{C}$ is bounded, then summing — a lossy procedure. Closing the gap requires either (i) a *variational* argument constructing $\mu$ directly from $f$ (e.g. from $|f'|$ or the Garabedian dual function) with no stopping time, or (ii) a counterexample: a compact set with $\gamma(E)/\gamma_+(E) > 1$, or a pair with $\gamma(E_1\cup E_2)/(\gamma(E_1)+\gamma(E_2)) > 1$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Barcelona (UAB/CRM): Tolsa, Dąbrowski, and collaborators.** Quantitative rectifiability, capacities defined by big projections, and Wolff-type energies as substitutes for curvature. Recent work characterizes when capacities associated with the Riesz kernel are semiadditive.
 - **Michigan State / Kent State: Volberg, Jaye, Nazarov.** Riesz transforms of codimension $<1$ and Wolff energy (Memoirs AMS, 2020); the goal is a curvature-free proof of comparability, which would in principle be quantifiable. *(frontier — verify)*
 - **Constant-tracking programs.** Attempts to run explicit constants through the non-homogeneous $T(b)$ machinery (random lattices, corona decompositions) to produce a first numerical bound for $C_+$. No published value as of mid-2026. *(frontier — verify)*
 - **Cantor-set asymptotics.** Refinements of the $n^{-1/2}$ law to non-self-similar and random Cantor sets, aiming to produce candidate extremizers for $C_{\mathrm{sa}}$. *(frontier — verify)*
 - **Free-boundary / David–Semmes.** Connections to the David–Semmes problem for Riesz transforms; a positive resolution there would give new quantitative handles on capacities.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dąbrowski et al. (2025) on *Analytic capacity and dimension of sets with plenty of big projections* ([DOI](https://doi.org/10.1090/tran/9265)); and Dąbrowski et al. (2026) on *The Measures with 𝐿²-Bounded Riesz Transform and the Painlevé Problem* ([DOI](https://doi.org/10.1090/memo/1634)).
 
 ## 8. Future Work
 
@@ -116,21 +119,23 @@ The precise barrier is the **direction $\gamma \le C\gamma_+$**. Given an Ahlfor
 
 ## 9. Key References
 
-- **[Foundational]** L. V. Ahlfors. *Bounded analytic functions.* Duke Mathematical Journal 14 (1947), 1–11.
-- **[Foundational]** J. Garnett. *Analytic Capacity and Measure.* Lecture Notes in Mathematics 297, Springer, 1972.
-- **[Foundational]** A. M. Davie, B. Øksendal. *Analytic capacity and differentiability properties of finely harmonic functions.* Acta Mathematica 149 (1982), 127–152.
+- **[Foundational]** L. V. Ahlfors. *Bounded analytic functions.* Duke Mathematical Journal 14 (1947), 1–11. [DOI](https://doi.org/10.1215/s0012-7094-47-01401-4)
+- **[Foundational]** J. Garnett. *Analytic Capacity and Measure.* Lecture Notes in Mathematics 297, Springer, 1972. [DOI](https://doi.org/10.1007/bfb0060912)
+- **[Foundational]** A. M. Davie, B. Øksendal. *Analytic capacity and differentiability properties of finely harmonic functions.* Acta Mathematica 149 (1982), 127–152. [DOI](https://doi.org/10.1007/bf02392352)
 - **[Foundational]** M. S. Melnikov. *Analytic capacity: a discrete approach and the curvature of measure.* Sbornik: Mathematics 186 (1995), 827–846.
 - **[Foundational]** M. S. Melnikov, J. Verdera. *A geometric proof of the $L^2$ boundedness of the Cauchy integral on Lipschitz graphs.* International Mathematics Research Notices 1995, no. 7, 325–331.
-- **[Foundational]** P. Mattila, M. S. Melnikov, J. Verdera. *The Cauchy integral, analytic capacity, and uniform rectifiability.* Annals of Mathematics 144 (1996), 127–136.
+- **[Foundational]** P. Mattila, M. S. Melnikov, J. Verdera. *The Cauchy integral, analytic capacity, and uniform rectifiability.* Annals of Mathematics 144 (1996), 127–136. [DOI](https://doi.org/10.2307/2118585)
 - **[Foundational]** G. David. *Unrectifiable 1-sets have vanishing analytic capacity.* Revista Matemática Iberoamericana 14 (1998), 369–479.
-- **[SOTA]** X. Tolsa. *Painlevé's problem and the semiadditivity of analytic capacity.* Acta Mathematica 190 (2003), 105–149.
-- **[SOTA]** X. Tolsa. *Bilipschitz maps, analytic capacity, and the Cauchy integral.* Annals of Mathematics 162 (2005), 1243–1304.
-- **[SOTA]** J. Mateu, X. Tolsa, J. Verdera. *The planar Cantor sets of zero analytic capacity and the local $T(b)$-theorem.* Journal of the American Mathematical Society 16 (2003), 19–28.
-- **[SOTA]** F. Nazarov, S. Treil, A. Volberg. *The $Tb$-theorem on non-homogeneous spaces.* Acta Mathematica 190 (2003), 151–239.
-- **[SOTA]** B. Jaye, F. Nazarov, M. C. Reguera, X. Tolsa. *The Riesz transform of codimension smaller than one and the Wolff energy.* Memoirs of the American Mathematical Society 266 (2020), no. 1293.
-- **[Survey]** X. Tolsa. *Analytic capacity, the Cauchy transform, and non-homogeneous Calderón–Zygmund theory.* Progress in Mathematics 307, Birkhäuser, 2014.
-- **[Survey]** A. G. Vitushkin. *The analytic capacity of sets in problems of approximation theory.* Russian Mathematical Surveys 22 (1967), 139–200.
-- **[Survey]** J. Verdera. *Removability, capacity and approximation.* In *Complex Potential Theory*, NATO ASI Series 439, Kluwer, 1994, 419–473.
+- **[SOTA]** X. Tolsa. *Painlevé's problem and the semiadditivity of analytic capacity.* Acta Mathematica 190 (2003), 105–149. [DOI](https://doi.org/10.1007/bf02393237)
+- **[SOTA]** X. Tolsa. *Bilipschitz maps, analytic capacity, and the Cauchy integral.* Annals of Mathematics 162 (2005), 1243–1304. [DOI](https://doi.org/10.4007/annals.2005.162.1243)
+- **[SOTA]** J. Mateu, X. Tolsa, J. Verdera. *The planar Cantor sets of zero analytic capacity and the local $T(b)$-theorem.* Journal of the American Mathematical Society 16 (2003), 19–28. [DOI](https://doi.org/10.1090/s0894-0347-02-00401-0)
+- **[SOTA]** F. Nazarov, S. Treil, A. Volberg. *The $Tb$-theorem on non-homogeneous spaces.* Acta Mathematica 190 (2003), 151–239. [DOI](https://doi.org/10.1007/bf02392690)
+- **[SOTA]** B. Jaye, F. Nazarov, M. C. Reguera, X. Tolsa. *The Riesz transform of codimension smaller than one and the Wolff energy.* Memoirs of the American Mathematical Society 266 (2020), no. 1293. [DOI](https://doi.org/10.1090/memo/1293)
+- **[Survey]** X. Tolsa. *Analytic capacity, the Cauchy transform, and non-homogeneous Calderón–Zygmund theory.* Progress in Mathematics 307, Birkhäuser, 2014. [DOI](https://doi.org/10.1007/978-3-319-00596-6)
+- **[Survey]** A. G. Vitushkin. *The analytic capacity of sets in problems of approximation theory.* Russian Mathematical Surveys 22 (1967), 139–200. [DOI](https://doi.org/10.1070/rm1967v022n06abeh003763)
+- **[Survey]** J. Verdera. *Removability, capacity and approximation.* In *Complex Potential Theory*, NATO ASI Series 439, Kluwer, 1994, 419–473. [DOI](https://doi.org/10.1007/978-94-011-0934-5_10)
+- **[SOTA]** Damian Dąbrowski, Michele Villa. *Analytic capacity and dimension of sets with plenty of big projections.* 2025. — [DOI](https://doi.org/10.1090/tran/9265)
+- **[SOTA]** Damian Dąbrowski, Xavier Tolsa. *The Measures with 𝐿²-Bounded Riesz Transform and the Painlevé Problem.* 2026. — [DOI](https://doi.org/10.1090/memo/1634)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Shafarevich Conjecture on Holomorphic Convexity"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Shafarevich Conjecture on Holomorphic Convexity
@@ -107,9 +108,9 @@ Two sub-obstructions: (i) an inverse-limit problem — holomorphic convexity is 
 
 ## 9. Key References
 
-- **[Foundational]** I. R. Shafarevich. *Basic Algebraic Geometry.* Springer, 1974 (Russian original: Nauka, 1972). — the original question.
+- **[Foundational]** I. R. Shafarevich. *Basic Algebraic Geometry.* Springer, 1974 (Russian original: Nauka, 1972). — the original question — [DOI](https://doi.org/10.1007/978-3-642-96200-4)
 - **[Foundational]** J. Kollár. *Shafarevich maps and plurigenera of algebraic varieties.* Inventiones Mathematicae 113 (1993), 177–215. [DOI](https://doi.org/10.1007/bf01244307)
-- **[Foundational]** J. Kollár. *Shafarevich Maps and Automorphic Forms.* Princeton University Press, 1995.
+- **[Foundational]** J. Kollár. *Shafarevich Maps and Automorphic Forms.* Princeton University Press, 1995. [DOI](https://doi.org/10.1515/9781400864195)
 - **[Foundational]** F. Campana. *Remarques sur le revêtement universel des variétés kählériennes compactes.* Bulletin de la Société Mathématique de France 122 (1994), 255–284. [DOI](https://doi.org/10.24033/bsmf.2232)
 - **[Foundational]** T. Napier. *Convexity properties of coverings of smooth projective varieties.* Mathematische Annalen 286 (1990), 433–479. [DOI](https://doi.org/10.1007/bf01453583)
 - **[SOTA]** P. Eyssidieux, L. Katzarkov, T. Pantev, M. Ramachandran. *Linear Shafarevich conjecture.* Annals of Mathematics 176 (2012), 1545–1581. [DOI](https://doi.org/10.4007/annals.2012.176.3.4)

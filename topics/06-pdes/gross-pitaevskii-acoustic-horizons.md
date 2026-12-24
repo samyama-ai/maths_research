@@ -4,10 +4,11 @@ title: "Gross Pitaevskii Acoustic Horizons"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Gross–Pitaevskii Acoustic Horizons
@@ -86,13 +87,15 @@ Missing: a theorem of the form "for all profiles in class $\mathcal{C}^k$ with $
 $$\Big(\tfrac{\hbar^2}{4m^2}\partial_x^4 - \partial_x\big(c(x)^2-v(x)^2\big)\partial_x+\dots\Big)\phi=0$$
 near a point where $c^2-v^2$ vanishes simply. On the nonlinear side, the gap is the absence of any coercive functional or virial/Morawetz estimate adapted to a flow with a sonic point.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Exact WKB / resurgence for the quartic BdG symbol.** Applying Voros–Écalle exact-WKB and Stokes-graph methods to the fourth-order horizon ODE, aiming at rigorous connection matrices. Groups in Nice/Angers (Chiron, Mariş-adjacent PDE analysts) and mathematical-physics groups in Trento and Paris-Saclay. *(frontier — verify)*
 - **Trento (Carusotto, Recati) and Nice/Orsay (Pavloff, Larré).** Correlation-function observables, backreaction, and analogue rotating (draining-vortex) horizons in 2D polariton and atomic condensates.
 - **Bogoliubov–de Gennes spectral theory.** Krein-space Kato-type perturbation results for transonic backgrounds; conditions ruling out complex eigenvalues (black-hole-laser instability thresholds) in single-horizon geometries. *(frontier — verify)*
 - **Analogue-gravity experiment.** Technion (Steinhauer) and Nottingham (Weinfurtner) on stationarity, greybody factors and subcritical flows; superfluid-helium and polariton platforms extend the parameter range of $\varepsilon_{\rm disp}$.
 - **Microlocal analysis beyond Lorentzian cones.** Attempts to define a Hadamard-type state condition for dispersive/non-relativistic field operators, drawing on Gérard–Wrochna techniques. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Barceló et al. (2026) on *Analogue gravity* ([DOI](https://doi.org/10.1007/s41114-026-00064-9)); and Falque et al. (2025) on *Polariton Fluids as Quantum Field Theory Simulators on Tailored Curved Spacetimes* ([DOI](https://doi.org/10.1103/t5dh-rx6w)).
 
 ## 8. Future Work
 
@@ -105,19 +108,21 @@ near a point where $c^2-v^2$ vanishes simply. On the nonlinear side, the gap is 
 
 ## 9. Key References
 
-- **[Foundational]** W. G. Unruh. *Experimental Black-Hole Evaporation?* Physical Review Letters **46**, 1351–1353, 1981.
-- **[Foundational]** L. J. Garay, J. R. Anglin, J. I. Cirac, P. Zoller. *Sonic Analog of Gravitational Black Holes in Bose–Einstein Condensates.* Physical Review Letters **85**, 4643, 2000.
-- **[Foundational]** C. Barceló, S. Liberati, M. Visser. *Analogue gravity from Bose–Einstein condensates.* Classical and Quantum Gravity **18**, 1137, 2001.
-- **[Survey]** C. Barceló, S. Liberati, M. Visser. *Analogue Gravity.* Living Reviews in Relativity **14**:3, 2011.
-- **[SOTA]** J. Macher, R. Parentani. *Black-hole radiation in Bose–Einstein condensates.* Physical Review A **80**, 043601, 2009.
-- **[SOTA]** P.-É. Larré, A. Recati, I. Carusotto, N. Pavloff. *Quantum fluctuations around black hole horizons in Bose–Einstein condensates.* Physical Review A **85**, 013621, 2012.
-- **[SOTA]** A. Coutant, R. Parentani. *Hawking radiation with dispersion: the broadened horizon paradigm.* Physical Review D **90**, 121501(R), 2014.
-- **[PDE]** P. Gérard. *The Cauchy problem for the Gross–Pitaevskii equation.* Annales de l'IHP — Analyse Non Linéaire **23**, 765–779, 2006.
+- **[Foundational]** W. G. Unruh. *Experimental Black-Hole Evaporation?* Physical Review Letters **46**, 1351–1353, 1981. [DOI](https://doi.org/10.1103/physrevlett.46.1351)
+- **[Foundational]** L. J. Garay, J. R. Anglin, J. I. Cirac, P. Zoller. *Sonic Analog of Gravitational Black Holes in Bose–Einstein Condensates.* Physical Review Letters **85**, 4643, 2000. [DOI](https://doi.org/10.1103/physrevlett.85.4643)
+- **[Foundational]** C. Barceló, S. Liberati, M. Visser. *Analogue gravity from Bose–Einstein condensates.* Classical and Quantum Gravity **18**, 1137, 2001. [DOI](https://doi.org/10.1088/0264-9381/18/6/312)
+- **[Survey]** C. Barceló, S. Liberati, M. Visser. *Analogue Gravity.* Living Reviews in Relativity **14**:3, 2011. [DOI](https://doi.org/10.12942/lrr-2011-3)
+- **[SOTA]** J. Macher, R. Parentani. *Black-hole radiation in Bose–Einstein condensates.* Physical Review A **80**, 043601, 2009. [DOI](https://doi.org/10.1103/physreva.80.043601)
+- **[SOTA]** P.-É. Larré, A. Recati, I. Carusotto, N. Pavloff. *Quantum fluctuations around black hole horizons in Bose–Einstein condensates.* Physical Review A **85**, 013621, 2012. [DOI](https://doi.org/10.1103/physreva.85.013621)
+- **[SOTA]** A. Coutant, R. Parentani. *Hawking radiation with dispersion: the broadened horizon paradigm.* Physical Review D **90**, 121501(R), 2014. [DOI](https://doi.org/10.1103/physrevd.90.121501)
+- **[PDE]** P. Gérard. *The Cauchy problem for the Gross–Pitaevskii equation.* Annales de l'IHP — Analyse Non Linéaire **23**, 765–779, 2006 — [DOI](https://doi.org/10.1016/j.anihpc.2005.09.004)
 - **[PDE]** M. Mariş. *Traveling waves for nonlinear Schrödinger equations with nonzero conditions at infinity.* Annals of Mathematics **178**, 107–182, 2013.
-- **[PDE]** F. Béthuel, P. Gravejat, D. Smets. *Asymptotic stability in the energy space for dark solitons of the Gross–Pitaevskii equation.* Annales Scientifiques de l'ENS **48**, 1327–1381, 2015.
+- **[PDE]** F. Béthuel, P. Gravejat, D. Smets. *Asymptotic stability in the energy space for dark solitons of the Gross–Pitaevskii equation.* Annales Scientifiques de l'ENS **48**, 1327–1381, 2015. [DOI](https://doi.org/10.24033/asens.2271)
 - **[Rigorous Hawking, relativistic]** K. Fredenhagen, R. Haag. *On the derivation of Hawking radiation associated with the formation of a black hole.* Communications in Mathematical Physics **127**, 273–284, 1990.
-- **[Book]** C. Gérard. *Microlocal Analysis of Quantum Fields on Curved Spacetimes.* EMS Publishing House, 2019.
-- **[Experiment]** J. R. Muñoz de Nova, K. Golubkov, V. I. Kolobov, J. Steinhauer. *Observation of thermal Hawking radiation and its temperature in an analogue black hole.* Nature **569**, 688–691, 2019.
+- **[Book]** C. Gérard. *Microlocal Analysis of Quantum Fields on Curved Spacetimes.* EMS Publishing House, 2019. [DOI](https://doi.org/10.4171/094)
+- **[Experiment]** J. R. Muñoz de Nova, K. Golubkov, V. I. Kolobov, J. Steinhauer. *Observation of thermal Hawking radiation and its temperature in an analogue black hole.* Nature **569**, 688–691, 2019. [DOI](https://doi.org/10.1038/s41586-019-1241-0)
+- **[SOTA]** Carlos Barceló, Stefano Liberati, Matt Visser. *Analogue gravity.* 2026. — [DOI](https://doi.org/10.1007/s41114-026-00064-9)
+- **[SOTA]** Kévin Falque, Adrià Delhom, et al.. *Polariton Fluids as Quantum Field Theory Simulators on Tailored Curved Spacetimes.* 2025. — [DOI](https://doi.org/10.1103/t5dh-rx6w)
 
 ## 10. Worked Example / Concrete Special Case
 

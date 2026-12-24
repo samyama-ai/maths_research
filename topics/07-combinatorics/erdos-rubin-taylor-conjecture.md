@@ -4,10 +4,11 @@ title: "Erdős-Rubin-Taylor Conjecture"
 topic: 07-combinatorics
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Erdős-Rubin-Taylor Conjecture
@@ -109,14 +110,14 @@ and the DHS result proves that $\chi_f^\ell$ alone cannot be it, since $\mathrm{
 - **[Foundational]** V. G. Vizing. *Coloring the vertices of a graph in prescribed colors.* Diskret. Analiz 29 (1976), 3–10.
 - **[SOTA]** Z. Dvořák, X. Hu, J.-S. Sereni. *A 4-choosable graph that is not (8:2)-choosable.* Advances in Combinatorics, 2019:5.
 - **[Partial result]** Zs. Tuza, M. Voigt. *Every 2-choosable graph is (2m:m)-choosable.* Journal of Graph Theory 22 (1996), 245–252.
-- **[Partial result]** N. Alon, Zs. Tuza, M. Voigt. *Choosability and fractional chromatic numbers.* Discrete Mathematics 165/166 (1997), 31–38.
+- **[Partial result]** N. Alon, Zs. Tuza, M. Voigt. *Choosability and fractional chromatic numbers.* Discrete Mathematics 165/166 (1997), 31–38. [DOI](https://doi.org/10.1016/s0012-365x(96)00159-8)
 - **[Structure/complexity]** S. Gutner, M. Tarsi. *Some results on (a:b)-choosability.* Discrete Mathematics 309 (2009), 2260–2270.
-- **[Method]** N. Alon, M. Tarsi. *Colorings and orientations of graphs.* Combinatorica 12 (1992), 125–134.
+- **[Method]** N. Alon, M. Tarsi. *Colorings and orientations of graphs.* Combinatorica 12 (1992), 125–134. [DOI](https://doi.org/10.1007/bf01204715)
 - **[Related]** C. Thomassen. *Every planar graph is 5-choosable.* Journal of Combinatorial Theory Series B 62 (1994), 180–181.
-- **[Related]** M. Voigt. *List colourings of planar graphs.* Discrete Mathematics 120 (1993), 215–219.
+- **[Related]** M. Voigt. *List colourings of planar graphs.* Discrete Mathematics 120 (1993), 215–219. [DOI](https://doi.org/10.1016/0012-365x(93)90579-i)
 - **[Survey]** Zs. Tuza. *Graph colorings with local constraints — a survey.* Discussiones Mathematicae Graph Theory 17 (1997), 161–228.
-- **[Survey]** N. Alon. *Restricted colorings of graphs.* In *Surveys in Combinatorics 1993*, LMS Lecture Note Series 187, Cambridge Univ. Press, 1993, pp. 1–33.
-- **[Book]** T. R. Jensen, B. Toft. *Graph Coloring Problems.* Wiley, 1995.
+- **[Survey]** N. Alon. *Restricted colorings of graphs.* In *Surveys in Combinatorics 1993*, LMS Lecture Note Series 187, Cambridge Univ. Press, 1993, pp. 1–33. [DOI](https://doi.org/10.1017/cbo9780511662089.002)
+- **[Book]** T. R. Jensen, B. Toft. *Graph Coloring Problems.* Wiley, 1995. [DOI](https://doi.org/10.1002/9781118032497)
 - **[Book]** E. R. Scheinerman, D. H. Ullman. *Fractional Graph Theory.* Wiley, 1997.
 
 ## 10. Worked Example / Concrete Special Case

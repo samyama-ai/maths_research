@@ -4,10 +4,11 @@ title: "1-Factorization Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # 1-Factorization Conjecture
@@ -100,16 +101,16 @@ Proven: the statement for $n \ge n_0$ where $n_0$ arises from regularity and is 
 
 - **[Foundational]** V. G. Vizing. *On an estimate of the chromatic class of a p-graph.* Diskret. Analiz 3 (1964), 25–30.
 - **[Foundational]** A. G. Chetwynd, A. J. W. Hilton. *Regular graphs of high degree are 1-factorizable.* Proceedings of the London Mathematical Society (3) 50 (1985), 193–206.
-- **[Foundational]** A. G. Chetwynd, A. J. W. Hilton. *1-factorizing regular graphs of high degree — an improved bound.* Discrete Mathematics 75 (1989), 103–112.
+- **[Foundational]** A. G. Chetwynd, A. J. W. Hilton. *1-factorizing regular graphs of high degree — an improved bound.* Discrete Mathematics 75 (1989), 103–112 — [DOI](https://doi.org/10.1016/0012-365x(89)90082-4)
 - **[Partial]** T. Niessen, L. Volkmann. *Class 1 conditions depending on the minimum degree and the number of vertices of maximum degree.* Journal of Graph Theory 14 (1990), 225–246.
-- **[Partial]** L. Perković, B. Reed. *Edge coloring regular graphs of high degree.* Discrete Mathematics 165/166 (1997), 567–578.
+- **[Partial]** L. Perković, B. Reed. *Edge coloring regular graphs of high degree.* Discrete Mathematics 165/166 (1997), 567–578. [DOI](https://doi.org/10.1016/s0012-365x(96)00202-6)
 - **[SOTA]** B. Csaba, D. Kühn, A. Lo, D. Osthus, A. Treglown. *Proof of the 1-factorization and Hamilton decomposition conjectures.* Memoirs of the American Mathematical Society 244 (2016), no. 1154.
 - **[SOTA]** E. R. Vaughan. *An asymptotic version of the multigraph 1-factorization conjecture.* Journal of Graph Theory 72 (2013), 19–29.
 - **[Technique]** D. Kühn, D. Osthus. *Hamilton decompositions of regular expanders: a proof of Kelly's conjecture for large tournaments.* Advances in Mathematics 237 (2013), 62–146.
 - **[Complexity]** I. Holyer. *The NP-completeness of edge-colouring.* SIAM Journal on Computing 10 (1981), 718–720.
 - **[Related]** M. Plantholt. *The chromatic index of graphs with a spanning star.* Journal of Graph Theory 5 (1981), 45–53.
-- **[Survey]** M. Stiebitz, D. Scheide, B. Toft, L. M. Favrholdt. *Graph Edge Coloring: Vizing's Theorem and Goldberg's Conjecture.* Wiley, 2012.
-- **[Survey]** W. D. Wallis. *One-Factorizations.* Kluwer Academic Publishers, 1997.
+- **[Survey]** M. Stiebitz, D. Scheide, B. Toft, L. M. Favrholdt. *Graph Edge Coloring: Vizing's Theorem and Goldberg's Conjecture.* Wiley, 2012. [DOI](https://doi.org/10.5860/choice.50-0329)
+- **[Survey]** W. D. Wallis. *One-Factorizations.* Kluwer Academic Publishers, 1997. [DOI](https://doi.org/10.1007/978-1-4757-2564-3)
 
 ## 10. Worked Example / Concrete Special Case
 

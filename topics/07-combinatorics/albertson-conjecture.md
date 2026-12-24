@@ -4,10 +4,11 @@ title: "Albertson Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Albertson Conjecture
@@ -109,20 +110,20 @@ Closing it requires an argument that extracts crossings from *colouring* structu
 
 ## 9. Key References
 
-- **[Foundational]** M. O. Albertson. *Chromatic number, independence ratio, and crossing number.* Ars Mathematica Contemporanea, 1(1):1–6, 2008.
-- **[Foundational]** R. K. Guy. *Crossing numbers of graphs.* In *Graph Theory and Applications*, Lecture Notes in Mathematics 303, Springer, 1972, pp. 111–124.
-- **[Foundational]** K. Appel and W. Haken. *Every planar map is four colorable.* Contemporary Mathematics 98, American Mathematical Society, 1989.
-- **[Partial result]** B. Oporowski and D. Zhao. *Coloring graphs with crossings.* Discrete Mathematics, 309(9):2948–2951, 2009.
-- **[Partial result]** M. O. Albertson, D. W. Cranston, and J. Fox. *Crossings, colorings, and cliques.* Electronic Journal of Combinatorics, 16(1):#R45, 2009.
-- **[SOTA]** J. Barát and G. Tóth. *Towards the Albertson conjecture.* Electronic Journal of Combinatorics, 17(1):#R73, 2010.
-- **[SOTA]** E. Ackerman. *On topological graphs with at most four crossings per edge.* Computational Geometry: Theory and Applications, 85:101574, 2019.
+- **[Foundational]** M. O. Albertson. *Chromatic number, independence ratio, and crossing number.* Ars Mathematica Contemporanea, 1(1):1–6, 2008. [DOI](https://doi.org/10.26493/1855-3974.10.2d0)
+- **[Foundational]** R. K. Guy. *Crossing numbers of graphs.* In *Graph Theory and Applications*, Lecture Notes in Mathematics 303, Springer, 1972, pp. 111–124. [DOI](https://doi.org/10.1007/bfb0067363)
+- **[Foundational]** K. Appel and W. Haken. *Every planar map is four colorable.* Contemporary Mathematics 98, American Mathematical Society, 1989. [DOI](https://doi.org/10.1090/conm/098)
+- **[Partial result]** B. Oporowski and D. Zhao. *Coloring graphs with crossings.* Discrete Mathematics, 309(9):2948–2951, 2009. [DOI](https://doi.org/10.1016/j.disc.2008.07.040)
+- **[Partial result]** M. O. Albertson, D. W. Cranston, and J. Fox. *Crossings, colorings, and cliques.* Electronic Journal of Combinatorics, 16(1):#R45, 2009. [DOI](https://doi.org/10.37236/134)
+- **[SOTA]** J. Barát and G. Tóth. *Towards the Albertson conjecture.* Electronic Journal of Combinatorics, 17(1):#R73, 2010. [DOI](https://doi.org/10.37236/345)
+- **[SOTA]** E. Ackerman. *On topological graphs with at most four crossings per edge.* Computational Geometry: Theory and Applications, 85:101574, 2019. [DOI](https://doi.org/10.1016/j.comgeo.2019.101574)
 - **[SOTA]** J. Balogh, B. Lidický, and G. Salazar. *Closing in on Hill's conjecture.* SIAM Journal on Discrete Mathematics, 33(3):1261–1276, 2019.
-- **[Technique]** J. Pach, R. Radoičić, G. Tardos, and G. Tóth. *Improving the crossing lemma by finding more crossings in sparse graphs.* Discrete & Computational Geometry, 36(4):527–552, 2006.
+- **[Technique]** J. Pach, R. Radoičić, G. Tardos, and G. Tóth. *Improving the crossing lemma by finding more crossings in sparse graphs.* Discrete & Computational Geometry, 36(4):527–552, 2006. [DOI](https://doi.org/10.1007/s00454-006-1264-9)
 - **[Technique]** S. Pan and R. B. Richter. *The crossing number of $K_{11}$ is 100.* Journal of Graph Theory, 56(2):128–134, 2007.
-- **[Technique]** A. V. Kostochka and M. Yancey. *Ore's conjecture on color-critical graphs is almost true.* Journal of Combinatorial Theory Series B, 109:73–101, 2014.
-- **[Hardness]** M. R. Garey and D. S. Johnson. *Crossing number is NP-complete.* SIAM Journal on Algebraic and Discrete Methods, 4(3):312–316, 1983.
+- **[Technique]** A. V. Kostochka and M. Yancey. *Ore's conjecture on color-critical graphs is almost true.* Journal of Combinatorial Theory Series B, 109:73–101, 2014. [DOI](https://doi.org/10.1016/j.jctb.2014.05.002)
+- **[Hardness]** M. R. Garey and D. S. Johnson. *Crossing number is NP-complete.* SIAM Journal on Algebraic and Discrete Methods, 4(3):312–316, 1983. [DOI](https://doi.org/10.1137/0604033)
 - **[Survey]** M. Schaefer. *The graph crossing number and its variants: a survey.* Electronic Journal of Combinatorics, Dynamic Survey DS21, 2013 (updated).
-- **[Survey]** L. A. Székely. *A successful concept for measuring non-planarity of graphs: the crossing number.* Discrete Mathematics, 276(1–3):331–352, 2004.
+- **[Survey]** L. A. Székely. *A successful concept for measuring non-planarity of graphs: the crossing number.* Discrete Mathematics, 276(1–3):331–352, 2004. [DOI](https://doi.org/10.1016/s0012-365x(03)00317-0)
 
 ## 10. Worked Example / Concrete Special Case
 

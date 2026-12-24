@@ -4,10 +4,11 @@ title: "Laver Tables Periodicity Problem"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Laver Tables Periodicity Problem
@@ -89,12 +90,14 @@ The general claim: $\sup_n \pi(n) = \infty$ in ZFC.
 
 The gap is a single step: **produce, in ZFC, an infinite supply of "period-doubling witnesses"**. Under I3 these are critical points $\mathrm{crit}(j_1)<\mathrm{crit}(j_2)<\cdots$ of embeddings in $\mathcal{A}_j$; each new critical point forces a new doubling. A ZFC proof needs a finitary or braid-theoretic object playing the role of the critical sequence — equivalently, by Dougherty–Jech, a ZFC construction of a free monogenerated LD-system *inside* $A_\infty$. Conversely, a refutation needs an $n_0$ and a finite certificate that the period stabilises forever, which by the Ackermannian bound cannot be a direct computation and must be a structural stabilisation argument. Neither direction has a candidate.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Cohomology and knot-theoretic invariants.** Continuation of the Dehornoy–Lebed programme: computing $H^2, H^3$ of $A_n$ and the associated braid/knot invariants, looking for an invariant whose non-vanishing is equivalent to period growth. Groups in Paris–Saclay/Caen (Dehornoy's school) and Trinity College Dublin (Lebed).
 - **Generalised and endomorphic Laver tables.** Extensions of $A_n$ to multi-generator and "endomorphic" settings, aiming to embed the periodicity question in a richer algebraic family where induction is available *(frontier — verify)*; associated large-scale computations of classical Laver tables and their algebraic invariants circulate as preprints and software.
 - **Reverse mathematics.** Locating the exact strength of "$\pi(n)\to\infty$" above PRA: is it provable in $\mathrm{I\Sigma}_1$-free fragments, in $\mathrm{ACA}_0$, or does it require genuine large-cardinal reflection? No sharp classification is published *(frontier — verify)*.
 - **Set-theoretic side.** Ongoing work on the algebra of elementary embeddings, $\mathcal{E}_\lambda$, and its finite quotients, within the broader rank-into-rank programme (Kanamori-style large-cardinal analysis; Dimonte and collaborators on I0/I3 structure theory).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Elhamdadi et al. (2025) on *Classification of connected shelves* ([DOI](https://doi.org/10.53733/329)).
 
 ## 8. Future Work
 
@@ -106,17 +109,18 @@ The gap is a single step: **produce, in ZFC, an infinite supply of "period-doubl
 
 ## 9. Key References
 
-- **[Foundational]** Richard Laver. *The left distributive law and the freeness of an algebra of elementary embeddings.* Advances in Mathematics **91** (1992), 209–231.
+- **[Foundational]** Richard Laver. *The left distributive law and the freeness of an algebra of elementary embeddings.* Advances in Mathematics **91** (1992), 209–231. [DOI](https://doi.org/10.1016/0001-8708(92)90016-e)
 - **[Foundational]** Richard Laver. *On the algebra of elementary embeddings of a rank into itself.* Advances in Mathematics **110** (1995), 334–346.
-- **[SOTA]** Randall Dougherty. *Critical points in an algebra of elementary embeddings.* Annals of Pure and Applied Logic **65** (1993), 211–241.
-- **[SOTA]** Randall Dougherty. *Critical points in an algebra of elementary embeddings, II.* In *Logic: From Foundations to Applications* (W. Hodges et al., eds.), Oxford University Press, 1996, 103–136.
-- **[SOTA]** Randall Dougherty and Thomas Jech. *Finite left-distributive algebras and embedding algebras.* Advances in Mathematics **130** (1997), 201–241.
-- **[Structural]** Aleš Drápal. *Persistence of cyclic left distributive algebras.* Journal of Pure and Applied Algebra **105** (1995), 137–165.
-- **[Structural]** Aleš Drápal. *Finite left distributive algebras with one generator.* Journal of Pure and Applied Algebra **121** (1997), 233–251.
-- **[Book]** Patrick Dehornoy. *Braids and Self-Distributivity.* Progress in Mathematics **192**, Birkhäuser, 2000.
-- **[Survey]** Patrick Dehornoy. *Elementary embeddings and algebra.* In *Handbook of Set Theory* (M. Foreman and A. Kanamori, eds.), Springer, 2010, 737–774.
-- **[Recent]** Patrick Dehornoy and Victoria Lebed. *Two- and three-cocycles for Laver tables.* Journal of Knot Theory and Its Ramifications **23** (2014), 1450017.
+- **[SOTA]** Randall Dougherty. *Critical points in an algebra of elementary embeddings.* Annals of Pure and Applied Logic **65** (1993), 211–241. [DOI](https://doi.org/10.1016/0168-0072(93)90012-3)
+- **[SOTA]** Randall Dougherty. *Critical points in an algebra of elementary embeddings, II.* In *Logic: From Foundations to Applications* (W. Hodges et al., eds.), Oxford University Press, 1996, 103–136. [DOI](https://doi.org/10.1093/oso/9780198538622.003.0006)
+- **[SOTA]** Randall Dougherty and Thomas Jech. *Finite left-distributive algebras and embedding algebras.* Advances in Mathematics **130** (1997), 201–241. [DOI](https://doi.org/10.1006/aima.1997.1655)
+- **[Structural]** Aleš Drápal. *Persistence of cyclic left distributive algebras.* Journal of Pure and Applied Algebra **105** (1995), 137–165. [DOI](https://doi.org/10.1016/0022-4049(94)00142-1)
+- **[Structural]** Aleš Drápal. *Finite left distributive algebras with one generator.* Journal of Pure and Applied Algebra **121** (1997), 233–251. [DOI](https://doi.org/10.1016/s0022-4049(96)00071-0)
+- **[Book]** Patrick Dehornoy. *Braids and Self-Distributivity.* Progress in Mathematics **192**, Birkhäuser, 2000. [DOI](https://doi.org/10.1007/978-3-0348-8442-6)
+- **[Survey]** Patrick Dehornoy. *Elementary embeddings and algebra.* In *Handbook of Set Theory* (M. Foreman and A. Kanamori, eds.), Springer, 2010, 737–774. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_12)
+- **[Recent]** Patrick Dehornoy and Victoria Lebed. *Two- and three-cocycles for Laver tables.* Journal of Knot Theory and Its Ramifications **23** (2014), 1450017. [DOI](https://doi.org/10.1142/s0218216514500175)
 - **[Background]** Akihiro Kanamori. *The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings.* 2nd ed., Springer, 2003.
+- **[SOTA]** Mohamed Elhamdadi, Neranga Fernando, Mathew Goonewardena. *Classification of connected shelves.* 2025. — [DOI](https://doi.org/10.53733/329)
 
 ## 10. Worked Example / Concrete Special Case
 

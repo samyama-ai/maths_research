@@ -4,10 +4,11 @@ title: "Dimerization and Delocalization in the Random-Cluster Model with q>4"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Dimerization and Delocalization in the Random-Cluster Model with q>4
@@ -84,13 +85,15 @@ Proven: at $q>4$, $d=2$, $a=b$, the wired and free measures differ at $p_c$, and
 $$\lim_{q \downarrow 4}\; \sqrt{q-4}\,\log \xi(q) \;=\; \pi^2 \quad \text{(Baxter's prediction; the rigorous statement is only } \log\xi(q) \asymp (q-4)^{-1/2}\text{ up to constants).}$$
 The missing step is a *structural* theorem: converting a spectral gap for the transfer matrix into a classification of translation-non-invariant Gibbs states, and converting Baxter's formal Bethe-root density into two-sided bounds on the second eigenvalue uniformly as $\lambda \downarrow 0$ ($q \downarrow 4$). In $d\ge3$ the gap is wider still: there is no dual model, no six-vertex representation, and the location of $q_c(d)$ is not even conjecturally pinned down beyond numerics.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Geneva / IHES (Duminil-Copin and collaborators).** Rigorous transfer-matrix spectral theory for the six-vertex model beyond the symmetric line; extraction of correlation-length asymptotics from the free-energy computation of Duminil-Copin–Kozlowski–Krachun–Manolescu–Tikhonovskaia. *(frontier — verify)*
 - **Innsbruck / Bonn (Glazman, Lammers).** The "dichotomy theory" for height functions: a general framework in which delocalization for $|\Delta|\le1$ and localization for $\Delta<-1$ are two sides of one percolation-type criterion; extension to loop $O(n)$ with $n>2$.
 - **Tel Aviv (Peled and collaborators).** Quantitative antiferroelectric order for $c>2$, including the mixed regime $a\ne b$ and free boundary conditions. *(frontier — verify)*
 - **Princeton / Geneva (Aizenman, Warzel, Nachtergaele school).** Consequences for quantum spin chains: dimerization for $S \ge 1$ is settled; the open target is the spin-$1/2$ and the two-dimensional quantum analogues, where the loop weight leaves the $q>4$ window.
 - **Numerics.** Tensor-network and Monte Carlo studies confirm $\xi(4.5) \approx 10^{5}$–$10^{6}$, consistent with the $\exp(\pi^2/\sqrt{q-4})$ law, and put $q_c(3) \approx 2.2$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Glazman et al. (2025) on *Delocalisation and Continuity in 2D: Loop \textrm{O}(2), Six-Vertex, and Random-Cluster Models* ([DOI](https://doi.org/10.1007/s00220-025-05259-9)); and Aoun et al. (2024) on *Phase Diagram of the Ashkin–Teller Model* ([DOI](https://doi.org/10.1007/s00220-023-04925-0)).
 
 ## 8. Future Work
 
@@ -103,22 +106,24 @@ The missing step is a *structural* theorem: converting a spectral gap for the tr
 ## 9. Key References
 
 - **[Foundational]** C. M. Fortuin, P. W. Kasteleyn. *On the random-cluster model I. Introduction and relation to other models.* Physica 57 (1972), 536–564.
-- **[Foundational]** R. J. Baxter. *Potts model at the critical temperature.* J. Phys. C: Solid State Phys. 6 (1973), L445–L448.
-- **[Foundational]** R. J. Baxter. *Exactly Solved Models in Statistical Mechanics.* Academic Press, 1982.
-- **[Foundational]** R. Kotecký, S. Shlosman. *First-order phase transitions in large entropy lattice models.* Comm. Math. Phys. 83 (1982), 493–515.
+- **[Foundational]** R. J. Baxter. *Potts model at the critical temperature.* J. Phys. C: Solid State Phys. 6 (1973), L445–L448. [DOI](https://doi.org/10.1088/0022-3719/6/23/005)
+- **[Foundational]** R. J. Baxter. *Exactly Solved Models in Statistical Mechanics.* Academic Press, 1982. [DOI](https://doi.org/10.1088/0031-9112/34/4/045)
+- **[Foundational]** R. Kotecký, S. Shlosman. *First-order phase transitions in large entropy lattice models.* Comm. Math. Phys. 83 (1982), 493–515. [DOI](https://doi.org/10.1007/bf01208713)
 - **[Foundational]** L. Laanait, A. Messager, S. Miracle-Solé, J. Ruiz, S. Shlosman. *Interfaces in the Potts model I: Pirogov–Sinai theory of the Fortuin–Kasteleyn representation.* Comm. Math. Phys. 140 (1991), 81–91.
-- **[Foundational]** B. Bollobás, G. Grimmett, S. Janson. *The random-cluster model on the complete graph.* Probab. Theory Related Fields 104 (1996), 283–317.
-- **[Survey]** G. Grimmett. *The Random-Cluster Model.* Grundlehren der mathematischen Wissenschaften 333, Springer, 2006.
-- **[SOTA]** V. Beffara, H. Duminil-Copin. *The self-dual point of the two-dimensional random-cluster model is critical for $q\ge1$.* Probab. Theory Related Fields 153 (2012), 511–542.
+- **[Foundational]** B. Bollobás, G. Grimmett, S. Janson. *The random-cluster model on the complete graph.* Probab. Theory Related Fields 104 (1996), 283–317. [DOI](https://doi.org/10.1007/bf01213683)
+- **[Survey]** G. Grimmett. *The Random-Cluster Model.* Grundlehren der mathematischen Wissenschaften 333, Springer, 2006. [DOI](https://doi.org/10.1007/3-540-32891-2)
+- **[SOTA]** V. Beffara, H. Duminil-Copin. *The self-dual point of the two-dimensional random-cluster model is critical for $q\ge1$.* Probab. Theory Related Fields 153 (2012), 511–542. [DOI](https://doi.org/10.1007/s00440-011-0353-8)
 - **[SOTA]** H. Duminil-Copin, V. Sidoravicius, V. Tassion. *Continuity of the phase transition for planar random-cluster and Potts models with $1\le q\le4$.* Comm. Math. Phys. 349 (2017), 47–107.
-- **[SOTA]** H. Duminil-Copin, M. Gagnebin, M. Harel, I. Manolescu, V. Tassion. *Discontinuity of the phase transition for the planar random-cluster and Potts models with $q>4$.* Annales Scientifiques de l'ENS 54 (2021), 1363–1413.
-- **[SOTA]** H. Duminil-Copin, M. Gagnebin, M. Harel, I. Manolescu, V. Tassion. *The Bethe ansatz for the six-vertex and XXZ models: an exposition.* Probability Surveys 15 (2018), 102–130.
+- **[SOTA]** H. Duminil-Copin, M. Gagnebin, M. Harel, I. Manolescu, V. Tassion. *Discontinuity of the phase transition for the planar random-cluster and Potts models with $q>4$.* Annales Scientifiques de l'ENS 54 (2021), 1363–1413. [DOI](https://doi.org/10.24033/asens.2485)
+- **[SOTA]** H. Duminil-Copin, M. Gagnebin, M. Harel, I. Manolescu, V. Tassion. *The Bethe ansatz for the six-vertex and XXZ models: an exposition.* Probability Surveys 15 (2018), 102–130. [DOI](https://doi.org/10.1214/17-ps292)
 - **[SOTA]** G. Ray, Y. Spinka. *A short proof of the discontinuity of phase transition in the planar random-cluster model with $q>4$.* Comm. Math. Phys. 378 (2020), 1977–1988.
 - **[SOTA]** M. Aizenman, H. Duminil-Copin, S. Warzel. *Dimerization and Néel order in different quantum spin chains through a shared loop representation.* Annales Henri Poincaré 21 (2020), 2737–2774.
-- **[SOTA]** H. Duminil-Copin, K. K. Kozlowski, D. Krachun, I. Manolescu, T. Tikhonovskaia. *On the six-vertex model's free energy.* Comm. Math. Phys. 395 (2022), 1383–1430.
+- **[SOTA]** H. Duminil-Copin, K. K. Kozlowski, D. Krachun, I. Manolescu, T. Tikhonovskaia. *On the six-vertex model's free energy.* Comm. Math. Phys. 395 (2022), 1383–1430. [DOI](https://doi.org/10.1007/s00220-022-04459-x)
 - **[Recent]** A. Glazman, R. Peled. *On the transition between the disordered and antiferroelectric phases of the 6-vertex model.* Electronic Journal of Probability 28 (2023), paper no. 82.
 - **[Recent]** A. Glazman, P. Lammers. *Delocalisation and continuity in 2D: loop $O(2)$, six-vertex, and random-cluster models.* Comm. Math. Phys. 405 (2024), article 53.
-- **[Recent]** H. Duminil-Copin, A. Karrila, I. Manolescu, M. Oulamara. *Delocalization of the height function of the six-vertex model.* arXiv:2012.13750 (2020).
+- **[Recent]** H. Duminil-Copin, A. Karrila, I. Manolescu, M. Oulamara. *Delocalization of the height function of the six-vertex model.* arXiv:2012.13750 (2020). [DOI](https://doi.org/10.4171/jems/1436)
+- **[SOTA]** Alexander Glazman, Piet Lammers. *Delocalisation and Continuity in 2D: Loop \textrm{O}(2), Six-Vertex, and Random-Cluster Models.* 2025. — [DOI](https://doi.org/10.1007/s00220-025-05259-9)
+- **[SOTA]** Yacine Aoun, Moritz Dober, Alexander Glazman. *Phase Diagram of the Ashkin–Teller Model.* 2024. — [DOI](https://doi.org/10.1007/s00220-023-04925-0)
 
 ## 10. Worked Example / Concrete Special Case
 

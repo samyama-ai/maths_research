@@ -4,10 +4,11 @@ title: "Half Wave Equation Existence"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Half Wave Equation Existence
@@ -86,13 +87,15 @@ a completely integrable system with a Lax pair on Hankel operators $H_u$ (Gérar
 
 Proven: $H^{1/2}$ global existence for (A), and finite-time growth of $H^s$ by an arbitrarily large factor. Conjectured: *infinite-time* growth at rate $t^{2s-1}$. The gap is a **long-time approximation theorem**: showing that the Szegő resonant dynamics governs half-wave solutions on times far longer than $O(\varepsilon^{-2})$ — equivalently, constructing an almost-conserved quantity or a modified scattering normal form whose remainder is summable over infinitely many turbulent cascades. For (B), the gap is the absence of *any* a priori bound above the critical energy norm in low dimension: the small-data results for $d\ge4$ rely on dispersive decay that is strictly weaker as $d$ falls and vanishes at $d=1$, precisely where the equation is critical and integrable.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Orsay / Paris-Saclay (Gérard, Grellier and collaborators).** Explicit integration of Szegő-type and Calogero–Moser derivative NLS hierarchies; extending the Hankel-operator machinery to perturbed models to make the resonant approximation quantitative over long times.
 - **Basel (Lenzmann) and EPFL (Krieger).** Half-wave maps: explicit multi-soliton solutions from spin Calogero–Moser pole dynamics, soliton (in)stability, and pushing small-data global regularity toward $d=2,3$ *(frontier — verify)*.
 - **Integrable-systems community (Berntson, Langmann, Klabbers).** Rational and elliptic solution families for half-wave maps; conjectural complete integrability of the $d=1$ equation in a strong (action–angle) sense *(frontier — verify)*.
 - **Dispersive-PDE groups (Bellazzini, Georgiev, Visciglia; Ionescu–Pusateri school).** Modified scattering and normal-form methods for fractional/semi-relativistic equations in dimensions where some decay survives.
 - Numerics on unbounded-growth scenarios for (A) support the $t^{2s-1}$ rate but do not reach asymptotic times *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lenzmann et al. (2024) on *Derivation of the half-wave maps equation from Calogero–Moser spin systems* ([DOI](https://doi.org/10.4310/pamq.2024.v20.n4.a10)); and Marsden (2025) on *Global solutions to the 3D half-wave maps equation with angular regularity* ([DOI](https://doi.org/10.1007/s00526-025-03202-3)).
 
 ## 8. Future Work
 
@@ -104,17 +107,19 @@ Proven: $H^{1/2}$ global existence for (A), and finite-time growth of $H^s$ by a
 
 ## 9. Key References
 
-- **[Foundational]** Enno Lenzmann. *Well-posedness for semi-relativistic Hartree equations of critical type.* Mathematical Physics, Analysis and Geometry 10 (2007), 43–64.
-- **[Foundational]** Jürg Fröhlich, Enno Lenzmann. *Blowup for nonlinear wave equations describing boson stars.* Communications on Pure and Applied Mathematics 60 (2007), 1691–1705.
+- **[Foundational]** Enno Lenzmann. *Well-posedness for semi-relativistic Hartree equations of critical type.* Mathematical Physics, Analysis and Geometry 10 (2007), 43–64. [DOI](https://doi.org/10.1007/s11040-007-9020-9)
+- **[Foundational]** Jürg Fröhlich, Enno Lenzmann. *Blowup for nonlinear wave equations describing boson stars.* Communications on Pure and Applied Mathematics 60 (2007), 1691–1705. [DOI](https://doi.org/10.1002/cpa.20186)
 - **[Foundational]** Patrick Gérard, Sandrine Grellier. *The cubic Szegő equation.* Annales Scientifiques de l'École Normale Supérieure 43 (2010), 761–810.
 - **[Foundational]** Oana Pocovnicu. *Explicit formula for the solution of the Szegő equation on the real line and applications.* Discrete and Continuous Dynamical Systems 31 (2011), 607–649.
 - **[SOTA / Recent]** Joachim Krieger, Enno Lenzmann, Pierre Raphaël. *Nondispersive solutions to the $L^2$-critical half-wave equation.* Archive for Rational Mechanics and Analysis 209 (2013), 61–129.
-- **[SOTA / Recent]** Patrick Gérard, Enno Lenzmann, Oana Pocovnicu, Pierre Raphaël. *A two-soliton with transient turbulent regime for the cubic half-wave equation on the real line.* Annals of PDE 4 (2018), article 7.
-- **[SOTA / Recent]** Enno Lenzmann, Armin Schikorra. *On energy-critical half-wave maps into $\mathbb{S}^2$.* Inventiones Mathematicae 213 (2018), 1–82.
-- **[SOTA / Recent]** Joachim Krieger, Yannick Sire. *Small data global regularity for half-wave maps.* Analysis & PDE 11 (2018), 661–682.
-- **[SOTA / Recent]** Jacopo Bellazzini, Vladimir Georgiev, Nicola Visciglia. *Long time dynamics for semi-relativistic NLS and half wave in arbitrary dimension.* Mathematische Annalen 371 (2018), 707–740.
+- **[SOTA / Recent]** Patrick Gérard, Enno Lenzmann, Oana Pocovnicu, Pierre Raphaël. *A two-soliton with transient turbulent regime for the cubic half-wave equation on the real line.* Annals of PDE 4 (2018), article 7. [DOI](https://doi.org/10.1007/s40818-017-0043-7)
+- **[SOTA / Recent]** Enno Lenzmann, Armin Schikorra. *On energy-critical half-wave maps into $\mathbb{S}^2$.* Inventiones Mathematicae 213 (2018), 1–82. [DOI](https://doi.org/10.1007/s00222-018-0785-1)
+- **[SOTA / Recent]** Joachim Krieger, Yannick Sire. *Small data global regularity for half-wave maps.* Analysis & PDE 11 (2018), 661–682. [DOI](https://doi.org/10.2140/apde.2018.11.661)
+- **[SOTA / Recent]** Jacopo Bellazzini, Vladimir Georgiev, Nicola Visciglia. *Long time dynamics for semi-relativistic NLS and half wave in arbitrary dimension.* Mathematische Annalen 371 (2018), 707–740. [DOI](https://doi.org/10.1007/s00208-018-1666-z)
 - **[Survey]** Patrick Gérard, Sandrine Grellier. *The cubic Szegő equation and Hankel operators.* Astérisque 389, Société Mathématique de France, 2017.
-- **[Survey]** Enno Lenzmann. *A short primer on the half-wave maps equation.* Journées Équations aux Dérivées Partielles (2018), exposé no. 4.
+- **[Survey]** Enno Lenzmann. *A short primer on the half-wave maps equation.* Journées Équations aux Dérivées Partielles (2018), exposé no. 4. [DOI](https://doi.org/10.5802/jedp.664)
+- **[SOTA]** Enno Lenzmann, Jérémy Sok. *Derivation of the half-wave maps equation from Calogero–Moser spin systems.* 2024. — [DOI](https://doi.org/10.4310/pamq.2024.v20.n4.a10)
+- **[SOTA]** Katie Marsden. *Global solutions to the 3D half-wave maps equation with angular regularity.* 2025. — [DOI](https://doi.org/10.1007/s00526-025-03202-3)
 
 ## 10. Worked Example / Concrete Special Case
 

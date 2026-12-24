@@ -4,10 +4,11 @@ title: "Erdős Distinct Distances Problem"
 topic: 07-combinatorics
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Erdős Distinct Distances Problem
@@ -104,16 +105,16 @@ Proven: $g(n) \ge c\,n/\log n$ for an unspecified small constant $c$. Conjecture
 - **[Foundational]** L. Moser. *On the different distances determined by $n$ points.* American Mathematical Monthly 59 (1952), 85–91.
 - **[Milestone]** F. R. K. Chung, E. Szemerédi, W. T. Trotter. *The number of different distances determined by a set of points in the Euclidean plane.* Discrete & Computational Geometry 7 (1992), 1–11.
 - **[Milestone]** L. Székely. *Crossing numbers and hard Erdős problems in discrete geometry.* Combinatorics, Probability and Computing 6 (1997), 353–358.
-- **[Milestone]** J. Solymosi, Cs. Tóth. *Distinct distances in the plane.* Discrete & Computational Geometry 25 (2001), 629–634.
-- **[Milestone]** G. Tardos. *On distinct sums and distinct distances.* Advances in Mathematics 180 (2003), 275–289.
+- **[Milestone]** J. Solymosi, Cs. Tóth. *Distinct distances in the plane.* Discrete & Computational Geometry 25 (2001), 629–634. [DOI](https://doi.org/10.1007/s00454-001-0009-z)
+- **[Milestone]** G. Tardos. *On distinct sums and distinct distances.* Advances in Mathematics 180 (2003), 275–289. [DOI](https://doi.org/10.1016/s0001-8708(03)00004-5)
 - **[Milestone]** N. H. Katz, G. Tardos. *A new entropy inequality for the Erdős distance problem.* Contemporary Mathematics 342 (2004), 119–126.
-- **[Framework]** Gy. Elekes, M. Sharir. *Incidences in three dimensions and distinct distances in the plane.* Combinatorics, Probability and Computing 20 (2011), 571–608.
+- **[Framework]** Gy. Elekes, M. Sharir. *Incidences in three dimensions and distinct distances in the plane.* Combinatorics, Probability and Computing 20 (2011), 571–608. [DOI](https://doi.org/10.1017/s0963548311000137)
 - **[SOTA]** L. Guth, N. H. Katz. *On the Erdős distinct distances problem in the plane.* Annals of Mathematics 181 (2015), 155–190.
 - **[SOTA / higher dim.]** J. Solymosi, V. H. Vu. *Near optimal bounds for the Erdős distinct distances problem in high dimensions.* Combinatorica 28 (2008), 113–125.
-- **[Structure]** A. Sheffer, J. Zahl, F. de Zeeuw. *Few distinct distances implies no heavy lines or circles.* Combinatorica 36 (2016), 349–364.
+- **[Structure]** A. Sheffer, J. Zahl, F. de Zeeuw. *Few distinct distances implies no heavy lines or circles.* Combinatorica 36 (2016), 349–364. [DOI](https://doi.org/10.1007/s00493-014-3180-6)
 - **[Convex position]** E. Altman. *On a problem of P. Erdős.* American Mathematical Monthly 70 (1963), 148–157.
 - **[Small cases]** P. Erdős, P. Fishburn. *Maximum planar sets that determine $k$ distances.* Discrete Mathematics 160 (1996), 115–125.
-- **[Survey / Book]** L. Guth. *Polynomial Methods in Combinatorics.* AMS University Lecture Series 64, 2016.
+- **[Survey / Book]** L. Guth. *Polynomial Methods in Combinatorics.* AMS University Lecture Series 64, 2016. [DOI](https://doi.org/10.1090/ulect/064)
 - **[Survey / Book]** J. Garibaldi, A. Iosevich, S. Senger. *The Erdős Distance Problem.* AMS Student Mathematical Library 56, 2011.
 - **[Survey / Book]** J. Pach, M. Sharir. *Combinatorial Geometry and Its Algorithmic Applications: The Alcalá Lectures.* AMS Mathematical Surveys and Monographs 152, 2009.
 

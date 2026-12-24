@@ -4,10 +4,11 @@ title: "Littlewood's Flat Polynomials Problem"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Littlewood's Flat Polynomials Problem
@@ -117,7 +118,7 @@ The gap is a change of quantifier and of direction:
 
 - **[Foundational]** J. E. Littlewood. *On polynomials $\sum^n \pm z^m$, $\sum^n e^{\alpha_m i}z^m$, $z=e^{\theta i}$.* Journal of the London Mathematical Society **41** (1966), 367–376.
 - **[Foundational]** J. E. Littlewood. *Some Problems in Real and Complex Analysis.* D. C. Heath, Lexington MA, 1968.
-- **[Foundational]** P. Erdős. *Some unsolved problems.* Michigan Mathematical Journal **4** (1957), 291–300.
+- **[Foundational]** P. Erdős. *Some unsolved problems.* Michigan Mathematical Journal **4** (1957), 291–300. [DOI](https://doi.org/10.1307/mmj/1028997963)
 - **[Foundational]** W. Rudin. *Some theorems on Fourier coefficients.* Proceedings of the American Mathematical Society **10** (1959), 855–859. [DOI](https://doi.org/10.1090/s0002-9939-1959-0116184-5)
 - **[Foundational]** J.-P. Kahane. *Sur les polynômes à coefficients unimodulaires.* Bulletin of the London Mathematical Society **12** (1980), 321–342.
 - **[SOTA]** P. Balister, B. Bollobás, R. Morris, J. Sahasrabudhe, M. Tiba. *Flat Littlewood polynomials exist.* Annals of Mathematics **192** (2020), 977–1004. [DOI](https://doi.org/10.4007/annals.2020.192.3.6)
@@ -126,7 +127,7 @@ The gap is a change of quantifier and of direction:
 - **[Key]** D. J. Newman, J. S. Byrnes. *The $L^4$ norm of a polynomial with coefficients $\pm1$.* American Mathematical Monthly **97** (1990), 42–45. [DOI](https://doi.org/10.2307/2324003)
 - **[Key]** T. W. Körner. *On a polynomial of Byrnes.* Bulletin of the London Mathematical Society **12** (1980), 219–224. [DOI](https://doi.org/10.1112/blms/12.3.219)
 - **[SOTA / Recent]** J. Jedwab, D. J. Katz, K.-U. Schmidt. *Advances in the merit factor problem for binary sequences.* Journal of Combinatorial Theory, Series A **120** (2013), 882–906. [DOI](https://doi.org/10.1016/j.jcta.2013.01.010)
-- **[Key]** T. Erdélyi. *The phase problem of ultraflat unimodular polynomials: the resolution of the conjecture of Saffari.* Mathematische Nachrichten **248–249** (2003), 89–107.
+- **[Key]** T. Erdélyi. *The phase problem of ultraflat unimodular polynomials: the resolution of the conjecture of Saffari.* Mathematische Nachrichten **248–249** (2003), 89–107. [DOI](https://doi.org/10.1007/s002080100259)
 - **[Survey]** P. Borwein. *Computational Excursions in Analysis and Number Theory.* CMS Books in Mathematics, Springer, 2002. [DOI](https://doi.org/10.1007/978-0-387-21652-2)
 - **[Survey]** J. Spencer. *Six standard deviations suffice.* Transactions of the American Mathematical Society **289** (1985), 679–706. [DOI](https://doi.org/10.1090/s0002-9947-1985-0784009-0)
 

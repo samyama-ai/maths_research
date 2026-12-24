@@ -4,10 +4,11 @@ title: "AM-GM for Matrices"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # AM-GM for Matrices
@@ -90,12 +91,14 @@ Everything proved for (A) lives at $k=1$: the operator-norm/top-singular-value l
 $$4\sum_{j=1}^{k}s_j(AB)\;\le\;\sum_{j=1}^{k}s_j\big((A+B)^2\big),\qquad k=1,\dots,n.$$
 The precise missing step is a $k$-dimensional compression lemma: a subspace $\mathcal{M}$ of dimension $k$ realizing $\sum_{j\le k}s_j(AB)$ on which the pair $(A,B)$ can be replaced by compressions $(P_\mathcal{M}AP_\mathcal{M}, P_\mathcal{M}BP_\mathcal{M})$ without increasing the ratio. No such lemma is known, because the compression of a product is not the product of compressions. Equivalently, one needs to upgrade $2s_j(A^{1/2}B^{1/2})\le\lambda_j(A+B)$ from weak majorization to a form stable under squaring.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Log-majorization route.** Attempts to prove $4\,s(AB)\prec_{\log}s((A+B)^2)$ using Ando–Hiai type complementary Golden–Thompson inequalities; log-majorization implies weak majorization for the required ordering and is closed under powers. Groups working in matrix analysis at ISI Delhi (Bhatia school), Kuwait University (Kittaneh school) and Sungkyunkwan / Chungbuk (Lim, Lawson, Pálfia) are the natural centres.
 - **Computer-assisted search.** SDP/SOS relaxations of the $k=2$ case in dimensions $n\le 6$, parameterized by the joint invariants of $(A,B)$, aiming either at a certificate or a violating pair *(frontier — verify)*.
 - **Post-Recht–Ré programme.** After Lai–Lim, effort has shifted to constant-factor noncommutative AM–GM bounds — inequalities of the form $\|\text{avg over }S_n\|\le C(n)\|\text{avg with replacement}\|$ with $C(n)$ polynomially bounded — driven by the analysis of random-reshuffling SGD in optimization theory.
 - **Operator-algebra generalizations.** Formulations for $\tau$-measurable operators in semifinite von Neumann algebras, where singular values are replaced by generalized $s$-numbers; the operator-norm case transfers, the majorization case does not.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Mosonyi et al. (2024) on *Geometric relative entropies and barycentric Rényi divergences* ([DOI](https://doi.org/10.1016/j.laa.2024.06.005)); and Georgiev et al. (2026) on *Mathematical discovery and exploration can be done at scale* ([DOI](https://doi.org/10.1073/pnas.2536158123)).
 
 ## 8. Future Work
 
@@ -109,16 +112,18 @@ The precise missing step is a $k$-dimensional compression lemma: a subspace $\ma
 
 - **[Foundational]** R. Bhatia and F. Kittaneh. *On the singular values of a product of operators.* SIAM Journal on Matrix Analysis and Applications, 11(2):272–277, 1990. [DOI](https://doi.org/10.1137/0611018)
 - **[Foundational]** F. Kubo and T. Ando. *Means of positive linear operators.* Mathematische Annalen, 246:205–224, 1980. [DOI](https://doi.org/10.1007/bf01371042)
-- **[Foundational]** R. Bhatia. *Matrix Analysis.* Graduate Texts in Mathematics 169, Springer, 1997.
+- **[Foundational]** R. Bhatia. *Matrix Analysis.* Graduate Texts in Mathematics 169, Springer, 1997. [DOI](https://doi.org/10.1007/978-1-4612-0653-8)
 - **[SOTA]** R. Bhatia and F. Kittaneh. *The matrix arithmetic–geometric mean inequality revisited.* Linear Algebra and its Applications, 428(8–9):2177–2189, 2008. [DOI](https://doi.org/10.1016/j.laa.2007.11.030)
-- **[SOTA]** S. W. Drury. *On a question of Bhatia and Kittaneh.* Linear Algebra and its Applications, 437(8):1955–1960, 2012.
-- **[SOTA / Recent]** B. Recht and C. Ré. *Beneath the valley of the noncommutative arithmetic-geometric mean inequality: conjectures, case-studies, and consequences.* Proceedings of COLT 2012, JMLR Workshop and Conference Proceedings 23.
+- **[SOTA]** S. W. Drury. *On a question of Bhatia and Kittaneh.* Linear Algebra and its Applications, 437(8):1955–1960, 2012. [DOI](https://doi.org/10.1016/j.laa.2012.04.040)
+- **[SOTA / Recent]** B. Recht and C. Ré. *Beneath the valley of the noncommutative arithmetic-geometric mean inequality: conjectures, case-studies, and consequences.* Proceedings of COLT 2012, JMLR Workshop and Conference Proceedings 23. [arXiv:1202.4184](https://arxiv.org/abs/1202.4184)
 - **[SOTA / Recent]** A. Israel, F. Krahmer and R. Ward. *An arithmetic–geometric mean inequality for products of three matrices.* Linear Algebra and its Applications, 488:1–12, 2016. [DOI](https://doi.org/10.1016/j.laa.2015.09.013)
 - **[SOTA / Recent]** Z. Lai and L.-H. Lim. *Recht–Ré noncommutative arithmetic-geometric mean conjecture is false.* Proceedings of ICML 2020, PMLR 119.
-- **[Survey]** X. Zhan. *Matrix Inequalities.* Lecture Notes in Mathematics 1790, Springer, 2002.
-- **[Survey]** R. Bhatia. *Positive Definite Matrices.* Princeton University Press, 2007.
+- **[Survey]** X. Zhan. *Matrix Inequalities.* Lecture Notes in Mathematics 1790, Springer, 2002. [DOI](https://doi.org/10.1007/b83956)
+- **[Survey]** R. Bhatia. *Positive Definite Matrices.* Princeton University Press, 2007. [DOI](https://doi.org/10.2307/j.ctt7rxv2)
 - **[Related]** T. Ando and F. Hiai. *Log majorization and complementary Golden–Thompson type inequalities.* Linear Algebra and its Applications, 197/198:113–131, 1994. [DOI](https://doi.org/10.1016/0024-3795(94)90484-7)
 - **[Related]** J. Lawson and Y. Lim. *Monotonic properties of the least squares mean.* Mathematische Annalen, 351:267–279, 2011. [DOI](https://doi.org/10.1007/s00208-010-0603-6)
+- **[SOTA]** Milán Mosonyi, Gergely Bunth, Péter Vrana. *Geometric relative entropies and barycentric Rényi divergences.* 2024. — [DOI](https://doi.org/10.1016/j.laa.2024.06.005)
+- **[SOTA]** Bogdan Georgiev, Javier Gómez-Serrano, et al.. *Mathematical discovery and exploration can be done at scale.* 2026. — [DOI](https://doi.org/10.1073/pnas.2536158123)
 
 ## 10. Worked Example / Concrete Special Case
 

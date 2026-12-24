@@ -4,10 +4,11 @@ title: "Gandy's Problem on the Arithmetical Hierarchy"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Gandy's Problem on the Arithmetical Hierarchy
@@ -95,20 +96,20 @@ The missing step is a **transfer or separation lemma for uniqueness**: given a $
 
 ## 9. Key References
 
-- **[Foundational]** S. C. Kleene. *Recursive predicates and quantifiers.* Transactions of the American Mathematical Society 53 (1943), 41–73.
-- **[Foundational]** A. Mostowski. *On definable sets of positive integers.* Fundamenta Mathematicae 34 (1947), 81–112.
-- **[Foundational]** S. C. Kleene. *Arithmetical predicates and function quantifiers.* Transactions of the American Mathematical Society 79 (1955), 312–340.
+- **[Foundational]** S. C. Kleene. *Recursive predicates and quantifiers.* Transactions of the American Mathematical Society 53 (1943), 41–73. [DOI](https://doi.org/10.1090/s0002-9947-1943-0007371-8)
+- **[Foundational]** A. Mostowski. *On definable sets of positive integers.* Fundamenta Mathematicae 34 (1947), 81–112. [DOI](https://doi.org/10.4064/fm-34-1-81-112)
+- **[Foundational]** S. C. Kleene. *Arithmetical predicates and function quantifiers.* Transactions of the American Mathematical Society 79 (1955), 312–340. [DOI](https://doi.org/10.1090/s0002-9947-1955-0070594-4)
 - **[Foundational]** R. O. Gandy. *Proof of Mostowski's conjecture.* Bulletin de l'Académie Polonaise des Sciences 8 (1960), 571–575.
 - **[Foundational]** R. O. Gandy, G. Kreisel, W. W. Tait. *Set existence.* Bulletin de l'Académie Polonaise des Sciences 8 (1960), 577–582.
-- **[Foundational]** H. Rogers, Jr. *Theory of Recursive Functions and Effective Computability.* McGraw-Hill, 1967.
-- **[Survey]** P. G. Hinman. *Recursion-Theoretic Hierarchies.* Springer (Perspectives in Mathematical Logic), 1978.
-- **[Survey]** G. E. Sacks. *Higher Recursion Theory.* Springer (Perspectives in Mathematical Logic), 1990.
-- **[Survey]** P. Odifreddi. *Classical Recursion Theory*, Vols. I–II. North-Holland, 1989 and 1999.
-- **[SOTA / Recent]** H. B. Enderton, H. Putnam. *A note on the hyperarithmetical hierarchy.* Journal of Symbolic Logic 35 (1970), 429–430.
-- **[SOTA / Recent]** C. G. Jockusch, Jr., S. G. Simpson. *A degree-theoretic definition of the ramified analytical hierarchy.* Annals of Mathematical Logic 10 (1976), 1–32.
-- **[SOTA / Recent]** C. J. Ash, J. F. Knight. *Computable Structures and the Hyperarithmetical Hierarchy.* Elsevier, 2000.
-- **[SOTA / Recent]** S. G. Simpson. *Subsystems of Second Order Arithmetic*, 2nd ed. Cambridge University Press, 2009.
-- **[Reference]** A. S. Kechris. *Classical Descriptive Set Theory.* Springer (GTM 156), 1995.
+- **[Foundational]** H. Rogers, Jr. *Theory of Recursive Functions and Effective Computability.* McGraw-Hill, 1967. [DOI](https://doi.org/10.2307/2316720)
+- **[Survey]** P. G. Hinman. *Recursion-Theoretic Hierarchies.* Springer (Perspectives in Mathematical Logic), 1978. [DOI](https://doi.org/10.1007/978-3-662-12898-5)
+- **[Survey]** G. E. Sacks. *Higher Recursion Theory.* Springer (Perspectives in Mathematical Logic), 1990. [DOI](https://doi.org/10.1007/978-3-662-12013-2)
+- **[Survey]** P. Odifreddi. *Classical Recursion Theory*, Vols. I–II. North-Holland, 1989 and 1999. [DOI](https://doi.org/10.1016/s0049-237x(99)x8037-2)
+- **[SOTA / Recent]** H. B. Enderton, H. Putnam. *A note on the hyperarithmetical hierarchy.* Journal of Symbolic Logic 35 (1970), 429–430. [DOI](https://doi.org/10.2307/2270699)
+- **[SOTA / Recent]** C. G. Jockusch, Jr., S. G. Simpson. *A degree-theoretic definition of the ramified analytical hierarchy.* Annals of Mathematical Logic 10 (1976), 1–32. [DOI](https://doi.org/10.1016/0003-4843(76)90023-1)
+- **[SOTA / Recent]** C. J. Ash, J. F. Knight. *Computable Structures and the Hyperarithmetical Hierarchy.* Elsevier, 2000. [DOI](https://doi.org/10.1016/s0049-237x(00)x8001-9)
+- **[SOTA / Recent]** S. G. Simpson. *Subsystems of Second Order Arithmetic*, 2nd ed. Cambridge University Press, 2009. [DOI](https://doi.org/10.1017/cbo9780511581007)
+- **[Reference]** A. S. Kechris. *Classical Descriptive Set Theory.* Springer (GTM 156), 1995. [DOI](https://doi.org/10.1007/978-1-4612-4190-4)
 - **[Reference]** R. I. Soare. *Turing Computability: Theory and Applications.* Springer, 2016.
 
 ## 10. Worked Example / Concrete Special Case

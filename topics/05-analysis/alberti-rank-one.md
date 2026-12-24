@@ -4,10 +4,11 @@ title: "Alberti's Rank One Theorem"
 topic: 05-analysis
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Alberti's Rank One Theorem
@@ -90,12 +91,14 @@ The Euclidean gap is closed. The residual gaps are sharply localisable:
 2. **Converse to De Philippis–Rindler.** The theorem says the polar lies *in* $\Lambda_{\mathcal{A}}$. It does not say every direction of $\Lambda_{\mathcal{A}}$ occurs, nor does it constrain the *dimension* of the carrying set beyond the estimates of Arroyo-Rabasa–De Philippis–Hirsch–Rindler. A full structure theorem — a classification of admissible pairs (singular measure, polar field) — is the missing statement.
 3. **Variable-coefficient $\mathcal{A}$.** The wave cone is defined via the constant-coefficient symbol; for operators with rough coefficients the corresponding "pointwise symbol" claim is not known.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Vienna / Warwick / Oxford (De Philippis, Rindler, Kristensen, Arroyo-Rabasa, Hirsch).** Structure of $\mathcal{A}$-free measures: dimensional estimates, rectifiability of the concentration set, and applications to Cheeger's conjecture and to the converse question. Ongoing work extends the framework to systems with variable coefficients. *(frontier — verify)*
 - **Padova / Trento (Vittone, Don, Massaccesi).** Sub-Riemannian $BV$: rank one in Carnot groups, tightly coupled to progress on the Franchi–Serapioni–Serra Cassano rectifiability programme in $\mathbb{H}^1$. *(frontier — verify)*
 - **SNS Pisa / Bonn (Ambrosio, Bruè, Semola, Gigli).** $BV$ and sets of finite perimeter on $\mathsf{RCD}$ spaces; extension of the rank one theorem to spaces with only a measure-contraction property. *(frontier — verify)*
 - **Quantitative rank one.** Stability/compactness statements measuring how far the polar can be from rank one at finite scale, motivated by numerical relaxation of $BV$ functionals.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Gmeineder et al. (2024) on *Quasiconvex Functionals of (p, q)-Growth and the Partial Regularity of Relaxed Minimizers* ([DOI](https://doi.org/10.1007/s00205-024-02013-8)).
 
 ## 8. Future Work
 
@@ -118,6 +121,7 @@ The Euclidean gap is closed. The residual gaps are sharply localisable:
 - **[SOTA]** A. Arroyo-Rabasa, G. De Philippis, J. Hirsch, F. Rindler. *Dimensional estimates and rectifiability for measures satisfying linear PDE constraints.* Geometric and Functional Analysis, 29(3):639–658, 2019. [DOI](https://doi.org/10.1007/s00039-019-00497-1)
 - **[Survey]** G. De Philippis, F. Rindler. *On the structure of measures constrained by linear PDEs.* Proceedings of the International Congress of Mathematicians (Rio de Janeiro), Vol. III, 2018. [DOI](https://doi.org/10.1142/9789813272880_0136)
 - **[Context]** L. Ambrosio, G. Coscia, G. Dal Maso. *Fine properties of functions with bounded deformation.* Archive for Rational Mechanics and Analysis, 139(3):201–238, 1997. [DOI](https://doi.org/10.1007/s002050050051)
+- **[SOTA]** Franz Gmeineder, Jan Kristensen. *Quasiconvex Functionals of (p, q)-Growth and the Partial Regularity of Relaxed Minimizers.* 2024. — [DOI](https://doi.org/10.1007/s00205-024-02013-8)
 
 ## 10. Worked Example / Concrete Special Case
 

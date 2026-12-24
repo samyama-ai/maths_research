@@ -4,10 +4,11 @@ title: "Arnold Chord Conjecture"
 topic: 04-topology
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Arnold Chord Conjecture
@@ -86,13 +87,15 @@ Everything proved rests on one of three inputs: (i) 3-dimensional gauge theory, 
 
 The precise missing step is a **compactness-and-count theorem for finite-energy holomorphic disks with boundary on $\mathbb{R}\times L$ in an arbitrary symplectization of dimension $\ge6$**, robust under virtual perturbation, that produces a nonzero rigid count from purely topological input (e.g. $[L]\ne0$ or $H_*(L)\ne0$). Equivalently: a higher-dimensional replacement for the ECH index inequality that makes the "no chords $\Rightarrow$ compact moduli space $\Rightarrow$ contradiction" argument dimension-independent. Even conditional on the higher-dimensional Weinstein conjecture (itself open), no implication to the chord conjecture is known.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Higher-dimensional ECH substitutes.** Efforts to build an index-positive contact invariant beyond dimension 3 — via Hutchings' embedded-contact-style indices, or via microlocal sheaf-theoretic Legendrian invariants (Nadler, Shende, Treumann, Zaslow) that see chords through singular support. Sheaf methods currently need Weinstein-type ambients. *(frontier — verify)*
 - **Uppsala/Cambridge school (Dimitroglou Rizell, Ekholm, Golovko).** Lifting holomorphic polygons, Lagrangian caps and endocobordisms; results on rigidity of chord counts and on Legendrians with prescribed small numbers of chords.
 - **Rabinowitz Floer homology for Legendrians** (Cieliebak–Frauenfelder circle, Merry, Albers): a Lagrangian/Legendrian Rabinowitz functional whose critical points are chords, giving existence whenever the associated Floer homology is nonzero — currently restricted to exact contact embeddings into symplectically aspherical fillings.
 - **Quantitative refinements in dimension 3.** Sharp bounds on the number of chords, chord actions and systolic-type inequalities via ECH spectral invariants (Hutchings, Cristofaro-Gardiner, Hryniewicz); the "exactly one chord forces unknottedness" phenomenon is being pushed toward classification statements. *(frontier — verify)*
 - **Search for counterexamples.** Ginzburg-style $C^2$ constructions that defeated the Hamiltonian Seifert conjecture are being adapted to chordless Legendrian configurations for stable Hamiltonian structures; no genuine contact counterexample is known. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Colin et al. (2024) on *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions I* ([DOI](https://doi.org/10.1007/s10240-024-00145-x)); and Broćić et al. (2025) on *The chord conjecture for conormal bundles* ([DOI](https://doi.org/10.1007/s00208-025-03171-0)).
 
 ## 8. Future Work
 
@@ -117,8 +120,10 @@ The precise missing step is a **compactness-and-count theorem for finite-energy 
 - **[Recent]** G. Dimitroglou Rizell. *Lifting pseudo-holomorphic polygons to the symplectisation of $P\times\mathbb{R}$ and applications.* Quantum Topology **7** (2016), 29–105. [DOI](https://doi.org/10.4171/qt/73)
 - **[Survey]** Y. Eliashberg, A. Givental, H. Hofer. *Introduction to symplectic field theory.* Geometric and Functional Analysis, Special Volume (2000), 560–673. [DOI](https://doi.org/10.1007/978-3-0346-0425-3_4)
 - **[Survey]** C. Abbas, H. Hofer. *Holomorphic Curves and Global Questions in Contact Geometry.* Birkhäuser, 2019. [DOI](https://doi.org/10.1007/978-3-030-11803-7)
-- **[Survey]** V. Ginzburg. *The Weinstein conjecture and theorems of nearby and almost existence.* In *The Breadth of Symplectic and Poisson Geometry*, Progress in Mathematics **232**, Birkhäuser, 2005, 139–172.
+- **[Survey]** V. Ginzburg. *The Weinstein conjecture and theorems of nearby and almost existence.* In *The Breadth of Symplectic and Poisson Geometry*, Progress in Mathematics **232**, Birkhäuser, 2005, 139–172. [DOI](https://doi.org/10.1007/0-8176-4419-9_6)
 - **[Background]** K. Cieliebak, Y. Eliashberg. *From Stein to Weinstein and Back: Symplectic Geometry of Affine Complex Manifolds.* AMS Colloquium Publications **59**, 2012.
+- **[SOTA]** Vincent Colin, Paolo Ghiggini, Ko Honda. *The equivalence of Heegaard Floer homology and embedded contact homology via open book decompositions I.* 2024. — [DOI](https://doi.org/10.1007/s10240-024-00145-x)
+- **[SOTA]** Filip Broćić, Dylan Cant, Egor Shelukhin. *The chord conjecture for conormal bundles.* 2025. — [DOI](https://doi.org/10.1007/s00208-025-03171-0)
 
 ## 10. Worked Example / Concrete Special Case
 

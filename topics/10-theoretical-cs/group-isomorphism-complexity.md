@@ -4,10 +4,11 @@ title: "Group Isomorphism Complexity"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Group Isomorphism Complexity
@@ -95,13 +96,15 @@ Wanted: $n^{O(1)}$ on all inputs. Two distinct gaps:
 1. **Within the hard case.** Sun's exponent $(\log n)^{5/6}$ must fall to $O(1)$. His technique — a low-rank/regularity decomposition of the tensor plus a "large-genus" case analysis — currently gains only a fractional power; nobody has an approach that iterates it down to constant.
 2. **From the hard case to all groups.** Even a poly-time algorithm for class-$2$ exponent-$p$ groups does not immediately give general GpI. Grochow–Qiao (2021) proved reductions from higher nilpotency class to class $2$ and from search to decision for $p$-groups, but a general-group-to-$p$-group reduction that respects extension data (the group cohomology $H^2(Q, A)$ with the induced $\mathrm{Aut}(Q) \times \mathrm{Aut}(A)$ action) is not known to be polynomial.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Tensor-theoretic school** (Grochow, Qiao, and collaborators). Program: classify the TI-complete zoo, then attack tensor isomorphism directly with algebraic geometry and invariant theory (e.g. degree bounds for generating invariants of $\mathrm{GL}_d \times \mathrm{GL}_e$ actions). Also drives post-quantum cryptography proposals built on tensor/alternating-trilinear-form equivalence.
 - **Extending Sun's technique.** Whether the $(\log n)^{5/6}$ exponent extends from class-$2$ exponent-$p$ to *all* groups of order $n$ is the sharpest near-term question. *(frontier — verify)*
 - **Weisfeiler–Leman for groups** (Brachter, Schweitzer, Levet, Collins). Determining the WL dimension of natural group families, and combining WL with Sylow/central decompositions (Brooksbank–Grochow–Li–Qiao–Wilson).
 - **Practical isomorphism** (Eick, O'Brien, Wilson, Maglione; the `Magma`/`GAP` filter-and-invariant machinery). Filters, adjoint algebras and genus invariants routinely separate groups of order $p^7$–$p^9$ that no worst-case theory handles.
 - **Model variants.** Isomorphism for groups given by generating permutations or matrices, and quantum/average-case versions, remain separately open and in places provably harder.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Collins et al. (2024) on *Count-free Weisfeiler–Leman and group isomorphism* ([DOI](https://doi.org/10.1142/s0218196724500103)); and Grochow et al. (2025) on *On the parallel complexity of group isomorphism via Weisfeiler–Leman* ([DOI](https://doi.org/10.1016/j.jcss.2025.103703)).
 
 ## 8. Future Work
 
@@ -114,22 +117,24 @@ Wanted: $n^{O(1)}$ on all inputs. Two distinct gaps:
 ## 9. Key References
 
 - **[Foundational]** G. L. Miller. *On the $n^{\log n}$ isomorphism technique: A preliminary report.* STOC 1978, 51–58. (Records Tarjan's $n^{\log_2 n + O(1)}$ bound.)
-- **[Foundational]** M. J. Wolf. *Nondeterministic circuits, space complexity and quasigroups.* Theoretical Computer Science 125(2), 295–313, 1994.
+- **[Foundational]** M. J. Wolf. *Nondeterministic circuits, space complexity and quasigroups.* Theoretical Computer Science 125(2), 295–313, 1994. [DOI](https://doi.org/10.1016/0304-3975(92)00014-i)
 - **[Foundational]** C. C. Sims. *Enumerating $p$-groups.* Proc. London Math. Soc. (3) 15, 151–166, 1965; G. Higman, *Enumerating $p$-groups I*, ibid. (3) 10, 24–30, 1960.
-- **[Partial]** T. Kavitha. *Linear time algorithms for abelian group isomorphism and related problems.* Journal of Computer and System Sciences 73(6), 986–996, 2007.
-- **[Partial]** L. Babai, P. Codenotti, Y. Qiao. *Polynomial-time isomorphism test for groups with no abelian normal subgroups.* ICALP 2012, LNCS 7391, 51–62.
-- **[Partial]** Y. Qiao, J. M. N. Sarma, B. Tang. *On isomorphism testing of groups with normal Hall subgroups.* STACS 2011, LIPIcs 9, 567–578.
-- **[Partial]** J. A. Grochow, Y. Qiao. *Algorithms for group isomorphism via group extensions and cohomology.* SIAM Journal on Computing 46(4), 1153–1216, 2017.
+- **[Partial]** T. Kavitha. *Linear time algorithms for abelian group isomorphism and related problems.* Journal of Computer and System Sciences 73(6), 986–996, 2007. [DOI](https://doi.org/10.1016/j.jcss.2007.03.013)
+- **[Partial]** L. Babai, P. Codenotti, Y. Qiao. *Polynomial-time isomorphism test for groups with no abelian normal subgroups.* ICALP 2012, LNCS 7391, 51–62. [DOI](https://doi.org/10.1007/978-3-642-31594-7_5)
+- **[Partial]** Y. Qiao, J. M. N. Sarma, B. Tang. *On isomorphism testing of groups with normal Hall subgroups.* STACS 2011, LIPIcs 9, 567–578. [DOI](https://doi.org/10.1007/s11390-012-1255-7)
+- **[Partial]** J. A. Grochow, Y. Qiao. *Algorithms for group isomorphism via group extensions and cohomology.* SIAM Journal on Computing 46(4), 1153–1216, 2017. [DOI](https://doi.org/10.1137/15m1009767)
 - **[SOTA]** D. J. Rosenbaum. *Bidirectional collision detection and faster deterministic isomorphism testing.* arXiv:1304.3935, 2013.
 - **[SOTA]** X. Sun. *Faster isomorphism for $p$-groups of class 2 and exponent $p$.* STOC 2023, 433–440.
-- **[SOTA]** H. Dietrich, J. B. Wilson. *Group isomorphism is nearly-linear time for most orders.* FOCS 2021, 457–467.
+- **[SOTA]** H. Dietrich, J. B. Wilson. *Group isomorphism is nearly-linear time for most orders.* FOCS 2021, 457–467. [DOI](https://doi.org/10.1109/focs52979.2021.00053)
 - **[SOTA]** Y. Li, Y. Qiao. *Linear algebraic analogues of the graph isomorphism problem and the Erdős–Rényi model.* FOCS 2017, 463–474.
 - **[Structural]** J. A. Grochow, Y. Qiao. *On the complexity of isomorphism problems for tensors, groups, and polynomials I: tensor isomorphism-completeness.* SIAM Journal on Computing 52(2), 568–617, 2023 (conference version ITCS 2021).
 - **[Structural]** A. Chattopadhyay, J. Torán, F. Wagner. *Graph isomorphism is not $\mathsf{AC}^0$-reducible to group isomorphism.* ACM Transactions on Computation Theory 5(4), Article 13, 2013.
-- **[Structural]** J. Brachter, P. Schweitzer. *On the Weisfeiler–Leman dimension of finite groups.* LICS 2020, 287–300.
-- **[Related]** L. Babai. *Graph isomorphism in quasipolynomial time.* STOC 2016, 684–697.
-- **[Survey]** P. A. Brooksbank, J. Maglione, J. B. Wilson. *A fast isomorphism test for groups whose Lie algebra has genus 2.* Journal of Algebra 473, 545–590, 2017.
-- **[Survey]** H. U. Besche, B. Eick, E. A. O'Brien. *A millennium project: constructing small groups.* International Journal of Algebra and Computation 12(5), 623–644, 2002.
+- **[Structural]** J. Brachter, P. Schweitzer. *On the Weisfeiler–Leman dimension of finite groups.* LICS 2020, 287–300. [DOI](https://doi.org/10.1145/3373718.3394786)
+- **[Related]** L. Babai. *Graph isomorphism in quasipolynomial time.* STOC 2016, 684–697. [arXiv:1512.03547](https://arxiv.org/abs/1512.03547)
+- **[Survey]** P. A. Brooksbank, J. Maglione, J. B. Wilson. *A fast isomorphism test for groups whose Lie algebra has genus 2.* Journal of Algebra 473, 545–590, 2017. [DOI](https://doi.org/10.1016/j.jalgebra.2016.12.007)
+- **[Survey]** H. U. Besche, B. Eick, E. A. O'Brien. *A millennium project: constructing small groups.* International Journal of Algebra and Computation 12(5), 623–644, 2002. [DOI](https://doi.org/10.1142/s0218196702001115)
+- **[SOTA]** Nathaniel A. Collins, Michael Levet. *Count-free Weisfeiler–Leman and group isomorphism.* 2024. — [DOI](https://doi.org/10.1142/s0218196724500103)
+- **[SOTA]** Joshua A. Grochow, Michael Levet. *On the parallel complexity of group isomorphism via Weisfeiler–Leman.* 2025. — [DOI](https://doi.org/10.1016/j.jcss.2025.103703)
 
 ## 10. Worked Example / Concrete Special Case
 

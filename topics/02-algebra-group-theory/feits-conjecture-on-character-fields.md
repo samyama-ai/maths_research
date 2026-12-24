@@ -4,10 +4,11 @@ title: "Feit's Conjecture on Character Field Degrees"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Feit's Conjecture on Character Field Degrees
@@ -85,13 +86,15 @@ Missing: a statement of the form
 
 The precise barrier is the **coprime-recombination step**: given that each prime-power part $p^{a_p} \| c(\chi)$ is realised by some $g_p \in G$ of order $p^{a_p}$ (which the local theory plausibly delivers), one must produce a *single* element of order $c(\chi)$, i.e. show that the relevant $g_p$ can be chosen pairwise commuting. Nothing in the Galois-theoretic input forces commutation, and in $A_5$ this recombination genuinely fails for arbitrary divisors of $\exp(G)$ — the conjecture claims character fields never ask for it.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Valencia school (G. Navarro and collaborators).** Fields of values of characters of $p'$-degree, $p$-rationality, and Galois-action refinements of McKay. Techniques here give exact $p$-parts of $c(\chi)$ for $\chi$ of $p'$-degree, the closest thing to a local attack.
 - **Rutgers (P. H. Tiep) and Kaiserslautern (G. Malle).** CFSG-based determination of character fields for simple groups; the remaining unresolved families are exceptional groups in small characteristic *(frontier — verify)*.
 - **Wuppertal (B. Späth, L. Ruhstorfer, D. Rossi).** Verification of the inductive Galois–McKay condition; recent progress toward the full Galois–McKay conjecture supplies equivariant bijections compatible with Galois action, potentially yielding conductor control at each prime *(frontier — verify)*.
 - **Computational group theory (GAP CTblLib, Magma).** Ongoing extension of exhaustive verification to larger perfect and almost simple groups and their central/automorphic extensions.
 - **Clifford-theory-with-fields (A. Turull's endoisomorphism framework).** Tracks Schur indices and fields of values simultaneously through normal subgroups; the main hope for a genuine reduction theorem.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Boltje et al. (2025) on *A reduction theorem for the Feit conjecture* ([DOI](https://doi.org/10.4171/jems/1742)).
 
 ## 8. Future Work
 
@@ -103,15 +106,16 @@ The precise barrier is the **coprime-recombination step**: given that each prime
 
 ## 9. Key References
 
-- **[Foundational]** W. Feit. *Some consequences of the classification of finite simple groups.* In: The Santa Cruz Conference on Finite Groups, Proc. Sympos. Pure Math. 37, American Mathematical Society, 1980, pp. 175–181.
+- **[Foundational]** W. Feit. *Some consequences of the classification of finite simple groups.* In: The Santa Cruz Conference on Finite Groups, Proc. Sympos. Pure Math. 37, American Mathematical Society, 1980, pp. 175–181. [DOI](https://doi.org/10.1090/pspum/037/604576)
 - **[Foundational]** R. Brauer. *On the representation of a group of order $g$ in the field of the $g$-th roots of unity.* American Journal of Mathematics 67 (1945), 461–471.
-- **[Key partial result]** G. Amit and D. Chillag. *On a question of Feit concerning character values of finite solvable groups.* Pacific Journal of Mathematics 122 (1986), no. 2, 257–261.
+- **[Key partial result]** G. Amit and D. Chillag. *On a question of Feit concerning character values of finite solvable groups.* Pacific Journal of Mathematics 122 (1986), no. 2, 257–261. [DOI](https://doi.org/10.2140/pjm.1986.122.257)
 - **[Textbook]** I. M. Isaacs. *Character Theory of Finite Groups.* Academic Press, 1976 (Dover reprint 1994). Chapter 9 (fields of values, Galois action) and Chapter 10 (Schur indices).
-- **[SOTA / Recent]** G. Navarro and P. H. Tiep. *Rational irreducible characters and rational conjugacy classes in finite groups.* Transactions of the American Mathematical Society 360 (2008), 2443–2465.
-- **[Survey / Monograph]** G. Navarro. *Character Theory and the McKay Conjecture.* Cambridge Studies in Advanced Mathematics 175, Cambridge University Press, 2018.
+- **[SOTA / Recent]** G. Navarro and P. H. Tiep. *Rational irreducible characters and rational conjugacy classes in finite groups.* Transactions of the American Mathematical Society 360 (2008), 2443–2465. [DOI](https://doi.org/10.1090/s0002-9947-07-04375-9)
+- **[Survey / Monograph]** G. Navarro. *Character Theory and the McKay Conjecture.* Cambridge Studies in Advanced Mathematics 175, Cambridge University Press, 2018. [DOI](https://doi.org/10.1017/9781108552790)
 - **[Reference data]** J. H. Conway, R. T. Curtis, S. P. Norton, R. A. Parker, R. A. Wilson. *ATLAS of Finite Groups.* Oxford University Press, 1985.
 - **[Survey]** Y. Berkovich and E. Zhmud. *Characters of Finite Groups, Parts 1–2.* Translations of Mathematical Monographs 172/181, American Mathematical Society, 1998/1999.
 - **[Problem list]** E. I. Khukhro and V. D. Mazurov (eds.). *Unsolved Problems in Group Theory: The Kourovka Notebook.* 20th edition, Sobolev Institute of Mathematics, 2022.
+- **[SOTA]** Robert Boltje, Alexander S. Kleshchev, et al.. *A reduction theorem for the Feit conjecture.* 2025. — [DOI](https://doi.org/10.4171/jems/1742)
 
 ## 10. Worked Example / Concrete Special Case
 

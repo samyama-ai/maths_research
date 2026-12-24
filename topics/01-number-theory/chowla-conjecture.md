@@ -4,10 +4,11 @@ title: "Chowla Conjecture"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Chowla Conjecture
@@ -78,12 +79,14 @@ $$ \frac{1}{x} \sum_{n \le x} \lambda(n)\lambda(n+1) \to 0 $$
 
 To cross this gap, mathematicians must develop new techniques to bound the "exceptional sets" of intervals where $\lambda(n)$ correlates strongly with $\lambda(n+1)$. While logarithmic averaging suppresses these rare exceptional intervals, natural averaging gives them too much weight. A completely novel method to bound localized correlations of multiplicative functions without relying on scale invariance is required.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Active research continues at the intersection of analytic number theory and ergodic theory. 
 - **Higher-Order Fourier Analysis:** Researchers are attempting to combine Gowers norms and additive combinatorics with the multiplicative structure of integers to bypass the parity problem.
 - **Localisation Techniques:** *(frontier — verify)* Recent preprints explore "localized entropy methods" aiming to patch the gap between $1/n$ weights and uniform weights by studying the behavior of $\lambda(n)$ in ultra-short intervals dependent on the prime factorization of shifted parameters.
 - **Sarnak's Conjecture:** Significant efforts at institutions like the Institute for Advanced Study (IAS) and Oxford focus on the broader Sarnak Möbius disjointness conjecture for specific dynamic systems (e.g., nilmanifolds), using the logarithmic Chowla results as a springboard.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Teräväinen (2024) on *On the Liouville function at polynomial arguments* ([DOI](https://doi.org/10.1353/ajm.2024.a932436)); and Walsh (2025) on *Stability under scaling in the local phases of multiplicative functions* ([DOI](https://doi.org/10.1007/s00222-025-01343-y)).
 
 ## 8. Future Work
 
@@ -97,8 +100,10 @@ Leading mathematicians suggest the following pathways:
 - **[Foundational]** S. Chowla. *The Riemann Hypothesis and Hilbert's Tenth Problem*. Gordon and Breach, 1965. [DOI](https://doi.org/10.2307/2314216)
 - **[Foundational]** K. Matomäki, M. Radziwiłł. *Multiplicative functions in short intervals*. Annals of Mathematics, 183(3):1015-1056, 2016. [DOI](https://doi.org/10.4007/annals.2016.183.3.6)
 - **[SOTA / Recent]** K. Matomäki, M. Radziwiłł, T. Tao. *An averaged form of Chowla's conjecture*. Algebra & Number Theory, 9(9):2167-2196, 2015. [DOI](https://doi.org/10.2140/ant.2015.9.2167)
-- **[SOTA / Recent]** T. Tao, J. Teräväinen. *The structure of logarithmically averaged correlations of multiplicative functions, with applications to the Chowla and Elliott conjectures*. Duke Mathematical Journal, 168(11):1977-2027, 2019.
+- **[SOTA / Recent]** T. Tao, J. Teräväinen. *The structure of logarithmically averaged correlations of multiplicative functions, with applications to the Chowla and Elliott conjectures*. Duke Mathematical Journal, 168(11):1977-2027, 2019. [DOI](https://doi.org/10.1215/00127094-2019-0002)
 - **[Survey]** K. Matomäki, M. Radziwiłł. *Recent progress in multiplicative number theory*. Proceedings of the International Congress of Mathematicians (ICM 2018).
+- **[SOTA]** Joni Teräväinen. *On the Liouville function at polynomial arguments.* 2024. — [DOI](https://doi.org/10.1353/ajm.2024.a932436)
+- **[SOTA]** Miguel N. Walsh. *Stability under scaling in the local phases of multiplicative functions.* 2025. — [DOI](https://doi.org/10.1007/s00222-025-01343-y)
 
 ## 10. Worked Example / Concrete Special Case
 

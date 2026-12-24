@@ -4,10 +4,11 @@ title: "Jackson's Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Jackson's Conjecture
@@ -82,13 +83,15 @@ The precise open window is
 $$\tfrac{8}{3}d \ <\ n\ \le\ 4d+1,$$
 i.e. semi-degree between $n/4$ and $3n/8$ **under the extra hypothesis of exact regularity**. The step to be crossed: show that regularity alone rules out the extremal configurations that make $3n/8$ tight in the non-regular setting — concretely, prove that every strongly connected $d$-regular oriented graph with $n \le 4d+1$ is a robust outexpander, or else handle the non-expanding cases by a direct structural decomposition. Additionally, the tower-type dependence in the regularity lemma must be removed to reach small $d$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Birmingham school (Kühn, Osthus, and successors).** Continued development of robust-expander and absorption methods for regular digraphs; the guiding programme is "regularity + expansion $\Rightarrow$ Hamilton decomposition", of which Jackson's conjecture would be the sparse-degree endpoint.
 - **Regularity-free absorption.** Recent work replaces the directed regularity lemma with sparse absorbers and randomised rounding of fractional cycle covers, aiming to remove the tower-type $n_0$. *(frontier — verify)* — this is the most likely route to statements covering moderate $d$.
 - **Structural classification of near-extremal regular oriented graphs.** Attempts to prove that a $d$-regular oriented graph on $n \le 4d+1$ vertices failing robust outexpansion must be close to two regular tournaments joined by a sparse cut, and that such graphs are Hamiltonian by an explicit patching argument. *(frontier — verify)*
 - **Computational verification.** Isomorph-free generation of $d$-regular oriented graphs (nauty/`directg`-style pipelines) has been pushed to $d = 3$, $n \le 13$; the search space grows superexponentially, so $d \ge 4$ is out of reach by brute force. *(frontier — verify)*
 - **Related conjectures actively pursued.** Arbitrary orientations of Hamilton cycles in oriented graphs; Hamilton decompositions of regular oriented graphs; Bermond–Thomassen-type cycle-partition problems, which share the "regularity forces global structure" theme.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2025) on *Long antipaths and anticycles in oriented graphs* ([DOI](https://doi.org/10.1016/j.disc.2025.114412)); and Skokan et al. (2025) on *Alternating Paths in Oriented Graphs with Large Semidegree* ([DOI](https://doi.org/10.37236/13084)).
 
 ## 8. Future Work
 
@@ -100,16 +103,18 @@ i.e. semi-degree between $n/4$ and $3n/8$ **under the extra hypothesis of exact 
 
 ## 9. Key References
 
-- **[Foundational]** B. Jackson. *Long paths and cycles in oriented graphs.* Journal of Graph Theory **5** (1981), 145–157.
+- **[Foundational]** B. Jackson. *Long paths and cycles in oriented graphs.* Journal of Graph Theory **5** (1981), 145–157. [DOI](https://doi.org/10.1002/jgt.3190050204)
 - **[Foundational]** P. Camion. *Chemins et circuits hamiltoniens des graphes complets.* Comptes Rendus de l'Académie des Sciences Paris **249** (1959), 2151–2152.
 - **[Foundational]** A. Ghouila-Houri. *Une condition suffisante d'existence d'un circuit hamiltonien.* Comptes Rendus de l'Académie des Sciences Paris **251** (1960), 495–497.
-- **[Foundational]** C. Thomassen. *Long cycles in digraphs.* Proceedings of the London Mathematical Society (3) **42** (1981), 231–251.
-- **[Classical]** R. Häggkvist. *Hamilton cycles in oriented graphs.* Combinatorics, Probability and Computing **2** (1993), 25–32.
-- **[SOTA]** L. Kelly, D. Kühn, D. Osthus. *A Dirac-type result on Hamilton cycles in oriented graphs.* Combinatorics, Probability and Computing **17** (2008), 689–709.
+- **[Foundational]** C. Thomassen. *Long cycles in digraphs.* Proceedings of the London Mathematical Society (3) **42** (1981), 231–251. [DOI](https://doi.org/10.1112/plms/s3-42.2.231)
+- **[Classical]** R. Häggkvist. *Hamilton cycles in oriented graphs.* Combinatorics, Probability and Computing **2** (1993), 25–32. [DOI](https://doi.org/10.1017/s0963548300000468)
+- **[SOTA]** L. Kelly, D. Kühn, D. Osthus. *A Dirac-type result on Hamilton cycles in oriented graphs.* Combinatorics, Probability and Computing **17** (2008), 689–709. [DOI](https://doi.org/10.1017/s0963548308009218)
 - **[SOTA]** P. Keevash, D. Kühn, D. Osthus. *An exact minimum degree condition forcing Hamiltonicity in oriented graphs.* Journal of the London Mathematical Society **79** (2009), 144–166.
 - **[SOTA]** D. Kühn, D. Osthus. *Hamilton decompositions of regular expanders: a proof of Kelly's conjecture for large tournaments.* Advances in Mathematics **237** (2013), 62–146.
-- **[Survey]** D. Kühn, D. Osthus. *A survey on Hamilton cycles in directed graphs.* European Journal of Combinatorics **33** (2012), 750–766.
+- **[Survey]** D. Kühn, D. Osthus. *A survey on Hamilton cycles in directed graphs.* European Journal of Combinatorics **33** (2012), 750–766. [DOI](https://doi.org/10.1016/j.ejc.2011.09.030)
 - **[Reference]** J. Bang-Jensen, G. Gutin. *Digraphs: Theory, Algorithms and Applications.* 2nd edition, Springer Monographs in Mathematics, 2009.
+- **[SOTA]** Bin Chen, Xinmin Hou, Xinyu Zhou. *Long antipaths and anticycles in oriented graphs.* 2025. — [DOI](https://doi.org/10.1016/j.disc.2025.114412)
+- **[SOTA]** Jozef Skokan, Mykhaylo Tyomkyn. *Alternating Paths in Oriented Graphs with Large Semidegree.* 2025. — [DOI](https://doi.org/10.37236/13084)
 
 ## 10. Worked Example / Concrete Special Case
 

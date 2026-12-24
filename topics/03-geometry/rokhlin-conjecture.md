@@ -4,10 +4,11 @@ title: "Rokhlin Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Rokhlin Conjecture
@@ -90,13 +91,15 @@ Proven: $\mu$ obstructs; gauge theory shows $\Theta^3_{\mathbb Z}$ is large and 
 2. **Homology ball vs. contractible.** $[\Sigma]=0$ gives a smooth homology 4-ball with perfect $\pi_1$; no smooth technique upgrades this to contractible. Whether the two classes coincide is open.
 3. **Completeness.** No proposed finite list of invariants is conjecturally complete; even a conditional characterization (say, in terms of $\mathrm{Pin}(2)$-Floer data) is not formulated.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Involutive and $\mathrm{Pin}(2)$ Heegaard Floer.** Hendricks–Manolescu $\mathit{HFI}$ and the DHST local-equivalence group $\mathfrak{I}$ remain the main engine for summand and independence results; extending $\mathfrak{I}$-style algebra to detect torsion is the stated target *(frontier — verify)*.
 - **Instanton-theoretic $\Gamma$-invariants.** Daemi's $\Gamma_Y$ and Daemi–Scaduto filtered instanton homology give obstructions inaccessible to monopole theory, including constraints on definite fillings.
 - **Homology cobordism and knot concordance interplay.** Groups at Princeton, MIT, UCLA, Georgia Tech, and Oxford study $\Theta^3_{\mathbb Z}$ via $(\pm1)$-surgeries on knots, where concordance invariants ($\Upsilon$, $\nu^+$, $\varphi_j$) transfer.
 - **Seiberg–Witten Floer spectra.** Manolescu-type stable homotopy refinements and Lin's Morse–Bott monopole framework aim at finer equivariant invariants of $\mathbb Z/4$- or $S^1$-type.
 - **Symplectic/Stein constraints.** Constraints on contractible fillings from Stein-fillability and Heegaard Floer contact invariants continue to rule out fillings case-by-case.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hendricks et al. (2026) on *Surgery Exact Triangles in Involutive Heegaard Floer Homology* ([DOI](https://doi.org/10.1090/memo/1645)); and Daemi et al. (2025) on *Instantons, special cycles and knot concordance* ([DOI](https://doi.org/10.2140/gt.2025.29.4189)).
 
 ## 8. Future Work
 
@@ -109,7 +112,7 @@ Proven: $\mu$ obstructs; gauge theory shows $\Theta^3_{\mathbb Z}$ is large and 
 ## 9. Key References
 
 - **[Foundational]** V. A. Rokhlin. *New results in the theory of four-dimensional manifolds.* Doklady Akad. Nauk SSSR 84 (1952), 221–224.
-- **[Foundational]** M. H. Freedman. *The topology of four-dimensional manifolds.* Journal of Differential Geometry 17 (1982), 357–453.
+- **[Foundational]** M. H. Freedman. *The topology of four-dimensional manifolds.* Journal of Differential Geometry 17 (1982), 357–453. [DOI](https://doi.org/10.4310/jdg/1214437136)
 - **[Foundational]** S. Akbulut, R. Kirby. *Mazur manifolds.* Michigan Mathematical Journal 26 (1979), 259–284. [DOI](https://doi.org/10.1307/mmj/1029002261)
 - **[Foundational]** A. Casson, J. Harer. *Some homology lens spaces which bound rational homology balls.* Pacific Journal of Mathematics 96 (1981), 23–36. [DOI](https://doi.org/10.2140/pjm.1981.96.23)
 - **[Foundational]** R. Fintushel, R. Stern. *Pseudofree orbifolds.* Annals of Mathematics 122 (1985), 335–364. [DOI](https://doi.org/10.2307/1971306)
@@ -117,10 +120,12 @@ Proven: $\mu$ obstructs; gauge theory shows $\Theta^3_{\mathbb Z}$ is large and 
 - **[SOTA]** K. Frøyshov. *Equivariant aspects of Yang–Mills Floer theory.* Topology 41 (2002), 525–552. [DOI](https://doi.org/10.1016/s0040-9383(01)00018-0)
 - **[SOTA]** P. Ozsváth, Z. Szabó. *Absolutely graded Floer homologies and intersection forms for four-manifolds with boundary.* Advances in Mathematics 173 (2003), 179–261. [DOI](https://doi.org/10.1016/s0001-8708(02)00030-0)
 - **[SOTA]** C. Manolescu. *Pin(2)-equivariant Seiberg–Witten Floer homology and the triangulation conjecture.* Journal of the AMS 29 (2016), 147–176. [DOI](https://doi.org/10.1090/jams829)
-- **[SOTA / Recent]** I. Dai, J. Hom, M. Stoffregen, L. Truong. *An infinite-rank summand of the homology cobordism group.* Duke Mathematical Journal 170 (2021), 1275–1300.
+- **[SOTA / Recent]** I. Dai, J. Hom, M. Stoffregen, L. Truong. *An infinite-rank summand of the homology cobordism group.* Duke Mathematical Journal 170 (2021), 1275–1300. [DOI](https://doi.org/10.1215/00127094-2022-0082)
 - **[Survey]** N. Saveliev. *Invariants for Homology 3-Spheres.* Encyclopaedia of Mathematical Sciences 140, Springer, 2002. [DOI](https://doi.org/10.1007/978-3-662-04705-7)
-- **[Survey]** C. Manolescu. *Lectures on the triangulation conjecture.* Proceedings of the Gökova Geometry–Topology Conference 2015, 1–38.
+- **[Survey]** C. Manolescu. *Lectures on the triangulation conjecture.* Proceedings of the Gökova Geometry–Topology Conference 2015, 1–38. [arXiv:1607.08163](https://arxiv.org/abs/1607.08163)
 - **[Survey]** S. Akbulut, J. McCarthy. *Casson's Invariant for Oriented Homology 3-Spheres: An Exposition.* Mathematical Notes 36, Princeton University Press, 1990.
+- **[SOTA]** Kristen Hendricks, Jennifer Hom, et al.. *Surgery Exact Triangles in Involutive Heegaard Floer Homology.* 2026. — [DOI](https://doi.org/10.1090/memo/1645)
+- **[SOTA]** Aliakbar Daemi, Hayato Imori, et al.. *Instantons, special cycles and knot concordance.* 2025. — [DOI](https://doi.org/10.2140/gt.2025.29.4189)
 
 ## 10. Worked Example / Concrete Special Case
 

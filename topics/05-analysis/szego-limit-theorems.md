@@ -4,10 +4,11 @@ title: "Szego Limit Theorems"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Szegő Limit Theorems
@@ -100,13 +101,15 @@ Precisely:
 - Proven: $E(a)$ as an abstract operator determinant in the block case. Missing: an explicit evaluation, or a proof that none exists.
 - Proven: pointwise asymptotics for fixed symbol. Missing: uniformity in the symbol, needed for applications where the symbol depends on $n$ (random matrix gap probabilities, Ising correlations at criticality).
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Riemann–Hilbert school** (Its, Krasovsky, Deift, Claeys, Its' collaborators; Indiana–Purdue, KCL, NYU, Leuven): uniform asymptotics through parameter degenerations; transition kernels connecting Painlevé III/V/VI regimes.
 - **Operator-theoretic school** (Basor, Ehrhardt, Böttcher; AIM, UC Santa Cruz, TU Chemnitz): Toeplitz+Hankel and structured determinants, sharp trace-ideal criteria, and Szegő–Widom for symbols with jump discontinuities.
 - **Spectral-geometry school** (Sobolev, Spitzer, Leschke; UCL, Bochum, Erlangen): sharpening Widom-type asymptotics for non-smooth $h$ and for domains with corners; connections to entanglement-entropy area-law violations. *(frontier — verify)* Reported progress on third-order terms for smooth strictly convex $\Lambda$ remains unpublished at review time.
 - **Integrable probability**: Szegő-type asymptotics as the mechanism behind Tracy–Widom and Gaussian multiplicative chaos limits for characteristic polynomials of $\mathrm{CUE}(n)$; connections to the Fyodorov–Hiary–Keating conjecture.
 - **Multivariable Szegő theory**: extensions of the Helson–Lowdenslager first-limit theorem to $\mathbb{T}^d$; no strong Szegő analogue is known there, and the correct substitute for $H^{1/2}$ is open.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bollmann et al. (2024) on *The Widom–Sobolev formula for discontinuous matrix-valued symbols* ([DOI](https://doi.org/10.1016/j.jfa.2024.110651)); and Charlier et al. (2025) on *Asymptotics of Hankel Determinants with a Multi-cut Regular Potential and Fisher-Hartwig Singularities* ([DOI](https://doi.org/10.1090/memo/1567)).
 
 ## 8. Future Work
 
@@ -131,8 +134,10 @@ Precisely:
 - **[SOTA]** H. Leschke, A. V. Sobolev, W. Spitzer. *Scaling of Rényi entanglement entropies of the free Fermi-gas ground state: a rigorous proof.* Physical Review Letters 112 (2014), 160403. [DOI](https://doi.org/10.1103/physrevlett.112.160403)
 - **[SOTA]** A. Borodin, A. Okounkov. *A Fredholm determinant formula for Toeplitz determinants.* Integral Equations and Operator Theory 37 (2000), 386–396. [DOI](https://doi.org/10.1007/bf01192827)
 - **[Survey]** B. Simon. *Szegő's Theorem and Its Descendants: Spectral Theory for $L^2$ Perturbations of Orthogonal Polynomials.* Princeton University Press, 2011.
-- **[Survey]** A. Böttcher, B. Silbermann. *Analysis of Toeplitz Operators*, 2nd ed. Springer, 2006.
+- **[Survey]** A. Böttcher, B. Silbermann. *Analysis of Toeplitz Operators*, 2nd ed. Springer, 2006. [DOI](https://doi.org/10.1007/3-540-32436-4)
 - **[Survey]** P. Deift, A. Its, I. Krasovsky. *Toeplitz matrices and Toeplitz determinants under the impetus of the Ising model: some history and some recent results.* Communications on Pure and Applied Mathematics 66 (2013), 1360–1438. [DOI](https://doi.org/10.1002/cpa.21467)
+- **[SOTA]** Leon Bollmann, Peter Müller. *The Widom–Sobolev formula for discontinuous matrix-valued symbols.* 2024. — [DOI](https://doi.org/10.1016/j.jfa.2024.110651)
+- **[SOTA]** Christophe Charlier, Benjamin Fahs, et al.. *Asymptotics of Hankel Determinants with a Multi-cut Regular Potential and Fisher-Hartwig Singularities.* 2025. — [DOI](https://doi.org/10.1090/memo/1567)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Barnette's Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Barnette's Conjecture
@@ -105,8 +106,8 @@ Concretely, the identity $2f_4 = 12 + \sum_{k\ge 8}(k-6) f_k$ says that large fa
 ## 9. Key References
 
 - **[Foundational]** D. W. Barnette. *Conjecture 5.* In W. T. Tutte (ed.), **Recent Progress in Combinatorics**, Academic Press, 1969, p. 343.
-- **[Foundational]** W. T. Tutte. *On Hamiltonian circuits.* Journal of the London Mathematical Society, 21 (1946), 98–101.
-- **[Foundational]** W. T. Tutte. *A theorem on planar graphs.* Transactions of the American Mathematical Society, 82 (1956), 99–116.
+- **[Foundational]** W. T. Tutte. *On Hamiltonian circuits.* Journal of the London Mathematical Society, 21 (1946), 98–101. [DOI](https://doi.org/10.1112/jlms/s1-21.2.98)
+- **[Foundational]** W. T. Tutte. *A theorem on planar graphs.* Transactions of the American Mathematical Society, 82 (1956), 99–116. [DOI](https://doi.org/10.1090/s0002-9947-1956-0081471-8)
 - **[Foundational]** E. Grinberg. *Plane homogeneous graphs of degree three without Hamiltonian circuits.* Latvian Math. Yearbook, 4 (1968), 51–58.
 - **[Partial]** P. R. Goodey. *Hamiltonian circuits in polytopes with even sides.* Israel Journal of Mathematics, 22 (1975), 52–56.
 - **[Computational]** D. A. Holton, B. Manvel, B. D. McKay. *Hamiltonian cycles in cubic 3-connected bipartite planar graphs.* Journal of Combinatorial Theory, Series B, 38 (1985), 279–297.
@@ -116,8 +117,8 @@ Concretely, the identity $2f_4 = 12 + \sum_{k\ge 8}(k-6) f_k$ says that large fa
 - **[Complexity]** T. Feder, C. Subi. *On Barnette's conjecture.* Electronic Colloquium on Computational Complexity, Report TR06-015, 2006.
 - **[Equivalences]** A. K. Kelmans. *Constructions of cubic bipartite 3-connected graphs without Hamiltonian cycles.* American Mathematical Society Translations (2), 158 (1994), 127–140.
 - **[Equivalences]** J. J. Florek. *On Barnette's conjecture.* Discrete Mathematics, 310 (2010), 1531–1535.
-- **[Related]** J. P. Georges. *Non-Hamiltonian bicubic graphs.* Journal of Combinatorial Theory, Series B, 46 (1989), 121–124.
-- **[SOTA / Recent]** F. Kardoš. *A computer-assisted proof of the Barnette–Goodey conjecture: Not only fullerene graphs are Hamiltonian.* SIAM Journal on Discrete Mathematics, 34 (2020), 3–33.
+- **[Related]** J. P. Georges. *Non-Hamiltonian bicubic graphs.* Journal of Combinatorial Theory, Series B, 46 (1989), 121–124. [DOI](https://doi.org/10.1016/0095-8956(89)90012-9)
+- **[SOTA / Recent]** F. Kardoš. *A computer-assisted proof of the Barnette–Goodey conjecture: Not only fullerene graphs are Hamiltonian.* SIAM Journal on Discrete Mathematics, 34 (2020), 3–33. [DOI](https://doi.org/10.1137/140984737)
 - **[SOTA / Recent]** B. Bagheri Gh., T. Feder, H. Fleischner, C. Subi. *Hamiltonian cycles in planar cubic graphs with facial 2-factors, and a new partial solution of Barnette's Conjecture.* Journal of Graph Theory, 96 (2021), 269–288.
 - **[Survey]** A. Alt, M. Payne, J. M. Schmidt, D. R. Wood. *Thoughts on Barnette's conjecture.* Australasian Journal of Combinatorics, 64 (2016), 354–365.
 

@@ -4,10 +4,11 @@ title: "Cutoff for the Simple Random Walk on Random Regular Graphs"
 topic: 09-probability
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cutoff for the Simple Random Walk on Random Regular Graphs
@@ -95,10 +96,10 @@ Leading probabilists indicate several major open pathways stemming from this res
 
 ## 9. Key References
 
-- **[Foundational]** Aldous, D., & Diaconis, P. *Shuffling cards and stopping times.* The American Mathematical Monthly, 93(5), 333-348, 1986.
-- **[Foundational]** Friedman, J. *A proof of Alon’s second eigenvalue conjecture and related problems.* Memoirs of the American Mathematical Society, 195(910), 2008.
-- **[SOTA / Recent]** Lubetzky, E., & Sly, A. *Cutoff phenomena for random walks on random regular graphs.* Duke Mathematical Journal, 153(3), 475-510, 2010.
-- **[SOTA / Recent]** Bordenave, C., Lelarge, M., & Massoulié, L. *Non-backtracking spectrum of random graphs: community detection and non-regular Ramanujan graphs.* IEEE 56th Annual Symposium on Foundations of Computer Science (FOCS), 2015.
+- **[Foundational]** Aldous, D., & Diaconis, P. *Shuffling cards and stopping times.* The American Mathematical Monthly, 93(5), 333-348, 1986. [DOI](https://doi.org/10.1080/00029890.1986.11971821)
+- **[Foundational]** Friedman, J. *A proof of Alon’s second eigenvalue conjecture and related problems.* Memoirs of the American Mathematical Society, 195(910), 2008. [DOI](https://doi.org/10.1090/memo/0910)
+- **[SOTA / Recent]** Lubetzky, E., & Sly, A. *Cutoff phenomena for random walks on random regular graphs.* Duke Mathematical Journal, 153(3), 475-510, 2010. [DOI](https://doi.org/10.1215/00127094-2010-029)
+- **[SOTA / Recent]** Bordenave, C., Lelarge, M., & Massoulié, L. *Non-backtracking spectrum of random graphs: community detection and non-regular Ramanujan graphs.* IEEE 56th Annual Symposium on Foundations of Computer Science (FOCS), 2015. [DOI](https://doi.org/10.1214/16-aop1142)
 - **[Survey]** Berestycki, N., Lubetzky, E., Peres, Y., & Sly, A. *Random walks on the giant component of the Erdős-Rényi graph.* Annals of Probability, 46(1), 143-161, 2018.
 
 ## 10. Worked Example / Concrete Special Case

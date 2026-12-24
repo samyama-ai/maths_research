@@ -4,10 +4,11 @@ title: "Bergman Space Zero Set Characterization"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bergman Space Zero Set Characterization
@@ -96,13 +97,15 @@ Both inclusions are strict, and the sufficient side is modulus-blind in one dire
 $$\inf\Big\{\|f\|_{A^p}:\ f\in A^p,\ f|_Z=0\ \text{to order},\ f(0)=1\Big\}<\infty.$$
 Every known geometric functional fails (ii). Crossing the gap means either constructing a genuinely non-subadditive density, or proving that no condition expressible in a suitable class (e.g. a Borel condition on the counting measure) can characterize $\mathcal{Z}(A^p)$ — a rigidity/undecidability-flavoured negative answer.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Extremal/divisor methods.** Norwegian (NTNU, Seip school) and Nordic groups continue to push canonical divisors and their $A^p$, $p\ne2$ analogues, seeking two-sided norm control on $f/G_Z$.
 - **Luecking-type integral conditions.** Refinements replacing counting by weighted Carleson-box sums over hyperbolic Whitney partitions, with the aim of an "almost characterization" whose sufficient and necessary versions differ only by an $\varepsilon$ in the exponent. *(frontier — verify)*
 - **Random zero sets and determinantal processes.** Gaussian analytic function techniques give sharp a.s. thresholds and yield explicit non-subadditive examples; a program to convert hole probabilities into deterministic zero-set criteria is active. *(frontier — verify)*
 - **Transfer to Fock spaces and several variables.** Zero-set/divisor problems in $\mathcal{F}^p(\mathbb{C})$ and in Bergman spaces of the ball and of bounded symmetric domains, where the Seip density theory has clean analogues but the same characterization gap persists.
 - **Model-space and operator-theoretic reformulations.** Membership of $Z$ in $\mathcal{Z}(A^p)$ recast as non-triviality of an invariant subspace of the Bergman shift with index one; work relating this to the Aleman–Richter–Sundberg structure theory. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bellavita et al. (2024) on *Optimal domain of generalized Volterra operators* ([DOI](https://doi.org/10.1016/j.jmaa.2024.128978)); and Limani (2024) on *Shift invariant subspaces in growth spaces and sets of finite entropy* ([DOI](https://doi.org/10.1112/jlms.12915)).
 
 ## 8. Future Work
 
@@ -114,20 +117,22 @@ Every known geometric functional fails (ii). Crossing the gap means either const
 
 ## 9. Key References
 
-- **[Foundational]** C. Horowitz. *Zeros of functions in the Bergman spaces.* Duke Mathematical Journal **41** (1974), 693–710.
-- **[Foundational]** C. Horowitz. *Factorization theorems for functions in the Bergman spaces.* Duke Mathematical Journal **44** (1977), 201–213.
-- **[Foundational]** B. Korenblum. *An extension of the Nevanlinna theory.* Acta Mathematica **135** (1975), 187–219.
-- **[Foundational]** H. S. Shapiro, A. L. Shields. *On the zeros of functions with finite Dirichlet integral and some related function spaces.* Mathematische Zeitschrift **80** (1962), 217–229.
-- **[SOTA]** K. Seip. *Beurling type density theorems in the unit disk.* Inventiones Mathematicae **113** (1993), 21–39.
+- **[Foundational]** C. Horowitz. *Zeros of functions in the Bergman spaces.* Duke Mathematical Journal **41** (1974), 693–710. [DOI](https://doi.org/10.1215/s0012-7094-74-04175-1)
+- **[Foundational]** C. Horowitz. *Factorization theorems for functions in the Bergman spaces.* Duke Mathematical Journal **44** (1977), 201–213. [DOI](https://doi.org/10.1215/s0012-7094-77-04409-x)
+- **[Foundational]** B. Korenblum. *An extension of the Nevanlinna theory.* Acta Mathematica **135** (1975), 187–219. [DOI](https://doi.org/10.1007/bf02392019)
+- **[Foundational]** H. S. Shapiro, A. L. Shields. *On the zeros of functions with finite Dirichlet integral and some related function spaces.* Mathematische Zeitschrift **80** (1962), 217–229. [DOI](https://doi.org/10.1007/bf01162379)
+- **[SOTA]** K. Seip. *Beurling type density theorems in the unit disk.* Inventiones Mathematicae **113** (1993), 21–39. [DOI](https://doi.org/10.1007/bf01244300)
 - **[SOTA]** K. Seip. *On Korenblum's density condition for the zero sequences of $A^{-\alpha}$.* Journal d'Analyse Mathématique **67** (1995), 307–322.
-- **[SOTA]** D. H. Luecking. *Zero sequences for Bergman spaces.* Complex Variables, Theory and Application **30** (1996), 345–362.
-- **[SOTA]** H. Hedenmalm. *A factorization theorem for square area-integrable analytic functions.* Journal für die reine und angewandte Mathematik **422** (1991), 45–68.
-- **[SOTA]** P. Duren, D. Khavinson, H. S. Shapiro, C. Sundberg. *Contractive zero-divisors in Bergman spaces.* Pacific Journal of Mathematics **157** (1993), 37–56.
-- **[SOTA]** C. Horowitz. *Some conditions on Bergman space zero sets.* Journal d'Analyse Mathématique **62** (1994), 323–348.
+- **[SOTA]** D. H. Luecking. *Zero sequences for Bergman spaces.* Complex Variables, Theory and Application **30** (1996), 345–362. [DOI](https://doi.org/10.1080/17476939608814936)
+- **[SOTA]** H. Hedenmalm. *A factorization theorem for square area-integrable analytic functions.* Journal für die reine und angewandte Mathematik **422** (1991), 45–68. [DOI](https://doi.org/10.1515/crll.1991.422.45)
+- **[SOTA]** P. Duren, D. Khavinson, H. S. Shapiro, C. Sundberg. *Contractive zero-divisors in Bergman spaces.* Pacific Journal of Mathematics **157** (1993), 37–56. [DOI](https://doi.org/10.2140/pjm.1993.157.37)
+- **[SOTA]** C. Horowitz. *Some conditions on Bergman space zero sets.* Journal d'Analyse Mathématique **62** (1994), 323–348. [DOI](https://doi.org/10.1007/bf02835961)
 - **[SOTA]** Y. Peres, B. Virág. *Zeros of the i.i.d. Gaussian power series: a conformally invariant determinantal process.* Acta Mathematica **194** (2005), 1–35.
-- **[SOTA]** G. Bomash. *A Blaschke-type product and random zero sets for Bergman spaces.* Arkiv för Matematik **30** (1992), 45–60.
-- **[Survey]** H. Hedenmalm, B. Korenblum, K. Zhu. *Theory of Bergman Spaces.* Graduate Texts in Mathematics 199, Springer, 2000 (Chapter 4).
-- **[Survey]** P. Duren, A. Schuster. *Bergman Spaces.* Mathematical Surveys and Monographs 100, American Mathematical Society, 2004 (Chapters 4–5).
+- **[SOTA]** G. Bomash. *A Blaschke-type product and random zero sets for Bergman spaces.* Arkiv för Matematik **30** (1992), 45–60. [DOI](https://doi.org/10.1007/bf02384861)
+- **[Survey]** H. Hedenmalm, B. Korenblum, K. Zhu. *Theory of Bergman Spaces.* Graduate Texts in Mathematics 199, Springer, 2000 (Chapter 4). [DOI](https://doi.org/10.1007/978-1-4612-0497-8)
+- **[Survey]** P. Duren, A. Schuster. *Bergman Spaces.* Mathematical Surveys and Monographs 100, American Mathematical Society, 2004 (Chapters 4–5). [DOI](https://doi.org/10.1090/surv/100)
+- **[SOTA]** Carlo Bellavita, Vassilis Daskalogiannis, et al.. *Optimal domain of generalized Volterra operators.* 2024. — [DOI](https://doi.org/10.1016/j.jmaa.2024.128978)
+- **[SOTA]** Adem Limani. *Shift invariant subspaces in growth spaces and sets of finite entropy.* 2024. — [DOI](https://doi.org/10.1112/jlms.12915)
 
 ## 10. Worked Example / Concrete Special Case
 

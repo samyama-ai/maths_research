@@ -4,10 +4,11 @@ title: "Erdős-Heilbronn Conjecture"
 topic: 07-combinatorics
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Erdős–Heilbronn Conjecture
@@ -117,17 +118,17 @@ For the original statement there is no gap: Section 4 contains Section 1. The li
 ## 9. Key References
 
 - **[Foundational]** P. Erdős and R. L. Graham. *Old and New Problems and Results in Combinatorial Number Theory.* Monographies de L'Enseignement Mathématique 28, Université de Genève, 1980.
-- **[Foundational]** J. A. Dias da Silva and Y. O. Hamidoune. *Cyclic spaces for Grassmann derivatives and additive theory.* Bulletin of the London Mathematical Society, 26(2):140–146, 1994.
+- **[Foundational]** J. A. Dias da Silva and Y. O. Hamidoune. *Cyclic spaces for Grassmann derivatives and additive theory.* Bulletin of the London Mathematical Society, 26(2):140–146, 1994. [DOI](https://doi.org/10.1112/blms/26.2.140)
 - **[Foundational]** N. Alon, M. B. Nathanson and I. Z. Ruzsa. *Adding distinct congruence classes modulo a prime.* The American Mathematical Monthly, 102(3):250–255, 1995.
-- **[Foundational]** N. Alon, M. B. Nathanson and I. Z. Ruzsa. *The polynomial method and restricted sums of congruence classes.* Journal of Number Theory, 56(2):404–417, 1996.
-- **[Method]** N. Alon. *Combinatorial Nullstellensatz.* Combinatorics, Probability and Computing, 8(1–2):7–29, 1999.
+- **[Foundational]** N. Alon, M. B. Nathanson and I. Z. Ruzsa. *The polynomial method and restricted sums of congruence classes.* Journal of Number Theory, 56(2):404–417, 1996. [DOI](https://doi.org/10.1006/jnth.1996.0029)
+- **[Method]** N. Alon. *Combinatorial Nullstellensatz.* Combinatorics, Probability and Computing, 8(1–2):7–29, 1999. [DOI](https://doi.org/10.1017/s0963548398003411)
 - **[SOTA / Recent]** Gy. Károlyi. *The Erdős–Heilbronn problem in abelian groups.* Israel Journal of Mathematics, 139:349–359, 2004.
 - **[SOTA / Recent]** V. F. Lev. *Restricted set addition in groups, I: The classical setting.* Journal of the London Mathematical Society, 62(1):27–40, 2000.
 - **[SOTA / Recent]** X.-D. Hou and Z.-W. Sun. *Restricted sums in a field.* Acta Arithmetica, 102(3):239–249, 2002.
 - **[SOTA / Recent]** H. Pan and Z.-W. Sun. *A lower bound for $|\{a+b : a\in A,\ b\in B,\ P(a,b)\ne 0\}|$.* Journal of Combinatorial Theory, Series A, 100(2):387–393, 2002.
 - **[SOTA / Recent]** B. Arsovski. *A proof of Snevily's conjecture.* Israel Journal of Mathematics, 182:505–508, 2011.
-- **[Survey]** M. B. Nathanson. *Additive Number Theory: Inverse Problems and the Geometry of Sumsets.* Graduate Texts in Mathematics 165, Springer, 1996.
-- **[Survey]** T. Tao and V. H. Vu. *Additive Combinatorics.* Cambridge Studies in Advanced Mathematics 105, Cambridge University Press, 2006.
+- **[Survey]** M. B. Nathanson. *Additive Number Theory: Inverse Problems and the Geometry of Sumsets.* Graduate Texts in Mathematics 165, Springer, 1996. [DOI](https://doi.org/10.5860/choice.35-0343a)
+- **[Survey]** T. Tao and V. H. Vu. *Additive Combinatorics.* Cambridge Studies in Advanced Mathematics 105, Cambridge University Press, 2006. [DOI](https://doi.org/10.1017/cbo9780511755149)
 
 ## 10. Worked Example / Concrete Special Case
 

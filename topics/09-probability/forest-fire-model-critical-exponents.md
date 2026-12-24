@@ -4,10 +4,11 @@ title: "Critical Exponents for the Self-Organized Forest Fire Model"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Critical Exponents for the Self-Organized Forest Fire Model
@@ -78,13 +79,15 @@ Conjectured but unproven: that in $d=2$ the quantities
 $$ \tau := -\lim_{\lambda\to0}\lim_{s\to\infty}\frac{\log P_\lambda(|C(0)|=s)}{\log s}, \qquad \nu := -\lim_{\lambda\to 0}\frac{\log \xi(\lambda)}{\log \lambda} $$
 *exist at all*. The precise missing step: a quantitative description of the stationary environment on scale $\xi(\lambda)$ — a statement of the form "the law of $\mu_\lambda$ restricted to a box of side $\xi(\lambda)$, rescaled, converges" — together with an identification of the fixed point of the burn-and-regrow renormalization map. Every existing technique yields either an $O(1)$-scale statement (KMS) or a one-dimensional/mean-field exact solution; nothing bridges to a 2D scaling limit.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Frozen percolation as a tractable proxy.** The Amsterdam (CWI/van den Berg), Geneva/Cambridge (Manolescu, Kiss) and Paris (Nolin) lines continue to develop volume- and size-frozen percolation on $\mathbb{Z}^2$; the exceptional-scales theorem is the sharpest rigorous evidence that DS exponents do not exist as clean power laws. *(frontier — verify: extensions of exceptional scales to the full forest fire dynamics.)*
 - **Mean-field / random-graph SOC.** Budapest (Ráth, Tóth) and collaborators study forest fires on configuration models, preferential attachment and inhomogeneous graphs, where critical exponents *are* provable; the open question is which of these are universal.
 - **Multiplicative-coalescent and Smoluchowski approaches.** Coupling forest fires to critical random graph scaling limits (Aldous' multiplicative coalescent) to derive $\tau=5/2$-type behaviour in mean field, and to search for the correct low-dimensional analogue.
 - **Numerical renormalization.** Large-scale simulations and machine-learning-assisted estimation of drifting exponents; consensus remains that 2D DS is not simply critical. *(frontier — verify: claims of a converged 2D exponent set.)*
 - **Self-destructive percolation.** The van den Berg–Brouwer conjecture ($\delta_c > 0$: adding a small density to a $p_c$-configuration whose infinite cluster is removed does not restore percolation) remains the cleanest single statement whose proof would justify the "no recovery" mechanism in a form usable for exponents. It is proven on some non-planar/high-dimensional and tree-like settings and in the 2D forest fire consequence form by KMS.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cheraghalizadeh et al. (2025) on *Forest fire as a temperature-pattern-driven depinning problem* ([DOI](https://doi.org/10.1103/physreve.111.054115)); and Chen et al. (2025) on *Why collective behaviours self-organize to criticality: a primer on information-theoretic and thermodynamic utility measures* ([DOI](https://doi.org/10.1098/rsos.241655)).
 
 ## 8. Future Work
 
@@ -96,22 +99,24 @@ $$ \tau := -\lim_{\lambda\to0}\lim_{s\to\infty}\frac{\log P_\lambda(|C(0)|=s)}{\
 
 ## 9. Key References
 
-- **[Foundational]** P. Bak, K. Chen, C. Tang. *A forest-fire model and some thoughts on turbulence.* Physics Letters A 147 (1990), 297–300.
-- **[Foundational]** B. Drossel, F. Schwabl. *Self-organized critical forest-fire model.* Physical Review Letters 69 (1992), 1629–1632.
-- **[Foundational]** B. Drossel, S. Clar, F. Schwabl. *Exact results for the one-dimensional self-organized critical forest-fire model.* Physical Review Letters 71 (1993), 3739–3742.
-- **[SOTA / Numerics]** P. Grassberger. *Critical behaviour of the Drossel–Schwabl forest fire model.* New Journal of Physics 4 (2002), 17.
-- **[SOTA / Numerics]** G. Pruessner, H. J. Jensen. *Broken scaling in the forest-fire model.* Physical Review E 65 (2002), 056707.
+- **[Foundational]** P. Bak, K. Chen, C. Tang. *A forest-fire model and some thoughts on turbulence.* Physics Letters A 147 (1990), 297–300. [DOI](https://doi.org/10.1016/0375-9601(90)90451-s)
+- **[Foundational]** B. Drossel, F. Schwabl. *Self-organized critical forest-fire model.* Physical Review Letters 69 (1992), 1629–1632. [DOI](https://doi.org/10.1103/physrevlett.69.1629)
+- **[Foundational]** B. Drossel, S. Clar, F. Schwabl. *Exact results for the one-dimensional self-organized critical forest-fire model.* Physical Review Letters 71 (1993), 3739–3742. [DOI](https://doi.org/10.1103/physrevlett.71.3739)
+- **[SOTA / Numerics]** P. Grassberger. *Critical behaviour of the Drossel–Schwabl forest fire model.* New Journal of Physics 4 (2002), 17. [DOI](https://doi.org/10.1088/1367-2630/4/1/317)
+- **[SOTA / Numerics]** G. Pruessner, H. J. Jensen. *Broken scaling in the forest-fire model.* Physical Review E 65 (2002), 056707. [DOI](https://doi.org/10.1103/physreve.65.056707)
 - **[Rigorous]** J. van den Berg, A. A. Járai. *On the asymptotic density in a one-dimensional self-organized critical forest-fire model.* Communications in Mathematical Physics 253 (2005), 633–644.
-- **[Rigorous]** M. Dürre. *Existence of multi-dimensional infinite volume self-organized critical forest-fire models.* Electronic Journal of Probability 11 (2006), 513–539.
-- **[Rigorous]** M. Dürre. *Uniqueness of multi-dimensional infinite volume self-organized critical forest-fire models.* Electronic Communications in Probability 11 (2006), 304–315.
-- **[Rigorous / SOTA]** D. Kiss, I. Manolescu, V. Sidoravicius. *Planar lattices do not recover from forest fires.* Annals of Probability 43 (2015), 3216–3238.
+- **[Rigorous]** M. Dürre. *Existence of multi-dimensional infinite volume self-organized critical forest-fire models.* Electronic Journal of Probability 11 (2006), 513–539. [DOI](https://doi.org/10.1214/ejp.v11-333)
+- **[Rigorous]** M. Dürre. *Uniqueness of multi-dimensional infinite volume self-organized critical forest-fire models.* Electronic Communications in Probability 11 (2006), 304–315. [DOI](https://doi.org/10.1214/ecp.v11-1229)
+- **[Rigorous / SOTA]** D. Kiss, I. Manolescu, V. Sidoravicius. *Planar lattices do not recover from forest fires.* Annals of Probability 43 (2015), 3216–3238. [DOI](https://doi.org/10.1214/14-aop958)
 - **[Rigorous / Mean field]** B. Ráth, B. Tóth. *Erdős–Rényi random graphs + forest fires = self-organized criticality.* Electronic Journal of Probability 14 (2009), 1290–1327.
 - **[Rigorous / 1D]** X. Bressaud, N. Fournier. *Asymptotics of one-dimensional forest fire processes.* Annals of Probability 38 (2010), 1783–1816.
 - **[Related]** D. J. Aldous. *The percolation process on a tree where infinite clusters are frozen.* Mathematical Proceedings of the Cambridge Philosophical Society 128 (2000), 465–477.
-- **[Related]** J. van den Berg, R. Brouwer. *Self-destructive percolation.* Random Structures & Algorithms 24 (2004), 480–501.
-- **[Related]** J. van den Berg, B. N. B. de Lima, P. Nolin. *A percolation process on the square lattice where large finite clusters are frozen.* Random Structures & Algorithms 40 (2012), 220–226.
+- **[Related]** J. van den Berg, R. Brouwer. *Self-destructive percolation.* Random Structures & Algorithms 24 (2004), 480–501. [DOI](https://doi.org/10.1002/rsa.20003)
+- **[Related]** J. van den Berg, B. N. B. de Lima, P. Nolin. *A percolation process on the square lattice where large finite clusters are frozen.* Random Structures & Algorithms 40 (2012), 220–226. [DOI](https://doi.org/10.1002/rsa.20375)
 - **[Survey]** J. van den Berg, P. Nolin. *Forest fires and frozen percolation: a survey of rigorous results* (lecture notes / survey articles on two-dimensional forest fire and frozen percolation processes), 2010s.
-- **[Survey]** S. Clar, B. Drossel, F. Schwabl. *Forest fires and other examples of self-organized criticality.* Journal of Physics: Condensed Matter 8 (1996), 6803–6824.
+- **[Survey]** S. Clar, B. Drossel, F. Schwabl. *Forest fires and other examples of self-organized criticality.* Journal of Physics: Condensed Matter 8 (1996), 6803–6824. [DOI](https://doi.org/10.1088/0953-8984/8/37/004)
+- **[SOTA]** Jafar Cheraghalizadeh, Hans Jürgen Herrmann, M. N. Najafi. *Forest fire as a temperature-pattern-driven depinning problem.* 2025. — [DOI](https://doi.org/10.1103/physreve.111.054115)
+- **[SOTA]** Qianyang Chen, Mikhail Prokopenko. *Why collective behaviours self-organize to criticality: a primer on information-theoretic and thermodynamic utility measures.* 2025. — [DOI](https://doi.org/10.1098/rsos.241655)
 
 ## 10. Worked Example / Concrete Special Case
 

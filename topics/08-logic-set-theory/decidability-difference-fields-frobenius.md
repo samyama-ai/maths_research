@@ -4,10 +4,11 @@ title: "Decidability of the Theory of Finite Fields with Frobenius (Ax's Problem
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Decidability of the Theory of Finite Fields with Frobenius (Ax's Problem Extension)
@@ -97,17 +98,17 @@ The gap has two parts.
 
 ## 9. Key References
 
-- **[Foundational]** James Ax. *The Elementary Theory of Finite Fields.* Annals of Mathematics 88 (1968), 239–271.
-- **[Foundational]** Catarina Kiefe. *Sets definable over finite fields: their zeta-functions.* Transactions of the American Mathematical Society 223 (1976), 45–59.
+- **[Foundational]** James Ax. *The Elementary Theory of Finite Fields.* Annals of Mathematics 88 (1968), 239–271. [DOI](https://doi.org/10.2307/1970573)
+- **[Foundational]** Catarina Kiefe. *Sets definable over finite fields: their zeta-functions.* Transactions of the American Mathematical Society 223 (1976), 45–59. [DOI](https://doi.org/10.1090/s0002-9947-1976-0422281-1)
 - **[Foundational]** Michael Fried, George Sacerdote. *Solving Diophantine problems over all residue class fields of a number field and all finite fields.* Annals of Mathematics 104 (1976), 203–233.
-- **[Foundational]** Angus Macintyre. *Generic automorphisms of fields.* Annals of Pure and Applied Logic 88 (1997), 165–180.
-- **[Foundational]** Zoé Chatzidakis, Ehud Hrushovski. *Model theory of difference fields.* Transactions of the American Mathematical Society 351 (1999), 2997–3071.
+- **[Foundational]** Angus Macintyre. *Generic automorphisms of fields.* Annals of Pure and Applied Logic 88 (1997), 165–180. [DOI](https://doi.org/10.1016/s0168-0072(97)00020-1)
+- **[Foundational]** Zoé Chatzidakis, Ehud Hrushovski. *Model theory of difference fields.* Transactions of the American Mathematical Society 351 (1999), 2997–3071. [DOI](https://doi.org/10.1090/s0002-9947-99-02498-8)
 - **[SOTA / Recent]** Ehud Hrushovski. *The elementary theory of the Frobenius automorphisms.* Preprint, arXiv:math/0406514 (2004, revised).
-- **[SOTA / Recent]** Zoé Chatzidakis, Ehud Hrushovski, Ya'acov Peterzil. *Model theory of difference fields II: periodic ideals and the trichotomy in all characteristics.* Proceedings of the London Mathematical Society 85 (2002), 257–311.
+- **[SOTA / Recent]** Zoé Chatzidakis, Ehud Hrushovski, Ya'acov Peterzil. *Model theory of difference fields II: periodic ideals and the trichotomy in all characteristics.* Proceedings of the London Mathematical Society 85 (2002), 257–311. [DOI](https://doi.org/10.1112/s0024611502013576)
 - **[SOTA / Recent]** Ivan Tomašić. *Twisted Galois stratification.* Nagoya Mathematical Journal, 2015.
-- **[SOTA / Recent]** Hirotaka Kikyo, Saharon Shelah. *The strict order property and generic automorphisms.* Journal of Symbolic Logic 67 (2002), 1189–1194.
-- **[Survey]** Zoé Chatzidakis. *Model theory of difference fields.* In *Model Theory, Algebra, and Geometry*, MSRI Publications 39, Cambridge University Press, 2000, 45–96.
-- **[Survey]** Michael Fried, Moshe Jarden. *Field Arithmetic.* 3rd edition, Springer, 2008 (Galois stratification, chapters on the elementary theory of finite fields).
+- **[SOTA / Recent]** Hirotaka Kikyo, Saharon Shelah. *The strict order property and generic automorphisms.* Journal of Symbolic Logic 67 (2002), 1189–1194. [DOI](https://doi.org/10.2178/jsl/1190150038)
+- **[Survey]** Zoé Chatzidakis. *Model theory of difference fields.* In *Model Theory, Algebra, and Geometry*, MSRI Publications 39, Cambridge University Press, 2000, 45–96. [DOI](https://doi.org/10.1090/s0002-9947-99-02498-8)
+- **[Survey]** Michael Fried, Moshe Jarden. *Field Arithmetic.* 3rd edition, Springer, 2008 (Galois stratification, chapters on the elementary theory of finite fields). [DOI](https://doi.org/10.1007/978-3-540-77270-5)
 - **[Survey]** Zoé Chatzidakis. *Model theory of fields with operators — a survey.* In *Logic Without Borders*, De Gruyter, 2015, 91–114.
 
 ## 10. Worked Example / Concrete Special Case

@@ -4,10 +4,11 @@ title: "Classification of Finite Simple Groups"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Classification of Finite Simple Groups
@@ -101,7 +102,7 @@ Leading mathematicians suggest several pathways forward:
 - **[Foundational]** Feit, W., & Thompson, J. G. *Solvability of groups of odd order.* Pacific Journal of Mathematics, 1963.
 - **[Foundational]** Gorenstein, D. *The classification of finite simple groups. I. Simple groups and local analysis.* Bulletin of the American Mathematical Society, 1979. [DOI](https://doi.org/10.1090/s0273-0979-1979-14551-8)
 - **[SOTA / Recent]** Aschbacher, M., & Smith, S. D. *The Classification of Quasithin Groups: I Structure of Strongly Quasithin K-groups.* Mathematical Surveys and Monographs, AMS, 2004.
-- **[SOTA / Recent]** Gorenstein, D., Lyons, R., & Solomon, R. *The Classification of the Finite Simple Groups.* Mathematical Surveys and Monographs, AMS, (Multiple volumes, 1994–present).
+- **[SOTA / Recent]** Gorenstein, D., Lyons, R., & Solomon, R. *The Classification of the Finite Simple Groups.* Mathematical Surveys and Monographs, AMS, (Multiple volumes, 1994–present). [DOI](https://doi.org/10.1090/surv/040.1)
 - **[Survey]** Aschbacher, M. *The Status of the Classification of the Finite Simple Groups.* Notices of the American Mathematical Society, 2004.
 
 ## 10. Worked Example / Concrete Special Case

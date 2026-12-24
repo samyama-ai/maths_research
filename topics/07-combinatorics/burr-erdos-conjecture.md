@@ -4,10 +4,11 @@ title: "Burr-Erdős Conjecture"
 topic: 07-combinatorics
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Burr-Erdős Conjecture
@@ -91,13 +92,15 @@ The existential gap of §1 is closed. What remains is quantitative:
 $$2^{\Omega(d)} \ \le\ c(d) \ \le\ 2^{2^{O(d)}} .$$
 The conjectured truth is $c(d) = 2^{\Theta(d)}$. Crossing from the upper to the lower side requires replacing Lee's iterated density increment (each iteration costing an exponential factor, $d$ iterations giving a double exponential) with a single-pass embedding whose loss is exponential in $d$ overall. Secondary gaps: multicolour constants $c(d,k)$ (best known towers in $k$ as well); off-diagonal $r(G,K_m)$ for $d$-degenerate $G$, where even $r(G,K_m) = O_d(n\,m^{d})$ is unproven in general; and degeneracy growing with $n$, as in $Q_n$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Sharpening $c(d)$.** The programme of Conlon, Fox and Sudakov (Caltech / MIT / ETH Zürich, Princeton) aims at $c(d) = 2^{O(d)}$, extending the sharp bipartite bounded-degree bounds to degeneracy. Partial results exist for $d$-degenerate graphs of bounded *local degeneracy* or bounded separator size *(frontier — verify)*.
 - **Hypergraph analogue.** Whether $d$-degenerate $k$-uniform hypergraphs have linear Ramsey numbers is open for $k \ge 3$; bounded-degree $k$-uniform hypergraphs do (Cooley–Fountoulakis–Kühn–Osthus; Conlon–Fox–Sudakov; Nagle–Olsen–Rödl–Schacht).
 - **Size Ramsey numbers.** $\hat r(G)$ for bounded-degree and degenerate $G$ — the analogous "is it linear?" question — is active (Kohayakawa, Rödl, Schacht, Szemerédi; Draganić, Krivelevich, Nenadov for paths/trees).
 - **Ramsey goodness.** For which $d$-degenerate $G$ does $r(G,K_m)$ hit the trivial lower bound $(m-1)(n-1)+1$? (Nikiforov–Rousseau; recent work of Fox, He, Wigderson.)
 - **Algorithmic/explicit constants.** Groups working on planar and minor-closed families are extracting concrete constants rather than $O(\cdot)$ bounds.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Fox et al. (2024) on *Ramsey numbers of sparse digraphs* ([DOI](https://doi.org/10.1007/s11856-024-2624-y)).
 
 ## 8. Future Work
 
@@ -111,16 +114,17 @@ The conjectured truth is $c(d) = 2^{\Theta(d)}$. Crossing from the upper to the 
 
 - **[Foundational]** S. A. Burr and P. Erdős. *On the magnitude of generalized Ramsey numbers for graphs.* In: Infinite and Finite Sets (Colloq. Math. Soc. János Bolyai, Vol. 10), North-Holland, 1975, 214–240.
 - **[Foundational]** V. Chvátal, V. Rödl, E. Szemerédi and W. T. Trotter, Jr. *The Ramsey number of a graph with bounded maximum degree.* Journal of Combinatorial Theory, Series B **34** (1983), 239–243.
-- **[Foundational]** G. Chen and R. H. Schelp. *Graphs with linearly bounded Ramsey numbers.* Journal of Combinatorial Theory, Series B **57** (1993), 138–149.
-- **[Structural]** V. Rödl and R. Thomas. *Arrangeability and clique subdivisions.* In: The Mathematics of Paul Erdős II, Springer, 1997, 236–239.
-- **[Progress]** A. V. Kostochka and V. Rödl. *On graphs with small Ramsey numbers.* Journal of Graph Theory **37** (2001), 198–204.
-- **[Progress]** R. L. Graham, V. Rödl and A. Ruciński. *On bipartite graphs with linear Ramsey numbers.* Combinatorica **21** (2001), 199–209.
-- **[Progress]** A. V. Kostochka and B. Sudakov. *On Ramsey numbers of sparse graphs.* Combinatorics, Probability and Computing **12** (2003), 627–641.
+- **[Foundational]** G. Chen and R. H. Schelp. *Graphs with linearly bounded Ramsey numbers.* Journal of Combinatorial Theory, Series B **57** (1993), 138–149. [DOI](https://doi.org/10.1006/jctb.1993.1012)
+- **[Structural]** V. Rödl and R. Thomas. *Arrangeability and clique subdivisions.* In: The Mathematics of Paul Erdős II, Springer, 1997, 236–239. [DOI](https://doi.org/10.1007/978-3-642-60406-5_20)
+- **[Progress]** A. V. Kostochka and V. Rödl. *On graphs with small Ramsey numbers.* Journal of Graph Theory **37** (2001), 198–204. [DOI](https://doi.org/10.1002/jgt.1014)
+- **[Progress]** R. L. Graham, V. Rödl and A. Ruciński. *On bipartite graphs with linear Ramsey numbers.* Combinatorica **21** (2001), 199–209. [DOI](https://doi.org/10.1007/s004930100018)
+- **[Progress]** A. V. Kostochka and B. Sudakov. *On Ramsey numbers of sparse graphs.* Combinatorics, Probability and Computing **12** (2003), 627–641. [DOI](https://doi.org/10.1017/s0963548303005728)
 - **[Progress]** J. Fox and B. Sudakov. *Two remarks on the Burr–Erdős conjecture.* European Journal of Combinatorics **30** (2009), 1630–1645.
-- **[Progress]** D. Conlon, J. Fox and B. Sudakov. *On two problems in graph Ramsey theory.* Combinatorica **32** (2012), 513–535.
-- **[SOTA / Resolution]** C. Lee. *Ramsey numbers of degenerate graphs.* Annals of Mathematics **185** (2017), 791–829.
-- **[Survey]** D. Conlon, J. Fox and B. Sudakov. *Recent developments in graph Ramsey theory.* In: Surveys in Combinatorics 2015, London Math. Soc. Lecture Note Series **424**, Cambridge University Press, 49–118.
-- **[Reference]** S. P. Radziszowski. *Small Ramsey Numbers.* Electronic Journal of Combinatorics, Dynamic Survey DS1 (revised periodically).
+- **[Progress]** D. Conlon, J. Fox and B. Sudakov. *On two problems in graph Ramsey theory.* Combinatorica **32** (2012), 513–535. [DOI](https://doi.org/10.1007/s00493-012-2710-3)
+- **[SOTA / Resolution]** C. Lee. *Ramsey numbers of degenerate graphs.* Annals of Mathematics **185** (2017), 791–829. [DOI](https://doi.org/10.4007/annals.2017.185.3.2)
+- **[Survey]** D. Conlon, J. Fox and B. Sudakov. *Recent developments in graph Ramsey theory.* In: Surveys in Combinatorics 2015, London Math. Soc. Lecture Note Series **424**, Cambridge University Press, 49–118. [DOI](https://doi.org/10.1017/cbo9781316106853.003)
+- **[Reference]** S. P. Radziszowski. *Small Ramsey Numbers.* Electronic Journal of Combinatorics, Dynamic Survey DS1 (revised periodically). [DOI](https://doi.org/10.37236/21)
+- **[SOTA]** Jacob Fox, Xiaoyu He, Yuval Wigderson. *Ramsey numbers of sparse digraphs.* 2024. — [DOI](https://doi.org/10.1007/s11856-024-2624-y)
 
 ## 10. Worked Example / Concrete Special Case
 

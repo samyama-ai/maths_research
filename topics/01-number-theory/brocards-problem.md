@@ -4,10 +4,11 @@ title: "Brocard's Problem"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Brocard's Problem
@@ -89,7 +90,7 @@ Leading mathematicians suggest the following pathways for tackling the conjectur
 
 - **[Foundational]** Brocard, H. *Question 166.* Nouvelles Annales de Mathématiques, 1876.
 - **[Foundational]** Ramanujan, S. *Question 469.* Journal of the Indian Mathematical Society, 1913.
-- **[SOTA / Recent]** Berndt, B. C., & Galway, W. F. *On the Brocard–Ramanujan Diophantine Equation $n! + 1 = m^2$.* The Ramanujan Journal, 2000.
+- **[SOTA / Recent]** Berndt, B. C., & Galway, W. F. *On the Brocard–Ramanujan Diophantine Equation $n! + 1 = m^2$.* The Ramanujan Journal, 2000. [DOI](https://doi.org/10.1023/a:1009873805276)
 - **[SOTA / Recent]** Matson, B. *Brocard’s Problem 4th Solution Search Utilizing Quadratic Residues.* Preprint, 2017.
 - **[Survey]** Overholt, M. *The Diophantine Equation $n! + 1 = m^2$.* Bulletin of the London Mathematical Society, 1993.
 - **[Survey]** Dąbrowski, A. *On the Diophantine Equation $x! + A = y^2$.* Nieuw Archief voor Wiskunde, 1996.

@@ -4,10 +4,11 @@ title: "Deninger's Program for Zeta Functions"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Deninger's Program for Zeta Functions
@@ -104,16 +105,16 @@ The exact barrier is the **archimedean/finite mismatch**: at $p$ the flow has a 
 
 - **[Foundational]** C. Deninger. *On the $\Gamma$-factors attached to motives.* Inventiones Mathematicae 104 (1991), 245–261.
 - **[Foundational]** C. Deninger. *Local $L$-factors of motives and regularized determinants.* Inventiones Mathematicae 107 (1992), 135–150.
-- **[Foundational]** C. Deninger. *Some analogies between number theory and dynamical systems on foliated spaces.* Documenta Mathematica, Extra Volume ICM 1998, Vol. I, 163–186.
-- **[Survey]** E. Leichtnam. *An invitation to Deninger's work on arithmetic zeta functions.* In *Geometry, Spectral Theory, Groups, and Dynamics*, Contemporary Mathematics 387, AMS, 2005, 201–236.
+- **[Foundational]** C. Deninger. *Some analogies between number theory and dynamical systems on foliated spaces.* Documenta Mathematica, Extra Volume ICM 1998, Vol. I, 163–186. [DOI](https://doi.org/10.4171/dms/1-1/2)
+- **[Survey]** E. Leichtnam. *An invitation to Deninger's work on arithmetic zeta functions.* In *Geometry, Spectral Theory, Groups, and Dynamics*, Contemporary Mathematics 387, AMS, 2005, 201–236. [DOI](https://doi.org/10.1090/conm/387/07243)
 - **[SOTA / Recent]** C. Deninger. *Dynamical systems for arithmetic schemes.* arXiv preprint, 2018 (revised subsequently).
-- **[SOTA / Recent]** L. Hesselholt. *Topological Hochschild homology and the Hasse–Weil zeta function.* In *An Alpine Bouquet of Algebraic Topology*, Contemporary Mathematics 708, AMS, 2018, 157–180.
-- **[SOTA / Recent]** M. Flach, B. Morin. *Weil-étale cohomology and zeta-values of proper regular arithmetic schemes.* Documenta Mathematica 23 (2018), 1425–1560.
-- **[Foundational]** S. Lichtenbaum. *The Weil-étale topology for number rings.* Annals of Mathematics 170 (2009), 657–683.
-- **[Related]** A. Connes. *Trace formula in noncommutative geometry and the zeros of the Riemann zeta function.* Selecta Mathematica (N.S.) 5 (1999), 29–106.
-- **[Related]** A. Connes, C. Consani. *Geometry of the arithmetic site.* Advances in Mathematics 291 (2016), 274–329.
+- **[SOTA / Recent]** L. Hesselholt. *Topological Hochschild homology and the Hasse–Weil zeta function.* In *An Alpine Bouquet of Algebraic Topology*, Contemporary Mathematics 708, AMS, 2018, 157–180. [DOI](https://doi.org/10.1090/conm/708/14264)
+- **[SOTA / Recent]** M. Flach, B. Morin. *Weil-étale cohomology and zeta-values of proper regular arithmetic schemes.* Documenta Mathematica 23 (2018), 1425–1560. [DOI](https://doi.org/10.4171/dm/651)
+- **[Foundational]** S. Lichtenbaum. *The Weil-étale topology for number rings.* Annals of Mathematics 170 (2009), 657–683. [DOI](https://doi.org/10.4007/annals.2009.170.657)
+- **[Related]** A. Connes. *Trace formula in noncommutative geometry and the zeros of the Riemann zeta function.* Selecta Mathematica (N.S.) 5 (1999), 29–106. [DOI](https://doi.org/10.1007/s000290050042)
+- **[Related]** A. Connes, C. Consani. *Geometry of the arithmetic site.* Advances in Mathematics 291 (2016), 274–329. [DOI](https://doi.org/10.1016/j.aim.2015.11.045)
 - **[Analysis]** J. A. Álvarez López, Y. A. Kordyukov. *Long time behavior of leafwise heat flow for Riemannian foliations.* Compositio Mathematica 125 (2001), 129–153.
-- **[Related]** R. Kucharczyk, P. Scholze. *Topological realisations of absolute Galois groups.* In *Cohomology of Arithmetic Groups*, Springer Proceedings in Mathematics & Statistics, 2018.
+- **[Related]** R. Kucharczyk, P. Scholze. *Topological realisations of absolute Galois groups.* In *Cohomology of Arithmetic Groups*, Springer Proceedings in Mathematics & Statistics, 2018. [DOI](https://doi.org/10.1007/978-3-319-95549-0_8)
 - **[Classical]** A. Weil. *Sur les "formules explicites" de la théorie des nombres premiers.* Comm. Sém. Math. Univ. Lund (1952), 252–265.
 
 ## 10. Worked Example / Concrete Special Case

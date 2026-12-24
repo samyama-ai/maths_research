@@ -4,10 +4,11 @@ title: "Smale's Mean Value Conjecture"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Smale's Mean Value Conjecture
@@ -84,13 +85,15 @@ Proved: $S(d) \le 4 - O(d^{-1/2})$ for all $d$, and $S(d) = (d-1)/d$ for $d \le 
 
 The gap is therefore a **multiplicative factor of roughly $4$, uniform in $d$** — the whole difference between "an absolute constant coming from the Koebe theorem" and "the sharp polynomial constant". Even the qualitative statement $S(d) \le 1$ (equivalently: some critical point $\theta$ satisfies $|p(\theta)| \le |\theta\,p'(0)|$) is open for every $d \ge 5$. Crossing it requires an argument that uses the finiteness of the critical set — the number $d-1$ — quantitatively, rather than only through the topology of the covering $q : \Omega_0 \to \Omega$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Blaschke-product transfer.** Finite Blaschke products of degree $d$ are the hyperbolic analogue of polynomials; sharp mean-value inequalities have been established there, and current work asks whether a degeneration of the disc model to the plane recovers the polynomial statement. Groups at the University of Hong Kong (Ng and collaborators) lead this line. *(frontier — verify)*
 - **Refined hyperbolic-metric estimates** on the critical-value complement, using the fact that $\Omega$ omits at most $d-1$ points, to beat Crane's $4 - c d^{-1/2}$ by a constant factor. *(frontier — verify)*
 - **Certified global optimization** (interval arithmetic, sums-of-squares relaxations of the polynomial system) aiming to push exact verification past $d = 10$; the bottleneck is resultant size.
 - **Dual and two-sided problems**, where Dubinin–Sugawa-style symmetrization arguments are more tractable, in the hope that a combined bracket $\frac{1}{d} \le \max$, $\min \le \frac{d-1}{d}$ admits a single unified proof.
 - **Connections to Sendov-type geometry of polynomials** and to $\alpha$-theory bounds for Newton's method, which supply the original complexity-theoretic motivation.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hinkkanen et al. (2025) on *Dual Smale’s Mean Value Conjecture for n=7* ([DOI](https://doi.org/10.1007/s00365-025-09709-4)).
 
 ## 8. Future Work
 
@@ -102,7 +105,7 @@ The gap is therefore a **multiplicative factor of roughly $4$, uniform in $d$** 
 
 ## 9. Key References
 
-- **[Foundational]** S. Smale. *The fundamental theorem of algebra and complexity theory.* Bulletin of the American Mathematical Society (N.S.) 4 (1981), 1–36.
+- **[Foundational]** S. Smale. *The fundamental theorem of algebra and complexity theory.* Bulletin of the American Mathematical Society (N.S.) 4 (1981), 1–36. [DOI](https://doi.org/10.1090/s0273-0979-1981-14858-8)
 - **[Foundational]** D. Tischler. *Critical points and values of complex polynomials.* Journal of Complexity 5 (1989), 438–456. [DOI](https://doi.org/10.1016/0885-064x(89)90019-8)
 - **[SOTA]** A. F. Beardon, D. Minda, T. W. Ng. *Smale's mean value conjecture and the hyperbolic metric.* Mathematische Annalen 322 (2002), 623–632. [DOI](https://doi.org/10.1007/s002080000184)
 - **[SOTA]** E. Crane. *A bound for Smale's mean value conjecture for complex polynomials.* Bulletin of the London Mathematical Society 39 (2007), 781–791. [DOI](https://doi.org/10.1112/blms/bdm063)
@@ -110,8 +113,9 @@ The gap is therefore a **multiplicative factor of roughly $4$, uniform in $d$** 
 - **[Partial result]** T. W. Ng. *Smale's mean value conjecture for odd polynomials.* Journal of the Australian Mathematical Society 75 (2003), 409–411. [DOI](https://doi.org/10.1017/s1446788700008181)
 - **[Computational]** M. Marinov, B. Sendov. *Verification of Smale's mean value conjecture for $n \le 10$.* Comptes Rendus de l'Académie Bulgare des Sciences 60 (2007), 1151–1156.
 - **[Dual problem]** V. N. Dubinin, T. Sugawa. *Dual mean value problem for complex polynomials.* Proceedings of the Japan Academy, Series A 85 (2009), 135–137. [DOI](https://doi.org/10.3792/pjaa.85.135)
-- **[Survey / Book]** T. Sheil-Small. *Complex Polynomials.* Cambridge Studies in Advanced Mathematics 75, Cambridge University Press, 2002 (Chapter on Smale's conjecture).
-- **[Book]** Q. I. Rahman, G. Schmeisser. *Analytic Theory of Polynomials.* London Mathematical Society Monographs, Oxford University Press, 2002.
+- **[Survey / Book]** T. Sheil-Small. *Complex Polynomials.* Cambridge Studies in Advanced Mathematics 75, Cambridge University Press, 2002 (Chapter on Smale's conjecture). [DOI](https://doi.org/10.1017/cbo9780511543074)
+- **[Book]** Q. I. Rahman, G. Schmeisser. *Analytic Theory of Polynomials.* London Mathematical Society Monographs, Oxford University Press, 2002. [DOI](https://doi.org/10.1093/oso/9780198534938.001.0001)
+- **[SOTA]** Aimo Hinkkanen, Ilgiz Rifatovich Kayumov, Diana M. Khammatova. *Dual Smale’s Mean Value Conjecture for n=7.* 2025. — [DOI](https://doi.org/10.1007/s00365-025-09709-4)
 
 ## 10. Worked Example / Concrete Special Case
 

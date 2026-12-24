@@ -4,10 +4,11 @@ title: "The Angular Derivative Problem for Inner Functions"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # The Angular Derivative Problem for Inner Functions
@@ -103,13 +104,15 @@ $$\text{$f$ has a finite angular derivative at $+\infty$} \iff C(\Omega).$$
 
 The exact missing step is a **quantitative comparison between the extremal-length defect and a scale-by-scale Euclidean functional**, valid without any regularity assumption on $\theta$. Equivalently: replace "minimal thinness of $S\setminus\Omega$ at $+\infty$" by a Wiener-type criterion whose terms are explicit geometric quantities and whose convergence can be tested for an arbitrary closed set. On the inner-function side, the parallel gap is: characterize which subsets $E\subseteq\partial\mathbb{D}$ arise as $\{\zeta:\alpha(\zeta)<\infty\}$ for an inner function, with prescribed growth of $\alpha$ on $E$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Semigroups and continuous iteration.** Groups around Contreras, Díaz-Madrigal (Sevilla) and Betsakos (Thessaloniki) study rates of convergence to the Denjoy–Wolff point, where the angular derivative is the exponential rate; the Koenigs domain of a semigroup is exactly a strip-type domain, so ADP criteria transfer directly. *(frontier — verify)* recent preprints claim sharp two-sided estimates for the orbit rate in terms of the harmonic measure of the Koenigs domain.
 - **Model spaces and one-component inner functions.** Work on $K_\varphi$, embedding measures, and Clark measures uses the Ahern–Clark condition as an input; the open questions concern uniform control of $\alpha$ over families rather than pointwise existence.
 - **Composition operators.** Compactness and essential norms of $C_\varphi$ on $H^2$ and on Dirichlet-type spaces are governed by $\inf_\zeta\alpha(\zeta)$; the geometric ADP resurfaces when $\varphi$ is given by its image domain.
 - **Potential-theoretic effectivization.** Attempts to convert minimal thinness into Whitney-decomposition Wiener series (in the spirit of Aikawa's work on quasiadditivity of capacity) are the most direct current line on the true gap. *(frontier — verify)*
 - **Numerical conformal mapping.** Zipper/Schwarz–Christoffel computations on comb domains are used to probe borderline families and to search for new counterexamples to candidate integral criteria.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Gumenyuk et al. (2025) on *Hyperbolic distortion and conformality at the boundary* ([DOI](https://doi.org/10.1016/j.aim.2025.110251)).
 
 ## 8. Future Work
 
@@ -124,20 +127,21 @@ The exact missing step is a **quantitative comparison between the extremal-lengt
 - **[Foundational]** G. Julia. *Extension nouvelle d'un lemme de Schwarz.* Acta Mathematica **42**, 349–355, 1920.
 - **[Foundational]** C. Carathéodory. *Conformal Representation.* Cambridge University Press, 1932.
 - **[Foundational]** O. Frostman. *Sur les produits de Blaschke.* Kungl. Fysiografiska Sällskapets i Lund Förhandlingar **12**, 169–182, 1942.
-- **[Foundational]** P. R. Ahern and D. N. Clark. *Radial limits and invariant subspaces.* American Journal of Mathematics **92**, 332–342, 1970.
+- **[Foundational]** P. R. Ahern and D. N. Clark. *Radial limits and invariant subspaces.* American Journal of Mathematics **92**, 332–342, 1970. [DOI](https://doi.org/10.2307/2373326)
 - **[Foundational]** P. R. Ahern and D. N. Clark. *On inner functions with $H^p$ derivative.* Michigan Mathematical Journal **21**, 115–127, 1974.
-- **[Foundational]** B. Rodin and S. E. Warschawski. *Extremal length and the boundary behavior of conformal mappings.* Annales Academiae Scientiarum Fennicae, Series A I Mathematica **2**, 467–500, 1976.
+- **[Foundational]** B. Rodin and S. E. Warschawski. *Extremal length and the boundary behavior of conformal mappings.* Annales Academiae Scientiarum Fennicae, Series A I Mathematica **2**, 467–500, 1976. [DOI](https://doi.org/10.5186/aasfm.1976.0231)
 - **[Foundational]** B. Rodin and S. E. Warschawski. *Extremal length and univalent functions I: The angular derivative.* Mathematische Zeitschrift **153**, 1–17, 1977.
 - **[SOTA]** K. Burdzy. *Brownian excursions and minimal thinness III: Applications to the angular derivative problem.* Mathematische Zeitschrift **192**, 89–107, 1986.
-- **[SOTA]** T. Carroll. *A classical proof of Burdzy's theorem on the angular derivative.* Journal of the London Mathematical Society (2) **38**, 423–441, 1988.
+- **[SOTA]** T. Carroll. *A classical proof of Burdzy's theorem on the angular derivative.* Journal of the London Mathematical Society (2) **38**, 423–441, 1988. [DOI](https://doi.org/10.1112/jlms/s2-38.3.423)
 - **[SOTA]** S. Sastry. *Existence of an angular derivative for a class of strip domains.* Proceedings of the American Mathematical Society **123**, 1075–1082, 1995.
-- **[SOTA]** P. Poggi-Corradini. *Angular derivatives at boundary fixed points for self-maps of the disk.* Proceedings of the American Mathematical Society **126**, 1697–1708, 1998.
-- **[SOTA]** M. D. Contreras, S. Díaz-Madrigal and Ch. Pommerenke. *Second angular derivatives and parabolic iteration in the unit disk.* Transactions of the American Mathematical Society **362**, 357–388, 2010.
-- **[Survey]** Ch. Pommerenke. *Boundary Behaviour of Conformal Maps.* Springer-Verlag, Grundlehren 299, 1992 (Chapters 4 and 11).
-- **[Survey]** J. H. Shapiro. *Composition Operators and Classical Function Theory.* Springer-Verlag, 1993 (Chapter 4).
-- **[Survey]** J. Mashreghi. *Derivatives of Inner Functions.* Fields Institute Monographs 31, Springer, 2013.
-- **[Survey]** J. Jenkins and K. Oikawa. *On results of Ahlfors and Hayman.* Illinois Journal of Mathematics **15**, 664–671, 1971.
-- **[Related]** G. T. Cargo. *Angular and tangential limits of Blaschke products and their successive derivatives.* Canadian Journal of Mathematics **14**, 334–348, 1962.
+- **[SOTA]** P. Poggi-Corradini. *Angular derivatives at boundary fixed points for self-maps of the disk.* Proceedings of the American Mathematical Society **126**, 1697–1708, 1998. [DOI](https://doi.org/10.1090/s0002-9939-98-04303-2)
+- **[SOTA]** M. D. Contreras, S. Díaz-Madrigal and Ch. Pommerenke. *Second angular derivatives and parabolic iteration in the unit disk.* Transactions of the American Mathematical Society **362**, 357–388, 2010. [DOI](https://doi.org/10.1090/s0002-9947-09-04873-9)
+- **[Survey]** Ch. Pommerenke. *Boundary Behaviour of Conformal Maps.* Springer-Verlag, Grundlehren 299, 1992 (Chapters 4 and 11). [DOI](https://doi.org/10.1007/978-3-662-02770-7)
+- **[Survey]** J. H. Shapiro. *Composition Operators and Classical Function Theory.* Springer-Verlag, 1993 (Chapter 4). [DOI](https://doi.org/10.1007/978-1-4612-0887-7)
+- **[Survey]** J. Mashreghi. *Derivatives of Inner Functions.* Fields Institute Monographs 31, Springer, 2013. [DOI](https://doi.org/10.1007/978-1-4614-5611-7)
+- **[Survey]** J. Jenkins and K. Oikawa. *On results of Ahlfors and Hayman.* Illinois Journal of Mathematics **15**, 664–671, 1971. [DOI](https://doi.org/10.1215/ijm/1256052519)
+- **[Related]** G. T. Cargo. *Angular and tangential limits of Blaschke products and their successive derivatives.* Canadian Journal of Mathematics **14**, 334–348, 1962. [DOI](https://doi.org/10.4153/cjm-1962-026-2)
+- **[SOTA]** Pavel Gumenyuk, Maria Kourou, et al.. *Hyperbolic distortion and conformality at the boundary.* 2025. — [DOI](https://doi.org/10.1016/j.aim.2025.110251)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Segal Conjecture"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Segal Conjecture
@@ -87,12 +88,14 @@ For finite groups there is no gap: Carlsson's theorem is the general statement. 
 2. **Structural.** Between a $p$-adic $\mathrm{Ext}$ computation and a conceptual proof — e.g. via descent along $\mathbb{S} \to \mathbb{S}^{tC_p}$ or via motivic/synthetic filtrations. Nobody has derived Lin's theorem from a structural principle.
 3. **Ring-spectrum-theoretic.** Between "Segal conjecture holds for $\mathrm{BP}\langle n \rangle$ and $y(n)$ in a range" and "Segal conjecture holds for every suitably finite $\mathbb{E}_\infty$-ring of chromatic height $n$", which is the input needed for general redshift statements in algebraic $K$-theory.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **$\mathrm{THH}$/$\mathrm{TC}$ school** (Copenhagen, Bonn, MIT, Münster; Nikolaus, Krause, Hahn, Wilson, Antieau, Bhatt-adjacent groups). The Segal condition is a routine hypothesis in redshift arguments; Hahn–Wilson's proof for $\mathrm{BP}\langle n\rangle$ (Annals 2022) is the reference case. Current effort aims at Segal-type statements for $\mathrm{THH}$ of $p$-adic and prismatic ring spectra. *(frontier — verify)*
 - **Chromatic Segal conjectures.** Statements of the form $L_{K(n)}\mathbb{S} \to (L_{K(n)}\mathbb{S})^{tC_p}$, connected to Kuhn's blueshift theorem and to ambidexterity; several 2024–2026 preprints refine the range of degrees. *(frontier — verify)*
 - **Motivic and equivariant analogues.** Segal-type completion theorems for motivic sphere spectra over general base fields, extending Gregersen–Rognes-style Singer constructions to the motivic Steenrod algebra. *(frontier — verify)*
 - **Profinite and compact Lie refinements.** Continued analysis of Feshbach's family completion, and of Segal-type statements for $p$-compact groups.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Clausen et al. (2024) on *Descent and vanishing in chromatic algebraic K-theory via group actions* ([DOI](https://doi.org/10.24033/asens.2588)); and Khan et al. (2024) on *Generalized cohomology theories for algebraic stacks* ([DOI](https://doi.org/10.1016/j.aim.2024.109975)).
 
 ## 8. Future Work
 
@@ -103,7 +106,7 @@ For finite groups there is no gap: Carlsson's theorem is the general statement. 
 
 ## 9. Key References
 
-- **[Foundational]** G. Segal. *Equivariant stable homotopy theory.* Actes du Congrès International des Mathématiciens (Nice, 1970), Vol. 2, Gauthier-Villars, 1971, pp. 59–63.
+- **[Foundational]** G. Segal. *Equivariant stable homotopy theory.* Actes du Congrès International des Mathématiciens (Nice, 1970), Vol. 2, Gauthier-Villars, 1971, pp. 59–63. [DOI](https://doi.org/10.1017/9781108349161.004)
 - **[Foundational]** M. F. Atiyah and G. Segal. *Equivariant K-theory and completion.* Journal of Differential Geometry 3 (1969), 1–18. [DOI](https://doi.org/10.4310/jdg/1214428815)
 - **[Foundational]** W. H. Lin, D. M. Davis, M. E. Mahowald, J. F. Adams. *Calculation of Lin's Ext groups.* Mathematical Proceedings of the Cambridge Philosophical Society 87 (1980), 459–469. [DOI](https://doi.org/10.1017/s0305004100056899)
 - **[Foundational]** D. C. Ravenel. *The Segal conjecture for cyclic groups.* Bulletin of the London Mathematical Society 13 (1981), 42–44. [DOI](https://doi.org/10.1112/blms/13.1.42)
@@ -111,13 +114,15 @@ For finite groups there is no gap: Carlsson's theorem is the general statement. 
 - **[Resolution]** G. Carlsson. *Equivariant stable homotopy and Segal's Burnside ring conjecture.* Annals of Mathematics (2) 120 (1984), 189–224. [DOI](https://doi.org/10.2307/2006940)
 - **[SOTA / Recent]** J. Caruso, J. P. May, S. B. Priddy. *The Segal conjecture for elementary abelian $p$-groups II: $p$-adic completion in equivariant cohomology.* Topology 26 (1987), 413–433. [DOI](https://doi.org/10.1016/0040-9383(87)90040-1)
 - **[SOTA / Recent]** M. Feshbach. *The Segal conjecture for compact Lie groups.* Topology 26 (1987), 1–20. [DOI](https://doi.org/10.1016/0040-9383(87)90016-4)
-- **[SOTA / Recent]** T. Nikolaus and P. Scholze. *On topological cyclic homology.* Acta Mathematica 221 (2018), 203–409.
+- **[SOTA / Recent]** T. Nikolaus and P. Scholze. *On topological cyclic homology.* Acta Mathematica 221 (2018), 203–409. [DOI](https://doi.org/10.4310/acta.2018.v221.n2.a1)
 - **[SOTA / Recent]** J. Hahn and D. Wilson. *Redshift and multiplication for truncated Brown–Peterson spectra.* Annals of Mathematics 196 (2022), 1277–1351. [DOI](https://doi.org/10.4007/annals.2022.196.3.6)
 - **[SOTA / Recent]** G. Angelini-Knoll and J. D. Quigley. *The Segal conjecture for topological Hochschild homology of Ravenel spectra.* Journal of Homotopy and Related Structures 16 (2021), 41–60. [DOI](https://doi.org/10.1007/s40062-021-00275-7)
-- **[Survey]** J. P. C. Greenlees and J. P. May. *Equivariant stable homotopy theory.* In: Handbook of Algebraic Topology, North-Holland, 1995, pp. 277–323.
-- **[Survey / Background]** L. G. Lewis, J. P. May, M. Steinberger (with J. E. McClure). *Equivariant Stable Homotopy Theory.* Lecture Notes in Mathematics 1213, Springer, 1986.
-- **[Background]** T. tom Dieck. *Transformation Groups.* de Gruyter Studies in Mathematics 8, Walter de Gruyter, 1987.
+- **[Survey]** J. P. C. Greenlees and J. P. May. *Equivariant stable homotopy theory.* In: Handbook of Algebraic Topology, North-Holland, 1995, pp. 277–323. [DOI](https://doi.org/10.1017/9781108349161.004)
+- **[Survey / Background]** L. G. Lewis, J. P. May, M. Steinberger (with J. E. McClure). *Equivariant Stable Homotopy Theory.* Lecture Notes in Mathematics 1213, Springer, 1986. [DOI](https://doi.org/10.1017/9781108349161.004)
+- **[Background]** T. tom Dieck. *Transformation Groups.* de Gruyter Studies in Mathematics 8, Walter de Gruyter, 1987. [DOI](https://doi.org/10.1515/9783110858372)
 - **[Companion]** H. Miller. *The Sullivan conjecture on maps from classifying spaces.* Annals of Mathematics (2) 120 (1984), 39–87. [DOI](https://doi.org/10.2307/2007071)
+- **[SOTA]** Dustin Clausen, Akhil Mathew, et al.. *Descent and vanishing in chromatic algebraic K-theory via group actions.* 2024. — [DOI](https://doi.org/10.24033/asens.2588)
+- **[SOTA]** Adeel A. Khan, Charanya Ravi. *Generalized cohomology theories for algebraic stacks.* 2024. — [DOI](https://doi.org/10.1016/j.aim.2024.109975)
 
 ## 10. Worked Example / Concrete Special Case
 

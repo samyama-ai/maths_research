@@ -4,10 +4,11 @@ title: "Day's Conjecture"
 topic: 02-algebra-group-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Day's Conjecture
@@ -79,13 +80,15 @@ The boundary between what is known (Section 4) and the general landscape (Sectio
 
 Specifically, the gap is localized around geometric finiteness. Grigorchuk's original group of intermediate growth is finitely generated, but *not* finitely presented. While finitely presented counterexamples to $AG=EG$ are now known, it remains an open question whether Day's conjecture holds for groups with finite asymptotic dimension, or groups of type $F_\infty$ that act properly and cocompactly on contractible finite-dimensional CW-complexes. The gap is the bridge between wild self-similar actions and classical geometric actions.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Active research continues to map the boundary between $AG$ and $EG$:
 
 - **Thompson's Group $F$:** The most famous open problem in this space is the amenability of Thompson's Group $F$. It is known that $F \notin EG$ and $F$ does not contain $F_2$. If $F$ is amenable, it is a finitely presented, torsion-free counterexample to Day's Conjecture. If it is non-amenable, it violates the von Neumann-Day conjecture. Researchers are currently using massive computational cluster analyses of random walk spectral radii $\rho(M_S)$ to bound the amenability of $F$. *(frontier — verify)*.
 - **Extensive Amenability:** A property introduced by Juschenko and collaborators, generalizing amenability to group actions on spaces, which successfully identifies why certain topological full groups are amenable without being in $EG$.
 - **Quantitative Amenability:** Measuring the gap between $AG$ and $EG$ using the *Følner function* $F(n)$, which bounds the size of the Følner set required for a given error tolerance $\epsilon = 1/n$. Groups in $EG$ have heavily constrained Følner functions, while groups in $AG \setminus EG$ can exhibit Ackermannian Følner growth.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kerr et al. (2025) on *Elementary amenability and almost finiteness* ([DOI](https://doi.org/10.1017/s0010437x26102899)); and Naryshkin et al. (2025) on *Almost Finiteness and Groups of Dynamical Origin* ([DOI](https://doi.org/10.1093/imrn/rnaf016)).
 
 ## 8. Future Work
 
@@ -96,11 +99,13 @@ Leading mathematicians have outlined several core pathways to advance the progra
 
 ## 9. Key References
 
-- **[Foundational]** Day, M. M. *Amenable semigroups.* Illinois Journal of Mathematics, 1957.
+- **[Foundational]** Day, M. M. *Amenable semigroups.* Illinois Journal of Mathematics, 1957. [DOI](https://doi.org/10.1215/ijm/1255380675)
 - **[Foundational]** Tits, J. *Free subgroups in linear groups.* Journal of Algebra, 1972. [DOI](https://doi.org/10.1016/0021-8693(72)90058-0)
 - **[Foundational]** Chou, C. *Elementary amenable groups.* Illinois Journal of Mathematics, 1980. [DOI](https://doi.org/10.1215/ijm/1256047608)
 - **[Foundational]** Grigorchuk, R. I. *Degrees of growth of finitely generated groups and the theory of invariant means.* Izvestiya Akademii Nauk SSSR Seriya Matematicheskaya, 1984. [DOI](https://doi.org/10.1070/im1985v025n02abeh001281)
 - **[SOTA / Recent]** Juschenko, K., & Monod, N. *Cantor systems, piecewise translations and simple amenable groups.* Annals of Mathematics, 2013. [DOI](https://doi.org/10.4007/annals.2013.178.2.7)
+- **[SOTA]** David Kerr, Petr Naryshkin. *Elementary amenability and almost finiteness.* 2025. — [DOI](https://doi.org/10.1017/s0010437x26102899)
+- **[SOTA]** Petr Naryshkin, Spyridon Petrakos. *Almost Finiteness and Groups of Dynamical Origin.* 2025. — [DOI](https://doi.org/10.1093/imrn/rnaf016)
 
 ## 10. Worked Example / Concrete Special Case
 

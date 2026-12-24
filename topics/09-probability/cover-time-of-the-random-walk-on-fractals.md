@@ -4,10 +4,11 @@ title: "Cover Time of the Random Walk on Fractals"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cover Time of the Random Walk on Fractals
@@ -92,13 +93,15 @@ Conjectured: existence of $\lim_n \mathbb{E}\sup_v\eta_v \big/ \big(\sqrt n\,(5/
 
 **The gap is exactly one statement:** does the rescaled GFF maximum on the gasket converge, and to what? Everything else in the first-order problem is already a theorem. The second-order problem — a Bramson-type logarithmic correction and a decorated-Poisson extremal process for $\eta$ on a power-law-correlated hierarchical field — has no precedent in the literature.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Kyoto / Kobe (Kumagai, Croydon, Nakajima, Kajino).** Resistance-form scaling limits and heat-kernel fluctuation; Kajino's work on log-periodicity and on the exact short-time behaviour of fractal heat kernels bears directly on whether the cover-time constant oscillates. *(frontier — verify)*
 - **Extrema of hierarchical Gaussian fields (Kistler, Biskup, Louidor, Schweiger).** Programs extending the multiscale refinement of the second-moment method beyond log-correlation; Schweiger's work on membrane-model and non-log-correlated maxima is the closest technical template. *(frontier — verify)*
 - **Abe and collaborators** continue the "cover times via GFF / late points" line begun for trees and $\mathbb{Z}^2$; late points at multiples of the cover time on strongly recurrent graphs is an active thread. *(frontier — verify)*
 - **Random-media cover times.** Cover times of critical clusters, random recursive/hierarchical graphs and random conductance models on fractals, where quenched constants are expected to be random. *(frontier — verify)*
 - **Numerics.** Physics-literature estimates of cover-time distributions on gaskets and carpets (Chupeau–Bénichou–Voituriez-type universality of cover-time distributions) suggest a Gumbel limit and provide numerical targets for $c^\ast$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cao et al. (2024) on *Dirichlet forms on unconstrained Sierpinski carpets* ([DOI](https://doi.org/10.1007/s00440-024-01280-6)); and Cai et al. (2024) on *One-arm exponent of critical level-set for metric graph Gaussian free field in high dimensions* ([DOI](https://doi.org/10.1007/s00440-024-01295-z)).
 
 ## 8. Future Work
 
@@ -111,22 +114,24 @@ Conjectured: existence of $\lim_n \mathbb{E}\sup_v\eta_v \big/ \big(\sqrt n\,(5/
 
 ## 9. Key References
 
-- **[Foundational]** M. T. Barlow, E. A. Perkins. *Brownian motion on the Sierpinski gasket.* Probability Theory and Related Fields **79** (1988), 543–623.
+- **[Foundational]** M. T. Barlow, E. A. Perkins. *Brownian motion on the Sierpinski gasket.* Probability Theory and Related Fields **79** (1988), 543–623. [DOI](https://doi.org/10.1007/bf00318785)
 - **[Foundational]** M. T. Barlow, R. F. Bass. *The construction of Brownian motion on the Sierpinski carpet.* Annales de l'IHP Probabilités et Statistiques **25** (1989), 225–257.
-- **[Foundational]** D. Aldous. *Threshold limits for cover times.* Journal of Theoretical Probability **4** (1991), 197–211.
-- **[Foundational]** J. Kigami. *Analysis on Fractals.* Cambridge University Press, 2001.
-- **[SOTA]** J. Ding, J. R. Lee, Y. Peres. *Cover times, blanket times, and majorizing measures.* Annals of Mathematics **175** (2012), 1409–1471.
-- **[SOTA]** J. Ding. *Asymptotics of cover times via Gaussian free fields: bounded-degree graphs and general trees.* Annals of Probability **42** (2014), 464–496.
-- **[SOTA]** A. Dembo, Y. Peres, J. Rosen, O. Zeitouni. *Cover times for Brownian motion and random walks in two dimensions.* Annals of Mathematics **160** (2004), 433–464.
-- **[SOTA]** D. Belius, N. Kistler. *The subleading order of two dimensional cover times.* Probability Theory and Related Fields **167** (2017), 461–552.
-- **[SOTA]** A. Cortines, O. Louidor, S. Saglietti. *A scaling limit for the cover time of the binary tree.* Advances in Mathematics **391** (2021), 107974.
+- **[Foundational]** D. Aldous. *Threshold limits for cover times.* Journal of Theoretical Probability **4** (1991), 197–211. [DOI](https://doi.org/10.1007/bf01047002)
+- **[Foundational]** J. Kigami. *Analysis on Fractals.* Cambridge University Press, 2001. [DOI](https://doi.org/10.1017/cbo9780511470943)
+- **[SOTA]** J. Ding, J. R. Lee, Y. Peres. *Cover times, blanket times, and majorizing measures.* Annals of Mathematics **175** (2012), 1409–1471. [DOI](https://doi.org/10.4007/annals.2012.175.3.8)
+- **[SOTA]** J. Ding. *Asymptotics of cover times via Gaussian free fields: bounded-degree graphs and general trees.* Annals of Probability **42** (2014), 464–496. [DOI](https://doi.org/10.1214/12-aop822)
+- **[SOTA]** A. Dembo, Y. Peres, J. Rosen, O. Zeitouni. *Cover times for Brownian motion and random walks in two dimensions.* Annals of Mathematics **160** (2004), 433–464. [DOI](https://doi.org/10.4007/annals.2004.160.433)
+- **[SOTA]** D. Belius, N. Kistler. *The subleading order of two dimensional cover times.* Probability Theory and Related Fields **167** (2017), 461–552. [DOI](https://doi.org/10.1007/s00440-015-0689-6)
+- **[SOTA]** A. Cortines, O. Louidor, S. Saglietti. *A scaling limit for the cover time of the binary tree.* Advances in Mathematics **391** (2021), 107974. [DOI](https://doi.org/10.1016/j.aim.2021.107974)
 - **[SOTA]** A. Dembo, J. Rosen, O. Zeitouni. *Limit law for the cover time of a random walk on a binary tree.* Annales de l'IHP Probabilités et Statistiques **57** (2021), 830–855.
-- **[SOTA]** A. Zhai. *Exponential concentration of cover times.* Electronic Journal of Probability **23** (2018), paper 32.
+- **[SOTA]** A. Zhai. *Exponential concentration of cover times.* Electronic Journal of Probability **23** (2018), paper 32. [DOI](https://doi.org/10.1214/18-ejp149)
 - **[SOTA]** M. T. Barlow, R. F. Bass, T. Kumagai, A. Teplyaev. *Uniqueness of Brownian motion on Sierpiński carpets.* Journal of the European Mathematical Society **12** (2010), 655–701.
-- **[Survey]** T. Kumagai. *Random Walks on Disordered Media and their Scaling Limits.* Lecture Notes in Mathematics 2101, Springer, 2014.
-- **[Survey]** M. T. Barlow. *Diffusions on fractals.* Lectures on Probability Theory and Statistics (Saint-Flour XXV, 1995), Lecture Notes in Mathematics 1690, Springer, 1998.
-- **[Survey]** A. Telcs. *The Art of Random Walks.* Lecture Notes in Mathematics 1885, Springer, 2006.
-- **[Reference]** M. B. Marcus, J. Rosen. *Markov Processes, Gaussian Processes, and Local Times.* Cambridge University Press, 2006.
+- **[Survey]** T. Kumagai. *Random Walks on Disordered Media and their Scaling Limits.* Lecture Notes in Mathematics 2101, Springer, 2014. [DOI](https://doi.org/10.1007/978-3-319-03152-1)
+- **[Survey]** M. T. Barlow. *Diffusions on fractals.* Lectures on Probability Theory and Statistics (Saint-Flour XXV, 1995), Lecture Notes in Mathematics 1690, Springer, 1998. [DOI](https://doi.org/10.1007/bfb0092537)
+- **[Survey]** A. Telcs. *The Art of Random Walks.* Lecture Notes in Mathematics 1885, Springer, 2006. [DOI](https://doi.org/10.1007/b134090)
+- **[Reference]** M. B. Marcus, J. Rosen. *Markov Processes, Gaussian Processes, and Local Times.* Cambridge University Press, 2006. [DOI](https://doi.org/10.1017/cbo9780511617997)
+- **[SOTA]** Shiping Cao, Hua Qiu. *Dirichlet forms on unconstrained Sierpinski carpets.* 2024. — [DOI](https://doi.org/10.1007/s00440-024-01280-6)
+- **[SOTA]** Zhenhao Cai, Jian Ding. *One-arm exponent of critical level-set for metric graph Gaussian free field in high dimensions.* 2024. — [DOI](https://doi.org/10.1007/s00440-024-01295-z)
 
 ## 10. Worked Example / Concrete Special Case
 

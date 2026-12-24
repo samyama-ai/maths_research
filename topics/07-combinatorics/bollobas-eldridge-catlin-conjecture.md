@@ -4,10 +4,11 @@ title: "Bollobás-Eldridge-Catlin Conjecture"
 topic: 07-combinatorics
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bollobás-Eldridge-Catlin Conjecture
@@ -87,13 +88,15 @@ Missing: the regime $\Delta_1 \ge 4$ with
 $$\tfrac{n}{2} \;\lesssim\; \Delta_1\Delta_2 \;\le\; \tfrac{n+1}{\Delta_1\Delta_2^{-1}} \quad\text{more precisely}\quad n \ge 2\Delta_1\Delta_2 \ \text{fails but}\ (\Delta_1+1)(\Delta_2+1) \le n+1 \ \text{holds},$$
 i.e. roughly a factor-$2$ band in $\Delta_1\Delta_2$, uniformly in $\Delta_1$ and including $\Delta_1$ growing with $n$. The concrete step needed: a stability theorem saying that a pair $(G_1, G_2)$ meeting the degree bound but admitting no packing must be within $o(n)$ edits of one of a bounded list of extremal configurations, **with the list and the error term uniform in $\Delta$**. All existing proofs fix $\Delta$ before choosing $n_0$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Claimed asymptotic resolution.** Preprints asserting BEC for all $\Delta$ and all $n \ge n_0(\Delta)$, combining absorption with regularity-free iterative embedding, have circulated since the mid-2020s; none has completed journal refereeing. *(frontier — verify)*
 - **Absorption for spanning bounded-degree subgraphs.** The Montgomery-style absorber and spread-measure/Kahn–Kalai-adjacent techniques developed for spanning trees and $F$-factors are being adapted; the difficulty is that clique-factor targets are not spread. *(frontier — verify)*
 - **Removing largeness from $\Delta_1 = 3$.** Making the Csaba–Shokoufandeh–Szemerédi proof effective, i.e. an explicit $n_0$ or a regularity-free argument.
 - **Ore-type and list variants.** Kierstead–Kostochka's Ore-type Hajnal–Szemerédi theorem suggests a degree-sum analogue $d(u)+d(v)$ replacing $\Delta$; the correct BEC analogue is open.
 - **Groups.** Combinatorics groups at Illinois (Kostochka school), Szeged/Budapest (Szemerédi school, Csaba), Illinois Tech (Kaul), and Birmingham/Oxford extremal-graph groups are the main contributors.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Allen et al. (2026) on *Robustness of the Sauer–Spencer Theorem* ([DOI](https://doi.org/10.1002/rsa.70097)).
 
 ## 8. Future Work
 
@@ -105,18 +108,19 @@ i.e. roughly a factor-$2$ band in $\Delta_1\Delta_2$, uniformly in $\Delta_1$ an
 
 ## 9. Key References
 
-- **[Foundational]** B. Bollobás, S. E. Eldridge. *Packings of graphs and applications to computational complexity.* Journal of Combinatorial Theory, Series B **25** (1978), 105–124.
+- **[Foundational]** B. Bollobás, S. E. Eldridge. *Packings of graphs and applications to computational complexity.* Journal of Combinatorial Theory, Series B **25** (1978), 105–124. [DOI](https://doi.org/10.1016/0095-8956(78)90030-8)
 - **[Foundational]** P. A. Catlin. *Subgraph isomorphisms, transversals and embeddings.* Journal of Combinatorial Theory, Series B **17** (1974), 251–265.
-- **[Foundational]** N. Sauer, J. Spencer. *Edge disjoint placement of graphs.* Journal of Combinatorial Theory, Series B **25** (1978), 295–302.
+- **[Foundational]** N. Sauer, J. Spencer. *Edge disjoint placement of graphs.* Journal of Combinatorial Theory, Series B **25** (1978), 295–302. [DOI](https://doi.org/10.1016/0095-8956(78)90005-9)
 - **[Foundational]** A. Hajnal, E. Szemerédi. *Proof of a conjecture of P. Erdős.* In *Combinatorial Theory and Its Applications II*, North-Holland, 1970, 601–623.
-- **[Partial]** M. Aigner, S. Brandt. *Embedding arbitrary graphs of maximum degree two.* Journal of the London Mathematical Society **48** (1993), 39–51.
-- **[Partial]** N. Alon, E. Fischer. *2-factors in dense graphs.* Discrete Mathematics **152** (1996), 13–23.
+- **[Partial]** M. Aigner, S. Brandt. *Embedding arbitrary graphs of maximum degree two.* Journal of the London Mathematical Society **48** (1993), 39–51. [DOI](https://doi.org/10.1112/jlms/s2-48.1.39)
+- **[Partial]** N. Alon, E. Fischer. *2-factors in dense graphs.* Discrete Mathematics **152** (1996), 13–23. [DOI](https://doi.org/10.1016/0012-365x(95)00242-o)
 - **[SOTA]** B. Csaba, A. Shokoufandeh, E. Szemerédi. *Proof of a conjecture of Bollobás and Eldridge for graphs of maximum degree three.* Combinatorica **23** (2003), 35–72.
 - **[SOTA]** B. Csaba. *On the Bollobás–Eldridge conjecture for bipartite graphs.* Combinatorics, Probability and Computing **16** (2007), 661–691.
 - **[SOTA]** B. Bollobás, A. Kostochka, K. Nakprasit. *Packing $d$-degenerate graphs.* Journal of Combinatorial Theory, Series B **98** (2008), 85–94.
 - **[SOTA]** H. Kaul, A. Kostochka. *Extremal graphs for a graph packing theorem of Sauer and Spencer.* Combinatorics, Probability and Computing **16** (2007), 409–416.
 - **[Survey]** H. P. Yap. *Packing of graphs — a survey.* Discrete Mathematics **72** (1988), 395–404.
 - **[Survey]** H. A. Kierstead, A. V. Kostochka. *A short proof of the Hajnal–Szemerédi theorem on equitable colouring.* Combinatorics, Probability and Computing **17** (2008), 265–270.
+- **[SOTA]** Peter Allen, Julia Böttcher, et al.. *Robustness of the Sauer–Spencer Theorem.* 2026. — [DOI](https://doi.org/10.1002/rsa.70097)
 
 ## 10. Worked Example / Concrete Special Case
 

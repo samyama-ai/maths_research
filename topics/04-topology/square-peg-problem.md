@@ -4,10 +4,11 @@ title: "Square Peg Problem"
 topic: 04-topology
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Square Peg Problem (Toeplitz Conjecture)
@@ -95,13 +96,15 @@ The gap is a single implication:
 $$\text{smooth square peg} \;+\; C^0\text{-approximation} \;\Longrightarrow\; \text{continuous square peg},$$
 which fails only because the inscribed squares of the approximants may degenerate. Formally, one must show: for every Jordan curve $\gamma$ there exists $\varepsilon(\gamma) > 0$ such that every smooth curve $\gamma'$ with $\|\gamma - \gamma'\|_\infty < \varepsilon$ inscribes a square of side $\geq \varepsilon$. Equivalently, produce a $C^0$-continuous, non-vanishing invariant (a "square count" or a $C^0$-symplectic Klein-bottle obstruction) replacing the smooth intersection number.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Symplectic/gauge-theoretic school (Greene, Brown; Lobb, Durham).** Extending the Lagrangian-Klein-bottle argument to rougher curves: rectifiable curves, curves with finitely many corners, and quasiconformal images of circles. *(frontier — verify)* Partial extensions to piecewise-$C^1$ curves are in circulation.
 - **Low-dimensional-topology school (Feller, Golla).** Non-orientable slice-genus bounds on the surfaces built from $\Phi_\theta$ give aspect-ratio ranges for classes of non-smooth curves, independent of symplectic input.
 - **Knot-theoretic counting (Hugelmeyer).** Torus-link invariants of the trace curve give explicit measure bounds on the inscribed aspect-ratio set; the target is to push measure-theoretic bounds to curves of finite total curvature.
 - **Metric/analytic school (Schwartz, Brown).** Direct study of the "rectangle set" of arbitrary Jordan loops; the 2020 trichotomy is the main structural tool, and current work targets loops of bounded turning and of Hausdorff dimension close to 1.
 - **Higher-dimensional analogues.** Inscribing regular simplices, cross-polytopes and cubes in $S^{n-1}$-embedded spheres (Makeev, Karasev, Hausel–Makai–Szűcs lineage) remains largely open above dimension 3.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Paloviita (2026) on *Confined arcs and the size of inscribed squares* ([DOI](https://doi.org/10.5281/zenodo.24784991)); and Paloviita (2026) on *Inscribed squares can be small* ([DOI](https://doi.org/10.5281/zenodo.24784937)).
 
 ## 8. Future Work
 
@@ -120,12 +123,14 @@ which fails only because the inscribed squares of the approximants may degenerat
 - **[SOTA]** J. E. Greene and A. Lobb. *The rectangular peg problem.* Inventiones Mathematicae 226 (2021), 1005–1027. [DOI](https://doi.org/10.4007/annals.2021.194.2.4)
 - **[SOTA]** J. E. Greene and A. Lobb. *Cyclic quadrilaterals and smooth Jordan curves.* Inventiones Mathematicae 234 (2023), 931–935. [DOI](https://doi.org/10.1007/s00222-023-01212-6)
 - **[SOTA]** T. Tao. *An integration approach to the Toeplitz square peg problem.* Forum of Mathematics, Sigma 5 (2017), e30. [DOI](https://doi.org/10.1017/fms.2017.23)
-- **[SOTA]** C. Hugelmeyer. *Every smooth Jordan curve has an inscribed rectangle with aspect ratio equal to $\sqrt3$.* arXiv:1803.07417 (2018); and *Inscribed rectangles in a smooth Jordan curve attain at least one third of all aspect ratios*, arXiv:1911.07336 (2019).
+- **[SOTA]** C. Hugelmeyer. *Every smooth Jordan curve has an inscribed rectangle with aspect ratio equal to $\sqrt3$.* arXiv:1803.07417 (2018); and *Inscribed rectangles in a smooth Jordan curve attain at least one third of all aspect ratios*, arXiv:1911.07336 (2019). [DOI](https://doi.org/10.13140/rg.2.2.20681.03682)
 - **[Related]** A. Akopyan and S. Avvakumov. *Any cyclic quadrilateral can be inscribed in any closed convex smooth curve.* Forum of Mathematics, Sigma 6 (2018), e7. [DOI](https://doi.org/10.1017/fms.2018.7)
 - **[Related]** R. E. Schwartz. *A trichotomy for rectangles inscribed in Jordan loops.* Geometriae Dedicata 208 (2020), 177–196. [DOI](https://doi.org/10.1007/s10711-020-00516-8)
 - **[Related]** V. Shevchishin. *Lagrangian embeddings of the Klein bottle and combinatorial properties of mapping class groups.* Izvestiya: Mathematics 73 (2009), 797–859. S. Nemirovski. *Lagrangian Klein bottles in $\mathbb{R}^{2n}$.* Geometric and Functional Analysis 19 (2009), 902–909. [DOI](https://doi.org/10.1070/im2009v073n04abeh002465)
 - **[Survey]** B. Matschke. *A survey on the square peg problem.* Notices of the American Mathematical Society 61 (2014), no. 4, 346–352. [DOI](https://doi.org/10.1090/noti1100)
 - **[Survey]** R. E. Schwartz. *Rectangles, curves, and Klein bottles.* Bulletin of the American Mathematical Society 59 (2022), 1–17. [DOI](https://doi.org/10.1090/bull/1755)
+- **[SOTA]** Olli Paloviita. *Confined arcs and the size of inscribed squares.* 2026. — [DOI](https://doi.org/10.5281/zenodo.24784991)
+- **[SOTA]** Olli Paloviita. *Inscribed squares can be small.* 2026. — [DOI](https://doi.org/10.5281/zenodo.24784937)
 
 ## 10. Worked Example / Concrete Special Case
 

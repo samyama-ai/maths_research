@@ -4,10 +4,11 @@ title: "Absence of Percolation at Criticality for 3D Lattices"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Absence of Percolation at Criticality for 3D Lattices
@@ -90,13 +91,15 @@ The precise missing step is a **critical a-priori estimate at $p = p_c$** in dim
 $$\pi_n(p_c) \le \varepsilon_n \to 0, \qquad\text{or}\qquad \mathbb{P}_{p_c}\big(\text{annulus } B_{2n}\setminus B_n \text{ crossed}\big) \le 1-\delta \ \text{ uniformly in } n,$$
 would suffice, since a uniform annulus-crossing deficit iterates multiplicatively to power-law decay. Equivalently, it suffices to prove that at $p_c$ the *two-arms* probability in $B_n$ decays faster than the two-arms lower bound permitted by Cerf's inequality — closing the gap between his $n^{-d(d-1)/2}$ lower bound and any polynomial upper bound with a larger exponent. No method currently produces a *uniform in $n$* critical estimate on $\mathbb{Z}^3$ without an expansion parameter.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Geneva / IHES school (Duminil-Copin and collaborators).** Extension of the crossing-probability (RSW) technology beyond planarity, and transfer of the random-current continuity proof for the 3D Ising model (Aizenman–Duminil-Copin–Sidoravicius 2015) to Bernoulli percolation and FK-percolation with $q$ near $1$. *(frontier — verify)*
 - **Cambridge / Hutchcroft group.** Locality and quantitative-structure results: Easo–Hutchcroft's locality theorem for $p_c$ on transitive graphs, and sharp two-point-function bounds under the $L^2$/triangle condition, aiming at criteria for continuity that do not require exponential growth. *(frontier — verify)*
 - **Polynomial-growth programme.** Contreras–Martineau–Tassion-style supercritical-sharpness results for graphs of polynomial growth are being probed for critical-regime analogues; the amenable case remains resistant. *(frontier — verify)*
 - **Lace-expansion optimization.** Fitzner–van der Hofstad-type non-backtracking expansions are being pushed below $d=11$; the barrier is believed to be technical down to roughly $d = 7$–$9$, and structural below $d_c = 6$. *(frontier — verify)*
 - **Numerical/rigorous hybrids.** Interval-arithmetic and machine-assisted verification of triangle-condition-type inequalities for fixed moderate $d$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Contreras et al. (2024) on *Supercritical percolation on graphs of polynomial growth* ([DOI](https://doi.org/10.1215/00127094-2023-0032)); and Bäumler et al. (2024) on *Isoperimetric lower bounds for critical exponents for long-range percolation* ([DOI](https://doi.org/10.1214/22-aihp1342)).
 
 ## 8. Future Work
 
@@ -109,24 +112,26 @@ would suffice, since a uniform annulus-crossing deficit iterates multiplicativel
 ## 9. Key References
 
 - **[Foundational]** T. E. Harris. *A lower bound for the critical probability in a certain percolation process.* Proc. Cambridge Philos. Soc. **56** (1960), 13–20.
-- **[Foundational]** H. Kesten. *The critical probability of bond percolation on the square lattice equals 1/2.* Comm. Math. Phys. **74** (1980), 41–59.
-- **[Foundational]** M. Aizenman, D. J. Barsky. *Sharpness of the phase transition in percolation models.* Comm. Math. Phys. **108** (1987), 489–526.
-- **[Foundational]** M. Aizenman, H. Kesten, C. M. Newman. *Uniqueness of the infinite cluster and continuity of connectivity functions for short and long range percolation.* Comm. Math. Phys. **111** (1987), 505–531.
-- **[Foundational]** R. M. Burton, M. Keane. *Density and uniqueness in percolation.* Comm. Math. Phys. **121** (1989), 501–505.
-- **[Foundational]** T. Hara, G. Slade. *Mean-field critical behaviour for percolation in high dimensions.* Comm. Math. Phys. **128** (1990), 333–391.
-- **[Foundational]** G. Grimmett, J. Marstrand. *The supercritical phase of percolation is well behaved.* Proc. Roy. Soc. London Ser. A **430** (1990), 439–457.
-- **[Foundational]** D. J. Barsky, G. R. Grimmett, C. M. Newman. *Percolation in half-spaces: equality of critical densities and continuity of the percolation probability.* Probab. Theory Related Fields **90** (1991), 111–148.
-- **[SOTA / Recent]** H. Duminil-Copin, V. Sidoravicius, V. Tassion. *Absence of infinite cluster for critical Bernoulli percolation on slabs.* Comm. Pure Appl. Math. **69** (2016), 1397–1411.
-- **[SOTA / Recent]** H. Duminil-Copin, V. Tassion. *A new proof of the sharpness of the phase transition for Bernoulli percolation and the Ising model.* Comm. Math. Phys. **343** (2016), 725–745.
+- **[Foundational]** H. Kesten. *The critical probability of bond percolation on the square lattice equals 1/2.* Comm. Math. Phys. **74** (1980), 41–59. [DOI](https://doi.org/10.1007/bf01197577)
+- **[Foundational]** M. Aizenman, D. J. Barsky. *Sharpness of the phase transition in percolation models.* Comm. Math. Phys. **108** (1987), 489–526. [DOI](https://doi.org/10.1007/bf01212322)
+- **[Foundational]** M. Aizenman, H. Kesten, C. M. Newman. *Uniqueness of the infinite cluster and continuity of connectivity functions for short and long range percolation.* Comm. Math. Phys. **111** (1987), 505–531. [DOI](https://doi.org/10.1007/bf01219071)
+- **[Foundational]** R. M. Burton, M. Keane. *Density and uniqueness in percolation.* Comm. Math. Phys. **121** (1989), 501–505. [DOI](https://doi.org/10.1007/bf01217735)
+- **[Foundational]** T. Hara, G. Slade. *Mean-field critical behaviour for percolation in high dimensions.* Comm. Math. Phys. **128** (1990), 333–391. [DOI](https://doi.org/10.1007/bf02108785)
+- **[Foundational]** G. Grimmett, J. Marstrand. *The supercritical phase of percolation is well behaved.* Proc. Roy. Soc. London Ser. A **430** (1990), 439–457. [DOI](https://doi.org/10.1098/rspa.1990.0100)
+- **[Foundational]** D. J. Barsky, G. R. Grimmett, C. M. Newman. *Percolation in half-spaces: equality of critical densities and continuity of the percolation probability.* Probab. Theory Related Fields **90** (1991), 111–148. [DOI](https://doi.org/10.1007/bf01321136)
+- **[SOTA / Recent]** H. Duminil-Copin, V. Sidoravicius, V. Tassion. *Absence of infinite cluster for critical Bernoulli percolation on slabs.* Comm. Pure Appl. Math. **69** (2016), 1397–1411. [DOI](https://doi.org/10.1002/cpa.21641)
+- **[SOTA / Recent]** H. Duminil-Copin, V. Tassion. *A new proof of the sharpness of the phase transition for Bernoulli percolation and the Ising model.* Comm. Math. Phys. **343** (2016), 725–745. [DOI](https://doi.org/10.1007/s00220-015-2480-z)
 - **[SOTA / Recent]** R. Fitzner, R. van der Hofstad. *Mean-field behavior for nearest-neighbor percolation in $d>10$.* Electron. J. Probab. **22** (2017), paper 43.
-- **[SOTA / Recent]** T. Hutchcroft. *Critical percolation on any quasi-transitive graph of exponential growth has no infinite clusters.* C. R. Math. Acad. Sci. Paris **354** (2016), 944–947.
-- **[SOTA / Recent]** R. Cerf. *A lower bound on the two-arms exponent for critical percolation on the lattice.* Ann. Probab. **43** (2015), 2458–2480.
-- **[SOTA / Recent]** G. Kozma, A. Nachmias. *Arm exponents in high dimensional percolation.* J. Amer. Math. Soc. **24** (2011), 375–409.
-- **[SOTA / Recent]** M. Aizenman, H. Duminil-Copin, V. Sidoravicius. *Random currents and continuity of Ising model's spontaneous magnetization.* Comm. Math. Phys. **334** (2015), 719–742.
-- **[SOTA / Recent]** J. Wang, Z. Zhou, W. Zhang, T. M. Garoni, Y. Deng. *Bond and site percolation in three dimensions.* Phys. Rev. E **87** (2013), 052107.
-- **[Survey]** G. Grimmett. *Percolation*, 2nd ed. Grundlehren der mathematischen Wissenschaften 321, Springer, 1999.
-- **[Survey]** H. Duminil-Copin. *Sixty years of percolation.* Proceedings of the International Congress of Mathematicians (Rio de Janeiro, 2018), Vol. IV, 2829–2856.
-- **[Survey]** M. Heydenreich, R. van der Hofstad. *Progress in High-Dimensional Percolation and Random Graphs.* CRM Short Courses, Springer, 2017.
+- **[SOTA / Recent]** T. Hutchcroft. *Critical percolation on any quasi-transitive graph of exponential growth has no infinite clusters.* C. R. Math. Acad. Sci. Paris **354** (2016), 944–947. [DOI](https://doi.org/10.1016/j.crma.2016.07.013)
+- **[SOTA / Recent]** R. Cerf. *A lower bound on the two-arms exponent for critical percolation on the lattice.* Ann. Probab. **43** (2015), 2458–2480. [DOI](https://doi.org/10.1214/14-aop940)
+- **[SOTA / Recent]** G. Kozma, A. Nachmias. *Arm exponents in high dimensional percolation.* J. Amer. Math. Soc. **24** (2011), 375–409. [DOI](https://doi.org/10.1090/s0894-0347-2010-00684-4)
+- **[SOTA / Recent]** M. Aizenman, H. Duminil-Copin, V. Sidoravicius. *Random currents and continuity of Ising model's spontaneous magnetization.* Comm. Math. Phys. **334** (2015), 719–742. [DOI](https://doi.org/10.1007/s00220-014-2093-y)
+- **[SOTA / Recent]** J. Wang, Z. Zhou, W. Zhang, T. M. Garoni, Y. Deng. *Bond and site percolation in three dimensions.* Phys. Rev. E **87** (2013), 052107. [DOI](https://doi.org/10.1103/physreve.87.052107)
+- **[Survey]** G. Grimmett. *Percolation*, 2nd ed. Grundlehren der mathematischen Wissenschaften 321, Springer, 1999. [DOI](https://doi.org/10.1007/978-3-662-03981-6)
+- **[Survey]** H. Duminil-Copin. *Sixty years of percolation.* Proceedings of the International Congress of Mathematicians (Rio de Janeiro, 2018), Vol. IV, 2829–2856. [DOI](https://doi.org/10.1142/9789813272880_0162)
+- **[Survey]** M. Heydenreich, R. van der Hofstad. *Progress in High-Dimensional Percolation and Random Graphs.* CRM Short Courses, Springer, 2017. [DOI](https://doi.org/10.1007/978-3-319-62473-0)
+- **[SOTA]** Daniel Contreras, Sébastien Martineau, Vincent Tassion. *Supercritical percolation on graphs of polynomial growth.* 2024. — [DOI](https://doi.org/10.1215/00127094-2023-0032)
+- **[SOTA]** Johannes Bäumler, Noam Berger. *Isoperimetric lower bounds for critical exponents for long-range percolation.* 2024. — [DOI](https://doi.org/10.1214/22-aihp1342)
 
 ## 10. Worked Example / Concrete Special Case
 

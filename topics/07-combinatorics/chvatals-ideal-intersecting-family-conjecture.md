@@ -4,10 +4,11 @@ title: "Chvátal's Conjecture on Intersecting Families in Ideals"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Chvátal's Conjecture on Intersecting Families in Ideals
@@ -89,13 +90,15 @@ The exact barrier is a **transfer principle**: given an arbitrary ideal $\mathca
 (b) a direct injection $\psi : \mathcal{G} \hookrightarrow \mathcal{F}(x)$ for some $x$.
 Existence of (b) is exactly the conjecture; the pairing argument delivers only $\psi : \mathcal{G} \hookrightarrow \mathcal{F} \setminus \mathcal{G}$. Closing the gap means replacing the *global* pairing (which knows nothing about any element $x$) by a *localised* injection into a single star. No current technique selects the correct $x$ from $\mathcal{F}$ without a symmetry assumption.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Correlation-inequality programme.** Following Friedgut–Kahn–Kalai–Keller, groups at the Hebrew University, Bar-Ilan and Rutgers pursue conditional Harris–Kleitman inequalities strong enough to imply the conjecture, and search for the minimal correlation statement that is both true and sufficient.
 - **Biased-measure attack.** Proving the $\mu_p$ version for all $p \le 1/2$ and all ideals would imply the counting case at $p=1/2$; partial ranges of $p$ are known, and extending the range is an active target. *(frontier — verify)*
 - **Junta / spread approximation.** Keller, Lifshitz and collaborators' spread-approximation framework has resolved several long-standing intersection problems in the non-uniform setting; applying it to ideals of bounded rank (rank $4$, $5$) is the most concrete near-term goal. *(frontier — verify)*
 - **Computational search.** SAT/ILP encodings of "ideal $\mathcal{F}$ on $[n]$ with $\nu(\mathcal{F}) > \Delta(\mathcal{F})$" have been run for $n \le 7$–$8$ with structural symmetry breaking; no counterexample. Full enumeration is blocked by the Dedekind numbers ($D(8) \approx 5.6 \times 10^{22}$). *(frontier — verify)*
 - **Variants.** $t$-intersecting, cross-intersecting and matroid-restricted versions (Borg's line) continue to produce theorems; the $t \ge 2$ analogues are known to require extra hypotheses.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hurlbert (2026) on *A Survey of the Holroyd-Talbot Conjecture* ([DOI](https://doi.org/10.1007/978-3-032-18810-6_10)).
 
 ## 8. Future Work
 
@@ -108,8 +111,8 @@ Existence of (b) is exactly the conjecture; the pairing argument delivers only $
 
 ## 9. Key References
 
-- **[Foundational]** V. Chvátal. *Intersecting families of edges in hypergraphs having the hereditary property.* In: Hypergraph Seminar (Ohio State University, 1972), Lecture Notes in Mathematics 411, Springer, 1974, pp. 61–66.
-- **[Foundational]** D. J. Kleitman, T. L. Magnanti. *On the number of latent subsets of intersecting collections.* Journal of Combinatorial Theory, Series A 16 (1974), 215–220.
+- **[Foundational]** V. Chvátal. *Intersecting families of edges in hypergraphs having the hereditary property.* In: Hypergraph Seminar (Ohio State University, 1972), Lecture Notes in Mathematics 411, Springer, 1974, pp. 61–66. [DOI](https://doi.org/10.1007/bfb0066179)
+- **[Foundational]** D. J. Kleitman, T. L. Magnanti. *On the number of latent subsets of intersecting collections.* Journal of Combinatorial Theory, Series A 16 (1974), 215–220. [DOI](https://doi.org/10.1016/0097-3165(74)90046-6)
 - **[Foundational]** F. Sterboul. *Sur une conjecture de V. Chvátal.* In: Hypergraph Seminar, Lecture Notes in Mathematics 411, Springer, 1974, pp. 152–164.
 - **[Foundational]** J. Schönheim. *Hereditary systems and Chvátal's conjecture.* Proceedings of the Fifth British Combinatorial Conference (Aberdeen, 1975), Congressus Numerantium XV, pp. 537–539.
 - **[Foundational]** C. Berge. *A theorem related to the Chvátal conjecture.* Proceedings of the Fifth British Combinatorial Conference (Aberdeen, 1975), pp. 35–40.
@@ -118,9 +121,10 @@ Existence of (b) is exactly the conjecture; the pairing argument delivers only $
 - **[SOTA / Recent]** P. Borg. *Extremal $t$-intersecting sub-families of hereditary families.* Journal of the London Mathematical Society 79 (2009), 167–185.
 - **[Survey]** P. Borg. *Intersecting families of sets and permutations: a survey.* In: Advances in Mathematics Research (ed. A. R. Baswell), Nova Science Publishers, 2011.
 - **[Survey]** P. Frankl. *The shifting technique in extremal set theory.* In: Surveys in Combinatorics 1987, London Mathematical Society Lecture Note Series 123, Cambridge University Press, 1987, pp. 81–110.
-- **[Textbook]** I. Anderson. *Combinatorics of Finite Sets.* Oxford University Press, 1987.
-- **[Textbook]** P. Frankl, N. Tokushige. *Extremal Problems for Finite Sets.* Student Mathematical Library 86, American Mathematical Society, 2018.
-- **[Classical]** P. Erdős, C. Ko, R. Rado. *Intersection theorems for systems of finite sets.* Quarterly Journal of Mathematics, Oxford Series (2) 12 (1961), 313–320.
+- **[Textbook]** I. Anderson. *Combinatorics of Finite Sets.* Oxford University Press, 1987. [DOI](https://doi.org/10.1080/00029890.1989.11972223)
+- **[Textbook]** P. Frankl, N. Tokushige. *Extremal Problems for Finite Sets.* Student Mathematical Library 86, American Mathematical Society, 2018. [DOI](https://doi.org/10.1090/stml/086)
+- **[Classical]** P. Erdős, C. Ko, R. Rado. *Intersection theorems for systems of finite sets.* Quarterly Journal of Mathematics, Oxford Series (2) 12 (1961), 313–320. [DOI](https://doi.org/10.1093/qmath/12.1.313)
+- **[SOTA]** Glenn H. Hurlbert. *A Survey of the Holroyd-Talbot Conjecture.* 2026. — [DOI](https://doi.org/10.1007/978-3-032-18810-6_10)
 
 ## 10. Worked Example / Concrete Special Case
 

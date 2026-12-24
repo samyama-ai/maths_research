@@ -4,10 +4,11 @@ title: "Nernst Planck Navier Stokes"
 topic: 06-pdes
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Global Regularity for the Nernst–Planck–Navier–Stokes System
@@ -100,13 +101,15 @@ Conjectured: the same with $\delta = \infty$.
 
 The precise missing step is an a priori bound, uniform on $[0,T]$, for a *critical* quantity — e.g. $\|c_i\|_{L^\infty_t L^{3}_x}$ or $\|\nabla\Phi\|_{L^\infty_t L^3_x}$ — in terms of the energy alone. Equivalently: rule out a self-similar concentration of charge, $c(x,t) \approx (T-t)^{-1} C\!\big((T-t)^{-1/2}x\big)$, in which the Lorentz force reinforces a converging jet. Even a Ladyzhenskaya–Prodi–Serrin criterion tailored to charge (blow-up requires $\int_0^T \|\rho\|_{L^q}^s dt = \infty$ with $2/s+3/q=2$) has not been shown to be *sufficient*, because $u$ and $c$ can each be regularized only using control of the other.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Princeton / Temple (Constantin, Ignatova, and collaborators).** Nonequilibrium steady states, their bifurcation and stability under increasing applied voltage; nonlinear boundary conditions modeling electrode kinetics (Butler–Volmer type). Analyticity radii for NPNS in the fluid-coupled regime.
 - **Singular limits.** Making the electroneutral limit rigorous *up to the boundary* — matching the interior electroneutrality theorem to a Debye-layer expansion — is the most active analytic front. Uniform-in-$\varepsilon$ estimates for the space-charge layer at limiting current remain out of reach *(frontier — verify)*.
 - **Electroconvective instability.** Rigorous instability proofs for the Rubinstein–Zaltzman mechanism: linear instability of the 1D steady state has been analyzed numerically and asymptotically; a fully nonlinear bifurcation theorem is claimed in preprint form *(frontier — verify)*.
 - **Variational / gradient-flow structure.** Treating NPNS as a coupled Wasserstein–$L^2$ gradient flow, giving JKO-type schemes and structure-preserving numerics; connections to the Onsager framework.
 - **Related simplified models.** The 2D electroconvection model of Constantin–Elgindi–Ignatova–Vicol, Nernst–Planck–Darcy, and Nernst–Planck–Euler serve as test beds for 3D techniques.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lee (2025) on *Stability of Weak Electrokinetic Flow* ([DOI](https://doi.org/10.1007/s00021-025-00918-2)).
 
 ## 8. Future Work
 
@@ -118,18 +121,19 @@ The precise missing step is an a priori bound, uniform on $[0,T]$, for a *critic
 
 ## 9. Key References
 
-- **[Foundational]** I. Rubinstein. *Electro-Diffusion of Ions.* SIAM Studies in Applied Mathematics, 1990.
-- **[Foundational]** R. F. Probstein. *Physicochemical Hydrodynamics: An Introduction.* 2nd ed., Wiley, 1994.
-- **[Foundational]** M. Schmuck. *Analysis of the Navier–Stokes–Nernst–Planck–Poisson system.* Mathematical Models and Methods in Applied Sciences 19 (2009), 993–1015.
-- **[Foundational]** D. Bothe, A. Fischer, J. Saal. *Global well-posedness and stability of electrokinetic flows.* SIAM Journal on Mathematical Analysis 46 (2014), 1263–1316.
-- **[SOTA]** P. Constantin, M. Ignatova. *On the Nernst–Planck–Navier–Stokes system.* Archive for Rational Mechanics and Analysis 232 (2019), 1379–1428.
-- **[SOTA]** P. Constantin, M. Ignatova, F.-N. Lee. *Nernst–Planck–Navier–Stokes systems far from equilibrium.* Archive for Rational Mechanics and Analysis 240 (2021), 1147–1168.
-- **[SOTA]** P. Constantin, M. Ignatova, F.-N. Lee. *Interior electroneutrality in Nernst–Planck–Navier–Stokes systems.* Archive for Rational Mechanics and Analysis 242 (2021), 1091–1118.
-- **[SOTA]** M. Ignatova, J. Shu. *Global solutions of the Nernst–Planck–Euler equations.* SIAM Journal on Mathematical Analysis 53 (2021).
-- **[SOTA]** M. Ignatova, J. Shu. *Global smooth solutions of the Nernst–Planck–Darcy system.* Journal of Mathematical Fluid Mechanics 24 (2022).
+- **[Foundational]** I. Rubinstein. *Electro-Diffusion of Ions.* SIAM Studies in Applied Mathematics, 1990. [DOI](https://doi.org/10.1137/1.9781611970814)
+- **[Foundational]** R. F. Probstein. *Physicochemical Hydrodynamics: An Introduction.* 2nd ed., Wiley, 1994. [DOI](https://doi.org/10.1002/0471725137)
+- **[Foundational]** M. Schmuck. *Analysis of the Navier–Stokes–Nernst–Planck–Poisson system.* Mathematical Models and Methods in Applied Sciences 19 (2009), 993–1015. [DOI](https://doi.org/10.1142/s0218202509003693)
+- **[Foundational]** D. Bothe, A. Fischer, J. Saal. *Global well-posedness and stability of electrokinetic flows.* SIAM Journal on Mathematical Analysis 46 (2014), 1263–1316. [DOI](https://doi.org/10.1137/120880926)
+- **[SOTA]** P. Constantin, M. Ignatova. *On the Nernst–Planck–Navier–Stokes system.* Archive for Rational Mechanics and Analysis 232 (2019), 1379–1428. [DOI](https://doi.org/10.1007/s00205-018-01345-6)
+- **[SOTA]** P. Constantin, M. Ignatova, F.-N. Lee. *Nernst–Planck–Navier–Stokes systems far from equilibrium.* Archive for Rational Mechanics and Analysis 240 (2021), 1147–1168. [DOI](https://doi.org/10.1007/s00205-021-01630-x)
+- **[SOTA]** P. Constantin, M. Ignatova, F.-N. Lee. *Interior electroneutrality in Nernst–Planck–Navier–Stokes systems.* Archive for Rational Mechanics and Analysis 242 (2021), 1091–1118. [DOI](https://doi.org/10.1007/s00205-021-01700-0)
+- **[SOTA]** M. Ignatova, J. Shu. *Global solutions of the Nernst–Planck–Euler equations.* SIAM Journal on Mathematical Analysis 53 (2021). [DOI](https://doi.org/10.1137/21m1390864)
+- **[SOTA]** M. Ignatova, J. Shu. *Global smooth solutions of the Nernst–Planck–Darcy system.* Journal of Mathematical Fluid Mechanics 24 (2022). [DOI](https://doi.org/10.1007/s00021-022-00666-7)
 - **[Physics / Instability]** I. Rubinstein, B. Zaltzman. *Electro-osmotically induced convection at a permselective membrane.* Physical Review E 62 (2000), 2238–2251.
-- **[Physics / Instability]** B. Zaltzman, I. Rubinstein. *Electro-osmotic slip and electroconvective instability.* Journal of Fluid Mechanics 579 (2007), 173–226.
-- **[Survey]** P. Constantin, M. Elgindi, M. Ignatova, V. Vicol. *On some electroconvection models.* Journal of Nonlinear Science 27 (2017), 197–211.
+- **[Physics / Instability]** B. Zaltzman, I. Rubinstein. *Electro-osmotic slip and electroconvective instability.* Journal of Fluid Mechanics 579 (2007), 173–226. [DOI](https://doi.org/10.1017/s0022112007004880)
+- **[Survey]** P. Constantin, M. Elgindi, M. Ignatova, V. Vicol. *On some electroconvection models.* Journal of Nonlinear Science 27 (2017), 197–211. [DOI](https://doi.org/10.1007/s00332-016-9329-2)
+- **[SOTA]** Fizay-Noah Lee. *Stability of Weak Electrokinetic Flow.* 2025. — [DOI](https://doi.org/10.1007/s00021-025-00918-2)
 
 ## 10. Worked Example / Concrete Special Case
 

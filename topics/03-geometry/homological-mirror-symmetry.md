@@ -4,10 +4,11 @@ title: "Homological Mirror Symmetry"
 topic: 03-geometry
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Homological Mirror Symmetry
@@ -93,13 +94,15 @@ Missing: a *construction*, not a verification. One wants a functor
 $$\Phi:\mathcal{F}(X,\omega)\longrightarrow D^b\mathrm{Coh}(\check X),\qquad \check X:=\text{family Floer / Gross–Siebert mirror of }(X,\omega),$$
 defined for every Calabi–Yau $X$ with a suitable degeneration, together with a proof that $\Phi$ is an equivalence by a general argument (deformation to the normal cone of the large-volume limit, plus a formality/rigidity statement). The concrete step is: prove that the family Floer mirror of Fukaya (rigid analytic, no corrections proved to converge in general) coincides with the Gross–Siebert mirror, and that Lagrangian sections generate. Also missing: HMS for non-generic Kähler parameters (Sheridan–Smith need genericity), and for singular / non-simply-connected degenerations.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Sectorial / descent methods.** Ganatra–Pardon–Shende's sectorial covers reduce wrapped HMS to local models; ongoing work extends descent to *compact* Fukaya categories via Lagrangian skeleta. Groups: Stanford, Berkeley/IMJ (Shende, Nadler).
 - **Gross–Siebert intrinsic mirror symmetry.** Mirror algebras from punctured log Gromov–Witten invariants; the current program aims to lift the ring isomorphism to a categorical equivalence *(frontier — verify)*.
 - **Family Floer.** Abouzaid's rigid-analytic mirror functor is being pushed past the torus-fibration-without-singularities case; the singular-fiber wall-crossing is the live obstruction.
 - **Homological mirror symmetry for symplectic manifolds without CY structure**: monotone/Fano settings, quantum cohomology and Bogomolov–Tian–Todorov-type unobstructedness (Sheridan; Ganatra–Perutz–Sheridan on the categorical enumerative invariants program, which derives Gromov–Witten invariants from a Calabi–Yau $A_\infty$-category).
 - **Institutions.** IHES, Columbia (Abouzaid), Cambridge/Edinburgh (Smith, Sheridan), Stanford, Miami (Katzarkov), IBS-CGP Pohang, Kavli IPMU.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Abouzaid et al. (2024) on *Homological mirror symmetry for hypersurfaces in (ℂ∗)n* ([DOI](https://doi.org/10.2140/gt.2024.28.2825)); and Agananic (2025) on *Knot categorification from mirror symmetry Part II: Lagrangians* ([DOI](https://doi.org/10.4310/atmp.250724215559)).
 
 ## 8. Future Work
 
@@ -126,6 +129,8 @@ defined for every Calabi–Yau $X$ with a suitable degeneration, together with a
 - **[Survey]** K. Hori, S. Katz, A. Klemm, R. Pandharipande, R. Thomas, C. Vafa, R. Vakil, E. Zaslow. *Mirror Symmetry.* Clay Mathematics Monographs 1, AMS, 2003.
 - **[Survey]** D. Auroux. *A Beginner's Introduction to Fukaya Categories.* In: Contact and Symplectic Topology, Bolyai Society Mathematical Studies 26, Springer, 2014, 85–136. [DOI](https://doi.org/10.1007/978-3-319-02036-5_3)
 - **[Survey]** M. Gross. *Tropical Geometry and Mirror Symmetry.* CBMS Regional Conference Series in Mathematics 114, AMS, 2011. [DOI](https://doi.org/10.1090/cbms/114)
+- **[SOTA]** Mohammed Abouzaid, Denis Auroux. *Homological mirror symmetry for hypersurfaces in (ℂ∗)n.* 2024. — [DOI](https://doi.org/10.2140/gt.2024.28.2825)
+- **[SOTA]** Mina Agananic. *Knot categorification from mirror symmetry Part II: Lagrangians.* 2025. — [DOI](https://doi.org/10.4310/atmp.250724215559)
 
 ## 10. Worked Example / Concrete Special Case
 

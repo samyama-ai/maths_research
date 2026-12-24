@@ -4,10 +4,11 @@ title: "Poincare Conjecture"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Poincaré Conjecture
@@ -100,13 +101,15 @@ Precisely: dimension $3$ has no gap. In dimension $4$ the gap is between Freedma
 
 Note the *stable* result is known: Wall (1964) showed any two homotopy $4$-spheres become diffeomorphic after connected-summing with enough copies of $S^2 \times S^2$. The gap is entirely about unstabilized behaviour.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Trisections.** Gay–Kirby's trisection theory gives every closed $4$-manifold a decomposition into three handlebodies; Meier, Zupan, and collaborators use bridge trisections to attack SPC4 by genus. Genus-$3$ classification is the current front line *(frontier — verify)*.
 - **Khovanov skein lasagna modules.** Morrison–Walker–Wedrich's $S_0$ invariant of $4$-manifolds (2022) is the first candidate to detect exotic smooth structures where Seiberg–Witten fails; Ren–Willis (2024) computed it and distinguished exotic $\mathbb{R}^4$-like pairs. Whether it can be nonvanishing on a homotopy $4$-sphere is an active question *(frontier — verify)*.
 - **Computational Andrews–Curtis.** Reinforcement-learning searches (Shehper et al., 2024) trivialized several long-standing Akbulut–Kirby presentations, removing them as SPC4 counterexample candidates.
 - **Ricci flow beyond dimension 3.** Bamler's compactness and partial regularity theory for Ricci flows in higher dimensions (Bamler, *Ann. of Math.* / *Acta*, 2020–23), plus Bamler–Kleiner's proof of the Generalized Smale Conjecture and contractibility of $\mathrm{Diff}(M^3)$ components.
 - **Groups.** IAS/Princeton (Bamler, Kleiner at NYU), UC Berkeley, Stanford (Zupan network at Nebraska), Michigan State (Akbulut lineage), MPIM Bonn.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Муха (2026) on *A Structural and Operator‑Geometric Interpretation of Perelman's Proof of the Poincaré Conjecture within the ZEBTS Framework* ([DOI](https://doi.org/10.5281/zenodo.18833034)); and Li et al. (2026) on *On Kähler Ricci shrinker surfaces* ([DOI](https://doi.org/10.4310/acta.2026.v236.n1.a1)).
 
 ## 8. Future Work
 
@@ -121,15 +124,15 @@ Note the *stable* result is known: Wall (1964) showed any two homotopy $4$-spher
 - **[Foundational]** H. Poincaré. *Cinquième complément à l'Analysis Situs.* Rendiconti del Circolo Matematico di Palermo, 18:45–110, 1904. [DOI](https://doi.org/10.1007/bf03014091)
 - **[Foundational]** J. Milnor. *On manifolds homeomorphic to the 7-sphere.* Annals of Mathematics, 64(2):399–405, 1956. [DOI](https://doi.org/10.2307/1969983)
 - **[Foundational]** S. Smale. *Generalized Poincaré's conjecture in dimensions greater than four.* Annals of Mathematics, 74(2):391–406, 1961.
-- **[Foundational]** M. Kervaire, J. Milnor. *Groups of homotopy spheres: I.* Annals of Mathematics, 77(3):504–537, 1963.
+- **[Foundational]** M. Kervaire, J. Milnor. *Groups of homotopy spheres: I.* Annals of Mathematics, 77(3):504–537, 1963. [DOI](https://doi.org/10.2307/1970128)
 - **[Foundational]** R. S. Hamilton. *Three-manifolds with positive Ricci curvature.* Journal of Differential Geometry, 17(2):255–306, 1982. [DOI](https://doi.org/10.4310/jdg/1214436922)
-- **[Foundational]** M. H. Freedman. *The topology of four-dimensional manifolds.* Journal of Differential Geometry, 17(3):357–453, 1982.
+- **[Foundational]** M. H. Freedman. *The topology of four-dimensional manifolds.* Journal of Differential Geometry, 17(3):357–453, 1982. [DOI](https://doi.org/10.4310/jdg/1214437136)
 - **[Foundational]** W. P. Thurston. *Three-dimensional manifolds, Kleinian groups and hyperbolic geometry.* Bulletin of the AMS, 6(3):357–381, 1982. [DOI](https://doi.org/10.1090/s0273-0979-1982-15003-0)
 - **[SOTA]** G. Perelman. *The entropy formula for the Ricci flow and its geometric applications.* arXiv:math/0211159, 2002.
 - **[SOTA]** G. Perelman. *Ricci flow with surgery on three-manifolds.* arXiv:math/0303109, 2003.
-- **[SOTA]** G. Perelman. *Finite extinction time for the solutions to the Ricci flow on certain three-manifolds.* arXiv:math/0307245, 2003.
+- **[SOTA]** G. Perelman. *Finite extinction time for the solutions to the Ricci flow on certain three-manifolds.* arXiv:math/0307245, 2003. [DOI](https://doi.org/10.3731/topologica.1.005)
 - **[Verification]** J. Morgan, G. Tian. *Ricci Flow and the Poincaré Conjecture.* Clay Mathematics Monographs, vol. 3, AMS, 2007. [DOI](https://doi.org/10.1007/bf02986174)
-- **[Verification]** B. Kleiner, J. Lott. *Notes on Perelman's papers.* Geometry & Topology, 12(5):2587–2855, 2008.
+- **[Verification]** B. Kleiner, J. Lott. *Notes on Perelman's papers.* Geometry & Topology, 12(5):2587–2855, 2008. [DOI](https://doi.org/10.2140/gt.2008.12.2587)
 - **[Verification]** H.-D. Cao, X.-P. Zhu. *A complete proof of the Poincaré and geometrization conjectures.* Asian Journal of Mathematics, 10(2):165–492, 2006.
 - **[SPC4]** S. Akbulut. *Cappell–Shaneson homotopy spheres are standard.* Annals of Mathematics, 171(3):2171–2175, 2010. [DOI](https://doi.org/10.4007/annals.2010.171.2171)
 - **[SPC4]** R. E. Gompf. *More Cappell–Shaneson spheres are standard.* Algebraic & Geometric Topology, 10(3):1665–1681, 2010. [DOI](https://doi.org/10.2140/agt.2010.10.1665)
@@ -138,6 +141,8 @@ Note the *stable* result is known: Wall (1964) showed any two homotopy $4$-spher
 - **[Recent]** R. Bamler. *Compactness theory of the space of super Ricci flows.* Inventiones Mathematicae, 233:1121–1277, 2023. [DOI](https://doi.org/10.1007/s00222-023-01196-3)
 - **[Survey]** J. Milnor. *Towards the Poincaré Conjecture and the classification of 3-manifolds.* Notices of the AMS, 50(10):1226–1233, 2003.
 - **[Survey]** R. Kirby (ed.). *Problems in Low-Dimensional Topology.* AMS/IP Studies in Advanced Mathematics, 1997. [DOI](https://doi.org/10.1090/amsip/002.2/02)
+- **[SOTA]** Анатолий Григорьевич Муха. *A Structural and Operator‑Geometric Interpretation of Perelman's Proof of the Poincaré Conjecture within the ZEBTS Framework.* 2026. — [DOI](https://doi.org/10.5281/zenodo.18833034)
+- **[SOTA]** Yu Li, Bing Wang. *On Kähler Ricci shrinker surfaces.* 2026. — [DOI](https://doi.org/10.4310/acta.2026.v236.n1.a1)
 
 ## 10. Worked Example / Concrete Special Case
 

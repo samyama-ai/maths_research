@@ -4,10 +4,11 @@ title: "Kerov's Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kerov's Conjecture
@@ -78,13 +79,15 @@ Missing: nonnegativity of the **intermediate** $\gamma$-degrees for general $k$.
 $$[\,R_{s_2+1}R_{s_3+1}\cdots\,]\;\Sigma^{(\alpha)}_k \;=\; \sum_{f\in \mathcal{F}_{k;\mathbf{s}}}\gamma^{\eta(f)} .$$
 At $\gamma=0$ this must specialize to the DFŚ factorization count. Finding $\eta$ — an integer statistic on non-orientable maps that both refines the DFŚ model and cancels the alternating signs — is the single step to be crossed.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Dołęga (IMPAN Warsaw) and Féray (CNRS / IECL Nancy)** continue the "structure constants of Jack characters" program: proving polynomiality and positivity statements about products $\Sigma^{(\alpha)}_\mu \Sigma^{(\alpha)}_\nu$ as a route to the coefficient positivity.
 - **Śniady (IMPAN)** pursues the maps-on-surfaces model, with the measure of non-orientability as the candidate statistic $\eta$; partial results cover the top two $\gamma$-degrees *(frontier — verify current depth)*.
 - **Chapuy, Dołęga and collaborators** connect the problem to the $b$-deformed Goulden–Jackson matching–Jack conjecture and to $b$-deformed KP/BKP hierarchies; the tau-function viewpoint produces new polynomiality proofs and is currently the most active technique *(frontier — verify)*.
 - **Ben Dali (Nancy / Warsaw)** has developed positivity results for Jack cumulants and for the "$b$-positivity" of certain Jack expansions, which specialize to new families of Kerov–Lassalle coefficients *(frontier — verify scope)*.
 - Computational work extends verification tables and searches for a counterexample at moderate $k$; none has surfaced.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cuenca et al. (2026) on *Universality of global asymptotics of Jack-deformed random Young diagrams at varying temperatures* ([DOI](https://doi.org/10.1214/25-aop1769)); and Dali et al. (2026) on *Macdonald characters from a new formula for Macdonald polynomials* ([DOI](https://doi.org/10.1007/s00029-026-01201-6)).
 
 ## 8. Future Work
 
@@ -97,7 +100,7 @@ At $\gamma=0$ this must specialize to the DFŚ factorization count. Finding $\et
 ## 9. Key References
 
 - **[Foundational]** Biane, P. *Representations of symmetric groups and free probability.* Advances in Mathematics 138 (1998), 126–181. [DOI](https://doi.org/10.1006/aima.1998.1745)
-- **[Foundational]** Biane, P. *Characters of symmetric groups and free cumulants.* In: Asymptotic Combinatorics with Applications to Mathematical Physics, Lecture Notes in Mathematics 1815, Springer, 2003, 185–200.
+- **[Foundational]** Biane, P. *Characters of symmetric groups and free cumulants.* In: Asymptotic Combinatorics with Applications to Mathematical Physics, Lecture Notes in Mathematics 1815, Springer, 2003, 185–200. [DOI](https://doi.org/10.1007/3-540-44890-x_8)
 - **[Foundational]** Kerov, S. V. *Asymptotic Representation Theory of the Symmetric Group and its Applications in Analysis.* Translations of Mathematical Monographs 219, American Mathematical Society, 2003. [DOI](https://doi.org/10.1090/mmono/219)
 - **[Foundational]** Kerov, S. V. *Anisotropic Young diagrams and symmetric functions.* Functional Analysis and Its Applications 34 (2000), 41–51. [DOI](https://doi.org/10.1007/bf02467066)
 - **[SOTA]** Féray, V. *Combinatorial interpretation and positivity of Kerov's character polynomials.* Journal of Algebraic Combinatorics 29 (2009), 473–507. [DOI](https://doi.org/10.46298/dmtcs.3629)
@@ -109,6 +112,8 @@ At $\gamma=0$ this must specialize to the DFŚ factorization count. Finding $\et
 - **[Related]** Goulden, I. P., Rattan, A. *An explicit form for Kerov's character polynomials: three operators approach.* Transactions of the American Mathematical Society 359 (2007), 3669–3685.
 - **[Related]** Rattan, A., Śniady, P. *Upper bound on the characters of the symmetric groups for balanced Young diagrams and a generalized Frobenius formula.* Advances in Mathematics 218 (2008), 673–695. [DOI](https://doi.org/10.1016/j.aim.2008.01.008)
 - **[Survey]** Féray, V., Śniady, P. *Asymptotics of characters of symmetric groups related to Stanley character formula.* Annals of Mathematics 173 (2011), 887–906. [DOI](https://doi.org/10.4007/annals.2011.173.2.6)
+- **[SOTA]** Cesar Cuenca, Maciej Dołęga, Alexander Moll. *Universality of global asymptotics of Jack-deformed random Young diagrams at varying temperatures.* 2026. — [DOI](https://doi.org/10.1214/25-aop1769)
+- **[SOTA]** Houcine Ben Dali, Michele D’Adderio. *Macdonald characters from a new formula for Macdonald polynomials.* 2026. — [DOI](https://doi.org/10.1007/s00029-026-01201-6)
 
 ## 10. Worked Example / Concrete Special Case
 

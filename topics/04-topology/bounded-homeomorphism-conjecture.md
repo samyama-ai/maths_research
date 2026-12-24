@@ -4,10 +4,11 @@ title: "Bounded Homeomorphism Conjecture for Open Manifolds"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bounded Homeomorphism Conjecture for Open Manifolds
@@ -91,13 +92,15 @@ The gap is one implication:
 $$\text{bounded geometry} + \text{uniform contractibility} \ \Longrightarrow\ ?\ \text{a coarse decomposition sufficient for descent.}$$
 There is no candidate proof of this implication, and no counterexample. Concretely: a uniformly contractible bounded-geometry manifold whose underlying discrete model coarsely contains an expander would be the natural test case — it is not known whether one exists, since expanders are not coarsely embeddable in Hilbert space but might still fail to be uniformly contractible in any thickening. Resolving that existence question would likely settle (BHC) one way or the other.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Decomposition complexity.** Extending Guentner–Tessera–Yu from *stable* rigidity ($\times \mathbb{R}^k$) to genuine bounded rigidity; the obstruction lives in a $\varprojlim^1$-type term and is the focus of work in the Vanderbilt/Texas A&M coarse-geometry school. *(frontier — verify)*
 - **Coarse assembly beyond expanders.** Isolating which failures of coarse Baum–Connes transfer to $L$-theory. $L$-theory has 4-periodicity and no analogue of the Kazhdan-property obstruction, so (BHC) may survive where coarse Baum–Connes dies. Several groups treat this as the most likely route to a positive answer for bounded geometry. *(frontier — verify)*
 - **Farrell–Jones-driven inputs.** Bartels–Lück–Reich-style controlled algebra continues to feed new group classes (mapping class groups, $\mathrm{GL}_n(\mathbb{Z})$, lattices) into the $X = E\Gamma$ case.
 - **Low dimensions.** $n = 4$ remains untouched: no bounded surgery, and Freedman-style disc embedding does not exist in the controlled setting.
 - **Refined DFW examples.** Follow-ups to the 2020 Cambridge J. Math. paper aim to quantify how badly bounded geometry must fail — how much local dimension growth is needed for flexibility.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Guentner et al. (2024) on *Dynamical complexity and controlled operator K-Theory* ([DOI](https://doi.org/10.24033/ast.1224)).
 
 ## 8. Future Work
 
@@ -111,19 +114,20 @@ There is no candidate proof of this implication, and no counterexample. Concrete
 
 - **[Foundational]** L. C. Siebenmann. *The Obstruction to Finding a Boundary for an Open Manifold of Dimension Greater than Five.* Ph.D. thesis, Princeton University, 1965.
 - **[Foundational]** E. K. Pedersen, C. Weibel. *A nonconnective delooping of algebraic K-theory.* In *Algebraic and Geometric Topology*, Springer Lecture Notes in Mathematics 1126, 1985.
-- **[Foundational]** S. Ferry, E. K. Pedersen. *Epsilon surgery theory.* In *Novikov Conjectures, Index Theorems and Rigidity*, Vol. 2, LMS Lecture Note Series 227, Cambridge Univ. Press, 1995.
-- **[Foundational]** F. Quinn. *Ends of maps, I.* Annals of Mathematics 110 (1979), 275–331.
+- **[Foundational]** S. Ferry, E. K. Pedersen. *Epsilon surgery theory.* In *Novikov Conjectures, Index Theorems and Rigidity*, Vol. 2, LMS Lecture Note Series 227, Cambridge Univ. Press, 1995. [DOI](https://doi.org/10.1017/cbo9780511629365.007)
+- **[Foundational]** F. Quinn. *Ends of maps, I.* Annals of Mathematics 110 (1979), 275–331. [DOI](https://doi.org/10.2307/1971262)
 - **[Survey]** J. Roe. *Index Theory, Coarse Geometry, and Topology of Manifolds.* CBMS Regional Conference Series 90, AMS, 1996.
-- **[Survey]** S. Ferry, S. Weinberger. *A coarse approach to the Novikov conjecture.* In *Novikov Conjectures, Index Theorems and Rigidity*, Vol. 1, LMS Lecture Note Series 226, 1995.
-- **[Counterexample]** A. N. Dranishnikov, S. Ferry, S. Weinberger. *Large Riemannian manifolds which are flexible.* Annals of Mathematics 157 (2003), 919–938.
-- **[Counterexample]** A. N. Dranishnikov, S. Ferry, S. Weinberger. *An infinite-dimensional phenomenon in finite-dimensional metric topology.* Cambridge Journal of Mathematics 8 (2020), 95–147.
-- **[SOTA]** G. Yu. *The Novikov conjecture for groups with finite asymptotic dimension.* Annals of Mathematics 147 (1998), 325–355.
-- **[SOTA]** E. Guentner, R. Tessera, G. Yu. *A notion of geometric complexity and its application to topological rigidity.* Inventiones Mathematicae 189 (2012), 315–357.
-- **[SOTA]** A. Bartels, W. Lück. *The Borel conjecture for hyperbolic and CAT(0)-groups.* Annals of Mathematics 175 (2012), 631–689.
-- **[Related]** N. Higson, V. Lafforgue, G. Skandalis. *Counterexamples to the Baum–Connes conjecture.* GAFA 12 (2002), 330–354.
+- **[Survey]** S. Ferry, S. Weinberger. *A coarse approach to the Novikov conjecture.* In *Novikov Conjectures, Index Theorems and Rigidity*, Vol. 1, LMS Lecture Note Series 226, 1995. [DOI](https://doi.org/10.1017/cbo9780511662676.008)
+- **[Counterexample]** A. N. Dranishnikov, S. Ferry, S. Weinberger. *Large Riemannian manifolds which are flexible.* Annals of Mathematics 157 (2003), 919–938. [DOI](https://doi.org/10.4007/annals.2003.157.919)
+- **[Counterexample]** A. N. Dranishnikov, S. Ferry, S. Weinberger. *An infinite-dimensional phenomenon in finite-dimensional metric topology.* Cambridge Journal of Mathematics 8 (2020), 95–147. [DOI](https://doi.org/10.4310/cjm.2020.v8.n1.a2)
+- **[SOTA]** G. Yu. *The Novikov conjecture for groups with finite asymptotic dimension.* Annals of Mathematics 147 (1998), 325–355. [DOI](https://doi.org/10.2307/121011)
+- **[SOTA]** E. Guentner, R. Tessera, G. Yu. *A notion of geometric complexity and its application to topological rigidity.* Inventiones Mathematicae 189 (2012), 315–357. [DOI](https://doi.org/10.1007/s00222-011-0366-z)
+- **[SOTA]** A. Bartels, W. Lück. *The Borel conjecture for hyperbolic and CAT(0)-groups.* Annals of Mathematics 175 (2012), 631–689. [DOI](https://doi.org/10.4007/annals.2012.175.2.5)
+- **[Related]** N. Higson, V. Lafforgue, G. Skandalis. *Counterexamples to the Baum–Connes conjecture.* GAFA 12 (2002), 330–354. [DOI](https://doi.org/10.1007/s00039-002-8249-5)
 - **[Related]** A. Bartels. *Squeezing and higher algebraic K-theory.* K-Theory 28 (2003), 19–37.
-- **[Related]** A. N. Dranishnikov. *On hypersphericity of manifolds with finite asymptotic dimension.* Transactions of the AMS 355 (2003), 155–167.
+- **[Related]** A. N. Dranishnikov. *On hypersphericity of manifolds with finite asymptotic dimension.* Transactions of the AMS 355 (2003), 155–167. [DOI](https://doi.org/10.1090/s0002-9947-02-03115-x)
 - **[Textbook]** S. Chang, S. Weinberger. *A Course on Surgery Theory.* Annals of Mathematics Studies 211, Princeton University Press, 2021.
+- **[SOTA]** Erik Guentner, Rufus Willett, Guoliang Yu. *Dynamical complexity and controlled operator K-Theory.* 2024. — [DOI](https://doi.org/10.24033/ast.1224)
 
 ## 10. Worked Example / Concrete Special Case
 

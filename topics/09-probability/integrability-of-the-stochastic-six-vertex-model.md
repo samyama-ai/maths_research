@@ -4,10 +4,11 @@ title: "Integrability of the Stochastic Six-Vertex Model"
 topic: 09-probability
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Integrability of the Stochastic Six-Vertex Model
@@ -106,13 +107,15 @@ Proven: one-point (and, via shift-invariance, some multi-point) distributions fo
 
 The precise barrier is the passage from *algebraic* solvability (exact formulas for special data) to *dynamical* solvability (a transition-probability kernel for the limit that can be composed). For TASEP this was crossed by Matetski–Quastel–Remenik's biorthogonal-ensemble kernel and for ASEP by Quastel–Sarkar's coupling plus one-point universality. S6V has neither an established biorthogonal representation for arbitrary data nor a coupling to a solved model uniform in $(b_1,b_2)$ away from the $b_i\to0$ corner.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **MIT / Columbia / Caltech / Institute for Advanced Study.** Borodin, Corwin, Aggarwal, Petrov and collaborators continue the colored-vertex-model program: colored $q$-Whittaker and spin $q$-Whittaker functions, shift-invariance, and Gibbs-property characterizations.
 - **KPZ fixed point route.** Extending Quastel–Sarkar-style arguments from ASEP to parallel-update S6V for general initial data is the main announced target *(frontier — verify)*.
 - **Stationary measures.** Yang–Baxter-based constructions of stationary measures for colored systems on the ring and on the segment (Aggarwal–Nicoletti–Petrov and successors), aiming at open-boundary S6V analogues of the matrix-product ansatz *(frontier — verify)*.
 - **Half-space and Pfaffian structures.** Barraquand, Le Doussal and collaborators push half-space S6V toward general boundary parameters and toward the half-space KPZ fixed point *(frontier — verify)*.
 - **Local statistics and arctic curves.** Aggarwal's classification of translation-invariant Gibbs states is being combined with variational methods to describe the frozen/liquid boundary for non-step boundary conditions.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Aggarwal et al. (2026) on *Scaling limit of the colored ASEP and stochastic six-vertex models* ([DOI](https://doi.org/10.5802/pmihes.33)); and Aggarwal et al. (2025) on *Colored interacting particle systems on the ring: Stationary measures from Yang–Baxter equations* ([DOI](https://doi.org/10.1112/s0010437x25007195)).
 
 ## 8. Future Work
 
@@ -125,22 +128,24 @@ The precise barrier is the passage from *algebraic* solvability (exact formulas 
 
 ## 9. Key References
 
-- **[Foundational]** R. J. Baxter. *Exactly Solved Models in Statistical Mechanics.* Academic Press, 1982.
-- **[Foundational]** L.-H. Gwa, H. Spohn. *Six-vertex model, roughened surfaces, and an asymmetric spin Hamiltonian.* Physical Review Letters 68 (1992), 725–728.
-- **[Foundational]** A. Borodin, I. Corwin, V. Gorin. *Stochastic six-vertex model.* Duke Mathematical Journal 165 (2016), no. 3, 563–624.
-- **[Foundational]** I. Corwin, L. Petrov. *Stochastic higher spin vertex models on the line.* Communications in Mathematical Physics 343 (2016), 651–700.
-- **[SOTA / Recent]** A. Borodin, L. Petrov. *Higher spin six vertex model and symmetric rational functions.* Selecta Mathematica 24 (2018), 751–874.
-- **[SOTA / Recent]** A. Aggarwal. *Convergence of the stochastic six-vertex model to the ASEP.* Mathematical Physics, Analysis and Geometry 20 (2017), no. 2.
+- **[Foundational]** R. J. Baxter. *Exactly Solved Models in Statistical Mechanics.* Academic Press, 1982. [DOI](https://doi.org/10.1088/0031-9112/34/4/045)
+- **[Foundational]** L.-H. Gwa, H. Spohn. *Six-vertex model, roughened surfaces, and an asymmetric spin Hamiltonian.* Physical Review Letters 68 (1992), 725–728. [DOI](https://doi.org/10.1103/physrevlett.68.725)
+- **[Foundational]** A. Borodin, I. Corwin, V. Gorin. *Stochastic six-vertex model.* Duke Mathematical Journal 165 (2016), no. 3, 563–624. [DOI](https://doi.org/10.1215/00127094-3166843)
+- **[Foundational]** I. Corwin, L. Petrov. *Stochastic higher spin vertex models on the line.* Communications in Mathematical Physics 343 (2016), 651–700. [DOI](https://doi.org/10.1007/s00220-015-2479-5)
+- **[SOTA / Recent]** A. Borodin, L. Petrov. *Higher spin six vertex model and symmetric rational functions.* Selecta Mathematica 24 (2018), 751–874. [DOI](https://doi.org/10.1007/s00029-016-0301-7)
+- **[SOTA / Recent]** A. Aggarwal. *Convergence of the stochastic six-vertex model to the ASEP.* Mathematical Physics, Analysis and Geometry 20 (2017), no. 2. [DOI](https://doi.org/10.1007/s11040-016-9235-8)
 - **[SOTA / Recent]** G. Barraquand, A. Borodin, I. Corwin, M. Wheeler. *Stochastic six-vertex model in a half-quadrant and half-line open ASEP.* Duke Mathematical Journal 167 (2018), 2457–2529.
-- **[SOTA / Recent]** A. Aggarwal, A. Borodin. *Phase transitions in the ASEP and stochastic six-vertex model.* Annals of Probability 47 (2019), 613–689.
-- **[SOTA / Recent]** A. Aggarwal. *Limit shapes and local statistics for the stochastic six-vertex model.* Communications in Mathematical Physics 376 (2020), 681–746.
+- **[SOTA / Recent]** A. Aggarwal, A. Borodin. *Phase transitions in the ASEP and stochastic six-vertex model.* Annals of Probability 47 (2019), 613–689. [DOI](https://doi.org/10.1214/17-aop1253)
+- **[SOTA / Recent]** A. Aggarwal. *Limit shapes and local statistics for the stochastic six-vertex model.* Communications in Mathematical Physics 376 (2020), 681–746. [DOI](https://doi.org/10.1007/s00220-019-03643-w)
 - **[SOTA / Recent]** I. Corwin, P. Ghosal, H. Shen, L.-C. Tsai. *Stochastic PDE limit of the six vertex model.* Communications in Mathematical Physics 375 (2020), 1945–2038.
-- **[SOTA / Recent]** A. Borodin, M. Wheeler. *Coloured stochastic vertex models and their spectral theory.* Astérisque 437, Société Mathématique de France, 2022.
-- **[SOTA / Recent]** A. Borodin, V. Gorin, M. Wheeler. *Shift-invariance for vertex models and polymers.* Proceedings of the London Mathematical Society 124 (2022), 182–299.
-- **[SOTA / Recent]** K. Matetski, J. Quastel, D. Remenik. *The KPZ fixed point.* Acta Mathematica 227 (2021), 115–203.
-- **[SOTA / Recent]** J. Quastel, S. Sarkar. *Convergence of exclusion processes and the KPZ equation to the KPZ fixed point.* Journal of the American Mathematical Society 36 (2023), 251–289.
-- **[Survey]** I. Corwin. *The Kardar–Parisi–Zhang equation and universality class.* Random Matrices: Theory and Applications 1 (2012), 1130001.
+- **[SOTA / Recent]** A. Borodin, M. Wheeler. *Coloured stochastic vertex models and their spectral theory.* Astérisque 437, Société Mathématique de France, 2022. [DOI](https://doi.org/10.24033/ast.1180)
+- **[SOTA / Recent]** A. Borodin, V. Gorin, M. Wheeler. *Shift-invariance for vertex models and polymers.* Proceedings of the London Mathematical Society 124 (2022), 182–299. [DOI](https://doi.org/10.1112/plms.12427)
+- **[SOTA / Recent]** K. Matetski, J. Quastel, D. Remenik. *The KPZ fixed point.* Acta Mathematica 227 (2021), 115–203. [DOI](https://doi.org/10.4310/acta.2021.v227.n1.a3)
+- **[SOTA / Recent]** J. Quastel, S. Sarkar. *Convergence of exclusion processes and the KPZ equation to the KPZ fixed point.* Journal of the American Mathematical Society 36 (2023), 251–289. [DOI](https://doi.org/10.1090/jams/999)
+- **[Survey]** I. Corwin. *The Kardar–Parisi–Zhang equation and universality class.* Random Matrices: Theory and Applications 1 (2012), 1130001. [DOI](https://doi.org/10.1142/9789814449243_0007)
 - **[Survey]** A. Borodin, V. Gorin. *Lectures on integrable probability.* In *Probability and Statistical Physics in St. Petersburg*, Proc. Sympos. Pure Math. 91, AMS, 2016.
+- **[SOTA]** Amol Aggarwal, Ivan Corwin, Milind Hegde. *Scaling limit of the colored ASEP and stochastic six-vertex models.* 2026. — [DOI](https://doi.org/10.5802/pmihes.33)
+- **[SOTA]** Amol Aggarwal, Matthew Nicoletti, Leonid Petrov. *Colored interacting particle systems on the ring: Stationary measures from Yang–Baxter equations.* 2025. — [DOI](https://doi.org/10.1112/s0010437x25007195)
 
 ## 10. Worked Example / Concrete Special Case
 

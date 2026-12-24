@@ -4,10 +4,11 @@ title: "Longest Common Subsequence Chvatal–Sankoff Constant"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Longest Common Subsequence Chvátal–Sankoff Constant
@@ -97,13 +98,15 @@ Proven: $\gamma_2$ exists and lies in $[0.788071, 0.826280]$; $\gamma_k\sqrt k \
 
 The precise missing step is an **upper bound mechanism that is not a union bound over alignments**. Lower bounds are effectively solved in principle (compute $\mathbb{E}[L_n]/n$ for large $n$); upper bounds require controlling the *entropy of near-optimal alignments*, i.e. showing that the exponentially many alignments achieving $\ge (\gamma+\epsilon)n$ matches are so strongly correlated that their expected count overstates the probability by a factor $e^{\Theta(n)}$. Equivalently: prove a large-deviation rate function $I(\alpha) = \lim -\frac1n \log\mathbb{P}(L_n \ge \alpha n)$ exists and identify its zero. Nothing in the current toolkit produces $I$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Refined automaton bounds.** Extensions of Lueker's power-iteration scheme with wider windows and interval arithmetic, aiming to shave the binary gap below $0.03$. Progress is incremental and compute-bound. *(frontier — verify)*
 - **Combinatorics of periodic words.** The Bukh school (Bukh, Cox, Zhou) continues the "frogs"/periodic-word technique, which converts LCS upper bounds into questions about common subsequences of highly structured words; the same machinery drives progress on twins in words and LCS of random permutations. Active at Carnegie Mellon.
 - **Variance and fluctuation program.** Houdré, Matzinger, Lember and collaborators (Georgia Tech, Tartu) push linear-variance results toward the symmetric uniform case, the sharpest remaining structural target. *(frontier — verify)*
 - **Chilean/Czech line.** Kiwi, Soto, Loebl and coauthors on relations between $\gamma_k$ for several sequences and on monotonicity of $\gamma_k\sqrt k$.
 - **Algorithmic side.** SETH-based conditional lower bounds for LCS computation (Abboud–Backurs–Williams; Bringmann–Künnemann) explain why no subquadratic exact algorithm is expected, which bounds how far exact finite-$n$ computation can be pushed.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Soiffer et al. (2025) on *Improved Lower Bounds on the Expected Length of Longest Common Subsequences* ([DOI](https://doi.org/10.1109/isit63088.2025.11195592)); and Bilardi et al. (2026) on *Computable Bounds and Monte Carlo Estimates of the Expected Edit Distance* ([DOI](https://doi.org/10.3390/info17070685)).
 
 ## 8. Future Work
 
@@ -116,19 +119,21 @@ The precise missing step is an **upper bound mechanism that is not a union bound
 
 ## 9. Key References
 
-- **[Foundational]** V. Chvátal and D. Sankoff. *Longest common subsequences of two random sequences.* Journal of Applied Probability 12(2), 306–315, 1975.
-- **[Foundational]** J. G. Deken. *Some limit results for longest common subsequences.* Discrete Mathematics 26(1), 17–31, 1979.
-- **[Foundational]** J. M. Steele. *Long common subsequences and the proximity of two random strings.* SIAM Journal on Applied Mathematics 42(4), 731–737, 1982.
+- **[Foundational]** V. Chvátal and D. Sankoff. *Longest common subsequences of two random sequences.* Journal of Applied Probability 12(2), 306–315, 1975. [DOI](https://doi.org/10.2307/3212444)
+- **[Foundational]** J. G. Deken. *Some limit results for longest common subsequences.* Discrete Mathematics 26(1), 17–31, 1979. [DOI](https://doi.org/10.1016/0012-365x(79)90057-8)
+- **[Foundational]** J. M. Steele. *Long common subsequences and the proximity of two random strings.* SIAM Journal on Applied Mathematics 42(4), 731–737, 1982. [DOI](https://doi.org/10.1137/0142051)
 - **[Foundational]** D. Sankoff and S. Mainville. *Common subsequences and monotone subsequences.* In *Time Warps, String Edits, and Macromolecules* (D. Sankoff, J. Kruskal, eds.), Addison-Wesley, 1983.
-- **[Key tool]** K. S. Alexander. *The rate of convergence of the mean length of the longest common subsequence.* Annals of Applied Probability 4(4), 1074–1082, 1994.
-- **[SOTA]** G. S. Lueker. *Improved bounds on the average length of longest common subsequences.* Journal of the ACM 56(3), Article 17, 2009.
-- **[SOTA]** M. Kiwi, M. Loebl, J. Matoušek. *Expected length of the longest common subsequence for large alphabets.* Advances in Mathematics 197(2), 480–498, 2005.
-- **[SOTA / Recent]** B. Bukh and C. Cox. *Periodic words, common subsequences and frogs.* Annals of Applied Probability 32(2), 2022.
-- **[Variance]** J. Lember and H. Matzinger. *Standard deviation of the longest common subsequence.* Annals of Probability 37(3), 1192–1235, 2009.
-- **[Bounds, larger $k$]** R. Baeza-Yates, R. Gavaldá, G. Navarro, R. Scheihing. *Bounding the expected length of longest common subsequences and forests.* Theory of Computing Systems 32(4), 435–452, 1999.
+- **[Key tool]** K. S. Alexander. *The rate of convergence of the mean length of the longest common subsequence.* Annals of Applied Probability 4(4), 1074–1082, 1994. [DOI](https://doi.org/10.1214/aoap/1177004903)
+- **[SOTA]** G. S. Lueker. *Improved bounds on the average length of longest common subsequences.* Journal of the ACM 56(3), Article 17, 2009. [DOI](https://doi.org/10.1145/1516512.1516519)
+- **[SOTA]** M. Kiwi, M. Loebl, J. Matoušek. *Expected length of the longest common subsequence for large alphabets.* Advances in Mathematics 197(2), 480–498, 2005. [DOI](https://doi.org/10.1016/j.aim.2004.10.012)
+- **[SOTA / Recent]** B. Bukh and C. Cox. *Periodic words, common subsequences and frogs.* Annals of Applied Probability 32(2), 2022. [DOI](https://doi.org/10.1214/21-aap1709)
+- **[Variance]** J. Lember and H. Matzinger. *Standard deviation of the longest common subsequence.* Annals of Probability 37(3), 1192–1235, 2009. [DOI](https://doi.org/10.1214/08-aop436)
+- **[Bounds, larger $k$]** R. Baeza-Yates, R. Gavaldá, G. Navarro, R. Scheihing. *Bounding the expected length of longest common subsequences and forests.* Theory of Computing Systems 32(4), 435–452, 1999. [DOI](https://doi.org/10.1007/s002240000125)
 - **[Automaton method]** V. Dančík and M. Paterson. *Upper bounds for the expected length of a longest common subsequence of two binary sequences.* Random Structures & Algorithms 6(4), 449–458, 1995.
 - **[Numerics]** J. Boutet de Monvel. *Extensive simulations for longest common subsequences.* European Physical Journal B 7, 293–308, 1999.
 - **[Survey]** M. Kiwi and J. Soto. *On a speculated relation between Chvátal–Sankoff constants of several sequences.* Combinatorics, Probability and Computing 18(4), 517–532, 2009.
+- **[SOTA]** Duncan Soiffer, Andrew Salls, et al.. *Improved Lower Bounds on the Expected Length of Longest Common Subsequences.* 2025. — [DOI](https://doi.org/10.1109/isit63088.2025.11195592)
+- **[SOTA]** Gianfranco Bilardi, Michele Schimd. *Computable Bounds and Monte Carlo Estimates of the Expected Edit Distance.* 2026. — [DOI](https://doi.org/10.3390/info17070685)
 
 ## 10. Worked Example: exact $\mathbb{E}[L_n^{(2)}]$ for $n = 1, 2$
 

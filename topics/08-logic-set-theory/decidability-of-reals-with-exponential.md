@@ -4,10 +4,11 @@ title: "Decidability of Reals with Exponential"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Decidability of the Real Exponential Field (Tarski's Exponential Function Problem)
@@ -109,21 +110,21 @@ The exact step to cross is to replace the appeal to SC by an unconditional trans
 
 ## 9. Key References
 
-- **[Foundational]** A. Tarski. *A Decision Method for Elementary Algebra and Geometry.* RAND Corporation, 1948; 2nd ed., University of California Press, 1951.
+- **[Foundational]** A. Tarski. *A Decision Method for Elementary Algebra and Geometry.* RAND Corporation, 1948; 2nd ed., University of California Press, 1951. [DOI](https://doi.org/10.1525/9780520348097)
 - **[Foundational]** D. Richardson. *Some undecidable problems involving elementary functions of a real variable.* Journal of Symbolic Logic 33 (1968), 514–520.
 - **[Foundational]** L. van den Dries. *Remarks on Tarski's problem concerning $(\mathbb{R},+,\cdot,\exp)$.* In: Logic Colloquium '82, North-Holland, 1984, 97–121.
-- **[Foundational]** A. G. Khovanskii. *Fewnomials.* Translations of Mathematical Monographs 88, American Mathematical Society, 1991.
-- **[SOTA]** A. J. Wilkie. *Model completeness results for expansions of the ordered field of real numbers by restricted Pfaffian functions and the exponential function.* Journal of the AMS 9 (1996), 1051–1094.
+- **[Foundational]** A. G. Khovanskii. *Fewnomials.* Translations of Mathematical Monographs 88, American Mathematical Society, 1991. [DOI](https://doi.org/10.1090/mmono/088)
+- **[SOTA]** A. J. Wilkie. *Model completeness results for expansions of the ordered field of real numbers by restricted Pfaffian functions and the exponential function.* Journal of the AMS 9 (1996), 1051–1094. [DOI](https://doi.org/10.1090/s0894-0347-96-00216-0)
 - **[SOTA]** A. Macintyre, A. J. Wilkie. *On the decidability of the real exponential field.* In: Kreiseliana: About and Around Georg Kreisel (P. Odifreddi, ed.), A K Peters, 1996, 441–467.
-- **[SOTA]** L. van den Dries, A. Macintyre, D. Marker. *The elementary theory of restricted analytic fields with exponentiation.* Annals of Mathematics 140 (1994), 183–205.
-- **[Algorithmic]** D. Richardson. *How to recognize zero.* Journal of Symbolic Computation 24 (1997), 627–645.
-- **[Algorithmic]** J. H. Davenport, J. Heintz. *Real quantifier elimination is doubly exponential.* Journal of Symbolic Computation 5 (1988), 29–35.
-- **[Algorithmic]** M. Achatz, S. McCallum, V. Weispfenning. *Deciding polynomial-exponential problems.* Proceedings of ISSAC 2008, ACM, 215–222.
+- **[SOTA]** L. van den Dries, A. Macintyre, D. Marker. *The elementary theory of restricted analytic fields with exponentiation.* Annals of Mathematics 140 (1994), 183–205. [DOI](https://doi.org/10.2307/2118545)
+- **[Algorithmic]** D. Richardson. *How to recognize zero.* Journal of Symbolic Computation 24 (1997), 627–645. [DOI](https://doi.org/10.1006/jsco.1997.0157)
+- **[Algorithmic]** J. H. Davenport, J. Heintz. *Real quantifier elimination is doubly exponential.* Journal of Symbolic Computation 5 (1988), 29–35. [DOI](https://doi.org/10.1016/s0747-7171(88)80004-x)
+- **[Algorithmic]** M. Achatz, S. McCallum, V. Weispfenning. *Deciding polynomial-exponential problems.* Proceedings of ISSAC 2008, ACM, 215–222. [DOI](https://doi.org/10.1145/1390768.1390799)
 - **[Related]** M. Laczkovich. *The removal of $\pi$ from some undecidable problems involving elementary functions.* Proceedings of the AMS 131 (2003), 2235–2240.
-- **[Related]** B. Zilber. *Pseudo-exponentiation on algebraically closed fields of characteristic zero.* Annals of Pure and Applied Logic 132 (2005), 67–95.
-- **[Related]** P. D'Aquino, A. Macintyre, G. Terzo. *From Schanuel's conjecture to Shapiro's conjecture.* Commentarii Mathematici Helvetici 89 (2014), 597–616.
-- **[Related]** M. Aschenbrenner, L. van den Dries, J. van der Hoeven. *Asymptotic Differential Algebra and Model Theory of Transseries.* Annals of Mathematics Studies 195, Princeton University Press, 2017.
-- **[Survey]** A. Macintyre. *Turing meets Schanuel.* Annals of Pure and Applied Logic 167 (2016), 901–938.
+- **[Related]** B. Zilber. *Pseudo-exponentiation on algebraically closed fields of characteristic zero.* Annals of Pure and Applied Logic 132 (2005), 67–95. [DOI](https://doi.org/10.1016/j.apal.2004.07.001)
+- **[Related]** P. D'Aquino, A. Macintyre, G. Terzo. *From Schanuel's conjecture to Shapiro's conjecture.* Commentarii Mathematici Helvetici 89 (2014), 597–616. [DOI](https://doi.org/10.4171/cmh/328)
+- **[Related]** M. Aschenbrenner, L. van den Dries, J. van der Hoeven. *Asymptotic Differential Algebra and Model Theory of Transseries.* Annals of Mathematics Studies 195, Princeton University Press, 2017. [DOI](https://doi.org/10.23943/princeton/9780691175423.001.0001)
+- **[Survey]** A. Macintyre. *Turing meets Schanuel.* Annals of Pure and Applied Logic 167 (2016), 901–938. [DOI](https://doi.org/10.1016/j.apal.2015.10.003)
 - **[Survey]** A. J. Wilkie. *o-minimal structures.* Séminaire Bourbaki, Exposé 985, Astérisque 326 (2009), 131–142.
 
 ## 10. Worked Example / Concrete Special Case

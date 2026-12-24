@@ -4,10 +4,11 @@ title: "Boundedness of Elliptic Curve Ranks"
 topic: 01-number-theory
 status: empirically-supported
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Boundedness of Elliptic Curve Ranks
@@ -93,7 +94,7 @@ Leading mathematicians suggest the following pathways to pierce the current veil
 - **[SOTA / Recent]** M. Bhargava, A. Shankar. *Ternary cubic forms having bounded invariants, and the existence of a positive proportion of elliptic curves having rank 0.* Annals of Mathematics, 2015. [DOI](https://doi.org/10.4007/annals.2015.181.2.4)
 - **[SOTA / Recent]** J. Park, B. Poonen, J. Voight, M. M. Wood. *A heuristic for boundedness of ranks of elliptic curves.* Journal of the European Mathematical Society, 2019. [DOI](https://doi.org/10.4171/jems/893)
 - **[SOTA / Recent]** N. D. Elkies. *$\mathbb{Z}^{28}$ in $E(\mathbb{Q})$.* Notices of the American Mathematical Society, 2006.
-- **[Survey]** K. Rubin, A. Silverberg. *Ranks of elliptic curves.* Bulletin of the American Mathematical Society, 2002.
+- **[Survey]** K. Rubin, A. Silverberg. *Ranks of elliptic curves.* Bulletin of the American Mathematical Society, 2002. [DOI](https://doi.org/10.1090/s0273-0979-02-00952-7)
 
 ## 10. Worked Example / Concrete Special Case
 

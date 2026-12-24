@@ -4,10 +4,11 @@ title: "Green-Griffiths Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Green-Griffiths Conjecture
@@ -93,13 +94,15 @@ Proven: (a) *existence* of jet-differential equations on any general-type $X$; (
 
 The general statement needs one step: **from a nonzero $P \in H^0(X, E^{GG}_{k,m}T^*_X \otimes A^{-1})$, produce enough further sections that $\bigcap_P Z(P) \neq X$.** Concretely, one wants a lower bound on $\mathrm{vol}(\mathcal{O}_{X_k}(1) - \pi_k^*A)$ *away from a proper subvariety*, or a global-generation statement for jet bundles twisted by a controlled ample factor. Demailly's "algebraic strong general type" reduction shows GGL follows if every general-type $X$ and every irreducible subvariety of every jet tower stage is again of general type in a suitable orbifold sense — that induction is exactly what is missing. Riedl–Yang (2022) sharpen the stakes: GGL for general hypersurfaces of dimension $2n$ and degree $d$ implies Brody hyperbolicity of general hypersurfaces of dimension $n$ and the same degree, so GGL is at least as hard as the Kobayashi conjecture.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Grenoble/Demailly school** (Demailly's programme continued by Diverio, Trapani, Rousseau, Darondeau): holomorphic Morse inequalities on Demailly–Semple towers, orbifold and "strong general type" reformulations.
 - **Brotbek–Deng–Cadorel–Yamanoi**: Wronskian ideal sheaves and Nevanlinna theory over quasi-projective bases; hyperbolicity from big fundamental-group representations (variations of Hodge structure, Higgs bundles, Simpson correspondence). *(frontier — verify: unconditional GGL for all smooth projective $X$ with big $\pi_1$-representation)*
 - **Non-reductive GIT** (Bérczi, Kirwan, Oxford): localisation on the reparametrisation-group quotient aiming at polynomial degree bounds $d \gtrsim n^5$ for generic hypersurfaces. *(frontier — verify)*
 - **Foliation-theoretic** (McQuillan, Pereira, and students): birational classification of foliations in dimension 3 as a route past the surface case.
 - **Arithmetic side**: function-field and Vojta-style analogues, and Lang's conjecture for subvarieties of abelian varieties in characteristic $p$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bei et al. (2024) on *Weakly Kähler hyperbolic manifolds and the Green–Griffiths–Lang conjecture* ([DOI](https://doi.org/10.1515/crelle-2023-0094)).
 
 ## 8. Future Work
 
@@ -124,9 +127,10 @@ The general statement needs one step: **from a nonzero $P \in H^0(X, E^{GG}_{k,m
 - **[SOTA]** J. Merker, T.-A. Ta. *Degrees $d \ge (\sqrt{n}\log n)^n$ and $d \ge (n\log n)^n$ in the conjectures of Green–Griffiths and of Kobayashi.* Acta Mathematica Vietnamica 44 (2019), 63–100.
 - **[SOTA]** E. Riedl, D. Yang. *Applications of a Grassmannian technique to hyperbolicity, Chow equivalency, and Seshadri constants.* Journal of Algebraic Geometry 31 (2022), 1–12. [DOI](https://doi.org/10.1090/jag/786)
 - **[Survey]** J.-P. Demailly. *Recent results on the Kobayashi and Green–Griffiths–Lang conjectures.* Japanese Journal of Mathematics 15 (2020), 1–120. [DOI](https://doi.org/10.1007/s11537-019-1566-3)
-- **[Survey]** S. Diverio, E. Rousseau. *A survey on hyperbolicity of projective hypersurfaces.* IMPA Publicações Matemáticas, 2011.
+- **[Survey]** S. Diverio, E. Rousseau. *A survey on hyperbolicity of projective hypersurfaces.* IMPA Publicações Matemáticas, 2011. [arXiv:1107.1263](https://arxiv.org/abs/1107.1263)
 - **[Related]** K. Yamanoi. *Holomorphic curves in algebraic varieties of maximal Albanese dimension.* International Journal of Mathematics 26 (2015), 1540006. [DOI](https://doi.org/10.1142/s0129167x15410062)
 - **[Book]** J. Noguchi, J. Winkelmann. *Nevanlinna Theory in Several Complex Variables and Diophantine Approximation.* Grundlehren der mathematischen Wissenschaften 350, Springer, 2014. [DOI](https://doi.org/10.1007/978-4-431-54571-2)
+- **[SOTA]** Francesco Bei, Simone Diverio, et al.. *Weakly Kähler hyperbolic manifolds and the Green–Griffiths–Lang conjecture.* 2024. — [DOI](https://doi.org/10.1515/crelle-2023-0094)
 
 ## 10. Worked Example / Concrete Special Case
 

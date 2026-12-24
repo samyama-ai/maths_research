@@ -4,10 +4,11 @@ title: "Katz-Klemm-Vafa Conjecture"
 topic: 03-geometry
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Katz-Klemm-Vafa Conjecture
@@ -86,7 +87,7 @@ The gap for the *numerical* KKV conjecture is closed: Pandharipande–Thomas 201
 - **Sheaf-theoretic KKV.** A proof purely in terms of Gopakumar–Vafa invariants defined by Maulik–Toda vanishing cycles (rather than via the GW transform) is not available; it would require the Maulik–Toda definition to be shown deformation invariant and to agree with the GW-defined $r_{g,\beta}$.
 - **Higher-dimensional analogue.** For holomorphic symplectic varieties of dimension $2n>2$ (e.g. $\mathrm{Hilb}^n(K3)$, generalized Kummer), no proved product formula exists.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Refined/motivic invariants.** Work in the school of Maulik, Thomas, Toda and Kinjo on cohomological Donaldson–Thomas theory and $\chi$-independence for one-dimensional sheaves; extensions of the Bousseau–Maulik–Toda circle of ideas to imprimitive $K3$ classes. *(frontier — verify)*
 - **Quasi-Jacobi forms.** Oberdieck (Bonn) and collaborators on Gromov–Witten theory of $K3$-fibrations, holomorphic anomaly equations, and the Hilb/GW correspondence for $\mathrm{Hilb}^n(K3)$; conjectural higher-dimensional KKV analogues. *(frontier — verify)*
@@ -94,6 +95,8 @@ The gap for the *numerical* KKV conjecture is closed: Pandharipande–Thomas 201
 - **Physics side.** Continued study of the $\mathcal{N}=4$ dyon counting / Igusa cusp form $\chi_{10}$ and its relation to the KKV series, including Mathieu-moonshine refinements of the $y$-expansion.
 
 Key groups: ETH Zürich / Bonn (Pandharipande, Oberdieck), Imperial College (Thomas), Columbia, IPMU (Toda), Edinburgh/Oxford (Maulik).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Oberdieck (2024) on *Multiple cover formulas for K3 geometries, wall-crossing, and Quot schemes* ([DOI](https://doi.org/10.2140/gt.2024.28.3221)); and Lerche (2025) on *Gromov-Witten/Hilbert versus AdS3/CFT2 correspondence* ([DOI](https://doi.org/10.1007/jhep05(2025)014)).
 
 ## 8. Future Work
 
@@ -104,17 +107,19 @@ Key groups: ETH Zürich / Bonn (Pandharipande, Oberdieck), Imperial College (Tho
 
 ## 9. Key References
 
-- **[Foundational]** S. Katz, A. Klemm, C. Vafa. *M-theory, topological strings and spinning black holes.* Advances in Theoretical and Mathematical Physics 3 (1999), 1445–1537.
+- **[Foundational]** S. Katz, A. Klemm, C. Vafa. *M-theory, topological strings and spinning black holes.* Advances in Theoretical and Mathematical Physics 3 (1999), 1445–1537. [DOI](https://doi.org/10.4310/atmp.1999.v3.n5.a6)
 - **[Foundational]** S.-T. Yau, E. Zaslow. *BPS states, string duality, and nodal curves on K3.* Nuclear Physics B 471 (1996), 503–512. [DOI](https://doi.org/10.1016/0550-3213(96)00176-9)
 - **[Foundational]** J. Bryan, N. C. Leung. *The enumerative geometry of K3 surfaces and modular forms.* Journal of the AMS 13 (2000), 371–410.
 - **[Foundational]** T. Kawai, K. Yoshioka. *String partition functions and infinite products.* Advances in Theoretical and Mathematical Physics 4 (2000), 397–485. [DOI](https://doi.org/10.4310/atmp.2000.v4.n2.a7)
 - **[SOTA]** R. Pandharipande, R. P. Thomas. *The Katz–Klemm–Vafa conjecture for K3 surfaces.* Forum of Mathematics, Pi 4 (2016), e4. [DOI](https://doi.org/10.1017/fmp.2016.2)
 - **[SOTA]** D. Maulik, R. Pandharipande, R. P. Thomas. *Curves on K3 surfaces and modular forms.* Journal of Topology 3 (2010), 937–996.
 - **[SOTA]** A. Klemm, D. Maulik, R. Pandharipande, E. Scheidegger. *Noether–Lefschetz theory and the Yau–Zaslow conjecture.* Journal of the AMS 23 (2010), 1013–1040. [DOI](https://doi.org/10.1090/s0894-0347-2010-00672-8)
-- **[Recent]** S. Katz, A. Klemm, R. Pandharipande, with an appendix by R. P. Thomas. *On the motivic stable pairs invariants of K3 surfaces.* Journal of Algebraic Geometry 27 (2018), 151–199.
+- **[Recent]** S. Katz, A. Klemm, R. Pandharipande, with an appendix by R. P. Thomas. *On the motivic stable pairs invariants of K3 surfaces.* Journal of Algebraic Geometry 27 (2018), 151–199. [DOI](https://doi.org/10.1007/978-3-319-29959-4_6)
 - **[Recent]** D. Maulik, R. P. Thomas. *Sheaf counting on local K3 surfaces.* Pure and Applied Mathematics Quarterly 14 (2018), 419–441.
 - **[Recent]** G. Oberdieck, A. Pixton. *Holomorphic anomaly equations and the Igusa cusp form conjecture.* Inventiones Mathematicae 213 (2018), 507–587. [DOI](https://doi.org/10.1007/s00222-018-0794-0)
 - **[Survey]** D. Maulik, Y. Toda. *Gopakumar–Vafa invariants via vanishing cycles.* Inventiones Mathematicae 213 (2018), 1017–1097. [DOI](https://doi.org/10.1007/s00222-018-0800-6)
+- **[SOTA]** Georg Oberdieck. *Multiple cover formulas for K3 geometries, wall-crossing, and Quot schemes.* 2024. — [DOI](https://doi.org/10.2140/gt.2024.28.3221)
+- **[SOTA]** W. Lerche. *Gromov-Witten/Hilbert versus AdS3/CFT2 correspondence.* 2025. — [DOI](https://doi.org/10.1007/jhep05(2025)014)
 
 ## 10. Worked Example / Concrete Special Case
 

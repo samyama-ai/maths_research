@@ -4,10 +4,11 @@ title: "Zeeman's Collapsibility and Simple Homotopy of Contractible Complexes"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Zeeman's Collapsibility and Simple Homotopy of Contractible Complexes
@@ -104,20 +105,20 @@ The precise missing step is a **reduction from arbitrary contractible $2$-comple
 
 ## 9. Key References
 
-- **[Foundational]** E. C. Zeeman. *On the dunce hat.* Topology **2** (1964), 341–358.
+- **[Foundational]** E. C. Zeeman. *On the dunce hat.* Topology **2** (1964), 341–358. [DOI](https://doi.org/10.1016/0040-9383(63)90014-4)
 - **[Foundational]** J. H. C. Whitehead. *Simplicial spaces, nuclei and $m$-groups.* Proc. London Math. Soc. (2) **45** (1939), 243–327.
-- **[Foundational]** M. M. Cohen. *A Course in Simple-Homotopy Theory.* Graduate Texts in Mathematics 10, Springer, 1973.
+- **[Foundational]** M. M. Cohen. *A Course in Simple-Homotopy Theory.* Graduate Texts in Mathematics 10, Springer, 1973. [DOI](https://doi.org/10.1007/978-1-4684-9372-6)
 - **[Key structural]** D. Gillman, D. Rolfsen. *The Zeeman conjecture for standard spines is equivalent to the Poincaré conjecture.* Topology **22** (1983), 315–323.
-- **[Foundational]** J. J. Andrews, M. L. Curtis. *Free groups and handlebodies.* Proc. Amer. Math. Soc. **16** (1965), 192–195.
+- **[Foundational]** J. J. Andrews, M. L. Curtis. *Free groups and handlebodies.* Proc. Amer. Math. Soc. **16** (1965), 192–195. [DOI](https://doi.org/10.1090/s0002-9939-1965-0173241-8)
 - **[Foundational]** R. H. Bing. *Some aspects of the topology of 3-manifolds related to the Poincaré conjecture.* In *Lectures on Modern Mathematics, Vol. II*, Wiley, 1964, 93–128.
 - **[Resolution of the implied case]** G. Perelman. *The entropy formula for the Ricci flow and its geometric applications.* arXiv:math/0211159 (2002); *Ricci flow with surgery on three-manifolds.* arXiv:math/0303109 (2003).
-- **[Survey]** C. Hog-Angeloni, W. Metzler, A. J. Sieradski (eds.). *Two-dimensional Homotopy and Combinatorial Group Theory.* London Math. Soc. Lecture Note Series 197, Cambridge University Press, 1993.
+- **[Survey]** C. Hog-Angeloni, W. Metzler, A. J. Sieradski (eds.). *Two-dimensional Homotopy and Combinatorial Group Theory.* London Math. Soc. Lecture Note Series 197, Cambridge University Press, 1993. [DOI](https://doi.org/10.1017/cbo9780511629358)
 - **[Survey]** S. V. Matveev. *Algorithmic Topology and Classification of 3-Manifolds.* Algorithms and Computation in Mathematics 9, Springer, 2003 (2nd ed. 2007).
-- **[Method]** R. Forman. *Morse theory for cell complexes.* Advances in Mathematics **134** (1998), 90–145.
-- **[SOTA / Recent]** K. Adiprasito, B. Benedetti. *Subdivisions, shellability, and collapsibility of products.* Combinatorica **37** (2017), 1–30.
-- **[SOTA / Recent]** K. Adiprasito, B. Benedetti. *Metric geometry, convexity and collapsibility.* arXiv:1107.5789.
+- **[Method]** R. Forman. *Morse theory for cell complexes.* Advances in Mathematics **134** (1998), 90–145. [DOI](https://doi.org/10.1006/aima.1997.1650)
+- **[SOTA / Recent]** K. Adiprasito, B. Benedetti. *Subdivisions, shellability, and collapsibility of products.* Combinatorica **37** (2017), 1–30. [DOI](https://doi.org/10.1007/s00493-016-3149-8)
+- **[SOTA / Recent]** K. Adiprasito, B. Benedetti. *Metric geometry, convexity and collapsibility.* arXiv:1107.5789. [DOI](https://doi.org/10.1007/s10711-019-00481-x)
 - **[SOTA / Computational]** B. Benedetti, F. H. Lutz. *Random discrete Morse theory and a new library of triangulations.* Experimental Mathematics **23** (2014), 66–94.
-- **[SOTA / Complexity]** M. Tancer. *Recognition of collapsible complexes is NP-complete.* Discrete & Computational Geometry **55** (2016), 21–38.
+- **[SOTA / Complexity]** M. Tancer. *Recognition of collapsible complexes is NP-complete.* Discrete & Computational Geometry **55** (2016), 21–38. [DOI](https://doi.org/10.1007/s00454-015-9747-1)
 - **[Related]** S. Akbulut, R. Kirby. *A potential smooth counterexample in dimension 4 to the Poincaré conjecture, the Schoenflies conjecture, and the Andrews–Curtis conjecture.* Topology **24** (1985), 375–390.
 - **[Related]** M. R. Bridson. *The complexity of balanced presentations and the Andrews–Curtis conjecture.* arXiv:1504.04187 (2015).
 

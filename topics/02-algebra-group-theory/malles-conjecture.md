@@ -4,10 +4,11 @@ title: "Malle's Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Malle's Conjecture
@@ -88,13 +89,15 @@ Proved territory is: (a) $G$ abelian or nilpotent (regular representation), wher
 
 The precise barrier is the first case with **no abelian normal subgroup and no parametrization**: e.g. $G=S_6$ in its degree-6 action, or $A_5$ in degree 5 with $a=1/2$. Here even the weak upper bound $N(G;X)\ll X^{a(G)+\varepsilon}$ is unknown; the best available is the degree-only bound, which exceeds the target by a power of $X$ growing with $n$. Crossing the gap requires one of: a moduli interpretation of rank-$n$ rings for $n\ge6$ that supports counting; subconvex bounds for $\ell$-torsion in class groups; or an unconditional Hurwitz-space point count over number fields (currently available only over $\mathbb F_q(t)$, and only in the large-$q$ limit).
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Inductive/twisting methods.** Alberts, Lemke Oliver, J. Wang and M. M. Wood have developed a framework counting $G$-extensions by fibering over a quotient and summing twisted $H^1$-counts; it recovers all previously known solvable cases uniformly and yields new families with a normal abelian subgroup. *(frontier — verify: the fully general "inductive methods for counting number fields" preprint and its stated hypotheses.)*
 - **Nilpotent case with correct log-power.** Koymans and Pagano have extended Klüners–Malle to the sharp asymptotic for nilpotent $G$. *(frontier — verify final published form.)*
 - **Hurwitz spaces / function fields.** Following Ellenberg–Venkatesh–Westerland, homological stability for braid-group homology is used to count $G$-covers of $\mathbb P^1_{\mathbb F_q}$; the outstanding issue is stability ranges independent of $q$. Groups at Wisconsin, MIT and Bonn are active here.
 - **Torsion in class groups.** Any power saving over $\\#\mathrm{Cl}(K)[\ell]\ll|d_K|^{1/2}$ valid for all $K$ of degree $n$ immediately improves the degree-$n$ upper bounds (Ellenberg–Venkatesh, Lemke Oliver–Thorne, Anderson–Gafni–Lemke Oliver–et al.).
 - **Alternative orderings.** Counting by conductor, by Artin conductor of a fixed representation, or by "product of ramified primes" gives cleaner conjectures with fewer counterexamples; Wood's work on ordering-dependence is the reference point.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Alberts et al. (2025) on *Inductive methods for counting number fields* ([DOI](https://doi.org/10.1515/crelle-2025-0074)); and Bhargava (2025) on *Galois groups of random integer polynomials and van der Waerden's Conjecture* ([DOI](https://doi.org/10.4007/annals.2025.201.2.1)).
 
 ## 8. Future Work
 
@@ -106,7 +109,7 @@ The precise barrier is the first case with **no abelian normal subgroup and no p
 
 ## 9. Key References
 
-- **[Foundational]** G. Malle. *On the distribution of Galois groups.* Journal of Number Theory **92** (2002), 315–329.
+- **[Foundational]** G. Malle. *On the distribution of Galois groups.* Journal of Number Theory **92** (2002), 315–329. [DOI](https://doi.org/10.1006/jnth.2001.2713)
 - **[Foundational]** G. Malle. *On the distribution of Galois groups, II.* Experimental Mathematics **13** (2004), 129–135. [DOI](https://doi.org/10.1080/10586458.2004.10504527)
 - **[Foundational]** H. Davenport, H. Heilbronn. *On the density of discriminants of cubic fields, II.* Proceedings of the Royal Society A **322** (1971), 405–420. [DOI](https://doi.org/10.1098/rspa.1971.0075)
 - **[Foundational]** D. J. Wright. *Distribution of discriminants of abelian extensions.* Proceedings of the London Mathematical Society (3) **58** (1989), 17–50. [DOI](https://doi.org/10.1112/plms/s3-58.1.17)
@@ -125,6 +128,8 @@ The precise barrier is the first case with **no abelian normal subgroup and no p
 - **[Related]** H. Cohen, F. Diaz y Diaz, M. Olivier. *Enumerating quartic dihedral extensions of $\mathbb{Q}$.* Compositio Mathematica **133** (2002), 65–93.
 - **[Survey]** K. Belabas. *Paramétrisation de structures algébriques et densité de discriminants (d'après Bhargava).* Séminaire Bourbaki, Astérisque **299** (2005), Exp. 935.
 - **[Heuristic]** M. Bhargava. *Mass formulae for extensions of local fields, and conjectures on the density of number field discriminants.* International Mathematics Research Notices (2007). [DOI](https://doi.org/10.1093/imrn/rnm052)
+- **[SOTA]** Brandon Alberts, Robert J. Lemke Oliver, et al.. *Inductive methods for counting number fields.* 2025. — [DOI](https://doi.org/10.1515/crelle-2025-0074)
+- **[SOTA]** Manjul Bhargava. *Galois groups of random integer polynomials and van der Waerden's Conjecture.* 2025. — [DOI](https://doi.org/10.4007/annals.2025.201.2.1)
 
 ## 10. Worked Example / Concrete Special Case
 

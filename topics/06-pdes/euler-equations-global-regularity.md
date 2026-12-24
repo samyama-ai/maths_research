@@ -4,10 +4,11 @@ title: "Euler Equations Global Regularity"
 topic: 06-pdes
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Euler Equations Global Regularity
@@ -94,13 +95,15 @@ Chen and Hou solved the problem for smooth data in a *bounded* cylinder. In thei
 
 On $\mathbb{R}^3$ or the periodic torus $\mathbb{T}^3$ (the pure Cauchy problem), there is no boundary to anchor the flow. If a concentration of vorticity forms, self-induced velocities can advect the structure away, and pressure gradients can smear the concentration out. The gap is the demonstration that a localized, stable, self-similar blow-up profile can exist and sustain itself purely dynamically in the absence of solid boundaries to enforce favorable geometry.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Current active efforts are heavily focused on leveraging the techniques that successfully cracked the boundary case, primarily aiming them at unbounded domains or the full periodic torus $\mathbb{T}^3$.
 
 - **Computer-Assisted Proofs (CAP):** Hou's group and affiliated researchers continue to push the boundary of CAP. They use deep Physics-Informed Neural Networks (PINNs) and high-resolution spectral methods to discover approximate, asymptotically self-similar blow-up profiles in unbounded space. Once a highly accurate numerical profile is found, rigorous interval arithmetic and weighted energy estimates are used to prove that a true mathematical solution exists within a tight topological neighborhood of the numerical profile. 
 - **Self-Similar Profiles in $\mathbb{R}^3$:** Building on Elgindi's $C^{1,\alpha}$ work, researchers (e.g., at Princeton, Courant, and Caltech) are investigating whether one can bootstrap the $C^{1,\alpha}$ blow-up into higher regularity spaces, or if the $C^{1,\alpha}$ assumption is fundamentally required to bypass the depletion of nonlinearity. *(frontier — verify)*: There are active claims that CAP frameworks have identified a genuine $C^\infty$ blow-up profile in $\mathbb{R}^3$, but the required energy estimates to close the continuous spectral gaps remain under intense peer review.
 - **Stochastic and Perturbative Methods:** Some schools focus on adding stochastic noise or studying slightly compressible variants (e.g., the inviscid limit of the compressible Navier-Stokes) to see if compressibility acts as a regularizing or destabilizing force on the 3D vortex stretching mechanism.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Córdoba et al. (2025) on *Finite Time Singularities to the 3D Incompressible Euler Equations for Solutions in\:C^{\infty}(\mathbb{R}^3 \setminus \{0\})\cap C^{1,\alpha}\cap L^2* ([DOI](https://doi.org/10.1007/s40818-025-00214-2)); and Chen et al. (2026) on *Vorticity blowup in 2D compressible Euler equations* ([DOI](https://doi.org/10.1215/00127094-2025-0061)).
 
 ## 8. Future Work
 
@@ -116,7 +119,9 @@ If finite-time blow-up for smooth data in $\mathbb{R}^3$ is definitively proven,
 - **[Foundational]** Constantin, P., Fefferman, C., & Majda, A. *Geometric constraints on potentially singular solutions for the 3-D Euler equations.* Communications in Partial Differential Equations, 1996.
 - **[SOTA / Recent]** Elgindi, T. M. *Finite-time singularity formation for $C^{1,\alpha}$ solutions to the incompressible Euler equations on $\mathbb{R}^3$.* Annals of Mathematics, 2021. [DOI](https://doi.org/10.4007/annals.2021.194.3.2)
 - **[SOTA / Recent]** Chen, J., & Hou, T. Y. *Stable nearly self-similar blowup of the 2D Boussinesq and 3D Euler equations with smooth data.* Inventiones mathematicae, 2024. [DOI](https://doi.org/10.1137/23m1580395)
-- **[Survey]** Majda, A. J., & Bertozzi, A. L. *Vorticity and Incompressible Flow.* Cambridge University Press, 2002.
+- **[Survey]** Majda, A. J., & Bertozzi, A. L. *Vorticity and Incompressible Flow.* Cambridge University Press, 2002. [DOI](https://doi.org/10.1017/cbo9780511613203)
+- **[SOTA]** Diego Córdoba, Luis Martínez-Zoroa, Fan Zheng. *Finite Time Singularities to the 3D Incompressible Euler Equations for Solutions in\:C^{\infty}(\mathbb{R}^3 \setminus \{0\})\cap C^{1,\alpha}\cap L^2.* 2025. — [DOI](https://doi.org/10.1007/s40818-025-00214-2)
+- **[SOTA]** Jiajie Chen, Giorgio Cialdea, et al.. *Vorticity blowup in 2D compressible Euler equations.* 2026. — [DOI](https://doi.org/10.1215/00127094-2025-0061)
 
 ## 10. Worked Example / Concrete Special Case
 

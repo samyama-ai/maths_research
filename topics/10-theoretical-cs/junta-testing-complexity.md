@@ -4,10 +4,11 @@ title: "Junta Testing Complexity"
 topic: 10-theoretical-cs
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Junta Testing Complexity
@@ -96,13 +97,15 @@ Section 4 pins the constant-$\varepsilon$ complexity at $\Theta(k\log k)$ (adapt
 1. **A lower bound of the form $\Omega(k/\varepsilon)$ (or an $o(k/\varepsilon)$ algorithm).** Currently only $\Omega(k\log k + 1/\varepsilon)$ is known; the truth could be $\Theta(k\log k + 1/\varepsilon)$, an additive $k$-factor gap for small $\varepsilon$.
 2. **A tolerant lower bound beyond $\mathrm{poly}(k)$.** Between $\mathrm{poly}(k)$ and $2^{\tilde O(\sqrt{k})}$ there is an exponential gap. Closing it needs either a $\mathrm{poly}(k,1/\varepsilon)$ algorithm — which would require a fundamentally new way to certify near-junta structure without core enumeration — or a lower-bound technique that survives *tolerance* (standard Yao-style constructions collapse because both yes- and no-instances must be far from juntas).
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Tolerant testing / distance approximation.** The dominant thread. Work descending from De–Mossel–Neeman (constant-factor junta-distance approximation with $n$-independent queries) and Iyer–Tal–Whitmeyer ($2^{\tilde O(\sqrt{k})}$ additive approximation). Recent work on *non-adaptive* tolerant junta testing via local distance estimators reports near-optimal $k$-dependence for the mild-tolerance regime *(frontier — verify)*.
 - **Lower-bound machinery.** Sağlam's heat-flow log-convexity method is being pushed toward $\varepsilon$-sensitive bounds; groups at Columbia (Servedio, Waingarten, Nadimpalli), Boston University, and Charles University are active.
 - **Junta testing as a subroutine.** Testing-by-implicit-learning and "junta-first" reductions now underpin testers for monotonicity, low-degree, and unateness; improvements in junta testing propagate directly.
 - **Quantum.** Following Ambainis–Belovs–Regev–de Wolf, $\tilde O(\sqrt{k/\varepsilon})$ stands; whether $\Theta(\sqrt{k})$ is tight for all $\varepsilon$ and whether quantum tolerant testing beats $2^{\sqrt{k}}$ are open *(frontier — verify)*.
 - **Beyond Boolean.** Juntas over $\mathbb{F}_p^n$, over the Gaussian space (relevant to testing dimension-reduced structure in learning theory), and "$k$-junta up to a symmetry group".
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Blühm et al. (2026) on *Hamiltonian Property Testing* ([DOI](https://doi.org/10.22331/q-2026-01-21-1979)).
 
 ## 8. Future Work
 
@@ -114,21 +117,22 @@ Section 4 pins the constant-$\varepsilon$ complexity at $\Theta(k\log k)$ (adapt
 
 ## 9. Key References
 
-- **[Foundational]** E. Fischer, G. Kindler, D. Ron, S. Safra, A. Samorodnitsky. *Testing Juntas.* Journal of Computer and System Sciences, 68(4):753–787, 2004 (preliminary version FOCS 2002).
-- **[Foundational]** E. Blais. *Testing Juntas Nearly Optimally.* STOC 2009, pp. 151–158.
-- **[Foundational]** E. Blais. *Improved Bounds for Testing Juntas.* RANDOM/APPROX 2008, LNCS 5171, pp. 317–330.
-- **[Lower bound]** E. Blais, J. Brody, K. Matulef. *Property Testing Lower Bounds via Communication Complexity.* Computational Complexity, 21(2):311–358, 2012 (preliminary version CCC 2011).
-- **[Lower bound]** H. Chockler, D. Gutfreund. *A Lower Bound for Testing Juntas.* Information Processing Letters, 90(6):301–305, 2004.
-- **[SOTA]** X. Chen, R. A. Servedio, L.-Y. Tan, E. Waingarten, J. Xie. *Settling the Query Complexity of Non-Adaptive Junta Testing.* CCC 2017; Journal of the ACM, 65(6), 2018.
-- **[SOTA]** M. Sağlam. *Near Log-Convexity of Measured Heat in (Discrete) Time and Consequences.* FOCS 2018, pp. 967–978.
-- **[Tolerant]** A. De, E. Mossel, J. Neeman. *Junta Correlation is Testable.* FOCS 2019, pp. 1549–1563.
-- **[Tolerant]** V. Iyer, A. Tal, M. Whitmeyer. *Junta Distance Approximation with Sub-Exponential Queries.* CCC 2021, LIPIcs vol. 200.
-- **[Distribution-free]** Z. Liu, X. Chen, R. A. Servedio, Y. Sheng, J. Xie. *Distribution-Free Junta Testing.* STOC 2018, pp. 749–759.
-- **[Distribution-free]** N. H. Bshouty. *Almost Optimal Distribution-Free Junta Testing.* CCC 2019, LIPIcs vol. 137.
-- **[Quantum]** A. Ambainis, A. Belovs, O. Regev, R. de Wolf. *Efficient Quantum Algorithms for (Gapped) Group Testing and Junta Testing.* SODA 2016, pp. 903–922.
-- **[Structural]** E. Friedgut. *Boolean Functions with Low Average Sensitivity Depend on Few Coordinates.* Combinatorica, 18(1):27–35, 1998.
-- **[Survey]** O. Goldreich. *Introduction to Property Testing.* Cambridge University Press, 2017 (Ch. 5).
-- **[Survey]** R. O'Donnell. *Analysis of Boolean Functions.* Cambridge University Press, 2014 (Ch. 7).
+- **[Foundational]** E. Fischer, G. Kindler, D. Ron, S. Safra, A. Samorodnitsky. *Testing Juntas.* Journal of Computer and System Sciences, 68(4):753–787, 2004 (preliminary version FOCS 2002). [DOI](https://doi.org/10.1016/s0022-0000(03)00183-1)
+- **[Foundational]** E. Blais. *Testing Juntas Nearly Optimally.* STOC 2009, pp. 151–158. [DOI](https://doi.org/10.1145/1536414.1536437)
+- **[Foundational]** E. Blais. *Improved Bounds for Testing Juntas.* RANDOM/APPROX 2008, LNCS 5171, pp. 317–330. [DOI](https://doi.org/10.1007/978-3-540-85363-3_26)
+- **[Lower bound]** E. Blais, J. Brody, K. Matulef. *Property Testing Lower Bounds via Communication Complexity.* Computational Complexity, 21(2):311–358, 2012 (preliminary version CCC 2011). [DOI](https://doi.org/10.1007/s00037-012-0040-x)
+- **[Lower bound]** H. Chockler, D. Gutfreund. *A Lower Bound for Testing Juntas.* Information Processing Letters, 90(6):301–305, 2004. [DOI](https://doi.org/10.1016/j.ipl.2004.01.023)
+- **[SOTA]** X. Chen, R. A. Servedio, L.-Y. Tan, E. Waingarten, J. Xie. *Settling the Query Complexity of Non-Adaptive Junta Testing.* CCC 2017; Journal of the ACM, 65(6), 2018. [DOI](https://doi.org/10.1145/3213772)
+- **[SOTA]** M. Sağlam. *Near Log-Convexity of Measured Heat in (Discrete) Time and Consequences.* FOCS 2018, pp. 967–978. [DOI](https://doi.org/10.1109/focs.2018.00095)
+- **[Tolerant]** A. De, E. Mossel, J. Neeman. *Junta Correlation is Testable.* FOCS 2019, pp. 1549–1563. [DOI](https://doi.org/10.1109/focs.2019.00090)
+- **[Tolerant]** V. Iyer, A. Tal, M. Whitmeyer. *Junta Distance Approximation with Sub-Exponential Queries.* CCC 2021, LIPIcs vol. 200. [DOI](https://doi.org/10.4230/lipics.ccc.2021.24)
+- **[Distribution-free]** Z. Liu, X. Chen, R. A. Servedio, Y. Sheng, J. Xie. *Distribution-Free Junta Testing.* STOC 2018, pp. 749–759. [DOI](https://doi.org/10.1145/3264434)
+- **[Distribution-free]** N. H. Bshouty. *Almost Optimal Distribution-Free Junta Testing.* CCC 2019, LIPIcs vol. 137. [DOI](https://doi.org/10.4230/lipics.ccc.2019.2)
+- **[Quantum]** A. Ambainis, A. Belovs, O. Regev, R. de Wolf. *Efficient Quantum Algorithms for (Gapped) Group Testing and Junta Testing.* SODA 2016, pp. 903–922. [DOI](https://doi.org/10.1137/1.9781611974331.ch65)
+- **[Structural]** E. Friedgut. *Boolean Functions with Low Average Sensitivity Depend on Few Coordinates.* Combinatorica, 18(1):27–35, 1998. [DOI](https://doi.org/10.1007/pl00009809)
+- **[Survey]** O. Goldreich. *Introduction to Property Testing.* Cambridge University Press, 2017 (Ch. 5). [DOI](https://doi.org/10.1017/9781108135252)
+- **[Survey]** R. O'Donnell. *Analysis of Boolean Functions.* Cambridge University Press, 2014 (Ch. 7). [DOI](https://doi.org/10.1017/cbo9781139814782)
+- **[SOTA]** Andreas Blühm, Matthias C. Caro, Aadil Oufkir. *Hamiltonian Property Testing.* 2026. — [DOI](https://doi.org/10.22331/q-2026-01-21-1979)
 
 ## 10. Worked Example / Concrete Special Case
 

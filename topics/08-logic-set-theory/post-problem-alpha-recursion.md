@@ -4,10 +4,11 @@ title: "Post's Problem for Alpha Recursion Theory"
 topic: 08-logic-set-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Post's Problem for Alpha Recursion Theory
@@ -108,21 +109,21 @@ Concretely: Slaman's forcing solution for $E$-recursion needs a reflection prope
 
 ## 9. Key References
 
-- **[Foundational]** E. L. Post. *Recursively enumerable sets of positive integers and their decision problems.* Bulletin of the American Mathematical Society **50** (1944), 284–316.
-- **[Foundational]** R. M. Friedberg. *Two recursively enumerable sets of incomparable degrees of unsolvability (solution of Post's problem, 1944).* Proceedings of the National Academy of Sciences USA **43** (1957), 236–238.
+- **[Foundational]** E. L. Post. *Recursively enumerable sets of positive integers and their decision problems.* Bulletin of the American Mathematical Society **50** (1944), 284–316. [DOI](https://doi.org/10.1090/s0002-9904-1944-08111-1)
+- **[Foundational]** R. M. Friedberg. *Two recursively enumerable sets of incomparable degrees of unsolvability (solution of Post's problem, 1944).* Proceedings of the National Academy of Sciences USA **43** (1957), 236–238. [DOI](https://doi.org/10.1073/pnas.43.2.236)
 - **[Foundational]** G. E. Sacks and S. G. Simpson. *The $\alpha$-finite injury method.* Annals of Mathematical Logic **4** (1972), 343–367.
 - **[SOTA]** R. A. Shore. *The recursively enumerable $\alpha$-degrees are dense.* Annals of Mathematical Logic **9** (1976), 123–155.
 - **[SOTA]** R. A. Shore. *The irregular and non-hyperregular $\alpha$-r.e. degrees.* Israel Journal of Mathematics **22** (1975), 28–41.
-- **[SOTA]** S. D. Friedman. *Post's problem without admissibility.* Advances in Mathematics **35** (1980), 30–49.
+- **[SOTA]** S. D. Friedman. *Post's problem without admissibility.* Advances in Mathematics **35** (1980), 30–49. [DOI](https://doi.org/10.1016/0001-8708(80)90042-0)
 - **[SOTA]** S. D. Friedman. *$\beta$-recursion theory.* Transactions of the American Mathematical Society **255** (1979), 173–200.
 - **[SOTA]** W. Maass. *Inadmissibility, tame R.E. sets and the admissible collapse.* Annals of Mathematical Logic **13** (1978), 149–170.
 - **[SOTA]** T. A. Slaman. *Reflection and forcing in $E$-recursion theory.* Annals of Pure and Applied Logic **29** (1985), 79–106.
-- **[SOTA]** J. D. Hamkins and A. Lewis. *Post's problem for supertasks has both positive and negative solutions.* Archive for Mathematical Logic **41** (2002), 507–523.
+- **[SOTA]** J. D. Hamkins and A. Lewis. *Post's problem for supertasks has both positive and negative solutions.* Archive for Mathematical Logic **41** (2002), 507–523. [DOI](https://doi.org/10.1007/s001530100112)
 - **[SOTA]** M. Mytilinaios. *Finite injury and $\Sigma_1$-induction.* Journal of Symbolic Logic **54** (1989), 38–49.
-- **[SOTA]** P. Koepke and B. Seyfferth. *Ordinal machines and admissible recursion theory.* Annals of Pure and Applied Logic **160** (2009), 310–318.
-- **[Survey]** G. E. Sacks. *Higher Recursion Theory.* Perspectives in Mathematical Logic, Springer, 1990.
-- **[Survey]** S. G. Simpson. *Degree theory on admissible ordinals.* In: J. E. Fenstad and P. G. Hinman (eds.), *Generalized Recursion Theory*, North-Holland, 1974, 165–193.
-- **[Survey]** M. Carl. *Ordinal Computability: An Introduction to Infinitary Machines.* De Gruyter, 2019.
+- **[SOTA]** P. Koepke and B. Seyfferth. *Ordinal machines and admissible recursion theory.* Annals of Pure and Applied Logic **160** (2009), 310–318. [DOI](https://doi.org/10.1016/j.apal.2009.01.005)
+- **[Survey]** G. E. Sacks. *Higher Recursion Theory.* Perspectives in Mathematical Logic, Springer, 1990. [DOI](https://doi.org/10.1007/978-3-662-12013-2)
+- **[Survey]** S. G. Simpson. *Degree theory on admissible ordinals.* In: J. E. Fenstad and P. G. Hinman (eds.), *Generalized Recursion Theory*, North-Holland, 1974, 165–193. [DOI](https://doi.org/10.1016/s0049-237x(08)70586-x)
+- **[Survey]** M. Carl. *Ordinal Computability: An Introduction to Infinitary Machines.* De Gruyter, 2019. [DOI](https://doi.org/10.1515/9783110496154)
 
 ## 10. Worked Example / Concrete Special Case
 

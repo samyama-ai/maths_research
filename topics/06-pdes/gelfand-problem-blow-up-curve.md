@@ -4,10 +4,11 @@ title: "Gelfand Problem Blow-Up Curve"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Gelfand Problem Blow-Up Curve
@@ -92,12 +93,14 @@ The precise mathematical gap lies between **topological degree counting** and th
 Currently, it is possible to prove that as $\lambda \to 0$ or as solutions blow up, the Leray-Schauder degree of the solutions can be computed. However, degree theory only provides an algebraic sum of solutions (e.g., $N_{\text{stable}} - N_{\text{unstable}} = \text{const}$).
 To fully resolve the conjecture for convex domains in $3 \le n \le 9$, one must bridge the gap between knowing *that solutions exist* and proving the *non-degeneracy* of those solutions. The barrier is proving that the kernel of $L_u = -\Delta - \lambda e^u$ is exactly one-dimensional at folding points and empty elsewhere. Proving this would preclude the solution curve from fraying into multiple disjoint branches or exhibiting pitchfork bifurcations on arbitrary convex domains.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Current investigations are proceeding along several distinct fronts:
 -   **Rigorous Computation:** Computer-assisted proofs (using interval arithmetic and fixed-point theorems in Banach spaces) are being deployed to track the global continuation of the bifurcation curve on specific deformations of the ball, such as precise ellipsoids.
 -   **Non-local Operators:** There is a surge of interest in the fractional Gelfand problem $(-\Delta)^s u = \lambda e^u$. Researchers are investigating how the non-local parameter $s \in (0, 1)$ smooths out the infinite oscillations observed in integer dimensions.
 -   **Geometric Blow-up Profiling:** *(frontier — verify)* Recent preprints claim that for generic perturbations of the domain boundary in $n=3$, the infinite spiraling is a structurally unstable phenomenon, collapsing into a finite (though arbitrarily large) number of folds. This relies on advanced refined blow-up asymptotics and the precise geometry of the Robin function.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kumagai (2025) on *Bifurcation diagrams of semilinear elliptic equations for supercritical nonlinearities in two dimensions* ([DOI](https://doi.org/10.1007/s00030-025-01043-9)); and Miyamoto et al. (2024) on *A bifurcation diagram of solutions to semilinear elliptic equations with general supercritical growth* ([DOI](https://doi.org/10.1016/j.jde.2024.06.026)).
 
 ## 8. Future Work
 
@@ -113,6 +116,8 @@ Leading researchers suggest the following pathways to crack the general domains 
 -   **[Foundational]** Brezis, H., & Vázquez, J. L. *Blow-up solutions of some nonlinear elliptic problems*. Revista Matemática de la Universidad Complutense de Madrid, 10(2), 443-469, 1997.
 -   **[SOTA / Recent]** Miyamoto, Y. *Classification of bifurcation diagrams for elliptic equations with exponential growth in a ball*. Annali di Matematica Pura ed Applicata, 194, 931-952, 2015. [DOI](https://doi.org/10.1007/s10231-014-0404-8)
 -   **[Survey]** Dupaigne, L. *Stable Solutions of Elliptic Partial Differential Equations*. Chapman and Hall/CRC, 2011. [DOI](https://doi.org/10.1201/b10802)
+- **[SOTA]** Kenta Kumagai. *Bifurcation diagrams of semilinear elliptic equations for supercritical nonlinearities in two dimensions.* 2025. — [DOI](https://doi.org/10.1007/s00030-025-01043-9)
+- **[SOTA]** Yasuhito Miyamoto, Yūki Naito. *A bifurcation diagram of solutions to semilinear elliptic equations with general supercritical growth.* 2024. — [DOI](https://doi.org/10.1016/j.jde.2024.06.026)
 
 ## 10. Worked Example / Concrete Special Case
 

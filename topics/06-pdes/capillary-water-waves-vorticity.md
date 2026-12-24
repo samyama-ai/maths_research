@@ -4,10 +4,11 @@ title: "Global Existence for the Two-Dimensional Water Wave Problem with Surface
 topic: 06-pdes
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Global Existence for the Two-Dimensional Water Wave Problem with Surface Tension and Vorticity
@@ -92,13 +93,15 @@ The precise missing step is a **long-time bilinear/trilinear estimate for the ro
 $$\sup_{t}\Big(\|(\eta,\psi)(t)\|_{H^N} + \langle t\rangle^{-\delta}\|\mathcal{Z}(\eta,\psi)(t)\|_{L^2}\Big) \lesssim \varepsilon,$$
 where $\mathcal{Z}$ is a weighted vector field adapted to the *non-even, gapped* symbol $\omega_\pm$, together with a proof that all quadratic interactions involving the transported vorticity are either non-resonant or contribute only to a phase correction. No candidate $\mathcal{Z}$ compatible with $\mathrm{sgn}\,\xi$ is known; and even for $\gamma$ constant, the passage from $T\gtrsim\varepsilon^{-2}$ to $T=\infty$ requires controlling the cubic resonant set of $\omega_\pm$, which has not been computed.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Holomorphic-coordinate school (Ifrim, Tataru, Hunter, Harrop-Griffiths; Berkeley/UCLA).** Conformal-variable formulation of 2D water waves; cubic lifespan results for constant vorticity, ongoing attempts to reach $\varepsilon^{-3}$ and beyond with surface tension. *(frontier — verify)*
 - **Space-time resonance school (Ionescu, Pusateri, Pausader, Deng; Princeton/Toronto/Brown).** Extension of the Mem. AMS 2018 modified-scattering argument to $g>0$ in 2D, where Wilton resonances are the obstruction.
 - **Paradifferential Birkhoff normal form (Berti, Feola, Maspero, Murgante, Franzoi; SISSA).** Hamiltonian paradifferential normal forms giving $\varepsilon^{-3}$-type lifespans on the torus; extension to constant vorticity is announced in preprint form. *(frontier — verify)*
 - **KAM / quasi-periodic solutions with vorticity.** Berti–Franzoi–Maspero and successors construct time-quasi-periodic traveling gravity-capillary waves with constant vorticity, giving *global* but non-generic solutions.
 - **Vortex-patch and point-vortex interiors (Su, Zhang).** Global-in-time or long-time behavior when the vorticity is concentrated, isolating the wave-vortex interaction. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Berti et al. (2024) on *Hamiltonian Birkhoff Normal Form for Gravity-Capillary Water Waves with Constant Vorticity: Almost Global Existence* ([DOI](https://doi.org/10.1007/s40818-024-00182-z)); and Deng et al. (2024) on *On the wave turbulence theory of 2D gravity waves, I: Deterministic energy estimates* ([DOI](https://doi.org/10.1002/cpa.22224)).
 
 ## 8. Future Work
 
@@ -112,22 +115,24 @@ where $\mathcal{Z}$ is a weighted vector field adapted to the *non-even, gapped*
 ## 9. Key References
 
 - **[Foundational]** V. E. Zakharov. *Stability of periodic waves of finite amplitude on the surface of a deep fluid.* Journal of Applied Mechanics and Technical Physics, 9 (1968), 190–194.
-- **[Foundational]** D. Coutand, S. Shkoller. *Well-posedness of the free-surface incompressible Euler equations with or without surface tension.* Journal of the AMS, 20 (2007), 829–930.
+- **[Foundational]** D. Coutand, S. Shkoller. *Well-posedness of the free-surface incompressible Euler equations with or without surface tension.* Journal of the AMS, 20 (2007), 829–930. [DOI](https://doi.org/10.1090/s0894-0347-07-00556-5)
 - **[Foundational]** J. Shatah, C. Zeng. *Geometry and a priori estimates for free boundary problems of the Euler equation.* Communications on Pure and Applied Mathematics, 61 (2008), 698–744.
-- **[Foundational]** J. Shatah, C. Zeng. *Local well-posedness for fluid interface problems.* Archive for Rational Mechanics and Analysis, 199 (2011), 653–705.
-- **[Foundational]** T. Alazard, N. Burq, C. Zuily. *On the water-wave equations with surface tension.* Duke Mathematical Journal, 158 (2011), 413–499.
-- **[SOTA]** A. D. Ionescu, F. Pusateri. *Global regularity for 2D water waves with surface tension.* Memoirs of the American Mathematical Society, 256 (2018), no. 1227.
-- **[SOTA]** M. Ifrim, D. Tataru. *The lifespan of small data solutions in two dimensional capillary water waves.* Archive for Rational Mechanics and Analysis, 225 (2017), 1279–1346.
+- **[Foundational]** J. Shatah, C. Zeng. *Local well-posedness for fluid interface problems.* Archive for Rational Mechanics and Analysis, 199 (2011), 653–705. [DOI](https://doi.org/10.1007/s00205-010-0335-5)
+- **[Foundational]** T. Alazard, N. Burq, C. Zuily. *On the water-wave equations with surface tension.* Duke Mathematical Journal, 158 (2011), 413–499. [DOI](https://doi.org/10.1215/00127094-1345653)
+- **[SOTA]** A. D. Ionescu, F. Pusateri. *Global regularity for 2D water waves with surface tension.* Memoirs of the American Mathematical Society, 256 (2018), no. 1227. [DOI](https://doi.org/10.1090/memo/1227)
+- **[SOTA]** M. Ifrim, D. Tataru. *The lifespan of small data solutions in two dimensional capillary water waves.* Archive for Rational Mechanics and Analysis, 225 (2017), 1279–1346. [DOI](https://doi.org/10.1007/s00205-017-1126-z)
 - **[SOTA]** M. Ifrim, D. Tataru. *Two-dimensional gravity water waves with constant vorticity I: cubic lifespan.* Analysis & PDE, 12 (2019), 903–967.
-- **[SOTA]** P. Germain, N. Masmoudi, J. Shatah. *Global existence for capillary water waves.* Communications on Pure and Applied Mathematics, 68 (2015), 625–687.
-- **[SOTA]** Y. Deng, A. D. Ionescu, B. Pausader, F. Pusateri. *Global solutions of the gravity-capillary water-wave system in three dimensions.* Acta Mathematica, 219 (2017), 213–402.
-- **[SOTA]** M. Berti, L. Franzoi, A. Maspero. *Traveling quasi-periodic water waves with constant vorticity.* Archive for Rational Mechanics and Analysis, 240 (2021), 99–202.
-- **[SOTA]** M. Berti, R. Feola, F. Pusateri. *Birkhoff normal form and long time existence for periodic gravity water waves.* Communications on Pure and Applied Mathematics, 76 (2023), 1416–1494.
-- **[Structure]** E. Wahlén. *A Hamiltonian formulation of water waves with constant vorticity.* Letters in Mathematical Physics, 79 (2007), 303–315.
-- **[Structure]** A. Constantin, R. I. Ivanov, E. M. Prodanov. *Nearly-Hamiltonian structure for water waves with constant vorticity.* Journal of Mathematical Fluid Mechanics, 10 (2008), 224–237.
-- **[Blow-up]** A. Castro, D. Córdoba, C. Fefferman, F. Gancedo, J. Gómez-Serrano. *Finite time singularities for water waves with surface tension.* Journal of Mathematical Physics, 53 (2012), 115622.
+- **[SOTA]** P. Germain, N. Masmoudi, J. Shatah. *Global existence for capillary water waves.* Communications on Pure and Applied Mathematics, 68 (2015), 625–687. [DOI](https://doi.org/10.1002/cpa.21535)
+- **[SOTA]** Y. Deng, A. D. Ionescu, B. Pausader, F. Pusateri. *Global solutions of the gravity-capillary water-wave system in three dimensions.* Acta Mathematica, 219 (2017), 213–402. [DOI](https://doi.org/10.4310/acta.2017.v219.n2.a1)
+- **[SOTA]** M. Berti, L. Franzoi, A. Maspero. *Traveling quasi-periodic water waves with constant vorticity.* Archive for Rational Mechanics and Analysis, 240 (2021), 99–202. [DOI](https://doi.org/10.1007/s00205-021-01607-w)
+- **[SOTA]** M. Berti, R. Feola, F. Pusateri. *Birkhoff normal form and long time existence for periodic gravity water waves.* Communications on Pure and Applied Mathematics, 76 (2023), 1416–1494. [DOI](https://doi.org/10.1002/cpa.22041)
+- **[Structure]** E. Wahlén. *A Hamiltonian formulation of water waves with constant vorticity.* Letters in Mathematical Physics, 79 (2007), 303–315. [DOI](https://doi.org/10.1007/s11005-007-0143-5)
+- **[Structure]** A. Constantin, R. I. Ivanov, E. M. Prodanov. *Nearly-Hamiltonian structure for water waves with constant vorticity.* Journal of Mathematical Fluid Mechanics, 10 (2008), 224–237. [DOI](https://doi.org/10.1007/s00021-006-0230-x)
+- **[Blow-up]** A. Castro, D. Córdoba, C. Fefferman, F. Gancedo, J. Gómez-Serrano. *Finite time singularities for water waves with surface tension.* Journal of Mathematical Physics, 53 (2012), 115622. [DOI](https://doi.org/10.1063/1.4765339)
 - **[Survey]** D. Lannes. *The Water Waves Problem: Mathematical Analysis and Asymptotics.* AMS Mathematical Surveys and Monographs 188, 2013.
-- **[Survey]** Q. Su. *Long time behavior of 2D water waves with point vortices.* Communications in Mathematical Physics, 380 (2020), 1173–1266.
+- **[Survey]** Q. Su. *Long time behavior of 2D water waves with point vortices.* Communications in Mathematical Physics, 380 (2020), 1173–1266. [DOI](https://doi.org/10.1007/s00220-020-03885-z)
+- **[SOTA]** Massimiliano Berti, Alberto Maspero, Federico Murgante. *Hamiltonian Birkhoff Normal Form for Gravity-Capillary Water Waves with Constant Vorticity: Almost Global Existence.* 2024. — [DOI](https://doi.org/10.1007/s40818-024-00182-z)
+- **[SOTA]** Yu Deng, Alexandru D. Ionescu, Fabio Pusateri. *On the wave turbulence theory of 2D gravity waves, I: Deterministic energy estimates.* 2024. — [DOI](https://doi.org/10.1002/cpa.22224)
 
 ## 10. Worked Example / Concrete Special Case
 

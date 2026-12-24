@@ -4,10 +4,11 @@ title: "Martin Conjecture on Turing Degrees"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Martin Conjecture on Turing Degrees
@@ -108,21 +109,21 @@ Two precise crossings are needed.
 
 ## 9. Key References
 
-- **[Foundational]** D. A. Martin. *The axiom of determinateness and reduction principles in the analytical hierarchy.* Bulletin of the American Mathematical Society 74 (1968), 687–689.
-- **[Foundational]** J. R. Steel. *A classification of jump operators.* The Journal of Symbolic Logic 47 (1982), 347–358.
+- **[Foundational]** D. A. Martin. *The axiom of determinateness and reduction principles in the analytical hierarchy.* Bulletin of the American Mathematical Society 74 (1968), 687–689. [DOI](https://doi.org/10.1090/s0002-9904-1968-11995-0)
+- **[Foundational]** J. R. Steel. *A classification of jump operators.* The Journal of Symbolic Logic 47 (1982), 347–358. [DOI](https://doi.org/10.2307/2273146)
 - **[Foundational]** T. A. Slaman and J. R. Steel. *Definable functions on degrees.* In *Cabal Seminar 81–85*, Lecture Notes in Mathematics 1333, Springer, 1988, pp. 37–55.
-- **[Foundational]** H. Becker. *A characterization of jump operators.* The Journal of Symbolic Logic 53 (1988), 708–728.
-- **[Foundational]** G. E. Sacks. *Degrees of Unsolvability.* Annals of Mathematics Studies 55, Princeton University Press, 1963.
-- **[Classical]** A. H. Lachlan. *Uniform enumeration operations.* The Journal of Symbolic Logic 40 (1975), 401–409.
-- **[SOTA / Recent]** A. Marks, T. A. Slaman, J. R. Steel. *Martin's conjecture, arithmetic equivalence, and countable Borel equivalence relations.* In *Ordinal Definability and Recursion Theory: The Cabal Seminar, Volume III*, ASL Lecture Notes in Logic 43, Cambridge University Press, 2016.
-- **[SOTA / Recent]** T. Kihara and A. Montalbán. *The uniform Martin's conjecture for many-one degrees.* Transactions of the American Mathematical Society 370 (2018).
+- **[Foundational]** H. Becker. *A characterization of jump operators.* The Journal of Symbolic Logic 53 (1988), 708–728. [DOI](https://doi.org/10.2307/2274567)
+- **[Foundational]** G. E. Sacks. *Degrees of Unsolvability.* Annals of Mathematics Studies 55, Princeton University Press, 1963. [DOI](https://doi.org/10.2307/2314466)
+- **[Classical]** A. H. Lachlan. *Uniform enumeration operations.* The Journal of Symbolic Logic 40 (1975), 401–409. [DOI](https://doi.org/10.2307/2272164)
+- **[SOTA / Recent]** A. Marks, T. A. Slaman, J. R. Steel. *Martin's conjecture, arithmetic equivalence, and countable Borel equivalence relations.* In *Ordinal Definability and Recursion Theory: The Cabal Seminar, Volume III*, ASL Lecture Notes in Logic 43, Cambridge University Press, 2016. [DOI](https://doi.org/10.1017/cbo9781139519694.017)
+- **[SOTA / Recent]** T. Kihara and A. Montalbán. *The uniform Martin's conjecture for many-one degrees.* Transactions of the American Mathematical Society 370 (2018). [DOI](https://doi.org/10.1090/tran/7519)
 - **[SOTA / Recent]** P. Lutz and B. Siskind. *Part 1 of Martin's conjecture for order-preserving and measure-preserving functions.* arXiv preprint, 2021.
-- **[SOTA / Recent]** V. Bard. *Uniform Martin's conjecture, locally.* Proceedings of the American Mathematical Society 148 (2020).
+- **[SOTA / Recent]** V. Bard. *Uniform Martin's conjecture, locally.* Proceedings of the American Mathematical Society 148 (2020). [DOI](https://doi.org/10.1090/proc/15159)
 - **[Thesis]** P. Lutz. *Results on Martin's Conjecture.* Ph.D. thesis, University of California, Berkeley, 2021.
 - **[Survey]** T. A. Slaman. *Aspects of the Turing jump.* In *Logic Colloquium 2000*, ASL Lecture Notes in Logic 19, 2005.
-- **[Background]** R. I. Soare. *Recursively Enumerable Sets and Degrees.* Perspectives in Mathematical Logic, Springer, 1987.
-- **[Background]** A. S. Kechris. *Classical Descriptive Set Theory.* Graduate Texts in Mathematics 156, Springer, 1995.
-- **[Background]** P. B. Larson and J. Zapletal. *Geometric Set Theory.* Mathematical Surveys and Monographs 248, American Mathematical Society, 2020.
+- **[Background]** R. I. Soare. *Recursively Enumerable Sets and Degrees.* Perspectives in Mathematical Logic, Springer, 1987. [DOI](https://doi.org/10.1007/978-3-662-02460-7)
+- **[Background]** A. S. Kechris. *Classical Descriptive Set Theory.* Graduate Texts in Mathematics 156, Springer, 1995. [DOI](https://doi.org/10.1007/978-1-4612-4190-4)
+- **[Background]** P. B. Larson and J. Zapletal. *Geometric Set Theory.* Mathematical Surveys and Monographs 248, American Mathematical Society, 2020. [DOI](https://doi.org/10.1090/surv/248)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Acyclic Edge Coloring Conjecture"
 topic: 07-combinatorics
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Acyclic Edge Coloring Conjecture
@@ -85,13 +86,15 @@ Conjectured: $a'(G)\le\Delta+2$ for all graphs, including graphs with many short
 
 The gap is a **multiplicative factor of roughly $3.74$**, and it is concentrated exactly on graphs with girth $O(1)$ and $\Delta\to\infty$ — dense neighborhoods where short even cycles are abundant. The missing step is a coloring method whose failure probability (or algorithmic termination measure) remains controllable when the number of colors is only $\Delta+2$, i.e. when each edge has just $3$ colors free after its neighbors are fixed. No known technique — LLL, entropy compression, semi-random "nibble", or algebraic Combinatorial Nullstellensatz methods — survives at that density.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Refining entropy compression.** Groups at the National and Kapodistrian University of Athens (Kirousis, Giotis and coauthors) and at UFMG/Brazil (Procacci, Fialho, de Lima) continue to shave the constant using cluster-expansion criteria strictly stronger than the symmetric LLL. Gains since 2017 are fractions of a unit *(frontier — verify)*.
 - **Girth reduction.** Following Cai–Perarnau–Reed–Watts, work at Waterloo/Birmingham aims to prove $a'(G)\le\Delta+2$ under a constant girth bound (e.g. girth $\ge 5$ or $\ge 7$) independent of $\Delta$ — widely seen as the most reachable major milestone.
 - **Structured classes.** Chinese groups (Zhejiang Normal, Shandong) produce a steady stream of planar and sparse-graph results, driving planar bounds toward $a'(G)\le\Delta+2$ and proving $a'(G)=\Delta$ for planar graphs with large $\Delta$ and no short cycles *(frontier — verify)*.
 - **List version.** The list acyclic chromatic index $a'_{\ell}(G)$ is conjectured to equal $a'(G)$-type bounds; current results give $a'_\ell(G)\le 4\Delta$-ish, and progress there tracks the non-list case.
 - **Algorithmic angle.** Moser–Tardos derandomization and local-computation algorithms give near-linear-time constructions matching the $3.74\Delta$ bound; whether a $\Delta+2$ coloring, if it exists, is polynomially findable is open.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Shu et al. (2024) on *Planar graphs are acyclically edge (\Delta + 5)-colorable* ([DOI](https://doi.org/10.1007/s10878-024-01165-3)); and Wang et al. (2024) on *Acyclic Edge Coloring of 1-planar Graphs without 4-cycles* ([DOI](https://doi.org/10.1007/s10255-024-1101-z)).
 
 ## 8. Future Work
 
@@ -103,19 +106,21 @@ The gap is a **multiplicative factor of roughly $3.74$**, and it is concentrated
 
 ## 9. Key References
 
-- **[Foundational]** N. Alon, C. J. H. McDiarmid, B. Reed. *Acyclic coloring of graphs.* Random Structures & Algorithms 2(3):277–288, 1991.
+- **[Foundational]** N. Alon, C. J. H. McDiarmid, B. Reed. *Acyclic coloring of graphs.* Random Structures & Algorithms 2(3):277–288, 1991. [DOI](https://doi.org/10.1002/rsa.3240020303)
 - **[Foundational]** J. Fiamčík. *The acyclic chromatic class of a graph.* Math. Slovaca 28:139–145, 1978.
-- **[Foundational]** N. Alon, B. Sudakov, A. Zaks. *Acyclic edge colorings of graphs.* Journal of Graph Theory 37(3):157–167, 2001.
-- **[Complexity]** N. Alon, A. Zaks. *Algorithmic aspects of acyclic edge colorings.* Algorithmica 32(4):611–614, 2002.
-- **[Technique]** M. Molloy, B. Reed. *Further algorithmic aspects of the Local Lemma.* Proc. 30th ACM STOC, 524–529, 1998.
-- **[SOTA]** L. Esperet, A. Parreau. *Acyclic edge-coloring using entropy compression.* European Journal of Combinatorics 34(6):1019–1027, 2013.
+- **[Foundational]** N. Alon, B. Sudakov, A. Zaks. *Acyclic edge colorings of graphs.* Journal of Graph Theory 37(3):157–167, 2001. [DOI](https://doi.org/10.1002/jgt.1010)
+- **[Complexity]** N. Alon, A. Zaks. *Algorithmic aspects of acyclic edge colorings.* Algorithmica 32(4):611–614, 2002. [DOI](https://doi.org/10.1007/s00453-001-0093-8)
+- **[Technique]** M. Molloy, B. Reed. *Further algorithmic aspects of the Local Lemma.* Proc. 30th ACM STOC, 524–529, 1998. [DOI](https://doi.org/10.1145/276698.276866)
+- **[SOTA]** L. Esperet, A. Parreau. *Acyclic edge-coloring using entropy compression.* European Journal of Combinatorics 34(6):1019–1027, 2013. [DOI](https://doi.org/10.1016/j.ejc.2013.02.007)
 - **[SOTA]** I. Giotis, L. Kirousis, K. I. Psaromiligkos, D. M. Thilikos. *On the algorithmic Lovász Local Lemma and acyclic edge coloring.* / *Acyclic edge coloring through the Lovász Local Lemma.* Theoretical Computer Science 665:40–50, 2017.
-- **[SOTA]** X. S. Cai, G. Perarnau, B. Reed, A. B. Watts. *Acyclic edge colourings of graphs with large girth.* Random Structures & Algorithms 50(4):511–533, 2017.
-- **[SOTA]** S. Ndreca, A. Procacci, B. Scoppola. *Improved bounds on coloring of graphs.* European Journal of Combinatorics 33(4):592–609, 2012.
-- **[Small $\Delta$]** S. Skulrattanakulchai. *Acyclic colorings of subcubic graphs.* Information Processing Letters 92(4):161–167, 2004.
-- **[Small $\Delta$]** M. Basavaraju, L. S. Chandran. *Acyclic edge coloring of graphs with maximum degree 4.* Journal of Graph Theory 61(3):192–209, 2009.
-- **[Planar]** M. Basavaraju, L. S. Chandran, N. Cohen, F. Havet, T. Müller. *Acyclic edge-coloring of planar graphs.* SIAM Journal on Discrete Mathematics 25(2):463–478, 2011.
+- **[SOTA]** X. S. Cai, G. Perarnau, B. Reed, A. B. Watts. *Acyclic edge colourings of graphs with large girth.* Random Structures & Algorithms 50(4):511–533, 2017. [DOI](https://doi.org/10.1002/rsa.20695)
+- **[SOTA]** S. Ndreca, A. Procacci, B. Scoppola. *Improved bounds on coloring of graphs.* European Journal of Combinatorics 33(4):592–609, 2012. [DOI](https://doi.org/10.1016/j.ejc.2011.12.002)
+- **[Small $\Delta$]** S. Skulrattanakulchai. *Acyclic colorings of subcubic graphs.* Information Processing Letters 92(4):161–167, 2004. [DOI](https://doi.org/10.1016/j.ipl.2004.08.002)
+- **[Small $\Delta$]** M. Basavaraju, L. S. Chandran. *Acyclic edge coloring of graphs with maximum degree 4.* Journal of Graph Theory 61(3):192–209, 2009. [DOI](https://doi.org/10.1002/jgt.20376)
+- **[Planar]** M. Basavaraju, L. S. Chandran, N. Cohen, F. Havet, T. Müller. *Acyclic edge-coloring of planar graphs.* SIAM Journal on Discrete Mathematics 25(2):463–478, 2011. [DOI](https://doi.org/10.1137/090776676)
 - **[Survey]** N. Alon, J. H. Spencer. *The Probabilistic Method*, 4th ed. Wiley, 2016 (Chapter 5, Lovász Local Lemma and acyclic colorings).
+- **[SOTA]** Qiaojun Shu, Guohui Lin. *Planar graphs are acyclically edge (\Delta + 5)-colorable.* 2024. — [DOI](https://doi.org/10.1007/s10878-024-01165-3)
+- **[SOTA]** Weifan Wang, Yiqiao Wang, Wanshun Yang. *Acyclic Edge Coloring of 1-planar Graphs without 4-cycles.* 2024. — [DOI](https://doi.org/10.1007/s10255-024-1101-z)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Kueker's Conjecture"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kueker's Conjecture
@@ -86,12 +87,14 @@ Missing: for **unstable** $T$, the hypothesis says nothing usable. The exact ste
 
 Equivalently, one must prove that the hypothesis implies $\omega$-stability. Every known route to $\omega$-stability from a smallness hypothesis (counting types over countable sets, rank computations, order property analysis) requires stability as an input, so the implication "hypothesis $\Rightarrow$ no order property" is the single unbroken link.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Simple and NSOP$_n$ theories.** Extending Shami's supersimple analysis to simple theories without extra hypotheses; the obstruction is elimination of hyperimaginaries. Groups in Israel and the UK (Hebrew University; Leeds; Manchester) maintain this line. *(frontier — verify)*
 - **NIP and dp-minimality.** Attempts to prove the conjecture for NIP theories using honest definitions, invariant types, and the Shelah expansion; the expected theorem is that a small NIP theory satisfying the hypothesis is $\aleph_0$-categorical. *(frontier — verify)*
 - **Belgrade school (Tanović and collaborators).** Structure theory of minimal and weakly minimal first-order structures, and of small unstable theories with few countable models, aimed at ruling out unstable counterexamples of low rank.
 - **Interaction with Vaught's conjecture.** Since the hypothesis implies smallness, and uncountably categorical theories have $1$ or $\aleph_0$ countable models (Baldwin–Lachlan), Kueker's conjecture implies a sharp count of countable models for the class; work relating the two conjectures via topological dynamics on type spaces is ongoing. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Castle et al. (2024) on *Very ampleness in strongly minimal sets* ([DOI](https://doi.org/10.2140/mt.2024.3.213)).
 
 ## 8. Future Work
 
@@ -106,13 +109,14 @@ Equivalently, one must prove that the hypothesis implies $\omega$-stability. Eve
 - **[Foundational]** D. W. Kueker. *Löwenheim–Skolem and interpolation theorems in infinitary languages.* Bulletin of the American Mathematical Society, 78 (1972), 211–215.
 - **[Foundational]** S. Buechler. *Kueker's conjecture for superstable theories.* The Journal of Symbolic Logic, 49 (1984), 930–934.
 - **[SOTA]** E. Hrushovski. *Kueker's conjecture for stable theories.* The Journal of Symbolic Logic, 54 (1989), 207–220.
-- **[Recent]** Z. Shami. *On Kueker simple theories.* The Journal of Symbolic Logic, 70 (2005), 216–222.
-- **[Recent]** P. Tanović. *Minimal first-order structures.* Annals of Pure and Applied Logic, 162 (2011), 948–957.
-- **[Survey / Textbook]** S. Shelah. *Classification Theory and the Number of Non-Isomorphic Models,* 2nd ed. North-Holland, 1990.
-- **[Survey / Textbook]** S. Buechler. *Essential Stability Theory.* Springer (Perspectives in Mathematical Logic), 1996.
-- **[Survey / Textbook]** A. Pillay. *Geometric Stability Theory.* Oxford University Press, 1996.
-- **[Textbook]** D. Marker. *Model Theory: An Introduction.* Springer GTM 217, 2002.
-- **[Textbook]** K. Tent, M. Ziegler. *A Course in Model Theory.* Cambridge University Press, 2012.
+- **[Recent]** Z. Shami. *On Kueker simple theories.* The Journal of Symbolic Logic, 70 (2005), 216–222. [DOI](https://doi.org/10.2178/jsl/1107298516)
+- **[Recent]** P. Tanović. *Minimal first-order structures.* Annals of Pure and Applied Logic, 162 (2011), 948–957. [DOI](https://doi.org/10.1016/j.apal.2011.05.001)
+- **[Survey / Textbook]** S. Shelah. *Classification Theory and the Number of Non-Isomorphic Models,* 2nd ed. North-Holland, 1990. [DOI](https://doi.org/10.1016/0022-4049(91)90078-g)
+- **[Survey / Textbook]** S. Buechler. *Essential Stability Theory.* Springer (Perspectives in Mathematical Logic), 1996. [DOI](https://doi.org/10.1007/978-3-642-80177-8)
+- **[Survey / Textbook]** A. Pillay. *Geometric Stability Theory.* Oxford University Press, 1996. [DOI](https://doi.org/10.1093/oso/9780198534372.001.0001)
+- **[Textbook]** D. Marker. *Model Theory: An Introduction.* Springer GTM 217, 2002. [DOI](https://doi.org/10.1007/b98860)
+- **[Textbook]** K. Tent, M. Ziegler. *A Course in Model Theory.* Cambridge University Press, 2012. [DOI](https://doi.org/10.1017/cbo9781139015417)
+- **[SOTA]** Benjamin Castle, Assaf Hasson. *Very ampleness in strongly minimal sets.* 2024. — [DOI](https://doi.org/10.2140/mt.2024.3.213)
 
 ## 10. Worked Example / Concrete Special Case
 

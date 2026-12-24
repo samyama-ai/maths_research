@@ -4,10 +4,11 @@ title: "Blankinship-Oporowski Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Blankinship–Oporowski Conjecture
@@ -79,13 +80,15 @@ Proven: $c(k,d)$ exists for $k \le 2$ and every $d$, by transferring a topologic
 
 The missing step is a **path-contraction lemma for stack layouts**: given a $k$-stack layout of $G^{(d)}$, produce a vertex order and page assignment of $G$ with $O_{k,d}(1)$ pages. Equivalently, one must show that "$G$ has a $k$-page layout after inserting $d$ break-points per edge'' already implies a bounded-page layout without break-points. No invariant is currently known that (i) is bounded on $k$-stack graphs, (ii) is preserved under contracting subdivided paths, and (iii) bounds stack-number. Conversely, a disproof needs graphs of arbitrarily large stack-number whose $1$-subdivisions embed in a fixed number of pages — for which no candidate family has been verified.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Monash / Wood's group** (Wood, Hickingbotham, Distel) continue subdivision- and product-structure work; the conjecture appears on Wood's standing open-problem lists and in graph-product-structure surveys.
 - **Separation programme** *(frontier — verify)*: attempts to adapt the Combinatorica 2022 stack-vs-queue separation, which builds graphs with small queue-number and large stack-number, to build graphs whose $1$-subdivisions have small stack-number. The obstruction is that the known constructions control queue-number, and no analogous "subdivision-robust'' lower-bound certificate for stack-number is known.
 - **Ottawa / Ottawa–Wrocław (Dujmović, Morin, Micek)**: quantitative layouts of subdivisions, spine-crossing lower bounds, and layered/product decompositions.
 - **Beyond-planar graphs community** (Bekos, Kaufmann, Pupyrev, Ueckerdt): exact page numbers for structured families, plus SAT-based computation of stack-numbers of small subdivisions — the natural source of a small counterexample if one exists.
 - **Computational search** *(frontier — verify)*: no published exhaustive verification of $\mathrm{sn}(G^{(1)}) \le 3 \Rightarrow \mathrm{sn}(G) \le c$ over a nontrivial graph range is available; SAT encodings of book embeddings scale to a few dozen vertices, and $G^{(1)}$ of a graph with $m$ edges has $n+m$ vertices, which caps searches near $n \le 10$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hickingbotham et al. (2024) on *Shallow Minors, Graph Products, and Beyond-Planar Graphs* ([DOI](https://doi.org/10.1137/22m1540296)).
 
 ## 8. Future Work
 
@@ -100,16 +103,17 @@ The missing step is a **path-contraction lemma for stack layouts**: given a $k$-
 - **[Foundational]** F. Bernhart and P. C. Kainen. *The book thickness of a graph.* Journal of Combinatorial Theory, Series B, 27(3):320–331, 1979.
 - **[Foundational]** G. H. Atneosen. *On the embeddability of compacta in $n$-books: intrinsic and extrinsic properties.* PhD thesis, Michigan State University, 1968.
 - **[Origin]** R. Blankinship. *Book Embeddings of Graphs.* PhD thesis, Louisiana State University, 2003. (Advisor: B. Oporowski; conjecture first stated in a 1999 LSU Department of Mathematics technical report with Oporowski on drawing subdivisions of complete and complete bipartite graphs on books.)
-- **[SOTA / Survey]** V. Dujmović and D. R. Wood. *Stacks, queues and tracks: layouts of graph subdivisions.* Discrete Mathematics and Theoretical Computer Science, 7:155–202, 2005.
-- **[SOTA]** V. Dujmović and D. R. Wood. *On linear layouts of graphs.* Discrete Mathematics and Theoretical Computer Science, 6:339–358, 2004.
-- **[SOTA / Recent]** V. Dujmović, D. Eppstein, R. Hickingbotham, P. Micek, P. Morin, D. R. Wood. *Stack-number is not bounded by queue-number.* Combinatorica, 42:151–164, 2022.
-- **[SOTA / Recent]** D. Eppstein, R. Hickingbotham, L. Merker, S. Norin, M. T. Seweryn, D. R. Wood. *Three-dimensional graph products with unbounded stack-number.* Discrete & Computational Geometry, 2024.
+- **[SOTA / Survey]** V. Dujmović and D. R. Wood. *Stacks, queues and tracks: layouts of graph subdivisions.* Discrete Mathematics and Theoretical Computer Science, 7:155–202, 2005. [DOI](https://doi.org/10.46298/dmtcs.346)
+- **[SOTA]** V. Dujmović and D. R. Wood. *On linear layouts of graphs.* Discrete Mathematics and Theoretical Computer Science, 6:339–358, 2004. [DOI](https://doi.org/10.46298/dmtcs.317)
+- **[SOTA / Recent]** V. Dujmović, D. Eppstein, R. Hickingbotham, P. Micek, P. Morin, D. R. Wood. *Stack-number is not bounded by queue-number.* Combinatorica, 42:151–164, 2022. [DOI](https://doi.org/10.1007/s00493-021-4585-7)
+- **[SOTA / Recent]** D. Eppstein, R. Hickingbotham, L. Merker, S. Norin, M. T. Seweryn, D. R. Wood. *Three-dimensional graph products with unbounded stack-number.* Discrete & Computational Geometry, 2024. [DOI](https://doi.org/10.1007/s00454-022-00478-6)
 - **[Foundational]** M. Yannakakis. *Embedding planar graphs in four pages.* Journal of Computer and System Sciences, 38(1):36–67, 1989; and *Planar graphs that need four pages*, Journal of Combinatorial Theory, Series B, 145:241–263, 2020.
-- **[SOTA]** M. A. Bekos, M. Kaufmann, F. Klute, S. Pupyrev, C. Raftopoulou, T. Ueckerdt. *Four pages are indeed necessary for planar graphs.* Journal of Computational Geometry, 11(1):332–353, 2020.
+- **[SOTA]** M. A. Bekos, M. Kaufmann, F. Klute, S. Pupyrev, C. Raftopoulou, T. Ueckerdt. *Four pages are indeed necessary for planar graphs.* Journal of Computational Geometry, 11(1):332–353, 2020. [DOI](https://doi.org/10.20382/jocg.v11i1a12)
 - **[Foundational]** H. Enomoto and M. S. Miyauchi. *Embedding graphs into a three page book with $O(m\log n)$ crossings of edges over the spine.* SIAM Journal on Discrete Mathematics, 12(3):337–341, 1999.
 - **[Foundational]** H. Enomoto, M. S. Miyauchi, K. Ota. *Lower bounds for the number of edge-crossings over the spine in a topological book embedding of a graph.* Discrete Applied Mathematics, 92(2–3):149–155, 1999.
 - **[Related]** S. M. Malitz. *Graphs with $E$ edges have pagenumber $O(\sqrt{E})$.* Journal of Algorithms, 17(1):71–84, 1994.
 - **[Related]** J. L. Ganley and L. S. Heath. *The pagenumber of $k$-trees is $O(k)$.* Discrete Applied Mathematics, 109(3):215–221, 2001.
+- **[SOTA]** Robert Hickingbotham, David R. Wood. *Shallow Minors, Graph Products, and Beyond-Planar Graphs.* 2024. — [DOI](https://doi.org/10.1137/22m1540296)
 
 ## 10. Worked Example / Concrete Special Case
 

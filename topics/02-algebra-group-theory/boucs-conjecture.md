@@ -4,10 +4,11 @@ title: "Bouc's Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bouc's Conjecture
@@ -80,12 +81,14 @@ Proven: $D/D^{\Omega} = 0$ as $p$-biset functors for $p$ odd, and $D(P)/D^{\Omeg
 
 Open: whether the $2$-biset functor $Q := D/D^{\Omega}$ vanishes. Concretely, the missing step is a classification of the simple $2$-biset functors $S_{H,V}$ that can appear as composition factors of $Q$, together with a proof that each such factor forces a contradiction. Bouc's odd-$p$ argument shows any such $S_{H,V}$ must have minimal group $H$ a Roquette $2$-group; the gap is the four non-cyclic Roquette families ($D_{2^n}$, $Q_{2^n}$, $SD_{2^n}$ and their interaction with $B^{\times}$), for which the required vanishing statement about $\operatorname{Ext}$-groups between $B^{\times}$, $C_b$ and $D$ is not available.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Biset-functor school (Amiens, Lausanne, Bilkent, Ankara).** Bouc, Thévenaz, Yalçın, Coşkun and collaborators continue to develop the functorial calculus: simple biset functors, the slice and section Burnside rings, and the functor $B^{\times}$ of Burnside ring units, which is the precise obstruction group in the $p=2$ sequence.
 - **Endotrivial modules for arbitrary finite groups.** Carlson, Mazza, Nakano, Thévenaz and successors have moved from $p$-groups to $T(G)$ for finite groups of Lie type and sporadic groups; the Dade group of a general finite group $D(G)$ and its "$\Omega$-part" is the natural next target, and Bouc's conjecture is the $p$-group base case.
 - **Fusion-system and block-theoretic reformulations.** Because endo-permutation modules are the source algebras of nilpotent blocks, Bouc's conjecture at $p = 2$ has been reformulated in terms of the Dade group of a fusion system $\mathcal{F}$ on $P$, with the aim of using saturation axioms in place of module constructions *(frontier — verify)*.
 - **Machine-assisted computation.** GAP/Magma computations of $B^{\times}(P)$ and $C_b(P)$ for $2$-groups extend the verified range of $D^{\Omega}(P)$ ranks; the bottleneck remains an independent computation of $D(P)$ itself.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Miller (2025) on *The classification of endotrivial complexes* ([DOI](https://doi.org/10.1016/j.aim.2025.110404)); and Miller (2024) on *Endotrivial complexes* ([DOI](https://doi.org/10.1016/j.jalgebra.2024.03.029)).
 
 ## 8. Future Work
 
@@ -106,9 +109,11 @@ Open: whether the $2$-biset functor $Q := D/D^{\Omega}$ vanishes. Concretely, th
 - **[Related]** S. Bouc, N. Mazza. *The Dade group of (almost) extraspecial $p$-groups.* Journal of Pure and Applied Algebra **192** (2004), 21–51. [DOI](https://doi.org/10.1016/j.jpaa.2004.02.008)
 - **[Related]** J. L. Alperin. *A construction of endo-permutation modules.* Journal of Group Theory **4** (2001), 3–10. [DOI](https://doi.org/10.1515/jgth.2001.005)
 - **[Survey]** J. Thévenaz. *Endo-permutation modules, a guided tour.* In *Group Representation Theory*, EPFL Press, Lausanne, 2007, 115–147.
-- **[Survey / Book]** S. Bouc. *Biset Functors for Finite Groups.* Lecture Notes in Mathematics **1990**, Springer, 2010.
+- **[Survey / Book]** S. Bouc. *Biset Functors for Finite Groups.* Lecture Notes in Mathematics **1990**, Springer, 2010. [DOI](https://doi.org/10.1007/978-3-642-11297-3)
 - **[Survey / Book]** N. Mazza. *Endotrivial Modules.* SpringerBriefs in Mathematics, Springer, 2019. [DOI](https://doi.org/10.1007/978-3-030-18156-7_2)
-- **[Context]** M. Linckelmann. *The Block Theory of Finite Group Algebras*, Volumes 1–2. London Mathematical Society Student Texts, Cambridge University Press, 2018.
+- **[Context]** M. Linckelmann. *The Block Theory of Finite Group Algebras*, Volumes 1–2. London Mathematical Society Student Texts, Cambridge University Press, 2018. [DOI](https://doi.org/10.1017/9781108349307)
+- **[SOTA]** Sam K. Miller. *The classification of endotrivial complexes.* 2025. — [DOI](https://doi.org/10.1016/j.aim.2025.110404)
+- **[SOTA]** Sam K. Miller. *Endotrivial complexes.* 2024. — [DOI](https://doi.org/10.1016/j.jalgebra.2024.03.029)
 
 ## 10. Worked Example / Concrete Special Case
 

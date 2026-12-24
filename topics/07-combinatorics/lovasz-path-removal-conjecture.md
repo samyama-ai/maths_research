@@ -4,10 +4,11 @@ title: "Lovász Path Removal Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Lovász Path Removal Conjecture
@@ -110,14 +111,14 @@ The precise barrier is the removal of the exceptional structure in the 2008 theo
 
 - **[Foundational]** Tutte, W. T. *How to draw a graph.* Proceedings of the London Mathematical Society 13 (1963), 743–767.
 - **[Foundational]** Lovász, L. *Combinatorial Problems and Exercises.* North-Holland, Amsterdam, 1979.
-- **[Foundational]** Thomassen, C., Toft, B. *Non-separating induced cycles in graphs.* Journal of Combinatorial Theory, Series B 31 (1981), 199–224.
+- **[Foundational]** Thomassen, C., Toft, B. *Non-separating induced cycles in graphs.* Journal of Combinatorial Theory, Series B 31 (1981), 199–224. [DOI](https://doi.org/10.1016/s0095-8956(81)80025-1)
 - **[Foundational]** Thomassen, C. *Nonseparating cycles in $k$-connected graphs.* Journal of Graph Theory 5 (1981), 351–354.
-- **[SOTA]** Chen, G., Gould, R. J., Yu, X. *Graph connectivity after path removal.* Combinatorica 23 (2003), 185–203.
+- **[SOTA]** Chen, G., Gould, R. J., Yu, X. *Graph connectivity after path removal.* Combinatorica 23 (2003), 185–203. [DOI](https://doi.org/10.1007/s003-0018-z)
 - **[SOTA]** Kriesell, M. *Induced paths in 5-connected graphs.* Journal of Graph Theory 36 (2001), 52–58.
 - **[SOTA / Recent]** Kawarabayashi, K., Lee, O., Reed, B., Wollan, P. *A weaker version of Lovász' path removal conjecture.* Journal of Combinatorial Theory, Series B 98 (2008), 972–979.
-- **[Related]** Fujita, S., Kawarabayashi, K. *Connectivity keeping edges in graphs with large minimum degree.* Journal of Combinatorial Theory, Series B 98 (2008), 805–811.
+- **[Related]** Fujita, S., Kawarabayashi, K. *Connectivity keeping edges in graphs with large minimum degree.* Journal of Combinatorial Theory, Series B 98 (2008), 805–811. [DOI](https://doi.org/10.1016/j.jctb.2007.11.001)
 - **[Survey]** Kriesell, M. *A survey on contractible edges in graphs of a prescribed vertex connectivity.* Graphs and Combinatorics 18 (2002), 1–30.
-- **[Survey]** Bondy, J. A., Murty, U. S. R. *Graph Theory.* Springer, Graduate Texts in Mathematics 244, 2008.
+- **[Survey]** Bondy, J. A., Murty, U. S. R. *Graph Theory.* Springer, Graduate Texts in Mathematics 244, 2008. [DOI](https://doi.org/10.1007/978-1-84628-970-5)
 
 ## 10. Worked Example / Concrete Special Case
 

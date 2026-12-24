@@ -4,10 +4,11 @@ title: "Gopakumar-Vafa Conjecture"
 topic: 04-topology
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Gopakumar-Vafa Conjecture
@@ -77,13 +78,15 @@ The precise mathematical barrier separating the current state of the art from a 
 
 While Ionel and Parker solved integrality symplectically by perturbing the almost-complex structure $J$, algebraic geometry demands rigid motives and exact equivalences at the level of derived categories. The gap requires a universal functorial proof showing that the generating series of PT stable pair invariants (which is known to equal the GW generating series) perfectly aligns with the perverse-sheaf hypercohomology generating series defined by Maulik and Toda. Furthermore, a universal geometric bound on the arithmetic genus of one-dimensional stable sheaves on an arbitrary projective CY3 must be established to satisfy the finiteness condition.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Current active research involves categorification and the representation theory of Cohomological Hall Algebras (CoHA). Groups led by Ben Davison and Sven Meinhardt are heavily utilizing CoHA of the moduli stacks of representations of quivers with potentials. 
 
 *(frontier — verify)* Recent preprints claim that the BPS Lie algebra structure underlying the CoHA directly forces the required finiteness property by showing that the perverse filtration on the hypercohomology trivially truncates at a degree governed by the intersection form of the quiver. 
 
 Additionally, researchers are pushing the boundary of motivic Donaldson-Thomas invariants. By lifting the numerical GV invariants to elements in the Grothendieck ring of varieties (or mixed Hodge modules), mathematicians are attempting to prove the GV conjecture by showing it is simply a shadow of a much stronger geometric isomorphism of moduli spaces.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bousseau et al. (2024) on *Stable maps to Looijenga pairs* ([DOI](https://doi.org/10.2140/gt.2024.28.393)); and Katz et al. (2024) on *Topological Strings on Non-commutative Resolutions* ([DOI](https://doi.org/10.1007/s00220-023-04896-2)).
 
 ## 8. Future Work
 
@@ -99,6 +102,8 @@ Leading mathematicians such as R. Pandharipande, D. Joyce, and Y. Toda suggest t
 - **[SOTA / Recent]** D. Maulik, Y. Toda. *Gopakumar-Vafa invariants via vanishing cycles.* Inventiones mathematicae, 213(3): 1017–1097, 2018. [DOI](https://doi.org/10.1007/s00222-018-0800-6)
 - **[SOTA / Recent]** B. Davison, S. Meinhardt. *Cohomological Donaldson-Thomas theory of a quiver with potential and quantum enveloping algebras.* Inventiones mathematicae, 221(3): 777–871, 2020. [DOI](https://doi.org/10.1007/s00222-020-00961-y)
 - **[Survey]** R. Pandharipande. *Gromov-Witten theory and the Gopakumar-Vafa formula.* Proceedings of the International Congress of Mathematicians—Rio de Janeiro 2018. Vol. I. Plenary lectures, 849–872, 2018.
+- **[SOTA]** Pierrick Bousseau, Andrea Brini, Michel van Garrel. *Stable maps to Looijenga pairs.* 2024. — [DOI](https://doi.org/10.2140/gt.2024.28.393)
+- **[SOTA]** Sheldon Katz, Albrecht Klemm, et al.. *Topological Strings on Non-commutative Resolutions.* 2024. — [DOI](https://doi.org/10.1007/s00220-023-04896-2)
 
 ## 10. Worked Example / Concrete Special Case
 

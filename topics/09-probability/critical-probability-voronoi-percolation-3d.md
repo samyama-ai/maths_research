@@ -4,10 +4,11 @@ title: "Critical Probability for 3D Voronoi Percolation"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Critical Probability for 3D Voronoi Percolation
@@ -95,11 +96,11 @@ Leading mathematicians outline several explicit pathways to make progress on $p_
 
 ## 9. Key References
 
--   **[Foundational]** Gilbert, E. N. *Random Subdivisions of Space into Crystals.* The Annals of Mathematical Statistics, 1962.
+-   **[Foundational]** Gilbert, E. N. *Random Subdivisions of Space into Crystals.* The Annals of Mathematical Statistics, 1962. [DOI](https://doi.org/10.1214/aoms/1177704464)
 -   **[Foundational]** Jerauld, G. R., Scriven, L. E., & Davis, H. T. *Percolation and conduction on Voronoi and Delaunay tessellations.* Journal of Physics C: Solid State Physics, 1984.
--   **[SOTA / Recent]** Bollobás, B., & Riordan, O. *The critical probability for random Voronoi percolation in the plane is 1/2.* Probability Theory and Related Fields, 2006.
--   **[SOTA / Recent]** Duminil-Copin, H., Raoufi, A., & Tassion, V. *Sharp phase transition for the Boolean model and Voronoi percolation.* Journal of the European Mathematical Society, 2019. 
--   **[Survey]** Meester, R., & Roy, R. *Continuum Percolation.* Cambridge University Press, 1996.
+-   **[SOTA / Recent]** Bollobás, B., & Riordan, O. *The critical probability for random Voronoi percolation in the plane is 1/2.* Probability Theory and Related Fields, 2006. [DOI](https://doi.org/10.1007/s00440-005-0490-z)
+-   **[SOTA / Recent]** Duminil-Copin, H., Raoufi, A., & Tassion, V. *Sharp phase transition for the Boolean model and Voronoi percolation.* Journal of the European Mathematical Society, 2019.
+-   **[Survey]** Meester, R., & Roy, R. *Continuum Percolation.* Cambridge University Press, 1996. [DOI](https://doi.org/10.1017/cbo9780511895357)
 
 ## 10. Worked Example / Concrete Special Case
 

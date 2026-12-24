@@ -4,10 +4,11 @@ title: "Minkowski Problem for Torsional Rigidity"
 topic: 06-pdes
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Minkowski Problem for Torsional Rigidity
@@ -94,12 +95,14 @@ Existence and uniqueness at $p=1$ are theorems; what remains is a two-part gap.
 $$T\big((1-t)\cdot_p K +_p t\cdot_p L\big)^{\frac{p}{n+2}} \ge (1-t)T(K)^{\frac{p}{n+2}} + tT(L)^{\frac{p}{n+2}},\qquad 0\le p<1,$$
 or a replacement variational functional whose Euler–Lagrange equation is the $L_p$ torsional equation.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Florence / Italian convex geometry school** (Colesanti and collaborators): variational functionals, Hadamard formulas, and equality cases for Brunn–Minkowski-type inequalities; extensions to the $p$-torsional rigidity of the $p$-Laplacian.
 - **US–China Minkowski-problem network** (Lutwak–Yang–Zhang lineage, and groups in Beijing, Wuhan, Hunan): $L_p$, dual, and Orlicz torsional Minkowski problems; polytopal existence for $p \le 0$ by discrete approximation. *(frontier — verify)* Several 2024–2026 preprints claim existence for the Orlicz torsional problem under a growth condition on the Orlicz function.
 - **Nonlinear potential theory** (Akman, Lewis, Vogel and coauthors): the Memoirs AMS program on Brunn–Minkowski and Minkowski problems for $\mathcal{A}$-harmonic capacity gives the closest available regularity technology; adapting their boundary Harnack estimates to the torsion setting is an active line. *(frontier — verify)*
 - **Regularity via degenerate Monge–Ampère**: attempts to treat $|\nabla u|^2$ as a Hölder coefficient obtained by a fixed-point/continuity method on the space of $C^{2,\alpha}$ bodies. Works locally near the ball; global closure of the continuity path is unproven.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Huang et al. (2025) on *Minkowski problems for geometric measures* ([DOI](https://doi.org/10.1090/bull/1858)); and Mei et al. (2025) on *The capillary Minkowski problem* ([DOI](https://doi.org/10.1016/j.aim.2025.110230)).
 
 ## 8. Future Work
 
@@ -112,18 +115,20 @@ or a replacement variational functional whose Euler–Lagrange equation is the $
 ## 9. Key References
 
 - **[Foundational]** Colesanti, A.; Fimiani, M. *The Minkowski problem for torsional rigidity.* Indiana University Mathematics Journal, **59** (2010), 1013–1039.
-- **[Foundational]** Borell, C. *Greenian potentials and concavity.* Mathematische Annalen, **272** (1985), 155–160.
-- **[Foundational]** Jerison, D. *A Minkowski problem for electrostatic capacity.* Acta Mathematica, **176** (1996), 1–47.
-- **[Foundational]** Caffarelli, L. A.; Jerison, D.; Lieb, E. H. *On the case of equality in the Brunn–Minkowski inequality for capacity.* Advances in Mathematics, **117** (1996), 193–207.
-- **[Foundational]** Colesanti, A.; Cuoghi, P.; Salani, P. *Brunn–Minkowski inequalities for two functionals involving the $p$-Laplace operator.* Applicable Analysis, **85** (2006), 45–66.
-- **[Foundational]** Colesanti, A. *Brunn–Minkowski inequalities for variational functionals and related problems.* Advances in Mathematics, **194** (2005), 105–140.
+- **[Foundational]** Borell, C. *Greenian potentials and concavity.* Mathematische Annalen, **272** (1985), 155–160. [DOI](https://doi.org/10.1007/bf01455935)
+- **[Foundational]** Jerison, D. *A Minkowski problem for electrostatic capacity.* Acta Mathematica, **176** (1996), 1–47. [DOI](https://doi.org/10.1007/bf02547334)
+- **[Foundational]** Caffarelli, L. A.; Jerison, D.; Lieb, E. H. *On the case of equality in the Brunn–Minkowski inequality for capacity.* Advances in Mathematics, **117** (1996), 193–207. [DOI](https://doi.org/10.1006/aima.1996.0008)
+- **[Foundational]** Colesanti, A.; Cuoghi, P.; Salani, P. *Brunn–Minkowski inequalities for two functionals involving the $p$-Laplace operator.* Applicable Analysis, **85** (2006), 45–66. [DOI](https://doi.org/10.1080/00036810500277819)
+- **[Foundational]** Colesanti, A. *Brunn–Minkowski inequalities for variational functionals and related problems.* Advances in Mathematics, **194** (2005), 105–140. [DOI](https://doi.org/10.1016/j.aim.2004.06.002)
 - **[SOTA / Recent]** Colesanti, A.; Nyström, K.; Salani, P.; Xiao, J.; Yang, D.; Zhang, G. *The Hadamard variational formula and the Minkowski problem for $p$-capacity.* Advances in Mathematics, **285** (2015), 1511–1588.
 - **[SOTA / Recent]** Akman, M.; Gong, J.; Hineman, J.; Lewis, J.; Vogel, A. *The Brunn–Minkowski inequality and a Minkowski problem for nonlinear capacity.* Memoirs of the American Mathematical Society, **275** (2022), no. 1348.
-- **[SOTA / Recent]** Chou, K.-S.; Wang, X.-J. *The $L_p$-Minkowski problem and the Minkowski problem in centroaffine geometry.* Advances in Mathematics, **205** (2006), 33–83.
+- **[SOTA / Recent]** Chou, K.-S.; Wang, X.-J. *The $L_p$-Minkowski problem and the Minkowski problem in centroaffine geometry.* Advances in Mathematics, **205** (2006), 33–83. [DOI](https://doi.org/10.1016/j.aim.2005.07.004)
 - **[SOTA / Recent]** Lutwak, E. *The Brunn–Minkowski–Firey theory I: Mixed volumes and the Minkowski problem.* Journal of Differential Geometry, **38** (1993), 131–150.
 - **[Survey]** Schneider, R. *Convex Bodies: The Brunn–Minkowski Theory*, 2nd expanded edition. Cambridge University Press, 2014.
-- **[Survey]** Pólya, G.; Szegő, G. *Isoperimetric Inequalities in Mathematical Physics.* Princeton University Press, 1951.
-- **[Survey]** Huang, Y.; Lutwak, E.; Yang, D.; Zhang, G. *Geometric measures in the dual Brunn–Minkowski theory and their associated Minkowski problems.* Acta Mathematica, **216** (2016), 325–388.
+- **[Survey]** Pólya, G.; Szegő, G. *Isoperimetric Inequalities in Mathematical Physics.* Princeton University Press, 1951. [DOI](https://doi.org/10.1515/9781400882663)
+- **[Survey]** Huang, Y.; Lutwak, E.; Yang, D.; Zhang, G. *Geometric measures in the dual Brunn–Minkowski theory and their associated Minkowski problems.* Acta Mathematica, **216** (2016), 325–388. [DOI](https://doi.org/10.1007/s11511-016-0140-6)
+- **[SOTA]** Yong Huang, Deane Yang, Gaoyong Zhang. *Minkowski problems for geometric measures.* 2025. — [DOI](https://doi.org/10.1090/bull/1858)
+- **[SOTA]** Xinqun Mei, Guofang Wang, Liangjun Weng. *The capillary Minkowski problem.* 2025. — [DOI](https://doi.org/10.1016/j.aim.2025.110230)
 
 ## 10. Worked Example / Concrete Special Case
 

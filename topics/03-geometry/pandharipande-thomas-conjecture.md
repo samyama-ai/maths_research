@@ -4,10 +4,11 @@ title: "Pandharipande-Thomas Conjecture"
 topic: 03-geometry
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Pandharipande-Thomas Conjecture
@@ -60,7 +61,7 @@ with $n^g_\beta = 0$ for $g \gg 0$; equivalently the log of the full series is a
 - **2010–11.** Toda (*JAMS* 23) and Bridgeland (*JAMS* 24) prove the DT/PT correspondence for Calabi–Yau 3-folds by Hall-algebra wall-crossing; Stoppa–Thomas give a GIT/derived-category wall-crossing proof of the Euler-characteristic version.
 - **2011.** Maulik–Oblomkov–Okounkov–Pandharipande prove GW/DT for **all nonsingular projective toric 3-folds** (*Invent. Math.* 186), via the equivariant vertex and $\mathbb{C}^*$-localization.
 - **2014–2017.** Pandharipande–Pixton prove the descendent GW/Pairs correspondence for toric 3-folds (*Geom. Topol.* 18) and for the **quintic 3-fold** and many complete intersections in products of projective spaces (*JAMS* 30).
-- **2023.** Pardon, *Universally counting curves in Calabi–Yau threefolds* (arXiv:2308.14432), proves the GW/DT and hence GW/PT correspondence for all Calabi–Yau 3-folds by constructing a universal curve-counting invariant, resolving the MNOP/PT conjectures in the CY3 case.
+- **2023.** Pardon, *Universally counting curves in Calabi–Yau threefolds* (arXiv:2308.02948), proves the GW/DT and hence GW/PT correspondence for all Calabi–Yau 3-folds by constructing a universal curve-counting invariant, resolving the MNOP/PT conjectures in the CY3 case.
 
 ## 4. Partial Results / Verified Cases
 
@@ -89,7 +90,7 @@ Proven: the full package for Calabi–Yau 3-folds (Pardon 2023, on top of Bridge
 
 The precise missing step is a *virtual* wall-crossing formula: an identity comparing $[\,I_n(X,\beta)\,]^{\mathrm{vir}}$ and $[\,P_n(X,\beta)\,]^{\mathrm{vir}}$ that does not pass through weighted Euler characteristics. Equivalently, one needs either (a) a shifted-symplectic / Joyce-style vertex algebra wall-crossing valid without the CY3 symmetry, or (b) a direct geometric proof that $P_{n,\beta}=0$ for $n \ll 0$ together with the $q\mapsto 1/q$ functional equation, for arbitrary $X$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Joyce's vertex algebra wall-crossing** (Oxford) for moduli of sheaves on higher-dimensional and non-CY targets, aiming at virtual DT/PT identities without the antisymmetry hypothesis. *(frontier — verify)*
 - **Post-Pardon program.** Extensions of *Universally counting curves in Calabi–Yau threefolds* toward Gopakumar–Vafa integrality and toward non-CY targets are actively pursued (Pardon; Stanford/Princeton). *(frontier — verify)*
@@ -97,6 +98,8 @@ The precise missing step is a *virtual* wall-crossing formula: an identity compa
 - **K-theoretic and refined lifts.** Okounkov's K-theoretic DT/PT, Nekrasov–Okounkov's *Membranes and Sheaves*, and the refined topological vertex; the refined GW/PT correspondence remains conjectural for compact targets.
 - **Categorification / cohomological DT** (Kinjo, Toda, Szendrői schools): DT/PT at the level of vanishing-cycle cohomology, which would upgrade the numerical statement.
 - **Gopakumar–Vafa via Maulik–Toda**: defining $n^g_\beta$ from perverse sheaves on the moduli of 1-dimensional sheaves; known counterexamples to the naive form (Maulik–Toda themselves flag irreducibility hypotheses) keep this open.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kuhn et al. (2026) on *The 3-fold K-theoretic DT/PT vertex correspondence holds* ([DOI](https://doi.org/10.2140/gt.2026.30.71)); and Maulik et al. (2024) on *Logarithmic Donaldson–Thomas theory* ([DOI](https://doi.org/10.1017/fmp.2024.1)).
 
 ## 8. Future Work
 
@@ -111,7 +114,7 @@ The precise missing step is a *virtual* wall-crossing formula: an identity compa
 - **[Foundational]** R. Pandharipande, R. P. Thomas. *Curve counting via stable pairs in the derived category.* Inventiones Mathematicae 178 (2009), 407–447. [DOI](https://doi.org/10.1007/s00222-009-0203-9)
 - **[Foundational]** R. Pandharipande, R. P. Thomas. *Stable pairs and BPS invariants.* Journal of the AMS 23 (2010), 267–297. [DOI](https://doi.org/10.1090/s0894-0347-09-00646-8)
 - **[Foundational]** D. Maulik, N. Nekrasov, A. Okounkov, R. Pandharipande. *Gromov–Witten theory and Donaldson–Thomas theory, I and II.* Compositio Mathematica 142 (2006), 1263–1285 and 1286–1304. [DOI](https://doi.org/10.1112/s0010437x06002314)
-- **[SOTA / Recent]** J. Pardon. *Universally counting curves in Calabi–Yau threefolds.* arXiv:2308.14432, 2023.
+- **[SOTA / Recent]** J. Pardon. *Universally counting curves in Calabi–Yau threefolds.* arXiv:2308.02948, 2023. [DOI](https://doi.org/10.1088/1361-648x/acc22a)
 - **[SOTA]** T. Bridgeland. *Hall algebras and curve-counting invariants.* Journal of the AMS 24 (2011), 969–998. [DOI](https://doi.org/10.1090/s0894-0347-2011-00701-7)
 - **[SOTA]** Y. Toda. *Curve counting theories via stable objects I: DT/PT correspondence.* Journal of the AMS 23 (2010), 1119–1157. [DOI](https://doi.org/10.1090/s0894-0347-10-00670-3)
 - **[SOTA]** D. Maulik, A. Oblomkov, A. Okounkov, R. Pandharipande. *Gromov–Witten/Donaldson–Thomas correspondence for toric 3-folds.* Inventiones Mathematicae 186 (2011), 435–479. [DOI](https://doi.org/10.1007/s00222-011-0322-y)
@@ -120,6 +123,8 @@ The precise missing step is a *virtual* wall-crossing formula: an identity compa
 - **[Recent]** Y. Cao, D. Maulik, Y. Toda. *Stable pairs and Gopakumar–Vafa type invariants for Calabi–Yau 4-folds.* Journal of the EMS 24 (2022), 527–581. [DOI](https://doi.org/10.4171/jems/1110)
 - **[Survey]** R. Pandharipande, R. P. Thomas. *13/2 ways of counting curves.* In *Moduli Spaces*, LMS Lecture Note Series 411, Cambridge University Press, 2014, 282–333. [DOI](https://doi.org/10.1017/cbo9781107279544.007)
 - **[Survey]** R. Pandharipande. *Descendents for stable pairs on 3-folds.* In *Modern Geometry: A Celebration of the Work of Simon Donaldson*, Proc. Sympos. Pure Math. 99, AMS, 2018. [DOI](https://doi.org/10.1090/pspum/099/01743)
+- **[SOTA]** Nikolas Kuhn, Henry X. Liu, Felix Thimm. *The 3-fold K-theoretic DT/PT vertex correspondence holds.* 2026. — [DOI](https://doi.org/10.2140/gt.2026.30.71)
+- **[SOTA]** Davesh Maulik, Dhruv Ranganathan. *Logarithmic Donaldson–Thomas theory.* 2024. — [DOI](https://doi.org/10.1017/fmp.2024.1)
 
 ## 10. Worked Example / Concrete Special Case
 

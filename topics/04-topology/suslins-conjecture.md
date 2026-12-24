@@ -4,10 +4,11 @@ title: "Suslin's Conjecture"
 topic: 04-topology
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Suslin's Conjecture
@@ -88,12 +89,14 @@ Proven: $\mathrm{Con}(\mathrm{SH})$ and $\mathrm{Con}(\neg\mathrm{SH})$ at $\ome
 
 Open: the step from *"$\mathrm{GCH}+\square(\lambda^+)$ gives a $\lambda^+$-Suslin tree"* to *"GCH alone gives one"*, i.e. eliminating the square hypothesis. Equivalently: is "$\mathrm{GCH}$ + there is no $\aleph_{\omega+1}$-Suslin tree" consistent, and from what large cardinal? Since $\neg\square(\lambda^+)$ has substantial consistency strength (a Woodin-like hypothesis), the gap is exactly the strength of failure of coherence at successors of singulars. A second gap: does SH itself have any consistency strength beyond ZFC (known: none at $\omega_1$), while "no $\kappa$-Suslin trees for all regular $\kappa>\omega$" plainly does.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Brodsky–Rinot programme (Bar-Ilan).** The microscopic approach and the proxy principles $\mathrm{P}^-(\kappa,\mu,\mathcal{R},\theta)$ continue to be extended to free Suslin trees, $\kappa$-Suslin trees with prescribed automorphism groups, and trees whose powers stay Suslin. *(frontier — verify: unpublished extensions to $\aleph_{\omega+1}$ under weak square variants.)*
 - **Ostaszewski square and homogeneity.** Constructions of homogeneous and rigid Suslin trees, separating Suslin-ness from higher-order rigidity properties.
 - **Reflection principles.** Work relating stationary reflection, $\mathrm{ITP}$/$\mathrm{ISP}$ tree properties, and the non-existence of $\kappa$-Suslin trees at $\aleph_2,\aleph_3$ (Weiss, Viale, Fontanella, Sinapova, Unger).
 - **Topology side.** Consequences of SH for hereditarily Lindelöf/hereditarily separable duality (S-space and L-space problems), following Todorcevic and Moore's ZFC L-space.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Rinot et al. (2024) on *Full Souslin trees at small cardinals* ([DOI](https://doi.org/10.1112/jlms.12957)); and Brodsky et al. (2025) on *Proxy principles in combinatorial set theory* ([DOI](https://doi.org/10.64191/zr24040410103)).
 
 ## 8. Future Work
 
@@ -106,18 +109,20 @@ Open: the step from *"$\mathrm{GCH}+\square(\lambda^+)$ gives a $\lambda^+$-Susl
 
 - **[Foundational]** M. Suslin. *Problème 3.* Fundamenta Mathematicae 1 (1920), p. 223.
 - **[Foundational]** Đ. Kurepa. *Ensembles ordonnés et ramifiés.* Publ. Math. Univ. Belgrade 4 (1935), 1–138.
-- **[Foundational]** S. Tennenbaum. *Souslin's problem.* Proc. Natl. Acad. Sci. USA 59 (1968), 60–63.
+- **[Foundational]** S. Tennenbaum. *Souslin's problem.* Proc. Natl. Acad. Sci. USA 59 (1968), 60–63. [DOI](https://doi.org/10.1073/pnas.59.1.60)
 - **[Foundational]** T. Jech. *Non-provability of Souslin's hypothesis.* Commentationes Mathematicae Universitatis Carolinae 8 (1967), 291–305.
 - **[Foundational]** R. M. Solovay, S. Tennenbaum. *Iterated Cohen extensions and Souslin's problem.* Annals of Mathematics 94 (1971), 201–245. [DOI](https://doi.org/10.2307/1970860)
 - **[Foundational]** R. B. Jensen. *The fine structure of the constructible hierarchy.* Annals of Mathematical Logic 4 (1972), 229–308. [DOI](https://doi.org/10.1016/0003-4843(72)90008-3)
 - **[Survey]** K. Devlin, H. Johnsbråten. *The Souslin Problem.* Lecture Notes in Mathematics 405, Springer, 1974. [DOI](https://doi.org/10.1007/bfb0065979)
-- **[Survey]** M. E. Rudin. *Souslin's conjecture.* American Mathematical Monthly 76 (1969), 1113–1119.
+- **[Survey]** M. E. Rudin. *Souslin's conjecture.* American Mathematical Monthly 76 (1969), 1113–1119. [DOI](https://doi.org/10.1080/00029890.1969.12000425)
 - **[Survey]** T. Jech. *Set Theory: The Third Millennium Edition.* Springer, 2003 (Chapters 9, 15, 27).
 - **[Survey]** S. Todorcevic. *Partition Problems in Topology.* Contemporary Mathematics 84, AMS, 1989. [DOI](https://doi.org/10.1090/conm/084)
 - **[SOTA]** A. Rinot. *Higher Souslin trees and the GCH, revisited.* Advances in Mathematics 311 (2017), 510–531. [DOI](https://doi.org/10.1016/j.aim.2017.03.002)
 - **[SOTA]** A. Brodsky, A. Rinot. *A microscopic approach to Souslin-tree constructions, Part I.* Annals of Pure and Applied Logic 168 (2017), 1949–2007. [DOI](https://doi.org/10.1016/j.apal.2017.05.003)
 - **[SOTA]** P. Larson, S. Todorcevic. *Katětov's problem.* Transactions of the AMS 354 (2002), 1783–1791.
-- **[Related]** S. Shelah. *Proper and Improper Forcing,* 2nd ed., Springer, 1998.
+- **[Related]** S. Shelah. *Proper and Improper Forcing,* 2nd ed., Springer, 1998. [DOI](https://doi.org/10.1007/978-3-662-12831-2)
+- **[SOTA]** Assaf Rinot, Shira Yadai, Zhixing You. *Full Souslin trees at small cardinals.* 2024. — [DOI](https://doi.org/10.1112/jlms.12957)
+- **[SOTA]** Ari Meir Brodsky, Assaf Rinot, Shira Yadai. *Proxy principles in combinatorial set theory.* 2025. — [DOI](https://doi.org/10.64191/zr24040410103)
 
 ## 10. Worked Example / Concrete Special Case
 

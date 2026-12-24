@@ -4,10 +4,11 @@ title: "Grand Riemann Hypothesis"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Grand Riemann Hypothesis
@@ -88,9 +89,9 @@ Leading mathematicians suggest that attacking the Grand RH head-on via classical
 ## 9. Key References
 
 - **[Foundational]** Godement, R. and Jacquet, H. *Zeta Functions of Simple Algebras.* Lecture Notes in Mathematics, Vol. 260, Springer-Verlag, 1972. [DOI](https://doi.org/10.1007/bfb0070263)
-- **[Foundational]** Iwaniec, H. and Kowalski, E. *Analytic Number Theory.* American Mathematical Society Colloquium Publications, Vol. 53, 2004.
+- **[Foundational]** Iwaniec, H. and Kowalski, E. *Analytic Number Theory.* American Mathematical Society Colloquium Publications, Vol. 53, 2004. [DOI](https://doi.org/10.1090/coll/053)
 - **[Survey]** Sarnak, P. *Problems of the Millennium: The Riemann Hypothesis.* Clay Mathematics Institute, 2004.
-- **[SOTA / Recent]** Katz, N. M. and Sarnak, P. *Random Matrices, Frobenius Eigenvalues, and Monodromy.* American Mathematical Society Colloquium Publications, Vol. 45, 1999.
+- **[SOTA / Recent]** Katz, N. M. and Sarnak, P. *Random Matrices, Frobenius Eigenvalues, and Monodromy.* American Mathematical Society Colloquium Publications, Vol. 45, 1999. [DOI](https://doi.org/10.1090/coll/045)
 - **[SOTA / Recent]** Connes, A. and Consani, C. *On the notion of geometry over $\mathbb{F}_1$.* Journal of Algebraic Geometry, 20(3), 525-557, 2011.
 
 ## 10. Worked Example / Concrete Special Case

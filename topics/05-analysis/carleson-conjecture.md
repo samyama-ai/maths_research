@@ -4,10 +4,11 @@ title: "Carleson Conjecture"
 topic: 05-analysis
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Carleson Conjecture
@@ -116,7 +117,7 @@ The remaining gap is dimensional. In $\mathbb{R}^n$, $n \ge 3$, the natural $\va
 - **[SOTA]** J. Azzam, M. Mourgoglou, X. Tolsa. *Mutual absolute continuity of interior and exterior harmonic measure implies rectifiability.* Communications on Pure and Applied Mathematics, 70 (2017), 2121–2163. [DOI](https://doi.org/10.1002/cpa.21687)
 - **[Survey]** G. David, S. Semmes. *Singular Integrals and Rectifiable Sets in $\mathbb{R}^n$: Beyond Lipschitz Graphs.* Astérisque 193, Société Mathématique de France, 1991.
 - **[Survey]** X. Tolsa. *Analytic Capacity, the Cauchy Transform, and Non-homogeneous Calderón–Zygmund Theory.* Progress in Mathematics 307, Birkhäuser, 2014. [DOI](https://doi.org/10.1007/978-3-319-00596-6)
-- **[Survey]** P. Mattila. *Geometry of Sets and Measures in Euclidean Spaces: Fractals and Rectifiability.* Cambridge University Press, 1995.
+- **[Survey]** P. Mattila. *Geometry of Sets and Measures in Euclidean Spaces: Fractals and Rectifiability.* Cambridge University Press, 1995. [DOI](https://doi.org/10.1017/cbo9780511623813)
 
 ## 10. Worked Example / Concrete Special Case
 

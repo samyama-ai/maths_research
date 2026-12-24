@@ -4,10 +4,11 @@ title: "Critical Probability for Site Percolation on the Square Lattice"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Critical Probability for Site Percolation on the Square Lattice
@@ -92,11 +93,11 @@ Leading mathematicians suggest the following pathways to pierce the current stal
 ## 9. Key References
 
 - **[Foundational]** Broadbent, S. R., & Hammersley, J. M. *Percolation processes: I. Crystals and mazes.* Mathematical Proceedings of the Cambridge Philosophical Society, 1957.
-- **[Foundational]** Kesten, H. *The critical probability of bond percolation on the square lattice equals 1/2.* Communications in Mathematical Physics, 1980.
-- **[Foundational]** Wierman, J. C. *Substitution method critical probability bounds for the square lattice site percolation model.* Combinatorics, Probability and Computing, 1995.
-- **[SOTA / Recent]** van den Berg, J., & Ermakov, A. *A new lower bound for the critical probability of site percolation on the square lattice.* Random Structures & Algorithms, 1996.
-- **[SOTA / Recent]** Ziff, R. M. *Spanning probability in 2D percolation.* Physical Review Letters, 1992.
-- **[Survey]** Grimmett, G. R. *Percolation.* Springer, 1999.
+- **[Foundational]** Kesten, H. *The critical probability of bond percolation on the square lattice equals 1/2.* Communications in Mathematical Physics, 1980. [DOI](https://doi.org/10.1007/bf01197577)
+- **[Foundational]** Wierman, J. C. *Substitution method critical probability bounds for the square lattice site percolation model.* Combinatorics, Probability and Computing, 1995. [DOI](https://doi.org/10.1017/s0963548300001565)
+- **[SOTA / Recent]** van den Berg, J., & Ermakov, A. *A new lower bound for the critical probability of site percolation on the square lattice.* Random Structures & Algorithms, 1996. [DOI](https://doi.org/10.1002/(sici)1098-2418(199605)8:3<199::aid-rsa4>3.0.co;2-t)
+- **[SOTA / Recent]** Ziff, R. M. *Spanning probability in 2D percolation.* Physical Review Letters, 1992. [DOI](https://doi.org/10.1103/physrevlett.69.2670)
+- **[Survey]** Grimmett, G. R. *Percolation.* Springer, 1999. [DOI](https://doi.org/10.1007/978-3-662-03981-6)
 
 ## 10. Worked Example / Concrete Special Case
 

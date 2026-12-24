@@ -4,10 +4,11 @@ title: "Lempel-Ziv Parallelization"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Lempel-Ziv Parallelization
@@ -81,12 +82,14 @@ where $\mathrm{prev}(i)$ / $\mathrm{next}(i)$ are the nearest suffix-array neigh
 
 Proven (Section 4) is: *randomized* $O(\log n)$ depth with $O(n)$ work, and *deterministic* $O(\log^2 n)$ depth with $O(n)$ work. The general statement (Q1) asks for both at once. The precise missing step is a **deterministic, work-optimal, $O(\log n)$-depth construction of a suffix-order structure sufficient for $\mathrm{LPF}$** — either a suffix array/tree, or a weaker object (nearest-smaller-suffix pointers, or a string synchronizing set with LCE queries) that suffices. For (Q2), the gap is that every known parallel parser reads all $n$ characters individually; nothing shows $\Omega(n)$ work is necessary, and nothing achieves $o(n)$. For (Q3), the gap is between "exact is P-complete" and "constant-factor is unclassified" — no reduction and no algorithm.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Synchronizing-set parallelism.** Groups around Kempa (Johns Hopkins) and Kociumaka (MPI-INF Saarbrücken) are pushing string synchronizing sets into parallel and compressed-space settings; a parallel LZ77 in $O(z\,\mathrm{polylog}\,n)$ work given a compressed index is the stated target *(frontier — verify)*.
 - **Practical shared-memory / GPU.** Continuation of Shun's line (Berkeley/CMU parlaylib ecosystem) and Kärkkäinen–Kempa–Puglisi (Helsinki) on external-memory and distributed parsing; GPU LZ77 work reports throughput gains but no improved depth bound.
 - **Recompression and grammar routes.** Jeż's recompression yields a naturally parallel $O(\log(n/g^*))$-approximation grammar; converting a grammar back to an exact LZ77 parse in polylog depth is an active question *(frontier — verify)*.
 - **Approximation complexity of LZ78.** Small activity, mainly De Agostino's continued work on bounded-memory dictionary parsers with provable ratios in distributed models.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Abrahão et al. (2024) on *Assembly Theory is an approximation to algorithmic complexity based on LZ compression that does not explain selection or evolution* ([DOI](https://doi.org/10.1371/journal.pcsy.0000014)); and Kociumaka et al. (2024) on *Internal Pattern Matching Queries in a Text and Applications* ([DOI](https://doi.org/10.1137/23m1567618)).
 
 ## 8. Future Work
 
@@ -98,23 +101,25 @@ Proven (Section 4) is: *randomized* $O(\log n)$ depth with $O(n)$ work, and *det
 
 ## 9. Key References
 
-- **[Foundational]** J. Ziv, A. Lempel. *A Universal Algorithm for Sequential Data Compression.* IEEE Transactions on Information Theory 23(3):337–343, 1977.
-- **[Foundational]** J. Ziv, A. Lempel. *Compression of Individual Sequences via Variable-Rate Coding.* IEEE Transactions on Information Theory 24(5):530–536, 1978.
-- **[Foundational]** M. Crochemore, W. Rytter. *Efficient Parallel Algorithms to Test Square-Freeness and Factorize Strings.* Information Processing Letters 38(2):57–60, 1991.
-- **[Foundational]** S. De Agostino. *P-complete Problems in Data Compression.* Theoretical Computer Science 127(1):181–186, 1994.
-- **[Foundational]** O. Berkman, B. Schieber, U. Vishkin. *Optimal Doubly Logarithmic Parallel Algorithms Based on Finding All Nearest Smaller Values.* Journal of Algorithms 14(3):344–370, 1993.
+- **[Foundational]** J. Ziv, A. Lempel. *A Universal Algorithm for Sequential Data Compression.* IEEE Transactions on Information Theory 23(3):337–343, 1977. [DOI](https://doi.org/10.1109/tit.1977.1055714)
+- **[Foundational]** J. Ziv, A. Lempel. *Compression of Individual Sequences via Variable-Rate Coding.* IEEE Transactions on Information Theory 24(5):530–536, 1978. [DOI](https://doi.org/10.1109/tit.1978.1055934)
+- **[Foundational]** M. Crochemore, W. Rytter. *Efficient Parallel Algorithms to Test Square-Freeness and Factorize Strings.* Information Processing Letters 38(2):57–60, 1991. [DOI](https://doi.org/10.1016/0020-0190(91)90223-5)
+- **[Foundational]** S. De Agostino. *P-complete Problems in Data Compression.* Theoretical Computer Science 127(1):181–186, 1994. [DOI](https://doi.org/10.1016/0304-3975(94)90106-6)
+- **[Foundational]** O. Berkman, B. Schieber, U. Vishkin. *Optimal Doubly Logarithmic Parallel Algorithms Based on Finding All Nearest Smaller Values.* Journal of Algorithms 14(3):344–370, 1993. [DOI](https://doi.org/10.1006/jagm.1993.1018)
 - **[SOTA / Recent]** M. Farach, S. Muthukrishnan. *Optimal Parallel Dictionary Matching and Compression.* Proc. 7th ACM Symposium on Parallel Algorithms and Architectures (SPAA), 244–253, 1995.
-- **[SOTA / Recent]** J. Kärkkäinen, P. Sanders, S. Burkhardt. *Linear Work Suffix Array Construction.* Journal of the ACM 53(6):918–936, 2006.
-- **[SOTA / Recent]** M. Crochemore, L. Ilie. *Computing Longest Previous Factor in Linear Time and Applications.* Information Processing Letters 106(2):75–80, 2008.
-- **[SOTA / Recent]** J. Shun, F. Zhao. *Practical Parallel Lempel-Ziv Factorization.* Proc. IEEE Data Compression Conference (DCC), 123–132, 2013.
-- **[SOTA / Recent]** J. Kärkkäinen, D. Kempa, S. J. Puglisi. *Linear Time Lempel-Ziv Factorization: Simple, Fast, Small.* Proc. CPM 2013, LNCS 7922, 189–200.
-- **[SOTA / Recent]** J. Fischer, T. Gagie, P. Gawrychowski, T. Kociumaka. *Approximating LZ77 via Small-Space Multiple-Pattern Matching.* Proc. ESA 2015, LNCS 9294, 533–544.
-- **[SOTA / Recent]** D. Kempa, T. Kociumaka. *String Synchronizing Sets: Sublinear-Time BWT Construction and Optimal LCE Data Structure.* Proc. 51st ACM STOC, 756–767, 2019.
-- **[SOTA / Recent]** J. Ellert. *Sublinear Time Lempel-Ziv (LZ77) Factorization.* Proc. SPIRE 2023, LNCS 14240, 171–187.
+- **[SOTA / Recent]** J. Kärkkäinen, P. Sanders, S. Burkhardt. *Linear Work Suffix Array Construction.* Journal of the ACM 53(6):918–936, 2006. [DOI](https://doi.org/10.1145/1217856.1217858)
+- **[SOTA / Recent]** M. Crochemore, L. Ilie. *Computing Longest Previous Factor in Linear Time and Applications.* Information Processing Letters 106(2):75–80, 2008. [DOI](https://doi.org/10.1016/j.ipl.2007.10.006)
+- **[SOTA / Recent]** J. Shun, F. Zhao. *Practical Parallel Lempel-Ziv Factorization.* Proc. IEEE Data Compression Conference (DCC), 123–132, 2013. [DOI](https://doi.org/10.1109/dcc.2013.20)
+- **[SOTA / Recent]** J. Kärkkäinen, D. Kempa, S. J. Puglisi. *Linear Time Lempel-Ziv Factorization: Simple, Fast, Small.* Proc. CPM 2013, LNCS 7922, 189–200. [DOI](https://doi.org/10.1007/978-3-642-38905-4_19)
+- **[SOTA / Recent]** J. Fischer, T. Gagie, P. Gawrychowski, T. Kociumaka. *Approximating LZ77 via Small-Space Multiple-Pattern Matching.* Proc. ESA 2015, LNCS 9294, 533–544. [DOI](https://doi.org/10.1007/978-3-662-48350-3_45)
+- **[SOTA / Recent]** D. Kempa, T. Kociumaka. *String Synchronizing Sets: Sublinear-Time BWT Construction and Optimal LCE Data Structure.* Proc. 51st ACM STOC, 756–767, 2019. [DOI](https://doi.org/10.1145/3313276.3316368)
+- **[SOTA / Recent]** J. Ellert. *Sublinear Time Lempel-Ziv (LZ77) Factorization.* Proc. SPIRE 2023, LNCS 14240, 171–187. [DOI](https://doi.org/10.1007/978-3-031-43980-3_14)
 - **[Survey]** R. Greenlaw, H. J. Hoover, W. L. Ruzzo. *Limits to Parallel Computation: P-Completeness Theory.* Oxford University Press, 1995.
-- **[Survey]** J. Shun. *Shared-Memory Parallelism Can Be Simple, Fast, and Scalable.* ACM Books \#15, Association for Computing Machinery / Morgan & Claypool, 2017.
-- **[Survey]** W. Rytter. *Application of Lempel–Ziv Factorization to the Approximation of Grammar-Based Compression.* Theoretical Computer Science 302(1–3):211–222, 2003.
-- **[Survey]** M. Charikar, E. Lehman, D. Liu, R. Panigrahy, M. Prabhakaran, A. Sahai, A. Shelat. *The Smallest Grammar Problem.* IEEE Transactions on Information Theory 51(7):2554–2576, 2005.
+- **[Survey]** J. Shun. *Shared-Memory Parallelism Can Be Simple, Fast, and Scalable.* ACM Books \#15, Association for Computing Machinery / Morgan & Claypool, 2017. [DOI](https://doi.org/10.1145/3018787)
+- **[Survey]** W. Rytter. *Application of Lempel–Ziv Factorization to the Approximation of Grammar-Based Compression.* Theoretical Computer Science 302(1–3):211–222, 2003. [DOI](https://doi.org/10.1016/s0304-3975(02)00777-6)
+- **[Survey]** M. Charikar, E. Lehman, D. Liu, R. Panigrahy, M. Prabhakaran, A. Sahai, A. Shelat. *The Smallest Grammar Problem.* IEEE Transactions on Information Theory 51(7):2554–2576, 2005. [DOI](https://doi.org/10.1109/tit.2005.850116)
+- **[SOTA]** Felipe S. Abrahão, Santiago Hernández-Orozco, et al.. *Assembly Theory is an approximation to algorithmic complexity based on LZ compression that does not explain selection or evolution.* 2024. — [DOI](https://doi.org/10.1371/journal.pcsy.0000014)
+- **[SOTA]** Tomasz Kociumaka, Jakub Radoszewski, et al.. *Internal Pattern Matching Queries in a Text and Applications.* 2024. — [DOI](https://doi.org/10.1137/23m1567618)
 
 ## 10. Worked Example / Concrete Special Case
 

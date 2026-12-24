@@ -4,10 +4,11 @@ title: "Broue's Abelian Defect Group Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Broué's Abelian Defect Group Conjecture
@@ -95,13 +96,15 @@ The general statement has none of these. The precise missing step is:
 
 Broué's conjecture would follow from a positive answer plus the (also open) claim that the local gluing always yields the stable equivalence. Currently there is no proof even that $k(B) = k(b)$ for abelian $D$ in general.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Perverse-equivalence programme** (Rouquier, Craven, Dudas): compute the predicted $\mathrm{Irr}$-bijection combinatorially from a perversity function, then realize it; used to settle individual quasi-isolated blocks in exceptional Lie types. *(frontier — verify for $E_7$, $E_8$ at $p=3,5$.)*
 - **Deligne–Lusztig geometry** (Dudas, Michel, Bonnafé, Rouquier): explicit computation of $R\Gamma_c$ for varieties beyond Coxeter type, and of the Hecke-algebra action on it.
 - **Morita classification of abelian-defect blocks** (Eaton, Kessar, Külshammer, Livesey, Sambale): complete lists of Morita equivalence classes for small abelian $D$ — a route to Donovan's conjecture that simultaneously certifies Broué in those cases. Recent extensions cover $2$-blocks with abelian defect groups of rank $\le 4$. *(frontier — verify.)*
 - **Inductive conditions and Lie-type reductions** (Ruhstorfer, Brough, Schaeffer Fry, Malle): the machinery built for the McKay and height-zero conjectures — the latter completed by Malle–Navarro–Schaeffer Fry–Tiep (Annals 200, 2024) — is being redirected at block equivalences.
 - **Computational verification** (Koshitani, Kunugi, Müller, Noeske): GAP/MAGMA-driven confirmation for sporadic groups and small Lie-type groups; essentially all sporadic-group blocks with abelian defect are now handled.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhou et al. (2026) on *DG-Constraint Networks B: Condensation Operators and Tilting Complexes—Network Realization of Rickard Equivalences* ([DOI](https://doi.org/10.5281/zenodo.21349055)).
 
 ## 8. Future Work
 
@@ -123,12 +126,13 @@ Broué's conjecture would follow from a positive answer plus the (also open) cla
 - **[SOTA]** C. Bonnafé, R. Rouquier. *Coxeter orbits and modular representations.* Nagoya Mathematical Journal 183 (2006), 1–34. [DOI](https://doi.org/10.1017/s0027763000009259)
 - **[SOTA]** D. Craven, R. Rouquier. *Perverse equivalences and Broué's conjecture.* Advances in Mathematics 248 (2013), 1–58. [DOI](https://doi.org/10.1016/j.aim.2013.07.010)
 - **[SOTA]** R. Kessar, S. Koshitani, M. Linckelmann. *Conjectures of Alperin and Broué for $2$-blocks with elementary abelian defect groups of order $8$.* Journal für die reine und angewandte Mathematik 671 (2012), 101–130. [DOI](https://doi.org/10.1515/crelle.2011.162)
-- **[SOTA]** C. Eaton, R. Kessar, B. Külshammer, B. Sambale. *$2$-blocks with abelian defect groups.* Advances in Mathematics 254 (2014), 706–735.
+- **[SOTA]** C. Eaton, R. Kessar, B. Külshammer, B. Sambale. *$2$-blocks with abelian defect groups.* Advances in Mathematics 254 (2014), 706–735. [DOI](https://doi.org/10.1016/j.aim.2013.12.024)
 - **[SOTA]** R. Kessar, G. Malle. *Quasi-isolated blocks and Brauer's height zero conjecture.* Annals of Mathematics 178 (2013), 321–384. [DOI](https://doi.org/10.4007/annals.2013.178.1.6)
 - **[Related]** D. Craven, C. Eaton, R. Kessar, M. Linckelmann. *The structure of blocks with a Klein four defect group.* Mathematische Zeitschrift 268 (2011), 441–476. [DOI](https://doi.org/10.1007/s00209-010-0679-4)
-- **[Survey]** M. Linckelmann. *The Block Theory of Finite Group Algebras*, Vols. I–II. London Mathematical Society Student Texts 91–92, Cambridge University Press, 2018.
+- **[Survey]** M. Linckelmann. *The Block Theory of Finite Group Algebras*, Vols. I–II. London Mathematical Society Student Texts 91–92, Cambridge University Press, 2018. [DOI](https://doi.org/10.1017/9781108349307)
 - **[Survey]** R. Rouquier. *Derived equivalences and finite dimensional algebras.* Proceedings of the International Congress of Mathematicians, Madrid 2006, Vol. II, EMS, 191–221. [DOI](https://doi.org/10.4171/022-2/9)
 - **[Survey]** J. Chuang, R. Kessar. *Symmetric groups, wreath products, Morita equivalences, and Broué's abelian defect group conjecture.* Bulletin of the London Mathematical Society 34 (2002), 174–184. [DOI](https://doi.org/10.1112/s0024609301008839)
+- **[SOTA]** Changzheng Zhou, ZIQING zhou. *DG-Constraint Networks B: Condensation Operators and Tilting Complexes—Network Realization of Rickard Equivalences.* 2026. — [DOI](https://doi.org/10.5281/zenodo.21349055)
 
 ## 10. Worked Example / Concrete Special Case
 

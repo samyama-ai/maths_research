@@ -4,10 +4,11 @@ title: "Mahlo Cardinals Existence"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Mahlo Cardinals Existence
@@ -117,18 +118,18 @@ Formally, the gap is the interval between $\mathrm{Con}(\mathrm{ZFC} + \{\alpha\
 
 - **[Foundational]** Paul Mahlo. *Über lineare transfinite Mengen.* Berichte über die Verhandlungen der Königlich Sächsischen Gesellschaft der Wissenschaften zu Leipzig, Mathematisch-Physische Klasse 63 (1911), 187–225.
 - **[Foundational]** Paul Mahlo. *Zur Theorie und Anwendung der $\rho_0$-Zahlen.* Same series, 64 (1912), 108–112; 65 (1913), 268–282.
-- **[Foundational]** Azriel Lévy. *Axiom schemata of strong infinity in axiomatic set theory.* Pacific Journal of Mathematics 10 (1960), 223–238.
-- **[Foundational]** Azriel Lévy, Robert Solovay. *Measurable cardinals and the continuum hypothesis.* Israel Journal of Mathematics 5 (1967), 234–248.
-- **[SOTA]** William Mitchell. *Aronszajn trees and the independence of the transfer property.* Annals of Mathematical Logic 5 (1972), 21–46.
-- **[SOTA]** Leo Harrington, Saharon Shelah. *Some exact equiconsistency results in set theory.* Notre Dame Journal of Formal Logic 26 (1985), 178–188.
-- **[SOTA]** Menachem Magidor. *Reflecting stationary sets.* Journal of Symbolic Logic 47 (1982), 755–771.
+- **[Foundational]** Azriel Lévy. *Axiom schemata of strong infinity in axiomatic set theory.* Pacific Journal of Mathematics 10 (1960), 223–238. [DOI](https://doi.org/10.2140/pjm.1960.10.223)
+- **[Foundational]** Azriel Lévy, Robert Solovay. *Measurable cardinals and the continuum hypothesis.* Israel Journal of Mathematics 5 (1967), 234–248. [DOI](https://doi.org/10.1007/bf02771612)
+- **[SOTA]** William Mitchell. *Aronszajn trees and the independence of the transfer property.* Annals of Mathematical Logic 5 (1972), 21–46. [DOI](https://doi.org/10.1016/0003-4843(72)90017-4)
+- **[SOTA]** Leo Harrington, Saharon Shelah. *Some exact equiconsistency results in set theory.* Notre Dame Journal of Formal Logic 26 (1985), 178–188. [DOI](https://doi.org/10.1305/ndjfl/1093870823)
+- **[SOTA]** Menachem Magidor. *Reflecting stationary sets.* Journal of Symbolic Logic 47 (1982), 755–771. [DOI](https://doi.org/10.2307/2273097)
 - **[SOTA]** Michael Rathjen. *Ordinal notations based on a weakly Mahlo cardinal.* Archive for Mathematical Logic 29 (1990), 249–263.
-- **[SOTA]** Michael Rathjen. *Proof-theoretic analysis of KPM.* Archive for Mathematical Logic 30 (1991), 377–403.
+- **[SOTA]** Michael Rathjen. *Proof-theoretic analysis of KPM.* Archive for Mathematical Logic 30 (1991), 377–403. [DOI](https://doi.org/10.1007/bf01621475)
 - **[Recent]** Joan Bagaria. *Derived topologies on ordinals and stationary reflection.* Transactions of the American Mathematical Society 371 (2019), 1981–2002.
-- **[Recent]** Harvey Friedman. *Finite functions and the necessary use of large cardinals.* Annals of Mathematics 148 (1998), 803–893.
+- **[Recent]** Harvey Friedman. *Finite functions and the necessary use of large cardinals.* Annals of Mathematics 148 (1998), 803–893. [DOI](https://doi.org/10.2307/121032)
 - **[Survey]** Akihiro Kanamori. *The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings.* 2nd edition, Springer, 2003.
 - **[Survey]** Thomas Jech. *Set Theory: The Third Millennium Edition.* Springer, 2003 (Chapters 8, 17).
-- **[Survey]** Frank Drake. *Set Theory: An Introduction to Large Cardinals.* North-Holland, 1974.
+- **[Survey]** Frank Drake. *Set Theory: An Introduction to Large Cardinals.* North-Holland, 1974. [DOI](https://doi.org/10.1016/s0049-237x(08)x7091-0)
 - **[Survey]** Michael Rathjen. *The realm of ordinal analysis.* In *Sets and Proofs*, London Mathematical Society Lecture Note Series 258, Cambridge University Press, 1999, 219–279.
 
 ## 10. Worked Example / Concrete Special Case

@@ -4,10 +4,11 @@ title: "Lusternik-Schnirelmann Category of Spheres"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Lusternik-Schnirelmann Category of Spheres
@@ -92,13 +93,15 @@ Proven: equality holds whenever the category of $X$ is *detected* by an additive
 
 The gap is the missing *invariant*: a functor $W$ with $\mathrm{cat}(X)\ge W(X)$, $W(X\times S^n)\ge W(X)+1$, and $W(X)=\mathrm{cat}(X)$ on a class strictly larger than the current one — or, dually, a structural criterion on the $A_\infty$-structure of $\Omega X$ that decides the dichotomy. Concretely, the unresolved boundary is: (i) the case $n=1$ for all finite complexes; (ii) closed manifolds without connectivity hypotheses; (iii) a classification of counterexamples at the prime $2$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **$A_\infty$ and higher-structure methods.** Iwase's school (Kyushu) continues to refine the $A_\infty$-criterion, relating $\mathrm{cat}$, the *module* category $\mathrm{Mcat}$, and topological complexity $\mathrm{TC}$; the same machinery decides Ganea-type questions for $\mathrm{TC}$.
 - **Manifold cases.** Work descending from Rudyak and Strom on closed manifolds, using category weight and cohomology of the Ganea fibration, aims to prove Ganea's equality unconditionally for closed manifolds; no counterexample is known to be a manifold *(frontier — verify)*.
 - **Rational and $p$-local models.** Groups around Félix, Halperin, Lupton, Oprea, Tanré and Vandembroucq (Lille, Louvain, Cleveland State) study $\mathrm{cat}_0$, $\mathrm{Mcat}$ and fibrewise constructions, where the product formula is exactly understood.
 - **Sectional/ topological-complexity analogues.** The analogous "does $\times S^n$ raise it by one" question for $\mathrm{TC}$ and for sectional category is an active source of new counterexample techniques.
 - **Motivic and equivariant category.** Recent work transporting LS category to motivic homotopy theory and to $G$-spaces raises the product question afresh in settings where the Ganea fibration behaves differently *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Daundkar et al. (2024) on *LS-category and topological complexity of several families of fibre bundles* ([DOI](https://doi.org/10.4310/hha.2024.v26.n2.a14)); and Bayeh et al. (2025) on *An exploration of LS category and topological complexity of Dold manifolds of toric type* ([DOI](https://doi.org/10.1142/s1793525326500032)).
 
 ## 8. Future Work
 
@@ -111,18 +114,20 @@ The gap is the missing *invariant*: a functor $W$ with $\mathrm{cat}(X)\ge W(X)$
 ## 9. Key References
 
 - **[Foundational]** L. Lusternik and L. Schnirelmann. *Méthodes topologiques dans les problèmes variationnels.* Hermann, Paris, 1934.
-- **[Foundational]** R. H. Fox. *On the Lusternik–Schnirelmann category.* Annals of Mathematics 42 (1941), 333–370.
+- **[Foundational]** R. H. Fox. *On the Lusternik–Schnirelmann category.* Annals of Mathematics 42 (1941), 333–370. [DOI](https://doi.org/10.2307/1968905)
 - **[Foundational]** I. Berstein and P. J. Hilton. *Category and generalized Hopf invariants.* Illinois Journal of Mathematics 4 (1960), 437–451. [DOI](https://doi.org/10.1215/ijm/1255456060)
 - **[Foundational]** T. Ganea. *Some problems on numerical homotopy invariants.* In: Symposium on Algebraic Topology, Lecture Notes in Mathematics 249, Springer, 1971, 13–22. [DOI](https://doi.org/10.1007/bfb0060892)
-- **[SOTA]** N. Iwase. *Ganea's conjecture on Lusternik–Schnirelmann category.* Bulletin of the London Mathematical Society 30 (1998), 623–634.
+- **[SOTA]** N. Iwase. *Ganea's conjecture on Lusternik–Schnirelmann category.* Bulletin of the London Mathematical Society 30 (1998), 623–634. [DOI](https://doi.org/10.1112/s0024609398004548)
 - **[SOTA]** N. Iwase. *$A_\infty$-method in Lusternik–Schnirelmann category.* Topology 41 (2002), 695–723. [DOI](https://doi.org/10.1016/s0040-9383(00)00045-8)
 - **[SOTA]** N. Iwase. *Lusternik–Schnirelmann category of a sphere-bundle over a sphere.* Topology 42 (2003), 701–713. [DOI](https://doi.org/10.1016/s0040-9383(02)00026-5)
 - **[Partial results]** K. Hess. *A proof of Ganea's conjecture for rational spaces.* Topology 30 (1991), 205–214. [DOI](https://doi.org/10.1016/0040-9383(91)90006-p)
 - **[Partial results]** B. Jessup. *Rational L-S category and a conjecture of Ganea.* Journal of Pure and Applied Algebra 65 (1990), 57–67. [DOI](https://doi.org/10.1016/0022-4049(90)90100-v)
 - **[Partial results]** Yu. B. Rudyak. *On category weight and its applications.* Topology 38 (1999), 37–55. [DOI](https://doi.org/10.1016/s0040-9383(97)00101-8)
 - **[Partial results]** D. Stanley. *Spaces of Lusternik–Schnirelmann category $n$ and cone length $n+1$.* Topology 39 (2000), 985–1019. [DOI](https://doi.org/10.1016/s0040-9383(99)00047-6)
-- **[Survey / Book]** O. Cornea, G. Lupton, J. Oprea, D. Tanré. *Lusternik–Schnirelmann Category.* Mathematical Surveys and Monographs 103, American Mathematical Society, 2003.
+- **[Survey / Book]** O. Cornea, G. Lupton, J. Oprea, D. Tanré. *Lusternik–Schnirelmann Category.* Mathematical Surveys and Monographs 103, American Mathematical Society, 2003. [DOI](https://doi.org/10.1090/surv/103)
 - **[Survey]** I. M. James. *On category, in the sense of Lusternik–Schnirelmann.* Topology 17 (1978), 331–348. [DOI](https://doi.org/10.1016/0040-9383(78)90002-2)
+- **[SOTA]** Navnath Daundkar, Soumen Sarkar. *LS-category and topological complexity of several families of fibre bundles.* 2024. — [DOI](https://doi.org/10.4310/hha.2024.v26.n2.a14)
+- **[SOTA]** Marzieh Bayeh, Navnath Daundkar, Soumen Sarkar. *An exploration of LS category and topological complexity of Dold manifolds of toric type.* 2025. — [DOI](https://doi.org/10.1142/s1793525326500032)
 
 ## 10. Worked Example / Concrete Special Case
 

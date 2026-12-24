@@ -4,10 +4,11 @@ title: "Extender Models Core Model Problem"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Extender Models Core Model Problem
@@ -77,12 +78,14 @@ The precise mathematical boundary of the unknown lies between the LSA (Limit of 
 
 The gap requires determining whether a pure fine-structural sequence of extenders $\vec{E}$ is even mathematically capable of capturing the combinatorial strength of a supercompact embedding without triggering fatal UBH failures in the comparison lemma. Crossing this barrier requires either a fundamentally new iteration strategy that dynamically resolves UBH failures without breaking definability, or a proof that classical extender models inherently cannot exceed a superstrong cardinal, necessitating a transition to alternative frameworks like Woodin's Ultimate $L$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Active research operates along three primary vectors:
 1. **The Core Model Induction:** Led by Sargsyan, Schindler, and Steel, this school attempts to bootstrap the existence of large cardinals from determinacy hypotheses. Current work focuses on extending the induction from LSA towards a subcompact cardinal.
 2. **Hod Mice Theory:** Investigating the hereditarily ordinal definable (HOD) sets of models of AD+. These models bypass some iterability issues because their strategies are inherently definable from the determinacy of the background universe.
 3. **Ultimate $L$ vs. Extender Models:** *(frontier — verify)* The tension between classical Mitchell-Steel extender models and Woodin's Ultimate $L$. Woodin conjectures that the classical Core Model Problem has a negative answer for supercompact cardinals—meaning no purely fine-structural extender sequence $K$ exists there—and that Ultimate $L$, which avoids sequences of extenders in favor of an abstract strategy $\Sigma$, is the only mathematically viable core model at that height.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Sargsyan et al. (2024) on *The exact consistency strength of the generic absoluteness for the universally Baire sets* ([DOI](https://doi.org/10.1017/fms.2023.127)).
 
 ## 8. Future Work
 
@@ -93,11 +96,12 @@ Leading mathematicians have outlined the following open pathways:
 
 ## 9. Key References
 
-- **[Foundational]** Dodd, A. J., & Jensen, R. B. *The core model.* Annals of Mathematical Logic, 1981. 
-- **[Foundational]** Mitchell, W. J., & Steel, J. R. *Fine Structure and Iteration Trees.* Lecture Notes in Logic 3. Springer, 1994.
-- **[SOTA / Recent]** Steel, J. R. *The Core Model Iterability Problem.* Lecture Notes in Logic 8. Springer, 1996.
+- **[Foundational]** Dodd, A. J., & Jensen, R. B. *The core model.* Annals of Mathematical Logic, 1981. [DOI](https://doi.org/10.1017/cbo9780511600586)
+- **[Foundational]** Mitchell, W. J., & Steel, J. R. *Fine Structure and Iteration Trees.* Lecture Notes in Logic 3. Springer, 1994. [DOI](https://doi.org/10.1007/978-3-662-21903-4)
+- **[SOTA / Recent]** Steel, J. R. *The Core Model Iterability Problem.* Lecture Notes in Logic 8. Springer, 1996. [DOI](https://doi.org/10.1007/978-3-662-22485-4)
 - **[SOTA / Recent]** Jensen, R. B., & Steel, J. R. *K without the measurable.* The Journal of Symbolic Logic, 2013.
-- **[Survey]** Sargsyan, G. *Hod Mice and the Mouse Set Conjecture.* Memoirs of the American Mathematical Society, Vol. 236, No. 1111. AMS, 2015.
+- **[Survey]** Sargsyan, G. *Hod Mice and the Mouse Set Conjecture.* Memoirs of the American Mathematical Society, Vol. 236, No. 1111. AMS, 2015. [DOI](https://doi.org/10.1090/memo/1111)
+- **[SOTA]** Grigor Sargsyan, Nam Trang. *The exact consistency strength of the generic absoluteness for the universally Baire sets.* 2024. — [DOI](https://doi.org/10.1017/fms.2023.127)
 
 ## 10. Worked Example / Concrete Special Case
 

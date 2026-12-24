@@ -4,10 +4,11 @@ title: "Dixmier Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Dixmier Conjecture
@@ -73,12 +74,14 @@ For an endomorphism $\phi(x_i) = P_i$, $\phi(y_i) = Q_i$, the condition $[Q_i, P
 
 Analytically, if one takes the classical limit to the Poisson algebra, the question becomes: Does a symplectic polynomial endomorphism of $\mathbb{C}^{2n}$ (a map preserving the standard symplectic form $\omega = \sum dx_i \wedge dy_i$) always possess a polynomial inverse? While such a map is a local diffeomorphism everywhere by the inverse function theorem (since the determinant is identically 1), the gap is proving it is a global diffeomorphism, and crucially, that the global inverse is a polynomial mapping rather than merely a smooth or analytic one. This is the "Polynomial Properness Gap."
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 Research remains heavily bifurcated between non-commutative algebraic methodologies and commutative polynomial geometric approaches.
 
 - **Reduction Modulo $p$ and Holonomic D-modules:** Following the Belov-Kontsevich paradigm, contemporary work focuses on utilizing $D$-module theory in positive characteristic. By studying the $p$-curvature of holonomic $D$-modules and how they deform under non-linear polynomial maps, researchers are searching for cohomological obstructions to non-invertible endomorphisms.
 - **Poisson Algebra Deformations:** Investigating the moduli space of formal deformations of the polynomial ring $\mathbb{C}[x_1, \ldots, x_n, y_1, \ldots, y_n]$. Researchers study whether every Poisson endomorphism can be strictly quantized to a Weyl algebra endomorphism, aiming to tighten the stable equivalence to an exact dimensional equivalence (i.e., $DC(n) \iff JC(2n)$ is proven, but $DC(n) \iff JC(n)$ remains an open frontier).
 - **Computer-Assisted Degree Searches:** *(frontier — verify)* Automated proving groups are utilizing non-commutative Gröbner basis algorithms (such as the Buchberger algorithm adapted for Weyl algebras) to aggressively search for counterexamples in low degrees for $A_2$. The combinatorial search space grows factorially, necessitating advanced pruning heuristics based on the known tame automorphism group structure.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bavula (2024) on *Holonomic modules and 1-generation in the Jacobian Conjecture* ([DOI](https://doi.org/10.5802/crmath.556)).
 
 ## 8. Future Work
 Leading algebraists and algebraic geometers suggest several pathways for either resolving or refuting the conjecture:
@@ -92,6 +95,7 @@ Leading algebraists and algebraic geometers suggest several pathways for either 
 - **[Foundational]** Y. Tsuchimoto. *Endomorphisms of Weyl algebra and p-curvatures.* Osaka Journal of Mathematics, 2005.
 - **[Survey]** A. van den Essen. *Polynomial Automorphisms and the Jacobian Conjecture.* Progress in Mathematics, Birkhäuser, 2000. [DOI](https://doi.org/10.2307/3621827)
 - **[SOTA / Recent]** V. Bavula. *The inversion formula for automorphisms of the Weyl algebras and polynomial algebras.* Journal of Pure and Applied Algebra, 2007. [DOI](https://doi.org/10.1016/j.jpaa.2006.09.002)
+- **[SOTA]** Volodymyr V. Bavula. *Holonomic modules and 1-generation in the Jacobian Conjecture.* 2024. — [DOI](https://doi.org/10.5802/crmath.556)
 
 ## 10. Worked Example / Concrete Special Case
 To ground the abstract definitions, consider the first Weyl algebra $A_1(\mathbb{C})$ with generators $x$ and $y$ satisfying the single fundamental relation:

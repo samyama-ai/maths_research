@@ -4,10 +4,11 @@ title: "Radin Forcing Generalization"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Radin Forcing Generalization
@@ -89,13 +90,15 @@ What is proved: a complete, robust theory for **measure sequences derived from s
 
 The precise step: define, from $j:V\to M$ with $M^\lambda\subseteq M$, a hierarchy of measures $\langle U_\alpha : \alpha<\ell\rangle$ on $P_\kappa\lambda$-like objects which is (a) coherent — each $U_\alpha$ concentrates on shorter sequences of the same type — and (b) closed under the diagonal-intersection operation needed for the Prikry property. Every known attempt satisfies (a) or (b) but not both simultaneously past the first few levels. On the strength side, the gap is between "$o(\kappa)$ in the Mitchell hierarchy" (where lower bounds exist) and "supercompact" (where the constructions live).
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Merimovich's programme (Open University of Israel).** Supercompact extender-based Prikry/Magidor–Radin forcings; the running goal is a single forcing template parameterized by an arbitrary coherent system of extenders. *(frontier — verify)* Recent preprints claim Prikry-property proofs for supercompact extender-based Radin forcing with prescribed $2^\kappa$.
 - **Gitik's school (Tel Aviv).** Precise strength of $\mathsf{SCH}$-failures and of "$\kappa$ regular with a Radin club and $2^\kappa$ large"; short-extender methods as an alternative to long measure sequences.
 - **Ben-Neria, Hayut, Unger.** Homogeneity properties of Prikry/Radin-type forcings and consequences for $\mathrm{HOD}$; Mathias-style genericity criteria for Magidor iterations. *(frontier — verify)*
 - **Neeman, Sinapova, Golshani and collaborators.** Combining Radin-type clubs with the tree property, stationary reflection, and failures of approachability at $\kappa^+$.
 - **Inner-model side (Schindler, Sargsyan, Steel schools).** Hod-mice and the core-model induction, aimed at lower bounds for configurations currently obtained only from supercompactness.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hayut et al. (2024) on *The gluing property* ([DOI](https://doi.org/10.1142/s0219061324500302)); and Benhamou et al. (2026) on *Stationary reflection and the failure of SCH at ℵ_{𝜔₁}* ([DOI](https://doi.org/10.1090/tran/9801)).
 
 ## 8. Future Work
 
@@ -107,19 +110,21 @@ The precise step: define, from $j:V\to M$ with $M^\lambda\subseteq M$, a hierarc
 
 ## 9. Key References
 
-- **[Foundational]** Lon B. Radin. *Adding closed cofinal sequences to large cardinals.* Annals of Mathematical Logic 22 (1982), 243–261.
+- **[Foundational]** Lon B. Radin. *Adding closed cofinal sequences to large cardinals.* Annals of Mathematical Logic 22 (1982), 243–261. [DOI](https://doi.org/10.1016/0003-4843(82)90023-7)
 - **[Foundational]** Karel Prikry. *Changing measurable into accessible cardinals.* Dissertationes Mathematicae 68 (1970), 5–52.
-- **[Foundational]** Menachem Magidor. *Changing cofinality of cardinals.* Fundamenta Mathematicae 99 (1978), 61–71.
-- **[Foundational]** William J. Mitchell. *Sets constructible from sequences of ultrafilters.* Journal of Symbolic Logic 39 (1974), 57–66.
-- **[SOTA]** Matthew Foreman, W. Hugh Woodin. *The generalized continuum hypothesis can fail everywhere.* Annals of Mathematics 133 (1991), 1–35.
-- **[SOTA]** Carmi Merimovich. *Extender-based Radin forcing.* Transactions of the American Mathematical Society 355 (2003), 1729–1772.
-- **[SOTA]** John Krueger. *Radin forcing and its iterations.* Archive for Mathematical Logic 46 (2007), 223–252.
-- **[SOTA]** James Cummings. *A model in which GCH holds at successors but fails at limits.* Transactions of the American Mathematical Society 329 (1992), 1–39.
-- **[SOTA]** Omer Ben-Neria, Spencer Unger. *Homogeneous changes in cofinalities with applications to HOD.* Journal of Mathematical Logic 17 (2017), 1750007.
-- **[Survey]** Moti Gitik. *Prikry-type forcings.* In: Handbook of Set Theory (M. Foreman, A. Kanamori, eds.), Springer, 2010, 1351–1447.
-- **[Survey]** James Cummings. *Iterated forcing and elementary embeddings.* In: Handbook of Set Theory, Springer, 2010, 775–883.
+- **[Foundational]** Menachem Magidor. *Changing cofinality of cardinals.* Fundamenta Mathematicae 99 (1978), 61–71. [DOI](https://doi.org/10.4064/fm-99-1-61-71)
+- **[Foundational]** William J. Mitchell. *Sets constructible from sequences of ultrafilters.* Journal of Symbolic Logic 39 (1974), 57–66. [DOI](https://doi.org/10.2307/2272343)
+- **[SOTA]** Matthew Foreman, W. Hugh Woodin. *The generalized continuum hypothesis can fail everywhere.* Annals of Mathematics 133 (1991), 1–35. [DOI](https://doi.org/10.2307/2944324)
+- **[SOTA]** Carmi Merimovich. *Extender-based Radin forcing.* Transactions of the American Mathematical Society 355 (2003), 1729–1772. [DOI](https://doi.org/10.1090/s0002-9947-03-03202-1)
+- **[SOTA]** John Krueger. *Radin forcing and its iterations.* Archive for Mathematical Logic 46 (2007), 223–252. [DOI](https://doi.org/10.1007/s00153-007-0041-7)
+- **[SOTA]** James Cummings. *A model in which GCH holds at successors but fails at limits.* Transactions of the American Mathematical Society 329 (1992), 1–39. [DOI](https://doi.org/10.1090/s0002-9947-1992-1041044-9)
+- **[SOTA]** Omer Ben-Neria, Spencer Unger. *Homogeneous changes in cofinalities with applications to HOD.* Journal of Mathematical Logic 17 (2017), 1750007. [DOI](https://doi.org/10.1142/s0219061317500076)
+- **[Survey]** Moti Gitik. *Prikry-type forcings.* In: Handbook of Set Theory (M. Foreman, A. Kanamori, eds.), Springer, 2010, 1351–1447. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_17)
+- **[Survey]** James Cummings. *Iterated forcing and elementary embeddings.* In: Handbook of Set Theory, Springer, 2010, 775–883. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_13)
 - **[Survey]** Akihiro Kanamori. *The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings.* 2nd ed., Springer, 2003.
-- **[Related]** James Cummings, Matthew Foreman, Menachem Magidor. *Squares, scales and stationary reflection.* Journal of Mathematical Logic 1 (2001), 35–98.
+- **[Related]** James Cummings, Matthew Foreman, Menachem Magidor. *Squares, scales and stationary reflection.* Journal of Mathematical Logic 1 (2001), 35–98. [DOI](https://doi.org/10.1142/s021906130100003x)
+- **[SOTA]** Yair Hayut, Alejandro Poveda. *The gluing property.* 2024. — [DOI](https://doi.org/10.1142/s0219061324500302)
+- **[SOTA]** Tom Benhamou, Dima Sinapova. *Stationary reflection and the failure of SCH at ℵ_{𝜔₁}.* 2026. — [DOI](https://doi.org/10.1090/tran/9801)
 
 ## 10. Worked Example / Concrete Special Case
 

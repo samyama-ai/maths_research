@@ -4,10 +4,11 @@ title: "Fano Plane Coloring Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Fano Plane Coloring Conjecture
@@ -86,13 +87,15 @@ Proven: $\lambda(G) \le 6$ unconditionally, and $\lambda(G) = 1$ for class-1 gra
 
 The gap is exactly one integrality step. Every bridgeless cubic graph has a fractional Fulkerson cover; the open step is to convert a rational point of the perfect matching polytope into six integral matchings, equivalently to reduce the vertex-line palette from six lines to four. Since a $4$-line palette of "dual frame" type collapses to a $3$-edge-coloring (Section 10), any proof must specifically produce a palette consisting of a pencil of three concurrent lines plus one line off the common point — a very rigid target that no current construction hits for arbitrary $G$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Bratislava school (Máčajová, Škoviera and collaborators).** Continued work on perfect matching indices $\mu(G)$ — the least number of perfect matchings covering $E(G)$ — and on cubic graphs not coverable by four perfect matchings; these directly bound line counts.
 - **Structural snark theory (Brinkmann, Goedgebeur, Hägglund, Markström, Steffen).** Extending exhaustive generation and Fulkerson-cover verification to larger snark censuses; each extension enlarges the verified range of $\lambda \le 4$. *(frontier — verify current computational limits)*
 - **Polyhedral / integrality attacks (Mazzuoccolo, Esperet and coauthors).** Searching for cubic graphs whose edge set is not coverable by four perfect matchings and studying the associated fractional relaxations.
 - **Steiner-system colorings.** The general Holroyd–Škoviera $S$-coloring program continues; determining exactly which Steiner triple systems color all bridgeless cubic graphs remains active, with the projective systems $PG(n,2)$ the understood case. *(frontier — verify)*
 - **Petersen coloring route.** Work on Jaeger's conjecture (normal $5$-edge-colorings, Bílková–Šámal-style approaches) would, if successful, settle the $4$-line conjecture as a corollary. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ma et al. (2025) on *Sets of r-Graphs that Color All r-Graphs* ([DOI](https://doi.org/10.1007/s00493-025-00144-4)); and Karabáš et al. (2025) on *Berge's Conjecture for Cubic Graphs With Small Colouring Defect* ([DOI](https://doi.org/10.1002/jgt.23231)).
 
 ## 8. Future Work
 
@@ -104,19 +107,21 @@ The gap is exactly one integrality step. Every bridgeless cubic graph has a frac
 
 ## 9. Key References
 
-- **[Foundational]** D. R. Fulkerson. *Blocking and anti-blocking pairs of polyhedra.* Mathematical Programming 1 (1971), 168–194.
-- **[Foundational]** F. Jaeger. *Flows and generalized coloring theorems in graphs.* Journal of Combinatorial Theory Series B 26 (1979), 205–216.
-- **[Foundational]** P. D. Seymour. *On multi-colourings of cubic graphs, and conjectures of Fulkerson and Tutte.* Proceedings of the London Mathematical Society (3) 38 (1979), 423–460.
+- **[Foundational]** D. R. Fulkerson. *Blocking and anti-blocking pairs of polyhedra.* Mathematical Programming 1 (1971), 168–194. [DOI](https://doi.org/10.1007/bf01584085)
+- **[Foundational]** F. Jaeger. *Flows and generalized coloring theorems in graphs.* Journal of Combinatorial Theory Series B 26 (1979), 205–216. [DOI](https://doi.org/10.1016/0095-8956(79)90057-1)
+- **[Foundational]** P. D. Seymour. *On multi-colourings of cubic graphs, and conjectures of Fulkerson and Tutte.* Proceedings of the London Mathematical Society (3) 38 (1979), 423–460. [DOI](https://doi.org/10.1112/plms/s3-38.3.423)
 - **[Foundational]** F. Jaeger. *Nowhere-zero flow problems.* In: L. W. Beineke, R. J. Wilson (eds.), Selected Topics in Graph Theory 3, Academic Press, 1988, 71–95.
-- **[Key]** F. Holroyd, M. Škoviera. *Colouring of cubic graphs by Steiner triple systems.* Journal of Combinatorial Theory Series B 91 (2004), 57–66.
-- **[Key / statement of the conjecture]** E. Máčajová, M. Škoviera. *Fano colourings of cubic graphs and the Fulkerson conjecture.* Theoretical Computer Science 349 (2005), 112–120.
-- **[SOTA / Recent]** G. Mazzuoccolo. *The equivalence of two conjectures of Berge and Fulkerson.* Journal of Graph Theory 68 (2011), 125–128.
-- **[SOTA / Recent]** D. Král', E. Máčajová, O. Pangrác, A. Raspaud, J.-S. Sereni, M. Škoviera. *Projective, affine, and abelian colorings of cubic graphs.* European Journal of Combinatorics 30 (2009), 53–69.
-- **[SOTA / Recent]** L. Esperet, G. Mazzuoccolo. *On cubic bridgeless graphs whose edge-set cannot be covered by four perfect matchings.* Journal of Graph Theory 77 (2014), 144–157.
-- **[SOTA / Recent]** J. Hägglund, E. Steffen. *Petersen-colorings and some families of snarks.* Ars Mathematica Contemporanea 7 (2014), 161–173.
+- **[Key]** F. Holroyd, M. Škoviera. *Colouring of cubic graphs by Steiner triple systems.* Journal of Combinatorial Theory Series B 91 (2004), 57–66. [DOI](https://doi.org/10.1016/j.jctb.2003.10.003)
+- **[Key / statement of the conjecture]** E. Máčajová, M. Škoviera. *Fano colourings of cubic graphs and the Fulkerson conjecture.* Theoretical Computer Science 349 (2005), 112–120. [DOI](https://doi.org/10.1016/j.tcs.2005.09.034)
+- **[SOTA / Recent]** G. Mazzuoccolo. *The equivalence of two conjectures of Berge and Fulkerson.* Journal of Graph Theory 68 (2011), 125–128. [DOI](https://doi.org/10.1002/jgt.20545)
+- **[SOTA / Recent]** D. Král', E. Máčajová, O. Pangrác, A. Raspaud, J.-S. Sereni, M. Škoviera. *Projective, affine, and abelian colorings of cubic graphs.* European Journal of Combinatorics 30 (2009), 53–69. [DOI](https://doi.org/10.1016/j.ejc.2007.11.029)
+- **[SOTA / Recent]** L. Esperet, G. Mazzuoccolo. *On cubic bridgeless graphs whose edge-set cannot be covered by four perfect matchings.* Journal of Graph Theory 77 (2014), 144–157. [DOI](https://doi.org/10.1002/jgt.21778)
+- **[SOTA / Recent]** J. Hägglund, E. Steffen. *Petersen-colorings and some families of snarks.* Ars Mathematica Contemporanea 7 (2014), 161–173. [DOI](https://doi.org/10.26493/1855-3974.288.11a)
 - **[Related]** G. Fan, A. Raspaud. *Fulkerson's conjecture and circuit covers.* Journal of Combinatorial Theory Series B 61 (1994), 133–138.
-- **[Related]** T. Kaiser, D. Král', S. Norine. *Unions of perfect matchings in cubic graphs.* In: Topics in Discrete Mathematics, Algorithms and Combinatorics 26, Springer, 2006, 225–230.
-- **[Survey]** M. J. Grannell, T. S. Griggs, M. Knor, M. Škoviera. *Colouring cubic graphs by small Steiner triple systems.* Graphs and Combinatorics 23 (2007), 217–229.
+- **[Related]** T. Kaiser, D. Král', S. Norine. *Unions of perfect matchings in cubic graphs.* In: Topics in Discrete Mathematics, Algorithms and Combinatorics 26, Springer, 2006, 225–230. [DOI](https://doi.org/10.1007/3-540-33700-8_14)
+- **[Survey]** M. J. Grannell, T. S. Griggs, M. Knor, M. Škoviera. *Colouring cubic graphs by small Steiner triple systems.* Graphs and Combinatorics 23 (2007), 217–229. [DOI](https://doi.org/10.1007/s00373-007-0696-1)
+- **[SOTA]** Yulai Ma, Davide Mattiolo, et al.. *Sets of r-Graphs that Color All r-Graphs.* 2025. — [DOI](https://doi.org/10.1007/s00493-025-00144-4)
+- **[SOTA]** Ján Karabáš, Edita Máčajová, et al.. *Berge's Conjecture for Cubic Graphs With Small Colouring Defect.* 2025. — [DOI](https://doi.org/10.1002/jgt.23231)
 
 ## 10. Worked Example / Concrete Special Case
 

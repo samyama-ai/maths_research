@@ -4,10 +4,11 @@ title: "Hardness of Approximating Graph Coloring within Polynomial Factors"
 topic: 10-theoretical-cs
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hardness of Approximating Graph Coloring within Polynomial Factors
@@ -84,13 +85,15 @@ The exact step required is a reduction producing, from a 3-SAT instance $\varphi
 $$\varphi \text{ satisfiable} \;\Rightarrow\; \chi(G)\le 3, \qquad \varphi \text{ unsatisfiable} \;\Rightarrow\; \chi(G) > c ,$$
 for $c$ growing — with **no error allowed in the YES case**. Equivalently: prove the 2-to-1 Conjecture *with perfect completeness*, which is known to imply hardness for all constant $c$. Whether polynomial-factor hardness ($c=n^\delta$) even holds is unclear: it would require a gap of the type only achieved so far for hypergraph coloring, where the analogous $2^{(\log n)^{\Omega(1)}}$ bound is already known.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **PCSP algebra/topology school** (Krokhin, Opršal, Živný, Barto, Bulín; Oxford, Durham, Charles University, Prague). Focus: new minion invariants beyond $\mathbb{Z}_2$-equivariant homotopy — higher homotopy groups, equivariant obstruction theory for $\mathbb{Z}_p$ actions.
 - **Perfect-completeness PCP** (Khot, Minzer, Safra, Braverman, Lifshitz; NYU, Weizmann, MIT, Hebrew University). Grassmann- and hypercube-expansion techniques post-2-to-1; the aim is a rich 2-to-1 game with completeness exactly 1. *(frontier — verify)* Several 2025–2026 preprints report perfect-completeness variants for restricted label-cover alphabets; none yet implies $\mathrm{PCSP}(K_3,K_6)$ hardness.
 - **Sum-of-Squares lower bounds.** Attempts to show degree-$n^{\Omega(1)}$ SoS cannot $O(1)$-color 3-colorable graphs, which would rule out the natural algorithmic route (Kothari, Potechin, Raghavendra school).
 - **Algorithmic side.** No improvement on $\tilde O(n^{0.19747})$ since 2017; effort has shifted to $k=4,5$ and to degree-bounded and semi-random models.
 - **Conditional programme.** Guruswami–Sandeep-style reductions showing that increasingly weak forms of $d$-to-1 suffice.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ciardo et al. (2025) on *1 -in- 3 vs. N ot -A ll -E qual: Dichotomy of a Broken Promise* ([DOI](https://doi.org/10.1145/3719007)); and Kawarabayashi et al. (2024) on *Better Coloring of 3-Colorable Graphs* ([DOI](https://doi.org/10.1145/3618260.3649768)).
 
 ## 8. Future Work
 
@@ -102,23 +105,25 @@ for $c$ growing — with **no error allowed in the YES case**. Equivalently: pro
 
 ## 9. Key References
 
-- **[Foundational]** M. R. Garey, D. S. Johnson. *The complexity of near-optimal graph coloring.* Journal of the ACM 23(1), 1976.
-- **[Foundational]** A. Wigderson. *Improving the performance guarantee for approximate graph coloring.* Journal of the ACM 30(4), 1983.
-- **[Foundational]** S. Khanna, N. Linial, S. Safra. *On the hardness of approximating the chromatic number.* Combinatorica 20(3), 2000.
-- **[Foundational]** D. Karger, R. Motwani, M. Sudan. *Approximate graph coloring by semidefinite programming.* Journal of the ACM 45(2), 1998.
-- **[Foundational]** U. Feige, J. Kilian. *Zero knowledge and the chromatic number.* Journal of Computer and System Sciences 57(2), 1998.
-- **[SOTA]** D. Zuckerman. *Linear degree extractors and the inapproximability of max clique and chromatic number.* Theory of Computing 3, 2007.
-- **[SOTA]** S. Khot. *Improved inapproximability results for MaxClique, chromatic number and approximate graph coloring.* FOCS 2001.
-- **[SOTA]** S. Huang. *Improved hardness of approximating chromatic number.* APPROX-RANDOM 2013.
-- **[SOTA]** J. Bulín, A. Krokhin, J. Opršal. *Algebraic approach to promise constraint satisfaction.* STOC 2019.
-- **[SOTA]** L. Barto, J. Bulín, A. Krokhin, J. Opršal. *Algebraic approach to promise constraint satisfaction.* Journal of the ACM 68(4), 2021.
+- **[Foundational]** M. R. Garey, D. S. Johnson. *The complexity of near-optimal graph coloring.* Journal of the ACM 23(1), 1976. [DOI](https://doi.org/10.1145/321921.321926)
+- **[Foundational]** A. Wigderson. *Improving the performance guarantee for approximate graph coloring.* Journal of the ACM 30(4), 1983. [DOI](https://doi.org/10.1145/2157.2158)
+- **[Foundational]** S. Khanna, N. Linial, S. Safra. *On the hardness of approximating the chromatic number.* Combinatorica 20(3), 2000. [DOI](https://doi.org/10.1007/s004930070013)
+- **[Foundational]** D. Karger, R. Motwani, M. Sudan. *Approximate graph coloring by semidefinite programming.* Journal of the ACM 45(2), 1998. [DOI](https://doi.org/10.1145/274787.274791)
+- **[Foundational]** U. Feige, J. Kilian. *Zero knowledge and the chromatic number.* Journal of Computer and System Sciences 57(2), 1998. [DOI](https://doi.org/10.1006/jcss.1998.1587)
+- **[SOTA]** D. Zuckerman. *Linear degree extractors and the inapproximability of max clique and chromatic number.* Theory of Computing 3, 2007. [DOI](https://doi.org/10.1145/1132516.1132612)
+- **[SOTA]** S. Khot. *Improved inapproximability results for MaxClique, chromatic number and approximate graph coloring.* FOCS 2001. [DOI](https://doi.org/10.1109/sfcs.2001.959936)
+- **[SOTA]** S. Huang. *Improved hardness of approximating chromatic number.* APPROX-RANDOM 2013. [DOI](https://doi.org/10.1007/978-3-642-40328-6_17)
+- **[SOTA]** J. Bulín, A. Krokhin, J. Opršal. *Algebraic approach to promise constraint satisfaction.* STOC 2019. [DOI](https://doi.org/10.1145/3457606)
+- **[SOTA]** L. Barto, J. Bulín, A. Krokhin, J. Opršal. *Algebraic approach to promise constraint satisfaction.* Journal of the ACM 68(4), 2021. [DOI](https://doi.org/10.1145/3457606)
 - **[SOTA]** M. Wrochna, S. Živný. *Improved hardness for H-colourings of G-colourable graphs.* SODA 2020.
-- **[SOTA]** A. Krokhin, J. Opršal, M. Wrochna, S. Živný. *Topology and adjunction in promise constraint satisfaction.* SIAM Journal on Computing 52(1), 2023.
+- **[SOTA]** A. Krokhin, J. Opršal, M. Wrochna, S. Živný. *Topology and adjunction in promise constraint satisfaction.* SIAM Journal on Computing 52(1), 2023. [DOI](https://doi.org/10.1137/20m1378223)
 - **[SOTA]** K. Kawarabayashi, M. Thorup. *Coloring 3-colorable graphs with less than $n^{1/5}$ colors.* Journal of the ACM 64(1), 2017.
-- **[Conditional]** I. Dinur, E. Mossel, O. Regev. *Conditional hardness for approximate coloring.* SIAM Journal on Computing 39(3), 2009.
+- **[Conditional]** I. Dinur, E. Mossel, O. Regev. *Conditional hardness for approximate coloring.* SIAM Journal on Computing 39(3), 2009. [DOI](https://doi.org/10.1137/07068062x)
 - **[Conditional]** V. Guruswami, S. Sandeep. *$d$-to-1 hardness of coloring 3-colorable graphs with $O(1)$ colors.* ICALP 2020.
-- **[Survey]** A. Krokhin, J. Opršal. *An invitation to the promise constraint satisfaction problem.* ACM SIGLOG News 9(3), 2022.
-- **[Survey]** S. Khot, D. Minzer, M. Safra. *Pseudorandom sets in Grassmann graph have near-perfect expansion.* FOCS 2018.
+- **[Survey]** A. Krokhin, J. Opršal. *An invitation to the promise constraint satisfaction problem.* ACM SIGLOG News 9(3), 2022. [DOI](https://doi.org/10.1145/3559736.3559740)
+- **[Survey]** S. Khot, D. Minzer, M. Safra. *Pseudorandom sets in Grassmann graph have near-perfect expansion.* FOCS 2018. [DOI](https://doi.org/10.1109/focs.2018.00062)
+- **[SOTA]** Lorenzo Ciardo, Marcin Kozik, et al.. *1 -in- 3 vs. N ot -A ll -E qual: Dichotomy of a Broken Promise.* 2025. — [DOI](https://doi.org/10.1145/3719007)
+- **[SOTA]** Ken‐ichi Kawarabayashi, Mikkel Thorup, Hirotaka Yoneda. *Better Coloring of 3-Colorable Graphs.* 2024. — [DOI](https://doi.org/10.1145/3618260.3649768)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Hsiang-Lawson Conjecture"
 topic: 03-geometry
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hsiang-Lawson Conjecture
@@ -114,12 +115,14 @@ The **remaining gaps** are the generalizations:
 2. Uniqueness of minimal tori in non-round metrics on $S^3$, e.g. Berger spheres and metrics of positive Ricci curvature.
 3. An effective/quantitative version: if $\Sigma$ is an embedded minimal torus with $\||A|^2-2\|_{L^2}\le \delta$, how close is it to $\mathbb{T}_{\mathrm{Cl}}$ in $C^k$? No sharp stability constant is known.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Higher-genus uniqueness and index.** Work in the Marques–Neves min-max school (IMPA, Princeton, Chicago) on index/genus relations and on the conjectural least-area role of $\xi_{g,1}$. Kapouleas–McGrath's gluing programme constructs new embedded minimal surfaces by desingularization and doublings, sharpening what uniqueness could even mean. *(frontier — verify)*
 - **Two-point functions beyond $S^3$.** Andrews' noncollapsing method has been pushed to CMC surfaces (Andrews–Li), to free-boundary minimal surfaces in the ball (where the analogue of the conjecture is the **critical catenoid conjecture**, still open), and to ancient solutions of mean curvature flow. The critical catenoid case is the most active direct descendant. *(frontier — verify)*
 - **Spectral/integrable approaches.** Continued study of spectral curves of minimal tori (Bobenko, Heller–Heller–Schmitt) now aims at explicit deformations of $\xi_{g,1}$ and at the equivariant spectral genus, giving quantitative area estimates for Lawson surfaces.
 - **Willmore-type stability.** Refinements of Marques–Neves toward quantitative Willmore inequalities with explicit deficit constants.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Karpukhin et al. (2026) on *Embedded minimal surfaces in \mathbb{S}^{3} and \mathbb{B}^{3} via equivariant eigenvalue optimization* ([DOI](https://doi.org/10.1007/s00222-026-01458-w)).
 
 ## 8. Future Work
 
@@ -131,7 +134,7 @@ The **remaining gaps** are the generalizations:
 
 ## 9. Key References
 
-- **[Foundational]** H. B. Lawson Jr. *Complete minimal surfaces in $S^3$.* Annals of Mathematics **92** (1970), 335–374.
+- **[Foundational]** H. B. Lawson Jr. *Complete minimal surfaces in $S^3$.* Annals of Mathematics **92** (1970), 335–374. [DOI](https://doi.org/10.2307/1970625)
 - **[Foundational]** W.-Y. Hsiang and H. B. Lawson Jr. *Minimal submanifolds of low cohomogeneity.* Journal of Differential Geometry **5** (1971), 1–38. [DOI](https://doi.org/10.4310/jdg/1214429775)
 - **[Foundational]** J. Simons. *Minimal varieties in Riemannian manifolds.* Annals of Mathematics **88** (1968), 62–105. [DOI](https://doi.org/10.2307/1970556)
 - **[Foundational]** S. S. Chern, M. do Carmo, S. Kobayashi. *Minimal submanifolds of a sphere with second fundamental form of constant length.* In *Functional Analysis and Related Fields*, Springer, 1970, 59–75. [DOI](https://doi.org/10.1007/978-3-642-48272-4_2)
@@ -143,6 +146,7 @@ The **remaining gaps** are the generalizations:
 - **[Related]** A. Ros. *A two-piece property for compact minimal surfaces in a three-sphere.* Indiana University Mathematics Journal **44** (1995), 841–849. [DOI](https://doi.org/10.1512/iumj.1995.44.2011)
 - **[Survey]** S. Brendle. *Minimal surfaces in $S^3$: a survey of recent results.* Bulletin of Mathematical Sciences **3** (2013), 133–171. [DOI](https://doi.org/10.1007/s13373-013-0034-2)
 - **[Survey]** B. Andrews. *Noncollapsing in mean-convex mean curvature flow.* Geometry & Topology **16** (2012), 1413–1418. [DOI](https://doi.org/10.2140/gt.2012.16.1413)
+- **[SOTA]** Mikhail Karpukhin, Robert B. Kusner, et al.. *Embedded minimal surfaces in \mathbb{S}^{3} and \mathbb{B}^{3} via equivariant eigenvalue optimization.* 2026. — [DOI](https://doi.org/10.1007/s00222-026-01458-w)
 
 ## 10. Worked Example / Concrete Special Case
 

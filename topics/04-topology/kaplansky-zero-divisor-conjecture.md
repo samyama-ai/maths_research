@@ -4,10 +4,11 @@ title: "Kaplansky Zero Divisor Conjecture"
 topic: 04-topology
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kaplansky Zero Divisor Conjecture
@@ -90,13 +91,15 @@ Proven cases all satisfy at least one of: (i) an ordering/UP structure supplying
 
 The gap is the complement: torsion-free groups that are **non-UP, non-elementary-amenable, and considered over $\mathbb{F}_p$**. The concrete missing step is a characteristic-free replacement for the von Neumann dimension — a $\mathbb{Z}$-valued "rank" on $K[G]$-modules with $\operatorname{rk}(\ker \alpha) \in \mathbb{Z}$ for $\alpha \neq 0$. Candidates (Sylvester rank functions, Hughes-free division rings, positive-characteristic Lück approximation) exist but are only known to be well-behaved on the classes where ZD is already proved. The first fully open testbed: a torsion-free hyperbolic non-UP group over $\mathbb{F}_2$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Sylvester rank functions and division closures.** Jaikin-Zapirain's programme (UAM Madrid) constructs Hughes-free epic division $K[G]$-rings; existence of such a ring immediately gives ZD over any $K$. Extensions beyond locally indicable groups are the active frontier *(frontier — verify)*.
 - **Positive-characteristic Atiyah/Lück approximation.** Jaikin-Zapirain, López-Álvarez, and collaborators pursue mod-$p$ analogues of $\ell^2$-Betti numbers; a char-$p$ integrality theorem would transfer most char-$0$ results.
 - **Computational search.** Following Gardam's SAT-solver methodology, groups (Newcastle, Bonn, Oxford) run exhaustive support-bounded searches for zero divisors in $\mathbb{F}_2[P]$ and in small non-UP groups; all reported searches are negative through moderate support sizes *(frontier — verify)*.
 - **Non-UP group constructions.** Steenbock, Gruber and coauthors build torsion-free non-UP groups from graphical small cancellation, widening the class of genuine test cases.
 - **Farrell–Jones transfer.** Bartels–Lück-style results for hyperbolic and $\mathrm{CAT}(0)$ groups give $K$- and $L$-theoretic control; converting this into zero-divisor statements remains unachieved.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Fisher et al. (2024) on *Division rings for group algebras of virtually compact special groups and 3-manifold groups* ([DOI](https://doi.org/10.4171/jca/89)); and Bradford et al. (2024) on *Hopfian wreath products and the stable finiteness conjecture* ([DOI](https://doi.org/10.1007/s00209-024-03589-3)).
 
 ## 8. Future Work
 
@@ -108,10 +111,10 @@ The gap is the complement: torsion-free groups that are **non-UP, non-elementary
 
 ## 9. Key References
 
-- **[Foundational]** G. Higman. *The units of group-rings.* Proc. London Math. Soc. (2) **46** (1940), 231–248.
+- **[Foundational]** G. Higman. *The units of group-rings.* Proc. London Math. Soc. (2) **46** (1940), 231–248. [DOI](https://doi.org/10.1112/plms/s2-46.1.231)
 - **[Foundational]** I. Kaplansky. *Problems in the theory of rings revisited.* Amer. Math. Monthly **77** (1970), 445–454. [DOI](https://doi.org/10.2307/2317376)
-- **[Foundational]** D. S. Passman. *The Algebraic Structure of Group Rings.* Wiley-Interscience, 1977.
-- K. A. Brown. *On zero divisors in group rings.* Bull. London Math. Soc. **8** (1976), 251–256.
+- **[Foundational]** D. S. Passman. *The Algebraic Structure of Group Rings.* Wiley-Interscience, 1977. [DOI](https://doi.org/10.71655/uvcibv.crqva-h1p50)
+- K. A. Brown. *On zero divisors in group rings.* Bull. London Math. Soc. **8** (1976), 251–256. [DOI](https://doi.org/10.1112/blms/8.3.251)
 - D. R. Farkas, R. L. Snider. *$K_0$ and Noetherian group rings.* J. Algebra **42** (1976), 192–198.
 - G. H. Cliff. *Zero divisors in group rings.* Comm. Algebra **8** (1980), 1993–1998.
 - P. H. Kropholler, P. A. Linnell, J. A. Moody. *Applications of a new $K$-theoretic theorem to soluble group rings.* Proc. Amer. Math. Soc. **104** (1988), 675–684. [DOI](https://doi.org/10.2307/2046771)
@@ -128,6 +131,8 @@ The gap is the complement: torsion-free groups that are **non-UP, non-elementary
 - **[SOTA]** A. G. Murray. *More counterexamples to the unit conjecture for group rings.* arXiv:2106.02147 (2021).
 - **[Survey]** W. Lück. *$L^2$-Invariants: Theory and Applications to Geometry and $K$-Theory.* Springer, 2002.
 - **[Survey]** G. Gardam. *Kaplansky's conjectures.* European Congress of Mathematics (8ECM) Proceedings, EMS Press, 2023.
+- **[SOTA]** Sam P. Fisher, Pablo Sánchez-Peralta. *Division rings for group algebras of virtually compact special groups and 3-manifold groups.* 2024. — [DOI](https://doi.org/10.4171/jca/89)
+- **[SOTA]** Henry Bradford, Francesco Fournier-Facio. *Hopfian wreath products and the stable finiteness conjecture.* 2024. — [DOI](https://doi.org/10.1007/s00209-024-03589-3)
 
 ## 10. Worked Example / Concrete Special Case
 

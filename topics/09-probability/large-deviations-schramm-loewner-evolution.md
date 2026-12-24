@@ -4,10 +4,11 @@ title: "Large Deviations for Schramm-Loewner Evolution"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Large Deviations for Schramm-Loewner Evolution
@@ -96,13 +97,15 @@ Proved: an LDP for one chordal curve at $\kappa\to0$, plus its multichordal exte
 
 The exact step: promote the finite-energy continuity of the Loewner transform from "continuity on compact sublevel sets of $I$ in sup-norm on drivers" to a statement that (a) survives an infinite ambient measure (loop case), (b) holds uniformly over a family of chains driven by measures rather than points (chordal $\kappa\to\infty$), and (c) yields exponential tightness for ensembles. Concretely, no proof currently produces exponential tightness of $\mathrm{SLE}_\kappa$ *traces* in the Hausdorff topology without first passing through the driver, and the loop and CLE problems have no driver to pass through.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **IHES / MIT / Fudan (Wang and collaborators).** Loewner energy as a Kähler-geometric object on $T_0(1)$; energy identities via $\zeta$-determinants; foliations of Weil–Petersson quasicircles by Loewner–Kufarev flows (Viklund–Wang). Active work on an LDP for the SLE loop measure via a normalised "rooted" loop that restores finiteness *(frontier — verify)*.
 - **Helsinki / Aalto (Peltola and coauthors).** $\kappa\to0$ asymptotics of multiple-SLE partition functions, links to real enumerative geometry (Shapiro–Shapiro type counts of real rational functions) and to minimal-energy configurations in general domains.
 - **KTH (Viklund, Johansson school).** Deterministic Loewner theory: modulus of continuity of the transform, energy of foliations, and the geometry of the finite-energy class.
 - **Columbia / Cambridge / Chicago (Ang, Park, Pfeffer, Sheffield, Miller, Gwynne).** LQG and Brownian-loop-soup routes to central-charge asymptotics; the $c\to0^-$ CLE large-deviation picture is the stated target *(frontier — verify)*.
 - **Rough-path community (Friz and coauthors).** Reconstructing SLE-type flows under rough drivers; Schilder-type theorems for non-constant $\kappa$ and for SLE$_\kappa(\rho)$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Carfagnini et al. (2024) on *Onsager–Machlup Functional for \text {SLE}_{\kappa } Loop Measures* ([DOI](https://doi.org/10.1007/s00220-024-05071-x)).
 
 ## 8. Future Work
 
@@ -115,20 +118,21 @@ The exact step: promote the finite-energy continuity of the Loewner transform fr
 
 ## 9. Key References
 
-- **[Foundational]** O. Schramm. *Scaling limits of loop-erased random walks and uniform spanning trees.* Israel J. Math. 118 (2000), 221–288.
-- **[Foundational]** S. Rohde, O. Schramm. *Basic properties of SLE.* Annals of Mathematics 161 (2005), 883–924.
-- **[Foundational]** A. Dembo, O. Zeitouni. *Large Deviations Techniques and Applications*, 2nd ed. Springer, 1998.
+- **[Foundational]** O. Schramm. *Scaling limits of loop-erased random walks and uniform spanning trees.* Israel J. Math. 118 (2000), 221–288. [DOI](https://doi.org/10.1007/bf02803524)
+- **[Foundational]** S. Rohde, O. Schramm. *Basic properties of SLE.* Annals of Mathematics 161 (2005), 883–924. [DOI](https://doi.org/10.4007/annals.2005.161.883)
+- **[Foundational]** A. Dembo, O. Zeitouni. *Large Deviations Techniques and Applications*, 2nd ed. Springer, 1998. [DOI](https://doi.org/10.1007/978-1-4612-5320-4)
 - **[Foundational]** L. Takhtajan, L.-P. Teo. *Weil–Petersson metric on the universal Teichmüller space.* Memoirs of the AMS 183 (2006), no. 861.
-- **[SOTA]** Y. Wang. *Equivalent descriptions of the Loewner energy.* Inventiones Mathematicae 218 (2019), 573–621.
-- **[SOTA]** P. Friz, A. Shekhar. *On the existence of SLE trace: finite energy drivers and non-constant $\kappa$.* Probab. Theory Related Fields 169 (2017), 353–376.
-- **[SOTA]** M. Ang, M. Park, Y. Wang. *Large deviations of radial SLE$_\infty$.* Electronic Journal of Probability 25 (2020), paper 102.
+- **[SOTA]** Y. Wang. *Equivalent descriptions of the Loewner energy.* Inventiones Mathematicae 218 (2019), 573–621. [DOI](https://doi.org/10.1007/s00222-019-00887-0)
+- **[SOTA]** P. Friz, A. Shekhar. *On the existence of SLE trace: finite energy drivers and non-constant $\kappa$.* Probab. Theory Related Fields 169 (2017), 353–376. [DOI](https://doi.org/10.1007/s00440-016-0731-3)
+- **[SOTA]** M. Ang, M. Park, Y. Wang. *Large deviations of radial SLE$_\infty$.* Electronic Journal of Probability 25 (2020), paper 102. [DOI](https://doi.org/10.1214/20-ejp502)
 - **[SOTA]** E. Peltola, Y. Wang. *Large deviations of multichordal SLE$_{0+}$, real rational functions, and zeta-regularized determinants of Laplacians.* Journal of the EMS 26 (2024), 469–535.
-- **[SOTA]** F. Viklund, Y. Wang. *Interplay between Loewner and Dirichlet energies via conformal welding and flow-lines.* Geometric and Functional Analysis 30 (2020), 289–321.
-- **[SOTA]** S. Rohde, Y. Wang. *The Loewner energy of loops and regularity of driving functions.* International Mathematics Research Notices 2021, no. 10, 7715–7763.
+- **[SOTA]** F. Viklund, Y. Wang. *Interplay between Loewner and Dirichlet energies via conformal welding and flow-lines.* Geometric and Functional Analysis 30 (2020), 289–321. [DOI](https://doi.org/10.1007/s00039-020-00521-9)
+- **[SOTA]** S. Rohde, Y. Wang. *The Loewner energy of loops and regularity of driving functions.* International Mathematics Research Notices 2021, no. 10, 7715–7763. [DOI](https://doi.org/10.1093/imrn/rnz071)
 - **[SOTA]** M. Ang, M. Park, J. Pfeffer, S. Sheffield. *Brownian loops and the central charge of a Liouville random surface.* Annals of Probability 50 (2022), 1322–1358.
 - **[Survey]** Y. Wang. *Large deviations of Schramm–Loewner evolutions: a survey.* Probability Surveys 19 (2022), 351–403.
 - **[Survey]** G. F. Lawler. *Conformally Invariant Processes in the Plane.* AMS Mathematical Surveys and Monographs 114, 2005.
 - **[Related]** C. J. Bishop. *Weil–Petersson curves, traveling salesman theorems, and minimal surfaces.* Preprint / circulated manuscript, Stony Brook, 2020s.
+- **[SOTA]** Marco Carfagnini, Yilin Wang. *Onsager–Machlup Functional for \text {SLE}_{\kappa } Loop Measures.* 2024. — [DOI](https://doi.org/10.1007/s00220-024-05071-x)
 
 ## 10. Worked Example / Concrete Special Case
 

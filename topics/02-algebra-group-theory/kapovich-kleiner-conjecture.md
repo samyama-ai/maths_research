@@ -4,10 +4,11 @@ title: "Kapovich-Kleiner Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kapovich-Kleiner Conjecture
@@ -84,13 +85,15 @@ The gap is the single implication
 $$\partial_\infty G \cong \text{Sierpiński carpet}\ \Longrightarrow\ \operatorname{confdim}_{AR}(\partial_\infty G)\ \text{is attained},$$
 or a route that bypasses it: producing a $G$-equivariant quasi-Möbius embedding $\partial_\infty G \hookrightarrow \hat{\mathbb{C}}$ with uniformly quasicircle, uniformly separated peripheral circles, so Bonk's uniformization applies and Sullivan-type rigidity upgrades the resulting round-carpet action to a Kleinian one. Equivalently, one must show that a hyperbolic group with carpet boundary contains "enough" quasiconvex virtual surface subgroups — the relative form of Markovic's criterion — where "enough" means their limit sets separate points of $\partial_\infty G$ in the required uniform way.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Analysis on metric spaces / conformal dimension.** Groups around Bonk, Kleiner, Merenkov, Haïssinsky, Bourdon, and Carrasco Piaggio continue to push combinatorial modulus and the combinatorial Loewner property (CLP) as a substitute for attainment. Verifying CLP for boundaries of hyperbolic Coxeter groups with planar nerve, and proving **CLP $\Rightarrow$ attainment**, is the most-cited concrete goal. *(frontier — verify)*
 - **Cubulation and surface subgroups.** Post-Agol–Wise techniques are used to search for quasiconvex surface subgroups in hyperbolic groups with carpet boundary, aiming at a relative Markovic criterion. Progress is reported for groups acting properly cocompactly on CAT(0) cube complexes. *(frontier — verify)*
 - **Coarse $PD$-pairs.** Continuation of Kapovich–Kleiner's coarse Alexander duality to prove that peripheral subgroups of carpet groups are virtual surface groups unconditionally; related work on Bowditch boundaries of relatively hyperbolic groups (Tshishiku–Walsh and successors) treats the $S^2$ analogue in the relatively hyperbolic setting.
 - **Quasisymmetric rigidity of carpets.** Extending Bonk–Merenkov rigidity beyond square carpets to slit carpets and Julia-set carpets, mapping out which carpets can be group boundaries.
 - **Computational/experimental.** Numerical estimation of $\operatorname{confdim}_{AR}$ via discrete $Q$-modulus on Cayley-graph annuli for small Coxeter examples; used as a sanity check on attainment conjectures. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Belk et al. (2025) on *Quasisymmetries of finitely ramified Julia sets* ([DOI](https://doi.org/10.1007/s00208-025-03238-y)); and Murugan et al. (2025) on *First‐order Sobolev spaces, self‐similar energies and energy measures on the Sierpiński carpet* ([DOI](https://doi.org/10.1002/cpa.22247)).
 
 ## 8. Future Work
 
@@ -102,9 +105,9 @@ or a route that bypasses it: producing a $G$-equivariant quasi-Möbius embedding
 
 ## 9. Key References
 
-- **[Foundational]** M. Kapovich, B. Kleiner. *Hyperbolic groups with low-dimensional boundary.* Annales scientifiques de l'École Normale Supérieure (4) **33** (2000), 647–669.
+- **[Foundational]** M. Kapovich, B. Kleiner. *Hyperbolic groups with low-dimensional boundary.* Annales scientifiques de l'École Normale Supérieure (4) **33** (2000), 647–669. [DOI](https://doi.org/10.1016/s0012-9593(00)01049-1)
 - **[Foundational]** B. H. Bowditch. *Cut points and canonical splittings of hyperbolic groups.* Acta Mathematica **180** (1998), 145–186. [DOI](https://doi.org/10.1007/bf02392898)
-- **[Foundational]** M. Kapovich, B. Kleiner. *Coarse Alexander duality and duality groups.* Journal of Differential Geometry **69** (2005), 279–352.
+- **[Foundational]** M. Kapovich, B. Kleiner. *Coarse Alexander duality and duality groups.* Journal of Differential Geometry **69** (2005), 279–352. [DOI](https://doi.org/10.4310/jdg/1121449108)
 - **[SOTA / Recent]** P. Haïssinsky. *Hyperbolic groups with planar boundaries.* Inventiones Mathematicae **201** (2015), 61–98. [DOI](https://doi.org/10.1007/s00222-014-0552-x)
 - **[SOTA / Recent]** M. Bonk. *Uniformization of Sierpiński carpets in the plane.* Inventiones Mathematicae **186** (2011), 559–665. [DOI](https://doi.org/10.1007/s00222-011-0325-8)
 - **[SOTA / Recent]** M. Bonk, B. Kleiner. *Quasisymmetric parametrizations of two-dimensional metric spheres.* Inventiones Mathematicae **150** (2002), 127–183. [DOI](https://doi.org/10.1007/s00222-002-0233-z)
@@ -117,6 +120,8 @@ or a route that bypasses it: producing a $G$-equivariant quasi-Möbius embedding
 - **[Survey]** B. Kleiner. *The asymptotic geometry of negatively curved spaces: uniformization, geometrization and rigidity.* Proceedings of the ICM, Madrid 2006, Vol. II, EMS, 743–768. [DOI](https://doi.org/10.4171/022-2/36)
 - **[Survey]** J. W. Cannon, E. L. Swenson. *Recognizing constant curvature discrete groups in dimension 3.* Transactions of the AMS **350** (1998), 809–849. [DOI](https://doi.org/10.1090/s0002-9947-98-02107-2)
 - **[Survey]** M. Kapovich. *Hyperbolic Manifolds and Discrete Groups.* Birkhäuser, 2001.
+- **[SOTA]** James Belk, Bradley Forrest. *Quasisymmetries of finitely ramified Julia sets.* 2025. — [DOI](https://doi.org/10.1007/s00208-025-03238-y)
+- **[SOTA]** Mathav Murugan, Ryosuke Y. Shimizu. *First‐order Sobolev spaces, self‐similar energies and energy measures on the Sierpiński carpet.* 2025. — [DOI](https://doi.org/10.1002/cpa.22247)
 
 ## 10. Worked Example / Concrete Special Case
 

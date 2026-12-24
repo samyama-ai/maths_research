@@ -4,10 +4,11 @@ title: "Sample Complexity of Distribution Testing under Structure"
 topic: 10-theoretical-cs
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Sample Complexity of Distribution Testing under Structure
@@ -117,18 +118,18 @@ Proven: for each *individual* structured class studied, a tester and a matching 
 ## 9. Key References
 
 - **[Foundational]** T. Batu, L. Fortnow, R. Rubinfeld, W. D. Smith, P. White. *Testing that distributions are close.* FOCS 2000 (journal version: JACM 2013).
-- **[Foundational]** L. Paninski. *A coincidence-based test for uniformity given very sparsely sampled discrete data.* IEEE Transactions on Information Theory, 54(10), 2008.
-- **[Foundational]** O. Goldreich, D. Ron. *On testing expansion in bounded-degree graphs.* In *Studies in Complexity and Cryptography*, Springer LNCS 6650, 2011.
-- **[SOTA]** G. Valiant, P. Valiant. *An automatic inequality prover and instance optimal identity testing.* SIAM Journal on Computing, 46(1), 2017.
-- **[SOTA]** S. Chan, I. Diakonikolas, G. Valiant, P. Valiant. *Optimal algorithms for testing closeness of discrete distributions.* SODA 2014.
-- **[SOTA]** I. Diakonikolas, D. M. Kane, V. Nikishkin. *Testing identity of structured distributions.* SODA 2015.
-- **[SOTA]** I. Diakonikolas, D. M. Kane. *A new approach for testing properties of discrete distributions.* FOCS 2016.
-- **[SOTA]** J. Acharya, C. Daskalakis, G. Kamath. *Optimal testing for properties of distributions.* NIPS 2015.
-- **[SOTA]** C. L. Canonne, I. Diakonikolas, D. M. Kane, A. Stewart. *Testing Bayesian networks.* COLT 2017 (journal version: IEEE Trans. Inf. Theory, 2020).
-- **[SOTA]** C. Daskalakis, N. Dikkala, G. Kamath. *Testing Ising models.* IEEE Transactions on Information Theory, 65(11), 2019.
+- **[Foundational]** L. Paninski. *A coincidence-based test for uniformity given very sparsely sampled discrete data.* IEEE Transactions on Information Theory, 54(10), 2008. [DOI](https://doi.org/10.1109/tit.2008.928987)
+- **[Foundational]** O. Goldreich, D. Ron. *On testing expansion in bounded-degree graphs.* In *Studies in Complexity and Cryptography*, Springer LNCS 6650, 2011. [DOI](https://doi.org/10.1007/978-3-642-22670-0_9)
+- **[SOTA]** G. Valiant, P. Valiant. *An automatic inequality prover and instance optimal identity testing.* SIAM Journal on Computing, 46(1), 2017. [DOI](https://doi.org/10.1137/151002526)
+- **[SOTA]** S. Chan, I. Diakonikolas, G. Valiant, P. Valiant. *Optimal algorithms for testing closeness of discrete distributions.* SODA 2014. [DOI](https://doi.org/10.1137/1.9781611973402.88)
+- **[SOTA]** I. Diakonikolas, D. M. Kane, V. Nikishkin. *Testing identity of structured distributions.* SODA 2015. [DOI](https://doi.org/10.1137/1.9781611973730.123)
+- **[SOTA]** I. Diakonikolas, D. M. Kane. *A new approach for testing properties of discrete distributions.* FOCS 2016. [DOI](https://doi.org/10.1109/focs.2016.78)
+- **[SOTA]** J. Acharya, C. Daskalakis, G. Kamath. *Optimal testing for properties of distributions.* NIPS 2015. [arXiv:1507.05952](https://arxiv.org/abs/1507.05952)
+- **[SOTA]** C. L. Canonne, I. Diakonikolas, D. M. Kane, A. Stewart. *Testing Bayesian networks.* COLT 2017 (journal version: IEEE Trans. Inf. Theory, 2020). [DOI](https://doi.org/10.1109/tit.2020.2971625)
+- **[SOTA]** C. Daskalakis, N. Dikkala, G. Kamath. *Testing Ising models.* IEEE Transactions on Information Theory, 65(11), 2019. [DOI](https://doi.org/10.1109/tit.2019.2932255)
 - **[Survey]** C. L. Canonne. *A Survey on Distribution Testing: Your Data is Big. But is it Blue?* Theory of Computing Graduate Surveys, No. 9, 2020.
 - **[Survey]** C. L. Canonne. *Topics and Techniques in Distribution Testing: A Biased but Representative Sample.* Foundations and Trends in Communications and Information Theory, 2022.
-- **[Book]** O. Goldreich. *Introduction to Property Testing.* Cambridge University Press, 2017 (Chapter 11).
+- **[Book]** O. Goldreich. *Introduction to Property Testing.* Cambridge University Press, 2017 (Chapter 11). [DOI](https://doi.org/10.1017/9781108135252)
 
 ## 10. Worked Example / Concrete Special Case
 

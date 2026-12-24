@@ -4,10 +4,11 @@ title: "NIP Fields Conjecture"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # NIP Fields Conjecture
@@ -78,13 +79,15 @@ Proved: the trichotomy for $\mathrm{dp\text{-}rk}(K) < \aleph_0$, for stable $K$
 
 The precise missing step is the construction, from NIP alone, of a nontrivial definable V-topology (equivalently a nontrivial definable valuation ring) on an infinite NIP field that is neither separably nor real closed — without any finiteness assumption on dp-rank and without largeness. Formally: exhibit a definable subgroup $I \le (K,+)$, invariant under multiplication by a definable subring, with $\bigcap_{a \in K^\times} aI = 0$ and $I$ absorbing, using only finite VC dimension of $\mathcal{L}_{\mathrm{ring}}$-formulas. Every existing route to such an $I$ terminates in a rank-based induction.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Münster (Jahnke, Anscombe collaborations).** Henselian expansions of NIP fields, definability of henselian valuations, NIP transfer in mixed characteristic and for imperfect residue fields.
 - **Fudan (Johnson) with Tran, Walsberg, Ye.** Étale-open topology as a general geometry-from-logic device; extensions past largeness; NIP consequences for $\mathrm{Gal}(K)$.
 - **Israel school (Kaplan, Hasson, Halevi).** Strongly dependent and $n$-dependent fields, groups definable in NIP fields, classification of NIP valued fields with small value group.
 - **Positive characteristic programme.** Attempts to close char $p$ first, leveraging Artin–Schreier closedness plus $p$-henselianity to force a definable valuation; several groups regard this as the likeliest next full case. *(frontier — verify current preprint status)*
 - **$n$-dependence and NTP$_2$.** Generalizing the Kaplan–Scanlon–Wagner obstruction upward to test how much of the conjecture is really about NIP rather than about Artin–Schreier theory.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Anscombe et al. (2024) on *Characterizing NIP henselian fields* ([DOI](https://doi.org/10.1112/jlms.12868)).
 
 ## 8. Future Work
 
@@ -96,19 +99,20 @@ The precise missing step is the construction, from NIP alone, of a nontrivial de
 
 ## 9. Key References
 
-- **[Foundational]** S. Shelah. *Strongly dependent theories.* Israel Journal of Mathematics 204 (2014), 1–83.
+- **[Foundational]** S. Shelah. *Strongly dependent theories.* Israel Journal of Mathematics 204 (2014), 1–83. [DOI](https://doi.org/10.1007/s11856-014-1111-2)
 - **[Foundational]** J.-L. Duret. *Les corps faiblement algébriquement clos non séparablement clos ont la propriété d'indépendance.* In: Model Theory of Algebra and Arithmetic, Lecture Notes in Mathematics 834, Springer, 1980.
-- **[Foundational]** Y. Gurevich, P. H. Schmitt. *The theory of ordered abelian groups does not have the independence property.* Transactions of the AMS 284 (1984), 171–182.
-- **[Foundational]** I. Kaplan, T. Scanlon, F. O. Wagner. *Artin–Schreier extensions in NIP and simple fields.* Israel Journal of Mathematics 185 (2011), 141–153.
+- **[Foundational]** Y. Gurevich, P. H. Schmitt. *The theory of ordered abelian groups does not have the independence property.* Transactions of the AMS 284 (1984), 171–182. [DOI](https://doi.org/10.1090/s0002-9947-1984-0742419-0)
+- **[Foundational]** I. Kaplan, T. Scanlon, F. O. Wagner. *Artin–Schreier extensions in NIP and simple fields.* Israel Journal of Mathematics 185 (2011), 141–153. [DOI](https://doi.org/10.1007/s11856-011-0104-7)
 - **[SOTA]** W. Johnson. *Dp-finite fields I–VI.* Annals of Pure and Applied Logic / arXiv preprint series, 2019–2021 (I: *The infinitesimals*, APAL 172 (2021); VI: *The dp-finite Shelah conjecture*).
 - **[SOTA]** W. Johnson. *On dp-minimal fields.* arXiv:1507.02745, 2015; and *Fun with Fields*, PhD thesis, UC Berkeley, 2016.
 - **[SOTA]** W. Johnson, C.-M. Tran, E. Walsberg, J. Ye. *Étale open topology and the stable fields conjecture.* Journal of the European Mathematical Society, 2024.
 - **[SOTA]** Y. Halevi, A. Hasson, F. Jahnke. *Definable V-topologies, henselianity and NIP.* Journal of Mathematical Logic 20 (2020), 2050008.
-- **[Survey]** Y. Halevi, A. Hasson, F. Jahnke. *A conjectural classification of strongly dependent fields.* Bulletin of Symbolic Logic 25 (2019), 182–195.
-- **[Survey]** P. Simon. *A Guide to NIP Theories.* Lecture Notes in Logic 44, ASL / Cambridge University Press, 2015.
+- **[Survey]** Y. Halevi, A. Hasson, F. Jahnke. *A conjectural classification of strongly dependent fields.* Bulletin of Symbolic Logic 25 (2019), 182–195. [DOI](https://doi.org/10.1017/bsl.2019.13)
+- **[Survey]** P. Simon. *A Guide to NIP Theories.* Lecture Notes in Logic 44, ASL / Cambridge University Press, 2015. [DOI](https://doi.org/10.1017/cbo9781107415133)
 - **[Related]** F. Jahnke, J. Koenigsmann. *Uniformly defining $p$-henselian valuations.* Annals of Pure and Applied Logic 166 (2015), 741–754.
-- **[Related]** F. Jahnke, P. Simon, E. Walsberg. *Dp-minimal valued fields.* Journal of Symbolic Logic 82 (2017), 151–165.
+- **[Related]** F. Jahnke, P. Simon, E. Walsberg. *Dp-minimal valued fields.* Journal of Symbolic Logic 82 (2017), 151–165. [DOI](https://doi.org/10.1017/jsl.2016.15)
 - **[Related]** N. Hempel. *On $n$-dependent groups and fields.* Mathematical Logic Quarterly 62 (2016), 215–224.
+- **[SOTA]** Sylvy Anscombe, Franziska Jahnke. *Characterizing NIP henselian fields.* 2024. — [DOI](https://doi.org/10.1112/jlms.12868)
 
 ## 10. Worked Example / Concrete Special Case
 

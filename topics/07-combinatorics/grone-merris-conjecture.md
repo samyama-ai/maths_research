@@ -4,10 +4,11 @@ title: "Grone-Merris Conjecture"
 topic: 07-combinatorics
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Grone-Merris Conjecture
@@ -52,7 +53,7 @@ where $L^{[k]}$ is the $k$-th additive compound (the induced operator on $\bigwe
 - **1994.** Merris, *Degree maximal graphs are Laplacian integral*, proves the equality case, identifying threshold graphs as the conjectured extremals.
 - **2002.** Duval and Reiner, *Shifted simplicial complexes are Laplacian integral* (Trans. AMS 354), generalize the equality phenomenon to shifted complexes and prove a **weakened Grone–Merris inequality with a multiplicative constant**, plus a conjectural higher-dimensional version.
 - **2005–2006.** Tamon Stephen, *On the Grone–Merris conjecture*, proves the inequality for small $k$ (notably $k=2$) by a direct combinatorial-variational argument, and reports extensive computational checks.
-- **2011.** **Hua Bai**, *The Grone–Merris conjecture* (Trans. Amer. Math. Soc. 363, 4463–4474; arXiv:0911.2727), proves the conjecture in full generality for graphs.
+- **2011.** **Hua Bai**, *The Grone–Merris conjecture* (Trans. Amer. Math. Soc. 363, 4463–4474; arXiv:0911.2172), proves the conjecture in full generality for graphs.
 - **After 2011.** Attention shifts to (i) **Brouwer's conjecture** $\sum_{i\le k}\mu_i \le |E| + \binom{k+1}{2}$, which is *incomparable* to Grone–Merris and still open; (ii) the Duval–Reiner higher-dimensional conjecture; (iii) signless-Laplacian, distance-Laplacian and normalized analogues.
 
 ## 4. Partial Results / Verified Cases
@@ -108,15 +109,15 @@ For graphs, there is no gap: Bai closed it. The remaining boundary is dimensiona
 
 - **[Foundational]** R. Grone, R. Merris, V. S. Sunder. *The Laplacian spectrum of a graph.* SIAM Journal on Matrix Analysis and Applications 11(2), 218–238, 1990.
 - **[Foundational]** R. Grone, R. Merris. *The Laplacian spectrum of a graph II.* SIAM Journal on Discrete Mathematics 7(2), 221–229, 1994. (Original statement of the conjecture.)
-- **[Foundational]** R. Merris. *Degree maximal graphs are Laplacian integral.* Linear Algebra and its Applications 199, 381–389, 1994.
-- **[SOTA]** H. Bai. *The Grone–Merris conjecture.* Transactions of the American Mathematical Society 363(9), 4463–4474, 2011. (arXiv:0911.2727)
-- **[Key partial]** A. M. Duval, V. Reiner. *Shifted simplicial complexes are Laplacian integral.* Transactions of the American Mathematical Society 354(11), 4313–4344, 2002.
-- **[Key partial]** T. Stephen. *On the Grone–Merris conjecture.* Discrete Mathematics and Theoretical Computer Science, Proceedings (FPSAC/Formal Power Series and Algebraic Combinatorics), 2005/2006.
-- **[Related open problem]** W. H. Haemers, A. Mohammadian, B. Tayfeh-Rezaie. *On the sum of Laplacian eigenvalues of graphs.* Linear Algebra and its Applications 432(9), 2214–2221, 2010.
+- **[Foundational]** R. Merris. *Degree maximal graphs are Laplacian integral.* Linear Algebra and its Applications 199, 381–389, 1994. [DOI](https://doi.org/10.1016/0024-3795(94)90361-1)
+- **[SOTA]** H. Bai. *The Grone–Merris conjecture.* Transactions of the American Mathematical Society 363(9), 4463–4474, 2011. (arXiv:0911.2172). [DOI](https://doi.org/10.22323/1.079.0008)
+- **[Key partial]** A. M. Duval, V. Reiner. *Shifted simplicial complexes are Laplacian integral.* Transactions of the American Mathematical Society 354(11), 4313–4344, 2002. [DOI](https://doi.org/10.1090/s0002-9947-02-03082-9)
+- **[Key partial]** T. Stephen. *On the Grone–Merris conjecture.* Discrete Mathematics and Theoretical Computer Science, Proceedings (FPSAC/Formal Power Series and Algebraic Combinatorics), 2005/2006. [DOI](https://doi.org/10.46298/dmtcs.3395)
+- **[Related open problem]** W. H. Haemers, A. Mohammadian, B. Tayfeh-Rezaie. *On the sum of Laplacian eigenvalues of graphs.* Linear Algebra and its Applications 432(9), 2214–2221, 2010. [DOI](https://doi.org/10.1016/j.laa.2009.03.038)
 - **[Related]** A. E. Brouwer, W. H. Haemers. *A lower bound for the Laplacian eigenvalues of a graph — proof of a conjecture by Guo.* Linear Algebra and its Applications 429(8–9), 2131–2135, 2008.
 - **[Survey]** R. Merris. *Laplacian matrices of graphs: a survey.* Linear Algebra and its Applications 197–198, 143–176, 1994.
-- **[Survey / Book]** A. E. Brouwer, W. H. Haemers. *Spectra of Graphs.* Universitext, Springer, 2012.
-- **[Survey]** N. M. M. de Abreu. *Old and new results on algebraic connectivity of graphs.* Linear Algebra and its Applications 423(1), 53–73, 2007.
+- **[Survey / Book]** A. E. Brouwer, W. H. Haemers. *Spectra of Graphs.* Universitext, Springer, 2012. [DOI](https://doi.org/10.1007/978-1-4614-1939-6)
+- **[Survey]** N. M. M. de Abreu. *Old and new results on algebraic connectivity of graphs.* Linear Algebra and its Applications 423(1), 53–73, 2007. [DOI](https://doi.org/10.1016/j.laa.2006.08.017)
 
 ## 10. Worked Example / Concrete Special Case
 

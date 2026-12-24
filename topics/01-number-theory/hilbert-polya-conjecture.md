@@ -4,10 +4,11 @@ title: "Hilbert-Polya Conjecture"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hilbert-Polya Conjecture
@@ -57,12 +58,14 @@ The central difficulty lies in constructing the required Hilbert space and the o
 
 The exact boundary between what is known and the full solution is the lack of an unconditionally defined, naturally self-adjoint operator $H$ whose discrete spectrum mirrors $\{ \gamma \mid \zeta(1/2+i\gamma) = 0 \}$. While Connes’ construction provides a functional operator space, the final missing step is establishing the global trace formula for test functions without compact support. Proving the validity of this specific trace formula is currently mathematically equivalent to proving the Riemann Hypothesis itself.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Active research on the Hilbert-Pólya conjecture operates across several distinct fronts:
 - **Noncommutative Geometry:** Following Alain Connes, researchers are exploring the geometry of the adele class space, looking for topological or algebraic reasons that enforce the necessary positivity condition.
 - **Quantum Chaos:** Physicists continue to search for a specific classical chaotic system whose periodic orbits correspond to the prime numbers, attempting to make the Berry-Keating approach mathematically rigorous.
 - **PT-Symmetric Quantum Mechanics:** A newer approach championed by Carl Bender investigates non-Hermitian operators exhibiting PT-symmetry (Parity-Time reversal). These operators can have purely real spectra, offering a wider class of candidate Hamiltonians for the zeros. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Yakaboylu (2024) on *Hamiltonian for the Hilbert–Pólya conjecture* ([DOI](https://doi.org/10.1088/1751-8121/ad4c2d)); and 张 (2026) on *Spiraling Generation of Primes: Inner Product Deformation Spectral Theory* ([DOI](https://doi.org/10.5281/zenodo.21847087)).
 
 ## 8. Future Work
 
@@ -72,11 +75,13 @@ Leading mathematicians and physicists suggest two dominant strategies for future
 
 ## 9. Key References
 
-- **[Foundational]** Montgomery, H. L. *The pair correlation of zeros of the zeta function.* Analytic Number Theory, Proc. Sympos. Pure Math., Vol. XXIV, AMS, 1973.
+- **[Foundational]** Montgomery, H. L. *The pair correlation of zeros of the zeta function.* Analytic Number Theory, Proc. Sympos. Pure Math., Vol. XXIV, AMS, 1973. [DOI](https://doi.org/10.1090/pspum/024/9944)
 - **[Foundational]** Berry, M. V., and Keating, J. P. *The Riemann zeros and eigenvalue asymptotics.* SIAM Review, 1999. [DOI](https://doi.org/10.1137/s0036144598347497)
 - **[Foundational]** Connes, A. *Trace formula in noncommutative geometry and the zeros of the Riemann zeta function.* Selecta Mathematica, 1999. [DOI](https://doi.org/10.1007/s000290050042)
-- **[SOTA / Recent]** Bender, C. M., Brody, D. C., and Müller, M. P. *Hamiltonian for the zeros of the Riemann zeta function.* Physical Review Letters, 2017.
+- **[SOTA / Recent]** Bender, C. M., Brody, D. C., and Müller, M. P. *Hamiltonian for the zeros of the Riemann zeta function.* Physical Review Letters, 2017. [DOI](https://doi.org/10.1103/physrevlett.118.130201)
 - **[Survey]** Biane, P., Pitman, J., and Yor, M. *Probability laws related to the Jacobi theta and Riemann zeta functions, and Brownian excursions.* Bulletin of the American Mathematical Society, 2001. [DOI](https://doi.org/10.1090/s0273-0979-01-00912-0)
+- **[SOTA]** Enderalp Yakaboylu. *Hamiltonian for the Hilbert–Pólya conjecture.* 2024. — [DOI](https://doi.org/10.1088/1751-8121/ad4c2d)
+- **[SOTA]** 智明 张. *Spiraling Generation of Primes: Inner Product Deformation Spectral Theory.* 2026. — [DOI](https://doi.org/10.5281/zenodo.21847087)
 
 ## 10. Worked Example / Concrete Special Case
 

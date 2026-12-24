@@ -4,10 +4,11 @@ title: "Mutant Knot Unknotting Number Conjecture"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Mutant Knot Unknotting Number Conjecture
@@ -77,12 +78,14 @@ Proven: $u$ is constant on mutation classes whenever it equals a mutation-invari
 
 The gap is one certified inequality. For the KT/Conway pair, the known facts give $1 \le u(11n34) \le 3$ and $u(11n42)=1$; the missing step is a proof that $u(11n34)\ge 2$. Because $\det(11n34)=1$, this means: show that the integer homology sphere $\Sigma_2(11n34)$ is **not** $\pm\frac12$-surgery on any knot in $S^3$, or find a $4$-dimensional obstruction to unknotting with one crossing change that survives $\tau=s=0$. Conversely, a proof of the conjecture would have to produce a mutation-invariant complete lower bound for $u$ — which would immediately give an algorithmic handle on the unknotting number, a stronger statement than anything currently known.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Trace-based methods.** Piccirillo's technique — replacing $K$ by a knot with diffeomorphic $0$-trace and computing $s$ there — is being adapted to unknotting number: an unknotting sequence of length $n$ gives a genus-$0$ cobordism with $n$ double points, hence constraints on $n$-trace. Groups at MIT, UT Austin and Georgia Tech pursue this *(frontier — verify)*.
 - **Instanton and singular instanton homology.** Kronheimer–Mrowka's $\mathrm{KHI}$ and the $s^\sharp$ invariant detect information invisible to Khovanov/Floer $\delta$-gradings; whether they are mutation-invariant is open and is the sharpest current question *(frontier — verify)*.
 - **Immersed-curve and bordered technology.** Zibrowius' peculiar modules explain precisely which parts of knot Floer homology survive mutation; extending the analysis to the $\Upsilon$ and $\nu^+$ families is active.
 - **Machine search.** Reinforcement-learning searches for unknotting sequences (following Gukov et al. on the unknotting problem) have raised confidence in the upper bound $u(11n34)\le 3$ but produce no lower bounds.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Prisa et al. (2026) on *Turk’s head knots and links: A survey* ([DOI](https://doi.org/10.1016/j.exmath.2026.125777)); and Gukov et al. (2025) on *Searching for ribbons with machine learning* ([DOI](https://doi.org/10.1088/2632-2153/ade362)).
 
 ## 8. Future Work
 
@@ -95,7 +98,7 @@ The gap is one certified inequality. For the KT/Conway pair, the known facts giv
 ## 9. Key References
 
 - **[Foundational]** J. H. Conway. *An enumeration of knots and links, and some of their algebraic properties.* In "Computational Problems in Abstract Algebra", Pergamon Press, 1970, 329–358. [DOI](https://doi.org/10.1016/b978-0-08-012975-4.50034-5)
-- **[Foundational]** S. Kinoshita, H. Terasaka. *On unions of knots.* Osaka Mathematical Journal 9 (1957), 131–153.
+- **[Foundational]** S. Kinoshita, H. Terasaka. *On unions of knots.* Osaka Mathematical Journal 9 (1957), 131–153. [DOI](https://doi.org/10.18910/5026)
 - **[Foundational]** W. B. R. Lickorish, K. C. Millett. *A polynomial invariant of oriented links.* Topology 26 (1987), 107–141. [DOI](https://doi.org/10.1016/0040-9383(87)90025-5)
 - **[Foundational]** D. Ruberman. *Mutation and volumes of knots in $S^3$.* Inventiones Mathematicae 90 (1987), 189–215.
 - **[Foundational]** P. Kronheimer, T. Mrowka. *Gauge theory for embedded surfaces, I.* Topology 32 (1993), 773–826. [DOI](https://doi.org/10.1016/0040-9383(93)90051-v)
@@ -110,6 +113,8 @@ The gap is one certified inequality. For the KT/Conway pair, the known facts giv
 - **[Recent]** A. Stoimenow. *Polynomial values, the linking form and unknotting numbers.* Mathematical Research Letters 11 (2004), 755–769. [DOI](https://doi.org/10.4310/mrl.2004.v11.n6.a4)
 - **[Survey]** R. Kirby (ed.). *Problems in Low-Dimensional Topology.* AMS/IP Studies in Advanced Mathematics 2.2, 1997. [DOI](https://doi.org/10.1090/amsip/002.2/02)
 - **[Survey]** C. Livingston, A. H. Moore. *KnotInfo: Table of Knot Invariants.* Online database, accessed 2026.
+- **[SOTA]** Alessio Di Prisa, Oğuz Şavk. *Turk’s head knots and links: A survey.* 2026. — [DOI](https://doi.org/10.1016/j.exmath.2026.125777)
+- **[SOTA]** Sergei Gukov, James Halverson, et al.. *Searching for ribbons with machine learning.* 2025. — [DOI](https://doi.org/10.1088/2632-2153/ade362)
 
 ## 10. Worked Example / Concrete Special Case
 

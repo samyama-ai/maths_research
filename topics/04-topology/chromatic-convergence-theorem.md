@@ -4,10 +4,11 @@ title: "Chromatic Convergence Theorem"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Chromatic Convergence Theorem
@@ -99,13 +100,15 @@ $$C(X) \iff \bigl(X \to \operatorname{holim}_n L_n X\ \text{is an equivalence}\b
 
 together with a proof that $C$ holds for the natural test classes: $\Sigma^\infty Y$ for $Y$ a finite-dimensional space, $K(R)$ for a nice ring spectrum $R$, and $\operatorname{holim}$-type objects such as $BP$ and $ko$. Secondarily: replace $L_n$ by $L_n^f$ and decide the same statement. Bridging requires either a smash-product-type theorem valid beyond finite objects, or a genuinely new handle on $\lim^1$ across monochromatic layers.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Post-telescope program.** Burklund, Hahn, Levy and Schlank's counterexamples (via algebraic $K$-theory of Lubin–Tate-type inputs and redshift) have made $T(n)$-local homotopy the active frontier; the status of convergence for the telescopic tower is open. *(frontier — verify)*
 - **Chromatic Nullstellensatz.** Burklund–Schlank–Yuan give a "Nullstellensatz" for $\mathbb{E}_\infty$-rings, showing Lubin–Tate theories are algebraically closed points of $K(n)$-local ring spectra; being exploited to detect chromatic completeness of ring spectra. Groups at Copenhagen, Jerusalem, Harvard, MIT, Bonn (MPIM).
 - **Chromatic splitting.** Hovey's conjecture governs the fracture squares assembling $\operatorname{holim}_n L_n S^0$; Beaudry's work at $n=2$, $p=2$ shows the strong form fails, refining what a convergence proof can assume. *(frontier — verify)*
 - **Equivariant and motivic analogues.** Balmer-spectrum computations for compact Lie groups (Barthel–Greenlees–Hausmann and successors) and $\mathbb{C}$-/$\mathbb{R}$-motivic chromatic towers are the main testing grounds for a Landweber-free proof. *(frontier — verify)*
 - **Ambidexterity and higher semiadditivity** (Hopkins–Lurie; Carmeli–Schlank–Yanovski) supply new structural tools for $K(n)$-local categories that may control the inverse limit directly.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Land et al. (2024) on *Purity in chromatically localized algebraic 𝐾-theory* ([DOI](https://doi.org/10.1090/jams/1043)); and Ayala et al. (2024) on *Stratified Noncommutative Geometry* ([DOI](https://doi.org/10.1090/memo/1485)).
 
 ## 8. Future Work
 
@@ -120,15 +123,17 @@ together with a proof that $C$ holds for the natural test classes: $\Sigma^\inft
 - **[Foundational]** D. C. Ravenel. *Localization with respect to certain periodic homology theories.* American Journal of Mathematics 106 (1984), 351–414. [DOI](https://doi.org/10.2307/2374308)
 - **[Foundational]** A. K. Bousfield. *The localization of spectra with respect to homology.* Topology 18 (1979), 257–281. [DOI](https://doi.org/10.1016/0040-9383(79)90018-1)
 - **[Foundational]** D. C. Johnson, W. S. Wilson. *BP operations and Morava's extraordinary K-theories.* Mathematische Zeitschrift 144 (1975), 55–75.
-- **[Proof]** D. C. Ravenel. *Nilpotence and Periodicity in Stable Homotopy Theory.* Annals of Mathematics Studies 128, Princeton University Press, 1992. (Chromatic convergence: Theorem 7.5.7; smash product theorem: Theorem 7.5.6.)
-- **[Foundational]** E. S. Devinatz, M. J. Hopkins, J. H. Smith. *Nilpotence and stable homotopy theory I.* Annals of Mathematics 128 (1988), 207–241.
-- **[Foundational]** M. J. Hopkins, J. H. Smith. *Nilpotence and stable homotopy theory II.* Annals of Mathematics 148 (1998), 1–49.
+- **[Proof]** D. C. Ravenel. *Nilpotence and Periodicity in Stable Homotopy Theory.* Annals of Mathematics Studies 128, Princeton University Press, 1992. (Chromatic convergence: Theorem 7.5.7; smash product theorem: Theorem 7.5.6.). [DOI](https://doi.org/10.1515/9781400882489)
+- **[Foundational]** E. S. Devinatz, M. J. Hopkins, J. H. Smith. *Nilpotence and stable homotopy theory I.* Annals of Mathematics 128 (1988), 207–241. [DOI](https://doi.org/10.2307/1971440)
+- **[Foundational]** M. J. Hopkins, J. H. Smith. *Nilpotence and stable homotopy theory II.* Annals of Mathematics 148 (1998), 1–49. [DOI](https://doi.org/10.2307/120991)
 - **[Related]** M. J. Hopkins, D. C. Ravenel. *Suspension spectra are harmonic.* Boletín de la Sociedad Matemática Mexicana (2) 37 (1992), 271–279.
 - **[Structural]** M. Hovey, N. P. Strickland. *Morava K-theories and localisation.* Memoirs of the American Mathematical Society 139, no. 666, 1999.
 - **[SOTA]** T. Barthel. *Chromatic completion.* Proceedings of the American Mathematical Society 144 (2016), 2263–2274. [DOI](https://doi.org/10.1090/proc/12867)
 - **[SOTA / Recent]** R. Burklund, J. Hahn, I. Levy, T. M. Schlank. *K-theoretic counterexamples to Ravenel's telescope conjecture.* arXiv:2310.17459, 2023.
 - **[SOTA / Recent]** R. Burklund, T. M. Schlank, A. Yuan. *The chromatic Nullstellensatz.* arXiv:2207.09929, 2022.
 - **[Survey]** T. Barthel, A. Beaudry. *Chromatic structures in stable homotopy theory.* In *Handbook of Homotopy Theory* (H. Miller, ed.), CRC Press, 2020. [DOI](https://doi.org/10.1201/9781351251624-5)
+- **[SOTA]** Markus Land, Akhil Mathew, et al.. *Purity in chromatically localized algebraic 𝐾-theory.* 2024. — [DOI](https://doi.org/10.1090/jams/1043)
+- **[SOTA]** David Ayala, Aaron Mazel-Gee, Nick Rozenblyum. *Stratified Noncommutative Geometry.* 2024. — [DOI](https://doi.org/10.1090/memo/1485)
 
 ## 10. Worked Example / Concrete Special Case
 

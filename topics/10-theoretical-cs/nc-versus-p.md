@@ -4,10 +4,11 @@ title: "NC versus P"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # NC versus P
@@ -113,21 +114,21 @@ where $f \diamond g$ is the block composition on $mn$ bits. Iterating $\log n / 
 
 ## 9. Key References
 
-- **[Foundational]** Ladner, R. E. *The circuit value problem is log space complete for P.* SIGACT News 7(1), 18–20, 1975.
-- **[Foundational]** Borodin, A. *On relating time and space to size and depth.* SIAM Journal on Computing 6(4), 733–744, 1977.
-- **[Foundational]** Cook, S. A. *A taxonomy of problems with fast parallel algorithms.* Information and Control 64(1–3), 2–22, 1985.
+- **[Foundational]** Ladner, R. E. *The circuit value problem is log space complete for P.* SIGACT News 7(1), 18–20, 1975. [DOI](https://doi.org/10.1145/990518.990519)
+- **[Foundational]** Borodin, A. *On relating time and space to size and depth.* SIAM Journal on Computing 6(4), 733–744, 1977. [DOI](https://doi.org/10.1137/0206054)
+- **[Foundational]** Cook, S. A. *A taxonomy of problems with fast parallel algorithms.* Information and Control 64(1–3), 2–22, 1985. [DOI](https://doi.org/10.1016/s0019-9958(85)80041-3)
 - **[Foundational]** Barrington, D. A. M. *Bounded-width polynomial-size branching programs recognize exactly those languages in $NC^1$.* JCSS 38(1), 150–164, 1989.
-- **[Foundational]** Csanky, L. *Fast parallel matrix inversion algorithms.* SIAM Journal on Computing 5(4), 618–623, 1976.
-- **[Lower bounds]** Karchmer, M., Wigderson, A. *Monotone circuits for connectivity require super-logarithmic depth.* SIAM J. Discrete Mathematics 3(2), 255–265, 1990.
-- **[Lower bounds]** Raz, R., Wigderson, A. *Monotone circuits for matching require linear depth.* Journal of the ACM 39(3), 736–744, 1992.
-- **[Lower bounds]** Karchmer, M., Raz, R., Wigderson, A. *Super-logarithmic depth lower bounds via the direct sum in communication complexity.* Computational Complexity 5(3–4), 191–204, 1995.
-- **[Lower bounds]** Håstad, J. *The shrinkage exponent of De Morgan formulas is 2.* SIAM Journal on Computing 27(1), 48–64, 1998.
-- **[Barrier]** Razborov, A. A., Rudich, S. *Natural proofs.* Journal of Computer and System Sciences 55(1), 24–35, 1997.
-- **[SOTA / Recent]** Fenner, S., Gurjar, R., Thierauf, T. *Bipartite perfect matching is in quasi-NC.* STOC 2016, 754–763.
-- **[SOTA / Recent]** Svensson, O., Tarnawski, J. *The matching problem in general graphs is in quasi-NC.* FOCS 2017, 696–707.
-- **[SOTA / Recent]** Anari, N., Vazirani, V. V. *Planar graph perfect matching is in NC.* Journal of the ACM 67(4), Article 21, 2020.
+- **[Foundational]** Csanky, L. *Fast parallel matrix inversion algorithms.* SIAM Journal on Computing 5(4), 618–623, 1976. [DOI](https://doi.org/10.1137/0205040)
+- **[Lower bounds]** Karchmer, M., Wigderson, A. *Monotone circuits for connectivity require super-logarithmic depth.* SIAM J. Discrete Mathematics 3(2), 255–265, 1990. [DOI](https://doi.org/10.1137/0403021)
+- **[Lower bounds]** Raz, R., Wigderson, A. *Monotone circuits for matching require linear depth.* Journal of the ACM 39(3), 736–744, 1992. [DOI](https://doi.org/10.1145/146637.146684)
+- **[Lower bounds]** Karchmer, M., Raz, R., Wigderson, A. *Super-logarithmic depth lower bounds via the direct sum in communication complexity.* Computational Complexity 5(3–4), 191–204, 1995. [DOI](https://doi.org/10.1007/bf01206317)
+- **[Lower bounds]** Håstad, J. *The shrinkage exponent of De Morgan formulas is 2.* SIAM Journal on Computing 27(1), 48–64, 1998. [DOI](https://doi.org/10.1137/s0097539794261556)
+- **[Barrier]** Razborov, A. A., Rudich, S. *Natural proofs.* Journal of Computer and System Sciences 55(1), 24–35, 1997. [DOI](https://doi.org/10.1006/jcss.1997.1494)
+- **[SOTA / Recent]** Fenner, S., Gurjar, R., Thierauf, T. *Bipartite perfect matching is in quasi-NC.* STOC 2016, 754–763. [DOI](https://doi.org/10.1145/2897518.2897564)
+- **[SOTA / Recent]** Svensson, O., Tarnawski, J. *The matching problem in general graphs is in quasi-NC.* FOCS 2017, 696–707. [DOI](https://doi.org/10.1109/focs.2017.70)
+- **[SOTA / Recent]** Anari, N., Vazirani, V. V. *Planar graph perfect matching is in NC.* Journal of the ACM 67(4), Article 21, 2020. [DOI](https://doi.org/10.1145/3397504)
 - **[SOTA / Recent]** Dinur, I., Meir, O. *Toward the KRW conjecture: cubic lower bounds via communication complexity.* Computational Complexity 27(3), 375–462, 2018.
-- **[SOTA / Recent]** Mihajlin, I., Smal, A. *Toward better depth lower bounds: the XOR-KRW conjecture.* CCC 2021, LIPIcs vol. 200.
+- **[SOTA / Recent]** Mihajlin, I., Smal, A. *Toward better depth lower bounds: the XOR-KRW conjecture.* CCC 2021, LIPIcs vol. 200. [DOI](https://doi.org/10.4230/lipics.ccc.2021.38)
 - **[Survey / Book]** Greenlaw, R., Hoover, H. J., Ruzzo, W. L. *Limits to Parallel Computation: P-Completeness Theory.* Oxford University Press, 1995.
 - **[Survey / Book]** Vollmer, H. *Introduction to Circuit Complexity: A Uniform Approach.* Springer, 1999.
 - **[Survey / Book]** Arora, S., Barak, B. *Computational Complexity: A Modern Approach.* Cambridge University Press, 2009 (Ch. 6, 14).

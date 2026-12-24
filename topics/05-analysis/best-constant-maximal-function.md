@@ -4,10 +4,11 @@ title: "Rate of Convergence in the Hardy-Littlewood Maximal Constant"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Rate of Convergence in the Hardy-Littlewood Maximal Constant
@@ -117,19 +118,19 @@ The proven envelope is $c \le A_n \le Cn$; the conjectured truth is $A_n = O(1)$
 
 ## 9. Key References
 
-- **[Foundational]** G. H. Hardy and J. E. Littlewood. *A maximal theorem with function-theoretic applications.* Acta Mathematica 54 (1930), 81–116.
+- **[Foundational]** G. H. Hardy and J. E. Littlewood. *A maximal theorem with function-theoretic applications.* Acta Mathematica 54 (1930), 81–116. [DOI](https://doi.org/10.1007/bf02547518)
 - **[Foundational]** E. M. Stein and J.-O. Strömberg. *Behavior of maximal functions in $\mathbf{R}^n$ for large $n$.* Arkiv för Matematik 21 (1983), 259–269.
-- **[Foundational]** E. M. Stein. *Singular Integrals and Differentiability Properties of Functions.* Princeton University Press, 1970.
-- **[SOTA]** A. D. Melas. *The best constant for the centered Hardy–Littlewood maximal inequality.* Annals of Mathematics 157 (2003), 647–688.
-- **[SOTA]** L. Grafakos and S. Montgomery-Smith. *Best constants for uncentred maximal functions.* Bulletin of the London Mathematical Society 29 (1997), 60–64.
-- **[SOTA]** J. Bourgain. *On high-dimensional maximal functions associated to convex bodies.* American Journal of Mathematics 108 (1986), 1467–1476.
+- **[Foundational]** E. M. Stein. *Singular Integrals and Differentiability Properties of Functions.* Princeton University Press, 1970. [DOI](https://doi.org/10.1515/9781400883882)
+- **[SOTA]** A. D. Melas. *The best constant for the centered Hardy–Littlewood maximal inequality.* Annals of Mathematics 157 (2003), 647–688. [DOI](https://doi.org/10.4007/annals.2003.157.647)
+- **[SOTA]** L. Grafakos and S. Montgomery-Smith. *Best constants for uncentred maximal functions.* Bulletin of the London Mathematical Society 29 (1997), 60–64. [DOI](https://doi.org/10.1112/blms/29.1.60)
+- **[SOTA]** J. Bourgain. *On high-dimensional maximal functions associated to convex bodies.* American Journal of Mathematics 108 (1986), 1467–1476. [DOI](https://doi.org/10.2307/2374532)
 - **[SOTA]** J. Bourgain. *On the $L^p$-bounds for maximal functions associated to convex bodies in $\mathbb{R}^n$.* Israel Journal of Mathematics 54 (1986), 257–265.
-- **[SOTA]** A. Carbery. *An almost-orthogonality principle with applications to maximal functions associated to convex bodies.* Bulletin of the AMS 14 (1986), 269–273.
+- **[SOTA]** A. Carbery. *An almost-orthogonality principle with applications to maximal functions associated to convex bodies.* Bulletin of the AMS 14 (1986), 269–273. [DOI](https://doi.org/10.1090/s0273-0979-1986-15436-4)
 - **[SOTA]** J. M. Aldaz. *The weak type $(1,1)$ bounds for the maximal function associated to cubes grow to infinity with the dimension.* Annals of Mathematics 173 (2011), 1013–1023.
-- **[SOTA]** J. Bourgain. *On the Hardy–Littlewood maximal function for the cube.* Israel Journal of Mathematics 203 (2014), 275–293.
-- **[SOTA]** A. Naor and T. Tao. *Random martingales and localization of maximal inequalities.* Journal of Functional Analysis 259 (2010), 731–779.
+- **[SOTA]** J. Bourgain. *On the Hardy–Littlewood maximal function for the cube.* Israel Journal of Mathematics 203 (2014), 275–293. [DOI](https://doi.org/10.1007/s11856-014-1059-2)
+- **[SOTA]** A. Naor and T. Tao. *Random martingales and localization of maximal inequalities.* Journal of Functional Analysis 259 (2010), 731–779. [DOI](https://doi.org/10.1016/j.jfa.2009.12.009)
 - **[SOTA]** J. Bourgain, M. Mirek, E. M. Stein, B. Wróbel. *Dimension-free estimates for discrete Hardy–Littlewood averaging operators over the cubes in $\mathbb{Z}^d$.* American Journal of Mathematics 141 (2019), 857–905.
-- **[Survey]** L. Grafakos. *Classical Fourier Analysis*, 3rd ed. Springer GTM 249, 2014 (Chapter 2).
+- **[Survey]** L. Grafakos. *Classical Fourier Analysis*, 3rd ed. Springer GTM 249, 2014 (Chapter 2). [DOI](https://doi.org/10.1007/978-1-4939-1194-3)
 - **[Survey]** M. Mirek, E. M. Stein, B. Wróbel. *Dimension-free estimates for maximal functions: a survey* — in *Harmonic Analysis and Applications*, AMS, 2020.
 
 ## 10. Worked Example / Concrete Special Case

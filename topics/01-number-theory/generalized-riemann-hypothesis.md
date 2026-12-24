@@ -4,10 +4,11 @@ title: "Generalized Riemann Hypothesis"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Generalized Riemann Hypothesis
@@ -80,7 +81,7 @@ The gap between the proven zero-free regions and the critical line $\operatornam
 ## 9. Key References
 
 - **[Foundational]** Davenport, H. *Multiplicative Number Theory.* 3rd Edition (revised by H. L. Montgomery), Springer, 2000.
-- **[Foundational]** Iwaniec, H., and Kowalski, E. *Analytic Number Theory.* American Mathematical Society, Colloquium Publications, Vol. 53, 2004.
+- **[Foundational]** Iwaniec, H., and Kowalski, E. *Analytic Number Theory.* American Mathematical Society, Colloquium Publications, Vol. 53, 2004. [DOI](https://doi.org/10.1090/coll/053)
 - **[SOTA / Recent]** Platt, D. J. "Isolating some non-trivial zeros of zeta." *Mathematics of Computation*, 86(307), 2017.
 - **[Survey]** Sarnak, P. "Problems of the Millennium: The Riemann Hypothesis." *Clay Mathematics Institute*, 2004. (Addresses GRH fundamentally in the context of the millennium prize).
 

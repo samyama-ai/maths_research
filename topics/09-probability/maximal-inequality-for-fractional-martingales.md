@@ -4,10 +4,11 @@ title: "Maximal Inequality for Fractional Martingales"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Maximal Inequality for Fractional Martingales
@@ -92,12 +93,14 @@ Precisely, the missing step is a **stopping-time decomposition for Volterra inte
 $$M^\alpha_t \;=\; \underbrace{\int_0^{\tau}(t-s)^\alpha dM_s}_{\text{"past", depends on }t} \;+\; \int_\tau^t (t-s)^\alpha dM_s$$
 with the first term controlled by $\mathcal{F}_\tau$-measurable data uniformly in $t\ge\tau$. Without it, no good-$\lambda$ or Lenglart argument closes, and $p\alpha>1$ remains the frontier for Conjecture A. For Conjecture B the gap is larger: even a restricted-$p$ version with the weighted bracket $A^\alpha_T$ on the right is not in the literature.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Volterra/rough-volatility community.** Rough-volatility models use $\int_0^t(t-s)^{H-1/2}\sigma_s dW_s$ with $H\approx0.1$, i.e. exactly the singular regime $\alpha<0$ with random clock. Moment and maximal bounds needed for numerical-scheme error analysis are the practical driver for Conjecture B. *(frontier — verify)*
 - **Sharp-constant programme.** Following the Marinelli–Röckner survey of BDG proofs, there is interest in reproving BDG by methods (Itô-calculus-free, domination-based) that might survive the Volterra perturbation. *(frontier — verify)*
 - **Groups.** The Kansas/Barcelona/Beijing Malliavin-calculus circle around Hu, Nualart and Song remains the natural home of the problem; Volterra-Gaussian analysis groups in Kyiv (Mishura) and rough-path groups in Berlin/Oxford supply the $\alpha<0$ motivation.
 - No preprint claiming the unrestricted inequality has been verified as of this review.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dalang et al. (2026) on *Stochastic Partial Differential Equations, Space-Time White Noise and Random Fields* ([DOI](https://doi.org/10.1007/978-3-032-01650-8)).
 
 ## 8. Future Work
 
@@ -109,18 +112,19 @@ with the first term controlled by $\mathcal{F}_\tau$-measurable data uniformly i
 
 ## 9. Key References
 
-- **[Foundational]** B. B. Mandelbrot and J. W. Van Ness. *Fractional Brownian motions, fractional noises and applications.* SIAM Review 10(4), 422–437, 1968.
-- **[Foundational]** D. L. Burkholder, B. J. Davis and R. F. Gundy. *Integral inequalities for convex functions of operators on martingales.* Proc. Sixth Berkeley Symposium on Mathematical Statistics and Probability, Vol. II, 223–240, Univ. California Press, 1972.
-- **[Foundational]** A. M. Garsia, E. Rodemich and H. Rumsey Jr. *A real variable lemma and the continuity of paths of some Gaussian processes.* Indiana University Mathematics Journal 20, 565–578, 1970/71.
-- **[Core]** Y. Hu, D. Nualart and J. Song. *Fractional martingales and characterization of the fractional Brownian motion.* Annals of Probability 37(6), 2404–2430, 2009.
-- **[SOTA / Recent]** C. Marinelli and M. Röckner. *On the maximal inequalities of Burkholder, Davis and Gundy.* Expositiones Mathematicae 34(1), 1–26, 2016.
-- **[Related]** A. A. Novikov and E. Valkeila. *On some maximal inequalities for fractional Brownian motions.* Statistics & Probability Letters 44(1), 47–54, 1999.
-- **[Related]** E. Alòs, O. Mazet and D. Nualart. *Stochastic calculus with respect to Gaussian processes.* Annals of Probability 29(2), 766–801, 2001.
-- **[Related]** L. Decreusefond and A. S. Üstünel. *Stochastic analysis of the fractional Brownian motion.* Potential Analysis 10, 177–214, 1999.
+- **[Foundational]** B. B. Mandelbrot and J. W. Van Ness. *Fractional Brownian motions, fractional noises and applications.* SIAM Review 10(4), 422–437, 1968. [DOI](https://doi.org/10.1137/1010093)
+- **[Foundational]** D. L. Burkholder, B. J. Davis and R. F. Gundy. *Integral inequalities for convex functions of operators on martingales.* Proc. Sixth Berkeley Symposium on Mathematical Statistics and Probability, Vol. II, 223–240, Univ. California Press, 1972. [DOI](https://doi.org/10.1525/9780520423671-018)
+- **[Foundational]** A. M. Garsia, E. Rodemich and H. Rumsey Jr. *A real variable lemma and the continuity of paths of some Gaussian processes.* Indiana University Mathematics Journal 20, 565–578, 1970/71. [DOI](https://doi.org/10.1512/iumj.1971.20.20046)
+- **[Core]** Y. Hu, D. Nualart and J. Song. *Fractional martingales and characterization of the fractional Brownian motion.* Annals of Probability 37(6), 2404–2430, 2009. [DOI](https://doi.org/10.1214/09-aop464)
+- **[SOTA / Recent]** C. Marinelli and M. Röckner. *On the maximal inequalities of Burkholder, Davis and Gundy.* Expositiones Mathematicae 34(1), 1–26, 2016. [DOI](https://doi.org/10.1016/j.exmath.2015.01.002)
+- **[Related]** A. A. Novikov and E. Valkeila. *On some maximal inequalities for fractional Brownian motions.* Statistics & Probability Letters 44(1), 47–54, 1999. [DOI](https://doi.org/10.1016/s0167-7152(98)00290-9)
+- **[Related]** E. Alòs, O. Mazet and D. Nualart. *Stochastic calculus with respect to Gaussian processes.* Annals of Probability 29(2), 766–801, 2001. [DOI](https://doi.org/10.1214/aop/1008956692)
+- **[Related]** L. Decreusefond and A. S. Üstünel. *Stochastic analysis of the fractional Brownian motion.* Potential Analysis 10, 177–214, 1999. [DOI](https://doi.org/10.1023/a:1008634027843)
 - **[Related]** E. Lenglart, D. Lépingle and M. Pratelli. *Présentation unifiée de certaines inégalités de la théorie des martingales.* Séminaire de Probabilités XIV, Lecture Notes in Mathematics 784, 26–48, Springer, 1980.
-- **[Survey / Book]** Yu. Mishura. *Stochastic Calculus for Fractional Brownian Motion and Related Processes.* Lecture Notes in Mathematics 1929, Springer, 2008.
-- **[Book]** D. Nualart. *The Malliavin Calculus and Related Topics.* 2nd ed., Springer, 2006.
-- **[Book]** D. Revuz and M. Yor. *Continuous Martingales and Brownian Motion.* 3rd ed., Springer, 1999.
+- **[Survey / Book]** Yu. Mishura. *Stochastic Calculus for Fractional Brownian Motion and Related Processes.* Lecture Notes in Mathematics 1929, Springer, 2008. [DOI](https://doi.org/10.1007/978-3-540-75873-0)
+- **[Book]** D. Nualart. *The Malliavin Calculus and Related Topics.* 2nd ed., Springer, 2006. [DOI](https://doi.org/10.1007/3-540-28329-3)
+- **[Book]** D. Revuz and M. Yor. *Continuous Martingales and Brownian Motion.* 3rd ed., Springer, 1999. [DOI](https://doi.org/10.1007/978-3-662-06400-9)
+- **[SOTA]** Robert C. Dalang, Marta Sanz–Solé. *Stochastic Partial Differential Equations, Space-Time White Noise and Random Fields.* 2026. — [DOI](https://doi.org/10.1007/978-3-032-01650-8)
 
 ## 10. Worked Example / Concrete Special Case
 

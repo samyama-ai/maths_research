@@ -4,10 +4,11 @@ title: "Cosmetic Crossing Conjecture"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cosmetic Crossing Conjecture
@@ -91,13 +92,15 @@ The exact step to cross: given a knot $K$ and a crossing disk $D$ with $\partial
 1. **Genus one, $\Delta_K \doteq 1$** (e.g. untwisted Whitehead doubles $D_\pm(J,0)$ of a nontrivial knot $J$): here $n = 0$ and every current obstruction is vacuous.
 2. **Non-fibred knots of genus $\ge 2$ whose double branched cover is not an L-space** — the generic case, where minimal-genus Seifert surfaces are non-unique.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Instanton-theoretic extensions.** Following Wang's split-link theorem, work aims to replace splitness with weaker decompositions (connected sums, tangle sums) using singular instanton homology and Kronheimer–Mrowka excision. *(frontier — verify)*
 - **Heegaard Floer surgery obstructions.** Refinements of Ni–Wu-type inequalities and $d$-invariant surgery formulas, aiming to drop the L-space hypothesis in Lidman–Moore. Groups at Michigan State (Kalfagianni), Georgia Tech / UC Davis (Moore), and NC State (Lidman) have been central.
 - **Genus-one with trivial Alexander polynomial.** Attacks combining the Casson invariant of $\Sigma_2(K)$ with the geometry of once-punctured torus fibres; also twisted Alexander polynomials and metabelian representations as replacements for the vanishing classical obstruction. *(frontier — verify)*
 - **Quantum / Khovanov constraints.** Reduced Khovanov and annular Khovanov homology of $K \cup L$ as a candidate obstruction to $\pm1$ twisting along $L$. *(frontier — verify)*
 - **Cosmetic surgery interplay.** Progress on the cosmetic surgery conjecture (Hanselman-type bounds relating $g(K)$ and thickness) is being imported to bound which knots could host a cosmetic crossing. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Baldwin et al. (2025) on *Floer homology and non-fibered knot detection* ([DOI](https://doi.org/10.1017/fmp.2024.28)).
 
 ## 8. Future Work
 
@@ -109,7 +112,7 @@ The exact step to cross: given a knot $K$ and a crossing disk $D$ with $\partial
 
 ## 9. Key References
 
-- **[Problem source]** R. Kirby (ed.). *Problems in low-dimensional topology.* In *Geometric Topology* (Athens, GA, 1993), AMS/IP Studies in Advanced Mathematics 2.2, American Mathematical Society, 1997. (Problem 1.58.)
+- **[Problem source]** R. Kirby (ed.). *Problems in low-dimensional topology.* In *Geometric Topology* (Athens, GA, 1993), AMS/IP Studies in Advanced Mathematics 2.2, American Mathematical Society, 1997. (Problem 1.58.). [DOI](https://doi.org/10.1090/amsip/002.2/02)
 - **[Foundational]** M. Scharlemann, A. Thompson. *Link genus and the Conway moves.* Commentarii Mathematici Helvetici 64 (1989), 527–535. [DOI](https://doi.org/10.1007/bf02564693)
 - **[Foundational]** D. Gabai. *Foliations and the topology of 3-manifolds II, III.* Journal of Differential Geometry 26 (1987), 461–478 and 479–536. [DOI](https://doi.org/10.4310/jdg/1214441488)
 - **[Partial results]** I. Torisu. *On nugatory crossings for knots.* Mathematical Proceedings of the Cambridge Philosophical Society 126 (1999), 435–446. [DOI](https://doi.org/10.1016/s0166-8641(97)00238-1)
@@ -120,6 +123,7 @@ The exact step to cross: given a knot $K$ and a crossing disk $D$ with $\partial
 - **[Partial results]** A. H. Moore. *Symmetric unions without cosmetic crossing changes.* In *Advances in the Mathematical Sciences* (Association for Women in Mathematics Series, vol. 6), Springer, 2016. [DOI](https://doi.org/10.1007/978-3-319-34139-2_3)
 - **[Background]** P. Kronheimer, T. Mrowka. *Khovanov homology is an unknot-detector.* Publications mathématiques de l'IHÉS 113 (2011), 97–208. [DOI](https://doi.org/10.1007/s10240-010-0030-y)
 - **[Background]** P. Ozsváth, Z. Szabó. *Knot Floer homology and rational surgeries.* Algebraic & Geometric Topology 11 (2011), 1–68. [DOI](https://doi.org/10.2140/agt.2011.11.1)
+- **[SOTA]** John A. Baldwin, Steven Sivek. *Floer homology and non-fibered knot detection.* 2025. — [DOI](https://doi.org/10.1017/fmp.2024.28)
 
 ## 10. Worked Example / Concrete Special Case
 

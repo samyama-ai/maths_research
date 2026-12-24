@@ -4,10 +4,11 @@ title: "Critical Density for Random Interlacements"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Critical Density for Random Interlacements
@@ -99,13 +100,15 @@ Proven: $0<u_*\le u_{**}<\infty$, stretched-exponential decay strictly above $u_
 
 The exact missing step is a **sprinkling-free renormalization**, or equivalently: show that for $u<u_{**}$ the annulus-crossing probability $\mathbb{P}[B_L\leftrightarrow\partial B_{2L}\ \text{in}\ \mathcal V^u]$ staying bounded away from $0$ forces an infinite cluster at the *same* level $u$, without paying $\varepsilon>0$ of intensity. In Bernoulli percolation this is the content of sharpness (Menshikov 1986); here it requires either (a) a differential inequality in $u$ for $\theta(u)$ valid for the correlated field, or (b) a monotone coupling absorbing the sprinkling cost, e.g. by exploiting the exact exponential–capacity formula.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Sharpness transfer from the GFF.** The Geneva/IHES school (Duminil-Copin, Severo) and collaborators (Goswami, Rodriguez) continue to push the $h_*=h_{**}$ machinery — interpolation schemes and the "OSSS/randomized-algorithm" toolbox for Gaussian fields — toward interlacements. A direct interlacement analogue is the most-cited target. *(frontier — verify)*
 - **Critical exponents on transient graphs.** Drewitz (Cologne), Prévost (Geneva/Luxembourg), Rodriguez (Warwick) extend the Invent. Math. 2023 framework to broader Green-function regimes, aiming at an upper critical dimension statement for interlacements. *(frontier — verify)*
 - **Disconnection and large deviations.** Sznitman and Nitzschner (ETH/HKUST) study the cost of disconnecting a macroscopic body by $\mathcal I^u$; the large-deviation rate functions are governed by $u_{**}$-type parameters and give indirect information on the gap (Nitzschner–Sznitman, JEMS 22, 2020).
 - **Late points and cover times.** Prévost, Rodriguez, Sousi relate the set of late points of random walk on the torus to $\mathcal V^u$, transporting any resolution of the gap into cover-time asymptotics.
 - **Numerics.** Simulation estimates in $d=3$ place $u_*$ near $3$; no rigorous numeric bracket exists, and published estimates are not of certified accuracy. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Andrés et al. (2024) on *First passage percolation with long-range correlations and applications to random Schrödinger operators* ([DOI](https://doi.org/10.1214/23-aap2008)); and Drewitz et al. (2024) on *Geometry of Gaussian free field sign clusters and random interlacements* ([DOI](https://doi.org/10.1007/s00440-024-01285-1)).
 
 ## 8. Future Work
 
@@ -117,18 +120,20 @@ The exact missing step is a **sprinkling-free renormalization**, or equivalently
 
 ## 9. Key References
 
-- **[Foundational]** A.-S. Sznitman. *Vacant set of random interlacements and percolation.* Annals of Mathematics, 171(2):2039–2087, 2010.
-- **[Foundational]** V. Sidoravicius, A.-S. Sznitman. *Percolation for the vacant set of random interlacements.* Communications on Pure and Applied Mathematics, 62(6):831–858, 2009.
-- **[Foundational]** A. Teixeira. *Interlacement percolation on transient weighted graphs.* Electronic Journal of Probability, 14:1604–1628, 2009.
-- **[Foundational]** A. Teixeira. *On the uniqueness of the infinite cluster of the vacant set of random interlacements.* Annals of Applied Probability, 19(1):454–466, 2009.
-- **[SOTA]** A.-S. Sznitman. *On the critical parameter of interlacement percolation in high dimension.* Annals of Probability, 39(1):70–103, 2011.
+- **[Foundational]** A.-S. Sznitman. *Vacant set of random interlacements and percolation.* Annals of Mathematics, 171(2):2039–2087, 2010. [DOI](https://doi.org/10.4007/annals.2010.171.2039)
+- **[Foundational]** V. Sidoravicius, A.-S. Sznitman. *Percolation for the vacant set of random interlacements.* Communications on Pure and Applied Mathematics, 62(6):831–858, 2009. [DOI](https://doi.org/10.1002/cpa.20267)
+- **[Foundational]** A. Teixeira. *Interlacement percolation on transient weighted graphs.* Electronic Journal of Probability, 14:1604–1628, 2009. [DOI](https://doi.org/10.1214/ejp.v14-670)
+- **[Foundational]** A. Teixeira. *On the uniqueness of the infinite cluster of the vacant set of random interlacements.* Annals of Applied Probability, 19(1):454–466, 2009. [DOI](https://doi.org/10.1214/08-aap547)
+- **[SOTA]** A.-S. Sznitman. *On the critical parameter of interlacement percolation in high dimension.* Annals of Probability, 39(1):70–103, 2011. [DOI](https://doi.org/10.1214/10-aop545)
 - **[SOTA]** A.-S. Sznitman. *Decoupling inequalities and interlacement percolation on $G\times\mathbb{Z}$.* Inventiones Mathematicae, 187(3):645–706, 2012.
-- **[SOTA]** S. Popov, A. Teixeira. *Soft local times and decoupling of random interlacements.* Journal of the European Mathematical Society, 17(10):2545–2593, 2015.
-- **[SOTA / Recent]** H. Duminil-Copin, S. Goswami, P.-F. Rodriguez, F. Severo. *Equality of critical parameters for percolation of Gaussian free field level sets.* Duke Mathematical Journal, 172(5):839–913, 2023.
+- **[SOTA]** S. Popov, A. Teixeira. *Soft local times and decoupling of random interlacements.* Journal of the European Mathematical Society, 17(10):2545–2593, 2015. [DOI](https://doi.org/10.4171/jems/565)
+- **[SOTA / Recent]** H. Duminil-Copin, S. Goswami, P.-F. Rodriguez, F. Severo. *Equality of critical parameters for percolation of Gaussian free field level sets.* Duke Mathematical Journal, 172(5):839–913, 2023. [DOI](https://doi.org/10.1215/00127094-2022-0017)
 - **[SOTA / Recent]** A. Drewitz, A. Prévost, P.-F. Rodriguez. *Critical exponents for a percolation model on transient graphs.* Inventiones Mathematicae, 232:229–299, 2023.
 - **[Isomorphism]** A.-S. Sznitman. *Random interlacements and the Gaussian free field.* Annals of Probability, 40(6):2400–2438, 2012. — T. Lupu. *From loop clusters and random interlacements to the free field.* Annals of Probability, 44(3):2117–2146, 2016.
-- **[Survey / Book]** A. Drewitz, B. Ráth, A. Sapozhnikov. *An Introduction to Random Interlacements.* SpringerBriefs in Mathematics, Springer, 2014.
-- **[Survey]** J. Černý, A. Teixeira. *From Random Walk Trajectories to Random Interlacements.* Ensaios Matemáticos, vol. 23, Sociedade Brasileira de Matemática, 2011.
+- **[Survey / Book]** A. Drewitz, B. Ráth, A. Sapozhnikov. *An Introduction to Random Interlacements.* SpringerBriefs in Mathematics, Springer, 2014. [DOI](https://doi.org/10.1007/978-3-319-05852-8)
+- **[Survey]** J. Černý, A. Teixeira. *From Random Walk Trajectories to Random Interlacements.* Ensaios Matemáticos, vol. 23, Sociedade Brasileira de Matemática, 2011. [DOI](https://doi.org/10.21711/217504322013/em231)
+- **[SOTA]** Sebastián Andrés, Alexis Prévost. *First passage percolation with long-range correlations and applications to random Schrödinger operators.* 2024. — [DOI](https://doi.org/10.1214/23-aap2008)
+- **[SOTA]** Alexander Drewitz, Alexis Prévost, Pierre‐François Rodriguez. *Geometry of Gaussian free field sign clusters and random interlacements.* 2024. — [DOI](https://doi.org/10.1007/s00440-024-01285-1)
 
 ## 10. Worked Example / Concrete Special Case
 

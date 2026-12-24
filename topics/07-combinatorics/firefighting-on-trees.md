@@ -4,10 +4,11 @@ title: "Firefighting on Trees"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Firefighting on Trees
@@ -90,12 +91,14 @@ the expected fraction saved for a uniformly random outbreak vertex.
 - **Exact-algorithm gap:** $2^{O(\sqrt n \log n)}$ upper bound versus only a $2^{\Omega(\text{poly}\log n)}$-style ETH lower bound; the $\log n$ factor and the $\sqrt n$ exponent are both unmatched.
 - **Surviving rate gap:** proven $\rho(T) > 1/6$ versus no known tree family attaining a value near $1/6$; the true extremal constant lies somewhere in $(1/6, 1)$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Zenklusen's group (ETH Zürich)** continues the LP-strengthening programme behind the tree PTAS, aiming at an EPTAS and at pinning the RMFC constant. *(frontier — verify)*
 - **Parameterized-complexity groups (Bergen, Warsaw, Paris-Dauphine)** work on kernelization barriers and on parameters interpolating between height and level width.
 - **Temporal-graph and epidemic-control communities** reuse the tree formulation as the core subproblem for vaccination and containment models on networks with spreading dynamics; several recent preprints study firefighting on random recursive trees and on Galton–Watson trees, where the interest is the survival threshold as a function of the offspring distribution. *(frontier — verify)*
 - **Infinite-tree variants** (containment on the infinite $d$-ary tree with $b$ firefighters per round) are studied for their connection to branching processes and percolation.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Meza et al. (2026) on *Exact Solutions for the Moving Firefighter Problem on Trees* ([DOI](https://doi.org/10.1002/net.70037)); and Blauth et al. (2026) on *Toward Optimal Approximations for Resource-Minimization for Fire Containment on Trees and Non-uniform k-Center* ([DOI](https://doi.org/10.1145/3798129.3800893)).
 
 ## 8. Future Work
 
@@ -110,16 +113,18 @@ the expected fraction saved for a uniformly random outbreak vertex.
 - **[Foundational]** B. L. Hartnell. *Firefighter! An application of domination.* 25th Manitoba Conference on Combinatorial Mathematics and Computing, University of Manitoba, 1995.
 - **[Foundational]** B. L. Hartnell, Q. Li. *Firefighting on trees: how bad is the greedy algorithm?* Congressus Numerantium 145 (2000), 187–192.
 - **[Foundational]** G. MacGillivray, P. Wang. *On the firefighter problem.* Journal of Combinatorial Mathematics and Combinatorial Computing 47 (2003), 83–96.
-- **[Complexity]** S. Finbow, A. King, G. MacGillivray, R. Rizzi. *The firefighter problem for graphs of maximum degree three.* Discrete Mathematics 307 (2007), 2094–2105.
+- **[Complexity]** S. Finbow, A. King, G. MacGillivray, R. Rizzi. *The firefighter problem for graphs of maximum degree three.* Discrete Mathematics 307 (2007), 2094–2105. [DOI](https://doi.org/10.1016/j.disc.2005.12.053)
 - **[Approximation]** L. Cai, E. Verbin, L. Yang. *Firefighting on trees: $(1-1/e)$-approximation, fixed parameter tractability and a subexponential algorithm.* ISAAC 2008, LNCS 5369, 258–269.
-- **[SOTA]** D. Adjiashvili, A. Baggio, R. Zenklusen. *Firefighting on trees beyond integrality gaps.* ACM Transactions on Algorithms 15(2), 2019 (preliminary version: SODA 2017).
-- **[SOTA]** P. Chalermsook, J. Chuzhoy. *Resource minimization for fire containment.* SODA 2010, 1334–1349.
-- **[Related]** E. Anshelevich, D. Chakrabarty, A. Hate, C. Swamy. *Approximability of the firefighter problem: computing cuts over time.* Algorithmica 62 (2012), 520–536.
-- **[Parameterized]** C. Bazgan, M. Chopin, M. Cygan, M. R. Fellows, F. V. Fomin, E. J. van Leeuwen. *Parameterized complexity of firefighting.* Journal of Computer and System Sciences 80 (2014), 1285–1297.
-- **[Related]** C. Bazgan, M. Chopin, B. Ries. *The firefighter problem with more than one firefighter on trees.* Discrete Applied Mathematics 161 (2013), 899–908.
+- **[SOTA]** D. Adjiashvili, A. Baggio, R. Zenklusen. *Firefighting on trees beyond integrality gaps.* ACM Transactions on Algorithms 15(2), 2019 (preliminary version: SODA 2017). [DOI](https://doi.org/10.1137/1.9781611974782.156)
+- **[SOTA]** P. Chalermsook, J. Chuzhoy. *Resource minimization for fire containment.* SODA 2010, 1334–1349. [DOI](https://doi.org/10.1137/1.9781611973075.108)
+- **[Related]** E. Anshelevich, D. Chakrabarty, A. Hate, C. Swamy. *Approximability of the firefighter problem: computing cuts over time.* Algorithmica 62 (2012), 520–536. [DOI](https://doi.org/10.1007/s00453-010-9469-y)
+- **[Parameterized]** C. Bazgan, M. Chopin, M. Cygan, M. R. Fellows, F. V. Fomin, E. J. van Leeuwen. *Parameterized complexity of firefighting.* Journal of Computer and System Sciences 80 (2014), 1285–1297. [DOI](https://doi.org/10.1016/j.jcss.2014.03.001)
+- **[Related]** C. Bazgan, M. Chopin, B. Ries. *The firefighter problem with more than one firefighter on trees.* Discrete Applied Mathematics 161 (2013), 899–908. [DOI](https://doi.org/10.1016/j.dam.2012.11.011)
 - **[Related]** L. Cai, W. Wang. *The surviving rate of a graph for the firefighter problem.* SIAM Journal on Discrete Mathematics 23 (2009), 1814–1826.
-- **[Related]** F. V. Fomin, P. Heggernes, E. J. van Leeuwen. *The firefighter problem on graph classes.* Theoretical Computer Science 613 (2016), 38–50.
+- **[Related]** F. V. Fomin, P. Heggernes, E. J. van Leeuwen. *The firefighter problem on graph classes.* Theoretical Computer Science 613 (2016), 38–50. [DOI](https://doi.org/10.1016/j.tcs.2015.11.024)
 - **[Survey]** S. Finbow, G. MacGillivray. *The firefighter problem: a survey of results, directions and questions.* Australasian Journal of Combinatorics 43 (2009), 57–77.
+- **[SOTA]** Mauro Alejandro Montenegro Meza, Uriel Corona-Bermúdez, et al.. *Exact Solutions for the Moving Firefighter Problem on Trees.* 2026. — [DOI](https://doi.org/10.1002/net.70037)
+- **[SOTA]** Jannis Blauth, Christian Nöbel, Rico Zenklusen. *Toward Optimal Approximations for Resource-Minimization for Fire Containment on Trees and Non-uniform k-Center.* 2026. — [DOI](https://doi.org/10.1145/3798129.3800893)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Jonsson Cardinals Existence"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Jónsson Cardinals Existence
@@ -103,7 +104,7 @@ Two crisp boundaries.
 
 ## 9. Key References
 
-- **[Foundational]** B. Jónsson. *Universal relational systems.* Mathematica Scandinavica 4 (1956), 193–208.
+- **[Foundational]** B. Jónsson. *Universal relational systems.* Mathematica Scandinavica 4 (1956), 193–208. [DOI](https://doi.org/10.7146/math.scand.a-10468)
 - **[Foundational]** P. Erdős and A. Hajnal. *On a problem of B. Jónsson.* Bulletin de l'Académie Polonaise des Sciences, Sér. Sci. Math. Astronom. Phys. 14 (1966), 19–23.
 - **[Foundational]** H. J. Keisler and F. Rowbottom. *Constructible sets and weakly compact cardinals.* Notices of the American Mathematical Society 12 (1965), 373–374.
 - **[Foundational]** S. Shelah. *Jónsson algebras in successor cardinals.* Israel Journal of Mathematics 30 (1978), 57–64.
@@ -111,12 +112,12 @@ Two crisp boundaries.
 - **[SOTA]** W. J. Mitchell. *Jónsson cardinals, Erdős cardinals, and the core model.* Journal of Symbolic Logic 64 (1999), 1065–1086.
 - **[SOTA]** H.-D. Donder and P. Koepke. *On the consistency strength of 'accessible' Jónsson cardinals and of the weak Chang conjecture.* Annals of Pure and Applied Logic 25 (1983), 233–261.
 - **[SOTA]** J. Tryba. *On Jónsson cardinals with uncountable cofinality.* Israel Journal of Mathematics 49 (1984), 315–324.
-- **[SOTA]** S. Shelah. *Cardinal Arithmetic.* Oxford Logic Guides 29, Oxford University Press, 1994.
-- **[SOTA]** S. Todorcevic. *Partitioning pairs of countable ordinals.* Acta Mathematica 159 (1987), 261–294.
-- **[Survey]** T. Eisworth. *Successors of Singular Cardinals.* In: Handbook of Set Theory (M. Foreman and A. Kanamori, eds.), Springer, 2010, 1229–1350.
+- **[SOTA]** S. Shelah. *Cardinal Arithmetic.* Oxford Logic Guides 29, Oxford University Press, 1994. [DOI](https://doi.org/10.1093/oso/9780198537854.001.0001)
+- **[SOTA]** S. Todorcevic. *Partitioning pairs of countable ordinals.* Acta Mathematica 159 (1987), 261–294. [DOI](https://doi.org/10.1007/bf02392561)
+- **[Survey]** T. Eisworth. *Successors of Singular Cardinals.* In: Handbook of Set Theory (M. Foreman and A. Kanamori, eds.), Springer, 2010, 1229–1350. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_16)
 - **[Survey]** A. Kanamori. *The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings.* 2nd ed., Springer, 2003.
-- **[Survey]** T. Jech. *Set Theory,* The Third Millennium Edition. Springer, 2003.
-- **[Related]** E. M. Kleinberg. *Infinitary Combinatorics and the Axiom of Determinateness.* Lecture Notes in Mathematics 612, Springer, 1977.
+- **[Survey]** T. Jech. *Set Theory,* The Third Millennium Edition. Springer, 2003. [DOI](https://doi.org/10.1007/3-540-44761-x)
+- **[Related]** E. M. Kleinberg. *Infinitary Combinatorics and the Axiom of Determinateness.* Lecture Notes in Mathematics 612, Springer, 1977. [DOI](https://doi.org/10.1007/bfb0069385)
 
 ## 10. Worked Example / Concrete Special Case
 

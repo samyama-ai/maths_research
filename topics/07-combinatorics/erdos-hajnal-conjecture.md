@@ -4,10 +4,11 @@ title: "Erdős-Hajnal Conjecture"
 topic: 07-combinatorics
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Erdős-Hajnal Conjecture
@@ -91,13 +92,15 @@ Proven: $\hom(G)\ \ge\ e^{\Omega(\sqrt{\log n \log\log n})}$ for all $H$; and $\
 
 The gap is a genuine growth-rate gap: $e^{\sqrt{\log n\log\log n}} = n^{o(1)}$, so the general theorem gives *no* polynomial bound for *any* $H$ outside the settled list. Concretely, the missing step is to convert the iterative density dichotomy — which loses a constant per step and is run $\sqrt{\log n}$ times — into one that loses a constant factor over $O(1)$ steps, equivalently to prove the polynomial Rödl conjecture: an $H$-free graph contains an $\varepsilon$-sparse or $\varepsilon$-dense set of size $\varepsilon^{O(1)}n$. Even a bound of the form $e^{(\log n)^{1/2+\delta}}$ for all $H$, with $\delta>0$ absolute, is open.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **The Scott–Seymour–Nguyen–Chudnovsky–Spirkl programme** (Princeton / Oxford / Waterloo) drives most progress: the *Induced subgraph density* preprint series (2023–) attacks EH-type statements by proving polynomial pair-density results for structured $H$, and produced both the $\log\log$ improvement and the $C_5$ theorem.
 - **Bounded VC dimension / model-theoretic tameness**: strengthening Fox–Pach–Suk to a polynomial bound under bounded VC dimension, and stability-theoretic versions (NIP/stable graph regularity, Malliaris–Shelah) where regularity has polynomial-size parts. Polynomial bounds in the stable case are known; the NIP case remains the frontier *(frontier — verify)*.
 - **Tournament EH**: classifying tournaments with the EH property; recent work extends the "pseudo-celebrity"/forest-based families.
 - **$P_5$ specifically**: several groups have announced partial density results for $P_5$-free graphs; no complete resolution is confirmed *(frontier — verify)*.
 - **Optimal exponents**: determining $c(H)$ exactly, known only for $H=K_k$ and a few cographs.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Nguyen et al. (2025) on *Induced subgraph density. VI. Bounded VC-dimension* ([DOI](https://doi.org/10.1016/j.aim.2025.110601)); and Nguyen et al. (2026) on *Induced subgraph density. VII. The five‐vertex path* ([DOI](https://doi.org/10.1112/plms.70133)).
 
 ## 8. Future Work
 
@@ -109,19 +112,21 @@ The gap is a genuine growth-rate gap: $e^{\sqrt{\log n\log\log n}} = n^{o(1)}$, 
 
 ## 9. Key References
 
-- **[Foundational]** P. Erdős, A. Hajnal. *Ramsey-type theorems.* Discrete Applied Mathematics 25 (1989), 37–52.
+- **[Foundational]** P. Erdős, A. Hajnal. *Ramsey-type theorems.* Discrete Applied Mathematics 25 (1989), 37–52. [DOI](https://doi.org/10.1016/0166-218x(89)90045-0)
 - **[Foundational]** P. Erdős, A. Hajnal. *On spanned subgraphs of graphs.* Beiträge zur Graphentheorie und deren Anwendungen, Oberhof, 1977, 80–96.
-- **[Foundational]** N. Alon, J. Pach, J. Solymosi. *Ramsey-type theorems with forbidden subgraphs.* Combinatorica 21 (2001), 155–170.
-- **[Foundational]** V. Rödl. *On universality of graphs with uniformly distributed edges.* Discrete Mathematics 59 (1986), 125–134.
+- **[Foundational]** N. Alon, J. Pach, J. Solymosi. *Ramsey-type theorems with forbidden subgraphs.* Combinatorica 21 (2001), 155–170. [DOI](https://doi.org/10.1007/s004930100016)
+- **[Foundational]** V. Rödl. *On universality of graphs with uniformly distributed edges.* Discrete Mathematics 59 (1986), 125–134. [DOI](https://doi.org/10.1016/0012-365x(86)90076-2)
 - **[Survey]** M. Chudnovsky. *The Erdős–Hajnal conjecture — a survey.* Journal of Graph Theory 75 (2014), 178–190.
 - **[Partial]** M. Chudnovsky, S. Safra. *The Erdős–Hajnal conjecture for bull-free graphs.* Journal of Combinatorial Theory Series B 98 (2008), 1301–1310.
-- **[Partial]** M. Chudnovsky, P. Seymour. *Excluding paths and antipaths.* Combinatorica 35 (2015), 389–412.
-- **[Partial]** N. Alon, J. Pach, R. Pinchasi, R. Radoičić, M. Sharir. *Crossing patterns of semi-algebraic sets.* Journal of Combinatorial Theory Series A 111 (2005), 310–326.
+- **[Partial]** M. Chudnovsky, P. Seymour. *Excluding paths and antipaths.* Combinatorica 35 (2015), 389–412. [DOI](https://doi.org/10.1007/s00493-014-3000-z)
+- **[Partial]** N. Alon, J. Pach, R. Pinchasi, R. Radoičić, M. Sharir. *Crossing patterns of semi-algebraic sets.* Journal of Combinatorial Theory Series A 111 (2005), 310–326. [DOI](https://doi.org/10.1016/j.jcta.2004.12.008)
 - **[Partial]** J. Fox, J. Pach, A. Suk. *Erdős–Hajnal conjecture for graphs with bounded VC-dimension.* Discrete & Computational Geometry 61 (2019), 809–829.
 - **[SOTA]** M. Chudnovsky, A. Scott, P. Seymour, S. Spirkl. *Erdős–Hajnal for graphs with no 5-hole.* Proceedings of the London Mathematical Society 126 (2023), 997–1014.
-- **[SOTA]** M. Bucić, T. Nguyen, A. Scott, P. Seymour. *Induced subgraph density. I. A loglog step towards Erdős–Hajnal.* arXiv:2301.10147 (2023).
-- **[Related]** J. Fox, B. Sudakov. *Density theorems for bipartite graphs and related Ramsey-type results.* Combinatorica 29 (2009), 153–196.
-- **[Related]** E. Berger, K. Choromanski, M. Chudnovsky. *Forcing large transitive subtournaments.* Journal of Combinatorial Theory Series B 112 (2015), 1–17.
+- **[SOTA]** M. Bucić, T. Nguyen, A. Scott, P. Seymour. *Induced subgraph density. I. A loglog step towards Erdős–Hajnal.* arXiv:2301.10147 (2023). [DOI](https://doi.org/10.1093/imrn/rnae065)
+- **[Related]** J. Fox, B. Sudakov. *Density theorems for bipartite graphs and related Ramsey-type results.* Combinatorica 29 (2009), 153–196. [DOI](https://doi.org/10.1007/s00493-009-2475-5)
+- **[Related]** E. Berger, K. Choromanski, M. Chudnovsky. *Forcing large transitive subtournaments.* Journal of Combinatorial Theory Series B 112 (2015), 1–17. [DOI](https://doi.org/10.1016/j.jctb.2014.11.003)
+- **[SOTA]** Tung T. Nguyen, Alex Scott, Paul D. Seymour. *Induced subgraph density. VI. Bounded VC-dimension.* 2025. — [DOI](https://doi.org/10.1016/j.aim.2025.110601)
+- **[SOTA]** Tung H. Nguyen, Alex Scott, Paul D. Seymour. *Induced subgraph density. VII. The five‐vertex path.* 2026. — [DOI](https://doi.org/10.1112/plms.70133)
 
 ## 10. Worked Example / Concrete Special Case
 

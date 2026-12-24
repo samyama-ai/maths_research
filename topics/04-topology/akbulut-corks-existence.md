@@ -4,10 +4,11 @@ title: "Akbulut Corks Existence"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Akbulut Corks Existence
@@ -90,13 +91,15 @@ Precisely, the open boundary is:
 
 Crossing (1) requires either an infinite-order/universal boundary diffeomorphism argument extending Gompf's $\mathbb{Z}$-cork to all of $\pi_0$, or a new obstruction showing $d$-invariants of $\partial C$ bound the exotica a fixed $C$ can produce.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 * **Floer-theoretic non-extension.** Involutive Heegaard Floer homology and $\mathrm{Pin}(2)$-equivariant Seiberg–Witten theory are used to obstruct extensions of boundary involutions over acyclic fillings (Lin, Ruberman, Saveliev, and students at Brandeis/Indiana/UT Austin).
 * **Corks and exotic surfaces.** Hayden, Piccirillo and collaborators exploit corks to build exotically knotted surfaces in $B^4$ and $\mathbb{R}^4$; techniques transfer between the cork and surface settings via branched covers. *(frontier — verify)*
 * **Equivariant / higher-order corks.** Auckly, Kim, Melvin, Ruberman continue the program of realizing group actions; questions on which $G$ act *effectively* on cork boundaries remain live.
 * **Universal cork status.** Constructions of "one-cork-fits-many" phenomena for restricted families (e.g. knot-surgered elliptic surfaces) have appeared; a genuine universal compact cork is still not established. *(frontier — verify)*
 * **Trace embedding & Poincaré conjecture.** Cork twists inside $S^4$ are studied via the trace-embedding lemma, connecting to sliceness of specific knots (e.g. the Conway knot circle of ideas).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Yasui (2026) on *Corks, exotic 4-manifolds and knot concordance* ([DOI](https://doi.org/10.4310/jdg/1770827024)); and Manolescu et al. (2024) on *Relative genus bounds in indefinite four-manifolds* ([DOI](https://doi.org/10.1007/s00208-023-02787-4)).
 
 ## 8. Future Work
 
@@ -108,18 +111,20 @@ Crossing (1) requires either an infinite-order/universal boundary diffeomorphism
 
 ## 9. Key References
 
-- **[Foundational]** M. Freedman. *The topology of four-dimensional manifolds.* Journal of Differential Geometry 17 (1982), 357–453.
+- **[Foundational]** M. Freedman. *The topology of four-dimensional manifolds.* Journal of Differential Geometry 17 (1982), 357–453. [DOI](https://doi.org/10.4310/jdg/1214437136)
 - **[Foundational]** S. Akbulut. *A fake compact contractible 4-manifold.* Journal of Differential Geometry 33 (1991), 335–356. [DOI](https://doi.org/10.4310/jdg/1214446320)
 - **[Foundational]** C. L. Curtis, M. H. Freedman, W. C. Hsiang, R. Stong. *A decomposition theorem for h-cobordant smooth simply-connected compact 4-manifolds.* Inventiones Mathematicae 123 (1996), 343–348. [DOI](https://doi.org/10.1007/s002220050031)
 - **[Foundational]** R. Matveyev. *A decomposition of smooth simply-connected h-cobordant 4-manifolds.* Journal of Differential Geometry 44 (1996), 571–582. [DOI](https://doi.org/10.4310/jdg/1214459222)
 - **[SOTA]** S. Akbulut, R. Matveyev. *A convex decomposition theorem for 4-manifolds.* International Mathematics Research Notices 1998, no. 7, 371–381.
-- **[SOTA]** S. Akbulut, K. Yasui. *Corks, plugs and exotic structures.* Journal of Gökova Geometry Topology 2 (2008), 40–82.
+- **[SOTA]** S. Akbulut, K. Yasui. *Corks, plugs and exotic structures.* Journal of Gökova Geometry Topology 2 (2008), 40–82. [arXiv:0806.3010](https://arxiv.org/abs/0806.3010)
 - **[SOTA]** R. E. Gompf. *Infinite order corks.* Geometry & Topology 21 (2017), 2475–2484. [DOI](https://doi.org/10.2140/gt.2017.21.2475)
 - **[SOTA]** D. Auckly, H. J. Kim, P. Melvin, D. Ruberman. *Equivariant corks.* Algebraic & Geometric Topology 17 (2017), 1771–1783. [DOI](https://doi.org/10.2140/agt.2017.17.1771)
 - **[SOTA]** P. Melvin, H. Schwartz. *Higher-order corks.* Inventiones Mathematicae 224 (2021), 291–313. [DOI](https://doi.org/10.1007/s00222-020-01009-x)
 - **[SOTA]** J. Lin, D. Ruberman, N. Saveliev. *On the monopole Lefschetz number of finite-order diffeomorphisms.* Geometry & Topology 26 (2022). [DOI](https://doi.org/10.2140/gt.2021.25.3591)
-- **[Survey / Book]** R. E. Gompf, A. I. Stipsicz. *4-Manifolds and Kirby Calculus.* Graduate Studies in Mathematics 20, American Mathematical Society, 1999.
+- **[Survey / Book]** R. E. Gompf, A. I. Stipsicz. *4-Manifolds and Kirby Calculus.* Graduate Studies in Mathematics 20, American Mathematical Society, 1999. [DOI](https://doi.org/10.1090/gsm/020)
 - **[Survey / Book]** S. Akbulut. *4-Manifolds.* Oxford Graduate Texts in Mathematics 25, Oxford University Press, 2016.
+- **[SOTA]** Kouichi Yasui. *Corks, exotic 4-manifolds and knot concordance.* 2026. — [DOI](https://doi.org/10.4310/jdg/1770827024)
+- **[SOTA]** Ciprian Manolescu, Marco Marengon, Lisa Piccirillo. *Relative genus bounds in indefinite four-manifolds.* 2024. — [DOI](https://doi.org/10.1007/s00208-023-02787-4)
 
 ## 10. Worked Example / Concrete Special Case
 

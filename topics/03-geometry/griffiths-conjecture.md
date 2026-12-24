@@ -4,10 +4,11 @@ title: "Griffiths Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Griffiths Conjecture
@@ -92,13 +93,15 @@ $$\Big\{\ \mathcal{O}_{\mathbb{P}(E^*)}(1) \text{ carries } \varphi \text{ with 
 
 Equivalently: does the space of positively curved *Finsler* metrics on $E$ retract onto (or nonempty-intersect) the space of positively curved *Hermitian* metrics? Every known approach either loses fiberwise quadraticity (Bergman kernels, $L^2$-extension) or loses strict positivity (symmetrization, Demailly–Skoda-type twists).
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 * **Demailly's HYM programme.** Demailly, *Hermitian–Yang–Mills approach to the conjecture of Griffiths on the positivity of ample vector bundles* (2020–21), lifts the problem to the flag bundle $\mathrm{Fl}(E)\to X$ and seeks a family of HYM-type equations whose solutions descend to Griffiths-positive metrics; existence hinges on a priori estimates for a degenerate elliptic system. Active in Grenoble/IF and among his former students.
 * **Naumann's analysis** of the associated nonlinear system, clarifying the obstruction terms and establishing solvability in low rank / special geometry *(frontier — verify)*.
 * **Schur- and Segre-form positivity.** Finski's $L^2$/Bergman methods and Ross–Toma's Hodge–Riemann bilinear relations for Schur classes of ample bundles have essentially closed the "positivity of Chern forms" version of Griffiths' question and generate new pointwise inequalities usable as necessary conditions on a hypothetical Griffiths metric *(frontier — verify)*.
 * **Berndtsson-school complex Brunn–Minkowski methods** (Berndtsson, Păun, Lempert, Hosono–Inayama) producing Nakano/dual-Nakano positivity from plurisubharmonic variation; Inayama's dual-Nakano results give the sharpest known bridges between the positivity notions.
 * **Vector-bundle Monge–Ampère equations** (Pingali, IISc Bangalore) as a substitute canonical equation whose solutions are candidate Griffiths-positive metrics.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Li et al. (2025) on *Mean curvature positivity and rational connectedness* ([DOI](https://doi.org/10.1016/j.aim.2025.110673)); and Watanabe (2024) on *DUAL NAKANO POSITIVITY AND SINGULAR NAKANO POSITIVITY OF DIRECT IMAGE SHEAVES* ([DOI](https://doi.org/10.1017/nmj.2024.20)).
 
 ## 8. Future Work
 
@@ -113,7 +116,7 @@ Equivalently: does the space of positively curved *Finsler* metrics on $E$ retra
 - **[Foundational]** P. A. Griffiths. *Hermitian differential geometry, Chern classes, and positive vector bundles.* In *Global Analysis: Papers in Honor of K. Kodaira*, Princeton University Press, 1969, pp. 185–251.
 - **[Foundational]** R. Hartshorne. *Ample vector bundles.* Publications Mathématiques de l'IHÉS 29 (1966), 63–94. [DOI](https://doi.org/10.1007/bf02684806)
 - **[Foundational]** S. Nakano. *On complex analytic vector bundles.* Journal of the Mathematical Society of Japan 7 (1955), 1–12. [DOI](https://doi.org/10.2969/jmsj/00710001)
-- **[Foundational]** J.-P. Demailly, H. Skoda. *Relations entre les notions de positivité de P. A. Griffiths et de S. Nakano pour les fibrés vectoriels.* Séminaire P. Lelong–H. Skoda 1978/79, Lecture Notes in Math. 822, Springer, 1980, 304–309.
+- **[Foundational]** J.-P. Demailly, H. Skoda. *Relations entre les notions de positivité de P. A. Griffiths et de S. Nakano pour les fibrés vectoriels.* Séminaire P. Lelong–H. Skoda 1978/79, Lecture Notes in Math. 822, Springer, 1980, 304–309. [DOI](https://doi.org/10.1007/bfb0097764)
 - **[Key partial result]** F. Campana, H. Flenner. *A characterization of ample vector bundles on a curve.* Mathematische Annalen 287 (1990), 571–575. [DOI](https://doi.org/10.1007/bf01446914)
 - **[Key partial result]** W. Fulton, R. Lazarsfeld. *Positive polynomials for ample vector bundles.* Annals of Mathematics 118 (1983), 35–60. [DOI](https://doi.org/10.2307/2006953)
 - **[SOTA / Recent]** B. Berndtsson. *Curvature of vector bundles associated to holomorphic fibrations.* Annals of Mathematics 169 (2009), 531–560. [DOI](https://doi.org/10.4007/annals.2009.169.531)
@@ -123,6 +126,8 @@ Equivalently: does the space of positively curved *Finsler* metrics on $E$ retra
 - **[SOTA / Recent]** V. P. Pingali. *Representability of Chern–Weil forms.* Mathematische Zeitschrift 288 (2018), 629–641. [DOI](https://doi.org/10.1007/s00209-017-1903-2)
 - **[Survey]** R. Lazarsfeld. *Positivity in Algebraic Geometry II: Positivity for Vector Bundles, and Multiplier Ideals.* Ergebnisse der Mathematik 49, Springer, 2004 (Chapter 6).
 - **[Survey]** J.-P. Demailly. *Complex Analytic and Differential Geometry.* Open-access book manuscript, Institut Fourier (Chapter VII).
+- **[SOTA]** Chao Li, Chuanjing Zhang, Xi Zhang. *Mean curvature positivity and rational connectedness.* 2025. — [DOI](https://doi.org/10.1016/j.aim.2025.110673)
+- **[SOTA]** Yuta Watanabe. *DUAL NAKANO POSITIVITY AND SINGULAR NAKANO POSITIVITY OF DIRECT IMAGE SHEAVES.* 2024. — [DOI](https://doi.org/10.1017/nmj.2024.20)
 
 ## 10. Worked Example / Concrete Special Case
 

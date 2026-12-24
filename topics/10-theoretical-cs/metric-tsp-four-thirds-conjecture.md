@@ -4,10 +4,11 @@ title: "Metric TSP Four Thirds Conjecture"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Metric TSP Four Thirds Conjecture
@@ -89,13 +90,15 @@ Two concrete steps would close it:
 1. **Half-integral reduction.** Prove that the supremum of $\mathrm{OPT}/\mathrm{SUBT}$ is attained (in the limit) on half-integral extreme points. Then combine with a $4/3$ bound for that class — currently $1.4$, so a further $0.0667$ would be needed there too.
 2. **Correlated rounding.** Produce a distribution over spanning trees with marginals $\frac{n-1}{n}x$ such that the expected cost of the parity-correcting $T$-join is at most $\tfrac13\mathrm{SUBT}$ rather than $\tfrac12\mathrm{SUBT}$. Every known bound on this expectation degrades to $\frac12$ on Hamiltonian-path-like trees.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Maximum-entropy sampling school (University of Washington; Karlin, Klein, Oveis Gharan and students).** Ongoing effort to replace the $10^{-36}$ case analysis with a cleaner argument; the stated goal is a "human-sized" constant such as $1.49$ or $1.4$. *(frontier — verify)*
 - **Half-integral rounding (CMU/Warsaw/Bonn; Gupta, Mucha, Newman, Sarkar, Vygen groups).** Matroid intersection and "rainbow" $T$-join rounding for $x\in\{0,\frac12,1\}$; the $1.4$ barrier here mirrors the graphic-TSP $7/5$ barrier and is believed to be an artefact of the ear-decomposition accounting. *(frontier — verify)*
 - **Structural polyhedral work.** Classification of extreme points of $\mathrm{SEP}_n$ and of the "fundamental" gap-maximizing families (Boyd's Ottawa group and successors), aiming at a proof that graphic metrics are extremal for the gap.
 - **Path and $T$-tour variants (Bonn: Traub, Vygen; ETH: Zenklusen).** These variants have been resolved to their exact LP gaps, and their techniques (dynamic programming over "$\Delta$-narrow" cuts, recursive dedication) are actively being transplanted to the cycle case.
 - **Computation.** Concorde-based experiments (Applegate–Bixby–Chvátal–Cook lineage) and later studies of Best-of-Many Christofides report observed gaps below $1.02$ on TSPLIB and random Euclidean instances — strong empirical support that $4/3$ is far from typical, and no instance beating $4/3$ has ever been found.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Saller et al. (2025) on *A survey on approximability of traveling salesman problems using the TSP-T3CO definition scheme* ([DOI](https://doi.org/10.1007/s10479-025-06641-5)); and Ahmadi et al. (2025) on *Breaking a Long-Standing Barrier: 2-ε Approximation for Steiner Forest* ([DOI](https://doi.org/10.1109/focs63196.2025.00023)).
 
 ## 8. Future Work
 
@@ -108,27 +111,29 @@ Two concrete steps would close it:
 ## 9. Key References
 
 - **[Foundational]** G. Dantzig, R. Fulkerson, S. Johnson. *Solution of a Large-Scale Traveling-Salesman Problem.* Journal of the Operations Research Society of America 2(4), 393–410, 1954.
-- **[Foundational]** M. Held, R. M. Karp. *The Traveling-Salesman Problem and Minimum Spanning Trees.* Operations Research 18(6), 1138–1162, 1970.
+- **[Foundational]** M. Held, R. M. Karp. *The Traveling-Salesman Problem and Minimum Spanning Trees.* Operations Research 18(6), 1138–1162, 1970. [DOI](https://doi.org/10.1287/opre.18.6.1138)
 - **[Foundational]** N. Christofides. *Worst-case Analysis of a New Heuristic for the Travelling Salesman Problem.* Report 388, Graduate School of Industrial Administration, Carnegie Mellon University, 1976. (Reprinted in Operations Research Forum 3, 20, 2022.)
 - **[Foundational]** A. I. Serdyukov. *O nekotorykh ekstremal'nykh obkhodakh v grafakh.* Upravlyaemye Sistemy 17, 76–79, 1978.
-- **[Foundational]** L. A. Wolsey. *Heuristic Analysis, Linear Programming and Branch and Bound.* Mathematical Programming Study 13, 121–134, 1980.
+- **[Foundational]** L. A. Wolsey. *Heuristic Analysis, Linear Programming and Branch and Bound.* Mathematical Programming Study 13, 121–134, 1980. [DOI](https://doi.org/10.1007/bfb0120913)
 - **[Foundational]** D. B. Shmoys, D. P. Williamson. *Analyzing the Held-Karp TSP Bound: A Monotonicity Property with Application.* Information Processing Letters 35(6), 281–285, 1990.
-- **[Foundational]** M. X. Goemans. *Worst-case Comparison of Valid Inequalities for the TSP.* Mathematical Programming 69, 335–349, 1995.
-- **[SOTA / Recent]** A. R. Karlin, N. Klein, S. Oveis Gharan. *A (Slightly) Improved Approximation Algorithm for Metric TSP.* Proc. 53rd ACM Symposium on Theory of Computing (STOC), 32–45, 2021.
-- **[SOTA / Recent]** A. R. Karlin, N. Klein, S. Oveis Gharan. *A (Slightly) Improved Bound on the Integrality Gap of the Subtour LP for TSP.* Proc. 63rd IEEE Symposium on Foundations of Computer Science (FOCS), 2022.
-- **[SOTA / Recent]** A. R. Karlin, N. Klein, S. Oveis Gharan. *An Improved Approximation Algorithm for TSP in the Half Integral Case.* Proc. 52nd ACM Symposium on Theory of Computing (STOC), 28–39, 2020.
+- **[Foundational]** M. X. Goemans. *Worst-case Comparison of Valid Inequalities for the TSP.* Mathematical Programming 69, 335–349, 1995. [DOI](https://doi.org/10.1007/bf01585563)
+- **[SOTA / Recent]** A. R. Karlin, N. Klein, S. Oveis Gharan. *A (Slightly) Improved Approximation Algorithm for Metric TSP.* Proc. 53rd ACM Symposium on Theory of Computing (STOC), 32–45, 2021. [DOI](https://doi.org/10.1145/3406325.3451009)
+- **[SOTA / Recent]** A. R. Karlin, N. Klein, S. Oveis Gharan. *A (Slightly) Improved Bound on the Integrality Gap of the Subtour LP for TSP.* Proc. 63rd IEEE Symposium on Foundations of Computer Science (FOCS), 2022. [DOI](https://doi.org/10.1109/focs54457.2022.00084)
+- **[SOTA / Recent]** A. R. Karlin, N. Klein, S. Oveis Gharan. *An Improved Approximation Algorithm for TSP in the Half Integral Case.* Proc. 52nd ACM Symposium on Theory of Computing (STOC), 28–39, 2020. [DOI](https://doi.org/10.1145/3357713.3384273)
 - **[SOTA / Recent]** A. Sebő, J. Vygen. *Shorter Tours by Nicer Ears: 7/5-approximation for the graph-TSP, 3/2 for the path version, and 4/3 for two-edge-connected subgraphs.* Combinatorica 34(5), 597–629, 2014.
-- **[SOTA / Recent]** T. Mömke, O. Svensson. *Removing and Adding Edges for the Traveling Salesman Problem.* Journal of the ACM 63(1), Article 2, 2016.
-- **[SOTA / Recent]** S. Boyd, R. Sitters, S. van der Ster, L. Stougie. *The Traveling Salesman Problem on Cubic and Subcubic Graphs.* Mathematical Programming 144(1–2), 227–245, 2014.
-- **[SOTA / Recent]** J. Correa, O. Larré, J. A. Soto. *TSP Tours in Cubic Graphs: Beyond 4/3.* SIAM Journal on Discrete Mathematics 29(2), 915–939, 2015.
+- **[SOTA / Recent]** T. Mömke, O. Svensson. *Removing and Adding Edges for the Traveling Salesman Problem.* Journal of the ACM 63(1), Article 2, 2016. [DOI](https://doi.org/10.1145/2739008)
+- **[SOTA / Recent]** S. Boyd, R. Sitters, S. van der Ster, L. Stougie. *The Traveling Salesman Problem on Cubic and Subcubic Graphs.* Mathematical Programming 144(1–2), 227–245, 2014. [DOI](https://doi.org/10.1007/s10107-012-0620-1)
+- **[SOTA / Recent]** J. Correa, O. Larré, J. A. Soto. *TSP Tours in Cubic Graphs: Beyond 4/3.* SIAM Journal on Discrete Mathematics 29(2), 915–939, 2015. [DOI](https://doi.org/10.1137/140972925)
 - **[SOTA / Recent]** A. van Zuylen. *Improved Approximations for Cubic and Cubic Bipartite TSP.* Mathematical Programming 172, 399–413, 2018.
 - **[SOTA / Recent]** F. Schalekamp, D. P. Williamson, A. van Zuylen. *2-Matchings, the Traveling Salesman Problem, and the Subtour LP: A Proof of the Boyd–Carr Conjecture.* Mathematics of Operations Research 39(2), 403–417, 2014.
-- **[SOTA / Recent]** G. Benoit, S. Boyd. *Finding the Exact Integrality Gap for Small Traveling Salesman Problems.* Mathematics of Operations Research 33(4), 921–931, 2008.
-- **[SOTA / Recent]** R. Zenklusen. *A 1.5-Approximation for Path TSP.* Proc. 30th ACM-SIAM Symposium on Discrete Algorithms (SODA), 1539–1549, 2019.
-- **[SOTA / Recent]** M. Karpinski, M. Lampis, R. Schmied. *New Inapproximability Bounds for TSP.* Journal of Computer and System Sciences 81(8), 1665–1677, 2015.
-- **[Survey]** D. P. Williamson, D. B. Shmoys. *The Design of Approximation Algorithms.* Cambridge University Press, 2011 (Chapters 2, 7, 11).
+- **[SOTA / Recent]** G. Benoit, S. Boyd. *Finding the Exact Integrality Gap for Small Traveling Salesman Problems.* Mathematics of Operations Research 33(4), 921–931, 2008. [DOI](https://doi.org/10.1287/moor.1080.0337)
+- **[SOTA / Recent]** R. Zenklusen. *A 1.5-Approximation for Path TSP.* Proc. 30th ACM-SIAM Symposium on Discrete Algorithms (SODA), 1539–1549, 2019. [DOI](https://doi.org/10.1137/1.9781611975482.93)
+- **[SOTA / Recent]** M. Karpinski, M. Lampis, R. Schmied. *New Inapproximability Bounds for TSP.* Journal of Computer and System Sciences 81(8), 1665–1677, 2015. [DOI](https://doi.org/10.1016/j.jcss.2015.06.003)
+- **[Survey]** D. P. Williamson, D. B. Shmoys. *The Design of Approximation Algorithms.* Cambridge University Press, 2011 (Chapters 2, 7, 11). [DOI](https://doi.org/10.1017/cbo9780511921735)
 - **[Survey]** J. Vygen. *New Approximation Algorithms for the TSP.* OPTIMA 90, 1–12, 2012.
 - **[Survey]** D. L. Applegate, R. E. Bixby, V. Chvátal, W. J. Cook. *The Traveling Salesman Problem: A Computational Study.* Princeton University Press, 2006.
+- **[SOTA]** Sophia Saller, Jana Koehler, Andreas Karrenbauer. *A survey on approximability of traveling salesman problems using the TSP-T3CO definition scheme.* 2025. — [DOI](https://doi.org/10.1007/s10479-025-06641-5)
+- **[SOTA]** Ali Ahmadi, Iman Gholami, et al.. *Breaking a Long-Standing Barrier: 2-ε Approximation for Steiner Forest.* 2025. — [DOI](https://doi.org/10.1109/focs63196.2025.00023)
 
 ## 10. Worked Example / Concrete Special Case
 

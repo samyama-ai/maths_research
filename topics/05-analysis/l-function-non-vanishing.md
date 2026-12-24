@@ -4,10 +4,11 @@ title: "L-function Non-vanishing"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # L-function Non-vanishing
@@ -133,7 +134,7 @@ The gap has two precise crossings:
 - **[SOTA]** M. Radziwiłł, K. Soundararajan. *Moments and distribution of central $L$-values of quadratic twists of elliptic curves.* Inventiones Mathematicae 202, 2015. [DOI](https://doi.org/10.1007/s00222-015-0582-z)
 - **[SOTA]** D. Bump, S. Friedberg, J. Hoffstein. *Nonvanishing theorems for $L$-functions of modular forms and their derivatives.* Inventiones Mathematicae 102, 1990. [DOI](https://doi.org/10.1007/bf01233440)
 - **[SOTA]** K. Ono, C. Skinner. *Non-vanishing of quadratic twists of modular $L$-functions.* Inventiones Mathematicae 134, 1998. [DOI](https://doi.org/10.1007/978-3-0348-8956-8_7)
-- **[Survey]** H. Iwaniec, E. Kowalski. *Analytic Number Theory.* AMS Colloquium Publications 53, 2004.
+- **[Survey]** H. Iwaniec, E. Kowalski. *Analytic Number Theory.* AMS Colloquium Publications 53, 2004. [DOI](https://doi.org/10.1090/coll/053)
 - **[Survey]** N. Katz, P. Sarnak. *Zeroes of zeta functions and symmetry.* Bulletin of the AMS 36(1), 1999. [DOI](https://doi.org/10.1090/s0273-0979-99-00766-1)
 - **[Survey]** J. B. Conrey, J. P. Keating, M. Rubinstein, N. Snaith. *On the frequency of vanishing of quadratic twists of modular $L$-functions.* In: Number Theory for the Millennium I, A K Peters, 2002.
 

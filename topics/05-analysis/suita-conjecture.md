@@ -4,10 +4,11 @@ title: "Suita Conjecture"
 topic: 05-analysis
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Suita Conjecture
@@ -95,7 +96,7 @@ Let $\Omega$ be a Stein manifold of dimension $n$, and let $H$ be a closed compl
 $$ \int_\Omega |F|^2 e^{-\varphi} dV_\Omega \le \frac{\pi}{\inf \Delta \psi} \int_H |f|^2 e^{-\varphi} dV_H $$
 By carefully choosing $\varphi$ as a highly specialized non-linear transformation of the Green's function $G_\Omega(z, z_0)$, Guan and Zhou forced the constant in the inequality to drop exactly to 1, bridging the final gap to the Suita Conjecture.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 With the Suita Conjecture firmly solved, the field of $L^2$ extension theorems and pluripotential theory has pivoted toward multidimensional analogs and generalizations. 
 
@@ -103,6 +104,8 @@ With the Suita Conjecture firmly solved, the field of $L^2$ extension theorems a
 - **Jet Extension Theorems:** Current research involves finding optimal $L^2$ extension bounds for higher-order derivatives (jet bundles). *Guan, Zhou, and their collaborators are exploring optimal extensions with prescribed jets at isolated points, which translates to fine asymptotic expansions of the Bergman kernel.* 
 - **Vector Bundles and Nakano Positivity:** Extending the optimal Ohsawa-Takegoshi theorem from trivial line bundles to holomorphic vector bundles possessing various curvature positivities (like Nakano or Griffiths positivity). *(frontier — verify)* Active preprints from groups at the Chinese Academy of Sciences and various European institutions are attempting to nail down the precise curvature tensor conditions required to maintain the sharp constant $C=1$ for sections of vector bundles.
 - **Links to Kähler-Einstein Metrics:** The sharp constants derived from the Suita machinery are currently being used to bound Ricci curvatures and analyze the boundary behavior of Kähler-Einstein metrics on pseudoconvex domains.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Xu et al. (2026) on *Generalized Suita conjectures with jets and weights* ([DOI](https://doi.org/10.5802/aif.3756)); and Bao et al. (2025) on *Concavity property of minimal L2 integrals with Lebesgue measurable gain VI: Fibrations over products of open Riemann surfaces* ([DOI](https://doi.org/10.1007/s11425-024-2390-2)).
 
 ## 8. Future Work
 
@@ -119,6 +122,8 @@ Leading complex analysts point to several open pathways stemming from the resolu
 - **[SOTA / Recent]** Guan, Q., and Zhou, X. *A solution of an $L^2$ extension problem with an optimal estimate and applications.* Annals of Mathematics, 2015. [DOI](https://doi.org/10.4007/annals.2015.181.3.6)
 - **[SOTA / Recent]** Guan, Q., and Zhou, X. *Optimal constant in an $L^2$ extension problem and a proof of a conjecture of Ohsawa.* Journal de Mathématiques Pures et Appliquées, 2015. [DOI](https://doi.org/10.1007/s11425-014-4946-4)
 - **[Survey]** Ohsawa, T. *$L^2$ Approaches in Several Complex Variables.* Springer Monographs in Mathematics, Springer, 2015.
+- **[SOTA]** Wang Xu, Xiangyu Zhou. *Generalized Suita conjectures with jets and weights.* 2026. — [DOI](https://doi.org/10.5802/aif.3756)
+- **[SOTA]** Shijie Bao, Qi’an Guan, Zheng Yuan. *Concavity property of minimal L2 integrals with Lebesgue measurable gain VI: Fibrations over products of open Riemann surfaces.* 2025. — [DOI](https://doi.org/10.1007/s11425-024-2390-2)
 
 ## 10. Worked Example / Concrete Special Case
 

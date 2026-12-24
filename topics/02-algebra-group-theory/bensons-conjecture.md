@@ -4,10 +4,11 @@ title: "Benson's Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Benson's Conjecture
@@ -112,7 +113,7 @@ Closing any one of (1)–(3) in the group-scheme setting would likely close the 
 - **[Foundational]** B. B. Venkov. *Cohomology algebras for some classifying spaces.* Doklady Akad. Nauk SSSR 127 (1959), 943–944.
 - **[Foundational]** L. Evens. *The cohomology ring of a finite group.* Trans. Amer. Math. Soc. 101 (1961), 224–239.
 - **[Foundational]** D. Quillen. *The spectrum of an equivariant cohomology ring, I & II.* Ann. of Math. 94 (1971), 549–572 and 573–602. [DOI](https://doi.org/10.2307/1970771)
-- **[Foundational]** J. Duflot. *Depth and equivariant cohomology.* Comment. Math. Helv. 56 (1981), 627–637.
+- **[Foundational]** J. Duflot. *Depth and equivariant cohomology.* Comment. Math. Helv. 56 (1981), 627–637. [DOI](https://doi.org/10.1007/bf02566231)
 - **[Foundational]** J. P. C. Greenlees. *Commutative algebra in group cohomology.* J. Pure Appl. Algebra 98 (1995), 151–162. [DOI](https://doi.org/10.1016/0022-4049(94)00040-p)
 - **[Conjecture / Survey]** D. J. Benson. *Commutative algebra in the cohomology of groups.* In: Trends in Commutative Algebra, MSRI Publications 51, Cambridge Univ. Press, 2004, 1–50. [DOI](https://doi.org/10.1017/cbo9780511756382.002)
 - **[Partial results]** D. J. Benson. *On the regularity conjecture for the cohomology of finite groups.* Proc. Edinburgh Math. Soc. 51 (2008), 273–284. [DOI](https://doi.org/10.1017/s0013091505001203)

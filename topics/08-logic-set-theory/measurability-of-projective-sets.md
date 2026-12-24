@@ -4,10 +4,11 @@ title: "Measurability of Projective Sets"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Measurability of Projective Sets
@@ -114,21 +115,21 @@ The gap has two precise edges.
 
 - **[Foundational]** N. Lusin. *Sur la classification de M. Baire.* C. R. Acad. Sci. Paris **164** (1917), 91–94.
 - **[Foundational]** K. Gödel. *The Consistency of the Continuum Hypothesis.* Annals of Mathematics Studies 3, Princeton University Press, 1940.
-- **[Foundational]** J. Mycielski, S. Świerczkowski. *On the Lebesgue measurability and the axiom of determinateness.* Fundamenta Mathematicae **54** (1964), 67–71.
+- **[Foundational]** J. Mycielski, S. Świerczkowski. *On the Lebesgue measurability and the axiom of determinateness.* Fundamenta Mathematicae **54** (1964), 67–71. [DOI](https://doi.org/10.4064/fm-54-1-67-71)
 - **[Foundational]** R. M. Solovay. *On the cardinality of $\Sigma^1_2$ sets of reals.* In: Foundations of Mathematics (Bulloff, Holyoke, Hahn, eds.), Springer, 1969, 58–73.
-- **[Foundational]** R. M. Solovay. *A model of set-theory in which every set of reals is Lebesgue measurable.* Annals of Mathematics **92** (1970), 1–56.
-- **[SOTA]** S. Shelah. *Can you take Solovay's inaccessible away?* Israel Journal of Mathematics **48** (1984), 1–47.
+- **[Foundational]** R. M. Solovay. *A model of set-theory in which every set of reals is Lebesgue measurable.* Annals of Mathematics **92** (1970), 1–56. [DOI](https://doi.org/10.2307/1970696)
+- **[SOTA]** S. Shelah. *Can you take Solovay's inaccessible away?* Israel Journal of Mathematics **48** (1984), 1–47. [DOI](https://doi.org/10.1007/bf02760522)
 - **[SOTA]** J. Raisonnier. *A mathematical proof of S. Shelah's theorem on the measure problem and related results.* Israel Journal of Mathematics **48** (1984), 48–56.
-- **[SOTA]** D. A. Martin, J. R. Steel. *A proof of projective determinacy.* Journal of the American Mathematical Society **2** (1989), 71–125.
-- **[SOTA]** W. H. Woodin. *Supercompact cardinals, sets of reals, and weakly homogeneous trees.* Proceedings of the National Academy of Sciences USA **85** (1988), 6587–6591.
+- **[SOTA]** D. A. Martin, J. R. Steel. *A proof of projective determinacy.* Journal of the American Mathematical Society **2** (1989), 71–125. [DOI](https://doi.org/10.1090/s0894-0347-1989-0955605-x)
+- **[SOTA]** W. H. Woodin. *Supercompact cardinals, sets of reals, and weakly homogeneous trees.* Proceedings of the National Academy of Sciences USA **85** (1988), 6587–6591. [DOI](https://doi.org/10.1073/pnas.85.18.6587)
 - **[SOTA]** J. Ihoda (Judah), S. Shelah. *$\Delta^1_2$-sets of reals.* Annals of Pure and Applied Logic **42** (1989), 207–223.
 - **[SOTA]** J. R. Steel. *PFA implies $\mathsf{AD}^{L(\mathbb{R})}$.* Journal of Symbolic Logic **70** (2005), 1255–1296.
-- **[SOTA]** D. Ikegami. *Forcing absoluteness and regularity properties.* Annals of Pure and Applied Logic **161** (2010), 879–894.
-- **[Survey]** A. S. Kechris. *Classical Descriptive Set Theory.* Springer GTM 156, 1995.
-- **[Survey]** Y. N. Moschovakis. *Descriptive Set Theory.* 2nd ed., Mathematical Surveys and Monographs 155, AMS, 2009.
-- **[Survey]** A. Kanamori. *The Higher Infinite.* 2nd ed., Springer, 2003.
+- **[SOTA]** D. Ikegami. *Forcing absoluteness and regularity properties.* Annals of Pure and Applied Logic **161** (2010), 879–894. [DOI](https://doi.org/10.1016/j.apal.2009.10.005)
+- **[Survey]** A. S. Kechris. *Classical Descriptive Set Theory.* Springer GTM 156, 1995. [DOI](https://doi.org/10.1007/978-1-4612-4190-4)
+- **[Survey]** Y. N. Moschovakis. *Descriptive Set Theory.* 2nd ed., Mathematical Surveys and Monographs 155, AMS, 2009. [DOI](https://doi.org/10.1090/surv/155)
+- **[Survey]** A. Kanamori. *The Higher Infinite.* 2nd ed., Springer, 2003. [DOI](https://doi.org/10.1007/978-3-540-88867-3)
 - **[Survey]** T. Bartoszyński, H. Judah. *Set Theory: On the Structure of the Real Line.* A K Peters, 1995.
-- **[Survey]** G. Sargsyan. *Descriptive inner model theory.* Bulletin of Symbolic Logic **19** (2013), 1–55.
+- **[Survey]** G. Sargsyan. *Descriptive inner model theory.* Bulletin of Symbolic Logic **19** (2013), 1–55. [DOI](https://doi.org/10.2178/bsl.1901010)
 
 ## 10. Worked Example: a $\mathbf{\Delta}^1_2$ non-measurable set in $L$
 

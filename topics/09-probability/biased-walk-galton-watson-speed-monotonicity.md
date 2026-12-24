@@ -4,10 +4,11 @@ title: "The Speed of Random Walk on Galton-Watson Trees as a Function of Bias"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # The Speed of Random Walk on Galton-Watson Trees as a Function of Bias
@@ -115,12 +116,14 @@ The gap is the mid-range $\lambda\in[1+\varepsilon,\lambda_0]$. Concretely, one 
 
 The Ben Arous–Fribergh–Sidoravicius argument fails below $\lambda_0$ because its perturbative expansion is controlled by powers of $\lambda^{-1}$ arising from backtracking costs; those series do not converge when $\lambda$ is of order $1$. The Einstein-relation argument fails away from $\lambda=1$ because it is a first-order expansion around a reversible point, and there is no second reversible point to expand around.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **RDE/analytic approach.** Extracting monotonicity directly from Aïdékon's formula by studying how the fixed point of the escape-probability recursive distributional equation moves in $\lambda$; the difficulty is that the RDE's fixed point is only known to be unique and continuous, not differentiable in the parameter. *(frontier — verify)*
 - **Regeneration-time convexity.** Groups working on ballisticity for RWRE (Zeitouni, Fribergh, Gantert and collaborators) look for concavity/convexity of $\lambda\mapsto\mathbb{E}[\tau_2-\tau_1]$ under log-parametrisation $\lambda=e^{\beta}$, which would upgrade the two known local results to a global one. *(frontier — verify)*
 - **Multi-type and randomly biased extensions.** Dembo–Sun-type multi-type settings and randomly biased walks (Bowditch; Hu–Shi's school on branching random walk with random environment) are used as testbeds where non-monotone examples might be easier to construct or excluded.
 - **Simulation.** High-precision Monte-Carlo with regeneration-based variance reduction targets $v'(\lambda)$ in the mid-range; reported curves stay strictly decreasing for binary, Poisson and geometric offspring laws. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Andrés et al. (2024) on *Biased random walk on dynamical percolation* ([DOI](https://doi.org/10.1214/23-aop1679)).
 
 ## 8. Future Work
 
@@ -132,21 +135,22 @@ The Ben Arous–Fribergh–Sidoravicius argument fails below $\lambda_0$ because
 
 ## 9. Key References
 
-- **[Foundational]** R. Lyons, R. Pemantle, Y. Peres. *Ergodic theory on Galton–Watson trees: speed of random walk and dimension of harmonic measure.* Ergodic Theory and Dynamical Systems 15 (1995), 593–619.
-- **[Foundational]** R. Lyons, R. Pemantle, Y. Peres. *Biased random walks on Galton–Watson trees.* Probability Theory and Related Fields 106 (1996), 249–264.
-- **[Problem source]** R. Lyons, R. Pemantle, Y. Peres. *Unsolved problems concerning random walks on trees.* In *Classical and Modern Branching Processes*, IMA Volumes in Mathematics and its Applications 84, Springer, 1997, 223–237.
+- **[Foundational]** R. Lyons, R. Pemantle, Y. Peres. *Ergodic theory on Galton–Watson trees: speed of random walk and dimension of harmonic measure.* Ergodic Theory and Dynamical Systems 15 (1995), 593–619. [DOI](https://doi.org/10.1017/s0143385700008543)
+- **[Foundational]** R. Lyons, R. Pemantle, Y. Peres. *Biased random walks on Galton–Watson trees.* Probability Theory and Related Fields 106 (1996), 249–264. [DOI](https://doi.org/10.1007/s004400050064)
+- **[Problem source]** R. Lyons, R. Pemantle, Y. Peres. *Unsolved problems concerning random walks on trees.* In *Classical and Modern Branching Processes*, IMA Volumes in Mathematics and its Applications 84, Springer, 1997, 223–237. [DOI](https://doi.org/10.1007/978-1-4612-1862-3_18)
 - **[SOTA]** G. Ben Arous, A. Fribergh, V. Sidoravicius. *Lyons–Pemantle–Peres monotonicity conjecture for high biases.* Communications on Pure and Applied Mathematics 67 (2014), 519–530.
 - **[SOTA]** E. Aïdékon. *Speed of the biased random walk on a Galton–Watson tree.* Probability Theory and Related Fields 159 (2014), 597–617.
-- **[Local monotonicity]** G. Ben Arous, Y. Hu, S. Olla, O. Zeitouni. *Einstein relation for biased random walk on Galton–Watson trees.* Annales de l'IHP Probabilités et Statistiques 49 (2013), 698–721.
-- **[Trees with leaves]** G. Ben Arous, A. Fribergh, N. Gantert, A. Hammond. *Biased random walks on Galton–Watson trees with leaves.* Annals of Probability 40 (2012), 280–338.
-- **[Fluctuations]** Y. Peres, O. Zeitouni. *A central limit theorem for biased random walks on Galton–Watson trees.* Probability Theory and Related Fields 140 (2008), 595–629.
-- **[Related model]** A. Fribergh, A. Hammond. *Phase transition for the speed of the biased random walk on the supercritical percolation cluster.* Communications on Pure and Applied Mathematics 67 (2014), 173–245.
-- **[Survey / Book]** R. Lyons, Y. Peres. *Probability on Trees and Networks.* Cambridge University Press, 2016 (Chapters 16–17).
-- **[Refinement]** A. Bowditch. *Escape regimes of biased random walks on Galton–Watson trees.* Probability Theory and Related Fields 170 (2018).
-- **[Regularity]** A. Bowditch, Y. Tokushige. *Differentiability of the speed of biased random walks on Galton–Watson trees.* ALEA, Latin American Journal of Probability and Mathematical Statistics 17 (2020), 609–642.
+- **[Local monotonicity]** G. Ben Arous, Y. Hu, S. Olla, O. Zeitouni. *Einstein relation for biased random walk on Galton–Watson trees.* Annales de l'IHP Probabilités et Statistiques 49 (2013), 698–721. [DOI](https://doi.org/10.1214/12-aihp486)
+- **[Trees with leaves]** G. Ben Arous, A. Fribergh, N. Gantert, A. Hammond. *Biased random walks on Galton–Watson trees with leaves.* Annals of Probability 40 (2012), 280–338. [DOI](https://doi.org/10.1214/10-aop620)
+- **[Fluctuations]** Y. Peres, O. Zeitouni. *A central limit theorem for biased random walks on Galton–Watson trees.* Probability Theory and Related Fields 140 (2008), 595–629. [DOI](https://doi.org/10.1007/s00440-007-0077-y)
+- **[Related model]** A. Fribergh, A. Hammond. *Phase transition for the speed of the biased random walk on the supercritical percolation cluster.* Communications on Pure and Applied Mathematics 67 (2014), 173–245. [DOI](https://doi.org/10.1002/cpa.21491)
+- **[Survey / Book]** R. Lyons, Y. Peres. *Probability on Trees and Networks.* Cambridge University Press, 2016 (Chapters 16–17). [DOI](https://doi.org/10.1017/9781316672815)
+- **[Refinement]** A. Bowditch. *Escape regimes of biased random walks on Galton–Watson trees.* Probability Theory and Related Fields 170 (2018). [DOI](https://doi.org/10.1007/s00440-017-0768-y)
+- **[Regularity]** A. Bowditch, Y. Tokushige. *Differentiability of the speed of biased random walks on Galton–Watson trees.* ALEA, Latin American Journal of Probability and Mathematical Statistics 17 (2020), 609–642. [DOI](https://doi.org/10.30757/alea.v17-24)
 - **[SOTA, low bias]** H. Song, L. Wang, K. Xiang. *The speed of a biased walk on a Galton–Watson tree without leaves is monotonic for low values of bias.* Journal of Applied Probability 62 (2025), 1044–1052.
-- **[Regular trees]** H. Song, M. Liu. *Spectral radius of biased random walks on regular trees.* AIMS Mathematics 11 (2026), 4787–4804.
+- **[Regular trees]** H. Song, M. Liu. *Spectral radius of biased random walks on regular trees.* AIMS Mathematics 11 (2026), 4787–4804. [DOI](https://doi.org/10.3934/math.2026195)
 - **[Computer-assisted example]** M. Mandarapu, S. Kunkunuru. *A computer-assisted proof of speed monotonicity for the biased random walk on a Galton–Watson tree beyond the known range.* arXiv:2609.29894 (2026). Code and certificates: `github.com/samyama-ai/gw-speed-certificate`.
+- **[SOTA]** Sebastián Andrés, Nina Gantert, et al.. *Biased random walk on dynamical percolation.* 2024. — [DOI](https://doi.org/10.1214/23-aop1679)
 
 ## 10. Worked Example / Concrete Special Case
 

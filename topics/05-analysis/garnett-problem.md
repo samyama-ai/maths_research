@@ -4,10 +4,11 @@ title: "Garnett's Problem"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Garnett's Problem on Blaschke Products
@@ -90,9 +91,9 @@ Leading mathematicians working in function theory and operator algebras suggest 
 
 ## 9. Key References
 
-- **[Foundational]** Garnett, J. B. *Bounded Analytic Functions.* Academic Press, 1981. 
+- **[Foundational]** Garnett, J. B. *Bounded Analytic Functions.* Academic Press, 1981. [DOI](https://doi.org/10.2307/2321411)
 - **[Foundational]** Marshall, D. E. *Blaschke products generate $H^\infty$.* Bulletin of the American Mathematical Society, 82(3), 494-496, 1976.
-- **[Foundational]** Hoffman, K. *Banach Spaces of Analytic Functions.* Prentice-Hall, 1962. (Reprinted by Dover Publications, 2007).
+- **[Foundational]** Hoffman, K. *Banach Spaces of Analytic Functions.* Prentice-Hall, 1962. (Reprinted by Dover Publications, 2007). [DOI](https://doi.org/10.1090/conm/454)
 - **[SOTA / Recent]** Garnett, J. B., and Nicolau, A. *Interpolating Blaschke products generate $H^\infty$.* Pacific Journal of Mathematics, 173(2), 501-510, 1996.
 - **[Survey]** Garcia, S. R., Mashreghi, J., and Ross, W. T. *Finite Blaschke Products and Their Connections.* Springer, 2018. [DOI](https://doi.org/10.1007/978-3-319-78247-8)
 

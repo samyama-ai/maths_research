@@ -4,10 +4,11 @@ title: "Milnor's Conjecture on Quadratic Forms"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Milnor's Conjecture on Quadratic Forms
@@ -125,9 +126,9 @@ For fields, the gap is closed: $s_n$ and $h_n$ are isomorphisms, and $e_n : I^n/
 - **[SOTA]** F. Morel. *Sur les puissances de l'idéal fondamental de l'anneau de Witt.* Commentarii Mathematici Helvetici **79** (2004), 689–703. [DOI](https://doi.org/10.1007/s00014-004-0815-z)
 - **[Schemes]** J. A. Jacobson. *Real cohomology and the powers of the fundamental ideal in the Witt ring.* Annals of K-Theory **2** (2017), 357–385. [DOI](https://doi.org/10.2140/akt.2017.2.357)
 - **[Survey]** A. Pfister. *On the Milnor conjectures: history, influence, applications.* Jahresbericht der DMV **98** (1996), 15–41.
-- **[Survey / Book]** R. Elman, N. Karpenko, A. Merkurjev. *The Algebraic and Geometric Theory of Quadratic Forms.* AMS Colloquium Publications **56**, 2008.
+- **[Survey / Book]** R. Elman, N. Karpenko, A. Merkurjev. *The Algebraic and Geometric Theory of Quadratic Forms.* AMS Colloquium Publications **56**, 2008. [DOI](https://doi.org/10.1090/coll/056)
 - **[Book]** C. Haesemeyer, C. Weibel. *The Norm Residue Theorem in Motivic Cohomology.* Annals of Mathematics Studies **200**, Princeton University Press, 2019. [DOI](https://doi.org/10.23943/princeton/9780691191041.001.0001)
-- **[Book]** T. Y. Lam. *Introduction to Quadratic Forms over Fields.* Graduate Studies in Mathematics **67**, AMS, 2005.
+- **[Book]** T. Y. Lam. *Introduction to Quadratic Forms over Fields.* Graduate Studies in Mathematics **67**, AMS, 2005. [DOI](https://doi.org/10.1090/gsm/067)
 
 ## 10. Worked Example / Concrete Special Case
 

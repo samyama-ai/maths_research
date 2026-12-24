@@ -4,10 +4,11 @@ title: "Hot Spots Conjecture"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hot Spots Conjecture
@@ -95,13 +96,15 @@ Proven cases share one of two structural crutches: (i) an explicit **ordering di
 
 Concretely, the missing step is: **for a convex $\Omega$, show that the nodal set of $\varphi_2$ is a hypersurface meeting $\partial\Omega$ transversally and that $\varphi_2$ has no critical point in the open domain** — equivalently, that the level sets of $\varphi_2$ foliate each nodal domain without closed leaves. Judge–Mondal achieve exactly this for triangles by a deformation argument through the space of triangles, which has 2 parameters and explicit degenerations (thin triangles, right triangles). The space of convex bodies is infinite-dimensional with no analogous compactification with explicitly solvable extremes.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Deformation/continuity methods beyond triangles.** Extension of the Judge–Mondal machinery (variational vector fields, counting interior critical points as a homotopy invariant) to convex polygons with $\ge4$ vertices — quadrilaterals are the first target *(frontier — verify)*.
 - **Probabilistic couplings.** Continued work in the Burdzy school (Washington) on scaling and mirror couplings for RBM in convex bodies, and on quantitative "hot spots up to an inradius" statements.
 - **Rigorous computer-assisted spectral analysis.** Validated finite-element / method-of-particular-solutions enclosures for $\mu_2,\mu_3$ and $\nabla\varphi_2$ on polygons, extending Kleefeld's and Siudeja-type computations to certify absence of interior critical points on families of convex polygons.
 - **Discrete and graph analogues.** Hot spots for the Neumann Laplacian on quantum graphs and for graph Laplacians (Rohleder and coauthors), where counterexamples are easier to construct and clarify what convexity buys.
 - **Quantitative/robust versions.** Steinerberger-style bounds locating extrema within $C\cdot\text{inradius}$ of $\partial\Omega$ for convex domains in all dimensions, sharpening the constant $C$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2026) on *Uniqueness of critical points of the second Neumann eigenfunctions on triangles* ([DOI](https://doi.org/10.1007/s00222-025-01398-x)); and Chen et al. (2025) on *Monotone properties of the second even Neumann eigenfunction in symmetric domains* ([DOI](https://doi.org/10.1007/s10231-025-01615-7)).
 
 ## 8. Future Work
 
@@ -113,18 +116,20 @@ Concretely, the missing step is: **for a convex $\Omega$, show that the nodal se
 
 ## 9. Key References
 
-- **[Foundational]** J. Rauch. *Five problems: an introduction to the qualitative theory of partial differential equations.* In: Partial Differential Equations and Related Topics, Lecture Notes in Mathematics 446, Springer, 1975, pp. 355–369. (Original statement of the hot spots problem.)
+- **[Foundational]** J. Rauch. *Five problems: an introduction to the qualitative theory of partial differential equations.* In: Partial Differential Equations and Related Topics, Lecture Notes in Mathematics 446, Springer, 1975, pp. 355–369. (Original statement of the hot spots problem.). [DOI](https://doi.org/10.1007/bfb0070610)
 - **[Foundational]** R. Bañuelos, K. Burdzy. *On the "hot spots" conjecture of J. Rauch.* Journal of Functional Analysis 164 (1999), 1–33.
-- **[Counterexample]** K. Burdzy, W. Werner. *A counterexample to the "hot spots" conjecture.* Annals of Mathematics 149 (1999), 309–317.
-- **[Counterexample]** K. Burdzy. *The hot spots problem in planar domains with one hole.* Duke Mathematical Journal 129 (2005), 481–502.
-- **[SOTA]** C. Judge, S. Mondal. *Euclidean triangles have no hot spots.* Annals of Mathematics 191 (2020), 167–211. (Correction: Annals of Mathematics 195 (2022), 337–362.)
-- **[SOTA]** R. Atar, K. Burdzy. *On Neumann eigenfunctions in lip domains.* Journal of the American Mathematical Society 17 (2004), 243–265.
-- **[Structural]** D. Jerison, N. Nadirashvili. *The "hot spots" conjecture for domains with two axes of symmetry.* Journal of the American Mathematical Society 13 (2000), 741–772.
-- **[Structural]** R. D. Bass, K. Burdzy. *Fiber Brownian motion and the "hot spots" problem.* Duke Mathematical Journal 105 (2000), 25–58.
-- **[Quantitative]** S. Steinerberger. *Hot spots in convex domains are in the tips (up to an inradius).* Communications in Partial Differential Equations 45 (2020), 641–654.
-- **[Computational]** A. Kleefeld. *The hot spots conjecture can be false: some numerical examples.* Advances in Computational Mathematics 47 (2021), article 85.
+- **[Counterexample]** K. Burdzy, W. Werner. *A counterexample to the "hot spots" conjecture.* Annals of Mathematics 149 (1999), 309–317. [DOI](https://doi.org/10.2307/121027)
+- **[Counterexample]** K. Burdzy. *The hot spots problem in planar domains with one hole.* Duke Mathematical Journal 129 (2005), 481–502. [DOI](https://doi.org/10.1215/s0012-7094-05-12932-5)
+- **[SOTA]** C. Judge, S. Mondal. *Euclidean triangles have no hot spots.* Annals of Mathematics 191 (2020), 167–211. (Correction: Annals of Mathematics 195 (2022), 337–362.). [DOI](https://doi.org/10.4007/annals.2022.195.1.5)
+- **[SOTA]** R. Atar, K. Burdzy. *On Neumann eigenfunctions in lip domains.* Journal of the American Mathematical Society 17 (2004), 243–265. [DOI](https://doi.org/10.1090/s0894-0347-04-00453-9)
+- **[Structural]** D. Jerison, N. Nadirashvili. *The "hot spots" conjecture for domains with two axes of symmetry.* Journal of the American Mathematical Society 13 (2000), 741–772. [DOI](https://doi.org/10.1090/s0894-0347-00-00346-5)
+- **[Structural]** R. D. Bass, K. Burdzy. *Fiber Brownian motion and the "hot spots" problem.* Duke Mathematical Journal 105 (2000), 25–58. [DOI](https://doi.org/10.1215/s0012-7094-00-10512-1)
+- **[Quantitative]** S. Steinerberger. *Hot spots in convex domains are in the tips (up to an inradius).* Communications in Partial Differential Equations 45 (2020), 641–654. [DOI](https://doi.org/10.1080/03605302.2020.1750427)
+- **[Computational]** A. Kleefeld. *The hot spots conjecture can be false: some numerical examples.* Advances in Computational Mathematics 47 (2021), article 85. [DOI](https://doi.org/10.1007/s10444-021-09911-5)
 - **[Related classes]** B. Siudeja. *Hot spots of weakly symmetric convex planar domains.* Journal of Mathematical Analysis and Applications 400 (2013), 98–103.
 - **[Survey]** K. Burdzy. *The hot spots problem: attempts to solve a $\$1000$ problem.* Lecture notes / expository article, University of Washington. See also the Polymath 7 project pages on the hot spots conjecture.
+- **[SOTA]** Hongbin Chen, Changfeng Gui, Ruofei Yao. *Uniqueness of critical points of the second Neumann eigenfunctions on triangles.* 2026. — [DOI](https://doi.org/10.1007/s00222-025-01398-x)
+- **[SOTA]** Hongbin Chen, Ke Wu, Ruofei Yao. *Monotone properties of the second even Neumann eigenfunction in symmetric domains.* 2025. — [DOI](https://doi.org/10.1007/s10231-025-01615-7)
 
 ## 10. Worked Example / Concrete Special Case
 

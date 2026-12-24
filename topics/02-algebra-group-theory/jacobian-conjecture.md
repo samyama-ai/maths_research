@@ -4,10 +4,11 @@ title: "Jacobian Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Jacobian Conjecture
@@ -102,13 +103,15 @@ The precise barrier is a single implication:
 
 Every known proof of a case proceeds by classifying the possible $A$ (or $H$) up to linear conjugacy; the number of orbits grows without bound with $N$, so classification cannot close the gap. Equivalently, in Zhao's formulation, the gap is the step from "$\Delta^m(P^m)=0$ for all $m$" to "$\Delta^m(P^{m+1})=0$ for $m\gg0$" — from a nilpotency condition to an eventual-vanishing condition, with no known mechanism converting one to the other.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Mathieu–Zhao spaces.** Wenhua Zhao (Illinois State) and collaborators continue to develop MZ-subspaces of associative algebras, the framework in which $\mathrm{JC}$ becomes a vanishing statement; recent work targets the image-of-derivation and idempotency conjectures. *(frontier — verify)*
 - **Nijmegen school.** Arno van den Essen, Michiel de Bondt, and co-workers pursue homogeneous and symmetric Keller maps, classifying nilpotent Jacobians in higher dimensions and producing counterexamples to intermediate conjectures (e.g. to linear triangularizability, and to the "$JH$ nilpotent $\Rightarrow$ tame" heuristic).
 - **Noncommutative route.** Following Belov-Kanel–Kontsevich, work on automorphisms of the Weyl algebra, the "$\mathrm{Aut}(A_n) \cong \mathrm{Aut}(P_n)$" (Poisson) conjecture, and quantization-based approaches. Kontsevich's proposed canonical correspondence remains unfinished. *(frontier — verify)*
 - **Tropical and valuation methods** for $n=2$, extending Moh's degree bound via key polynomials and valuations centred at infinity; incremental degree improvements are reported but no published bound has displaced $d \le 100$ as the standard citation. *(frontier — verify)*
 - **Perennial false proofs.** Multiple preprints claiming a full proof appear annually; none has survived refereeing. Treat any such claim as unverified until published with independent confirmation.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhou et al. (2026) on *Plane Constraint Network Reduction A; Merge-Locking Theorem for Plane Polynomial Maps Constraint Network Reduction of the Jacobian Conjecture in Dimension Two* ([DOI](https://doi.org/10.5281/zenodo.21612883)); and Zhou et al. (2026) on *Plane Constraint Network Reduction C; Toric Boundary Obstructions and the GKZ Path to the Combinatorial Core of the Two-Dimensional Jacobian Conjecture* ([DOI](https://doi.org/10.5281/zenodo.21615887)).
 
 ## 8. Future Work
 
@@ -134,10 +137,12 @@ Every known proof of a case proceeds by classifying the possible $A$ (or $H$) up
 - **[SOTA]** M. de Bondt, A. van den Essen. *A reduction of the Jacobian conjecture to the symmetric case.* Proceedings of the AMS **133** (2005), 2201–2205. [DOI](https://doi.org/10.1090/s0002-9939-05-07570-2)
 - **[SOTA]** Y. Tsuchimoto. *Endomorphisms of Weyl algebra and $p$-curvatures.* Osaka Journal of Mathematics **42** (2005), 435–452.
 - **[SOTA]** A. Belov-Kanel, M. Kontsevich. *The Jacobian conjecture is stably equivalent to the Dixmier conjecture.* Moscow Mathematical Journal **7** (2007), 209–218. [DOI](https://doi.org/10.17323/1609-4514-2007-7-2-209-218)
-- **[SOTA]** W. Zhao. *A vanishing conjecture on differential operators with constant coefficients.* Acta Mathematica Vietnamica **32** (2007), 259–286.
+- **[SOTA]** W. Zhao. *A vanishing conjecture on differential operators with constant coefficients.* Acta Mathematica Vietnamica **32** (2007), 259–286. [arXiv:0704.1691](https://arxiv.org/abs/0704.1691)
 - I. Shestakov, U. Umirbaev. *The tame and the wild automorphisms of polynomial rings in three variables.* Journal of the AMS **17** (2004), 197–227. [DOI](https://doi.org/10.1090/s0894-0347-03-00440-5)
 - S. Smale. *Mathematical problems for the next century.* The Mathematical Intelligencer **20** (1998), 7–15. [DOI](https://doi.org/10.1007/bf03025291)
-- **[Survey / Book]** A. van den Essen, S. Kuroda, A. J. Crachiola. *Polynomial Automorphisms and the Jacobian Conjecture: New Results from the Beginning of the 21st Century.* Frontiers in Mathematics, Birkhäuser, 2021.
+- **[Survey / Book]** A. van den Essen, S. Kuroda, A. J. Crachiola. *Polynomial Automorphisms and the Jacobian Conjecture: New Results from the Beginning of the 21st Century.* Frontiers in Mathematics, Birkhäuser, 2021. [DOI](https://doi.org/10.1007/978-3-030-60535-3)
+- **[SOTA]** Changzheng Zhou, ZIQING zhou. *Plane Constraint Network Reduction A; Merge-Locking Theorem for Plane Polynomial Maps Constraint Network Reduction of the Jacobian Conjecture in Dimension Two.* 2026. — [DOI](https://doi.org/10.5281/zenodo.21612883)
+- **[SOTA]** Changzheng Zhou, ZIQING zhou. *Plane Constraint Network Reduction C; Toric Boundary Obstructions and the GKZ Path to the Combinatorial Core of the Two-Dimensional Jacobian Conjecture.* 2026. — [DOI](https://doi.org/10.5281/zenodo.21615887)
 
 ## 10. Worked Example / Concrete Special Case
 

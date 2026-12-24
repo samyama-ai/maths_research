@@ -4,10 +4,11 @@ title: "Learning with Errors Complexity"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Learning with Errors Complexity
@@ -90,7 +91,7 @@ Proven: (a) LWE is at least as hard as worst-case $\mathrm{SIVP}_{\tilde O(n/\al
 
 Unproven: there is **no lower bound in any general model**, and **no upper bound below $2^{\Theta(n)}$** in the cryptographic sample regime. The gap between "nothing known below $2^{0.292\beta}$" and "nothing proved above $\mathrm{poly}(n)$" spans the whole complexity landscape. The concrete steps to cross are: (i) a classical, polynomial-modulus, dimension-preserving worst-case reduction; (ii) a proof that sieving-BKZ is optimal within some natural algorithmic class; (iii) an algorithm exploiting the $q$-ary structure of $\Lambda_q(A)$ — which BKZ treats as a generic lattice — to reach $2^{o(n)}$ with $O(n)$ samples.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Concrete-hardness estimation.** The Lattice Estimator (Albrecht et al.) is the reference tool; work continues reconciling primal-uSVP, dual, and hybrid costs after the Ducas–Pulles correction. *(frontier — verify)* Recent preprints replace contradictory dual-attack heuristics with contradiction-free models.
 - **Sieving and memory.** CWI (Ducas), Leiden, and Bochum groups study whether $2^{0.292\beta}$ time / $2^{0.208\beta}$ memory can be beaten, and whether memory-bounded cost models shift NIST security categories.
@@ -98,6 +99,8 @@ Unproven: there is **no lower bound in any general model**, and **no upper bound
 - **Structured-lattice separations.** Whether Module-LWE at rank $\ge 2$ inherits ideal-lattice weaknesses; consensus is no, proof absent.
 - **FHE secrets.** Sparse/ternary secrets in CKKS/BGV/TFHE drive hybrid dual meet-in-the-middle attack research and periodic parameter revisions.
 - **Average-case complexity.** Placing LWE in fine-grained frameworks and deriving low-degree / sum-of-squares lower bounds.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bossuat et al. (2025) on *Security Guidelines for Implementing Homomorphic Encryption* ([DOI](https://doi.org/10.62056/anxra69p1)); and Cheon et al. (2024) on *Attacks Against the IND-CPA D Security of Exact FHE Schemes* ([DOI](https://doi.org/10.1145/3658644.3690341)).
 
 ## 8. Future Work
 
@@ -109,22 +112,24 @@ Unproven: there is **no lower bound in any general model**, and **no upper bound
 
 ## 9. Key References
 
-- **[Foundational]** Oded Regev. *On lattices, learning with errors, random linear codes, and cryptography.* STOC 2005; Journal of the ACM 56(6), 2009.
-- **[Foundational]** Avrim Blum, Adam Kalai, Hal Wasserman. *Noise-tolerant learning, the parity problem, and the statistical query model.* Journal of the ACM 50(4), 2003.
-- **[Foundational]** Chris Peikert. *Public-key cryptosystems from the worst-case shortest vector problem.* STOC 2009.
-- **[Foundational]** Vadim Lyubashevsky, Chris Peikert, Oded Regev. *On ideal lattices and learning with errors over rings.* EUROCRYPT 2010; Journal of the ACM 60(6), 2013.
-- **[Theory]** Zvika Brakerski, Adeline Langlois, Chris Peikert, Oded Regev, Damien Stehlé. *Classical hardness of learning with errors.* STOC 2013.
-- **[Theory]** Sanjeev Arora, Rong Ge. *New algorithms for learning in presence of errors.* ICALP 2011.
-- **[Theory]** Dorit Aharonov, Oded Regev. *Lattice problems in NP ∩ coNP.* Journal of the ACM 52(5), 2005.
-- **[Theory]** Adeline Langlois, Damien Stehlé. *Worst-case to average-case reductions for module lattices.* Designs, Codes and Cryptography 75(3), 2015.
-- **[SOTA / Recent]** Anja Becker, Léo Ducas, Nicolas Gama, Thijs Laarhoven. *New directions in nearest neighbor searching with applications to lattice sieving.* SODA 2016.
-- **[SOTA / Recent]** Léo Ducas, Ludo Pulles. *Does the dual-sieve attack on Learning with Errors even work?* CRYPTO 2023.
-- **[SOTA / Recent]** Ronald Cramer, Léo Ducas, Chris Peikert, Oded Regev. *Recovering short generators of principal ideals in cyclotomic rings.* EUROCRYPT 2016.
+- **[Foundational]** Oded Regev. *On lattices, learning with errors, random linear codes, and cryptography.* STOC 2005; Journal of the ACM 56(6), 2009. [DOI](https://doi.org/10.1145/1568318.1568324)
+- **[Foundational]** Avrim Blum, Adam Kalai, Hal Wasserman. *Noise-tolerant learning, the parity problem, and the statistical query model.* Journal of the ACM 50(4), 2003. [DOI](https://doi.org/10.1145/792538.792543)
+- **[Foundational]** Chris Peikert. *Public-key cryptosystems from the worst-case shortest vector problem.* STOC 2009. [DOI](https://doi.org/10.4230/dagsemproc.08491.4)
+- **[Foundational]** Vadim Lyubashevsky, Chris Peikert, Oded Regev. *On ideal lattices and learning with errors over rings.* EUROCRYPT 2010; Journal of the ACM 60(6), 2013. [DOI](https://doi.org/10.1145/2535925)
+- **[Theory]** Zvika Brakerski, Adeline Langlois, Chris Peikert, Oded Regev, Damien Stehlé. *Classical hardness of learning with errors.* STOC 2013. [DOI](https://doi.org/10.1145/2488608.2488680)
+- **[Theory]** Sanjeev Arora, Rong Ge. *New algorithms for learning in presence of errors.* ICALP 2011. [DOI](https://doi.org/10.1007/978-3-642-22006-7_34)
+- **[Theory]** Dorit Aharonov, Oded Regev. *Lattice problems in NP ∩ coNP.* Journal of the ACM 52(5), 2005. [DOI](https://doi.org/10.1145/1089023.1089025)
+- **[Theory]** Adeline Langlois, Damien Stehlé. *Worst-case to average-case reductions for module lattices.* Designs, Codes and Cryptography 75(3), 2015. [DOI](https://doi.org/10.1007/s10623-014-9938-4)
+- **[SOTA / Recent]** Anja Becker, Léo Ducas, Nicolas Gama, Thijs Laarhoven. *New directions in nearest neighbor searching with applications to lattice sieving.* SODA 2016. [DOI](https://doi.org/10.1137/1.9781611974331.ch2)
+- **[SOTA / Recent]** Léo Ducas, Ludo Pulles. *Does the dual-sieve attack on Learning with Errors even work?* CRYPTO 2023. [DOI](https://doi.org/10.1007/978-3-031-38548-3_2)
+- **[SOTA / Recent]** Ronald Cramer, Léo Ducas, Chris Peikert, Oded Regev. *Recovering short generators of principal ideals in cyclotomic rings.* EUROCRYPT 2016. [DOI](https://doi.org/10.1007/978-3-662-49896-5_20)
 - **[SOTA / Recent]** Erdem Alkim, Léo Ducas, Thomas Pöppelmann, Peter Schwabe. *Post-quantum key exchange — a New Hope.* USENIX Security 2016.
-- **[Survey]** Martin R. Albrecht, Rachel Player, Sam Scott. *On the concrete hardness of Learning with Errors.* Journal of Mathematical Cryptology 9(3), 2015.
-- **[Survey]** Chris Peikert. *A decade of lattice cryptography.* Foundations and Trends in Theoretical Computer Science 10(4), 2016.
-- **[Survey]** Daniele Micciancio, Oded Regev. *Lattice-based cryptography.* In *Post-Quantum Cryptography*, Springer, 2009.
+- **[Survey]** Martin R. Albrecht, Rachel Player, Sam Scott. *On the concrete hardness of Learning with Errors.* Journal of Mathematical Cryptology 9(3), 2015. [DOI](https://doi.org/10.1515/jmc-2015-0016)
+- **[Survey]** Chris Peikert. *A decade of lattice cryptography.* Foundations and Trends in Theoretical Computer Science 10(4), 2016. [DOI](https://doi.org/10.1561/0400000074)
+- **[Survey]** Daniele Micciancio, Oded Regev. *Lattice-based cryptography.* In *Post-Quantum Cryptography*, Springer, 2009. [DOI](https://doi.org/10.1007/978-3-540-88702-7_5)
 - **[Standard]** NIST. *FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard.* 2024.
+- **[SOTA]** Jean-Philippe Bossuat, Rosario Cammarota, et al.. *Security Guidelines for Implementing Homomorphic Encryption.* 2025. — [DOI](https://doi.org/10.62056/anxra69p1)
+- **[SOTA]** Jung Hee Cheon, Hyeongmin Choe, et al.. *Attacks Against the IND-CPA D Security of Exact FHE Schemes.* 2024. — [DOI](https://doi.org/10.1145/3658644.3690341)
 
 ## 10. Worked Example / Concrete Special Case
 

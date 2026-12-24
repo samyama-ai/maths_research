@@ -4,10 +4,11 @@ title: "Mixing Time of the Glauber Dynamics for the Ising Model"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Mixing Time of the Glauber Dynamics for the Ising Model
@@ -84,13 +85,15 @@ Three explicit boundaries.
 2. **From "$t_{\mathrm{mix}}\le L^c$ for some $c$" to "$t_{\mathrm{mix}}=L^{z+o(1)}$"** at $\beta_c$ in $d=2$: no lower bound better than $L^{2}$ (times logarithms) is proven, and no upper bound with an identified exponent. Even $c$ in Lubetzky–Sly is not extracted.
 3. **From quasi-polynomial $L^{O(\log L)}$ to polynomial $L^{O(1)}$** for the plus-boundary low-temperature $2$D model, at all $\beta>\beta_c$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **High-dimensional expander / localization program** (Anari, Liu, Oveis Gharan; Chen, Liu, Vigoda; Chen–Eldan; Koehler): pushing spectral independence and stochastic localization to non-product and continuous settings, and to $O(n\log n)$ under weaker-than-uniqueness conditions. *(frontier — verify)* Efforts to certify spectral independence directly from lattice correlation decay rather than tree recursions.
 - **Critical dynamics** (Gheissari, Lubetzky, and collaborators): mixing of critical FK-Ising and Swendsen–Wang; extending polynomial bounds to arbitrary boundary conditions and to the $3$D critical point.
 - **Information percolation** (Lubetzky–Sly and successors): cutoff for Ising with random external fields, on random graphs, and in the presence of disorder.
 - **Random-graph Ising:** critical mixing on Erdős–Rényi and random regular graphs near the Bethe threshold; interplay with the replica-symmetric/reconstruction picture.
 - **Institutions:** Courant (NYU), UC Berkeley/Simons, Weizmann, Georgia Tech, Bocconi/Roma Tre (Martinelli school), Cambridge/IHES.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2025) on *Rapid Mixing at the Uniqueness Threshold* ([DOI](https://doi.org/10.1145/3717823.3718260)); and Bauerschmidt et al. (2024) on *Stochastic dynamics and the Polchinski equation: An introduction* ([DOI](https://doi.org/10.1214/24-ps27)).
 
 ## 8. Future Work
 
@@ -102,24 +105,26 @@ Three explicit boundaries.
 
 ## 9. Key References
 
-- **[Foundational]** R. J. Glauber. *Time-Dependent Statistics of the Ising Model.* Journal of Mathematical Physics 4 (1963), 294–307.
+- **[Foundational]** R. J. Glauber. *Time-Dependent Statistics of the Ising Model.* Journal of Mathematical Physics 4 (1963), 294–307. [DOI](https://doi.org/10.1063/1.1703954)
 - **[Foundational]** F. Martinelli, E. Olivieri. *Approach to Equilibrium of Glauber Dynamics in the One Phase Region I & II.* Communications in Mathematical Physics 161 (1994), 447–486 and 487–514.
-- **[Survey]** F. Martinelli. *Lectures on Glauber Dynamics for Discrete Spin Models.* Lectures on Probability Theory and Statistics (Saint-Flour 1997), Lecture Notes in Mathematics 1717, Springer, 1999.
-- **[Survey]** D. A. Levin, Y. Peres, E. L. Wilmer. *Markov Chains and Mixing Times*, 2nd edition. American Mathematical Society, 2017.
-- **[SOTA]** E. Lubetzky, A. Sly. *Cutoff for the Ising model on the lattice.* Inventiones Mathematicae 191 (2013), 719–755.
-- **[SOTA]** E. Lubetzky, A. Sly. *Information percolation and cutoff for the stochastic Ising model.* Journal of the AMS 29 (2016), 729–774.
-- **[SOTA]** E. Lubetzky, A. Sly. *Critical Ising on the square lattice mixes in polynomial time.* Communications in Mathematical Physics 313 (2012), 815–836.
-- **[SOTA]** E. Mossel, A. Sly. *Exact thresholds for Ising–Gibbs samplers on general graphs.* Annals of Probability 41 (2013), 294–328.
-- **[SOTA / Recent]** Z. Chen, K. Liu, E. Vigoda. *Optimal mixing of Glauber dynamics: entropy factorization via high-dimensional expansion.* STOC 2021, 1537–1550.
-- **[SOTA / Recent]** N. Anari, K. Liu, S. Oveis Gharan. *Spectral independence in high-dimensional expanders and applications to the hardcore model.* FOCS 2020.
-- **[SOTA / Recent]** R. Eldan, F. Koehler, O. Zeitouni. *A spectral condition for spectral gap: fast mixing in high-temperature Ising models.* Probability Theory and Related Fields 182 (2022), 1035–1051.
+- **[Survey]** F. Martinelli. *Lectures on Glauber Dynamics for Discrete Spin Models.* Lectures on Probability Theory and Statistics (Saint-Flour 1997), Lecture Notes in Mathematics 1717, Springer, 1999. [DOI](https://doi.org/10.1007/978-3-540-48115-7_2)
+- **[Survey]** D. A. Levin, Y. Peres, E. L. Wilmer. *Markov Chains and Mixing Times*, 2nd edition. American Mathematical Society, 2017. [DOI](https://doi.org/10.1090/mbk/107)
+- **[SOTA]** E. Lubetzky, A. Sly. *Cutoff for the Ising model on the lattice.* Inventiones Mathematicae 191 (2013), 719–755. [DOI](https://doi.org/10.1007/s00222-012-0404-5)
+- **[SOTA]** E. Lubetzky, A. Sly. *Information percolation and cutoff for the stochastic Ising model.* Journal of the AMS 29 (2016), 729–774. [DOI](https://doi.org/10.1090/jams/841)
+- **[SOTA]** E. Lubetzky, A. Sly. *Critical Ising on the square lattice mixes in polynomial time.* Communications in Mathematical Physics 313 (2012), 815–836. [DOI](https://doi.org/10.1007/s00220-012-1460-9)
+- **[SOTA]** E. Mossel, A. Sly. *Exact thresholds for Ising–Gibbs samplers on general graphs.* Annals of Probability 41 (2013), 294–328. [DOI](https://doi.org/10.1214/11-aop737)
+- **[SOTA / Recent]** Z. Chen, K. Liu, E. Vigoda. *Optimal mixing of Glauber dynamics: entropy factorization via high-dimensional expansion.* STOC 2021, 1537–1550. [DOI](https://doi.org/10.1145/3406325.3451035)
+- **[SOTA / Recent]** N. Anari, K. Liu, S. Oveis Gharan. *Spectral independence in high-dimensional expanders and applications to the hardcore model.* FOCS 2020. [DOI](https://doi.org/10.1137/20m1367696)
+- **[SOTA / Recent]** R. Eldan, F. Koehler, O. Zeitouni. *A spectral condition for spectral gap: fast mixing in high-temperature Ising models.* Probability Theory and Related Fields 182 (2022), 1035–1051. [DOI](https://doi.org/10.1007/s00440-021-01085-x)
 - **[SOTA / Recent]** Y. Chen, R. Eldan. *Localization schemes: A framework for proving mixing bounds for Markov chains.* FOCS 2022.
-- **[Foundational]** D. A. Levin, M. J. Łuczak, Y. Peres. *Glauber dynamics for the mean-field Ising model: cut-off, critical power law, and metastability.* Probability Theory and Related Fields 146 (2010), 223–265.
-- **[Foundational]** J. Ding, E. Lubetzky, Y. Peres. *The mixing time evolution of Glauber dynamics for the mean-field Ising model.* Communications in Mathematical Physics 289 (2009), 725–764.
-- **[SOTA]** E. Lubetzky, F. Martinelli, A. Sly, F. L. Toninelli. *Quasi-polynomial mixing of the 2D stochastic Ising model with "plus" boundary up to criticality.* Journal of the European Mathematical Society 15 (2013), 339–386.
-- **[SOTA]** R. Gheissari, E. Lubetzky. *Mixing times of critical two-dimensional Potts models.* Communications on Pure and Applied Mathematics 71 (2018), 994–1046.
-- **[Foundational]** M. Jerrum, A. Sinclair. *Polynomial-time approximation algorithms for the Ising model.* SIAM Journal on Computing 22 (1993), 1087–1116.
-- **[Computational]** M. P. Nightingale, H. W. J. Blöte. *Monte Carlo computation of correlation times of independent relaxation modes at criticality.* Physical Review B 62 (2000), 1089–1101.
+- **[Foundational]** D. A. Levin, M. J. Łuczak, Y. Peres. *Glauber dynamics for the mean-field Ising model: cut-off, critical power law, and metastability.* Probability Theory and Related Fields 146 (2010), 223–265. [DOI](https://doi.org/10.1007/s00440-008-0189-z)
+- **[Foundational]** J. Ding, E. Lubetzky, Y. Peres. *The mixing time evolution of Glauber dynamics for the mean-field Ising model.* Communications in Mathematical Physics 289 (2009), 725–764. [DOI](https://doi.org/10.1007/s00220-009-0781-9)
+- **[SOTA]** E. Lubetzky, F. Martinelli, A. Sly, F. L. Toninelli. *Quasi-polynomial mixing of the 2D stochastic Ising model with "plus" boundary up to criticality.* Journal of the European Mathematical Society 15 (2013), 339–386. [DOI](https://doi.org/10.4171/jems/363)
+- **[SOTA]** R. Gheissari, E. Lubetzky. *Mixing times of critical two-dimensional Potts models.* Communications on Pure and Applied Mathematics 71 (2018), 994–1046. [DOI](https://doi.org/10.1002/cpa.21718)
+- **[Foundational]** M. Jerrum, A. Sinclair. *Polynomial-time approximation algorithms for the Ising model.* SIAM Journal on Computing 22 (1993), 1087–1116. [DOI](https://doi.org/10.1137/0222066)
+- **[Computational]** M. P. Nightingale, H. W. J. Blöte. *Monte Carlo computation of correlation times of independent relaxation modes at criticality.* Physical Review B 62 (2000), 1089–1101. [DOI](https://doi.org/10.1103/physrevb.62.1089)
+- **[SOTA]** Xiaoyu Chen, Zongchen Chen, et al.. *Rapid Mixing at the Uniqueness Threshold.* 2025. — [DOI](https://doi.org/10.1145/3717823.3718260)
+- **[SOTA]** Roland Bauerschmidt, Thierry Bodineau, Benoit Dagallier. *Stochastic dynamics and the Polchinski equation: An introduction.* 2024. — [DOI](https://doi.org/10.1214/24-ps27)
 
 ## 10. Worked Example / Concrete Special Case
 

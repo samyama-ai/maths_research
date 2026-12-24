@@ -4,10 +4,11 @@ title: "Auslander-Reiten Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Auslander-Reiten Conjecture
@@ -75,13 +76,15 @@ To resolve the conjecture, one must either:
 1. Discover a new homological invariant that forces modules with vanishing self-extensions over arbitrary algebras to have finite projective dimension (thereby bridging the gap).
 2. Construct a counterexample: an algebra with pathological ideal structure and an infinite-dimensional, fractal-like module $M$ where the syzygies perfectly align to systematically annihilate all self-extensions, yet $M$ is not projective.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Active research primarily takes place in the realm of derived categories and higher homological algebra. Key institutions including the University of Bielefeld, Nagoya University, and representations theorists across the UK and Germany are aggressively studying the conjecture.
 
 Recent techniques heavily utilize **silting theory** and **$A_\infty$-algebras**. By mapping the conjecture to the singularity category $D_{sg}(\Lambda)$, researchers are attempting to prove that the only objects $X \in D_{sg}(\Lambda)$ satisfying $\text{Hom}_{D_{sg}}(X, X[i]) = 0$ for all $i > 0$ are isomorphic to the zero object.
 
 A prominent line of attack involves applying Bridgeland stability conditions on the derived categories of Artin algebras to classify rigid modules *(frontier — verify)*. If stability spaces can rule out infinite-dimensional rigid objects in the singularity category, the conjecture holds.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ghosh et al. (2026) on *Auslander-Reiten conjecture for modules whose (self) dual has finite complete intersection dimension* ([DOI](https://doi.org/10.1080/00927872.2026.2633268)); and Esentepe (2025) on *Auslander–Reiten annihilators* ([DOI](https://doi.org/10.1007/s13348-025-00482-y)).
 
 ## 8. Future Work
 
@@ -96,7 +99,9 @@ Leading researchers suggest the following pathways:
 - **[Foundational]** M. Auslander, S. Ding, and Ø. Solberg. *Liftings and weak liftings of modules*. Journal of Algebra, Vol. 156, 1993. [DOI](https://doi.org/10.1006/jabr.1993.1076)
 - **[SOTA / Recent]** L. L. Avramov and R.-O. Buchweitz. *Support varieties and cohomology over complete intersections*. Inventiones mathematicae, Vol. 142, 2000. [DOI](https://doi.org/10.1007/s002220000090)
 - **[SOTA / Recent]** T. Araya. *The Auslander-Reiten conjecture for Gorenstein rings*. Proceedings of the American Mathematical Society, Vol. 137, 2009. [DOI](https://doi.org/10.1090/s0002-9939-08-09757-8)
-- **[Survey]** C. Huneke and G. Leuschke. *Two theorems about maximal Cohen-Macaulay modules*. Mathematische Annalen, Vol. 331, 2004.
+- **[Survey]** C. Huneke and G. Leuschke. *Two theorems about maximal Cohen-Macaulay modules*. Mathematische Annalen, Vol. 331, 2004. [DOI](https://doi.org/10.1007/s00208-002-0343-3)
+- **[SOTA]** Dipankar Ghosh, Mouma Samanta. *Auslander-Reiten conjecture for modules whose (self) dual has finite complete intersection dimension.* 2026. — [DOI](https://doi.org/10.1080/00927872.2026.2633268)
+- **[SOTA]** Özgür Esentepe. *Auslander–Reiten annihilators.* 2025. — [DOI](https://doi.org/10.1007/s13348-025-00482-y)
 
 ## 10. Worked Example / Concrete Special Case
 

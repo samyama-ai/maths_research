@@ -4,10 +4,11 @@ title: "Decidability of Theory of Free Groups"
 topic: 08-logic-set-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Decidability of Theory of Free Groups
@@ -88,8 +89,8 @@ Leading figures in geometric group theory outline several explicit pathways for 
 
 - **[Foundational]** A. Tarski. *Arithmetical Classes and Types of Mathematical Systems.* Bulletin of the American Mathematical Society, 1946.
 - **[Foundational]** G. S. Makanin. *Equations in a free group.* Izvestiya Akademii Nauk SSSR Seriya Matematicheskaya, 1982.
-- **[SOTA / Recent]** Z. Sela. *Diophantine geometry over groups. VI. The elementary theory of a free group.* Geometric and Functional Analysis (GAFA), 2006. 
-- **[SOTA / Recent]** O. Kharlampovich, A. Myasnikov. *Elementary theory of free non-abelian groups.* Journal of Algebra, 2006.
+- **[SOTA / Recent]** Z. Sela. *Diophantine geometry over groups. VI. The elementary theory of a free group.* Geometric and Functional Analysis (GAFA), 2006.
+- **[SOTA / Recent]** O. Kharlampovich, A. Myasnikov. *Elementary theory of free non-abelian groups.* Journal of Algebra, 2006. [DOI](https://doi.org/10.1016/j.jalgebra.2006.03.033)
 - **[Survey]** B. Baumslag, A. Myasnikov, V. Remeslennikov. *Algebraic geometry over groups I. Algebraic sets and ideal theory.* Journal of Algebra, 1999.
 
 ## 10. Worked Example / Concrete Special Case

@@ -4,10 +4,11 @@ title: "Faber Intersection-Theoretic Conjecture"
 topic: 03-geometry
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Faber Intersection-Theoretic Conjecture
@@ -114,7 +115,7 @@ Leading mathematicians have outlined several long-term strategies to complete th
 - **[SOTA / Recent]** Petersen, Dan, and Tommasi, Orsola. *The Gorenstein conjecture fails for the tautological ring of $\overline{\mathcal{M}}_{2,n}$.* Inventiones Mathematicae, 196(1), 139–161, 2014. [DOI](https://doi.org/10.1007/s00222-013-0466-z)
 - **[SOTA / Recent]** Pandharipande, Rahul, and Pixton, Aaron. *Relations in the tautological ring of the moduli space of curves.* Journal of the American Mathematical Society, 26(1), 263–308, 2013.
 - **[SOTA / Recent]** Pandharipande, Rahul, Pixton, Aaron, and Zvonkine, Dimitri. *Relations on $\overline{\mathcal{M}}_{g,n}$ via 3-spin structures.* Journal of the American Mathematical Society, 28(1), 279–309, 2015.
-- **[Survey]** Pandharipande, Rahul. *A calculus for the moduli space of curves.* Algebraic Geometry: Salt Lake City 2015, Proc. Sympos. Pure Math., 97, Part 1, 459–487, 2018.
+- **[Survey]** Pandharipande, Rahul. *A calculus for the moduli space of curves.* Algebraic Geometry: Salt Lake City 2015, Proc. Sympos. Pure Math., 97, Part 1, 459–487, 2018. [DOI](https://doi.org/10.1090/pspum/097.1/16)
 
 ## 10. Worked Example / Concrete Special Case
 

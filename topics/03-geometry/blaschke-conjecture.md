@@ -4,10 +4,11 @@ title: "Blaschke Conjecture on Wiedersehen Manifolds"
 topic: 03-geometry
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Blaschke Conjecture on Wiedersehen Manifolds
@@ -99,13 +100,15 @@ is complete. The gap is exactly the two missing links for $k = 2, 4, 8$:
 
 Either alone is insufficient; both together close the conjecture. A weaker but still open intermediate step is the **topological Blaschke conjecture**: $M$ is diffeomorphic to its model.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Münster school (Wilking and collaborators).** The Radeschi–Wilking method — averaging over the geodesic flow and exploiting the $S^1$-action on the space of geodesics — is the most active line. Its natural next target is the Besse/Blaschke structure on $\mathbb{CP}^n$-type manifolds, where the space of geodesics is a symplectic orbifold. *(frontier — verify)*
 - **Radeschi (Notre Dame / Torino) and singular Riemannian foliation techniques.** The cut-locus submersions $\Sigma_p$ are singular Riemannian foliations of round spheres; classification results for such foliations by round spheres could force the Hopf model. *(frontier — verify)*
 - **Integrable-systems approach (Kiyohara, Okayama).** Explicit constructions of manifolds with completely integrable geodesic flow and closed geodesics on $\mathbb{CP}^n$-type spaces sharpen where a counterexample could live: none of the known families is Blaschke, which is evidence *for* the conjecture.
 - **Symplectic/contact reformulation.** The space of oriented geodesics of a Blaschke manifold is a smooth closed symplectic manifold; rigidity statements for its Hamiltonian $S^1$-actions (Gromov-type or Delzant-type) are being tested as substitutes for the missing volume identity. *(frontier — verify)*
 - **4-dimensional case.** Combining Seiberg–Witten/gauge-theoretic rigidity for $\mathbb{CP}^2$ with the Blaschke condition is a concrete, low-dimensional target where the topology is already fixed.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Allais (2026) on *Morse estimates for translated points on unit tangent bundles* ([DOI](https://doi.org/10.5802/aif.3732)).
 
 ## 8. Future Work
 
@@ -118,18 +121,19 @@ Either alone is insufficient; both together close the conjecture. A weaker but s
 ## 9. Key References
 
 - **[Foundational]** Blaschke, W. *Vorlesungen über Differentialgeometrie und geometrische Grundlagen von Einsteins Relativitätstheorie I.* Springer, Berlin, 1921.
-- **[Foundational]** Bott, R. *On manifolds all of whose geodesics are closed.* Annals of Mathematics **60** (1954), 375–382.
+- **[Foundational]** Bott, R. *On manifolds all of whose geodesics are closed.* Annals of Mathematics **60** (1954), 375–382. [DOI](https://doi.org/10.2307/1969839)
 - **[Foundational]** Samelson, H. *On manifolds with many closed geodesics.* Portugaliae Mathematica **22** (1963), 193–196.
 - **[Foundational]** Green, L. W. *Auf Wiedersehensflächen.* Annals of Mathematics **78** (1963), 289–299.
-- **[Foundational]** Weinstein, A. *On the volume of manifolds all of whose geodesics are closed.* Journal of Differential Geometry **9** (1974), 513–517.
-- **[Survey]** Besse, A. L. *Manifolds all of whose Geodesics are Closed.* Ergebnisse der Mathematik und ihrer Grenzgebiete **93**, Springer, 1978. (Includes Kazdan's Appendix E, *An inequality arising in geometry*.)
+- **[Foundational]** Weinstein, A. *On the volume of manifolds all of whose geodesics are closed.* Journal of Differential Geometry **9** (1974), 513–517. [DOI](https://doi.org/10.4310/jdg/1214432547)
+- **[Survey]** Besse, A. L. *Manifolds all of whose Geodesics are Closed.* Ergebnisse der Mathematik und ihrer Grenzgebiete **93**, Springer, 1978. (Includes Kazdan's Appendix E, *An inequality arising in geometry*.). [DOI](https://doi.org/10.1007/978-3-642-61876-5)
 - **[Foundational]** Yang, C. T. *Odd-dimensional Wiedersehen manifolds and the Blaschke conjecture.* Journal of Differential Geometry, 1980.
-- **[SOTA]** Gluck, H., Warner, F. *Great circle fibrations of the three-sphere.* Duke Mathematical Journal **50** (1983), 107–132.
-- **[SOTA]** Yang, C. T. *Smooth great circle fibrations and an application to the topological Blaschke conjecture.* Transactions of the American Mathematical Society **320** (1990), 507–524.
+- **[SOTA]** Gluck, H., Warner, F. *Great circle fibrations of the three-sphere.* Duke Mathematical Journal **50** (1983), 107–132. [DOI](https://doi.org/10.1215/s0012-7094-83-05003-2)
+- **[SOTA]** Yang, C. T. *Smooth great circle fibrations and an application to the topological Blaschke conjecture.* Transactions of the American Mathematical Society **320** (1990), 507–524. [DOI](https://doi.org/10.1090/s0002-9947-1990-1028766-9)
 - **[SOTA]** Reznikov, A. *The weak Blaschke conjecture for $\mathbb{CP}^n$.* Inventiones Mathematicae **117** (1994), 447–454.
-- **[SOTA]** Kiyohara, K. *Two classes of Riemannian manifolds whose geodesic flows are integrable.* Memoirs of the American Mathematical Society **130** (1997), no. 619.
-- **[SOTA / Recent]** Radeschi, M., Wilking, B. *On the Berger conjecture for manifolds all of whose geodesics are closed.* Inventiones Mathematicae **210** (2017), 911–962.
-- **[Survey]** Cheeger, J., Ebin, D. G. *Comparison Theorems in Riemannian Geometry.* North-Holland, 1975; reprinted AMS Chelsea, 2008. (Cut locus, Jacobi field, and volume comparison background.)
+- **[SOTA]** Kiyohara, K. *Two classes of Riemannian manifolds whose geodesic flows are integrable.* Memoirs of the American Mathematical Society **130** (1997), no. 619. [DOI](https://doi.org/10.1090/memo/0619)
+- **[SOTA / Recent]** Radeschi, M., Wilking, B. *On the Berger conjecture for manifolds all of whose geodesics are closed.* Inventiones Mathematicae **210** (2017), 911–962. [DOI](https://doi.org/10.1007/s00222-017-0742-4)
+- **[Survey]** Cheeger, J., Ebin, D. G. *Comparison Theorems in Riemannian Geometry.* North-Holland, 1975; reprinted AMS Chelsea, 2008. (Cut locus, Jacobi field, and volume comparison background.). [DOI](https://doi.org/10.1090/chel/365)
+- **[SOTA]** Simon Allais. *Morse estimates for translated points on unit tangent bundles.* 2026. — [DOI](https://doi.org/10.5802/aif.3732)
 
 ## 10. Worked Example / Concrete Special Case
 

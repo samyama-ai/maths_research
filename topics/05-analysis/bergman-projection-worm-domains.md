@@ -4,10 +4,11 @@ title: "Regularity of the Bergman Projection on Worm Domains"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Regularity of the Bergman Projection on Worm Domains
@@ -122,16 +123,16 @@ $$s^\ast_\beta = \frac{\pi}{2\beta-\pi}\quad\text{and is }s^\ast_\beta\text{ a f
 - **[Foundational]** S. Bell. *Biholomorphic mappings and the $\bar\partial$-problem.* Ann. of Math. 114 (1981), 103–113.
 - **[Foundational]** D. Barrett. *Behavior of the Bergman projection on the Diederich–Fornæss worm.* Acta Math. 168 (1992), 1–10.
 - **[Foundational]** M. Christ. *Global $C^\infty$ irregularity of the $\bar\partial$-Neumann problem for worm domains.* J. Amer. Math. Soc. 9 (1996), 1171–1185.
-- **[Foundational]** C. O. Kiselman. *A study of the Bergman projection in certain Hartogs domains.* Proc. Sympos. Pure Math. 52, Part 3, Amer. Math. Soc., 1991, 219–231.
-- **[Structural]** H. Boas, E. Straube. *Equivalence of regularity for the Bergman projection and the $\bar\partial$-Neumann operator.* Manuscripta Math. 67 (1990), 25–33.
+- **[Foundational]** C. O. Kiselman. *A study of the Bergman projection in certain Hartogs domains.* Proc. Sympos. Pure Math. 52, Part 3, Amer. Math. Soc., 1991, 219–231. [DOI](https://doi.org/10.1090/pspum/052.3/1128596)
+- **[Structural]** H. Boas, E. Straube. *Equivalence of regularity for the Bergman projection and the $\bar\partial$-Neumann operator.* Manuscripta Math. 67 (1990), 25–33. [DOI](https://doi.org/10.1007/bf02568420)
 - **[Structural]** H. Boas, E. Straube. *Sobolev estimates for the $\bar\partial$-Neumann operator on domains in $\mathbb{C}^n$ admitting a defining function that is plurisubharmonic on the boundary.* Math. Z. 206 (1991), 81–88.
 - **[SOTA / Recent]** S. G. Krantz, M. M. Peloso. *The Bergman kernel and projection on non-smooth worm domains.* Houston J. Math. 34 (2008), 873–950.
-- **[SOTA / Recent]** S. G. Krantz, M. M. Peloso. *Analysis and geometry on worm domains.* J. Geom. Anal. 18 (2008), 478–510.
+- **[SOTA / Recent]** S. G. Krantz, M. M. Peloso. *Analysis and geometry on worm domains.* J. Geom. Anal. 18 (2008), 478–510. [DOI](https://doi.org/10.1007/s12220-008-9021-3)
 - **[SOTA / Recent]** D. Barrett, S. Şahutoğlu. *Irregularity of the Bergman projection on worm domains in $\mathbb{C}^n$.* Michigan Math. J. 61 (2012), 187–198.
 - **[SOTA / Recent]** S. G. Krantz, M. M. Peloso, C. Stoppato. *Bergman kernel and projection on the unbounded Diederich–Fornæss worm domain.* Ann. Sc. Norm. Super. Pisa Cl. Sci. 16 (2016), 1153–1183.
 - **[SOTA / Recent]** B. Liu. *The Diederich–Fornæss index I: for domains of non-trivial index.* Adv. Math. 353 (2019), 776–801.
 - **[Survey]** E. J. Straube. *Lectures on the $L^2$-Sobolev Theory of the $\bar\partial$-Neumann Problem.* ESI Lectures in Mathematics and Physics, EMS, 2010.
-- **[Related]** Y. E. Zeytuncu. *$L^p$ regularity of weighted Bergman projections.* Trans. Amer. Math. Soc. 365 (2013), 2959–2976.
+- **[Related]** Y. E. Zeytuncu. *$L^p$ regularity of weighted Bergman projections.* Trans. Amer. Math. Soc. 365 (2013), 2959–2976. [DOI](https://doi.org/10.1090/s0002-9947-2012-05686-8)
 
 ## 10. Worked Example / Concrete Special Case
 

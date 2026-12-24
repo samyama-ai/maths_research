@@ -4,10 +4,11 @@ title: "Erdős-Szekeres Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Erdős–Szekeres Conjecture
@@ -115,10 +116,10 @@ which is $1$ in the conjecture. Crossing it requires an argument that forces a c
 - **[Computational]** G. Szekeres and L. Peters. *Computer solution to the 17-point Erdős–Szekeres problem.* ANZIAM Journal, 48(2):151–164, 2006.
 - **[Computational]** J. D. Kalbfleisch, J. G. Kalbfleisch, R. G. Stanton. *A combinatorial problem on convex $n$-gons.* Proc. Louisiana Conference on Combinatorics, Graph Theory and Computing, pp. 180–188, 1970.
 - **[Formal verification]** F. Marić. *Fast formal proof of the Erdős–Szekeres conjecture for convex polygons with at most 6 points.* Journal of Automated Reasoning, 62:301–329, 2019.
-- **[Recent / variant]** M. J. H. Heule and M. Scheucher. *Happy ending: an empty hexagon in every set of 30 points.* TACAS 2024, LNCS 14570, Springer, 2024.
+- **[Recent / variant]** M. J. H. Heule and M. Scheucher. *Happy ending: an empty hexagon in every set of 30 points.* TACAS 2024, LNCS 14570, Springer, 2024. [DOI](https://doi.org/10.1007/978-3-031-57246-3_5)
 - **[Variant]** J. D. Horton. *Sets with no empty convex 7-gons.* Canadian Mathematical Bulletin, 26(4):482–484, 1983.
 - **[Improvement]** F. R. K. Chung and R. L. Graham. *Forced convex $n$-gons in the plane.* Discrete & Computational Geometry, 19:367–371, 1998.
-- **[Improvement]** D. Kleitman and L. Pachter. *Finding convex sets among points in the plane.* Discrete & Computational Geometry, 19:405–410, 1998.
+- **[Improvement]** D. Kleitman and L. Pachter. *Finding convex sets among points in the plane.* Discrete & Computational Geometry, 19:405–410, 1998. [DOI](https://doi.org/10.1007/pl00009358)
 
 ## 10. Worked Example / Concrete Special Case
 

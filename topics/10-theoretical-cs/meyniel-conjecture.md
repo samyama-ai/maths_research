@@ -4,10 +4,11 @@ title: "Meyniel Conjecture"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Meyniel Conjecture
@@ -100,13 +101,15 @@ Proven: $c(G) \le n\,2^{-(1-o(1))\sqrt{\log_2 n}}$. Conjectured: $c(G) = O(n^{1/
 $$\alpha^\ast = \limsup_{n\to\infty} \frac{\log \max_{|V(G)|=n} c(G)}{\log n},$$
 we know $\alpha^\ast \ge \tfrac12$ (projective planes) and $\alpha^\ast \le 1$ (trivially, and the record bound gives $\alpha^\ast \le 1$ with only a subpolynomial saving). **The entire interval $(\tfrac12, 1]$ is open.** The concrete missing step is a cop strategy whose progress per round is a constant *fraction* of the robber's remaining territory rather than a $2^{-\sqrt{\log n}}$ fraction — equivalently, a covering argument that works at radius $\Theta(\log_d n)$ without losing control of the ball boundary. Even proving $\alpha^\ast < 1$ (soft Meyniel) would be a major advance.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **High-girth constructions.** Bradshaw, Hosseini, Mohar and Turcotte (*On the cop number of graphs of high girth*, J. Graph Theory, 2023) sharpen Frankl's bound to $c(G) \ge \tfrac{1}{e}(\delta-1)^{\lfloor (g-1)/4\rfloor}$ and build graphs of prescribed girth with cop number close to $n^{1/2}$, narrowing the search for non-algebraic Meyniel-extremal families.
 - **Algebraic / group-theoretic route.** Following Bradshaw's abelian and nilpotent results, groups of polynomial growth and bounded-doubling Cayley graphs are an active target; the hope is that a Freiman-type structure theorem converts growth control into a covering strategy. *(frontier — verify)*
 - **Random and pseudorandom models.** Prałat's Toronto Metropolitan group continues to push cop number for random geometric graphs, hypergraph incidence models, and inhomogeneous random graphs, where Meyniel-type bounds hold with explicit constants.
 - **Variants as probes.** Zero-visibility, lazy, surrounding, and containment cops-and-robbers all admit Meyniel analogues; the containment variant is used to test whether the $\sqrt n$ barrier is intrinsic to the covering method or to the game. *(frontier — verify)*
 - **Structural classes.** Ongoing work on $H$-free graphs (e.g. $2K_2$-free, $P_5$-free) aims at constant or $O(\sqrt n)$ bounds via forbidden-induced-subgraph arguments rather than covering. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Gahlawat et al. (2026) on *Parameterized analysis of the cops and robber problem* ([DOI](https://doi.org/10.1016/j.jcss.2026.103781)); and Khatri et al. (2026) on *A study of cops and robbers in oriented graphs* ([DOI](https://doi.org/10.7151/dmgt.2648)).
 
 ## 8. Future Work
 
@@ -120,20 +123,22 @@ we know $\alpha^\ast \ge \tfrac12$ (projective planes) and $\alpha^\ast \le 1$ (
 
 - **[Foundational]** R. Nowakowski, P. Winkler. *Vertex-to-vertex pursuit in a graph.* Discrete Mathematics 43 (1983), 235–239.
 - **[Foundational]** A. Quilliot. *Jeux et pointes fixes sur les graphes.* Thèse de 3ème cycle, Université de Paris VI, 1978.
-- **[Foundational]** M. Aigner, M. Fromme. *A game of cops and robbers.* Discrete Applied Mathematics 8 (1984), 1–12.
-- **[Foundational]** P. Frankl. *Cops and robbers in graphs with large girth and Cayley graphs.* Discrete Applied Mathematics 17 (1987), 301–305.
-- **[SOTA]** E. Chiniforooshan. *A better bound for the cop number of general graphs.* Journal of Graph Theory 58 (2008), 45–48.
-- **[SOTA]** A. Scott, B. Sudakov. *A bound for the cops and robbers problem.* SIAM Journal on Discrete Mathematics 25 (2011), 1438–1442.
+- **[Foundational]** M. Aigner, M. Fromme. *A game of cops and robbers.* Discrete Applied Mathematics 8 (1984), 1–12. [DOI](https://doi.org/10.1016/0166-218x(84)90073-8)
+- **[Foundational]** P. Frankl. *Cops and robbers in graphs with large girth and Cayley graphs.* Discrete Applied Mathematics 17 (1987), 301–305. [DOI](https://doi.org/10.1016/0166-218x(87)90033-3)
+- **[SOTA]** E. Chiniforooshan. *A better bound for the cop number of general graphs.* Journal of Graph Theory 58 (2008), 45–48. [DOI](https://doi.org/10.1002/jgt.20291)
+- **[SOTA]** A. Scott, B. Sudakov. *A bound for the cops and robbers problem.* SIAM Journal on Discrete Mathematics 25 (2011), 1438–1442. [DOI](https://doi.org/10.1137/100812963)
 - **[SOTA]** L. Lu, X. Peng. *On Meyniel's conjecture of the cop number.* Journal of Graph Theory 71 (2012), 192–205.
-- **[SOTA]** A. Frieze, M. Krivelevich, P. Loh. *Variations on cops and robbers.* Journal of Graph Theory 69 (2012), 383–402.
+- **[SOTA]** A. Frieze, M. Krivelevich, P. Loh. *Variations on cops and robbers.* Journal of Graph Theory 69 (2012), 383–402. [DOI](https://doi.org/10.1002/jgt.20591)
 - **[SOTA]** B. Bollobás, G. Kun, I. Leader. *Cops and robbers in a random graph.* Journal of Combinatorial Theory Series B 103 (2013), 226–236.
-- **[SOTA]** P. Prałat, N. Wormald. *Meyniel's conjecture holds for random graphs.* Random Structures & Algorithms 48 (2016), 396–421.
+- **[SOTA]** P. Prałat, N. Wormald. *Meyniel's conjecture holds for random graphs.* Random Structures & Algorithms 48 (2016), 396–421. [DOI](https://doi.org/10.1002/rsa.20587)
 - **[SOTA]** P. Prałat, N. Wormald. *Meyniel's conjecture holds for random $d$-regular graphs.* Random Structures & Algorithms 55 (2019), 719–741.
-- **[SOTA]** P. Bradshaw. *A proof of the Meyniel conjecture for abelian Cayley graphs.* Discrete Mathematics 343 (2020), 111546.
+- **[SOTA]** P. Bradshaw. *A proof of the Meyniel conjecture for abelian Cayley graphs.* Discrete Mathematics 343 (2020), 111546. [DOI](https://doi.org/10.1016/j.disc.2019.06.002)
 - **[SOTA]** N. Bowler, J. Erde, F. Lehner, M. Pitz. *Bounding the cop number of a graph by its genus.* SIAM Journal on Discrete Mathematics 35 (2021), 2459–2489.
-- **[SOTA]** W. Kinnersley. *Cops and robbers is EXPTIME-complete.* Journal of Combinatorial Theory Series B 111 (2015), 201–220.
+- **[SOTA]** W. Kinnersley. *Cops and robbers is EXPTIME-complete.* Journal of Combinatorial Theory Series B 111 (2015), 201–220. [DOI](https://doi.org/10.1016/j.jctb.2014.11.002)
 - **[Survey]** W. Baird, A. Bonato. *Meyniel's conjecture on the cop number: a survey.* Journal of Combinatorics 3 (2012), 225–238.
-- **[Book]** A. Bonato, R. Nowakowski. *The Game of Cops and Robbers on Graphs.* Student Mathematical Library 61, American Mathematical Society, 2011.
+- **[Book]** A. Bonato, R. Nowakowski. *The Game of Cops and Robbers on Graphs.* Student Mathematical Library 61, American Mathematical Society, 2011. [DOI](https://doi.org/10.1090/stml/061)
+- **[SOTA]** Harmender Gahlawat, Meirav Zehavi. *Parameterized analysis of the cops and robber problem.* 2026. — [DOI](https://doi.org/10.1016/j.jcss.2026.103781)
+- **[SOTA]** Devvrit Khatri, Natasha Komarov, et al.. *A study of cops and robbers in oriented graphs.* 2026. — [DOI](https://doi.org/10.7151/dmgt.2648)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Korevaar-Meyers Conjecture"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Korevaar-Meyers Conjecture
@@ -89,13 +90,15 @@ Proven (Section 4): $\kappa_d t^d \le N^{*}(d,t) \le c_d t^d$ with $\kappa_d = 2
 $$\tfrac14 \;\le\; \liminf \frac{N^*(2,t)}{t^2} \;\le\; \limsup \frac{N^*(2,t)}{t^2} \;\le\; c_2 ,$$
 with numerics pointing at $1/2$ and no proof of *any* explicit finite $c_2$ from the BRV method. Crossing the gap requires either (a) an effective version of the degree argument — a quantitative inverse function theorem for the harmonic-sum map with controlled Jacobian on an explicit neighbourhood of a well-distributed configuration — or (b) a new lower-bound technique beating DGS, which would have to exploit the equality constraints for $\ell \le t$ jointly rather than one kernel at a time. For (KM-gen) the gap is total: no matching upper and lower exponents are known for any $d$-dimensional domain with boundary, $d\ge 2$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Effective constants for $S^2$.** Work in the Vienna/Kyiv circle around the BRV method aims to replace the degree argument by a quantitative Newton–Kantorovich scheme on area-regular partitions, which would give the first explicit $c_2$. *(frontier — verify)*
 - **Manifold and measure generalizations.** Gariboldi–Gigante (Milan) and the Barcelona group (Marzo, Ortega-Cerdà, Etayo) continue extending optimal-order designs to lower-regularity measures and to weighted settings; the natural target is Ahlfors-regular sets and doubling measures.
 - **QMC and statistics.** Ehler, Gräf and Oates connect designs to optimal Monte Carlo rates on manifolds; design-based cubature is now standard in kernel quadrature and Stein-discrepancy minimization.
 - **Numerics.** Womersley's efficient symmetric designs with $N \approx t^2/2$ remain the empirical benchmark; extensions past $t=400$ using structured (rotationally symmetric) ansätze are being reported. *(frontier — verify)*
 - **Energy-minimization crossover.** Riesz-energy minimizers and determinantal point processes are studied as candidate near-designs, with the question of whether harmonic ensembles achieve $O(t^d)$ exactness in expectation still open.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Lindblad (2025) on *Designs Related Through Projective and Hopf Maps* ([DOI](https://doi.org/10.1007/s00454-025-00805-7)); and Lin et al. (2024) on *Sketching with Spherical Designs for Noisy Data Fitting on Spheres* ([DOI](https://doi.org/10.1137/22m1484377)).
 
 ## 8. Future Work
 
@@ -107,9 +110,9 @@ with numerics pointing at $1/2$ and no proof of *any* explicit finite $c_2$ from
 
 ## 9. Key References
 
-- **[Foundational]** P. Delsarte, J.-M. Goethals, J. J. Seidel. *Spherical codes and designs.* Geometriae Dedicata 6 (1977), 363–388.
+- **[Foundational]** P. Delsarte, J.-M. Goethals, J. J. Seidel. *Spherical codes and designs.* Geometriae Dedicata 6 (1977), 363–388. [DOI](https://doi.org/10.1007/bf03187604)
 - **[Foundational]** P. D. Seymour, T. Zaslavsky. *Averaging sets: a generalization of mean values and spherical designs.* Advances in Mathematics 52 (1984), 213–240. [DOI](https://doi.org/10.1016/0001-8708(84)90022-7)
-- **[Foundational]** G. Wagner. *On averaging sets.* Monatshefte für Mathematik 111 (1991), 69–78.
+- **[Foundational]** G. Wagner. *On averaging sets.* Monatshefte für Mathematik 111 (1991), 69–78. [DOI](https://doi.org/10.1007/bf01299278)
 - **[Foundational]** J. Korevaar, J. L. H. Meyers. *Spherical Faraday cage for the case of equal point charges and Chebyshev-type quadrature on the sphere.* Integral Transforms and Special Functions 1 (1993), 105–117. [DOI](https://doi.org/10.1080/10652469308819013)
 - **[Foundational]** J. Korevaar, J. L. H. Meyers. *Chebyshev-type quadrature on multidimensional domains.* Journal of Approximation Theory 79 (1994), 144–164. [DOI](https://doi.org/10.1006/jath.1994.1119)
 - **[Foundational]** A. B. J. Kuijlaars. *The minimal number of nodes in Chebyshev type quadrature formulas.* Indagationes Mathematicae 4 (1993), 339–362. [DOI](https://doi.org/10.1016/0019-3577(93)90007-l)
@@ -121,6 +124,8 @@ with numerics pointing at $1/2$ and no proof of *any* explicit finite $c_2$ from
 - **[Computational]** I. H. Sloan, R. S. Womersley. *A variational characterisation of spherical designs.* Journal of Approximation Theory 159 (2009), 308–318. [DOI](https://doi.org/10.1016/j.jat.2009.02.014)
 - **[Survey]** J. Korevaar. *Chebyshev-type quadratures: use of complex analysis and potential theory.* In *Complex Potential Theory* (NATO ASI Series C, vol. 439), Kluwer, 1994. [DOI](https://doi.org/10.1007/978-94-011-0934-5_8)
 - **[Survey]** E. Bannai, E. Bannai. *A survey on spherical designs and algebraic combinatorics on spheres.* European Journal of Combinatorics 30 (2009), 1392–1425. [DOI](https://doi.org/10.1016/j.ejc.2008.11.007)
+- **[SOTA]** Ayodeji Lindblad. *Designs Related Through Projective and Hopf Maps.* 2025. — [DOI](https://doi.org/10.1007/s00454-025-00805-7)
+- **[SOTA]** Shao-Bo Lin, Di Wang, Ding‐Xuan Zhou. *Sketching with Spherical Designs for Noisy Data Fitting on Spheres.* 2024. — [DOI](https://doi.org/10.1137/22m1484377)
 
 ## 10. Worked Example / Concrete Special Case
 

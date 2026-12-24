@@ -4,10 +4,11 @@ title: "Polynomial Hierarchy Collapse"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Polynomial Hierarchy Collapse
@@ -108,24 +109,24 @@ Precisely: the switching lemma proves that a depth-$(k+1)$ alternating circuit f
 
 ## 9. Key References
 
-- **[Foundational]** Stockmeyer, L. *The polynomial-time hierarchy.* Theoretical Computer Science 3(1):1–22, 1976.
-- **[Foundational]** Wrathall, C. *Complete sets and the polynomial-time hierarchy.* Theoretical Computer Science 3(1):23–33, 1976.
-- **[Foundational]** Meyer, A. R., Stockmeyer, L. *The equivalence problem for regular expressions with squaring requires exponential space.* 13th IEEE SWAT (FOCS), 125–129, 1972.
+- **[Foundational]** Stockmeyer, L. *The polynomial-time hierarchy.* Theoretical Computer Science 3(1):1–22, 1976. [DOI](https://doi.org/10.1016/0304-3975(76)90061-x)
+- **[Foundational]** Wrathall, C. *Complete sets and the polynomial-time hierarchy.* Theoretical Computer Science 3(1):23–33, 1976. [DOI](https://doi.org/10.1016/0304-3975(76)90062-1)
+- **[Foundational]** Meyer, A. R., Stockmeyer, L. *The equivalence problem for regular expressions with squaring requires exponential space.* 13th IEEE SWAT (FOCS), 125–129, 1972. [DOI](https://doi.org/10.1109/swat.1972.29)
 - **[Foundational]** Baker, T., Gill, J., Solovay, R. *Relativizations of the P =? NP question.* SIAM J. Computing 4(4):431–442, 1975.
-- **[Foundational]** Karp, R. M., Lipton, R. J. *Some connections between nonuniform and uniform complexity classes.* STOC 1980, 302–309.
-- **[Foundational]** Håstad, J. *Almost optimal lower bounds for small depth circuits.* STOC 1986, 6–20.
-- **[Foundational]** Yao, A. C.-C. *Separating the polynomial-time hierarchy by oracles.* FOCS 1985, 1–10.
-- **[Foundational]** Toda, S. *PP is as hard as the polynomial-time hierarchy.* SIAM J. Computing 20(5):865–877, 1991.
-- **[SOTA / Recent]** Rossman, B., Servedio, R., Tan, L.-Y. *An average-case depth hierarchy theorem for Boolean circuits.* FOCS 2015, 1030–1048.
+- **[Foundational]** Karp, R. M., Lipton, R. J. *Some connections between nonuniform and uniform complexity classes.* STOC 1980, 302–309. [DOI](https://doi.org/10.1145/800141.804678)
+- **[Foundational]** Håstad, J. *Almost optimal lower bounds for small depth circuits.* STOC 1986, 6–20. [DOI](https://doi.org/10.1145/12130.12132)
+- **[Foundational]** Yao, A. C.-C. *Separating the polynomial-time hierarchy by oracles.* FOCS 1985, 1–10. [DOI](https://doi.org/10.1109/sfcs.1985.49)
+- **[Foundational]** Toda, S. *PP is as hard as the polynomial-time hierarchy.* SIAM J. Computing 20(5):865–877, 1991. [DOI](https://doi.org/10.1137/0220053)
+- **[SOTA / Recent]** Rossman, B., Servedio, R., Tan, L.-Y. *An average-case depth hierarchy theorem for Boolean circuits.* FOCS 2015, 1030–1048. [DOI](https://doi.org/10.1109/focs.2015.67)
 - **[SOTA / Recent]** Chen, L., Hirahara, S., Ren, H. *Symmetric exponential time requires near-maximum circuit complexity.* STOC 2024.
 - **[SOTA / Recent]** Li, Z. *Symmetric exponential time requires near-maximum circuit complexity: simplified, truly uniform.* STOC 2024.
-- **[SOTA / Recent]** Raz, R., Tal, A. *Oracle separation of BQP and PH.* STOC 2019, 13–23.
+- **[SOTA / Recent]** Raz, R., Tal, A. *Oracle separation of BQP and PH.* STOC 2019, 13–23. [DOI](https://doi.org/10.1145/3313276.3316315)
 - **[SOTA / Recent]** Cai, J.-Y. *$S_2^p \subseteq ZPP^{NP}$.* Journal of Computer and System Sciences 73(1):25–35, 2007.
 - **[Related]** Ko, K.-I. *Relativized polynomial time hierarchies having exactly $k$ levels.* SIAM J. Computing 18(2):392–408, 1989.
-- **[Related]** Yap, C. K. *Some consequences of non-uniform conditions on uniform classes.* Theoretical Computer Science 26(3):287–300, 1983.
-- **[Related]** Boppana, R., Håstad, J., Zachos, S. *Does co-NP have short interactive proofs?* Information Processing Letters 25(2):127–132, 1987.
-- **[Related]** Kannan, R. *Circuit-size lower bounds and non-reducibility to sparse sets.* Information and Control 55(1–3):40–56, 1982.
-- **[Barrier]** Razborov, A., Rudich, S. *Natural proofs.* Journal of Computer and System Sciences 55(1):24–35, 1997.
+- **[Related]** Yap, C. K. *Some consequences of non-uniform conditions on uniform classes.* Theoretical Computer Science 26(3):287–300, 1983. [DOI](https://doi.org/10.1016/0304-3975(83)90020-8)
+- **[Related]** Boppana, R., Håstad, J., Zachos, S. *Does co-NP have short interactive proofs?* Information Processing Letters 25(2):127–132, 1987. [DOI](https://doi.org/10.1016/0020-0190(87)90232-8)
+- **[Related]** Kannan, R. *Circuit-size lower bounds and non-reducibility to sparse sets.* Information and Control 55(1–3):40–56, 1982. [DOI](https://doi.org/10.1016/s0019-9958(82)90382-5)
+- **[Barrier]** Razborov, A., Rudich, S. *Natural proofs.* Journal of Computer and System Sciences 55(1):24–35, 1997. [DOI](https://doi.org/10.1006/jcss.1997.1494)
 - **[Barrier]** Aaronson, S., Wigderson, A. *Algebrization: a new barrier in complexity theory.* ACM Transactions on Computation Theory 1(1), 2009.
 - **[Survey]** Arora, S., Barak, B. *Computational Complexity: A Modern Approach.* Cambridge University Press, 2009 (Chapter 5).
 - **[Survey]** Fortnow, L. *The status of the P versus NP problem.* Communications of the ACM 52(9):78–86, 2009.

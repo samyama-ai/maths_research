@@ -4,10 +4,11 @@ title: "Babai's Core-Free Graph Problem"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Babai's Core-Free Graph Problem
@@ -108,16 +109,16 @@ Every known core-free graph exploits an infinite family of mutually non-retracti
 
 - **[Foundational]** Pavol Hell, Jaroslav Nešetřil. *The core of a graph.* Discrete Mathematics, 109 (1992), 117–126.
 - **[Foundational]** Pavol Hell, Jaroslav Nešetřil. *On the complexity of $H$-coloring.* Journal of Combinatorial Theory, Series B, 48 (1990), 92–110.
-- **[Foundational]** Emo Welzl. *Symmetric graphs and interpretations.* Journal of Combinatorial Theory, Series B, 37 (1984), 235–244.
-- **[Core-free / SOTA]** Bruce L. Bauslaugh. *Core-like properties of infinite graphs and structures.* Discrete Mathematics, 138 (1995), 101–111.
-- **[Core-free / SOTA]** Bruce L. Bauslaugh. *Cores and compactness of infinite directed graphs.* Journal of Combinatorial Theory, Series B, 68 (1996), 255–276.
-- **[Survey]** Geňa Hahn, Claude Tardif. *Graph homomorphisms: structure and symmetry.* In: Graph Symmetry (G. Hahn, G. Sabidussi, eds.), NATO ASI Series C 497, Kluwer, 1997, 107–166.
+- **[Foundational]** Emo Welzl. *Symmetric graphs and interpretations.* Journal of Combinatorial Theory, Series B, 37 (1984), 235–244. [DOI](https://doi.org/10.1016/0095-8956(84)90056-x)
+- **[Core-free / SOTA]** Bruce L. Bauslaugh. *Core-like properties of infinite graphs and structures.* Discrete Mathematics, 138 (1995), 101–111. [DOI](https://doi.org/10.1016/0012-365x(94)00191-k)
+- **[Core-free / SOTA]** Bruce L. Bauslaugh. *Cores and compactness of infinite directed graphs.* Journal of Combinatorial Theory, Series B, 68 (1996), 255–276. [DOI](https://doi.org/10.1006/jctb.1996.0068)
+- **[Survey]** Geňa Hahn, Claude Tardif. *Graph homomorphisms: structure and symmetry.* In: Graph Symmetry (G. Hahn, G. Sabidussi, eds.), NATO ASI Series C 497, Kluwer, 1997, 107–166. [DOI](https://doi.org/10.1007/978-94-015-8937-6_4)
 - **[Survey]** László Babai. *Automorphism groups, isomorphism, reconstruction.* In: Handbook of Combinatorics, Vol. 2 (R. L. Graham, M. Grötschel, L. Lovász, eds.), Elsevier / MIT Press, 1995, 1447–1540.
-- **[Background]** László Babai. *Vertex-transitive graphs and vertex-transitive maps.* Journal of Graph Theory, 15 (1991), 587–627.
-- **[Book]** Pavol Hell, Jaroslav Nešetřil. *Graphs and Homomorphisms.* Oxford University Press, 2004.
-- **[Book]** Chris Godsil, Gordon Royle. *Algebraic Graph Theory.* Graduate Texts in Mathematics 207, Springer, 2001 (Chapter 6, Homomorphisms).
-- **[Recent]** Peter J. Cameron, Priscila A. Kazanidis. *Cores of symmetric graphs.* Journal of the Australian Mathematical Society, 85 (2008), 145–154.
-- **[Recent]** Chris Godsil, Gordon F. Royle. *Cores of geometric graphs.* Annals of Combinatorics, 15 (2011), 267–276.
+- **[Background]** László Babai. *Vertex-transitive graphs and vertex-transitive maps.* Journal of Graph Theory, 15 (1991), 587–627. [DOI](https://doi.org/10.1002/jgt.3190150605)
+- **[Book]** Pavol Hell, Jaroslav Nešetřil. *Graphs and Homomorphisms.* Oxford University Press, 2004. [DOI](https://doi.org/10.1093/acprof:oso/9780198528173.001.0001)
+- **[Book]** Chris Godsil, Gordon Royle. *Algebraic Graph Theory.* Graduate Texts in Mathematics 207, Springer, 2001 (Chapter 6, Homomorphisms). [DOI](https://doi.org/10.1007/978-1-4613-0163-9)
+- **[Recent]** Peter J. Cameron, Priscila A. Kazanidis. *Cores of symmetric graphs.* Journal of the Australian Mathematical Society, 85 (2008), 145–154. [DOI](https://doi.org/10.1017/s1446788708000815)
+- **[Recent]** Chris Godsil, Gordon F. Royle. *Cores of geometric graphs.* Annals of Combinatorics, 15 (2011), 267–276. [DOI](https://doi.org/10.1007/s00026-011-0094-5)
 
 ## 10. Worked Example / Concrete Special Case
 

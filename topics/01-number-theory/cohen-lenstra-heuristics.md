@@ -4,10 +4,11 @@ title: "Cohen-Lenstra Heuristics"
 topic: 01-number-theory
 status: empirically-supported
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cohen-Lenstra Heuristics
@@ -73,11 +74,13 @@ For number fields $\mathbb{Q}$, there is no analogous geometric object over a fi
 
 The gap lies between calculating the *first moment* of the distribution (the average size of the $p$-torsion, achieved for $p=3$) and calculating *all moments*, which is required to uniquely determine the full distribution measure $\mu$. Proving the general heuristic for a specific odd prime $p$ (e.g., $p=5$) over $\mathbb{Q}$ requires counting unramified $G$-extensions (for arbitrary $p$-groups $G$) over varying quadratic fields. Currently, no mathematical machinery exists capable of systematically parameterizing and counting these higher-order unramified extensions over $\mathbb{Q}$ as the discriminant tends to infinity.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Moments and Universality:** Melanie Matchett Wood and collaborators are actively studying the moments of random abelian groups to generalize Cohen-Lenstra to non-abelian Galois groups and broader classes of random algebraic structures.
 - **Arithmetic Topology:** Borrowing from the function field successes, researchers are using derived algebraic geometry and arithmetic topology (such as Mazur's analogy between primes and knots) to build spaces where homological stability arguments might apply to $\text{Spec}(\mathbb{Z})$. *(frontier — verify)*
 - **Higher Torsion:** Efforts remain heavily focused on evaluating the average size of the $5$-torsion in the class groups of quadratic fields. This is viewed as the next necessary milestone for the geometry of numbers program led by Bhargava and his lineage.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Smith (2025) on *The distribution of ℓ^{∞}-Selmer groups in degree ℓ twist families I* ([DOI](https://doi.org/10.1090/jams/1062)); and Liu et al. (2024) on *A predicted distribution for Galois groups of maximal unramified extensions* ([DOI](https://doi.org/10.1007/s00222-024-01257-1)).
 
 ## 8. Future Work
 
@@ -88,10 +91,12 @@ Leading mathematicians suggest the following pathways:
 
 ## 9. Key References
 
-- **[Foundational]** Cohen, H., & Lenstra, H. W. *Heuristics on class groups of number fields.* Number Theory, Noordwijkerhout 1983. Lecture Notes in Mathematics, vol 1068. Springer, 1984.
+- **[Foundational]** Cohen, H., & Lenstra, H. W. *Heuristics on class groups of number fields.* Number Theory, Noordwijkerhout 1983. Lecture Notes in Mathematics, vol 1068. Springer, 1984. [DOI](https://doi.org/10.1007/bfb0099440)
 - **[SOTA / Recent]** Ellenberg, J. S., Venkatesh, A., & Westerland, C. *Homological stability for Hurwitz spaces and the "Cohen-Lenstra" conjecture over function fields.* Annals of Mathematics, 2016. [DOI](https://doi.org/10.4007/annals.2016.183.3.1)
 - **[SOTA / Recent]** Smith, A. *$2^\infty$-Selmer groups, $2^\infty$-class groups, and heuristics for number fields.* arXiv:1702.02325, 2017.
 - **[Survey]** Wood, M. M. *Cohen-Lenstra heuristics and random groups.* Proceedings of the International Congress of Mathematicians (ICM), 2022.
+- **[SOTA]** Alexander D. S. Smith. *The distribution of ℓ^{∞}-Selmer groups in degree ℓ twist families I.* 2025. — [DOI](https://doi.org/10.1090/jams/1062)
+- **[SOTA]** Yuan Liu, Melanie Matchett Wood, David Zureick-Brown. *A predicted distribution for Galois groups of maximal unramified extensions.* 2024. — [DOI](https://doi.org/10.1007/s00222-024-01257-1)
 
 ## 10. Worked Example / Concrete Special Case
 

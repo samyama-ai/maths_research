@@ -4,10 +4,11 @@ title: "Bateman-Horn Conjecture"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bateman-Horn Conjecture
@@ -86,7 +87,7 @@ Leading mathematicians suggest several pathways toward creeping closer to a proo
 
 - **[Foundational]** Bateman, P. T., & Horn, R. A. "A heuristic asymptotic formula concerning the distribution of prime numbers." *Mathematics of Computation*, 16(79), 363-367, 1962.
 - **[Foundational]** Hardy, G. H., & Littlewood, J. E. "Some problems of 'Partitio numerorum'; III: On the expression of a number as a sum of primes." *Acta Mathematica*, 44(1), 1-70, 1923.
-- **[Foundational]** Schinzel, A., & Sierpiński, W. "Sur certaines hypothèses concernant les nombres premiers." *Acta Arithmetica*, 4(3), 185-208, 1958.
+- **[Foundational]** Schinzel, A., & Sierpiński, W. "Sur certaines hypothèses concernant les nombres premiers." *Acta Arithmetica*, 4(3), 185-208, 1958. [DOI](https://doi.org/10.4064/aa)
 - **[SOTA / Recent]** Friedlander, J., & Iwaniec, H. *Opera de Cribro*. American Mathematical Society (Colloquium Publications), 2010. [DOI](https://doi.org/10.1090/coll/057)
 - **[Survey]** Soundararajan, K. "Small gaps between prime numbers: The work of Goldston-Pintz-Yıldırım." *Bulletin of the American Mathematical Society*, 44(1), 1-18, 2007.
 

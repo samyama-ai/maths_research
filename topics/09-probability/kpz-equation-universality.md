@@ -4,10 +4,11 @@ title: "KPZ Equation Universality"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # KPZ Equation Universality
@@ -96,13 +97,15 @@ Missing: a bridge that does not use either tuning or exact formulas. Concretely,
 $$c\,t^{1/3} \;\le\; \big\|\,h(t,0)-\mathbb{E}h(t,0)\,\big\|_{L^2} \;\le\; C\,t^{1/3}$$
 for a non-integrable asymmetric growth model, together with a *characterization theorem* — a set of properties (Markov, $1{:}2{:}3$ scale invariance, Brownian stationarity for the increment process, the variational/metric composition law) that pins down the KPZ fixed point uniquely. With such a characterization, universality would reduce to verifying soft properties model by model. No such uniqueness theorem is known.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Characterization programs.** Efforts to axiomatize the directed landscape by its metric composition law plus Airy marginals, extending Aggarwal–Huang-type strong characterizations of the Airy line ensemble via Brownian-Gibbs uniqueness *(frontier — verify)*. Groups: Columbia (Corwin), Toronto (Quastel, Virág, Dauvergne), Berkeley/Chicago.
 - **Non-integrable models.** Perturbative stability of TASEP under small non-integrable modifications; renormalization-group-with-rigor approaches (Bonn: Hairer's former group; Paris-Dauphine; Milan). No unconditional $t^{1/3}$ result yet.
 - **Higher dimensions.** Structure of the 2d critical stochastic heat flow: moments, multiplicativity, and whether it is the weak-disorder-critical limit of 2d directed polymers uniquely (Caravenna–Sun–Zygouras and collaborators).
 - **KPZ with boundaries and on the half-line**, and stationary measures on segments (Barraquand–Le Doussal; Corwin–Knizel, showing the stationary measure of KPZ on $[0,L]$ is a Markov-type "continuous dual Hahn" process).
 - **Large deviations.** Tail exponents $\exp(-c s^{3/2})$ (lower) and $\exp(-c s^{3})$ (upper) for the narrow-wedge KPZ equation, and the weak-noise/Freidlin–Wentzell regime (Lin–Tsai; Krajenbrink–Le Doussal).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zygouras (2024) on *Directed polymers in a random environment: A review of the phase transitions* ([DOI](https://doi.org/10.1016/j.spa.2024.104431)); and Wu (2026) on *The KPZ equation and the directed landscape* ([DOI](https://doi.org/10.1214/25-aop1788)).
 
 ## 8. Future Work
 
@@ -114,20 +117,22 @@ for a non-integrable asymmetric growth model, together with a *characterization 
 
 ## 9. Key References
 
-- **[Foundational]** M. Kardar, G. Parisi, Y.-C. Zhang. *Dynamic Scaling of Growing Interfaces.* Physical Review Letters 56 (1986), 889–892.
-- **[Foundational]** L. Bertini, G. Giacomin. *Stochastic Burgers and KPZ equations from particle systems.* Communications in Mathematical Physics 183 (1997), 571–607.
-- **[Foundational]** M. Hairer. *Solving the KPZ equation.* Annals of Mathematics 178 (2013), 559–664.
-- **[Foundational]** M. Hairer. *A theory of regularity structures.* Inventiones Mathematicae 198 (2014), 269–504.
-- **[Foundational]** G. Amir, I. Corwin, J. Quastel. *Probability distribution of the free energy of the continuum directed random polymer in 1+1 dimensions.* Communications on Pure and Applied Mathematics 64 (2011), 466–537.
-- **[SOTA]** K. Matetski, J. Quastel, D. Remenik. *The KPZ fixed point.* Acta Mathematica 227 (2021), 115–203.
-- **[SOTA]** D. Dauvergne, J. Ortmann, B. Virág. *The directed landscape.* Acta Mathematica 229 (2022), 201–285.
-- **[SOTA]** J. Quastel, S. Sarkar. *Convergence of exclusion processes and the KPZ equation to the KPZ fixed point.* Journal of the American Mathematical Society 36 (2023), 251–289.
-- **[SOTA]** M. Hairer, J. Quastel. *A class of growth models rescaling to KPZ.* Forum of Mathematics, Pi 6 (2018), e3.
-- **[SOTA]** M. Gubinelli, N. Perkowski. *Energy solutions of KPZ are unique.* Journal of the American Mathematical Society 31 (2018), 427–471.
-- **[SOTA]** F. Caravenna, R. Sun, N. Zygouras. *The critical 2d Stochastic Heat Flow.* Inventiones Mathematicae 233 (2023), 325–460.
-- **[Survey]** I. Corwin. *The Kardar–Parisi–Zhang equation and universality class.* Random Matrices: Theory and Applications 1 (2012), 1130001.
-- **[Survey]** J. Quastel, H. Spohn. *The one-dimensional KPZ equation and its universality class.* Journal of Statistical Physics 160 (2015), 965–984.
-- **[Book]** T. Alberts, K. Khanin, J. Quastel. *The intermediate disorder regime for directed polymers in dimension $1+1$.* Annals of Probability 42 (2014), 1212–1256.
+- **[Foundational]** M. Kardar, G. Parisi, Y.-C. Zhang. *Dynamic Scaling of Growing Interfaces.* Physical Review Letters 56 (1986), 889–892. [DOI](https://doi.org/10.1103/physrevlett.56.889)
+- **[Foundational]** L. Bertini, G. Giacomin. *Stochastic Burgers and KPZ equations from particle systems.* Communications in Mathematical Physics 183 (1997), 571–607. [DOI](https://doi.org/10.1007/s002200050044)
+- **[Foundational]** M. Hairer. *Solving the KPZ equation.* Annals of Mathematics 178 (2013), 559–664. [DOI](https://doi.org/10.1142/9789814449243_0037)
+- **[Foundational]** M. Hairer. *A theory of regularity structures.* Inventiones Mathematicae 198 (2014), 269–504. [DOI](https://doi.org/10.1007/s00222-014-0505-4)
+- **[Foundational]** G. Amir, I. Corwin, J. Quastel. *Probability distribution of the free energy of the continuum directed random polymer in 1+1 dimensions.* Communications on Pure and Applied Mathematics 64 (2011), 466–537. [DOI](https://doi.org/10.1002/cpa.20347)
+- **[SOTA]** K. Matetski, J. Quastel, D. Remenik. *The KPZ fixed point.* Acta Mathematica 227 (2021), 115–203. [DOI](https://doi.org/10.4310/acta.2021.v227.n1.a3)
+- **[SOTA]** D. Dauvergne, J. Ortmann, B. Virág. *The directed landscape.* Acta Mathematica 229 (2022), 201–285. [DOI](https://doi.org/10.4310/acta.2022.v229.n2.a1)
+- **[SOTA]** J. Quastel, S. Sarkar. *Convergence of exclusion processes and the KPZ equation to the KPZ fixed point.* Journal of the American Mathematical Society 36 (2023), 251–289. [DOI](https://doi.org/10.1090/jams/999)
+- **[SOTA]** M. Hairer, J. Quastel. *A class of growth models rescaling to KPZ.* Forum of Mathematics, Pi 6 (2018), e3. [DOI](https://doi.org/10.1017/fmp.2018.2)
+- **[SOTA]** M. Gubinelli, N. Perkowski. *Energy solutions of KPZ are unique.* Journal of the American Mathematical Society 31 (2018), 427–471. [DOI](https://doi.org/10.1090/jams/889)
+- **[SOTA]** F. Caravenna, R. Sun, N. Zygouras. *The critical 2d Stochastic Heat Flow.* Inventiones Mathematicae 233 (2023), 325–460. [DOI](https://doi.org/10.1007/s00222-023-01184-7)
+- **[Survey]** I. Corwin. *The Kardar–Parisi–Zhang equation and universality class.* Random Matrices: Theory and Applications 1 (2012), 1130001. [DOI](https://doi.org/10.1142/9789814449243_0007)
+- **[Survey]** J. Quastel, H. Spohn. *The one-dimensional KPZ equation and its universality class.* Journal of Statistical Physics 160 (2015), 965–984. [DOI](https://doi.org/10.1007/s10955-015-1250-9)
+- **[Book]** T. Alberts, K. Khanin, J. Quastel. *The intermediate disorder regime for directed polymers in dimension $1+1$.* Annals of Probability 42 (2014), 1212–1256. [DOI](https://doi.org/10.1214/13-aop858)
+- **[SOTA]** Nikos Zygouras. *Directed polymers in a random environment: A review of the phase transitions.* 2024. — [DOI](https://doi.org/10.1016/j.spa.2024.104431)
+- **[SOTA]** Xuan Wu. *The KPZ equation and the directed landscape.* 2026. — [DOI](https://doi.org/10.1214/25-aop1788)
 
 ## 10. Worked Example / Concrete Special Case
 

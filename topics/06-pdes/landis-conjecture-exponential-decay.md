@@ -4,10 +4,11 @@ title: "Landis Conjecture on Exponential Decay"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Landis Conjecture on Exponential Decay
@@ -90,13 +91,15 @@ The precise missing step: a quantitative unique-continuation estimate
 $$\sup_{B_1(x_0)} |u| \ \ge\ \exp\big(-C|x_0|\,\log|x_0|\big), \qquad n \ge 3,\ V \text{ real},$$
 that improves the universal $4/3$-power bound using only reality of $u$ and $V$. Concretely, one needs a Carleman weight, frequency function, or geometric-measure argument whose constants degrade when $u$ is forced to change sign — i.e. a mechanism that fails for $e^{i\varphi}$-type solutions. A secondary gap is the logarithm: closing $e^{-C|x|\log|x|}$ to the sharp $e^{-c|x|}$, open even in the plane for sign-changing $V$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Extending LMNN beyond the plane.** Groups around Logunov (Princeton/Geneva), Malinnikova (Stanford), and Nazarov (St. Petersburg / Michigan State) are probing whether nodal-set techniques from the Yau/Nadirashvili circle — combination of doubling-index simplex decompositions and harmonic-measure estimates — can substitute for quasiconformality in $n = 3$. No unconditional result yet. *(frontier — verify)*
 - **Maximum-principle route.** Following Rossi and Sirakov–Souplet, work continues on generalized principal eigenvalues and Vázquez-type strong maximum principles to widen the class of real $V$ (e.g. $V \ge 0$ only outside a compact set, or $V^-$ small in a scale-invariant norm) in arbitrary dimension.
 - **Quantitative/spectral applications.** Bourgain–Kenig-style bounds continue to drive Anderson-localization results; a real-Landis improvement in $n \ge 3$ would directly sharpen localization length estimates for real random potentials. Active at Kenig's school (Chicago) and among mathematical physicists working on Bernoulli–Anderson models. *(frontier — verify)*
 - **Fractional and nonlocal analogues.** Landis-type decay questions for $(-\Delta)^s u = Vu$ are studied via Caffarelli–Silvestre extension; the correct exponent is not settled.
 - **Systems and Dirac operators.** Meshkov-type counterexamples generalize to systems; identifying the algebraic structure responsible for $4/3$ (essentially the two real components of a complex solution) is a live line of inquiry.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Fernández-Bertolin et al. (2026) on *Landis' conjecture: a survey (Harmonic Analysis and Nonlinear Partial Differential Equations)* ([DOI](https://doi.org/10.17983/301255)); and Balc’h et al. (2026) on *Quantitative unique continuation for real-valued solutions to second order elliptic equations in the plane* ([DOI](https://doi.org/10.2140/apde.2026.19.1061)).
 
 ## 8. Future Work
 
@@ -111,14 +114,16 @@ that improves the universal $4/3$-power bound using only reality of $u$ and $V$.
 
 - **[Foundational]** V. A. Kondratiev and E. M. Landis. *Qualitative theory of second order linear partial differential equations.* In: Partial Differential Equations III, Encyclopaedia of Mathematical Sciences, Springer, 1988.
 - **[Foundational]** V. Z. Meshkov. *On the possible rate of decrease at infinity of the solutions of second-order partial differential equations.* Mathematics of the USSR-Sbornik, Vol. 72, No. 2, 1992, pp. 343–361.
-- **[Foundational]** J. Bourgain and C. E. Kenig. *On localization in the continuous Anderson–Bernoulli model in higher dimension.* Inventiones Mathematicae, Vol. 161, 2005, pp. 389–426.
-- **[SOTA / Recent]** A. Logunov, E. Malinnikova, N. Nadirashvili and F. Nazarov. *The Landis conjecture on exponential decay.* arXiv:2007.07034, 2020.
-- **[SOTA / Recent]** C. Kenig, L. Silvestre and J.-N. Wang. *On Landis' conjecture in the plane.* Communications in Partial Differential Equations, Vol. 40, No. 4, 2015, pp. 766–789.
-- **[SOTA / Recent]** B. Davey, C. Kenig and J.-N. Wang. *The Landis conjecture for variable coefficient second-order elliptic PDEs.* Transactions of the American Mathematical Society, Vol. 369, 2017, pp. 8209–8237.
-- **[SOTA / Recent]** L. Rossi. *The Landis conjecture with sharp rate of decay.* Indiana University Mathematics Journal, Vol. 70, No. 1, 2021, pp. 301–324.
+- **[Foundational]** J. Bourgain and C. E. Kenig. *On localization in the continuous Anderson–Bernoulli model in higher dimension.* Inventiones Mathematicae, Vol. 161, 2005, pp. 389–426. [DOI](https://doi.org/10.1007/s00222-004-0435-7)
+- **[SOTA / Recent]** A. Logunov, E. Malinnikova, N. Nadirashvili and F. Nazarov. *The Landis conjecture on exponential decay.* arXiv:2007.07034, 2020. [DOI](https://doi.org/10.1007/s00222-025-01340-1)
+- **[SOTA / Recent]** C. Kenig, L. Silvestre and J.-N. Wang. *On Landis' conjecture in the plane.* Communications in Partial Differential Equations, Vol. 40, No. 4, 2015, pp. 766–789. [DOI](https://doi.org/10.1080/03605302.2014.978015)
+- **[SOTA / Recent]** B. Davey, C. Kenig and J.-N. Wang. *The Landis conjecture for variable coefficient second-order elliptic PDEs.* Transactions of the American Mathematical Society, Vol. 369, 2017, pp. 8209–8237. [DOI](https://doi.org/10.1090/tran/7073)
+- **[SOTA / Recent]** L. Rossi. *The Landis conjecture with sharp rate of decay.* Indiana University Mathematics Journal, Vol. 70, No. 1, 2021, pp. 301–324. [DOI](https://doi.org/10.1512/iumj.2021.70.8218)
 - **[SOTA / Recent]** B. Sirakov and P. Souplet. *The Vázquez maximum principle and the Landis conjecture for elliptic PDE with unbounded coefficients.* Advances in Mathematics, Vol. 387, 2021, 107838.
-- **[Survey]** C. E. Kenig. *Some recent applications of unique continuation.* Contemporary Mathematics, Vol. 439, American Mathematical Society, 2007, pp. 25–56.
+- **[Survey]** C. E. Kenig. *Some recent applications of unique continuation.* Contemporary Mathematics, Vol. 439, American Mathematical Society, 2007, pp. 25–56. [DOI](https://doi.org/10.1090/conm/439/08462)
 - **[Survey]** B. Davey. *Quantitative uniqueness for elliptic equations and Landis-type theorems.* (Expository work on decay estimates for Schrödinger operators; see also Davey, *On Landis' conjecture in the plane when the potential has an exponentially decaying negative part*, St. Petersburg Mathematical Journal, Vol. 31, 2020.)
+- **[SOTA]** Aingeru Fernández-Bertolin, Luz Roncal, Diana Stan. *Landis' conjecture: a survey (Harmonic Analysis and Nonlinear Partial Differential Equations).* 2026. — [DOI](https://doi.org/10.17983/301255)
+- **[SOTA]** Kévin Le Balc’h, Diego A. Souza. *Quantitative unique continuation for real-valued solutions to second order elliptic equations in the plane.* 2026. — [DOI](https://doi.org/10.2140/apde.2026.19.1061)
 
 ## 10. Worked Example / Concrete Special Case
 

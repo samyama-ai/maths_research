@@ -4,10 +4,11 @@ title: "Monodromy Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Monodromy Conjecture
@@ -96,13 +97,15 @@ Proven cases share one feature: an explicit combinatorial model of the resolutio
 
 Concretely, the missing step is a **resolution-independent characterisation of the actual poles of $Z_{\mathrm{top},f}$** — a statement of the form "$s_0$ is a pole iff $s_0 = -\nu_E/N_E$ for a divisor $E$ occurring on the log canonical model of $(\mathbb{C}^n, f^{-1}(0))$ with prescribed contact conditions" — together with a geometric mechanism attaching a monodromy eigenvector to each such $E$. Nicaise–Xu supply this for the single largest pole of maximal order; nothing is known for smaller poles or lower order.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Motivic/non-archimedean school** (Nicaise, Xu, Bultot, Payne; KU Leuven, Imperial, Yale/Texas). Log-smooth models and the tropical motivic Fubini theorem compute $Z_{\mathrm{mot},f}$ on degenerations, targeting the "motivic monodromy property" for classes of degenerations rather than hypersurface germs.
 - **$\mathcal{D}$-module school** (Budur, Bath, Walther, Saito; Leuven, Purdue, Osaka/RIMS). Bernstein–Sato *varieties* and multivariate $b$-functions extend the strong form to non-reduced and multi-hypersurface settings; the reduced-arrangement case is now a template. *(frontier — verify)* Extensions to free and non-reduced arrangements are in preprint form.
 - **Toric and Newton-polyhedron methods** (Veys, Lemahieu, Nguyen, Esterov; Leuven, Lille, HSE). Push nondegenerate results beyond $n=3$; the $n=4$ nondegenerate case is the immediate target. *(frontier — verify)*
 - **Positive characteristic and $F$-thresholds** (Mustaţă, Blickle, Zhu). Test-ideal analogues of $b_f$ give reduction-mod-$p$ constraints on candidate poles.
 - **Hodge-theoretic input** (Mustaţă–Popa Hodge ideals; Saito's microlocal $V$-filtration) increasingly supplies the eigenvalue side by bounding roots of $b_f$ from Hodge filtration jumps.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Veys (2025) on *Introduction to the Monodromy Conjecture* ([DOI](https://doi.org/10.1007/978-3-031-68711-2_13)); and Larson et al. (2026) on *The local motivic monodromy conjecture for simplicial nondegenerate singularities* ([DOI](https://doi.org/10.1090/cams/68)).
 
 ## 8. Future Work
 
@@ -121,7 +124,7 @@ Concretely, the missing step is a **resolution-independent characterisation of t
 - **[Foundational]** M. Kashiwara. *B-functions and holonomic systems.* Invent. Math. **38** (1976), 33–53. [DOI](https://doi.org/10.1007/bf01390168)
 - **[Foundational]** B. Malgrange. *Polynômes de Bernstein–Sato et cohomologie évanescente.* Astérisque **101–102** (1983), 243–267.
 - **[Foundational]** J. Denef, F. Loeser. *Caractéristiques d'Euler-Poincaré, fonctions zêta locales et modifications analytiques.* J. Amer. Math. Soc. **5** (1992), 705–720. [DOI](https://doi.org/10.1090/s0894-0347-1992-1151541-7)
-- **[Foundational]** J. Denef, F. Loeser. *Motivic Igusa zeta functions.* J. Algebraic Geom. **7** (1998), 505–537.
+- **[Foundational]** J. Denef, F. Loeser. *Motivic Igusa zeta functions.* J. Algebraic Geom. **7** (1998), 505–537. [DOI](https://doi.org/10.1090/jag/1618144)
 - **[Partial results]** F. Loeser. *Fonctions d'Igusa $p$-adiques et polynômes de Bernstein.* Amer. J. Math. **110** (1988), 1–21.
 - **[Partial results]** F. Loeser. *Fonctions d'Igusa $p$-adiques, polynômes de Bernstein, et polyèdres de Newton.* J. Reine Angew. Math. **412** (1990), 75–96. [DOI](https://doi.org/10.1515/crll.1990.412.75)
 - **[Partial results]** W. Veys. *Zeta functions for curves and log canonical models.* Proc. London Math. Soc. **74** (1997), 360–378. [DOI](https://doi.org/10.1112/s0024611597000130)
@@ -137,6 +140,8 @@ Concretely, the missing step is a **resolution-independent characterisation of t
 - **[Survey]** J. Denef. *Report on Igusa's local zeta function.* Séminaire Bourbaki, exp. 741, Astérisque **201–203** (1991), 359–386.
 - **[Survey]** J. Nicaise. *An introduction to $p$-adic and motivic zeta functions and the monodromy conjecture.* In *Algebraic and Analytic Aspects of Zeta Functions and $L$-functions*, MSJ Memoirs **21** (2010), 141–166. [DOI](https://doi.org/10.2969/msjmemoirs/02101c070)
 - **[Survey]** N. Budur. *Bernstein–Sato polynomials.* Lecture notes, KU Leuven, 2015.
+- **[SOTA]** Willem Veys. *Introduction to the Monodromy Conjecture.* 2025. — [DOI](https://doi.org/10.1007/978-3-031-68711-2_13)
+- **[SOTA]** Matt Larson, Sam Payne, Alan Stapledon. *The local motivic monodromy conjecture for simplicial nondegenerate singularities.* 2026. — [DOI](https://doi.org/10.1090/cams/68)
 
 ## 10. Worked Example / Concrete Special Case
 

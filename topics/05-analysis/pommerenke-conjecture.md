@@ -4,10 +4,11 @@ title: "Pommerenke Conjecture"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Pommerenke Conjecture
@@ -115,7 +116,7 @@ restricted to $g=\log f'$ with $f$ univalent. Proving $\Sigma^2$ takes exactly t
 - **[SOTA / Recent]** D. Beliaev, S. Smirnov. *Random conformal snowflakes.* Annals of Mathematics **172** (2010), 597–615. [DOI](https://doi.org/10.4007/annals.2010.172.597)
 - **[SOTA / Recent]** O. Ivrii. *On Makarov's principle in conformal mapping.* International Mathematics Research Notices, 2019.
 - **[Survey]** N. G. Makarov. *Fine structure of harmonic measure.* St. Petersburg Mathematical Journal **10** (1999), 217–268.
-- **[Survey]** C. J. Bishop, Y. Peres. *Fractals in Probability and Analysis.* Cambridge University Press, 2017.
+- **[Survey]** C. J. Bishop, Y. Peres. *Fractals in Probability and Analysis.* Cambridge University Press, 2017. [DOI](https://doi.org/10.1017/9781316460238)
 
 ## 10. Worked Example / Concrete Special Case
 

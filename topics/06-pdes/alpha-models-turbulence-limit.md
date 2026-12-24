@@ -4,10 +4,11 @@ title: "Turbulent Cascade and Weak Solutions for the Alpha Models of Fluid Flow"
 topic: 06-pdes
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Turbulent Cascade and Weak Solutions for the Alpha Models of Fluid Flow
@@ -82,13 +83,15 @@ The precise gap is a **defect measure**. Write $u^\alpha\rightharpoonup u$; then
 $$u^\alpha\otimes u^\alpha \rightharpoonup u\otimes u+\mu,\qquad \alpha^2(\nabla u^\alpha)^T\!\cdot\Delta u^\alpha\rightharpoonup \sigma,$$
 with $\mu,\sigma$ matrix-valued measures. One must prove $\mu=0$ and $\sigma=\nabla\pi$ for some pressure $\pi$ (NS-$\alpha$), and separately that the limiting energy flux $\lim_{\alpha\to0}\nu\alpha^2\|\Delta u^\alpha\|^2_{L^2_tL^2}\ge 0$ does not create an energy *gain*. Equivalently: is the $\alpha$-regularization *dissipative in the limit*, or can it inject energy at the defect? For $\alpha$-models the sign of $\sigma$ is not determined by the energy identity, because the $\alpha$-energy $\|u\|^2+\alpha^2\|\nabla u\|^2$ is not the NSE energy. For (B), the gap is between an ensemble-averaged constant-flux statement and any *pointwise-in-$k$* two-sided bound $c\,\varepsilon^{2/3}\alpha^{-8/3}k^{-13/3}\le \langle E(k)\rangle\le C\,\varepsilon^{2/3}\alpha^{-8/3}k^{-13/3}$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Convex integration applied to $\alpha$-models.** Following the Isett/Buckmaster–De Lellis–Székelyhidi–Vicol program, groups are asking whether non-uniqueness/anomalous dissipation constructions survive the Helmholtz filter — i.e. whether the $\alpha\to0$ limit can be steered onto a *non*-Leray–Hopf weak solution. *(frontier — verify)*
 - **Regularized models as selection principles.** Work at Weizmann (Titi and collaborators), Michigan/Case Western (Cheskidov), and Pittsburgh (Layton, Rebholz) treats $\alpha\to0$ as a vanishing-regularization selection criterion, in parallel with vanishing-viscosity and the Leray mollification.
 - **Data assimilation and continuous nudging.** The Azouani–Olson–Titi nudging framework has been transplanted to $\alpha$-models, giving $\alpha$-uniform synchronization results under conditions that also constrain the number of determining modes — an indirect route to (B).
 - **Numerics.** High-resolution comparisons of NS-$\alpha$, Leray-$\alpha$ and Clark-$\alpha$ at $\mathrm{Re}_\lambda\gtrsim 10^3$ consistently show $k^{-5/3}$ for $k\alpha<1$ and a spectrum steeper than $k^{-3}$ but contaminated by a rigid-mode plateau for $k\alpha>1$. Whether the plateau is a finite-resolution artifact is unsettled. *(frontier — verify)*
 - **Stochastic $\alpha$-models.** Holm's stochastic advection by Lie transport (SALT) formulation places $\alpha$ inside a noise correlation length; well-posedness and $\alpha\to0$ limits for the stochastic LANS-$\alpha$ are actively studied at Imperial College. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Quaini et al. (2024) on *Bridging Large Eddy Simulation and Reduced-Order Modeling of Convection-Dominated Flows through Spatial Filtering: Review and Perspectives* ([DOI](https://doi.org/10.3390/fluids9080178)); and Tsai et al. (2024) on *A time-relaxation reduced order model for the turbulent channel flow* ([DOI](https://doi.org/10.1016/j.jcp.2024.113563)).
 
 ## 8. Future Work
 
@@ -100,23 +103,25 @@ with $\mu,\sigma$ matrix-valued measures. One must prove $\mu=0$ and $\sigma=\na
 
 ## 9. Key References
 
-- **[Foundational]** R. Camassa, D. D. Holm. *An integrable shallow water equation with peaked solitons.* Physical Review Letters 71 (1993), 1661–1664.
+- **[Foundational]** R. Camassa, D. D. Holm. *An integrable shallow water equation with peaked solitons.* Physical Review Letters 71 (1993), 1661–1664. [DOI](https://doi.org/10.1103/physrevlett.71.1661)
 - **[Foundational]** D. D. Holm, J. E. Marsden, T. S. Ratiu. *The Euler–Poincaré equations and semidirect products with applications to continuum theories.* Advances in Mathematics 137 (1998), 1–81.
 - **[Foundational]** S. Chen, C. Foias, D. D. Holm, E. Olson, E. S. Titi, S. Wynne. *Camassa–Holm equations as a closure model for turbulent channel and pipe flow.* Physical Review Letters 81 (1998), 5338–5341.
 - **[Foundational]** J. Leray. *Sur le mouvement d'un liquide visqueux emplissant l'espace.* Acta Mathematica 63 (1934), 193–248.
-- **[Core]** C. Foias, D. D. Holm, E. S. Titi. *The Navier–Stokes-alpha model of fluid turbulence.* Physica D 152–153 (2001), 505–519.
-- **[Core]** C. Foias, D. D. Holm, E. S. Titi. *The three dimensional viscous Camassa–Holm equations, and their relation to the Navier–Stokes equations and turbulence theory.* Journal of Dynamics and Differential Equations 14 (2002), 1–35.
+- **[Core]** C. Foias, D. D. Holm, E. S. Titi. *The Navier–Stokes-alpha model of fluid turbulence.* Physica D 152–153 (2001), 505–519. [DOI](https://doi.org/10.1016/s0167-2789(01)00191-9)
+- **[Core]** C. Foias, D. D. Holm, E. S. Titi. *The three dimensional viscous Camassa–Holm equations, and their relation to the Navier–Stokes equations and turbulence theory.* Journal of Dynamics and Differential Equations 14 (2002), 1–35. [DOI](https://doi.org/10.1023/a:1012984210582)
 - **[Core]** A. Cheskidov, D. D. Holm, E. Olson, E. S. Titi. *On a Leray-$\alpha$ model of turbulence.* Proceedings of the Royal Society A 461 (2005), 629–649.
-- **[SOTA / Recent]** V. V. Chepyzhov, E. S. Titi, M. I. Vishik. *On the convergence of solutions of the Leray-$\alpha$ model to the trajectory attractor of the 3D Navier–Stokes system.* Discrete and Continuous Dynamical Systems 17 (2007), 481–500.
-- **[SOTA / Recent]** Y. Cao, E. M. Lunasin, E. S. Titi. *Global well-posedness of the three-dimensional viscous and inviscid simplified Bardina turbulence models.* Communications in Mathematical Sciences 4 (2006), 823–848.
+- **[SOTA / Recent]** V. V. Chepyzhov, E. S. Titi, M. I. Vishik. *On the convergence of solutions of the Leray-$\alpha$ model to the trajectory attractor of the 3D Navier–Stokes system.* Discrete and Continuous Dynamical Systems 17 (2007), 481–500. [DOI](https://doi.org/10.3934/dcds.2007.17.481)
+- **[SOTA / Recent]** Y. Cao, E. M. Lunasin, E. S. Titi. *Global well-posedness of the three-dimensional viscous and inviscid simplified Bardina turbulence models.* Communications in Mathematical Sciences 4 (2006), 823–848. [DOI](https://doi.org/10.4310/cms.2006.v4.n4.a8)
 - **[SOTA / Recent]** A. A. Ilyin, E. M. Lunasin, E. S. Titi. *A modified-Leray-$\alpha$ subgrid scale model of turbulence.* Nonlinearity 19 (2006), 879–897.
 - **[SOTA / Recent]** E. Olson, E. S. Titi. *Viscosity versus vorticity stretching: global well-posedness for a family of Navier–Stokes-alpha-like models.* Nonlinear Analysis 66 (2007), 2427–2458.
-- **[Boundaries]** D. Coutand, J. Peirce, S. Shkoller. *Global well-posedness of weak solutions for the Lagrangian averaged Navier–Stokes equations on bounded domains.* Communications on Pure and Applied Analysis 1 (2002), 35–50.
-- **[Boundaries]** A. Cheskidov. *Boundary layer for the Navier–Stokes-alpha model of fluid turbulence.* Archive for Rational Mechanics and Analysis 172 (2004), 333–362.
-- **[Numerics]** J. P. Graham, D. D. Holm, P. D. Mininni, A. Pouquet. *Three regularization models of the Navier–Stokes equations.* Physics of Fluids 20 (2008), 035107.
-- **[Numerics]** B. J. Geurts, D. D. Holm. *Regularization modeling for large-eddy simulation.* Physics of Fluids 15 (2003), L13–L16.
-- **[Survey]** W. Layton, L. Rebholz. *Approximate Deconvolution Models of Turbulence: Analysis, Phenomenology and Numerical Analysis.* Lecture Notes in Mathematics 2042, Springer, 2012.
+- **[Boundaries]** D. Coutand, J. Peirce, S. Shkoller. *Global well-posedness of weak solutions for the Lagrangian averaged Navier–Stokes equations on bounded domains.* Communications on Pure and Applied Analysis 1 (2002), 35–50. [DOI](https://doi.org/10.3934/cpaa.2002.1.35)
+- **[Boundaries]** A. Cheskidov. *Boundary layer for the Navier–Stokes-alpha model of fluid turbulence.* Archive for Rational Mechanics and Analysis 172 (2004), 333–362. [DOI](https://doi.org/10.1007/s00205-004-0305-x)
+- **[Numerics]** J. P. Graham, D. D. Holm, P. D. Mininni, A. Pouquet. *Three regularization models of the Navier–Stokes equations.* Physics of Fluids 20 (2008), 035107. [DOI](https://doi.org/10.1063/1.2880275)
+- **[Numerics]** B. J. Geurts, D. D. Holm. *Regularization modeling for large-eddy simulation.* Physics of Fluids 15 (2003), L13–L16. [DOI](https://doi.org/10.1063/1.1529180)
+- **[Survey]** W. Layton, L. Rebholz. *Approximate Deconvolution Models of Turbulence: Analysis, Phenomenology and Numerical Analysis.* Lecture Notes in Mathematics 2042, Springer, 2012. [DOI](https://doi.org/10.1007/978-3-642-24409-4)
 - **[Survey]** W. Layton, R. Lewandowski. *On a well-posed turbulence model.* Discrete and Continuous Dynamical Systems – Series B 6 (2006), 111–128.
+- **[SOTA]** Annalisa Quaini, Omer San, et al.. *Bridging Large Eddy Simulation and Reduced-Order Modeling of Convection-Dominated Flows through Spatial Filtering: Review and Perspectives.* 2024. — [DOI](https://doi.org/10.3390/fluids9080178)
+- **[SOTA]** Ping-Hsuan Tsai, Paul Fischer, Traian Iliescu. *A time-relaxation reduced order model for the turbulent channel flow.* 2024. — [DOI](https://doi.org/10.1016/j.jcp.2024.113563)
 
 ## 10. Worked Example / Concrete Special Case
 

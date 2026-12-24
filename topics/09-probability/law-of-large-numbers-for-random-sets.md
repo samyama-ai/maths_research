@@ -4,10 +4,11 @@ title: "Law of Large Numbers for Random Sets"
 topic: 09-probability
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Law of Large Numbers for Random Sets
@@ -103,13 +104,15 @@ Not proven, and the exact boundary:
 
 Crossing (1) requires a substitute for support-function linearisation that survives non-compactness — plausibly a Wijsman-metric or capacity-functional argument rather than an embedding.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Abstract convex combination spaces.** Terán (Oviedo) and Molchanov (Bern) continue the programme of LLNs on metric spaces equipped only with an operation $\lambda a \oplus (1-\lambda) b$; targets include Wasserstein spaces, spaces of persistence diagrams, and Hadamard spaces. *(frontier — verify)* Recent work extends this to Fréchet means and to LLNs where the limit is a barycentre rather than an Aumann integral.
 - **Set-valued statistics.** Partial identification in econometrics (Molchanov–Molinari) uses Artstein–Vitale as the consistency engine for identified sets; open questions concern uniformity of the LLN over classes of moment inequalities.
 - **Topological data analysis.** LLNs for random persistence diagrams and for random simplicial complexes reuse the convexification mechanism in non-linear metric spaces.
 - **Stochastic geometry.** Rates in the Hausdorff CLT for random polytopes and zonoids, where $\mathbb{E}\,\mathrm{co}X$ is a zonoid and the LLN is exact.
 - **Random sets in optimisation.** Sample-average approximation of set-valued maps and subdifferentials relies on uniform (over a parameter) versions of the LLN; uniform laws for unbounded subdifferentials remain partially open. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kadets et al. (2025) on *Strong law of large numbers for random sets in Banach spaces* ([DOI](https://doi.org/10.1007/s13398-025-01776-3)).
 
 ## 8. Future Work
 
@@ -121,20 +124,21 @@ Crossing (1) requires a substitute for support-function linearisation that survi
 
 ## 9. Key References
 
-- **[Foundational]** R. J. Aumann. *Integrals of Set-Valued Functions.* Journal of Mathematical Analysis and Applications 12(1), 1–12, 1965.
-- **[Foundational]** H. Rådström. *An Embedding Theorem for Spaces of Convex Sets.* Proceedings of the American Mathematical Society 3(1), 165–169, 1952.
-- **[Foundational]** Z. Artstein, R. A. Vitale. *A Strong Law of Large Numbers for Random Compact Sets.* The Annals of Probability 3(5), 879–882, 1975.
-- **[Foundational]** R. M. Starr. *Quasi-Equilibria in Markets with Non-Convex Preferences.* Econometrica 37(1), 25–38, 1969.
-- **[Foundational]** F. Hiai, H. Umegaki. *Integrals, Conditional Expectations, and Martingales of Multivalued Functions.* Journal of Multivariate Analysis 7(1), 149–182, 1977.
-- **[SOTA / Recent]** E. Giné, M. G. Hahn, J. Zinn. *Limit Theorems for Random Sets: An Application of Probability in Banach Space Results.* In: Probability in Banach Spaces IV, Lecture Notes in Mathematics 990, Springer, 112–135, 1983.
-- **[SOTA / Recent]** M. L. Puri, D. A. Ralescu. *Strong Law of Large Numbers for Banach Space Valued Random Sets.* The Annals of Probability 11(1), 222–224, 1983.
-- **[SOTA / Recent]** Z. Artstein, S. Hart. *Law of Large Numbers for Random Sets and Allocation Processes.* Mathematics of Operations Research 6(4), 485–492, 1981.
-- **[SOTA / Recent]** F. Hiai. *Strong Laws of Large Numbers for Multivalued Random Variables.* In: Multifunctions and Integrands, Lecture Notes in Mathematics 1091, Springer, 160–172, 1984.
+- **[Foundational]** R. J. Aumann. *Integrals of Set-Valued Functions.* Journal of Mathematical Analysis and Applications 12(1), 1–12, 1965. [DOI](https://doi.org/10.1016/0022-247x(65)90049-1)
+- **[Foundational]** H. Rådström. *An Embedding Theorem for Spaces of Convex Sets.* Proceedings of the American Mathematical Society 3(1), 165–169, 1952. [DOI](https://doi.org/10.1090/s0002-9939-1952-0045938-2)
+- **[Foundational]** Z. Artstein, R. A. Vitale. *A Strong Law of Large Numbers for Random Compact Sets.* The Annals of Probability 3(5), 879–882, 1975. [DOI](https://doi.org/10.1214/aop/1176996275)
+- **[Foundational]** R. M. Starr. *Quasi-Equilibria in Markets with Non-Convex Preferences.* Econometrica 37(1), 25–38, 1969. [DOI](https://doi.org/10.2307/1909201)
+- **[Foundational]** F. Hiai, H. Umegaki. *Integrals, Conditional Expectations, and Martingales of Multivalued Functions.* Journal of Multivariate Analysis 7(1), 149–182, 1977. [DOI](https://doi.org/10.1016/0047-259x(77)90037-9)
+- **[SOTA / Recent]** E. Giné, M. G. Hahn, J. Zinn. *Limit Theorems for Random Sets: An Application of Probability in Banach Space Results.* In: Probability in Banach Spaces IV, Lecture Notes in Mathematics 990, Springer, 112–135, 1983. [DOI](https://doi.org/10.1007/bfb0064267)
+- **[SOTA / Recent]** M. L. Puri, D. A. Ralescu. *Strong Law of Large Numbers for Banach Space Valued Random Sets.* The Annals of Probability 11(1), 222–224, 1983. [DOI](https://doi.org/10.1214/aop/1176993671)
+- **[SOTA / Recent]** Z. Artstein, S. Hart. *Law of Large Numbers for Random Sets and Allocation Processes.* Mathematics of Operations Research 6(4), 485–492, 1981. [DOI](https://doi.org/10.1287/moor.6.4.485)
+- **[SOTA / Recent]** F. Hiai. *Strong Laws of Large Numbers for Multivalued Random Variables.* In: Multifunctions and Integrands, Lecture Notes in Mathematics 1091, Springer, 160–172, 1984. [DOI](https://doi.org/10.1007/bfb0098809)
 - **[SOTA / Recent]** C. Hess. *Loi forte des grands nombres pour des ensembles aléatoires non bornés à valeurs dans un espace de Banach séparable.* Comptes Rendus de l'Académie des Sciences Paris, Série I, 300, 177–180, 1985.
 - **[SOTA / Recent]** P. Terán, I. Molchanov. *The Law of Large Numbers in a Metric Space with a Convex Combination Operation.* Journal of Theoretical Probability 19(4), 875–898, 2006.
-- **[Survey]** I. Molchanov. *Theory of Random Sets.* 2nd edition, Springer, 2017.
-- **[Survey]** I. Molchanov, F. Molinari. *Random Sets in Econometrics.* Cambridge University Press, 2018.
-- **[Survey]** R. J. Aumann, L. S. Shapley. *Values of Non-Atomic Games.* Princeton University Press, 1974.
+- **[Survey]** I. Molchanov. *Theory of Random Sets.* 2nd edition, Springer, 2017. [DOI](https://doi.org/10.1007/978-1-4471-7349-6)
+- **[Survey]** I. Molchanov, F. Molinari. *Random Sets in Econometrics.* Cambridge University Press, 2018. [DOI](https://doi.org/10.1017/9781316392973)
+- **[Survey]** R. J. Aumann, L. S. Shapley. *Values of Non-Atomic Games.* Princeton University Press, 1974. [DOI](https://doi.org/10.2307/2553296)
+- **[SOTA]** Vladimir M. Kadets, Olesia Zavarzina. *Strong law of large numbers for random sets in Banach spaces.* 2025. — [DOI](https://doi.org/10.1007/s13398-025-01776-3)
 
 ## 10. Worked Example / Concrete Special Case
 

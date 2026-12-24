@@ -4,10 +4,11 @@ title: "Kra Conjecture"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kra Conjecture (Kra's Theta Conjecture on the Poincaré Series Operator)
@@ -122,8 +123,8 @@ The exact step to cross: given such $\Gamma$ and $\varepsilon>0$, construct $\va
 - **[SOTA]** I. Kra. *On the vanishing of and spanning sets for Poincaré series for cusp forms.* Acta Mathematica 153 (1984), 47–116. [DOI](https://doi.org/10.1007/bf02392375)
 - **[Related]** D. Niebur and M. Sheingorn. *Characterization of Fuchsian groups whose integrable forms are bounded.* Annals of Mathematics (2) 106 (1977), 239–258. [DOI](https://doi.org/10.2307/1971094)
 - **[Survey / Book]** F. P. Gardiner and N. Lakic. *Quasiconformal Teichmüller Theory.* Mathematical Surveys and Monographs 76, American Mathematical Society, 2000.
-- **[Survey / Book]** P. J. Nicholls. *The Ergodic Theory of Discrete Groups.* LMS Lecture Note Series 143, Cambridge University Press, 1989.
-- **[Background]** A. F. Beardon. *The Geometry of Discrete Groups.* Graduate Texts in Mathematics 91, Springer, 1983.
+- **[Survey / Book]** P. J. Nicholls. *The Ergodic Theory of Discrete Groups.* LMS Lecture Note Series 143, Cambridge University Press, 1989. [DOI](https://doi.org/10.1017/cbo9780511600678)
+- **[Background]** A. F. Beardon. *The Geometry of Discrete Groups.* Graduate Texts in Mathematics 91, Springer, 1983. [DOI](https://doi.org/10.1007/978-1-4612-1146-4)
 
 ## 10. Worked Example / Concrete Special Case
 

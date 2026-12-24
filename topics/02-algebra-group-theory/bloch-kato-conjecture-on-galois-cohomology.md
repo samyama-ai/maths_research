@@ -4,10 +4,11 @@ title: "Bloch-Kato Conjecture on Galois Cohomology"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bloch-Kato Conjecture on Galois Cohomology (Norm Residue Isomorphism Theorem)
@@ -117,12 +118,14 @@ For the statement in Section 1 there is no gap: it is proven. The live boundarie
 - **Tamagawa-number Bloch–Kato.** The conjecture on special values $L(M,0)$ and Tamagawa measures (Bloch–Kato 1990; the equivariant version of Burns–Flach) is open outside abelian cases over $\mathbb{Q}$ and specific motives.
 - **Effectivity.** The proof gives no bound on the number of symbols needed to represent a class in $H^n(k,\mu_\ell^{\otimes n})$, nor an algorithm to produce one. This is a real gap: the theorem is an isomorphism statement with no constructive inverse.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Simplification programs.** Efforts to replace the norm-variety machinery with lighter arguments continue in the motivic homotopy communities at Oslo, Regensburg, Bonn (MPIM), and UCLA/USC. No symbol-free proof of the odd-$\ell$ case exists. *(frontier — verify)*
 - **Prismatic and syntomic analogues.** Bhatt–Morrow–Scholze-style integral $p$-adic Hodge theory has produced $p$-adic comparisons in the spirit of the original Bloch–Kato 1986 paper; extending norm-residue statements to $\ell = p$ over general bases is active. *(frontier — verify)*
 - **Effective/constructive symbol length.** Bounds on symbol length for degree-$n$ classes over fields of bounded cohomological dimension (work in the Merkurjev–Karpenko school on essential dimension and canonical dimension) remain quantitative and incomplete.
 - **Equivariant Tamagawa number conjecture.** Iwasawa-theoretic approaches (Burns, Flach, Kakde, Venjakob) continue to convert main-conjecture inputs into ETNC cases.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bachmann et al. (2025) on *Milnor–Witt Motives* ([DOI](https://doi.org/10.1090/memo/1572)); and Tian (2025) on *Local-global principle and integral Tate conjecture for certain varieties* ([DOI](https://doi.org/10.1090/jams/1054)).
 
 ## 8. Future Work
 
@@ -141,12 +144,14 @@ For the statement in Section 1 there is no gap: it is proven. The live boundarie
 - **[SOTA]** V. Voevodsky. *On motivic cohomology with $\mathbb{Z}/\ell$-coefficients.* Annals of Mathematics 174 (2011), 401–438.
 - **[SOTA]** V. Voevodsky. *Motivic Eilenberg–MacLane spaces.* Publications Mathématiques de l'IHÉS 112 (2010), 1–99. [DOI](https://doi.org/10.1007/s10240-010-0024-9)
 - **[SOTA]** C. Weibel. *The norm residue isomorphism theorem.* Journal of Topology 2 (2009), 346–372. [DOI](https://doi.org/10.1112/jtopol/jtp013)
-- **[SOTA]** A. Suslin, S. Joukhovitski. *Norm varieties.* Journal of Pure and Applied Algebra 206 (2006), 245–276.
+- **[SOTA]** A. Suslin, S. Joukhovitski. *Norm varieties.* Journal of Pure and Applied Algebra 206 (2006), 245–276. [DOI](https://doi.org/10.1016/j.jpaa.2005.12.012)
 - **[Survey / Book]** C. Haesemeyer, C. Weibel. *The Norm Residue Theorem in Motivic Cohomology.* Annals of Mathematics Studies 200, Princeton University Press, 2019. [DOI](https://doi.org/10.23943/princeton/9780691191041.001.0001)
 - **[Survey]** C. Mazza, V. Voevodsky, C. Weibel. *Lecture Notes on Motivic Cohomology.* Clay Mathematics Monographs 2, AMS, 2006.
 - **[Survey]** A. Suslin, V. Voevodsky. *Bloch–Kato conjecture and motivic cohomology with finite coefficients.* In *The Arithmetic and Geometry of Algebraic Cycles*, NATO Sci. Ser. C 548, Kluwer, 2000, 117–189. [DOI](https://doi.org/10.1007/978-94-011-4098-0_5)
 - **[Related]** S. Bloch, K. Kato. *L-functions and Tamagawa numbers of motives.* In *The Grothendieck Festschrift I*, Progress in Mathematics 86, Birkhäuser, 1990, 333–400.
 - **[Related]** T. Geisser, M. Levine. *The Bloch–Kato conjecture and a theorem of Suslin–Voevodsky.* Journal für die reine und angewandte Mathematik 530 (2001), 55–103. [DOI](https://doi.org/10.1515/crll.2001.006)
+- **[SOTA]** Tom Bachmann, Baptiste Calmès, et al.. *Milnor–Witt Motives.* 2025. — [DOI](https://doi.org/10.1090/memo/1572)
+- **[SOTA]** Zhiyu Tian. *Local-global principle and integral Tate conjecture for certain varieties.* 2025. — [DOI](https://doi.org/10.1090/jams/1054)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Exact Critical Temperature of 3D Lattices"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Exact Critical Temperature of 3D Lattices
@@ -107,27 +108,27 @@ The precise barrier: in 2D one has an involution $K\mapsto K^*$ on the model's o
 
 ## 9. Key References
 
-- **[Foundational]** H. A. Kramers, G. H. Wannier. *Statistics of the Two-Dimensional Ferromagnet. Part I.* Physical Review 60, 252–262, 1941.
+- **[Foundational]** H. A. Kramers, G. H. Wannier. *Statistics of the Two-Dimensional Ferromagnet. Part I.* Physical Review 60, 252–262, 1941. [DOI](https://doi.org/10.1103/physrev.60.252)
 - **[Foundational]** L. Onsager. *Crystal Statistics. I. A Two-Dimensional Model with an Order-Disorder Transition.* Physical Review 65, 117–149, 1944.
 - **[Foundational]** S. R. Broadbent, J. M. Hammersley. *Percolation processes I. Crystals and mazes.* Proc. Cambridge Philos. Soc. 53, 629–641, 1957.
-- **[Foundational]** F. J. Wegner. *Duality in Generalized Ising Models and Phase Transitions without Local Order Parameters.* J. Math. Phys. 12, 2259–2272, 1971.
-- **[Foundational]** H. Kesten. *The critical probability of bond percolation on the square lattice equals 1/2.* Comm. Math. Phys. 74, 41–59, 1980.
-- **[Book]** R. J. Baxter. *Exactly Solved Models in Statistical Mechanics.* Academic Press, 1982.
-- **[Book]** G. Grimmett. *Percolation*, 2nd ed. Springer, 1999.
-- **[Structural]** T. Hara, G. Slade. *Mean-field critical behaviour for percolation in high dimensions.* Comm. Math. Phys. 128, 333–391, 1990.
-- **[Structural]** T. Hara, G. Slade. *The self-avoiding-walk and percolation critical points in high dimensions.* Combin. Probab. Comput. 4, 197–215, 1995.
-- **[Structural]** M. Aizenman, H. Duminil-Copin, V. Sidoravicius. *Random currents and continuity of Ising model's spontaneous magnetization.* Comm. Math. Phys. 334, 719–742, 2015.
-- **[Structural]** H. Duminil-Copin, V. Tassion. *A new proof of the sharpness of the phase transition for Bernoulli percolation and the Ising model.* Comm. Math. Phys. 343, 725–745, 2016.
+- **[Foundational]** F. J. Wegner. *Duality in Generalized Ising Models and Phase Transitions without Local Order Parameters.* J. Math. Phys. 12, 2259–2272, 1971. [DOI](https://doi.org/10.1063/1.1665530)
+- **[Foundational]** H. Kesten. *The critical probability of bond percolation on the square lattice equals 1/2.* Comm. Math. Phys. 74, 41–59, 1980. [DOI](https://doi.org/10.1007/bf01197577)
+- **[Book]** R. J. Baxter. *Exactly Solved Models in Statistical Mechanics.* Academic Press, 1982. [DOI](https://doi.org/10.1088/0031-9112/34/4/045)
+- **[Book]** G. Grimmett. *Percolation*, 2nd ed. Springer, 1999. [DOI](https://doi.org/10.1007/978-3-662-03981-6)
+- **[Structural]** T. Hara, G. Slade. *Mean-field critical behaviour for percolation in high dimensions.* Comm. Math. Phys. 128, 333–391, 1990. [DOI](https://doi.org/10.1007/bf02108785)
+- **[Structural]** T. Hara, G. Slade. *The self-avoiding-walk and percolation critical points in high dimensions.* Combin. Probab. Comput. 4, 197–215, 1995. [DOI](https://doi.org/10.1017/s0963548300001607)
+- **[Structural]** M. Aizenman, H. Duminil-Copin, V. Sidoravicius. *Random currents and continuity of Ising model's spontaneous magnetization.* Comm. Math. Phys. 334, 719–742, 2015. [DOI](https://doi.org/10.1007/s00220-014-2093-y)
+- **[Structural]** H. Duminil-Copin, V. Tassion. *A new proof of the sharpness of the phase transition for Bernoulli percolation and the Ising model.* Comm. Math. Phys. 343, 725–745, 2016. [DOI](https://doi.org/10.1007/s00220-015-2480-z)
 - **[Structural]** R. Fitzner, R. van der Hofstad. *Mean-field behavior for nearest-neighbor percolation in $d>10$.* Electron. J. Probab. 22, paper 43, 2017.
 - **[Structural]** M. Aizenman, H. Duminil-Copin. *Marginal triviality of the scaling limits of critical 4D Ising and $\phi_4^4$ models.* Annals of Mathematics 194, 163–235, 2021.
 - **[Complexity]** S. Istrail. *Statistical mechanics, three-dimensionality and NP-completeness I.* Proc. 32nd ACM STOC, 87–96, 2000.
 - **[Refutation]** F. Y. Wu, B. M. McCoy, M. E. Fisher, L. Chayes. *Comment on a recent conjectured solution of the three-dimensional Ising model.* Philosophical Magazine 88, 3093–3095, 2008.
-- **[SOTA / Numerics]** A. M. Ferrenberg, J. Xu, D. P. Landau. *Pushing the limits of Monte Carlo simulations for the three-dimensional Ising model.* Phys. Rev. E 97, 043301, 2018.
-- **[SOTA / Numerics]** J. Wang, Z. Zhou, W. Zhang, T. M. Garoni, Y. Deng. *Bond and site percolation in three dimensions.* Phys. Rev. E 87, 052107, 2013.
-- **[SOTA / Numerics]** X. Xu, J. Wang, J.-P. Lv, Y. Deng. *Simultaneous analysis of three-dimensional percolation models.* Frontiers of Physics 9, 113–119, 2014.
+- **[SOTA / Numerics]** A. M. Ferrenberg, J. Xu, D. P. Landau. *Pushing the limits of Monte Carlo simulations for the three-dimensional Ising model.* Phys. Rev. E 97, 043301, 2018. [DOI](https://doi.org/10.1103/physreve.97.043301)
+- **[SOTA / Numerics]** J. Wang, Z. Zhou, W. Zhang, T. M. Garoni, Y. Deng. *Bond and site percolation in three dimensions.* Phys. Rev. E 87, 052107, 2013. [DOI](https://doi.org/10.1103/physreve.87.052107)
+- **[SOTA / Numerics]** X. Xu, J. Wang, J.-P. Lv, Y. Deng. *Simultaneous analysis of three-dimensional percolation models.* Frontiers of Physics 9, 113–119, 2014. [DOI](https://doi.org/10.1007/s11467-013-0403-z)
 - **[SOTA / Bootstrap]** F. Kos, D. Poland, D. Simmons-Duffin, A. Vichi. *Precision islands in the Ising and O(N) models.* JHEP 08 (2016) 036.
-- **[Exact 2D thresholds]** R. M. Ziff, C. R. Scullard. *Exact bond percolation thresholds in two dimensions.* J. Phys. A 39, 15083–15090, 2006.
-- **[Survey]** H. Duminil-Copin. *Lectures on the Ising and Potts models on the hypercubic lattice.* In *Random Graphs, Phase Transitions, and the Gaussian Free Field*, Springer PROMS 304, 35–161, 2020.
+- **[Exact 2D thresholds]** R. M. Ziff, C. R. Scullard. *Exact bond percolation thresholds in two dimensions.* J. Phys. A 39, 15083–15090, 2006. [DOI](https://doi.org/10.1088/0305-4470/39/49/003)
+- **[Survey]** H. Duminil-Copin. *Lectures on the Ising and Potts models on the hypercubic lattice.* In *Random Graphs, Phase Transitions, and the Gaussian Free Field*, Springer PROMS 304, 35–161, 2020. [DOI](https://doi.org/10.1007/978-3-030-32011-9_2)
 
 ## 10. Worked Example / Concrete Special Case
 

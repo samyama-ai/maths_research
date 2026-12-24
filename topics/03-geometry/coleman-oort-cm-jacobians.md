@@ -4,10 +4,11 @@ title: "Coleman's Conjecture on Jacobians with Complex Multiplication"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Coleman's Conjecture on Jacobians with Complex Multiplication
@@ -84,12 +85,14 @@ Proven: no special subvariety of certain *restricted types* (Shimura curves in t
 
 The exact barrier: current arguments require either (i) an explicit presentation of the family (cyclic/Galois cover, hyperelliptic fibration) to compute Higgs data and slopes, or (ii) a Shimura datum of restricted Hodge type to control the sub-VHS. Neither hypothesis is available for a hypothetical special $Z \subseteq \mathcal{T}_g$ produced abstractly by André–Oort. Crossing the gap means proving an unconditional numerical obstruction — e.g. an upper bound on $\deg E^{1,0}$ for *any* family of curves of genus $g \ge 8$ over a special base — from the geometry of the Torelli map alone.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Second fundamental form school (Pavia/Milan: Frediani, Colombo, Ghigi, Penegini).** Systematic exclusion of totally geodesic subvarieties in $\mathcal{T}_g$ via the second Gaussian map, extended from Galois covers to families of curves with prescribed ramification. Recent work targets the Prym–Torelli and bielliptic loci by the same method.
 - **Higgs-bundle/Arakelov school (Mainz–Shanghai: Lu, Zuo, Chen, collaborators).** Pushing the $g \ge 8$ hyperelliptic exclusion toward the general Shimura-curve case using slope inequalities for fibred surfaces and Fujita decompositions.
 - **Unlikely intersections (Pila, Tsimerman, Daw, Orr).** Effective/quantitative André–Oort and Ax–Schanuel for $\mathcal{A}_g$; effective Galois-orbit bounds are now available for CM points, opening the possibility of *effective* finiteness statements once the geometric input is supplied. *(frontier — verify)*
 - **Computational searches.** Enumeration of Galois covers with $g \ge 8$ whose eigenperiod data could be special; all searches to date report no candidates. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Colombo et al. (2025) on *Asymptotic directions in the moduli space of curves* ([DOI](https://doi.org/10.1515/crelle-2025-0035)); and Lin et al. (2024) on *Abelian Covers of ℙ1 of p -Ordinary Ekedahl–Oort Type* ([DOI](https://doi.org/10.1093/imrn/rnae241)).
 
 ## 8. Future Work
 
@@ -102,21 +105,23 @@ The exact barrier: current arguments require either (i) an explicit presentation
 ## 9. Key References
 
 - **[Foundational]** R. Coleman. *Torsion points on curves.* In: Galois Representations and Arithmetic Algebraic Geometry, Adv. Stud. Pure Math. 12, North-Holland, 1987, pp. 235–247.
-- **[Foundational]** J. de Jong, R. Noot. *Jacobians with complex multiplication.* In: Arithmetic Algebraic Geometry (Texel 1989), Progr. Math. 89, Birkhäuser, 1991, pp. 177–192.
+- **[Foundational]** J. de Jong, R. Noot. *Jacobians with complex multiplication.* In: Arithmetic Algebraic Geometry (Texel 1989), Progr. Math. 89, Birkhäuser, 1991, pp. 177–192. [DOI](https://doi.org/10.1007/978-1-4612-0457-2_8)
 - **[Foundational]** F. Oort. *Canonical liftings and dense sets of CM-points.* In: Arithmetic Geometry (Cortona 1994), Symposia Math. XXXVII, Cambridge Univ. Press, 1997, pp. 228–234.
-- **[Foundational]** P. Deligne, G. D. Mostow. *Monodromy of hypergeometric functions and non-lattice integral monodromy.* Publ. Math. IHÉS 63 (1986), 5–89.
-- **[Survey]** B. Moonen, F. Oort. *The Torelli locus and special subvarieties.* Handbook of Moduli, Vol. II, Adv. Lect. Math. 25, International Press, 2013, pp. 549–594.
-- **[Foundational]** B. Moonen. *Linearity properties of Shimura varieties, I.* J. Algebraic Geom. 7 (1998), 539–567.
-- **[SOTA]** B. Moonen. *Special subvarieties arising from families of cyclic covers of the projective line.* Documenta Mathematica 15 (2010), 793–819.
-- **[Foundational]** E. Viehweg, K. Zuo. *A characterization of certain Shimura curves in the moduli stack of abelian varieties.* J. Differential Geom. 66 (2004), 233–287.
-- **[SOTA]** K. Chen, X. Lu, K. Zuo. *On the Oort conjecture for Shimura varieties of unitary and orthogonal types.* Compositio Mathematica 152 (2016), 889–917.
-- **[SOTA]** X. Lu, K. Zuo. *The Oort conjecture on Shimura curves in the Torelli locus of curves.* Journal de Mathématiques Pures et Appliquées 108 (2017), 533–563.
-- **[SOTA]** P. Frediani, A. Ghigi, M. Penegini. *Shimura varieties in the Torelli locus via Galois coverings.* Int. Math. Res. Not. IMRN 2015, no. 20, 10595–10623.
+- **[Foundational]** P. Deligne, G. D. Mostow. *Monodromy of hypergeometric functions and non-lattice integral monodromy.* Publ. Math. IHÉS 63 (1986), 5–89. [DOI](https://doi.org/10.1007/bf02831622)
+- **[Survey]** B. Moonen, F. Oort. *The Torelli locus and special subvarieties.* Handbook of Moduli, Vol. II, Adv. Lect. Math. 25, International Press, 2013, pp. 549–594. [arXiv:1112.0933](https://arxiv.org/abs/1112.0933)
+- **[Foundational]** B. Moonen. *Linearity properties of Shimura varieties, I.* J. Algebraic Geom. 7 (1998), 539–567. [DOI](https://doi.org/10.1090/jag/1618140)
+- **[SOTA]** B. Moonen. *Special subvarieties arising from families of cyclic covers of the projective line.* Documenta Mathematica 15 (2010), 793–819. [DOI](https://doi.org/10.4171/dm/314)
+- **[Foundational]** E. Viehweg, K. Zuo. *A characterization of certain Shimura curves in the moduli stack of abelian varieties.* J. Differential Geom. 66 (2004), 233–287. [DOI](https://doi.org/10.4310/jdg/1102538611)
+- **[SOTA]** K. Chen, X. Lu, K. Zuo. *On the Oort conjecture for Shimura varieties of unitary and orthogonal types.* Compositio Mathematica 152 (2016), 889–917. [DOI](https://doi.org/10.1112/s0010437x15007794)
+- **[SOTA]** X. Lu, K. Zuo. *The Oort conjecture on Shimura curves in the Torelli locus of curves.* Journal de Mathématiques Pures et Appliquées 108 (2017), 533–563. [DOI](https://doi.org/10.1016/j.matpur.2019.01.001)
+- **[SOTA]** P. Frediani, A. Ghigi, M. Penegini. *Shimura varieties in the Torelli locus via Galois coverings.* Int. Math. Res. Not. IMRN 2015, no. 20, 10595–10623. [DOI](https://doi.org/10.1093/imrn/rnu272)
 - **[SOTA]** J. Tsimerman. *The André–Oort conjecture for $\mathcal{A}_g$.* Annals of Mathematics 187 (2018), 379–390.
-- **[Monograph]** J. C. Rohde. *Cyclic Coverings, Calabi–Yau Manifolds and Complex Multiplication.* Lecture Notes in Mathematics 1975, Springer, 2009.
-- **[Technique]** E. Colombo, G. P. Pirola, A. Tortora. *Hodge-Gaussian maps.* Ann. Scuola Norm. Sup. Pisa Cl. Sci. (4) 30 (2001), 125–146.
-- **[Technique]** E. Colombo, P. Frediani. *Siegel metric and curvature of the moduli space of curves.* Trans. Amer. Math. Soc. 362 (2010), 1231–1246.
-- **[Examples]** S. Grushevsky, M. Möller. *Explicit formulas for infinitely many Shimura curves in genus 4.* Asian Journal of Mathematics 22 (2018), 381–390.
+- **[Monograph]** J. C. Rohde. *Cyclic Coverings, Calabi–Yau Manifolds and Complex Multiplication.* Lecture Notes in Mathematics 1975, Springer, 2009. [DOI](https://doi.org/10.1007/978-3-642-00639-5)
+- **[Technique]** E. Colombo, G. P. Pirola, A. Tortora. *Hodge-Gaussian maps.* Ann. Scuola Norm. Sup. Pisa Cl. Sci. (4) 30 (2001), 125–146. [arXiv:math/0005283](https://arxiv.org/abs/math/0005283)
+- **[Technique]** E. Colombo, P. Frediani. *Siegel metric and curvature of the moduli space of curves.* Trans. Amer. Math. Soc. 362 (2010), 1231–1246. [DOI](https://doi.org/10.1090/s0002-9947-09-04845-4)
+- **[Examples]** S. Grushevsky, M. Möller. *Explicit formulas for infinitely many Shimura curves in genus 4.* Asian Journal of Mathematics 22 (2018), 381–390. [DOI](https://doi.org/10.4310/ajm.2018.v22.n2.a12)
+- **[SOTA]** Elisabetta Marta Colombo, Paola Frediani, Gian Pietro Pirola. *Asymptotic directions in the moduli space of curves.* 2025. — [DOI](https://doi.org/10.1515/crelle-2025-0035)
+- **[SOTA]** Yuxin Lin, Elena Mantovan, Deepesh Singhal. *Abelian Covers of ℙ1 of p -Ordinary Ekedahl–Oort Type.* 2024. — [DOI](https://doi.org/10.1093/imrn/rnae241)
 
 ## 10. Worked Example / Concrete Special Case
 

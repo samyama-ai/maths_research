@@ -4,10 +4,11 @@ title: "Turaev Surface Words Conjecture"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Turaev Surface Words Conjecture
@@ -82,12 +83,14 @@ Proven: (N1)–(N3) hold for every Turaev surface word system, and they suffice 
 
 Missing: a **reconstruction map**. Given $W$ satisfying (N1)–(N3), one has an alternating link diagram $D_W$ on the abstract surface $\Sigma$, and $\Sigma$ bounds handlebodies making $S^3$. What is not known is whether the pair $(\Sigma, D_W)$ can always be isotoped so that $\Sigma$ is the *Turaev* surface of the image of $D_W$ under the projection $\Sigma \to S^2$ — i.e. whether the saddle-cobordism structure can be recovered. The gap is exactly the step from "$\Sigma$ is a Heegaard surface carrying an alternating diagram" to "$\Sigma$ arises from a spherical diagram by the $s_A \to s_B$ cobordism".
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Alternating-decomposition school** (Kim, Lowrance, Vassar/Bard College): pushing the genus-one normal form to genus two, where the decomposition graph is no longer a cycle. *(frontier — verify)*
 - **Kindred's geometric programme**: state surfaces, checkerboard/plumbing techniques and a geometric proof of the flyping theorem give tools for isotoping alternating diagrams on surfaces; adapting them to the reconstruction step is the most direct attack. *(frontier — verify)*
 - **Ribbon-graph combinatorics** (Ellis-Monaghan, Moffatt, and collaborators): partial duality and twisted duality as a group action on word systems, seeking an orbit invariant distinguishing realizable from non-realizable. *(frontier — verify)*
 - **Computational enumeration**: exhaustive generation of orientable ribbon graphs with $n \le 14$ edges and $S^3$-recognition on the resulting Heegaard diagrams (Regina/SnapPy pipelines) as a counterexample search. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Beldon et al. (2024) on *Near extremal Khovanov homology of Turaev genus one links* ([DOI](https://doi.org/10.1016/j.topol.2024.108861)); and Vílchez et al. (2026) on *On the arc index and Turaev genus of a link* ([DOI](https://doi.org/10.1007/s13398-026-01856-y)).
 
 ## 8. Future Work
 
@@ -110,6 +113,8 @@ Missing: a **reconstruction map**. Given $W$ satisfying (N1)–(N3), one has an 
 - **[SOTA / Recent]** O. Dasbach, A. Lowrance. *Turaev genus, knot signature, and the knot homology concordance invariants.* Proc. Amer. Math. Soc. **139** (2011), 2631–2645. [DOI](https://doi.org/10.1090/s0002-9939-2010-10698-6)
 - **[Survey]** A. Champanerkar, I. Kofman. *A survey on the Turaev genus of knots.* Acta Mathematica Vietnamica **39** (2014), 497–514. [DOI](https://doi.org/10.1007/s40306-014-0083-y)
 - **[Survey]** J. Ellis-Monaghan, I. Moffatt. *Graphs on Surfaces: Dualities, Polynomials, and Knots.* SpringerBriefs in Mathematics, Springer, 2013. [DOI](https://doi.org/10.5860/choice.51-3890)
+- **[SOTA]** Theo Beldon, Mia Destefano, et al.. *Near extremal Khovanov homology of Turaev genus one links.* 2024. — [DOI](https://doi.org/10.1016/j.topol.2024.108861)
+- **[SOTA]** Álvaro Del Valle Vílchez, Adam M. Lowrance. *On the arc index and Turaev genus of a link.* 2026. — [DOI](https://doi.org/10.1007/s13398-026-01856-y)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Hardness of Approximating Densest k-Subgraph"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hardness of Approximating Densest k-Subgraph
@@ -109,11 +110,11 @@ Proven lower bound: ratio $n^{1/(\log\log n)^{c}}=n^{o(1)}$ under ETH. Proven up
 - **[Hardness]** M. Braverman, Y. K. Ko, A. Rubinstein, O. Weinstein. *ETH Hardness for Densest-k-Subgraph with Perfect Completeness.* SODA 2017, 1326–1341.
 - **[Hardness]** N. Alon, S. Arora, R. Manokaran, D. Moshkovitz, O. Weinstein. *Inapproximability of Densest κ-Subgraph from Average Case Hardness.* Manuscript, 2011.
 - **[Recent]** C. Jones, A. Potechin, G. Rajendran, J. Xu. *Sum-of-Squares Lower Bounds for Densest k-Subgraph.* STOC 2023, 84–95.
-- **[Recent]** E. Chlamtáč, P. Manurangsi, D. Moshkovitz, A. Vijayaraghavan. *Approximation Algorithms for Label Cover and The Log-Density Threshold.* SODA 2017, 900–919.
+- **[Recent]** E. Chlamtáč, P. Manurangsi, D. Moshkovitz, A. Vijayaraghavan. *Approximation Algorithms for Label Cover and The Log-Density Threshold.* SODA 2017, 900–919. [DOI](https://doi.org/10.1137/1.9781611974782.57)
 - **[Related]** P. Manurangsi. *Inapproximability of Maximum Biclique Problems, Minimum k-Cut and Densest At-Least-k-Subgraph from the Small Set Expansion Hypothesis.* Algorithms 11(1):10, 2018.
-- **[Related]** S. Khuller, B. Saha. *On Finding Dense Subgraphs.* ICALP 2009, LNCS 5555, 597–608.
-- **[Related]** S. Arora, D. Karger, M. Karpinski. *Polynomial Time Approximation Schemes for Dense Instances of NP-Hard Problems.* Journal of Computer and System Sciences 58(1):193–210, 1999.
-- **[Survey]** T. Lanciano, A. Miyauchi, A. Fazzone, F. Bonchi. *A Survey on the Densest Subgraph Problem and Its Variants.* ACM Computing Surveys 56(8), 2024.
+- **[Related]** S. Khuller, B. Saha. *On Finding Dense Subgraphs.* ICALP 2009, LNCS 5555, 597–608. [DOI](https://doi.org/10.1007/978-3-642-02927-1_50)
+- **[Related]** S. Arora, D. Karger, M. Karpinski. *Polynomial Time Approximation Schemes for Dense Instances of NP-Hard Problems.* Journal of Computer and System Sciences 58(1):193–210, 1999. [DOI](https://doi.org/10.1006/jcss.1998.1605)
+- **[Survey]** T. Lanciano, A. Miyauchi, A. Fazzone, F. Bonchi. *A Survey on the Densest Subgraph Problem and Its Variants.* ACM Computing Surveys 56(8), 2024. [DOI](https://doi.org/10.1145/3653298)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Log-Rank Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Log-Rank Conjecture
@@ -75,13 +76,15 @@ Proven: $D(f)\le O(\sqrt{r})$, i.e. $D \le 2^{(\log_2 r)/2 + O(1)}$. Conjectured
 
 Concretely, the single missing step is the **large monochromatic rectangle lemma**: prove that every rank-$r$ Boolean matrix contains a monochromatic rectangle of density $\ge 2^{-(\log r)^{c}}$. Currently the best guaranteed density is $2^{-\Theta(\sqrt r)}$. Nisan–Wigderson's equivalence means this one lemma is not merely sufficient but equivalent to the conjecture. On the lower-bound side, the gap is between exponent $1.631$ and any super-constant exponent: no construction is known giving $D \ge (\log r)^{\omega(1)}$, and no argument rules one out.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Matrix discrepancy.** Sudakov and Tomon's transfer of Spencer-type discrepancy machinery to low-rank Boolean matrices is the most active technical line, and has already removed Lovett's log factor *(frontier — verify)*. Whether discrepancy methods can beat $r^{1/2-\varepsilon}$ is the immediate open question (ETH Zürich, UCSD).
 - **Post-PFR additive combinatorics.** With Marton's conjecture proved, the Ben-Sasson–Lovett–Ron-Zewi programme is being re-run to push degree-$d$ XOR functions to unconditional polylog bounds with explicit dependence on $d$ *(frontier — verify)*.
 - **Structured classes.** Extensions of the AND-function and lifting results (Knop–Lovett–McGuire–Yuan) to general gadget compositions; Fourier-sparsity questions for parity decision trees (Zhang, Tsang, and collaborators).
 - **Refutation attempts.** Search for base matrices improving on Kushilevitz's exponent by exhaustive/SAT-based search over small rank matrices, and via pseudorandom algebraic constructions.
 - **Quantum and approximate variants.** After the refutation of log-approximate-rank, attention has moved to which weakened rank measures (e.g. $\gamma_2$, approximate nonnegative rank) *do* characterize randomized complexity.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hatami et al. (2024) on *Guest Column: Structure in Communication Complexity and Constant-Cost Complexity Classes* ([DOI](https://doi.org/10.1145/3654780.3654788)); and Balla et al. (2025) on *Factorization norms and an inverse theorem for MaxCut* ([DOI](https://doi.org/10.1109/focs63196.2025.00049)).
 
 ## 8. Future Work
 
@@ -94,20 +97,22 @@ Concretely, the single missing step is the **large monochromatic rectangle lemma
 ## 9. Key References
 
 - **[Foundational]** L. Lovász, M. Saks. *Lattices, Möbius functions and communication complexity.* Proc. 29th IEEE FOCS, 81–90, 1988.
-- **[Foundational]** K. Mehlhorn, E. M. Schmidt. *Las Vegas is better than determinism in VLSI and distributed computing.* Proc. 14th ACM STOC, 330–337, 1982.
-- **[Foundational]** N. Nisan, A. Wigderson. *On rank vs. communication complexity.* Combinatorica 15(4):557–565, 1995.
-- **[SOTA]** S. Lovett. *Communication is bounded by root of rank.* Journal of the ACM 63(1), Article 1, 2016 (STOC 2014).
-- **[SOTA / Recent]** B. Sudakov, I. Tomon. *Matrix discrepancy and the log-rank conjecture.* Preprint, 2023.
-- **[Recent]** A. Chattopadhyay, N. S. Mande, A. A. Sherstov. *The log-approximate-rank conjecture is false.* Journal of the ACM 67(4), 2020 (STOC 2019).
-- **[Recent]** A. Knop, S. Lovett, S. McGuire, W. Yuan. *Log-rank and lifting for AND-functions.* Proc. 53rd ACM STOC, 2021.
-- **[Recent]** H.-Y. Tsang, C. H. Wong, N. Xie, S. Zhang. *Fourier sparsity, spectral norm, and the log-rank conjecture.* Proc. 54th IEEE FOCS, 658–667, 2013.
-- **[Recent]** H. Hatami, K. Hosseini, S. Lovett. *Structure of protocols for XOR functions.* SIAM Journal on Computing 47(1):208–217, 2018 (FOCS 2016).
-- **[Recent]** E. Ben-Sasson, S. Lovett, N. Ron-Zewi. *An additive combinatorics approach relating rank to communication complexity.* Proc. 53rd IEEE FOCS, 177–186, 2012.
+- **[Foundational]** K. Mehlhorn, E. M. Schmidt. *Las Vegas is better than determinism in VLSI and distributed computing.* Proc. 14th ACM STOC, 330–337, 1982. [DOI](https://doi.org/10.1145/800070.802208)
+- **[Foundational]** N. Nisan, A. Wigderson. *On rank vs. communication complexity.* Combinatorica 15(4):557–565, 1995. [DOI](https://doi.org/10.1007/bf01192527)
+- **[SOTA]** S. Lovett. *Communication is bounded by root of rank.* Journal of the ACM 63(1), Article 1, 2016 (STOC 2014). [DOI](https://doi.org/10.1145/2724704)
+- **[SOTA / Recent]** B. Sudakov, I. Tomon. *Matrix discrepancy and the log-rank conjecture.* Preprint, 2023. [DOI](https://doi.org/10.1007/s10107-024-02117-9)
+- **[Recent]** A. Chattopadhyay, N. S. Mande, A. A. Sherstov. *The log-approximate-rank conjecture is false.* Journal of the ACM 67(4), 2020 (STOC 2019). [DOI](https://doi.org/10.1145/3396695)
+- **[Recent]** A. Knop, S. Lovett, S. McGuire, W. Yuan. *Log-rank and lifting for AND-functions.* Proc. 53rd ACM STOC, 2021. [DOI](https://doi.org/10.1145/3406325.3450999)
+- **[Recent]** H.-Y. Tsang, C. H. Wong, N. Xie, S. Zhang. *Fourier sparsity, spectral norm, and the log-rank conjecture.* Proc. 54th IEEE FOCS, 658–667, 2013. [DOI](https://doi.org/10.1109/focs.2013.76)
+- **[Recent]** H. Hatami, K. Hosseini, S. Lovett. *Structure of protocols for XOR functions.* SIAM Journal on Computing 47(1):208–217, 2018 (FOCS 2016). [DOI](https://doi.org/10.1137/17m1136869)
+- **[Recent]** E. Ben-Sasson, S. Lovett, N. Ron-Zewi. *An additive combinatorics approach relating rank to communication complexity.* Proc. 53rd IEEE FOCS, 177–186, 2012. [DOI](https://doi.org/10.1109/focs.2012.39)
 - **[Recent]** W. T. Gowers, B. Green, F. Manners, T. Tao. *On a conjecture of Marton.* Annals of Mathematics 201, 2025.
-- **[Structural]** A. Kotlov, L. Lovász. *The rank and size of graphs.* Journal of Graph Theory 23(2):185–189, 1996.
-- **[Survey]** S. Lovett. *Recent advances on the log-rank conjecture in communication complexity.* Bulletin of the EATCS 112, 2014.
-- **[Survey / Book]** E. Kushilevitz, N. Nisan. *Communication Complexity.* Cambridge University Press, 1997.
-- **[Survey]** M. Göös, T. Pitassi, T. Watson. *Deterministic communication vs. partition number.* SIAM Journal on Computing 47(6):2435–2450, 2018.
+- **[Structural]** A. Kotlov, L. Lovász. *The rank and size of graphs.* Journal of Graph Theory 23(2):185–189, 1996. [DOI](https://doi.org/10.1002/(sici)1097-0118(199610)23:2<185::aid-jgt9>3.0.co;2-p)
+- **[Survey]** S. Lovett. *Recent advances on the log-rank conjecture in communication complexity.* Bulletin of the EATCS 112, 2014. [arXiv:1403.8106](https://arxiv.org/abs/1403.8106)
+- **[Survey / Book]** E. Kushilevitz, N. Nisan. *Communication Complexity.* Cambridge University Press, 1997. [DOI](https://doi.org/10.1017/cbo9780511574948)
+- **[Survey]** M. Göös, T. Pitassi, T. Watson. *Deterministic communication vs. partition number.* SIAM Journal on Computing 47(6):2435–2450, 2018. [DOI](https://doi.org/10.1137/16m1059369)
+- **[SOTA]** Hamed Hatami, Pooya Hatami. *Guest Column: Structure in Communication Complexity and Constant-Cost Complexity Classes.* 2024. — [DOI](https://doi.org/10.1145/3654780.3654788)
+- **[SOTA]** Igor Balla, Lianna Hambardzumyan, István Tomon. *Factorization norms and an inverse theorem for MaxCut.* 2025. — [DOI](https://doi.org/10.1109/focs63196.2025.00049)
 
 ## 10. Worked Example / Concrete Special Case
 

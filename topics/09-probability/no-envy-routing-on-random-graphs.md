@@ -4,10 +4,11 @@ title: "No-Envy Routing on Random Graphs"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # No-Envy Routing on Random Graphs
@@ -83,12 +84,14 @@ Conjectured: on *sparse* random graphs with *multi-commodity, integral* demand, 
 
 The gap is one specific step: **an $O(1)$-versus-$O(\log n)$ separation for stretch equalization on graphs of logarithmic diameter with unit indivisible demands.** Equivalently, one needs a rounding of the (fair, fractional) Wardrop flow into integral paths that perturbs each agent's stretch by $O(1)$ additively rather than by a factor growing with the diameter. Randomized rounding perturbs a path of length $\Theta(\log n)$ by $\Theta(\sqrt{\log n})$ in the standard analysis; correlated (negatively dependent) rounding schemes that preserve path structure and give $O(1)$ deviation are not known.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Local-limit fair division.** Groups working on Benjamini–Schramm limits of allocation problems are trying to define envy as a factor-of-i.i.d. quantity on the $d$-regular tree, so that a fair routing becomes an invariant random process; this would move (A) into the ergodic-theoretic toolkit. *(frontier — verify)*
 - **Fairness in atomic congestion games.** Work extending price-of-fairness bounds from divisible resources to atomic routing games; the target statement is a $\rho \le 2$ bound for affine latencies on arbitrary graphs, which would immediately upper-bound $\rho_d$. *(frontier — verify)*
 - **Dependent rounding for path systems.** Adaptations of pipage/swap rounding aimed at concentration of *per-agent* path cost rather than per-edge load — the direct attack on Section 6.
 - **Empirical/algorithmic.** Sampling-based searches on $\mathcal{G}_{n,3}$ and $G(n,\lambda/n)$ for $n$ up to a few thousand, measuring the empirical envy gap and fitting $\rho_d$; current data are consistent with $\rho_d - 1$ decaying like $1/d$ but cannot separate $1/d$ from $1/(d\log d)$. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Liu et al. (2024) on *Mixed Fair Division: A Survey* ([DOI](https://doi.org/10.1613/jair.1.15800)); and Akrami et al. (2025) on *Epistemic EFX Allocations Exist for Monotone Valuations* ([DOI](https://doi.org/10.1609/aaai.v39i13.33476)).
 
 ## 8. Future Work
 
@@ -99,24 +102,26 @@ The gap is one specific step: **an $O(1)$-versus-$O(\log n)$ separation for stre
 
 ## 9. Key References
 
-- **[Foundational]** M. Beckmann, C. B. McGuire, C. B. Winsten. *Studies in the Economics of Transportation.* Yale University Press, 1956.
+- **[Foundational]** M. Beckmann, C. B. McGuire, C. B. Winsten. *Studies in the Economics of Transportation.* Yale University Press, 1956. [DOI](https://doi.org/10.2307/3007560)
 - **[Foundational]** D. Foley. *Resource Allocation and the Public Sector.* Yale Economic Essays 7, 1967.
-- **[Foundational]** H. Varian. *Equity, Envy, and Efficiency.* Journal of Economic Theory 9(1), 1974.
+- **[Foundational]** H. Varian. *Equity, Envy, and Efficiency.* Journal of Economic Theory 9(1), 1974. [DOI](https://doi.org/10.1016/0022-0531(74)90075-1)
 - **[Foundational]** D. Braess. *Über ein Paradoxon aus der Verkehrsplanung.* Unternehmensforschung 12, 1968.
-- **[Foundational]** T. Roughgarden, É. Tardos. *How Bad Is Selfish Routing?* Journal of the ACM 49(2), 2002.
-- **[SOTA / Recent]** G. Valiant, T. Roughgarden. *Braess's Paradox in Large Random Graphs.* Random Structures & Algorithms 37(4), 2010.
+- **[Foundational]** T. Roughgarden, É. Tardos. *How Bad Is Selfish Routing?* Journal of the ACM 49(2), 2002. [DOI](https://doi.org/10.1145/506147.506153)
+- **[SOTA / Recent]** G. Valiant, T. Roughgarden. *Braess's Paradox in Large Random Graphs.* Random Structures & Algorithms 37(4), 2010. [DOI](https://doi.org/10.1002/rsa.20325)
 - **[SOTA / Recent]** F. Chung, S. J. Young, W. Zhao. *Braess's Paradox in Expanders.* Random Structures & Algorithms 41(4), 2012.
-- **[SOTA / Recent]** J. Dickerson, J. Goldman, J. Karp, A. Procaccia, T. Sandholm. *The Computational Rise and Fall of Fairness.* AAAI, 2014.
-- **[SOTA / Recent]** P. Manurangsi, W. Suksompong. *When Do Envy-Free Allocations Exist?* SIAM Journal on Discrete Mathematics 34(3), 2020.
-- **[SOTA / Recent]** D. Bertsimas, V. F. Farias, N. Trichakis. *The Price of Fairness.* Operations Research 59(1), 2011.
-- **[SOTA / Recent]** J. Kleinberg, Y. Rabani, É. Tardos. *Fairness in Routing and Load Balancing.* Journal of Computer and System Sciences 63(1), 2001.
-- **[SOTA / Recent]** H. Räcke. *Optimal Hierarchical Decompositions for Congestion Minimization in Networks.* STOC, 2008.
-- **[Survey]** T. Roughgarden. *Selfish Routing and the Price of Anarchy.* MIT Press, 2005.
-- **[Survey]** D. Aldous, J. M. Steele. *The Objective Method: Probabilistic Combinatorial Optimization and Local Weak Convergence.* In *Probability on Discrete Structures*, Springer, 2004.
-- **[Survey]** G. Amanatidis, H. Aziz, G. Birmpas, A. Filos-Ratsikas, B. Li, H. Moulin, A. Voudouris, X. Wu. *Fair Division of Indivisible Goods: Recent Progress and Open Questions.* Artificial Intelligence 322, 2023.
-- **[Survey]** R. van der Hofstad. *Random Graphs and Complex Networks, Volume 1.* Cambridge University Press, 2017.
+- **[SOTA / Recent]** J. Dickerson, J. Goldman, J. Karp, A. Procaccia, T. Sandholm. *The Computational Rise and Fall of Fairness.* AAAI, 2014. [DOI](https://doi.org/10.1609/aaai.v28i1.8884)
+- **[SOTA / Recent]** P. Manurangsi, W. Suksompong. *When Do Envy-Free Allocations Exist?* SIAM Journal on Discrete Mathematics 34(3), 2020. [DOI](https://doi.org/10.1137/19m1279125)
+- **[SOTA / Recent]** D. Bertsimas, V. F. Farias, N. Trichakis. *The Price of Fairness.* Operations Research 59(1), 2011. [DOI](https://doi.org/10.1287/opre.1100.0865)
+- **[SOTA / Recent]** J. Kleinberg, Y. Rabani, É. Tardos. *Fairness in Routing and Load Balancing.* Journal of Computer and System Sciences 63(1), 2001. [DOI](https://doi.org/10.1109/sffcs.1999.814631)
+- **[SOTA / Recent]** H. Räcke. *Optimal Hierarchical Decompositions for Congestion Minimization in Networks.* STOC, 2008. [DOI](https://doi.org/10.1145/1374376.1374415)
+- **[Survey]** T. Roughgarden. *Selfish Routing and the Price of Anarchy.* MIT Press, 2005. [DOI](https://doi.org/10.21236/ada637949)
+- **[Survey]** D. Aldous, J. M. Steele. *The Objective Method: Probabilistic Combinatorial Optimization and Local Weak Convergence.* In *Probability on Discrete Structures*, Springer, 2004. [DOI](https://doi.org/10.1007/978-3-662-09444-0_1)
+- **[Survey]** G. Amanatidis, H. Aziz, G. Birmpas, A. Filos-Ratsikas, B. Li, H. Moulin, A. Voudouris, X. Wu. *Fair Division of Indivisible Goods: Recent Progress and Open Questions.* Artificial Intelligence 322, 2023. [DOI](https://doi.org/10.1016/j.artint.2023.103965)
+- **[Survey]** R. van der Hofstad. *Random Graphs and Complex Networks, Volume 1.* Cambridge University Press, 2017. [DOI](https://doi.org/10.1017/9781316779422)
 - **[Background]** F. T. Leighton, B. Maggs, S. Rao. *Packet Routing and Job-Shop Scheduling in $O(\text{congestion}+\text{dilation})$ Steps.* Combinatorica 14(2), 1994.
-- **[Background]** N. Bansal, M. Sviridenko. *The Santa Claus Problem.* STOC, 2006.
+- **[Background]** N. Bansal, M. Sviridenko. *The Santa Claus Problem.* STOC, 2006. [DOI](https://doi.org/10.1145/1132516.1132522)
+- **[SOTA]** Shengxin Liu, Xinhang Lu, et al.. *Mixed Fair Division: A Survey.* 2024. — [DOI](https://doi.org/10.1613/jair.1.15800)
+- **[SOTA]** Hannaneh Akrami, Nidhi Rathi. *Epistemic EFX Allocations Exist for Monotone Valuations.* 2025. — [DOI](https://doi.org/10.1609/aaai.v39i13.33476)
 
 ## 10. Worked Example / Concrete Special Case
 

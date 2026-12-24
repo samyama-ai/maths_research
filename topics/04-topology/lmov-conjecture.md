@@ -4,10 +4,11 @@ title: "LMOV Conjecture"
 topic: 04-topology
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # LMOV Conjecture
@@ -99,12 +100,14 @@ for an honest moduli space $\mathcal{M}$ of BPS states — the statement that gi
 2. Prove the knots–quivers correspondence in general, or produce a counterexample.
 3. Prove pole structure + symmetry + integrality in the $SO/Sp$–Kauffman setting, where no analogue of Liu–Peng exists.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Skeins on branes.** Ekholm–Shende's program constructs the open topological string partition function from the HOMFLY-PT skein module of a Lagrangian filling, giving a first-principles derivation of the reformulation. *(frontier — verify)* Extensions to arbitrary Legendrian conormals and to the $\mathbb{Z}$-graded/refined setting are active at IHES, Uppsala, and Harvard.
 - **Knots–quivers.** Groups at IST Lisbon (Stošić), Warsaw (Sułkowski, Panfil), and Bonn (Reineke, Wedrich) push the correspondence toward arborescent and general hyperbolic knots, and toward multi-component links where the quiver has several "knot" nodes.
 - **Refined/categorified LMOV.** Superpolynomials and HOMFLY-PT homology (Gorsky, Nawata, Oblomkov, Rasmussen) suggest $N_{\vec\mu;g,Q}$ are Euler characteristics of a triply-graded homology; a refined LMOV with positivity is conjectured but only checked in families. *(frontier — verify)*
 - **Chinese school (Liu, Peng, Zhu, Chen).** Congruence skein relations for colored HOMFLY-PT, and extensions of the cut-and-join method to Kauffman-type invariants.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Li (2024) on *Quiver algebras and their representations for arbitrary quivers* ([DOI](https://doi.org/10.1007/jhep12(2024)089)); and Bousseau et al. (2024) on *Stable maps to Looijenga pairs* ([DOI](https://doi.org/10.2140/gt.2024.28.393)).
 
 ## 8. Future Work
 
@@ -126,12 +129,14 @@ for an honest moduli space $\mathcal{M}$ of BPS states — the statement that gi
 - **[SOTA]** D. Maulik. *Stable pairs and the HOMFLY polynomial.* Invent. Math. **204** (2016), 787–831. [DOI](https://doi.org/10.1007/s00222-015-0624-6)
 - **[SOTA]** P. Kucharski, M. Reineke, M. Stošić, P. Sułkowski. *BPS states, knots and quivers.* Phys. Rev. D **96** (2017), 121902(R). [DOI](https://doi.org/10.1103/physrevd.96.121902)
 - **[SOTA]** P. Kucharski, M. Reineke, M. Stošić, P. Sułkowski. *Knots–quivers correspondence.* Adv. Theor. Math. Phys. **23** (2019), 1849–1902. [DOI](https://doi.org/10.4310/atmp.2019.v23.n7.a4)
-- **[SOTA]** M. Stošić, P. Wedrich. *Rational links and DT invariants of quivers.* Int. Math. Res. Not. IMRN (2021), no. 6, 4169–4210.
+- **[SOTA]** M. Stošić, P. Wedrich. *Rational links and DT invariants of quivers.* Int. Math. Res. Not. IMRN (2021), no. 6, 4169–4210. [DOI](https://doi.org/10.1093/imrn/rny289)
 - **[Supporting]** A. I. Efimov. *Cohomological Hall algebra of a symmetric quiver.* Compositio Math. **148** (2012), 1133–1146. [DOI](https://doi.org/10.1112/s0010437x12000152)
 - **[Supporting]** C.-C. M. Liu, K. Liu, J. Zhou. *A proof of a conjecture of Mariño–Vafa on Hodge integrals.* J. Differential Geom. **65** (2003), 289–340. [DOI](https://doi.org/10.4310/jdg/1090511689)
 - **[Supporting]** P. Ramadevi, T. Sarkar. *On link invariants and topological string amplitudes.* Nuclear Physics B **600** (2001), 487–511. [DOI](https://doi.org/10.1016/s0550-3213(00)00761-6)
 - **[Orientifold]** M. Mariño. *String theory and the Kauffman polynomial.* Comm. Math. Phys. **298** (2010), 613–643. [DOI](https://doi.org/10.1007/s00220-010-1088-6)
-- **[Survey / Book]** M. Mariño. *Chern–Simons Theory, Matrix Models, and Topological Strings.* Oxford University Press, 2005.
+- **[Survey / Book]** M. Mariño. *Chern–Simons Theory, Matrix Models, and Topological Strings.* Oxford University Press, 2005. [DOI](https://doi.org/10.1093/acprof:oso/9780198568490.001.0001)
+- **[SOTA]** Wei Li. *Quiver algebras and their representations for arbitrary quivers.* 2024. — [DOI](https://doi.org/10.1007/jhep12(2024)089)
+- **[SOTA]** Pierrick Bousseau, Andrea Brini, Michel van Garrel. *Stable maps to Looijenga pairs.* 2024. — [DOI](https://doi.org/10.2140/gt.2024.28.393)
 
 ## 10. Worked Example / Concrete Special Case
 

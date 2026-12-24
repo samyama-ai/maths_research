@@ -50,11 +50,22 @@ AGY_SEMAPHORE = asyncio.Semaphore(AGY_CONCURRENCY)
 QUOTA_RE = re.compile(
     r"quota reached|quota exceeded|rate limit|resets? (in|at|\d)|"
     r"(session|usage|weekly|daily) limit|hit your limit|"
-    r"upgrade your subscription|too many requests|429", re.I)
+    r"upgrade your subscription|too many requests|429|"
+    # An admin disabling Code access is not a rate limit, but retrying is just
+    # as pointless (ported from ai_research 9fee70b).
+    r"organization has disabled|subscription access for claude code|"
+    r"use an anthropic api key", re.I)
 
 
 class QuotaExhausted(RuntimeError):
     pass
+
+
+# First quota wall seen, kept so every queued call fails fast. The abort used
+# to surface only after asyncio.gather had drained the whole queue, and each
+# queued page still launched its own CLI call into the wall: 11,953 dead
+# sessions on 2026-09-07/09, most of them after the regex already matched.
+_STOP = None
 
 
 # Progress accounting, so the log shows completions rather than only the queue
@@ -181,6 +192,7 @@ async def _switch_backend(reason):
 
 async def call_agy_cli(prompt, is_json=False):
     """Run one prompt through the configured CLI backend and return its text."""
+    global _STOP
     
     # The claude backend takes the role instruction as a real system prompt, which
     # also replaces Claude Code's own harness prompt. Left as a prefix, the default
@@ -225,6 +237,8 @@ async def call_agy_cli(prompt, is_json=False):
     async with AGY_SEMAPHORE:
         response_text = ""
         for attempt in range(3):
+            if _STOP is not None:
+                raise _STOP
             try:
                 response_text = await loop.run_in_executor(None, _run)
                 if response_text:
@@ -238,6 +252,7 @@ async def call_agy_cli(prompt, is_json=False):
                      f"(attempt {attempt + 1}/3)")
             except QuotaExhausted as e:
                 if not await _switch_backend(str(e)):
+                    _STOP = e
                     raise
                 continue                   # retry this same page on the other CLI
             except Exception as e:

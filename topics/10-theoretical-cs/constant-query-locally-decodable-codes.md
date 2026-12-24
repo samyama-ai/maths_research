@@ -4,10 +4,11 @@ title: "Locally Decodable Codes with Constant Queries"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Locally Decodable Codes with Constant Queries
@@ -98,13 +99,15 @@ Two distinct steps must be crossed.
 
 For $q \ge 4$ the gap is far wider: lower bound $\tilde\Omega(k^{1+1/(\lceil q/2\rceil-1)})$ versus upper bound $\exp(k^{o(1)})$, and even *super-quadratic* bounds are unknown for $q = 5$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Kikuchi-matrix / CSP-refutation school** (Kothari, Manohar, Guruswami, Alrabiah, Hsieh, Tulsiani). The dominant program: encode the local-decoding hypergraph as a Kikuchi matrix and bound its spectral norm. Active target is extending the $2^{k^{\Omega(1)}}$ LCC bound to LDCs and to $q = 4,5$. *(frontier — verify)* Preprints since 2025 report exponential bounds for 3-LDCs over large alphabets and for "design 3-LDCs"; the general nonlinear $q=3$ case is reported still open.
 - **Quantum-information approaches.** Renewed attempts to find a $\lceil q/2 \rceil$-query quantum RAC bound strong enough to give super-quadratic bounds for $q=4$ (de Wolf and collaborators).
 - **Algebraic geometry / lifted codes.** Guo–Kopparty–Sudan lifted Reed–Solomon codes and Hermitian-curve variants continue to be probed for constant-query behavior; no construction has beaten Efremenko.
 - **Approximate and relaxed variants.** Relaxed LDCs (Ben-Sasson–Goldreich–Harsha–Sudan–Vadhan; Asadi–Shinkar; Cohen–Yankovitz) achieve $n = k^{1+o(1)}$ with constant queries under a weakened "reject $\perp$" guarantee — the strongest evidence that the difficulty lies in the *always-correct* requirement.
 - **Institutions.** CMU, Berkeley/Simons, UT Austin, Weizmann, Tel Aviv, CWI, Princeton/IAS.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kothari et al. (2024) on *An Exponential Lower Bound for Linear 3-Query Locally Correctable Codes* ([DOI](https://doi.org/10.1145/3618260.3649640)); and Alrabiah et al. (2024) on *Near-Tight Bounds for 3-Query Locally Correctable Binary Linear Codes via Rainbow Cycles* ([DOI](https://doi.org/10.1109/focs61266.2024.00112)).
 
 ## 8. Future Work
 
@@ -116,13 +119,13 @@ For $q \ge 4$ the gap is far wider: lower bound $\tilde\Omega(k^{1+1/(\lceil q/2
 
 ## 9. Key References
 
-- **[Foundational]** J. Katz and L. Trevisan. *On the efficiency of local decoding procedures for error-correcting codes.* STOC 2000, pp. 80–86.
-- **[Foundational]** O. Goldreich, H. Karloff, L. J. Schulman, L. Trevisan. *Lower bounds for linear locally decodable codes and private information retrieval.* Computational Complexity, 15(3):263–296, 2006 (CCC 2002).
+- **[Foundational]** J. Katz and L. Trevisan. *On the efficiency of local decoding procedures for error-correcting codes.* STOC 2000, pp. 80–86. [DOI](https://doi.org/10.1145/335305.335315)
+- **[Foundational]** O. Goldreich, H. Karloff, L. J. Schulman, L. Trevisan. *Lower bounds for linear locally decodable codes and private information retrieval.* Computational Complexity, 15(3):263–296, 2006 (CCC 2002). [DOI](https://doi.org/10.1007/s00037-006-0216-3)
 - **[Foundational]** I. Kerenidis and R. de Wolf. *Exponential lower bound for 2-query locally decodable codes via a quantum argument.* Journal of Computer and System Sciences, 69(3):395–420, 2004.
 - **[Foundational]** B. Chor, O. Goldreich, E. Kushilevitz, M. Sudan. *Private information retrieval.* Journal of the ACM, 45(6):965–981, 1998 (FOCS 1995).
 - **[Construction]** S. Yekhanin. *Towards 3-query locally decodable codes of subexponential length.* Journal of the ACM, 55(1):1–16, 2008.
-- **[Construction]** K. Efremenko. *3-query locally decodable codes of subexponential length.* SIAM Journal on Computing, 41(6):1694–1703, 2012 (STOC 2009).
-- **[Construction]** Z. Dvir, P. Gopalan, S. Yekhanin. *Matching vector codes.* SIAM Journal on Computing, 40(4):1154–1178, 2011.
+- **[Construction]** K. Efremenko. *3-query locally decodable codes of subexponential length.* SIAM Journal on Computing, 41(6):1694–1703, 2012 (STOC 2009). [DOI](https://doi.org/10.1137/090772721)
+- **[Construction]** Z. Dvir, P. Gopalan, S. Yekhanin. *Matching vector codes.* SIAM Journal on Computing, 40(4):1154–1178, 2011. [DOI](https://doi.org/10.1137/100804322)
 - **[Lower bound]** D. Woodruff. *New lower bounds for general locally decodable codes.* ECCC TR07-006, 2007.
 - **[Lower bound]** A. Ben-Aroya, K. Efremenko, A. Ta-Shma. *A note on amplifying the error-tolerance of locally decodable codes.* / *Local list decoding with a constant number of queries.* FOCS 2010. (See also Ben-Aroya–Efremenko–Ta-Shma, *A note on matching vector codes*, ECCC TR10-088, 2010.)
 - **[SOTA]** O. Alrabiah, V. Guruswami, P. K. Kothari, P. Manohar. *A near-cubic lower bound for 3-query locally decodable codes from semirandom CSP refutation.* STOC 2023, pp. 1438–1448.
@@ -130,8 +133,10 @@ For $q \ge 4$ the gap is far wider: lower bound $\tilde\Omega(k^{1+1/(\lceil q/2
 - **[SOTA]** P. K. Kothari and P. Manohar. *Superpolynomial lower bounds for smooth 3-LCCs and sharp bounds for designs.* FOCS 2024.
 - **[Related]** Z. Dvir, S. Saraf, A. Wigderson. *Superquadratic lower bound for 3-query locally correctable codes over the reals.* Theory of Computing, 13(11):1–36, 2017.
 - **[Related]** S. Kopparty, S. Saraf, S. Yekhanin. *High-rate codes with sublinear-time decoding.* Journal of the ACM, 61(5):28, 2014.
-- **[Survey]** S. Yekhanin. *Locally Decodable Codes.* Foundations and Trends in Theoretical Computer Science, 6(3):139–255, 2012.
-- **[Survey]** L. Trevisan. *Some applications of coding theory in computational complexity.* Quaderni di Matematica, 13:347–424, 2004.
+- **[Survey]** S. Yekhanin. *Locally Decodable Codes.* Foundations and Trends in Theoretical Computer Science, 6(3):139–255, 2012. [DOI](https://doi.org/10.1561/0400000030)
+- **[Survey]** L. Trevisan. *Some applications of coding theory in computational complexity.* Quaderni di Matematica, 13:347–424, 2004. [arXiv:cs/0409044](https://arxiv.org/abs/cs/0409044)
+- **[SOTA]** Pravesh K. Kothari, Peter Manohar. *An Exponential Lower Bound for Linear 3-Query Locally Correctable Codes.* 2024. — [DOI](https://doi.org/10.1145/3618260.3649640)
+- **[SOTA]** Omar Alrabiah, Venkatesan Guruswami. *Near-Tight Bounds for 3-Query Locally Correctable Binary Linear Codes via Rainbow Cycles.* 2024. — [DOI](https://doi.org/10.1109/focs61266.2024.00112)
 
 ## 10. Worked Example / Concrete Special Case
 

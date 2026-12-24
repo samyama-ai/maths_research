@@ -4,10 +4,11 @@ title: "Hanna Neumann Conjecture"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hanna Neumann Conjecture
@@ -96,13 +97,15 @@ For free groups there is no gap: SHNC $\Rightarrow$ HNC is a theorem. The remain
 1. **Combinatorial proof.** No proof of the Amalgamated Graph Conjecture (Dicks 1994) is known by graph-combinatorial means alone; every extant proof passes through $\ell^2$-dimensions, sheaf cohomology, or approximation. The precise missing step is a *local* certificate that the sum of $-\chi$ over non-tree components of the pullback never exceeds the product.
 2. **Beyond free groups.** For a group $G$ with a "rank-like" invariant $\bar r$, the general statement $\sum_{UxV} \bar r(U\cap xVx^{-1}) \le \bar r(U)\bar r(V)$ is proved for free groups and surface groups; it is open for limit groups in general, for RAAGs, and for one-relator groups with non-positive immersions. The barrier is the absence of a submultiplicative Hilbert-module structure analogous to Mineyev's.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Approximation and $\ell^2$-invariants.** Jaikin-Zapirain's Duke (2017) framework reduces HNC-type statements to Lück approximation plus a "strong Atiyah"-style property; groups in the class $\mathcal{C}$ of "$\ell^2$-approximable" groups inherit the inequality. Madrid (ICMAT/UAM) is the main centre.
 - **Surface and limit groups.** Antolín–Jaikin-Zapirain (Compositio 2022) settled surface groups; extending to limit groups and to hyperbolic groups with a suitable Euler-characteristic invariant is active *(frontier — verify)*.
 - **Non-positive immersions.** Wise's programme, with results of Helfer–Wise and Louder–Wilton on one-relator groups, produces Euler-characteristic inequalities of Hanna Neumann flavour for one-relator complexes; the exact HNC analogue there is open *(frontier — verify)*.
 - **Pro-$p$ and profinite analogues.** Work on Hanna Neumann-type formulas for free pro-$p$ groups continues, with partial statements under $p$-adic analytic hypotheses *(frontier — verify)*.
 - **Kurosh rank in free products.** Ivanov's programme gives SHNC-type inequalities for intersections in free products; sharp constants for general factor sets remain open.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Fisher et al. (2025) on *The Hanna Neumann conjecture for graphs of free groups with cyclic edge groups* ([DOI](https://doi.org/10.1112/s0010437x25007444)); and Jaikin‐Zapirain (2026) on *Free groups are L^{2}-subgroup rigid* ([DOI](https://doi.org/10.4171/jems/1831)).
 
 ## 8. Future Work
 
@@ -114,10 +117,10 @@ For free groups there is no gap: SHNC $\Rightarrow$ HNC is a theorem. The remain
 
 ## 9. Key References
 
-- **[Foundational]** A. G. Howson. *On the intersection of finitely generated free groups.* Journal of the London Mathematical Society 29 (1954), 428–434.
+- **[Foundational]** A. G. Howson. *On the intersection of finitely generated free groups.* Journal of the London Mathematical Society 29 (1954), 428–434. [DOI](https://doi.org/10.1112/jlms/s1-29.4.428)
 - **[Foundational]** H. Neumann. *On the intersection of finitely generated free groups.* Publicationes Mathematicae Debrecen 4 (1957), 186–189; Addendum, ibid. 5 (1958), 128.
 - **[Foundational]** R. G. Burns. *On the intersection of finitely generated subgroups of a free group.* Mathematische Zeitschrift 119 (1971), 121–130. [DOI](https://doi.org/10.1007/bf01109964)
-- **[Foundational]** J. R. Stallings. *Topology of finite graphs.* Inventiones Mathematicae 71 (1983), 551–565.
+- **[Foundational]** J. R. Stallings. *Topology of finite graphs.* Inventiones Mathematicae 71 (1983), 551–565. [DOI](https://doi.org/10.1007/bf02095993)
 - **[Foundational]** W. D. Neumann. *On intersections of finitely generated subgroups of free groups.* In: Groups—Canberra 1989, Lecture Notes in Mathematics 1456, Springer, 1990, 161–170. [DOI](https://doi.org/10.1007/bfb0100737)
 - **[Partial]** G. Tardos. *On the intersection of subgroups of a free group.* Inventiones Mathematicae 108 (1992), 29–36. [DOI](https://doi.org/10.1007/bf02100597)
 - **[Partial]** W. Dicks. *Equivalence of the strengthened Hanna Neumann conjecture and the amalgamated graph conjecture.* Inventiones Mathematicae 117 (1994), 373–389. [DOI](https://doi.org/10.1007/bf01232249)
@@ -129,6 +132,8 @@ For free groups there is no gap: SHNC $\Rightarrow$ HNC is a theorem. The remain
 - **[SOTA]** Y. Antolín, A. Jaikin-Zapirain. *The Hanna Neumann conjecture for surface groups.* Compositio Mathematica 158 (2022). [DOI](https://doi.org/10.1112/s0010437x22007709)
 - **[Survey]** R. P. Kent IV. *Intersections and joins of free groups.* Algebraic & Geometric Topology 9 (2009), 305–325. [DOI](https://doi.org/10.2140/agt.2009.9.305)
 - **[Survey]** W. Dicks. *Simplified Mineyev.* Preprint, 2011 (author's webpage, Universitat Autònoma de Barcelona).
+- **[SOTA]** Sam P. Fisher, Ismael Morales. *The Hanna Neumann conjecture for graphs of free groups with cyclic edge groups.* 2025. — [DOI](https://doi.org/10.1112/s0010437x25007444)
+- **[SOTA]** Andrei Jaikin‐Zapirain. *Free groups are L^{2}-subgroup rigid.* 2026. — [DOI](https://doi.org/10.4171/jems/1831)
 
 ## 10. Worked Example / Concrete Special Case
 

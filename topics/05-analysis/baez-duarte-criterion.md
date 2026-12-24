@@ -4,10 +4,11 @@ title: "Baez-Duarte Criterion"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Baez-Duarte Criterion
@@ -80,12 +81,14 @@ Proven: $c_n\ll n^{-1/2}$ unconditionally, and $\liminf_N d_N^2\log N\ge\sum_\rh
 
 The gap is therefore a single factor of $n^{-1/4}$ — exactly one quarter-power of extra cancellation in a Möbius sum, or equivalently the passage from "the optimal mollifier of length $N$ leaves an $L^2$-residue bounded below" to "the residue tends to $0$". Quantitatively, one must move the admissible contour in the Mellin–Barnes integral from $\Re s=-1/2$ (the abscissa of the possible zeros $\rho$ with $\Re\rho\to1$) to $\Re s=-3/4$ (the critical line's image). No known method crosses a half-plane of zeros without first excluding them.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Optimal-coefficient programme (Bettin, Conrey, Farmer, and successors).** Replacing the true minimizer by an explicit "Selberg-type" mollifier $a_n=\mu(n)(1-\log n/\log N)$-style, and evaluating the resulting integral against ratios-conjecture predictions, reproduces $C/\log N$ conditionally. Extending this to unconditional upper bounds requires twisted moments past the $\vartheta=1$ barrier *(frontier — verify)*.
 - **Vasyunin/cotangent-sum analysis.** The Gram entries involve Vasyunin sums $V(m,n)=\sum_{k}\frac{k}{n}\cot\frac{\pi k m}{n}$; their distribution theory (Bettin–Conrey's period function for $\zeta$) is being pushed to give sharper spectral bounds on the Gram matrix.
 - **High-precision numerics on $c_n$.** Independent recomputations to $n\sim10^{7}$ with interval arithmetic aim to fit the predicted oscillation $c_n\approx n^{-3/4}\sum_\rho \Re\big(A_\rho n^{i\gamma_\rho/2}\big)$ driven by low zeros *(frontier — verify)*.
 - **Function-field and adelic models.** Transporting the criterion to $\mathbb F_q[T]$ and to Connes–Meyer style adelic spectral realizations, where the "distance" is computable, to identify which structural feature makes the approximation succeed.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Munawer (2026) on *Unconditional Arithmetic Reductions, Exact Cotangent Reciprocity, and Lean 4 Formal Verification for the Classical and Nyman-Beurling Theory of the Riemann Zeta Function* ([DOI](https://doi.org/10.5281/zenodo.24341497)); and Islam (2026) on *A FORMAL PROOF OF RIEMANN HYPOTHESIS TERMINATION, WITH A THEOREM-GRADE CASCADE SPECIFICATION* ([DOI](https://doi.org/10.5281/zenodo.21900517)).
 
 ## 8. Future Work
 
@@ -100,7 +103,7 @@ The gap is therefore a single factor of $n^{-1/4}$ — exactly one quarter-power
 - **[Foundational]** M. Riesz. *Sur l'hypothèse de Riemann.* Acta Mathematica **40** (1916), 185–190.
 - **[Foundational]** A. Beurling. *A closure problem related to the Riemann zeta-function.* Proceedings of the National Academy of Sciences USA **41** (1955), 312–314. [DOI](https://doi.org/10.1073/pnas.41.5.312)
 - **[Foundational]** B. Nyman. *On the One-Dimensional Translation Group and Semi-Group in Certain Function Spaces.* Doctoral thesis, University of Uppsala, 1950.
-- **[Foundational]** L. Báez-Duarte. *A strengthening of the Nyman–Beurling criterion for the Riemann hypothesis.* Atti Accad. Naz. Lincei Cl. Sci. Fis. Mat. Natur. Rend. Lincei (9) Mat. Appl. **14** (2003), 5–11.
+- **[Foundational]** L. Báez-Duarte. *A strengthening of the Nyman–Beurling criterion for the Riemann hypothesis.* Atti Accad. Naz. Lincei Cl. Sci. Fis. Mat. Natur. Rend. Lincei (9) Mat. Appl. **14** (2003), 5–11. [arXiv:math/0202141](https://arxiv.org/abs/math/0202141)
 - **[Foundational]** L. Báez-Duarte. *A sequential Riesz-like criterion for the Riemann hypothesis.* International Journal of Mathematics and Mathematical Sciences **2003**, no. 21, 3527–3537.
 - **[SOTA]** L. Báez-Duarte, M. Balazard, B. Landreau, E. Saias. *Notes sur la fonction $\zeta$ de Riemann, 3.* Advances in Mathematics **149** (2000), 130–144.
 - **[SOTA]** J.-F. Burnol. *A lower bound in an approximation problem involving the zeros of the Riemann zeta function.* Advances in Mathematics **170** (2002), 56–70. [DOI](https://doi.org/10.1006/aima.2001.2066)
@@ -109,8 +112,10 @@ The gap is therefore a single factor of $n^{-1/4}$ — exactly one quarter-power
 - **[Computational]** B. Landreau, F. Richard. *Le critère de Beurling et Nyman pour l'hypothèse de Riemann: aspects numériques.* Experimental Mathematics **11** (2002), 349–360. [DOI](https://doi.org/10.1080/10586458.2002.10504480)
 - **[Computational]** M. Wolf. *Evidence in favor of the Báez-Duarte criterion for the Riemann Hypothesis.* Computational Methods in Science and Technology **14** (2008), 47–54.
 - **[Structural]** V. I. Vasyunin. *On a biorthogonal system associated with the Riemann hypothesis.* Algebra i Analiz **7** (1995); English transl. St. Petersburg Mathematical Journal **7** (1996), 405–419.
-- **[Structural]** N. Nikolski. *Distance formulae and invariant subspaces, with an application to localization of zeros of the Riemann $\zeta$-function.* Annales de l'Institut Fourier **45** (1995), 143–159.
+- **[Structural]** N. Nikolski. *Distance formulae and invariant subspaces, with an application to localization of zeros of the Riemann $\zeta$-function.* Annales de l'Institut Fourier **45** (1995), 143–159. [DOI](https://doi.org/10.5802/aif.1451)
 - **[Survey]** M. Balazard. *Completeness problems and the Riemann hypothesis: an annotated bibliography.* In *Number Theory for the Millennium I*, A K Peters, 2002, 21–48.
+- **[SOTA]** Qamar Munawer. *Unconditional Arithmetic Reductions, Exact Cotangent Reciprocity, and Lean 4 Formal Verification for the Classical and Nyman-Beurling Theory of the Riemann Zeta Function.* 2026. — [DOI](https://doi.org/10.5281/zenodo.24341497)
+- **[SOTA]** Mohammad Islam. *A FORMAL PROOF OF RIEMANN HYPOTHESIS TERMINATION, WITH A THEOREM-GRADE CASCADE SPECIFICATION.* 2026. — [DOI](https://doi.org/10.5281/zenodo.21900517)
 
 ## 10. Worked Example / Concrete Special Case
 

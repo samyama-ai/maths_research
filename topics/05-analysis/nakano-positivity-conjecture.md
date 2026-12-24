@@ -4,10 +4,11 @@ title: "Nakano Positivity Conjecture"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Nakano Positivity Conjecture
@@ -97,13 +98,15 @@ Missing: the single step
 $$E \text{ ample} \;\Longrightarrow\; E \text{ admits a Griffiths positive metric} \quad (\dim X \ge 2,\ r \ge 2),$$
 or a direct construction of a Nakano positive metric on $E\otimes\det E$ bypassing Griffiths. Concretely, the gap is the construction of a Hermitian metric on $E$ from a positive metric $e^{-\varphi}$ on $\mathcal{O}_{\mathbb{P}(E^*)}(1)$ such that the resulting fibrewise-quadratic form has positive curvature on rank-one tensors. The unknown quantity is quantitative: no method currently controls the second fundamental form of the fibration $\mathbb{P}(E^*)\to X$ well enough to keep the Griffiths sign after averaging. Even the smallest open case — $X$ a smooth projective surface, $r = 2$, $E$ ample — is unresolved.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Demailly's HYM programme.** Demailly (Institut Fourier, before 2022) reduced (G) to solvability of a coupled system whose solutions produce Griffiths positive metrics; the analytic existence theory remains open. Pingali (IISc Bangalore) established solvability in restricted rank/base settings. Continuation of this line is the most explicit PDE route. *(frontier — verify current status of higher-rank cases)*
 - **$L^2$-characterizations of positivity.** Deng–Ning–Wang–Zhou (Sichuan / AMSS Beijing) characterize Nakano and dual Nakano positivity via $L^p$-estimates and optimal $L^2$-extension, allowing singular metrics; this converts the conjecture into a statement about solvability of $\bar\partial$ with prescribed constants.
 - **Singular Hermitian metrics.** Hosono, Inayama, Raufi and collaborators study Nakano positivity for singular metrics, where curvature need not be a well-defined current; partial vanishing theorems of Demailly–Nadel–Nakano type exist (Inayama 2022).
 - **Bergman-kernel / semiclassical asymptotics.** Finski and others use asymptotics of orthogonal Bergman kernels and Ohsawa–Takegoshi extension with sharp constants to characterize positivity of $E$ through $S^kE\otimes L^{\otimes k}$ as $k\to\infty$; an asymptotic version of Griffiths positivity is within reach, but the finite-$k$ statement is not. *(frontier — verify)*
 - **Direct-image geometry.** Berndtsson-type complex Brunn–Minkowski methods continue to be the main engine for *proving* Nakano positivity in families; extending them to arbitrary ample bundles by realizing $E$ as a direct image is an active but unfinished strategy.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Liu et al. (2026) on *Multiplier submodule sheaves, 𝐿 2 extension and a problem of Lempert* ([DOI](https://doi.org/10.1515/crelle-2026-0009)); and Watanabe (2025) on *Nakano–Nadel type, Bogomolov–Sommese type vanishing and singular dual Nakano semi-positivity* ([DOI](https://doi.org/10.5802/afst.1815)).
 
 ## 8. Future Work
 
@@ -129,7 +132,9 @@ or a direct construction of a Nakano positive metric on $E\otimes\det E$ bypassi
 - **[SOTA]** F. Deng, J. Ning, Z. Wang, X. Zhou. *Positivity of holomorphic vector bundles in terms of $L^p$-estimates for $\bar\partial$.* Math. Ann. **385** (2023), 575–607. [DOI](https://doi.org/10.1007/s00208-021-02348-7)
 - **[Recent]** T. Inayama. *Nakano positivity of singular Hermitian metrics and vanishing theorems of Demailly–Nadel–Nakano type.* Algebraic Geometry (Foundation Compositio), 2022. [DOI](https://doi.org/10.14231/ag-2022-003)
 - **[Survey/Book]** J.-P. Demailly. *Complex Analytic and Differential Geometry.* OpenContent book, Institut Fourier (Chapters VII, X).
-- **[Book]** S. Kobayashi. *Differential Geometry of Complex Vector Bundles.* Princeton University Press / Iwanami Shoten, 1987.
+- **[Book]** S. Kobayashi. *Differential Geometry of Complex Vector Bundles.* Princeton University Press / Iwanami Shoten, 1987. [DOI](https://doi.org/10.1515/9781400858682)
+- **[SOTA]** Zhuo Liu, Bo Xiao, et al.. *Multiplier submodule sheaves, 𝐿 2 extension and a problem of Lempert.* 2026. — [DOI](https://doi.org/10.1515/crelle-2026-0009)
+- **[SOTA]** Yuta Watanabe. *Nakano–Nadel type, Bogomolov–Sommese type vanishing and singular dual Nakano semi-positivity.* 2025. — [DOI](https://doi.org/10.5802/afst.1815)
 
 ## 10. Worked Example / Concrete Special Case
 

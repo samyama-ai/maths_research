@@ -4,10 +4,11 @@ title: "Kaplansky's Unit Conjecture"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kaplansky's Unit Conjecture
@@ -92,13 +93,15 @@ Proven: units are trivial for UP/diffuse/orderable torsion-free groups, all fiel
 1. **Characteristic $0$.** Does there exist a torsion-free $G$ and a field $K$ with $\operatorname{char} K = 0$ such that $K[G]$ has a non-trivial unit? Gardam's identity does not lift: reducing his $\mathbb{F}_2$ coefficients to $\{0,1\} \subseteq \mathbb{Z}$ produces $\alpha\beta \equiv 1 \pmod 2$ but not $\alpha\beta = 1$; the carry terms do not vanish. Crossing this gap needs either a lift construction (a $p$-adic or deformation argument turning a mod-$p$ unit into a characteristic-$0$ one) or a characteristic-$0$-specific search over a group where $\mathbb{Z}$-coefficient bounds can be imposed.
 2. **The remaining conjectures.** The step from "non-trivial unit" to "zero divisor" is exactly the step from $\alpha\beta = 1$ to $\alpha\beta = 0$ with $\alpha,\beta \ne 0$. Since $P$ is virtually abelian, its group ring is a domain, so *any* counterexample to the zero-divisor conjecture must come from a group outside the elementary amenable class — a place where no computational search is currently feasible.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Extending the characteristic range.** After Murray's characteristic-$3$ examples, work continues on whether non-trivial units exist in $\mathbb{F}_p[P]$ for all primes $p$, and on classifying the units found so far up to the symmetries of $P$ *(frontier — verify)*.
 - **SAT/SMT for group-theoretic decision problems.** Gardam's *Solving semidecidable problems in group theory* programme (Bonn / Max Planck Institute for Mathematics) treats support-bounded equations in group rings as constraint-satisfaction problems; the same pipeline is being aimed at zero divisors and at non-UP sets in hyperbolic-like groups.
 - **Non-UP groups from small cancellation.** Gruber–Martin–Steenbock-style constructions supply lacunary hyperbolic torsion-free non-UP groups; whether their group rings contain non-trivial units is being probed, but the groups are infinitely presented and resist exhaustive search *(frontier — verify)*.
 - **Diffuseness computations.** Groups of flat and hyperbolic $3$-manifolds are being certified diffuse or not (Kielak, Linton, and collaborators), sharpening the boundary of the positive theory.
 - **Analytic/$L^2$ side.** Linnell-style methods and the Atiyah-conjecture circle remain the main hope for the *idempotent* conjecture over $\mathbb{C}$; nothing there transfers to units.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Öinert (2024) on *Units, zero-divisors and idempotents in rings graded by torsion-free groups* ([DOI](https://doi.org/10.1515/jgth-2023-0110)); and Fisher et al. (2024) on *Division rings for group algebras of virtually compact special groups and 3-manifold groups* ([DOI](https://doi.org/10.4171/jca/89)).
 
 ## 8. Future Work
 
@@ -110,16 +113,18 @@ Proven: units are trivial for UP/diffuse/orderable torsion-free groups, all fiel
 
 ## 9. Key References
 
-- **[Foundational]** G. Higman. *The units of group-rings.* Proceedings of the London Mathematical Society (2) 46, 231–248, 1940.
+- **[Foundational]** G. Higman. *The units of group-rings.* Proceedings of the London Mathematical Society (2) 46, 231–248, 1940. [DOI](https://doi.org/10.1112/plms/s2-46.1.231)
 - **[Foundational]** I. Kaplansky. *Problems in the theory of rings revisited.* The American Mathematical Monthly 77(5), 445–454, 1970. [DOI](https://doi.org/10.2307/2317376)
-- **[Foundational]** D. S. Passman. *The Algebraic Structure of Group Rings.* Wiley-Interscience, 1977.
+- **[Foundational]** D. S. Passman. *The Algebraic Structure of Group Rings.* Wiley-Interscience, 1977. [DOI](https://doi.org/10.71655/uvcibv.crqva-h1p50)
 - **[Foundational]** E. Rips, Y. Segev. *Torsion-free group without unique product property.* Journal of Algebra 108(1), 116–126, 1987. [DOI](https://doi.org/10.1016/0021-8693(87)90125-6)
 - **[Foundational]** S. D. Promislow. *A simple example of a torsion-free, non-unique product group.* Bulletin of the London Mathematical Society 20(4), 302–304, 1988. [DOI](https://doi.org/10.1112/blms/20.4.302)
 - **[SOTA / Recent]** G. Gardam. *A counterexample to the unit conjecture for group rings.* Annals of Mathematics 194(3), 967–979, 2021. (arXiv:2102.11818). [DOI](https://doi.org/10.4007/annals.2021.194.3.9)
 - **[SOTA / Recent]** A. G. Murray. *More counterexamples to Kaplansky's unit conjecture.* arXiv preprint arXiv:2106.02147, 2021.
-- **[Survey]** G. Gardam. *Kaplansky's conjectures.* arXiv preprint arXiv:2210.16600, 2022 (European Congress of Mathematics proceedings).
+- **[Survey]** G. Gardam. *Kaplansky's conjectures.* In: *Proceedings of the 8th European Congress of Mathematics*, EMS Press, 2023; see also *A counterexample to the unit conjecture for group rings*, Annals of Mathematics 194(3), 2021. [DOI](https://doi.org/10.4007/annals.2021.194.3.9)
 - **[Structural]** B. H. Bowditch. *A variation on the unique product property.* Journal of the London Mathematical Society 62(3), 813–826, 2000. [DOI](https://doi.org/10.1112/s0024610700001307)
 - **[Structural]** P. H. Kropholler, P. A. Linnell, J. A. Moody. *Applications of a new K-theoretic theorem to soluble group rings.* Proceedings of the American Mathematical Society 104(3), 675–684, 1988. [DOI](https://doi.org/10.2307/2046771)
+- **[SOTA]** Johan Öinert. *Units, zero-divisors and idempotents in rings graded by torsion-free groups.* 2024. — [DOI](https://doi.org/10.1515/jgth-2023-0110)
+- **[SOTA]** Sam P. Fisher, Pablo Sánchez-Peralta. *Division rings for group algebras of virtually compact special groups and 3-manifold groups.* 2024. — [DOI](https://doi.org/10.4171/jca/89)
 
 ## 10. Worked Example / Concrete Special Case
 

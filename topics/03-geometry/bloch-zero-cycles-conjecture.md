@@ -4,10 +4,11 @@ title: "Bloch's Conjecture on Zero Cycles"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bloch's Conjecture on Zero Cycles
@@ -91,7 +92,7 @@ Everything proven falls into two buckets: (a) surfaces whose motive is provably 
 
 The exact missing step: **derive the vanishing of the transcendental motive $t_2(S)$ from the Hodge-theoretic vanishing $H^{2,0}(S)=0$, without a curve model and without a deformation.** Concretely, one must either (i) prove Kimura finite-dimensionality for an arbitrary surface, or (ii) construct a Bloch–Beilinson filtration whose $\mathrm{Gr}^2_F \mathrm{CH}_0$ is governed by $H^{2,0}$, or (iii) find a direct geometric construction producing, for each pair $p,q \in S$, an explicit chain of rational equivalences. No current technique does any of the three.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Finite-dimensionality attacks.** Extending Kimura–O'Sullivan beyond curve-generated motives; work at Regensburg, Duisburg-Essen and Milan on Murre's conjectures for product-quotient surfaces.
 - **Voisin school (Jussieu/Collège de France).** Spread, decomposition of the small diagonal, and the "generalized Hodge $\Leftrightarrow$ generalized Bloch" programme for complete intersections and hyper-Kähler manifolds; the multiplicative Chow–Künneth (MCK) framework of Shen–Vial.
@@ -99,6 +100,8 @@ The exact missing step: **derive the vanishing of the transcendental motive $t_2
 - **Fake projective planes.** Attempts using the arithmetic (Prasad–Yeung) classification and $p$-adic uniformization to build correspondences. *(frontier — verify)*
 - **Motivic homotopy / cdh methods.** Efforts to compute $\mathrm{CH}_0$ of $p_g=0$ surfaces via Suslin homology and $K$-theoretic descent. *(frontier — verify)*
 - **Computational/database work.** Systematic verification across the classification of surfaces with $p_g=0$ and $K^2 = 1,\dots,9$ (Bauer–Catanese–Pignatelli census), narrowing the open list family by family.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bolognesi et al. (2024) on *A 9-dimensional family of K3 surfaces with finite-dimensional motive* ([DOI](https://doi.org/10.1007/s12215-024-01036-0)); and Laterveer (2025) on *The Beauville–Voisin conjecture for double EPW sextics* ([DOI](https://doi.org/10.1215/21562261-2024-0026)).
 
 ## 8. Future Work
 
@@ -111,12 +114,12 @@ The exact missing step: **derive the vanishing of the transcendental motive $t_2
 ## 9. Key References
 
 - **[Foundational]** D. Mumford. *Rational equivalence of 0-cycles on surfaces.* J. Math. Kyoto Univ. 9 (1968), 195–204. [DOI](https://doi.org/10.1215/kjm/1250523940)
-- **[Foundational]** S. Bloch. *Lectures on Algebraic Cycles.* Duke Univ. Math. Series IV, 1980; 2nd ed., Cambridge University Press, 2010.
+- **[Foundational]** S. Bloch. *Lectures on Algebraic Cycles.* Duke Univ. Math. Series IV, 1980; 2nd ed., Cambridge University Press, 2010. [DOI](https://doi.org/10.1017/cbo9780511760693)
 - **[Foundational]** S. Bloch, A. Kas, D. Lieberman. *Zero cycles on surfaces with $p_g = 0$.* Compositio Mathematica 33 (1976), 135–145.
 - **[Foundational]** A. A. Roitman. *The torsion of the group of 0-cycles modulo rational equivalence.* Annals of Mathematics 111 (1980), 553–569. [DOI](https://doi.org/10.2307/1971109)
 - **[Foundational]** S. Bloch, V. Srinivas. *Remarks on correspondences and algebraic cycles.* American Journal of Mathematics 105 (1983), 1235–1253. [DOI](https://doi.org/10.2307/2374341)
 - **[Partial results]** H. Inose, M. Mizukami. *Rational equivalence of 0-cycles on some surfaces of general type with $p_g=0$.* Mathematische Annalen 244 (1979), 205–217.
-- **[Partial results]** R. Barlow. *Rational equivalence of zero cycles for some more surfaces with $p_g=0$.* Inventiones Mathematicae 79 (1985), 303–308.
+- **[Partial results]** R. Barlow. *Rational equivalence of zero cycles for some more surfaces with $p_g=0$.* Inventiones Mathematicae 79 (1985), 303–308. [DOI](https://doi.org/10.1007/bf01388975)
 - **[Partial results]** C. Voisin. *Sur les zéro-cycles de certaines hypersurfaces munies d'un automorphisme.* Annali della Scuola Normale Superiore di Pisa (4) 19 (1992), 473–492.
 - **[SOTA]** S.-I. Kimura. *Chow groups are finite dimensional, in some sense.* Mathematische Annalen 331 (2005), 173–201. [DOI](https://doi.org/10.1007/s00208-004-0577-3)
 - **[SOTA]** V. Guletskiĭ, C. Pedrini. *Finite-dimensional motives and the conjectures of Beilinson and Murre.* K-Theory 30 (2003), 243–263. [DOI](https://doi.org/10.1023/b:kthe.0000019787.69435.89)
@@ -126,10 +129,12 @@ The exact missing step: **derive the vanishing of the transcendental motive $t_2
 - **[SOTA]** C. Voisin. *The generalized Hodge and Bloch conjectures are equivalent for general complete intersections.* Annales Scientifiques de l'ENS 46 (2013), 449–475. [DOI](https://doi.org/10.24033/asens.2193)
 - **[SOTA]** I. Bauer. *Bloch's conjecture for Inoue surfaces with $p_g = 0$, $K^2 = 7$.* Proceedings of the AMS 142 (2014), 3335–3345. [DOI](https://doi.org/10.1090/s0002-9939-2014-12246-5)
 - **[SOTA]** C. Pedrini, C. Weibel. *Some surfaces of general type for which Bloch's conjecture holds.* In: *Recent Advances in Hodge Theory*, Cambridge University Press, 2016. [DOI](https://doi.org/10.1017/cbo9781316387887.014)
-- **[Survey]** C. Voisin. *Chow Rings, Decomposition of the Diagonal, and the Topology of Families.* Annals of Mathematics Studies 187, Princeton University Press, 2014.
+- **[Survey]** C. Voisin. *Chow Rings, Decomposition of the Diagonal, and the Topology of Families.* Annals of Mathematics Studies 187, Princeton University Press, 2014. [DOI](https://doi.org/10.1515/9781400850532)
 - **[Survey]** U. Jannsen. *Motivic sheaves and filtrations on Chow groups.* In: *Motives*, Proc. Sympos. Pure Math. 55, AMS, 1994. [DOI](https://doi.org/10.1090/pspum/055.1/1265533)
 - **[Survey]** Y. André. *Une introduction aux motifs (motifs purs, motifs mixtes, périodes).* Panoramas et Synthèses 17, Société Mathématique de France, 2004.
 - **[Related]** A. Beauville, C. Voisin. *On the Chow ring of a K3 surface.* Journal of Algebraic Geometry 13 (2004), 417–426. [DOI](https://doi.org/10.1090/s1056-3911-04-00341-8)
+- **[SOTA]** Michele Bolognesi, Robert Laterveer. *A 9-dimensional family of K3 surfaces with finite-dimensional motive.* 2024. — [DOI](https://doi.org/10.1007/s12215-024-01036-0)
+- **[SOTA]** Robert Laterveer. *The Beauville–Voisin conjecture for double EPW sextics.* 2025. — [DOI](https://doi.org/10.1215/21562261-2024-0026)
 
 ## 10. Worked Example / Concrete Special Case
 

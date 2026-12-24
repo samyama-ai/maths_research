@@ -4,10 +4,11 @@ title: "Existence of a Definable Well-Ordering in the Chang Model"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Existence of a Definable Well-Ordering in the Chang Model
@@ -84,12 +85,14 @@ Proven: $C\models\mathrm{AC}$ below the core-model barrier; $C\models\neg\mathrm
 
 Not proven: anything about the *exact* threshold. Kunen's hypothesis and the Woodin-limit hypothesis are wildly far apart in consistency strength, yet both are negative — so the real open frontier is the *positive* side. The precise step required is a **canonical-inner-model computation of $C$ under a hypothesis with at least one measurable but fewer than $\omega_1$ of them, or under hypotheses (strong, Woodin) whose critical points are not "spread out"**, showing $\mathrm{Ord}^{\omega}\cap C$ admits a definable well-ordering. Equivalently: does *one* measurable cardinal already refute $\mathrm{AC}^{C}$? No proof and no consistency result is known in either direction.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Descriptive inner model theory** (Sargsyan, Steel, Trang, Schindler and collaborators): computing derived models and hod pairs whose Chang-model-like closures can be analyzed; the goal is a "$C$ = derived model of a hod mouse" theorem in a restricted region. *(frontier — verify)*
 - **Extended-logic inner models** (Kennedy, Magidor, Väänänen and successors, Helsinki/Jerusalem): mapping which logics $\mathcal{L}^{*}$ give $C(\mathcal{L}^{*})\models\mathrm{ZFC}$ with a definable well-ordering, isolating the $\omega$-sequence-closure obstruction. Follow-up parts of the *Inner models from extended logics* program are active.
 - **Generalized Chang models** $C_\kappa=L(\mathrm{Ord}^{<\kappa})$ for $\kappa>\omega_1$: determinacy-style failures of AC propagate upward; sharper thresholds for $\kappa=\omega_2$ are under investigation. *(frontier — verify)*
 - **HOD-analysis inside $C$**: whether $C\models V=\mathrm{HOD}(\mathrm{Ord}^{\omega})$ can be improved to $V=\mathrm{HOD}$ under $\mathrm{AC}$-friendly hypotheses (parameter-free version of the problem).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Sargsyan et al. (2024) on *The Largest Suslin Axiom* ([DOI](https://doi.org/10.1017/9781009520683)).
 
 ## 8. Future Work
 
@@ -102,15 +105,16 @@ Not proven: anything about the *exact* threshold. Kunen's hypothesis and the Woo
 ## 9. Key References
 
 - **[Foundational]** C. C. Chang. *Sets constructible using $L_{\kappa\kappa}$.* In: Axiomatic Set Theory, Proceedings of Symposia in Pure Mathematics XIII, Part I, American Mathematical Society, 1971, pp. 1–8.
-- **[Foundational]** Kenneth Kunen. *Some applications of iterated ultrapowers in set theory.* Annals of Mathematical Logic 1 (1970), 179–227.
-- **[Reference]** Thomas Jech. *Set Theory* (Third Millennium Edition). Springer, 2003. (Chang model, closure under $\omega$-sequences, failure of AC.)
+- **[Foundational]** Kenneth Kunen. *Some applications of iterated ultrapowers in set theory.* Annals of Mathematical Logic 1 (1970), 179–227. [DOI](https://doi.org/10.1016/0003-4843(70)90013-6)
+- **[Reference]** Thomas Jech. *Set Theory* (Third Millennium Edition). Springer, 2003. (Chang model, closure under $\omega$-sequences, failure of AC.). [DOI](https://doi.org/10.1007/3-540-44761-x)
 - **[Reference]** Akihiro Kanamori. *The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings*, 2nd ed. Springer, 2003.
 - **[SOTA]** Peter Koellner and W. Hugh Woodin. *Large cardinals from determinacy.* In: Handbook of Set Theory (M. Foreman, A. Kanamori, eds.), Springer, 2010, pp. 1951–2119.
-- **[SOTA]** W. Hugh Woodin. *The Axiom of Determinacy, Forcing Axioms, and the Nonstationary Ideal*, 2nd revised ed. De Gruyter Series in Logic and Its Applications 1, 2010.
-- **[SOTA / Recent]** Juliette Kennedy, Menachem Magidor, Jouko Väänänen. *Inner models from extended logics: Part I.* Journal of Mathematical Logic 21 (2021), no. 2, 2150012.
-- **[Survey]** John R. Steel. *An outline of inner model theory.* In: Handbook of Set Theory, Springer, 2010, pp. 1595–1684.
+- **[SOTA]** W. Hugh Woodin. *The Axiom of Determinacy, Forcing Axioms, and the Nonstationary Ideal*, 2nd revised ed. De Gruyter Series in Logic and Its Applications 1, 2010. [DOI](https://doi.org/10.1515/9783110213171)
+- **[SOTA / Recent]** Juliette Kennedy, Menachem Magidor, Jouko Väänänen. *Inner models from extended logics: Part I.* Journal of Mathematical Logic 21 (2021), no. 2, 2150012. [DOI](https://doi.org/10.1142/s0219061321500124)
+- **[Survey]** John R. Steel. *An outline of inner model theory.* In: Handbook of Set Theory, Springer, 2010, pp. 1595–1684. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_20)
 - **[Survey]** Paul B. Larson. *The Stationary Tower: Notes on a Course by W. Hugh Woodin.* University Lecture Series 32, American Mathematical Society, 2004.
-- **[Technique]** Ralf Schindler and John R. Steel. *The self-iterability of $L[E]$.* Journal of Symbolic Logic 74 (2009), 751–779.
+- **[Technique]** Ralf Schindler and John R. Steel. *The self-iterability of $L[E]$.* Journal of Symbolic Logic 74 (2009), 751–779. [DOI](https://doi.org/10.2178/jsl/1245158084)
+- **[SOTA]** Grigor Sargsyan, Nam Trang. *The Largest Suslin Axiom.* 2024. — [DOI](https://doi.org/10.1017/9781009520683)
 
 ## 10. Worked Example / Concrete Special Case
 

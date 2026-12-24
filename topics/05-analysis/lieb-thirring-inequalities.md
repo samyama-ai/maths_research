@@ -4,10 +4,11 @@ title: "Lieb-Thirring Inequalities"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Lieb-Thirring Inequalities
@@ -92,12 +93,14 @@ The conjecture $L_{1,3}=L^{\mathrm{sc}}_{1,3}$ is equivalent to $K_3 = \tfrac{3}
 
 Proven: $L_{\gamma,d} = L^{\mathrm{sc}}_{\gamma,d}$ for $\gamma\ge3/2$; $L_{1/2,1}=L^1_{1/2,1}$. Conjectured but open: the entire strip $1/2 < \gamma < 3/2$ in $d=1$, and $0\le\gamma<3/2$ in $d\ge2$, most sharply the single value $L_{1,3}$. The residual gap at $\gamma=1$, $d=3$ is the factor $1.456$: the exact step needed is an upper bound on $\operatorname{Tr}(-\Delta+V)_-$ that reproduces the phase-space volume without the loss incurred by decomposing the Birman–Schwinger kernel into low- and high-energy pieces. Equivalently, one must show no configuration of orthonormal functions beats the free-gas density in $\int|\nabla u_j|^2 / \int\rho^{5/3}$ — a statement about many-body interference for which no variational mechanism is currently known.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Sharp-constant analysis via NLS for orthonormal systems.** Frank, Gontier and Lewin's programme translates the dual inequality into an infinite-component nonlinear Schrödinger problem and studies bifurcation from the single-soliton branch; this is what produced the counterexamples to the naive "max" form *(frontier — verify exact exponent ranges)*.
 - **Improved Cwikel-type estimates.** Frank–Hundertmark–Jex–Nam's method, combining a Rumin-type argument with a careful splitting, is the current best route to constants; refinements aiming below $1.4\,L^{\mathrm{sc}}$ are active *(frontier — verify)*.
 - **Extensions**: Lieb–Thirring inequalities with Hardy or magnetic terms, on domains and manifolds, for fractional and Jacobi operators, and for non-self-adjoint (complex $V$) operators, where even the correct exponent range is disputed.
 - **Groups.** Caltech/LMU (Frank), KTH (Laptev), Ceremade–Paris Dauphine (Dolbeault, Lewin), Stuttgart (Weidl), Aalborg/Illinois (Hundertmark).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Frank et al. (2025) on *Optimizers For The Finite-Rank Lieb-Thirring Inequality* ([DOI](https://doi.org/10.1353/ajm.2025.a954649)); and Ilyin et al. (2024) on *Lieb–Thirring Inequalities on Manifolds with Constant Negative Curvature* ([DOI](https://doi.org/10.1007/s12220-023-01506-4)).
 
 ## 8. Future Work
 
@@ -109,16 +112,18 @@ Proven: $L_{\gamma,d} = L^{\mathrm{sc}}_{\gamma,d}$ for $\gamma\ge3/2$; $L_{1/2,
 ## 9. Key References
 
 - **[Foundational]** E. H. Lieb, W. E. Thirring. *Bound for the kinetic energy of fermions which proves the stability of matter.* Physical Review Letters 35, 1975. [DOI](https://doi.org/10.1103/physrevlett.35.1116)
-- **[Foundational]** E. H. Lieb, W. E. Thirring. *Inequalities for the moments of the eigenvalues of the Schrödinger Hamiltonian and their relation to Sobolev inequalities.* In *Studies in Mathematical Physics: Essays in Honor of Valentine Bargmann*, Princeton University Press, 1976.
+- **[Foundational]** E. H. Lieb, W. E. Thirring. *Inequalities for the moments of the eigenvalues of the Schrödinger Hamiltonian and their relation to Sobolev inequalities.* In *Studies in Mathematical Physics: Essays in Honor of Valentine Bargmann*, Princeton University Press, 1976. [DOI](https://doi.org/10.1007/3-540-27056-6_16)
 - **[Foundational]** M. Aizenman, E. H. Lieb. *On semiclassical bounds for eigenvalues of Schrödinger operators.* Physics Letters A 66, 1978.
 - **[Key result]** D. Hundertmark, E. H. Lieb, L. E. Thomas. *A sharp bound for an eigenvalue moment of the one-dimensional Schrödinger operator.* Advances in Theoretical and Mathematical Physics 2, 1998. [DOI](https://doi.org/10.4310/atmp.1998.v2.n4.a2)
 - **[Key result]** A. Laptev, T. Weidl. *Sharp Lieb–Thirring inequalities in high dimensions.* Acta Mathematica 184, 2000. [DOI](https://doi.org/10.1007/bf02392782)
 - **[Key result]** B. Helffer, D. Robert. *Riesz means of bounded states and semi-classical limit connected with a Lieb–Thirring conjecture.* Asymptotic Analysis 3, 1990.
 - **[SOTA / Recent]** R. L. Frank, D. Hundertmark, M. Jex, P. T. Nam. *The Lieb–Thirring inequality revisited.* Journal of the European Mathematical Society 23, 2021. [DOI](https://doi.org/10.4171/jems/1062)
 - **[SOTA / Recent]** R. L. Frank, D. Gontier, M. Lewin. *The nonlinear Schrödinger equation for orthonormal functions II: application to Lieb–Thirring inequalities.* Communications in Mathematical Physics 384, 2021. [DOI](https://doi.org/10.1007/s00220-021-04039-5)
-- **[SOTA / Recent]** J. Dolbeault, A. Laptev, M. Loss. *Lieb–Thirring inequalities with improved constants.* Journal of the European Mathematical Society 10, 2008.
+- **[SOTA / Recent]** J. Dolbeault, A. Laptev, M. Loss. *Lieb–Thirring inequalities with improved constants.* Journal of the European Mathematical Society 10, 2008. [DOI](https://doi.org/10.4171/jems/142)
 - **[Survey / Book]** R. L. Frank, A. Laptev, T. Weidl. *Schrödinger Operators: Eigenvalues and Lieb–Thirring Inequalities.* Cambridge Studies in Advanced Mathematics 200, Cambridge University Press, 2022.
 - **[Survey]** R. L. Frank. *The Lieb–Thirring inequalities: Recent results and open problems.* In *Nine Mathematical Challenges*, Proceedings of Symposia in Pure Mathematics 104, AMS, 2021. [DOI](https://doi.org/10.1090/pspum/104/01877)
+- **[SOTA]** Rupert L. Frank, David Gontier, Mathieu Lewin. *Optimizers For The Finite-Rank Lieb-Thirring Inequality.* 2025. — [DOI](https://doi.org/10.1353/ajm.2025.a954649)
+- **[SOTA]** Alexei Ilyin, Ari Arievich Laptev, Timon Weinmann. *Lieb–Thirring Inequalities on Manifolds with Constant Negative Curvature.* 2024. — [DOI](https://doi.org/10.1007/s12220-023-01506-4)
 
 ## 10. Worked Example / Concrete Special Case
 

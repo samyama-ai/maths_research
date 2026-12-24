@@ -4,10 +4,11 @@ title: "Graph Isomorphism Complexity"
 topic: 10-theoretical-cs
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Graph Isomorphism Complexity
@@ -99,13 +100,15 @@ Precisely: Babai's algorithm reduces string isomorphism on a domain of size $n$ 
 
 No known technique produces a constant-factor domain reduction; the $\log$-factor is forced by the combinatorics of Johnson group actions on $\binom{[m]}{k}$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **RWTH Aachen (Grohe, Neuen, and collaborators).** Canonisation for structurally restricted classes: bounded rank width, excluded topological subgraphs, and the *"isomorphism is FPT parameterised by Hadwiger number"* programme. Grohe–Neuen's survey (2021) is the standard entry point.
 - **Chicago / Babai school.** Refinement of local certificates; the open target is a $\exp\big(O((\log n)^2)\big)$ or $\exp(\tilde O(\log n))$ bound. *(frontier — verify)*
 - **Coherent configurations.** Ongoing work by Ponomarenko, Kiefer, Chen, Sun and Wilmes on classifying primitive coherent configurations of small rank and bounding their WL-dimension; the target result is $n^{O(1)}$ for all strongly regular graphs.
 - **WL-dimension as a graph parameter.** Kiefer's programme computing exact WL-dimension for structural classes; connected to expressivity limits of message-passing graph neural networks (Morris et al. 2019, Xu et al. 2019), which are exactly 1-WL-bounded — a large applied literature now depends on these bounds.
 - **Quantum and fine-grained angles.** No quantum speedup is known beyond generic search; $\mathsf{GI}$ is a hidden-subgroup problem for $S_n$, and the standard coset-state approach is known to need highly entangled measurements (Hallgren–Moore–Rötteler–Russell–Sen 2010) — widely read as evidence against a quantum polynomial algorithm.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Pak (2024) on *What is a combinatorial interpretation?* ([DOI](https://doi.org/10.1090/pspum/110/02007)); and Hordan et al. (2024) on *Complete Neural Networks for Complete Euclidean Graphs* ([DOI](https://doi.org/10.1609/aaai.v38i11.29141)).
 
 ## 8. Future Work
 
@@ -118,20 +121,22 @@ No known technique produces a constant-factor domain reduction; the $\log$-facto
 ## 9. Key References
 
 - **[Foundational]** L. Babai. *Graph Isomorphism in Quasipolynomial Time.* Proc. 48th ACM Symposium on Theory of Computing (STOC), pp. 684–697, 2016. arXiv:1512.03547.
-- **[Foundational]** E. M. Luks. *Isomorphism of Graphs of Bounded Valence Can Be Tested in Polynomial Time.* Journal of Computer and System Sciences 25(1):42–65, 1982.
-- **[Foundational]** J.-Y. Cai, M. Fürer, N. Immerman. *An Optimal Lower Bound on the Number of Variables for Graph Identification.* Combinatorica 12(4):389–410, 1992.
-- **[Foundational]** L. Babai, E. M. Luks. *Canonical Labeling of Graphs.* Proc. 15th ACM Symposium on Theory of Computing (STOC), pp. 171–183, 1983.
-- **[Foundational]** R. Boppana, J. Håstad, S. Zachos. *Does co-NP Have Short Interactive Proofs?* Information Processing Letters 25(2):127–132, 1987.
-- **[Foundational]** U. Schöning. *Graph Isomorphism is in the Low Hierarchy.* Journal of Computer and System Sciences 37(3):312–323, 1988.
-- **[Foundational]** L. Babai, P. Erdős, S. M. Selkow. *Random Graph Isomorphism.* SIAM Journal on Computing 9(3):628–635, 1980.
-- **[SOTA / Recent]** M. Grohe, D. Neuen, P. Schweitzer. *A Faster Isomorphism Test for Graphs of Small Degree.* SIAM Journal on Computing 52(6), 2023 (conference version FOCS 2018).
-- **[SOTA / Recent]** D. Neuen. *Isomorphism Testing for Graphs Excluding Small Topological Subgraphs.* Proc. ACM–SIAM Symposium on Discrete Algorithms (SODA), 2022.
-- **[SOTA / Recent]** D. Lokshtanov, M. Pilipczuk, M. Pilipczuk, S. Saurabh. *Fixed-Parameter Tractable Canonization and Isomorphism Test for Graphs of Bounded Treewidth.* SIAM Journal on Computing 46(1):161–189, 2017.
-- **[SOTA / Recent]** S. Kiefer, I. Ponomarenko, P. Schweitzer. *The Weisfeiler–Leman Dimension of Planar Graphs Is at Most 3.* Journal of the ACM 66(6), 2019.
-- **[Survey]** M. Grohe, D. Neuen. *Recent Advances on the Graph Isomorphism Problem.* In *Surveys in Combinatorics 2021*, London Mathematical Society Lecture Note Series 470, Cambridge University Press, 2021.
+- **[Foundational]** E. M. Luks. *Isomorphism of Graphs of Bounded Valence Can Be Tested in Polynomial Time.* Journal of Computer and System Sciences 25(1):42–65, 1982. [DOI](https://doi.org/10.1016/0022-0000(82)90009-5)
+- **[Foundational]** J.-Y. Cai, M. Fürer, N. Immerman. *An Optimal Lower Bound on the Number of Variables for Graph Identification.* Combinatorica 12(4):389–410, 1992. [DOI](https://doi.org/10.1007/bf01305232)
+- **[Foundational]** L. Babai, E. M. Luks. *Canonical Labeling of Graphs.* Proc. 15th ACM Symposium on Theory of Computing (STOC), pp. 171–183, 1983. [DOI](https://doi.org/10.1145/800061.808746)
+- **[Foundational]** R. Boppana, J. Håstad, S. Zachos. *Does co-NP Have Short Interactive Proofs?* Information Processing Letters 25(2):127–132, 1987. [DOI](https://doi.org/10.1016/0020-0190(87)90232-8)
+- **[Foundational]** U. Schöning. *Graph Isomorphism is in the Low Hierarchy.* Journal of Computer and System Sciences 37(3):312–323, 1988. [DOI](https://doi.org/10.1016/0022-0000(88)90010-4)
+- **[Foundational]** L. Babai, P. Erdős, S. M. Selkow. *Random Graph Isomorphism.* SIAM Journal on Computing 9(3):628–635, 1980. [DOI](https://doi.org/10.1137/0209047)
+- **[SOTA / Recent]** M. Grohe, D. Neuen, P. Schweitzer. *A Faster Isomorphism Test for Graphs of Small Degree.* SIAM Journal on Computing 52(6), 2023 (conference version FOCS 2018). [DOI](https://doi.org/10.1109/focs.2018.00018)
+- **[SOTA / Recent]** D. Neuen. *Isomorphism Testing for Graphs Excluding Small Topological Subgraphs.* Proc. ACM–SIAM Symposium on Discrete Algorithms (SODA), 2022. [DOI](https://doi.org/10.1145/3651986)
+- **[SOTA / Recent]** D. Lokshtanov, M. Pilipczuk, M. Pilipczuk, S. Saurabh. *Fixed-Parameter Tractable Canonization and Isomorphism Test for Graphs of Bounded Treewidth.* SIAM Journal on Computing 46(1):161–189, 2017. [DOI](https://doi.org/10.1137/140999980)
+- **[SOTA / Recent]** S. Kiefer, I. Ponomarenko, P. Schweitzer. *The Weisfeiler–Leman Dimension of Planar Graphs Is at Most 3.* Journal of the ACM 66(6), 2019. [DOI](https://doi.org/10.1145/3333003)
+- **[Survey]** M. Grohe, D. Neuen. *Recent Advances on the Graph Isomorphism Problem.* In *Surveys in Combinatorics 2021*, London Mathematical Society Lecture Note Series 470, Cambridge University Press, 2021. [DOI](https://doi.org/10.1017/9781009036214.006)
 - **[Survey]** H. A. Helfgott. *Isomorphismes de graphes en temps quasi-polynomial (d'après Babai et Luks, Weisfeiler–Leman…).* Séminaire Bourbaki, Exp. 1125, Astérisque 407, 2019.
-- **[Survey]** M. Grohe. *Descriptive Complexity, Canonisation, and Definable Graph Structure Theory.* Lecture Notes in Logic 47, Cambridge University Press, 2017.
-- **[Practice]** B. D. McKay, A. Piperno. *Practical Graph Isomorphism, II.* Journal of Symbolic Computation 60:94–112, 2014.
+- **[Survey]** M. Grohe. *Descriptive Complexity, Canonisation, and Definable Graph Structure Theory.* Lecture Notes in Logic 47, Cambridge University Press, 2017. [DOI](https://doi.org/10.1017/9781139028868)
+- **[Practice]** B. D. McKay, A. Piperno. *Practical Graph Isomorphism, II.* Journal of Symbolic Computation 60:94–112, 2014. [DOI](https://doi.org/10.1016/j.jsc.2013.09.003)
+- **[SOTA]** Igor Pak. *What is a combinatorial interpretation?.* 2024. — [DOI](https://doi.org/10.1090/pspum/110/02007)
+- **[SOTA]** Snir Hordan, Tal Amir, et al.. *Complete Neural Networks for Complete Euclidean Graphs.* 2024. — [DOI](https://doi.org/10.1609/aaai.v38i11.29141)
 
 ## 10. Worked Example / Concrete Special Case
 

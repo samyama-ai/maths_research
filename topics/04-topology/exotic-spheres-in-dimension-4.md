@@ -4,10 +4,11 @@ title: "Exotic Spheres in Dimension 4"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Exotic Spheres in Dimension 4
@@ -63,13 +64,15 @@ The persistence of the exotic $S^4$ problem is dictated by the catastrophic fail
 
 The precise gap separating current knowledge from a complete resolution lies in the construction of an effective smooth invariant for 4-manifolds that does not require $b_2 > 0$. We lack a measurable, calculable mathematical property that is strictly invariant under 4-dimensional diffeomorphisms but sensitive enough to distinguish smooth structures on topological homology spheres. Conversely, proving the conjecture true requires discovering a dimension-specific property of 4-manifolds that guarantees that any topological homeomorphism to $S^4$ can be universally "smoothed" into a diffeomorphism, completely bypassing the failed Whitney trick.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Research is strongly bifurcated between groups seeking to definitively construct an exotic sphere and those developing machinery that could prove the conjecture.
 
 - **Trisections of 4-Manifolds:** Introduced by Gay and Kirby (2016), a trisection decomposes any closed 4-manifold into three 4-dimensional 1-handlebodies, mirroring Heegaard splittings in 3D. Current efforts focus on defining invariants of 4-manifolds extracted directly from the mapping class groups of the central trisection surface. Researchers are computing trisections of complex Gluck twists to see if combinatorial trisection invariants can detect exoticness.
 - **Khovanov Homology and the s-invariant:** The Rasmussen s-invariant derived from Khovanov homology provides sharp bounds on the smooth slice genus of knots in $B^4$. Extensions of link homology theories (e.g., via Bar-Natan, Lipshitz, Sarkar) are being heavily investigated to extract a gauge-theoretic-like invariant for 4-manifolds. *(frontier — verify)* Recent preprints assert that equivariant Khovanov-Rozansky homologies might distinguish Gluck twists on heavily cabled ribbon knots, though the fidelity of these invariants under all Kirby moves remains contested.
 - **Machine Learning and Kirby Calculus:** With the advent of AI-assisted theorem proving, groups are utilizing reinforcement learning to explore the massive combinatorial space of Kirby diagrams. These models are trained to find simplification sequences for notorious candidate spheres (like the 24-crossing knots' Gluck twists) or identify diagrams that provably resist all known simplification heuristics.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Konno et al. (2024) on *Involutions, links, and Floer cohomologies* ([DOI](https://doi.org/10.1112/topo.12340)); and Pardo-Guerra et al. (2026) on *Three Dimensions from a Recognition Requirement* ([DOI](https://doi.org/10.3390/e28111256)).
 
 ## 8. Future Work
 
@@ -80,12 +83,14 @@ Leading topologists generally agree on the following strategic pathways to breac
 
 ## 9. Key References
 
-- **[Foundational]** Freedman, M. H. *The topology of four-dimensional manifolds.* Journal of Differential Geometry, 1982.
+- **[Foundational]** Freedman, M. H. *The topology of four-dimensional manifolds.* Journal of Differential Geometry, 1982. [DOI](https://doi.org/10.4310/jdg/1214437136)
 - **[Foundational]** Donaldson, S. K. *An application of gauge theory to four-dimensional topology.* Journal of Differential Geometry, 1983. [DOI](https://doi.org/10.4310/jdg/1214437665)
 - **[Foundational]** Milnor, J. *On manifolds homeomorphic to the 7-sphere.* Annals of Mathematics, 1956. [DOI](https://doi.org/10.2307/1969983)
-- **[Survey]** Gompf, R. E., and Stipsicz, A. I. *4-Manifolds and Kirby Calculus.* Graduate Studies in Mathematics, American Mathematical Society, 1999.
+- **[Survey]** Gompf, R. E., and Stipsicz, A. I. *4-Manifolds and Kirby Calculus.* Graduate Studies in Mathematics, American Mathematical Society, 1999. [DOI](https://doi.org/10.1090/gsm/020)
 - **[SOTA / Recent]** Gay, D., and Kirby, R. *Trisecting 4-manifolds.* Geometry & Topology, 2016. [DOI](https://doi.org/10.2140/gt.2016.20.3097)
 - **[SOTA / Recent]** Akbulut, S. *Cappell-Shaneson homotopy spheres are standard.* Annals of Mathematics, 2010. [DOI](https://doi.org/10.4007/annals.2010.171.2171)
+- **[SOTA]** Hokuto Konno, Jin Miyazawa, Masaki Taniguchi. *Involutions, links, and Floer cohomologies.* 2024. — [DOI](https://doi.org/10.1112/topo.12340)
+- **[SOTA]** Sebastián Pardo-Guerra, Jonathan Washburn. *Three Dimensions from a Recognition Requirement.* 2026. — [DOI](https://doi.org/10.3390/e28111256)
 
 ## 10. Worked Example / Concrete Special Case
 

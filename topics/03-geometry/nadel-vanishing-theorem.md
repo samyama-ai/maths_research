@@ -4,10 +4,11 @@ title: "Nadel Vanishing Theorem"
 topic: 03-geometry
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Nadel Vanishing Theorem
@@ -90,13 +91,15 @@ The precise missing step: given psef $(L,h)$ with $i\Theta_h(L)\ge0$ and a regul
 $$H^q\big(X,K_X\otimes L\otimes\mathcal{I}(h_\varepsilon)\big)\longrightarrow H^q\big(X,K_X\otimes L\otimes\mathcal{I}(h_{\varepsilon'})\big),\qquad \varepsilon'<\varepsilon,$$
 stabilize to zero for $q>n-\operatorname{nd}(L,h)$, with an $\varepsilon$-uniform $L^2$ estimate. Strong openness (Guan–Zhou) supplies sheaf-level stabilization $\mathcal{I}(p\varphi)\to\mathcal{I}(\varphi)$ but not the uniform cohomological bound.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Transcendental Kähler birational geometry.** The Demailly school (Grenoble/IMJ) and the Cao–Höring program on structure of psef canonical bundles continue to demand degenerate Nadel vanishing as an input; progress on the transcendental Morse inequality conjecture is the recognized gateway. *(frontier — verify)*
 - **Injectivity-theorem route.** Fujino (Kyoto/Osaka) and Matsumura (Tohoku) develop injectivity, torsion-freeness and vanishing as a single package for $\mathbb{R}$-line bundles with singular metrics; the aim is to replace strict positivity with semipositivity plus a nowhere-degeneracy assumption on a Zariski-open set.
 - **Guan–Zhou circle.** Effective and optimal versions of strong openness, $L^2$ extension with optimal constants, and jumping-number theory (Guan, Zhou, Xu, and collaborators) are being fed back into vanishing statements. *(frontier — verify)*
 - **Singular ambient spaces.** Nadel vanishing for klt pairs and for $\mathcal{I}$ on normal varieties with $\mathbb{Q}$-Gorenstein singularities, via Grauert–Riemenschneider-type arguments.
 - **Positive characteristic surrogates.** Test ideals $\tau(\mathfrak{a}^c)$ and Frobenius-split methods (Schwede, Smith, Takagi) recover fragments of Nadel vanishing for globally $F$-regular varieties.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes LI et al. (2025) on *ON A BOGOMOLOV TYPE VANISHING THEOREM* ([DOI](https://doi.org/10.1017/nmj.2024.32)); and Darvas et al. (2024) on *The volume of pseudoeffective line bundles and partial equilibrium* ([DOI](https://doi.org/10.2140/gt.2024.28.1957)).
 
 ## 8. Future Work
 
@@ -109,8 +112,8 @@ stabilize to zero for $q>n-\operatorname{nd}(L,h)$, with an $\varepsilon$-unifor
 ## 9. Key References
 
 - **[Foundational]** A. M. Nadel. *Multiplier ideal sheaves and Kähler–Einstein metrics of positive scalar curvature.* Annals of Mathematics **132** (1990), 549–596. (Announcement: Proc. Nat. Acad. Sci. USA **86** (1989), 7299–7300.). [DOI](https://doi.org/10.1073/pnas.86.19.7299)
-- **[Foundational]** L. Hörmander. *$L^2$ estimates and existence theorems for the $\bar\partial$ operator.* Acta Mathematica **113** (1965), 89–152.
-- **[Foundational]** J.-P. Demailly. *Regularization of closed positive currents and intersection theory.* Journal of Algebraic Geometry **1** (1992), 361–409.
+- **[Foundational]** L. Hörmander. *$L^2$ estimates and existence theorems for the $\bar\partial$ operator.* Acta Mathematica **113** (1965), 89–152. [DOI](https://doi.org/10.1007/bf02391775)
+- **[Foundational]** J.-P. Demailly. *Regularization of closed positive currents and intersection theory.* Journal of Algebraic Geometry **1** (1992), 361–409. [DOI](https://doi.org/10.1090/jag/1158622)
 - **[Book]** J.-P. Demailly. *Analytic Methods in Algebraic Geometry.* Surveys of Modern Mathematics **1**, Higher Education Press / International Press, 2012.
 - **[Book]** R. Lazarsfeld. *Positivity in Algebraic Geometry II: Positivity for Vector Bundles, and Multiplier Ideals.* Ergebnisse der Mathematik **49**, Springer, 2004.
 - **[SOTA]** Q. Guan, X. Zhou. *A proof of Demailly's strong openness conjecture.* Annals of Mathematics **182** (2015), 605–616. [DOI](https://doi.org/10.4007/annals.2015.182.2.5)
@@ -119,7 +122,9 @@ stabilize to zero for $q>n-\operatorname{nd}(L,h)$, with an $\varepsilon$-unifor
 - **[SOTA]** S. Matsumura. *A Nadel vanishing theorem for metrics with minimal singularities on big line bundles.* Advances in Mathematics **280** (2015), 188–207. [DOI](https://doi.org/10.1016/j.aim.2015.03.019)
 - **[Context]** J.-P. Demailly, T. Peternell, M. Schneider. *Pseudo-effective line bundles on compact Kähler manifolds.* International Journal of Mathematics **12** (2001), 689–741. [DOI](https://doi.org/10.1142/s0129167x01000861)
 - **[Counterexample]** M. Raynaud. *Contre-exemple au "vanishing theorem" en caractéristique $p>0$.* In *C. P. Ramanujam — A Tribute*, Tata Institute Studies in Mathematics **8**, Springer, 1978, 273–278.
-- **[Survey]** O. Fujino. *Injectivity theorems.* In *Higher Dimensional Algebraic Geometry*, Advanced Studies in Pure Mathematics **74**, Mathematical Society of Japan, 2017, 131–157.
+- **[Survey]** O. Fujino. *Injectivity theorems.* In *Higher Dimensional Algebraic Geometry*, Advanced Studies in Pure Mathematics **74**, Mathematical Society of Japan, 2017, 131–157. [DOI](https://doi.org/10.2969/aspm/07410131)
+- **[SOTA]** ZHI LI, Xiankui Meng, et al.. *ON A BOGOMOLOV TYPE VANISHING THEOREM.* 2025. — [DOI](https://doi.org/10.1017/nmj.2024.32)
+- **[SOTA]** Tamás Darvas, Mingchen Xia. *The volume of pseudoeffective line bundles and partial equilibrium.* 2024. — [DOI](https://doi.org/10.2140/gt.2024.28.1957)
 
 ## 10. Worked Example / Concrete Special Case
 

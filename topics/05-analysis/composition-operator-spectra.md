@@ -4,10 +4,11 @@ title: "Composition Operator Spectra on the Hardy Space"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Composition Operator Spectra on the Hardy Space
@@ -121,16 +122,16 @@ is proved only when $\varphi$ is finitely valent, where a Riesz-type factorisati
 
 - **[Foundational]** E. A. Nordgren. *Composition operators.* Canadian Journal of Mathematics 20 (1968), 442–449.
 - **[Foundational]** H. Kamowitz. *The spectra of composition operators on $H^p$.* Journal of Functional Analysis 18 (1975), 132–150.
-- **[Foundational]** J. G. Caughran and H. J. Schwartz. *Spectra of compact composition operators.* Proceedings of the American Mathematical Society 51 (1975), 127–130.
+- **[Foundational]** J. G. Caughran and H. J. Schwartz. *Spectra of compact composition operators.* Proceedings of the American Mathematical Society 51 (1975), 127–130. [DOI](https://doi.org/10.1090/s0002-9939-1975-0377579-7)
 - **[Foundational]** C. C. Cowen. *Composition operators on $H^2$.* Journal of Operator Theory 9 (1983), 77–106.
 - **[Foundational]** J. H. Shapiro. *The essential norm of a composition operator.* Annals of Mathematics 125 (1987), 375–404.
-- **[SOTA / Recent]** P. S. Bourdon and J. H. Shapiro. *Mean growth of Koenigs eigenfunctions.* Journal of the American Mathematical Society 10 (1997), 299–325.
-- **[SOTA / Recent]** P. Poggi-Corradini. *The Hardy class of geometric models and the essential spectral radius of composition operators.* Journal of Functional Analysis 143 (1997), 129–156.
-- **[SOTA / Recent]** C. C. Cowen and B. D. MacCluer. *Spectra of some composition operators.* Journal of Functional Analysis 125 (1994), 223–251.
+- **[SOTA / Recent]** P. S. Bourdon and J. H. Shapiro. *Mean growth of Koenigs eigenfunctions.* Journal of the American Mathematical Society 10 (1997), 299–325. [DOI](https://doi.org/10.1090/s0894-0347-97-00224-5)
+- **[SOTA / Recent]** P. Poggi-Corradini. *The Hardy class of geometric models and the essential spectral radius of composition operators.* Journal of Functional Analysis 143 (1997), 129–156. [DOI](https://doi.org/10.1006/jfan.1996.2978)
+- **[SOTA / Recent]** C. C. Cowen and B. D. MacCluer. *Spectra of some composition operators.* Journal of Functional Analysis 125 (1994), 223–251. [DOI](https://doi.org/10.1006/jfan.1994.1123)
 - **[SOTA / Recent]** E. A. Nordgren, P. Rosenthal and F. S. Wintrobe. *Invertible composition operators on $H^p$.* Journal of Functional Analysis 73 (1987), 324–344.
-- **[Survey]** C. C. Cowen and B. D. MacCluer. *Composition Operators on Spaces of Analytic Functions.* CRC Press, 1995.
-- **[Survey]** J. H. Shapiro. *Composition Operators and Classical Function Theory.* Springer-Verlag, 1993.
-- **[Survey]** E. A. Gallardo-Gutiérrez and A. Montes-Rodríguez. *The role of the spectrum in the cyclic behavior of composition operators.* Memoirs of the American Mathematical Society 167, no. 791 (2004).
+- **[Survey]** C. C. Cowen and B. D. MacCluer. *Composition Operators on Spaces of Analytic Functions.* CRC Press, 1995. [DOI](https://doi.org/10.1201/9781315139920)
+- **[Survey]** J. H. Shapiro. *Composition Operators and Classical Function Theory.* Springer-Verlag, 1993. [DOI](https://doi.org/10.1007/978-1-4612-0887-7)
+- **[Survey]** E. A. Gallardo-Gutiérrez and A. Montes-Rodríguez. *The role of the spectrum in the cyclic behavior of composition operators.* Memoirs of the American Mathematical Society 167, no. 791 (2004). [DOI](https://doi.org/10.1090/memo/0791)
 
 ## 10. Worked Example / Concrete Special Case
 

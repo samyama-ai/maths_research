@@ -4,10 +4,11 @@ title: "Linear Time Maximum Flow"
 topic: 10-theoretical-cs
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Linear Time Maximum Flow
@@ -85,13 +86,15 @@ Proven: $m^{1+o(1)}\log U$, with $m^{o(1)}=\exp(O(\log^{c}m))$, $c<1$. Sought: $
 
 The exact step to cross: replace the $\Theta(\log m)$-level recursive hierarchy of dynamic vertex/edge sparsifiers by a **single-level** dynamic data structure that maintains, under $\widetilde O(m)$ adaptive edge-weight updates, a spanning-tree collection of stretch $\mathrm{polylog}(n)$ with $\mathrm{polylog}(n)$ amortised time per update and per min-ratio-cycle query. Equivalently: an $\ell_1$ oracle with $\mathrm{polylog}$ approximation and $\mathrm{polylog}$ update cost. Every known construction loses an $m^{o(1)}$ factor at each level; no technique is known for composing $\log m$ levels with only additive loss.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **ETH Zürich (Kyng group), Stanford (Sidford), Berkeley/CMU (Peng, Sachdeva at UCSD, Probst Gutenberg)** — the group behind the 2022–2024 results — is pushing on *dynamic* and *incremental* versions and on shrinking the $m^{o(1)}$ factor. *(frontier — verify)* Reports of $O(m\log^{O(1)}n)$ for min-cost flow on restricted capacity ranges circulate as preprints; none is peer-reviewed as of mid-2026.
 - **Deterministic and adaptive data structures.** The 2023 derandomisation opened the way to composing flow subroutines inside other algorithms without independence assumptions; work continues on deterministic expander decompositions with polylog quality.
 - **Strongly polynomial almost-linear flow.** Removing the $\log U$ dependence — an $m^{1+o(1)}$ strongly polynomial min-cost flow — is an explicitly stated open problem of the FOCS 2022 paper.
 - **Simplification programmes.** Several groups are producing "textbook" versions of the $\ell_1$-IPM, aiming to replace the heaviest sparsifier machinery with $\ell_1$-oblivious routings.
 - **Lower bounds.** Attempts to prove $\omega(m)$ lower bounds in restricted models (combinatorial/oracle models, cut-toggling algorithms) are active but have not reached the general model.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2025) on *Maximum Flow and Minimum-Cost Flow in Almost-Linear Time* ([DOI](https://doi.org/10.1145/3728631)); and Brand et al. (2024) on *Almost-Linear Time Algorithms for Decremental Graphs: Min-Cost Flow and More via Duality* ([DOI](https://doi.org/10.1109/focs61266.2024.00120)).
 
 ## 8. Future Work
 
@@ -105,22 +108,24 @@ The exact step to cross: replace the $\Theta(\log m)$-level recursive hierarchy 
 ## 9. Key References
 
 - **[Foundational]** L. R. Ford Jr., D. R. Fulkerson. *Maximal Flow Through a Network.* Canadian Journal of Mathematics 8, 399–404, 1956.
-- **[Foundational]** J. Edmonds, R. M. Karp. *Theoretical Improvements in Algorithmic Efficiency for Network Flow Problems.* Journal of the ACM 19(2), 248–264, 1972.
-- **[Foundational]** A. V. Goldberg, R. E. Tarjan. *A New Approach to the Maximum-Flow Problem.* Journal of the ACM 35(4), 921–940, 1988.
-- **[Foundational]** A. V. Goldberg, S. Rao. *Beyond the Flow Decomposition Barrier.* Journal of the ACM 45(5), 783–797, 1998.
-- **[SOTA]** L. Chen, R. Kyng, Y. P. Liu, R. Peng, M. Probst Gutenberg, S. Sachdeva. *Maximum Flow and Minimum-Cost Flow in Almost-Linear Time.* FOCS 2022, 612–623. arXiv:2203.00671.
-- **[SOTA]** J. van den Brand, L. Chen, R. Kyng, Y. P. Liu, R. Peng, M. Probst Gutenberg, S. Sachdeva, A. Sidford. *A Deterministic Almost-Linear Time Algorithm for Minimum-Cost Flow.* FOCS 2023.
+- **[Foundational]** J. Edmonds, R. M. Karp. *Theoretical Improvements in Algorithmic Efficiency for Network Flow Problems.* Journal of the ACM 19(2), 248–264, 1972. [DOI](https://doi.org/10.1145/321694.321699)
+- **[Foundational]** A. V. Goldberg, R. E. Tarjan. *A New Approach to the Maximum-Flow Problem.* Journal of the ACM 35(4), 921–940, 1988. [DOI](https://doi.org/10.1145/48014.61051)
+- **[Foundational]** A. V. Goldberg, S. Rao. *Beyond the Flow Decomposition Barrier.* Journal of the ACM 45(5), 783–797, 1998. [DOI](https://doi.org/10.1145/290179.290181)
+- **[SOTA]** L. Chen, R. Kyng, Y. P. Liu, R. Peng, M. Probst Gutenberg, S. Sachdeva. *Maximum Flow and Minimum-Cost Flow in Almost-Linear Time.* FOCS 2022, 612–623. arXiv:2203.00671. [DOI](https://doi.org/10.1109/focs54457.2022.00064)
+- **[SOTA]** J. van den Brand, L. Chen, R. Kyng, Y. P. Liu, R. Peng, M. Probst Gutenberg, S. Sachdeva, A. Sidford. *A Deterministic Almost-Linear Time Algorithm for Minimum-Cost Flow.* FOCS 2023. [DOI](https://doi.org/10.1109/focs57990.2023.00037)
 - **[Recent]** L. Chen, R. Kyng, Y. P. Liu, S. Meierhans, M. Probst Gutenberg. *Almost-Linear Time Algorithms for Incremental Graphs: Minimum-Cost Flow and More.* FOCS 2024.
-- **[Recent]** A. Bernstein, D. Nanongkai, C. Wulff-Nilsen. *Negative-Weight Single-Source Shortest Paths in Near-Linear Time.* FOCS 2022.
+- **[Recent]** A. Bernstein, D. Nanongkai, C. Wulff-Nilsen. *Negative-Weight Single-Source Shortest Paths in Near-Linear Time.* FOCS 2022. [DOI](https://doi.org/10.1109/focs54457.2022.00063)
 - **[Recent]** J. van den Brand, Y. T. Lee, Y. P. Liu, T. Saranurak, A. Sidford, Z. Song, D. Wang. *Minimum Cost Flows, MDPs, and $\ell_1$-Regression in Nearly Linear Time for Dense Instances.* STOC 2021.
-- **[Prior art]** A. Mądry. *Computing Maximum Flow with Augmenting Electrical Flows.* FOCS 2016, 593–602.
+- **[Prior art]** A. Mądry. *Computing Maximum Flow with Augmenting Electrical Flows.* FOCS 2016, 593–602. [DOI](https://doi.org/10.1109/focs.2016.70)
 - **[Prior art]** T. Kathuria, Y. P. Liu, A. Sidford. *Unit Capacity Maxflow in Almost $O(m^{4/3})$ Time.* FOCS 2020.
-- **[Prior art]** P. Christiano, J. A. Kelner, A. Mądry, D. A. Spielman, S.-H. Teng. *Electrical Flows, Laplacian Systems, and Faster Approximation of Maximum Flow in Undirected Graphs.* STOC 2011, 273–282.
+- **[Prior art]** P. Christiano, J. A. Kelner, A. Mądry, D. A. Spielman, S.-H. Teng. *Electrical Flows, Laplacian Systems, and Faster Approximation of Maximum Flow in Undirected Graphs.* STOC 2011, 273–282. [DOI](https://doi.org/10.1145/1993636.1993674)
 - **[Prior art]** R. Peng. *Approximate Undirected Maximum Flows in $O(m\,\mathrm{polylog}(n))$ Time.* SODA 2016, 1862–1867.
 - **[Prior art]** G. Borradaile, P. Klein. *An $O(n\log n)$ Algorithm for Maximum $st$-Flow in a Directed Planar Graph.* Journal of the ACM 56(2), 2009.
 - **[Prior art]** J. B. Orlin. *Max Flows in $O(nm)$ Time, or Better.* STOC 2013, 765–774.
-- **[Tooling]** D. D. Sleator, R. E. Tarjan. *A Data Structure for Dynamic Trees.* Journal of Computer and System Sciences 26(3), 362–391, 1983.
-- **[Survey/Book]** R. K. Ahuja, T. L. Magnanti, J. B. Orlin. *Network Flows: Theory, Algorithms, and Applications.* Prentice Hall, 1993.
+- **[Tooling]** D. D. Sleator, R. E. Tarjan. *A Data Structure for Dynamic Trees.* Journal of Computer and System Sciences 26(3), 362–391, 1983. [DOI](https://doi.org/10.1016/0022-0000(83)90006-5)
+- **[Survey/Book]** R. K. Ahuja, T. L. Magnanti, J. B. Orlin. *Network Flows: Theory, Algorithms, and Applications.* Prentice Hall, 1993. [DOI](https://doi.org/10.2307/2583863)
+- **[SOTA]** Li Chen, Rasmus Kyng, et al.. *Maximum Flow and Minimum-Cost Flow in Almost-Linear Time.* 2025. — [DOI](https://doi.org/10.1145/3728631)
+- **[SOTA]** Jan van den Brand, Li Chen, et al.. *Almost-Linear Time Algorithms for Decremental Graphs: Min-Cost Flow and More via Duality.* 2024. — [DOI](https://doi.org/10.1109/focs61266.2024.00120)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Mahler Conjecture"
 topic: 03-geometry
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Mahler Conjecture
@@ -102,13 +103,15 @@ The gap is quantitative and structural at once. Quantitatively, the exact defici
 $$\frac{\pi^n/n!}{4^n/n!} = \left(\frac{\pi}{4}\right)^n,$$
 i.e. removing a fixed exponential loss from an analytic inequality that is *not* saturated by any smooth body. Structurally, the missing step is a symmetrisation or flow on the space of convex bodies that (i) does not increase $v$, and (ii) has the Hanner polytopes — not the ball — as its attractors. No such operation is known, and it is unclear whether one can exist given the disconnectedness of the extremal set.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Complex-analytic / Bergman kernel programme.** Berndtsson's refinements of Nazarov's argument (*Bergman kernels for Paley–Wiener spaces and Nazarov's proof of the Bourgain–Milman theorem*, Pure Appl. Math. Q., 2022) and the Mastrantonis–Rubinstein work extending the Nazarov mechanism to the non-symmetric setting are the most active analytic direction; the aim is to identify the exact loss term in the $\bar\partial$-estimate. *(frontier — verify current constants)*
 - **Symplectic route.** Artstein-Avidan, Karasev and Ostrover (*Duke Math. J.* 163, 2014) showed that Viterbo's conjecture, comparing capacity and volume of convex domains in $\mathbb{R}^{2n}$, implies Mahler's for $K \times K^\circ$. Haim-Kislev and Ostrover announced a counterexample to Viterbo's conjecture in 2024 (arXiv:2405.16513), which removes this as a route to a proof but does **not** bear on Mahler's conjecture itself. *(frontier — verify)*
 - **Equipartition / combinatorial geometry.** Extending the four-part cone equipartition of the $n=3$ proof to $n = 4$ is an explicit programme of the Fradelizi–Meyer–Zvavitch school (Kent State, Université Gustave Eiffel, Technion, UNAM).
 - **Stability and rigidity.** Quantitative stability versions — "if $v(K)$ is close to $4^n/n!$ then $K$ is close to a Hanner polytope" — are being pursued for zonoids and unconditional bodies.
 - **Computational search.** Randomised and semidefinite searches over polytopes with $\le 2n+2$ vertices in $n = 4,5$ have found no counterexample and no local minimum other than Hanner polytopes.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Fradelizi et al. (2024) on *Transport-entropy and functional forms of Blaschke–Santaló inequalities* ([DOI](https://doi.org/10.4171/rmi/1490)); and Berndtsson et al. (2024) on *Lp-polarity, Mahler volumes, and the isotropic constant* ([DOI](https://doi.org/10.2140/apde.2024.17.2179)).
 
 ## 8. Future Work
 
@@ -133,9 +136,11 @@ i.e. removing a fixed exponential loss from an analytic inequality that is *not*
 - **[SOTA]** F. Nazarov, F. Petrov, D. Ryabogin, A. Zvavitch. *A remark on the Mahler conjecture: local minimality of the unit cube.* Duke Mathematical Journal **154** (2010), 419–430. [DOI](https://doi.org/10.1215/00127094-2010-042)
 - **[SOTA]** S. Artstein-Avidan, R. Karasev, Y. Ostrover. *From symplectic measurements to the Mahler conjecture.* Duke Mathematical Journal **163** (2014), 2003–2022. [DOI](https://doi.org/10.1215/00127094-2794999)
 - **[SOTA]** F. Barthe, M. Fradelizi. *The volume product of convex bodies with many hyperplane symmetries.* American Journal of Mathematics **135** (2013), 311–347. [DOI](https://doi.org/10.1353/ajm.2013.0018)
-- **[Survey]** M. Fradelizi, M. Meyer, A. Zvavitch. *Volume product.* In: Harmonic Analysis and Convexity (A. Koldobsky, A. Volberg, eds.), De Gruyter, 2023.
+- **[Survey]** M. Fradelizi, M. Meyer, A. Zvavitch. *Volume product.* In: Harmonic Analysis and Convexity (A. Koldobsky, A. Volberg, eds.), De Gruyter, 2023. [DOI](https://doi.org/10.1515/9783110775389-005)
 - **[Survey]** R. Schneider. *Convex Bodies: The Brunn–Minkowski Theory.* 2nd expanded ed., Cambridge University Press, 2014.
-- **[Reference]** C. M. Petty. *Affine isoperimetric problems.* Annals of the New York Academy of Sciences **440** (1985), 113–127.
+- **[Reference]** C. M. Petty. *Affine isoperimetric problems.* Annals of the New York Academy of Sciences **440** (1985), 113–127. [DOI](https://doi.org/10.1111/j.1749-6632.1985.tb14545.x)
+- **[SOTA]** Matthieu Fradelizi, Nathaël Gozlan, et al.. *Transport-entropy and functional forms of Blaschke–Santaló inequalities.* 2024. — [DOI](https://doi.org/10.4171/rmi/1490)
+- **[SOTA]** Bo Berndtsson, Vlassis Mastrantonis, Yanir A. Rubinstein. *Lp-polarity, Mahler volumes, and the isotropic constant.* 2024. — [DOI](https://doi.org/10.2140/apde.2024.17.2179)
 
 ## 10. Worked Example / Concrete Special Case
 

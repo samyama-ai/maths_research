@@ -4,10 +4,11 @@ title: "Proper Forcing Axiom Consistency"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Proper Forcing Axiom Consistency
@@ -84,7 +85,7 @@ Proven: $\mathrm{Con}(\text{supercompact}) \Rightarrow \mathrm{Con}(\mathrm{PFA}
 
 The gap is the region between "$\omega$ Woodins / $\mathrm{AD}^+$-level determinacy" and "one supercompact". Crossing it in the lower-bound direction requires exactly one missing ingredient: **a fine-structural inner model $K^{\text{sc}}$ with a supercompact cardinal, together with a covering/weak-covering lemma for it**, so that PFA's failure of covering can be converted into a supercompact. In the upper-bound direction the gap would close if one exhibited a model of PFA obtained from, say, a Woodin limit of Woodins — which would refute the equiconsistency conjecture and is regarded as unlikely but is not excluded.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Woodin's Ultimate-$L$ program.** The $\mathrm{HOD}$ dichotomy and the $\Sigma_2$-definable "Ultimate-$L$" candidate aim to produce a canonical model with a supercompact; if $V=\text{Ultimate-}L$ is proved consistent with a supercompact and comes with covering, the PFA lower bound follows. *(frontier — verify)*
 - **Hod mice and the Sargsyan school** (Sargsyan, Steel, Trang): core model induction past $\mathrm{AD}_{\mathbb{R}}+\Theta$-regular, pushing PFA's lower bound upward within the determinacy hierarchy. Recent work targets "$\mathrm{LSA}$-over-uB" as the next milestone. *(frontier — verify)*
@@ -92,6 +93,8 @@ The gap is the region between "$\omega$ Woodins / $\mathrm{AD}^+$-level determin
 - **Neeman-style side conditions** (Neeman, Asperó–Mota, Veličković, Gilton, Krueger): finite/mixed side-condition iterations giving forcing axioms with the continuum $>\aleph_2$, and new fragments whose exact strength is computable.
 - **$\mathbb{P}_{\max}$ and $(*)$** (Asperó–Schindler, Larson, Woodin): $\mathrm{MM}^{++}\Rightarrow(*)$ reframes maximality; whether $(*)$-style axioms can be leveraged to reduce upper bounds is under study.
 - Institutions: UC Irvine (Neeman), Münster (Schindler), Torino (Viale), Berkeley/Rutgers (Steel, Sargsyan), Barcelona (Bagaria, Asperó/Mota network), UEA.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bondt (2024) on *Stationary set preserving forcing, side conditions and games* ([DOI](https://doi.org/10.70675/96e48302z41c0z4326zb5acz52938e06ed0f)); and Guzmán et al. (2024) on *The P-ideal dichotomy, Martin’s axiom and entangled sets* ([DOI](https://doi.org/10.1007/s11856-024-2651-8)).
 
 ## 8. Future Work
 
@@ -104,21 +107,23 @@ The gap is the region between "$\omega$ Woodins / $\mathrm{AD}^+$-level determin
 ## 9. Key References
 
 - **[Foundational]** Saharon Shelah. *Proper and Improper Forcing*, 2nd edition. Perspectives in Mathematical Logic, Springer, 1998. (1st ed.: *Proper Forcing*, LNM 940, 1982.)
-- **[Foundational]** James E. Baumgartner. *Applications of the Proper Forcing Axiom.* In: Handbook of Set-Theoretic Topology (Kunen & Vaughan, eds.), North-Holland, 1984, 913–959.
-- **[Foundational]** Matthew Foreman, Menachem Magidor, Saharon Shelah. *Martin's Maximum, saturated ideals, and non-regular ultrafilters. Part I.* Annals of Mathematics 127 (1988), 1–47.
-- **[Foundational]** Stevo Todorcevic. *A note on the proper forcing axiom.* Contemporary Mathematics 31 (1984), 209–218.
-- **[SOTA]** Matteo Viale, Christoph Weiss. *On the consistency strength of the proper forcing axiom.* Advances in Mathematics 228 (2011), 2672–2687.
+- **[Foundational]** James E. Baumgartner. *Applications of the Proper Forcing Axiom.* In: Handbook of Set-Theoretic Topology (Kunen & Vaughan, eds.), North-Holland, 1984, 913–959. [DOI](https://doi.org/10.1016/b978-0-444-86580-9.50024-0)
+- **[Foundational]** Matthew Foreman, Menachem Magidor, Saharon Shelah. *Martin's Maximum, saturated ideals, and non-regular ultrafilters. Part I.* Annals of Mathematics 127 (1988), 1–47. [DOI](https://doi.org/10.2307/1971415)
+- **[Foundational]** Stevo Todorcevic. *A note on the proper forcing axiom.* Contemporary Mathematics 31 (1984), 209–218. [DOI](https://doi.org/10.1090/conm/031/763902)
+- **[SOTA]** Matteo Viale, Christoph Weiss. *On the consistency strength of the proper forcing axiom.* Advances in Mathematics 228 (2011), 2672–2687. [DOI](https://doi.org/10.1016/j.aim.2011.07.016)
 - **[SOTA]** John R. Steel. *PFA implies $\mathrm{AD}^{L(\mathbb{R})}$.* Journal of Symbolic Logic 70 (2005), 1255–1296.
-- **[SOTA]** Itay Neeman. *Forcing with sequences of models of two types.* Notre Dame Journal of Formal Logic 55 (2014), 265–298.
-- **[SOTA]** David Asperó, Ralf Schindler. *Martin's Maximum$^{++}$ implies Woodin's Axiom $(*)$.* Annals of Mathematics 193 (2021), 793–835.
-- **[SOTA]** Ronald Jensen, Ernest Schimmerling, Ralf Schindler, John Steel. *Stacking mice.* Journal of Symbolic Logic 74 (2009), 315–335.
-- **[SOTA]** Martin Goldstern, Saharon Shelah. *The bounded proper forcing axiom.* Journal of Symbolic Logic 60 (1995), 58–73.
-- **[SOTA]** Itay Neeman, Ernest Schimmerling. *Hierarchies of forcing axioms I;* Itay Neeman, *Hierarchies of forcing axioms II.* Journal of Symbolic Logic 73 (2008).
-- **[SOTA]** Matteo Viale. *The proper forcing axiom and the singular cardinal hypothesis.* Journal of Symbolic Logic 71 (2006), 473–479.
-- **[SOTA]** David Asperó, Miguel Angel Mota. *Forcing consequences of PFA together with the continuum large.* Transactions of the AMS 367 (2015), 6103–6129.
-- **[Survey]** Justin Tatch Moore. *The proper forcing axiom.* Proceedings of the International Congress of Mathematicians, Hyderabad 2010, Vol. II, 3–29.
-- **[Survey]** Boban Veličković. *Forcing axioms and stationary sets.* Advances in Mathematics 94 (1992), 256–284.
-- **[Survey]** Justin Tatch Moore. *Set mapping reflection.* Journal of Mathematical Logic 5 (2005), 87–97.
+- **[SOTA]** Itay Neeman. *Forcing with sequences of models of two types.* Notre Dame Journal of Formal Logic 55 (2014), 265–298. [DOI](https://doi.org/10.1215/00294527-2420666)
+- **[SOTA]** David Asperó, Ralf Schindler. *Martin's Maximum$^{++}$ implies Woodin's Axiom $(*)$.* Annals of Mathematics 193 (2021), 793–835. [DOI](https://doi.org/10.4007/annals.2021.193.3.3)
+- **[SOTA]** Ronald Jensen, Ernest Schimmerling, Ralf Schindler, John Steel. *Stacking mice.* Journal of Symbolic Logic 74 (2009), 315–335. [DOI](https://doi.org/10.2178/jsl/1231082314)
+- **[SOTA]** Martin Goldstern, Saharon Shelah. *The bounded proper forcing axiom.* Journal of Symbolic Logic 60 (1995), 58–73. [DOI](https://doi.org/10.2307/2275509)
+- **[SOTA]** Itay Neeman, Ernest Schimmerling. *Hierarchies of forcing axioms I;* Itay Neeman, *Hierarchies of forcing axioms II.* Journal of Symbolic Logic 73 (2008). [DOI](https://doi.org/10.2178/jsl/1208358756)
+- **[SOTA]** Matteo Viale. *The proper forcing axiom and the singular cardinal hypothesis.* Journal of Symbolic Logic 71 (2006), 473–479. [DOI](https://doi.org/10.2178/jsl/1146620153)
+- **[SOTA]** David Asperó, Miguel Angel Mota. *Forcing consequences of PFA together with the continuum large.* Transactions of the AMS 367 (2015), 6103–6129. [DOI](https://doi.org/10.1090/s0002-9947-2015-06205-9)
+- **[Survey]** Justin Tatch Moore. *The proper forcing axiom.* Proceedings of the International Congress of Mathematicians, Hyderabad 2010, Vol. II, 3–29. [DOI](https://doi.org/10.1142/9789814324359_0038)
+- **[Survey]** Boban Veličković. *Forcing axioms and stationary sets.* Advances in Mathematics 94 (1992), 256–284. [DOI](https://doi.org/10.1016/0001-8708(92)90038-m)
+- **[Survey]** Justin Tatch Moore. *Set mapping reflection.* Journal of Mathematical Logic 5 (2005), 87–97. [DOI](https://doi.org/10.1142/s0219061305000407)
+- **[SOTA]** Ben de Bondt. *Stationary set preserving forcing, side conditions and games.* 2024. — [DOI](https://doi.org/10.70675/96e48302z41c0z4326zb5acz52938e06ed0f)
+- **[SOTA]** Osvaldo Guzmán, Stevo B. Todorčević. *The P-ideal dichotomy, Martin’s axiom and entangled sets.* 2024. — [DOI](https://doi.org/10.1007/s11856-024-2651-8)
 
 ## 10. Worked Example / Concrete Special Case
 

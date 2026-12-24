@@ -4,10 +4,11 @@ title: "Cage Problem"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cage Problem
@@ -95,13 +96,15 @@ Two gaps, of different character.
 $$(k-1)^{g/2 - 1} \ \lesssim\ n(k,g)\ \lesssim\ q^{3g/4}.$$
 The step that must be crossed is producing a $k$-regular graph family of girth $g$ and order $(k-1)^{(1/2+\varepsilon)g}$ for some $\varepsilon < 1/4$ — or proving the Moore bound can be improved by a factor exponential in $g$. Even the special case $g=6$ *(Turán-type: $\mathrm{ex}(n;C_4)$)* is tight, so the loss must be concentrated at large $g$, and no mechanism explaining where is known.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Voltage graphs and lifts.** Exoo, Jajcay, and collaborators (Slovak/Indiana school) construct record graphs as regular lifts of small base graphs with voltage assignments in $\mathbb{Z}_n$ or non-abelian groups, letting a computer search run over group elements rather than vertices. Most upper-bound records for $k=3,4$ and $g \in \{13,\dots,18\}$ come from this. *(frontier — verify current DS16 revision for the live table.)*
 - **Biregular cages and bipartite cages.** Balbuena and coauthors (UPC Barcelona) study $(\{r,m\};g)$-cages and bipartite cages $n_b(k,g)$, where incidence-geometry deletions give sharper constructions.
 - **Degree-57 Moore graph.** Mačaj–Širáň-style automorphism restrictions and SAT/ILP attacks continue; the graph is neither constructed nor excluded. *(frontier — verify.)*
 - **Girth-Ramsey and constructive-density interplay.** Connections to the degenerate Turán problem $\mathrm{ex}(n; C_4,\dots,C_{g-1})$ and to LDPC code design (girth $\leftrightarrow$ absence of short cycles in Tanner graphs) keep the asymptotic question active outside pure combinatorics.
 - **Isomorph-free exhaustive generation.** McKay's `genreg`/`nauty` toolchain plus canonical-augmentation pruning remains the only route to exact values; parallelization has not yet reached $(3,13)$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Goedgebeur et al. (2025) on *Exhaustive Generation of Edge-Girth-Regular Graphs* ([DOI](https://doi.org/10.1080/10586458.2025.2491675)).
 
 ## 8. Future Work
 
@@ -113,22 +116,23 @@ The step that must be crossed is producing a $k$-regular graph family of girth $
 
 ## 9. Key References
 
-- **[Foundational]** W. T. Tutte. *A family of cubical graphs.* Proceedings of the Cambridge Philosophical Society **43** (1947), 459–474.
+- **[Foundational]** W. T. Tutte. *A family of cubical graphs.* Proceedings of the Cambridge Philosophical Society **43** (1947), 459–474. [DOI](https://doi.org/10.1017/s0305004100023720)
 - **[Foundational]** P. Erdős, H. Sachs. *Reguläre Graphen gegebener Taillenweite mit minimaler Knotenzahl.* Wiss. Z. Martin-Luther-Univ. Halle-Wittenberg Math.-Natur. Reihe **12** (1963), 251–257.
 - **[Foundational]** A. J. Hoffman, R. R. Singleton. *On Moore graphs with diameters 2 and 3.* IBM Journal of Research and Development **4** (1960), 497–504.
-- **[Foundational]** W. Feit, G. Higman. *The nonexistence of certain generalized polygons.* Journal of Algebra **1** (1964), 114–131.
-- **[Foundational]** R. M. Damerell. *On Moore graphs.* Proceedings of the Cambridge Philosophical Society **74** (1973), 227–236.
-- **[Foundational]** E. Bannai, T. Ito. *On finite Moore graphs.* Journal of the Faculty of Science, University of Tokyo, Sect. IA **20** (1973), 191–208.
+- **[Foundational]** W. Feit, G. Higman. *The nonexistence of certain generalized polygons.* Journal of Algebra **1** (1964), 114–131. [DOI](https://doi.org/10.1016/0021-8693(64)90028-6)
+- **[Foundational]** R. M. Damerell. *On Moore graphs.* Proceedings of the Cambridge Philosophical Society **74** (1973), 227–236. [DOI](https://doi.org/10.1017/s0305004100048015)
+- **[Foundational]** E. Bannai, T. Ito. *On finite Moore graphs.* Journal of the Faculty of Science, University of Tokyo, Sect. IA **20** (1973), 191–208. [DOI](https://doi.org/10.15083/00039786)
 - **[Foundational]** N. Sauer. *Extremaleigenschaften regulärer Graphen gegebener Taillenweite, I and II.* Österreich. Akad. Wiss. Math.-Natur. Kl. S.-B. II **176** (1967), 27–43.
-- **[SOTA]** F. Lazebnik, V. A. Ustimenko, A. J. Woldar. *A new series of dense graphs of high girth.* Bulletin of the American Mathematical Society **32** (1995), 73–79.
+- **[SOTA]** F. Lazebnik, V. A. Ustimenko, A. J. Woldar. *A new series of dense graphs of high girth.* Bulletin of the American Mathematical Society **32** (1995), 73–79. [DOI](https://doi.org/10.1090/s0273-0979-1995-00569-0)
 - **[SOTA]** F. Lazebnik, V. A. Ustimenko, A. J. Woldar. *New upper bounds on the order of cages.* Electronic Journal of Combinatorics **4**(2) (1997), \#R13.
-- **[SOTA]** G. Brinkmann, B. D. McKay, C. Saager. *The smallest cubic graphs of girth nine.* Combinatorics, Probability and Computing **4** (1995), 317–329.
+- **[SOTA]** G. Brinkmann, B. D. McKay, C. Saager. *The smallest cubic graphs of girth nine.* Combinatorics, Probability and Computing **4** (1995), 317–329. [DOI](https://doi.org/10.1017/s0963548300001693)
 - **[SOTA]** G. Exoo, B. D. McKay, W. Myrvold, J. Nadon. *Computational determination of $(3,11)$ and $(4,7)$ cages.* Journal of Combinatorial Mathematics and Combinatorial Computing **77** (2011), 151–164.
-- **[SOTA]** T. Jiang, D. Mubayi. *Connectivity and separating sets of cages.* Journal of Graph Theory **29** (1998), 35–44.
-- **[Survey]** G. Exoo, R. Jajcay. *Dynamic cage survey.* Electronic Journal of Combinatorics, Dynamic Survey DS16 (2008; revised editions through 2013).
+- **[SOTA]** T. Jiang, D. Mubayi. *Connectivity and separating sets of cages.* Journal of Graph Theory **29** (1998), 35–44. [DOI](https://doi.org/10.1002/(sici)1097-0118(199809)29:1<35::aid-jgt4>3.0.co;2-f)
+- **[Survey]** G. Exoo, R. Jajcay. *Dynamic cage survey.* Electronic Journal of Combinatorics, Dynamic Survey DS16 (2008; revised editions through 2013). [DOI](https://doi.org/10.37236/37)
 - **[Survey]** P. K. Wong. *Cages — a survey.* Journal of Graph Theory **6** (1982), 1–22.
 - **[Book]** N. Biggs. *Algebraic Graph Theory*, 2nd edition. Cambridge University Press, 1993.
-- **[Book]** A. E. Brouwer, A. M. Cohen, A. Neumaier. *Distance-Regular Graphs.* Springer-Verlag, 1989.
+- **[Book]** A. E. Brouwer, A. M. Cohen, A. Neumaier. *Distance-Regular Graphs.* Springer-Verlag, 1989. [DOI](https://doi.org/10.1007/978-3-642-74341-2)
+- **[SOTA]** Jan Goedgebeur, Jorik Jooken. *Exhaustive Generation of Edge-Girth-Regular Graphs.* 2025. — [DOI](https://doi.org/10.1080/10586458.2025.2491675)
 
 ## 10. Worked Example / Concrete Special Case
 

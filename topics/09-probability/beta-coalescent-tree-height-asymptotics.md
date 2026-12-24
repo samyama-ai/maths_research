@@ -4,10 +4,11 @@ title: "Coalescent Processes with Multiple Mergers and Beta Coalescent Tree Heig
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Coalescent Processes with Multiple Mergers and Beta Coalescent Tree Heights
@@ -96,13 +97,15 @@ $$a_n^{-1}\Bigl(T_\infty - T_n - \tfrac{n^{1-\alpha}}{\alpha\Gamma(\alpha)}\Bigr
 
 Heuristics from Limic–Talarczyk's stable fluctuations of $N_t$ suggest $a_n \asymp n^{1-\alpha}\cdot n^{-(\alpha-1)/\alpha}$ with $\mathcal{L}_\alpha$ an $\alpha$-stable law, but the required step — transferring a fluctuation theorem for the *state* $N_t$ at fixed $t$ into one for the *inverse* (hitting time of level $n$), uniformly over the whole descent from $\infty$ — has not been carried out. Formally: one needs a functional invariance principle for $(v(t)^{-1}N_t - 1)$ on the time interval $(0,\epsilon]$ strong enough to invert, plus control of the accumulated error from the $O(1)$ blocks at the end of the descent, where the diffusion approximation fails.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Frankfurt / Munich school (Kersting, Wakolbinger and collaborators):** branch-length spectra of $\Lambda$-coalescents without dust; the natural next target is the internal-branch/height spectrum. Their survey (2021) explicitly lists the height fluctuation problem as open.
 - **UCSD (Schweinsberg) and Oxford (Goldschmidt):** evolving coalescents and the process $n\mapsto T_n$ viewed as a stochastic process indexed by sample size; the evolving-beta-coalescent framework (2014) gives the correct topology for a functional limit.
 - **Zagreb / Warsaw (Limic, Talarczyk):** extension of second-order block-counting asymptotics to the inverse process; *(frontier — verify)* preprints extending the 2015 result to hitting times of low levels are circulating.
 - **Statistical genetics groups (Freund, Birkner, Blath):** simulation-based estimation of $\alpha$ from site-frequency spectra of Atlantic cod and Pacific oyster data depends on the constants in the height and length asymptotics; sharper second-order terms directly improve estimator bias. *(frontier — verify)*
 - **CSBP/CRT route (Duquesne–Le Gall lineage):** encoding the Beta-coalescent tree by the height process of the $\alpha$-stable CRT, aiming to read $T_\infty-T_n$ off excursion theory.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Caballero et al. (2024) on *The relative frequency between two continuous-state branching processes with immigration and their genealogy* ([DOI](https://doi.org/10.1214/23-aap1991)); and Siri‐Jégousse et al. (2024) on *Exchangeable coalescents beyond the Cannings class* ([DOI](https://doi.org/10.1007/s00285-024-02173-x)).
 
 ## 8. Future Work
 
@@ -114,23 +117,25 @@ Heuristics from Limic–Talarczyk's stable fluctuations of $N_t$ suggest $a_n \a
 
 ## 9. Key References
 
-- **[Foundational]** J. Pitman. *Coalescents with multiple collisions.* Annals of Probability 27(4), 1870–1902, 1999.
-- **[Foundational]** S. Sagitov. *The general coalescent with asynchronous mergers of ancestral lines.* Journal of Applied Probability 36(4), 1116–1125, 1999.
-- **[Foundational]** E. Bolthausen, A.-S. Sznitman. *On Ruelle's probability cascades and an abstract cavity method.* Communications in Mathematical Physics 197, 247–276, 1998.
+- **[Foundational]** J. Pitman. *Coalescents with multiple collisions.* Annals of Probability 27(4), 1870–1902, 1999. [DOI](https://doi.org/10.1214/aop/1022677552)
+- **[Foundational]** S. Sagitov. *The general coalescent with asynchronous mergers of ancestral lines.* Journal of Applied Probability 36(4), 1116–1125, 1999. [DOI](https://doi.org/10.1239/jap/1032374759)
+- **[Foundational]** E. Bolthausen, A.-S. Sznitman. *On Ruelle's probability cascades and an abstract cavity method.* Communications in Mathematical Physics 197, 247–276, 1998. [DOI](https://doi.org/10.1007/s002200050450)
 - **[Foundational]** J. Schweinsberg. *A necessary and sufficient condition for the Λ-coalescent to come down from infinity.* Electronic Communications in Probability 5, 1–11, 2000.
-- **[Foundational]** J. Schweinsberg. *Coalescent processes obtained from supercritical Galton–Watson processes.* Stochastic Processes and their Applications 106(1), 107–139, 2003.
+- **[Foundational]** J. Schweinsberg. *Coalescent processes obtained from supercritical Galton–Watson processes.* Stochastic Processes and their Applications 106(1), 107–139, 2003. [DOI](https://doi.org/10.1016/s0304-4149(03)00028-0)
 - **[SOTA]** C. Goldschmidt, J. B. Martin. *Random recursive trees and the Bolthausen–Sznitman coalescent.* Electronic Journal of Probability 10, 718–745, 2005.
-- **[SOTA]** J. Berestycki, N. Berestycki, J. Schweinsberg. *Beta-coalescents and continuous stable random trees.* Annals of Probability 35(5), 1835–1887, 2007.
-- **[SOTA]** J.-F. Delmas, J.-S. Dhersin, A. Siri-Jégousse. *Asymptotic results on the length of coalescent trees.* Annals of Applied Probability 18(2), 997–1025, 2008.
-- **[SOTA]** J. Berestycki, N. Berestycki, V. Limic. *The Λ-coalescent speed of coming down from infinity.* Annals of Probability 38(1), 207–233, 2010.
-- **[SOTA]** M. Möhle. *Asymptotic results for coalescent processes without proper frequencies and applications to the two-parameter Poisson–Dirichlet coalescent.* Stochastic Processes and their Applications 120(11), 2159–2173, 2010.
-- **[SOTA]** G. Kersting. *The asymptotic distribution of the length of Beta-coalescent trees.* Annals of Applied Probability 22(5), 2086–2107, 2012.
-- **[SOTA]** G. Kersting, J. Schweinsberg, A. Wakolbinger. *The evolving beta coalescent.* Electronic Journal of Probability 19, paper 64, 2014.
+- **[SOTA]** J. Berestycki, N. Berestycki, J. Schweinsberg. *Beta-coalescents and continuous stable random trees.* Annals of Probability 35(5), 1835–1887, 2007. [DOI](https://doi.org/10.1214/009117906000001114)
+- **[SOTA]** J.-F. Delmas, J.-S. Dhersin, A. Siri-Jégousse. *Asymptotic results on the length of coalescent trees.* Annals of Applied Probability 18(2), 997–1025, 2008. [DOI](https://doi.org/10.1214/07-aap476)
+- **[SOTA]** J. Berestycki, N. Berestycki, V. Limic. *The Λ-coalescent speed of coming down from infinity.* Annals of Probability 38(1), 207–233, 2010. [DOI](https://doi.org/10.1214/09-aop475)
+- **[SOTA]** M. Möhle. *Asymptotic results for coalescent processes without proper frequencies and applications to the two-parameter Poisson–Dirichlet coalescent.* Stochastic Processes and their Applications 120(11), 2159–2173, 2010. [DOI](https://doi.org/10.1016/j.spa.2010.07.004)
+- **[SOTA]** G. Kersting. *The asymptotic distribution of the length of Beta-coalescent trees.* Annals of Applied Probability 22(5), 2086–2107, 2012. [DOI](https://doi.org/10.1214/11-aap827)
+- **[SOTA]** G. Kersting, J. Schweinsberg, A. Wakolbinger. *The evolving beta coalescent.* Electronic Journal of Probability 19, paper 64, 2014. [DOI](https://doi.org/10.1214/ejp.v19-3332)
 - **[SOTA]** V. Limic, A. Talarczyk. *Second-order asymptotics for the block counting process in a class of regularly varying Λ-coalescents.* Annals of Probability 43(3), 1419–1455, 2015.
 - **[SOTA]** O. Hénard. *The fixation line in the Λ-coalescent.* Annals of Applied Probability 25(5), 3007–3032, 2015.
 - **[Recent]** J. Diehl, G. Kersting. *External branch lengths of Λ-coalescents without a dust component.* Electronic Journal of Probability 24, paper 134, 2019.
-- **[Survey]** N. Berestycki. *Recent progress in coalescent theory.* Ensaios Matemáticos 16, 1–193, 2009.
+- **[Survey]** N. Berestycki. *Recent progress in coalescent theory.* Ensaios Matemáticos 16, 1–193, 2009. [DOI](https://doi.org/10.21711/217504322009/em161)
 - **[Survey]** G. Kersting, A. Wakolbinger. *Probabilistic aspects of Λ-coalescents in equilibrium and in evolution.* In *Probabilistic Structures in Evolution*, EMS Press, 2021.
+- **[SOTA]** María Emilia Caballero, Adrián González Casanova, José Luis Pérez. *The relative frequency between two continuous-state branching processes with immigration and their genealogy.* 2024. — [DOI](https://doi.org/10.1214/23-aap1991)
+- **[SOTA]** Arno Siri‐Jégousse, Alejandro H. Wences. *Exchangeable coalescents beyond the Cannings class.* 2024. — [DOI](https://doi.org/10.1007/s00285-024-02173-x)
 
 ## 10. Worked Example / Concrete Special Case
 

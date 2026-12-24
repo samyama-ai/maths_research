@@ -4,10 +4,11 @@ title: "Kolmogorov Turbulence Law"
 topic: 06-pdes
 status: empirically-supported
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kolmogorov Turbulence Law
@@ -82,13 +83,15 @@ Measured constants: $C_K = 1.62\pm 0.17$ (Sreenivasan 1995) and normalized dissi
 
 Everything reduces to one implication. Section 4 gives: *if* $\varepsilon>0$ in the inviscid limit, *then* the $4/5$ law follows, and *if* the flow were smoother than $B^{1/3}_{3,\infty}$, *then* $\varepsilon=0$. Section 1 asks for $\varepsilon>0$ itself. The missing step is a **quantitative inviscid lower bound** — a proof that for some physically relevant forcing and some sequence $\nu_j\to0$, vanishing-viscosity limits of Navier–Stokes are Onsager-critical rather than smooth. Second gap: even granting the $4/5$ law, $\zeta_3=1$ does not imply $\zeta_2=2/3$; going from the third-order identity to the second-order law needs an independent argument that rules out the concavity corrections. Third: universality of $C_K$ and $C_2$ has no proof strategy at all.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Stochastic-PDE school** (Bedrossian, Punshon-Smith, Coti Zelati, Weber; Maryland/Michigan/Johns Hopkins): conditional flux laws, Lagrangian chaos, Lyapunov exponents of stochastic Navier–Stokes; goal is an unconditional anomalous-dissipation theorem for a forced model. *(frontier — verify)* Work on non-Gaussian forcing and Reynolds-uniform mixing rates continues.
 - **Convex integration** (De Lellis, Székelyhidi, Vicol, Buckmaster, Giri–Kwon–Novack): "intermittent" schemes producing $L^3$-critical and $L^p$-based non-uniqueness; Novack–Vicol constructed weak Euler solutions satisfying the local energy inequality at exponent $1/3$. Direction: build Euler solutions that are also vanishing-viscosity limits.
 - **Anomalous dissipation for passive scalars** (Drivas, Elgindi, Colombo, Crippa, Sorella, Armstrong–Vicol): explicit divergence-free fields with anomalous scalar dissipation and total scalar mixing; Armstrong–Vicol's renormalization-group construction (2023) gives anomalous diffusion for advection–diffusion by a self-similar velocity field.
 - **DNS at extreme resolution** (Kaneda/Ishihara; Sreenivasan–Buaria; Yeung): $R_\lambda>1000$ studies of extreme dissipation events indicating dissipation-range scaling that does not collapse with $\eta$ alone.
 - **Wavelet/multifractal analysis** (Eyink, Chen; Ni–Xi): direct measurement of the singularity spectrum and tests of exact martingale-type refined similarity relations.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Eyink (2024) on *Onsager's ‘ideal turbulence’ theory* ([DOI](https://doi.org/10.1017/jfm.2024.415)); and Isett (2024) on *On the endpoint regularity in Onsager’s conjecture* ([DOI](https://doi.org/10.2140/apde.2024.17.2123)).
 
 ## 8. Future Work
 
@@ -100,22 +103,24 @@ Everything reduces to one implication. Section 4 gives: *if* $\varepsilon>0$ in 
 
 ## 9. Key References
 
-- **[Foundational]** A. N. Kolmogorov. *The local structure of turbulence in incompressible viscous fluid for very large Reynolds numbers.* Dokl. Akad. Nauk SSSR 30, 1941 (reprinted, Proc. R. Soc. Lond. A 434, 1991).
+- **[Foundational]** A. N. Kolmogorov. *The local structure of turbulence in incompressible viscous fluid for very large Reynolds numbers.* Dokl. Akad. Nauk SSSR 30, 1941 (reprinted, Proc. R. Soc. Lond. A 434, 1991). [DOI](https://doi.org/10.1098/rspa.1991.0075)
 - **[Foundational]** A. N. Kolmogorov. *Dissipation of energy in the locally isotropic turbulence.* Dokl. Akad. Nauk SSSR 32, 1941.
-- **[Foundational]** L. Onsager. *Statistical hydrodynamics.* Nuovo Cimento 6 (Suppl. 2), 1949.
+- **[Foundational]** L. Onsager. *Statistical hydrodynamics.* Nuovo Cimento 6 (Suppl. 2), 1949. [DOI](https://doi.org/10.1007/bf02780991)
 - **[Foundational]** A. N. Kolmogorov. *A refinement of previous hypotheses concerning the local structure of turbulence…* J. Fluid Mech. 13, 1962.
 - **[Survey]** U. Frisch. *Turbulence: The Legacy of A. N. Kolmogorov.* Cambridge University Press, 1995.
-- **[Foundational]** P. Constantin, W. E, E. Titi. *Onsager's conjecture on the energy conservation for solutions of Euler's equation.* Comm. Math. Phys. 165, 1994.
-- **[Foundational]** J. Duchon, R. Robert. *Inertial energy dissipation for weak solutions of incompressible Euler and Navier–Stokes equations.* Nonlinearity 13, 2000.
+- **[Foundational]** P. Constantin, W. E, E. Titi. *Onsager's conjecture on the energy conservation for solutions of Euler's equation.* Comm. Math. Phys. 165, 1994. [DOI](https://doi.org/10.1007/bf02099744)
+- **[Foundational]** J. Duchon, R. Robert. *Inertial energy dissipation for weak solutions of incompressible Euler and Navier–Stokes equations.* Nonlinearity 13, 2000. [DOI](https://doi.org/10.1088/0951-7715/13/1/312)
 - **[SOTA]** P. Isett. *A proof of Onsager's conjecture.* Annals of Mathematics 188, 2018.
-- **[SOTA]** T. Buckmaster, C. De Lellis, L. Székelyhidi Jr., V. Vicol. *Onsager's conjecture for admissible weak solutions.* Comm. Pure Appl. Math. 72, 2019.
+- **[SOTA]** T. Buckmaster, C. De Lellis, L. Székelyhidi Jr., V. Vicol. *Onsager's conjecture for admissible weak solutions.* Comm. Pure Appl. Math. 72, 2019. [DOI](https://doi.org/10.1002/cpa.21781)
 - **[SOTA]** J. Bedrossian, M. Coti Zelati, S. Punshon-Smith, F. Weber. *A sufficient condition for the Kolmogorov 4/5 law for stationary martingale solutions to the 3D Navier–Stokes equations.* Comm. Math. Phys. 367, 2019.
-- **[SOTA]** J. Bedrossian, A. Blumenthal, S. Punshon-Smith. *The Batchelor spectrum of passive scalar turbulence in stochastic fluid mechanics at fixed Reynolds number.* Comm. Pure Appl. Math. 75, 2022.
-- **[SOTA]** C. Doering, C. Foias. *Energy dissipation in body-forced turbulence.* J. Fluid Mech. 467, 2002.
-- **[Empirical]** F. Anselmet, Y. Gagne, E. J. Hopfinger, R. A. Antonia. *High-order velocity structure functions in turbulent shear flows.* J. Fluid Mech. 140, 1984.
-- **[Empirical]** Z.-S. She, E. Leveque. *Universal scaling laws in fully developed turbulence.* Phys. Rev. Lett. 72, 1994.
+- **[SOTA]** J. Bedrossian, A. Blumenthal, S. Punshon-Smith. *The Batchelor spectrum of passive scalar turbulence in stochastic fluid mechanics at fixed Reynolds number.* Comm. Pure Appl. Math. 75, 2022. [DOI](https://doi.org/10.1002/cpa.22022)
+- **[SOTA]** C. Doering, C. Foias. *Energy dissipation in body-forced turbulence.* J. Fluid Mech. 467, 2002. [DOI](https://doi.org/10.1017/s0022112002001386)
+- **[Empirical]** F. Anselmet, Y. Gagne, E. J. Hopfinger, R. A. Antonia. *High-order velocity structure functions in turbulent shear flows.* J. Fluid Mech. 140, 1984. [DOI](https://doi.org/10.1017/s0022112084000513)
+- **[Empirical]** Z.-S. She, E. Leveque. *Universal scaling laws in fully developed turbulence.* Phys. Rev. Lett. 72, 1994. [DOI](https://doi.org/10.1103/physrevlett.72.336)
 - **[Empirical]** K. R. Sreenivasan. *On the universality of the Kolmogorov constant.* Phys. Fluids 7, 1995; *An update on the energy dissipation rate in isotropic turbulence.* Phys. Fluids 10, 1998.
-- **[Survey]** G. L. Eyink, K. R. Sreenivasan. *Onsager and the theory of hydrodynamic turbulence.* Rev. Mod. Phys. 78, 2006.
+- **[Survey]** G. L. Eyink, K. R. Sreenivasan. *Onsager and the theory of hydrodynamic turbulence.* Rev. Mod. Phys. 78, 2006. [DOI](https://doi.org/10.1103/revmodphys.78.87)
+- **[SOTA]** Gregory L. Eyink. *Onsager's ‘ideal turbulence’ theory.* 2024. — [DOI](https://doi.org/10.1017/jfm.2024.415)
+- **[SOTA]** Philip Isett. *On the endpoint regularity in Onsager’s conjecture.* 2024. — [DOI](https://doi.org/10.2140/apde.2024.17.2123)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Perfect Set Property for Projective Sets"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Perfect Set Property for Projective Sets
@@ -115,19 +116,19 @@ Not proven (§1): a *characterization* of $\mathrm{PSP}(\mathbf{\Sigma}^1_n)$ fo
 - **[Foundational]** K. Gödel. *The Consistency of the Continuum Hypothesis.* Princeton University Press, 1940.
 - **[Foundational]** E. Specker. *Zur Axiomatik der Mengenlehre (Fundierungsaxiom und Auswahlaxiom).* Zeitschrift für mathematische Logik und Grundlagen der Mathematik 3, 1957, 173–210.
 - **[Foundational]** M. Davis. *Infinite games of perfect information.* In: Advances in Game Theory, Annals of Mathematics Studies 52, Princeton University Press, 1964, 85–101.
-- **[Foundational]** R. M. Solovay. *A model of set-theory in which every set of reals is Lebesgue measurable.* Annals of Mathematics 92, 1970, 1–56.
-- **[Foundational]** R. Mansfield. *Perfect subsets of definable sets of real numbers.* Pacific Journal of Mathematics 35, 1970, 451–457.
-- **[SOTA / Recent]** A. S. Kechris. *The theory of countable analytical sets.* Transactions of the AMS 202, 1975, 259–297.
-- **[SOTA / Recent]** L. Harrington. *Long projective wellorderings.* Annals of Mathematical Logic 12, 1977, 1–24.
-- **[SOTA / Recent]** S. Shelah. *Can you take Solovay's inaccessible away?* Israel Journal of Mathematics 48, 1984, 1–47.
-- **[SOTA / Recent]** D. A. Martin, J. R. Steel. *A proof of projective determinacy.* Journal of the AMS 2, 1989, 71–125.
-- **[SOTA / Recent]** J. Brendle, B. Löwe. *Solovay-type characterizations for forcing-algebras.* Journal of Symbolic Logic 64, 1999, 1307–1323.
-- **[SOTA / Recent]** D. Ikegami. *Forcing absoluteness and regularity properties.* Annals of Pure and Applied Logic 161, 2010, 879–894.
-- **[SOTA / Recent]** P. Schlicht. *Perfect subsets of generalized Baire spaces and long games.* Journal of Symbolic Logic 82, 2017, 1317–1355.
-- **[Survey]** A. Kanamori. *The Higher Infinite.* 2nd ed., Springer, 2003.
-- **[Survey]** A. S. Kechris. *Classical Descriptive Set Theory.* Graduate Texts in Mathematics 156, Springer, 1995.
-- **[Survey]** Y. N. Moschovakis. *Descriptive Set Theory.* 2nd ed., Mathematical Surveys and Monographs 155, AMS, 2009.
-- **[Survey]** T. Jech. *Set Theory.* 3rd millennium edition, Springer, 2003 (Ch. 25: perfect set property and the projective hierarchy).
+- **[Foundational]** R. M. Solovay. *A model of set-theory in which every set of reals is Lebesgue measurable.* Annals of Mathematics 92, 1970, 1–56. [DOI](https://doi.org/10.2307/1970696)
+- **[Foundational]** R. Mansfield. *Perfect subsets of definable sets of real numbers.* Pacific Journal of Mathematics 35, 1970, 451–457. [DOI](https://doi.org/10.2140/pjm.1970.35.451)
+- **[SOTA / Recent]** A. S. Kechris. *The theory of countable analytical sets.* Transactions of the AMS 202, 1975, 259–297. [DOI](https://doi.org/10.1090/s0002-9947-1975-0419235-7)
+- **[SOTA / Recent]** L. Harrington. *Long projective wellorderings.* Annals of Mathematical Logic 12, 1977, 1–24. [DOI](https://doi.org/10.1016/0003-4843(77)90004-3)
+- **[SOTA / Recent]** S. Shelah. *Can you take Solovay's inaccessible away?* Israel Journal of Mathematics 48, 1984, 1–47. [DOI](https://doi.org/10.1007/bf02760522)
+- **[SOTA / Recent]** D. A. Martin, J. R. Steel. *A proof of projective determinacy.* Journal of the AMS 2, 1989, 71–125. [DOI](https://doi.org/10.1090/s0894-0347-1989-0955605-x)
+- **[SOTA / Recent]** J. Brendle, B. Löwe. *Solovay-type characterizations for forcing-algebras.* Journal of Symbolic Logic 64, 1999, 1307–1323. [DOI](https://doi.org/10.2307/2586632)
+- **[SOTA / Recent]** D. Ikegami. *Forcing absoluteness and regularity properties.* Annals of Pure and Applied Logic 161, 2010, 879–894. [DOI](https://doi.org/10.1016/j.apal.2009.10.005)
+- **[SOTA / Recent]** P. Schlicht. *Perfect subsets of generalized Baire spaces and long games.* Journal of Symbolic Logic 82, 2017, 1317–1355. [DOI](https://doi.org/10.1017/jsl.2017.44)
+- **[Survey]** A. Kanamori. *The Higher Infinite.* 2nd ed., Springer, 2003. [DOI](https://doi.org/10.1007/978-3-540-88867-3)
+- **[Survey]** A. S. Kechris. *Classical Descriptive Set Theory.* Graduate Texts in Mathematics 156, Springer, 1995. [DOI](https://doi.org/10.1007/978-1-4612-4190-4)
+- **[Survey]** Y. N. Moschovakis. *Descriptive Set Theory.* 2nd ed., Mathematical Surveys and Monographs 155, AMS, 2009. [DOI](https://doi.org/10.1090/surv/155)
+- **[Survey]** T. Jech. *Set Theory.* 3rd millennium edition, Springer, 2003 (Ch. 25: perfect set property and the projective hierarchy). [DOI](https://doi.org/10.1007/3-540-44761-x)
 
 ## 10. Worked Example / Concrete Special Case
 

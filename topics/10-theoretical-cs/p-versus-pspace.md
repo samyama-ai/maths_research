@@ -4,10 +4,11 @@ title: "P versus PSPACE"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # P versus PSPACE
@@ -111,22 +112,22 @@ The obstruction is quantifier order. The hierarchy theorems produce a diagonal l
 
 ## 9. Key References
 
-- **[Foundational]** J. Hartmanis, R. E. Stearns. *On the Computational Complexity of Algorithms.* Transactions of the AMS 117, 1965.
-- **[Foundational]** R. E. Stearns, J. Hartmanis, P. M. Lewis II. *Hierarchies of Memory Limited Computations.* IEEE Conf. on Switching Circuit Theory and Logical Design (SWAT), 1965.
-- **[Foundational]** W. J. Savitch. *Relationships Between Nondeterministic and Deterministic Tape Complexities.* Journal of Computer and System Sciences 4(2), 1970.
+- **[Foundational]** J. Hartmanis, R. E. Stearns. *On the Computational Complexity of Algorithms.* Transactions of the AMS 117, 1965. [DOI](https://doi.org/10.1090/s0002-9947-1965-0170805-7)
+- **[Foundational]** R. E. Stearns, J. Hartmanis, P. M. Lewis II. *Hierarchies of Memory Limited Computations.* IEEE Conf. on Switching Circuit Theory and Logical Design (SWAT), 1965. [DOI](https://doi.org/10.1109/focs.1965.11)
+- **[Foundational]** W. J. Savitch. *Relationships Between Nondeterministic and Deterministic Tape Complexities.* Journal of Computer and System Sciences 4(2), 1970. [DOI](https://doi.org/10.1016/s0022-0000(70)80006-x)
 - **[Foundational]** L. J. Stockmeyer, A. R. Meyer. *Word Problems Requiring Exponential Time.* STOC 1973.
 - **[Foundational]** T. Baker, J. Gill, R. Solovay. *Relativizations of the P =? NP Question.* SIAM Journal on Computing 4(4), 1975.
-- **[Foundational]** J. Hopcroft, W. Paul, L. Valiant. *On Time Versus Space.* Journal of the ACM 24(2), 1977.
-- **[Foundational]** A. K. Chandra, D. C. Kozen, L. J. Stockmeyer. *Alternation.* Journal of the ACM 28(1), 1981.
-- **[Foundational]** A. Shamir. *IP = PSPACE.* Journal of the ACM 39(4), 1992.
-- **[Foundational]** C. Lund, L. Fortnow, H. Karloff, N. Nisan. *Algebraic Methods for Interactive Proof Systems.* Journal of the ACM 39(4), 1992.
-- **[Barrier]** A. A. Razborov, S. Rudich. *Natural Proofs.* Journal of Computer and System Sciences 55(1), 1997.
+- **[Foundational]** J. Hopcroft, W. Paul, L. Valiant. *On Time Versus Space.* Journal of the ACM 24(2), 1977. [DOI](https://doi.org/10.1145/322003.322015)
+- **[Foundational]** A. K. Chandra, D. C. Kozen, L. J. Stockmeyer. *Alternation.* Journal of the ACM 28(1), 1981. [DOI](https://doi.org/10.1145/322234.322243)
+- **[Foundational]** A. Shamir. *IP = PSPACE.* Journal of the ACM 39(4), 1992. [DOI](https://doi.org/10.1145/146585.146609)
+- **[Foundational]** C. Lund, L. Fortnow, H. Karloff, N. Nisan. *Algebraic Methods for Interactive Proof Systems.* Journal of the ACM 39(4), 1992. [DOI](https://doi.org/10.1145/146585.146605)
+- **[Barrier]** A. A. Razborov, S. Rudich. *Natural Proofs.* Journal of Computer and System Sciences 55(1), 1997. [DOI](https://doi.org/10.1006/jcss.1997.1494)
 - **[Barrier]** S. Aaronson, A. Wigderson. *Algebrization: A New Barrier in Complexity Theory.* ACM Transactions on Computation Theory 1(1), 2009.
 - **[SOTA / Recent]** J. Cook, I. Mertz. *Tree Evaluation Is in Space $O(\log n \cdot \log\log n)$.* STOC 2024.
-- **[SOTA / Recent]** R. Williams. *Simulating Time With Square-Root Space.* STOC 2025.
-- **[SOTA / Recent]** R. Williams. *Nonuniform ACC Circuit Lower Bounds.* Journal of the ACM 61(1), 2014.
+- **[SOTA / Recent]** R. Williams. *Simulating Time With Square-Root Space.* STOC 2025. [DOI](https://doi.org/10.1145/3798104)
+- **[SOTA / Recent]** R. Williams. *Nonuniform ACC Circuit Lower Bounds.* Journal of the ACM 61(1), 2014. [DOI](https://doi.org/10.1145/2559903)
 - **[Survey]** S. Arora, B. Barak. *Computational Complexity: A Modern Approach.* Cambridge University Press, 2009.
-- **[Survey]** C. H. Papadimitriou. *Computational Complexity.* Addison-Wesley, 1994.
+- **[Survey]** C. H. Papadimitriou. *Computational Complexity.* Addison-Wesley, 1994. [DOI](https://doi.org/10.1007/978-3-662-03088-2_3)
 - **[Survey]** L. Fortnow. *The Status of the P versus NP Problem.* Communications of the ACM 52(9), 2009.
 
 ## 10. Worked Example / Concrete Special Case

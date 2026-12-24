@@ -4,10 +4,11 @@ title: "Local Isometric Embedding"
 topic: 06-pdes
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Local Isometric Embedding
@@ -117,18 +118,18 @@ The exact step required: an a priori estimate for the linearized Darboux operato
 
 - **[Foundational]** M. Janet. *Sur la possibilité de plonger un espace riemannien donné dans un espace euclidien.* Ann. Soc. Polon. Math. **5** (1926), 38–43.
 - **[Foundational]** É. Cartan. *Sur la possibilité de plonger un espace riemannien donné dans un espace euclidien.* Ann. Soc. Polon. Math. **6** (1927), 1–7.
-- **[Foundational]** J. Nash. *The imbedding problem for Riemannian manifolds.* Annals of Mathematics **63** (1956), 20–63.
+- **[Foundational]** J. Nash. *The imbedding problem for Riemannian manifolds.* Annals of Mathematics **63** (1956), 20–63. [DOI](https://doi.org/10.2307/1969989)
 - **[Foundational]** A. V. Pogorelov. *An example of a two-dimensional Riemannian metric not admitting a local isometric imbedding in $E^3$.* Dokl. Akad. Nauk SSSR **198** (1971), 42–43.
 - **[Key result]** C.-S. Lin. *The local isometric embedding in $\mathbb{R}^3$ of two-dimensional Riemannian manifolds with nonnegative curvature.* J. Differential Geometry **21** (1985), 213–230.
 - **[Key result]** C.-S. Lin. *The local isometric embedding in $\mathbb{R}^3$ of 2-dimensional Riemannian manifolds with Gaussian curvature vanishing to finite order.* Comm. Pure Appl. Math. **39** (1986), 867–887.
 - **[Key result]** J.-X. Hong, C. Zuily. *Existence of $C^\infty$ local solutions for the Monge–Ampère equation.* Inventiones Mathematicae **89** (1987), 645–661.
-- **[Key result]** R. Bryant, P. Griffiths, D. Yang. *Characteristics and existence of isometric embeddings.* Duke Mathematical Journal **50** (1983), 893–994.
-- **[SOTA / Recent]** Q. Han, J.-X. Hong, C.-S. Lin. *Local isometric embedding of surfaces with nonpositive Gaussian curvature.* J. Differential Geometry **63** (2003), 475–520.
+- **[Key result]** R. Bryant, P. Griffiths, D. Yang. *Characteristics and existence of isometric embeddings.* Duke Mathematical Journal **50** (1983), 893–994. [DOI](https://doi.org/10.1215/s0012-7094-83-05040-8)
+- **[SOTA / Recent]** Q. Han, J.-X. Hong, C.-S. Lin. *Local isometric embedding of surfaces with nonpositive Gaussian curvature.* J. Differential Geometry **63** (2003), 475–520. [DOI](https://doi.org/10.4310/jdg/1090426772)
 - **[SOTA / Recent]** Q. Han. *Local isometric embedding of surfaces with Gauss curvature changing sign stably across a curve.* Calculus of Variations and PDE **25** (2006), 79–103.
-- **[SOTA / Recent]** N. Nadirashvili, Y. Yuan. *Improving Pogorelov's isometric embedding counterexample.* Calculus of Variations and PDE **32** (2008), 319–323.
+- **[SOTA / Recent]** N. Nadirashvili, Y. Yuan. *Improving Pogorelov's isometric embedding counterexample.* Calculus of Variations and PDE **32** (2008), 319–323. [DOI](https://doi.org/10.1007/s00526-007-0140-7)
 - **[SOTA / Recent]** M. Khuri. *Local solvability of degenerate Monge–Ampère equations and applications to geometry.* Electronic Journal of Differential Equations **2007**, No. 65.
-- **[Survey]** Q. Han, J.-X. Hong. *Isometric Embedding of Riemannian Manifolds in Euclidean Spaces.* AMS Mathematical Surveys and Monographs **130**, 2006.
-- **[Survey]** M. Gromov. *Partial Differential Relations.* Springer, Ergebnisse der Mathematik **9**, 1986.
+- **[Survey]** Q. Han, J.-X. Hong. *Isometric Embedding of Riemannian Manifolds in Euclidean Spaces.* AMS Mathematical Surveys and Monographs **130**, 2006. [DOI](https://doi.org/10.1090/surv/130)
+- **[Survey]** M. Gromov. *Partial Differential Relations.* Springer, Ergebnisse der Mathematik **9**, 1986. [DOI](https://doi.org/10.1007/978-3-662-02267-2)
 - **[Survey]** E. G. Poznyak. *Isometric imbeddings of two-dimensional Riemannian metrics in Euclidean spaces.* Russian Mathematical Surveys **28** (1973), 47–77.
 
 ## 10. Worked Example / Concrete Special Case

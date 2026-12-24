@@ -4,10 +4,11 @@ title: "Huge Cardinals Existence"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Huge Cardinals Existence
@@ -97,13 +98,15 @@ The precise gap is: **construct a canonical inner model with a huge cardinal, or
 
 No candidate for either is currently on the table below $I3$ closure levels.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Ultimate $L$ / suitable extender models (Woodin; UC Berkeley, Münster, Vienna).** Woodin's universality theorem says that once a supercompact is captured by a suitable extender model $N$, $N$ inherits *all* larger large cardinals, huge included. So the huge-existence problem is currently downstream of the Ultimate-$L$ conjecture rather than a separate target. *(frontier — verify: the exact hypotheses of the universality theorem and the status of the $\mathrm{HOD}$ conjecture remain in flux.)*
 - **Generic large cardinals and ideal calibration (Foreman, Magidor, Eskew, Hayut).** Ongoing work converting huge-cardinal consequences at $\aleph_1,\aleph_2$ into equiconsistencies; dense-ideal and precipitousness results at successors of singulars are active.
 - **$C^{(n)}$-hierarchy (Bagaria, Tsaprounis).** $C^{(n)}$-huge cardinals give a graded reflection reading; used in category theory (Bagaria–Casacuberta–Mathias–Rosický on definable localization functors) — evidence that huge-like axioms have consequences outside set theory.
 - **Rank-into-rank structure (Dimonte, Laver, Shi).** Study of $I0$–$I3$ and Laver tables continues to map the region just above huge; algebraic (left-distributive) invariants remain the main structural handle.
 - **Choiceless region (Bagaria, Koellner, Woodin; Schlutzenberg).** Renewed work on Reinhardt/Berkeley cardinals in $\mathrm{ZF}$ probes whether Kunen's barrier is a choice artifact — indirectly informing how safe hugeness is.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bagaria et al. (2025) on *Intrinsic Justification for Large Cardinals and Structural Reflection* ([DOI](https://doi.org/10.1093/philmat/nkaf006)).
 
 ## 8. Future Work
 
@@ -115,21 +118,22 @@ No candidate for either is currently on the table below $I3$ closure levels.
 
 ## 9. Key References
 
-- **[Foundational]** Kenneth Kunen. *Elementary embeddings and infinitary combinatorics.* Journal of Symbolic Logic 36 (1971), 407–413.
-- **[Foundational]** Kenneth Kunen. *Saturated ideals.* Journal of Symbolic Logic 43 (1978), 65–76.
-- **[Foundational]** Robert M. Solovay, William N. Reinhardt, Akihiro Kanamori. *Strong axioms of infinity and elementary embeddings.* Annals of Mathematical Logic 13 (1978), 73–116.
+- **[Foundational]** Kenneth Kunen. *Elementary embeddings and infinitary combinatorics.* Journal of Symbolic Logic 36 (1971), 407–413. [DOI](https://doi.org/10.2307/2269948)
+- **[Foundational]** Kenneth Kunen. *Saturated ideals.* Journal of Symbolic Logic 43 (1978), 65–76. [DOI](https://doi.org/10.2307/2271949)
+- **[Foundational]** Robert M. Solovay, William N. Reinhardt, Akihiro Kanamori. *Strong axioms of infinity and elementary embeddings.* Annals of Mathematical Logic 13 (1978), 73–116. [DOI](https://doi.org/10.1016/0003-4843(78)90031-1)
 - **[Survey]** Akihiro Kanamori. *The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings.* 2nd ed., Springer, 2003. (§24 on huge and $n$-huge cardinals.)
 - **[Reference]** Thomas Jech. *Set Theory: The Third Millennium Edition.* Springer, 2003.
-- **[Classical]** Julius B. Barbanel, Carlos A. Di Prisco, In Ho Tan. *Many times huge and superhuge cardinals.* Journal of Symbolic Logic 49 (1984), 112–122.
+- **[Classical]** Julius B. Barbanel, Carlos A. Di Prisco, In Ho Tan. *Many times huge and superhuge cardinals.* Journal of Symbolic Logic 49 (1984), 112–122. [DOI](https://doi.org/10.2307/2274094)
 - **[Classical]** Richard Laver. *Making the supercompactness of $\kappa$ indestructible under $\kappa$-directed closed forcing.* Israel Journal of Mathematics 29 (1978), 385–388.
 - **[Classical]** Jean-Pierre Levinski, Menachem Magidor, Saharon Shelah. *Chang's conjecture for $\aleph_\omega$.* Israel Journal of Mathematics 69 (1990), 161–172.
-- **[SOTA]** Matthew Foreman. *Smoke and mirrors: combinatorial properties of small cardinals equiconsistent with huge cardinals.* Advances in Mathematics 222 (2009), 565–595.
-- **[SOTA]** Matthew Foreman. *Ideals and generic elementary embeddings.* In: Handbook of Set Theory (Foreman, Kanamori, eds.), Springer, 2010, 885–1147.
-- **[SOTA]** W. Hugh Woodin. *Suitable extender models I.* Journal of Mathematical Logic 10 (2010), 101–339.
+- **[SOTA]** Matthew Foreman. *Smoke and mirrors: combinatorial properties of small cardinals equiconsistent with huge cardinals.* Advances in Mathematics 222 (2009), 565–595. [DOI](https://doi.org/10.1016/j.aim.2009.05.006)
+- **[SOTA]** Matthew Foreman. *Ideals and generic elementary embeddings.* In: Handbook of Set Theory (Foreman, Kanamori, eds.), Springer, 2010, 885–1147. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_14)
+- **[SOTA]** W. Hugh Woodin. *Suitable extender models I.* Journal of Mathematical Logic 10 (2010), 101–339. [DOI](https://doi.org/10.1142/s021906131000095x)
 - **[SOTA]** Joan Bagaria. *$C^{(n)}$-cardinals.* Archive for Mathematical Logic 51 (2012), 213–240.
-- **[Survey]** Vincenzo Dimonte. *$I0$ and rank-into-rank axioms.* Bollettino dell'Unione Matematica Italiana 11 (2018), 315–361.
-- **[Technique]** James Cummings. *Iterated forcing and elementary embeddings.* In: Handbook of Set Theory, Springer, 2010, 775–883.
-- **[Application]** Joan Bagaria, Carles Casacuberta, A. R. D. Mathias, Jiří Rosický. *Definable orthogonality classes in accessible categories are small.* Journal of the European Mathematical Society 17 (2015), 549–589.
+- **[Survey]** Vincenzo Dimonte. *$I0$ and rank-into-rank axioms.* Bollettino dell'Unione Matematica Italiana 11 (2018), 315–361. [DOI](https://doi.org/10.1007/s40574-017-0136-y)
+- **[Technique]** James Cummings. *Iterated forcing and elementary embeddings.* In: Handbook of Set Theory, Springer, 2010, 775–883. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_13)
+- **[Application]** Joan Bagaria, Carles Casacuberta, A. R. D. Mathias, Jiří Rosický. *Definable orthogonality classes in accessible categories are small.* Journal of the European Mathematical Society 17 (2015), 549–589. [DOI](https://doi.org/10.4171/jems/511)
+- **[SOTA]** Joan Bagaria, Claudio Ternullo. *Intrinsic Justification for Large Cardinals and Structural Reflection.* 2025. — [DOI](https://doi.org/10.1093/philmat/nkaf006)
 
 ## 10. Worked Example / Concrete Special Case
 

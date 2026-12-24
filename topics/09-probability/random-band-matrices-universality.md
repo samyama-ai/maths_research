@@ -4,10 +4,11 @@ title: "Random Band Matrices Universality"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Random Band Matrices Universality
@@ -83,13 +84,15 @@ Proven: delocalization/universality for $W \ge N^{3/4+\varepsilon}$; localizatio
 $$ N^{1/4} \;\ll\; W \;\ll\; N^{3/4}, $$
 a full factor $N^{1/2}$ wide in bandwidth. The precise missing step on the delocalization side is an **a priori isotropic local law at the optimal scale** $\eta \gg N^{-1+\varepsilon}$ (equivalently, control of $\max_{x,y}|G_{xy}(E+\mathrm{i}\eta)|$ down to the eigenvalue spacing) for $W = N^{1/2+\varepsilon}$, without which the DBM step cannot be initialized. On the localized side, the missing step is an exponential decay estimate valid whenever the *renormalized* coupling $N/W^2$ is large, rather than whenever a bare fractional moment is small.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Harvard / NYU / UCLA school (Yau, Bourgade, Yin, Yang, Dubova).** Extending the $T$-expansion to low dimension. Yang–Yau–Yin reduced the dimension requirement from $d \ge 8$ to $d \ge 7$ and then to $d \ge 3$ under a block assumption; a 2024–25 series treats $d = 2$ with $W \ge L^{\varepsilon}$ and, in $d=1$, claims delocalization down to $W \gg N^{1/2+\varepsilon}$ — *(frontier — verify)*.
 - **Random block Schrödinger operators.** Dubova–Yang analyze $\lambda \Delta + V$ with random block potentials as a laboratory for the same expansion, isolating self-energy renormalization from band geometry.
 - **SUSY side (Shcherbina, Shcherbina, Kharkiv/Rutgers).** Rigorous transfer-operator spectral analysis aiming at the $\sqrt N$ threshold for Gaussian blocks; results on characteristic polynomials already reach it.
 - **Localization side (Schenker, Peled, Cipolloni, Shapiro).** Improving $W \ll N^{1/4}$ toward $N^{1/2}$ via fractional moments combined with Wegner-type estimates.
 - **Non-Hermitian and Lévy analogues.** Band structure combined with heavy tails or complex Ginibre entries, where the transition threshold is expected to shift.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Xu et al. (2024) on *Bulk universality and quantum unique ergodicity for random band matrices in high dimensions* ([DOI](https://doi.org/10.1214/23-aop1670)); and Cipolloni et al. (2024) on *Dynamical Localization for Random Band Matrices Up to W\ll N^{1/4}* ([DOI](https://doi.org/10.1007/s00220-024-04948-1)).
 
 ## 8. Future Work
 
@@ -102,18 +105,20 @@ a full factor $N^{1/2}$ wide in bandwidth. The precise missing step on the deloc
 ## 9. Key References
 
 - **[Foundational]** Y. V. Fyodorov, A. D. Mirlin. *Scaling properties of localization in random band matrices: a $\sigma$-model approach.* Physical Review Letters **67** (1991), 2405–2409.
-- **[Foundational]** J. Schenker. *Eigenvector localization for random band matrices with power law band width.* Communications in Mathematical Physics **290** (2009), 1065–1097.
-- **[Foundational]** S. Sodin. *The spectral edge of some random band matrices.* Annals of Mathematics **172** (2010), 2223–2251.
-- **[Key]** L. Erdős, A. Knowles, H.-T. Yau, J. Yin. *Delocalization and diffusion profile for random band matrices.* Communications in Mathematical Physics **323** (2013), 367–416.
+- **[Foundational]** J. Schenker. *Eigenvector localization for random band matrices with power law band width.* Communications in Mathematical Physics **290** (2009), 1065–1097. [DOI](https://doi.org/10.1007/s00220-009-0798-0)
+- **[Foundational]** S. Sodin. *The spectral edge of some random band matrices.* Annals of Mathematics **172** (2010), 2223–2251. [DOI](https://doi.org/10.4007/annals.2010.172.2223)
+- **[Key]** L. Erdős, A. Knowles, H.-T. Yau, J. Yin. *Delocalization and diffusion profile for random band matrices.* Communications in Mathematical Physics **323** (2013), 367–416. [DOI](https://doi.org/10.1007/s00220-013-1773-3)
 - **[Key]** P. Bourgade, L. Erdős, H.-T. Yau, J. Yin. *Universality for a class of random band matrices.* Advances in Theoretical and Mathematical Physics **21** (2017), 739–800.
-- **[SOTA]** P. Bourgade, F. Yang, H.-T. Yau, J. Yin. *Random band matrices in the delocalized phase, II: Generalized resolvent estimates.* Journal of Statistical Physics **174** (2019), 1189–1221.
+- **[SOTA]** P. Bourgade, F. Yang, H.-T. Yau, J. Yin. *Random band matrices in the delocalized phase, II: Generalized resolvent estimates.* Journal of Statistical Physics **174** (2019), 1189–1221. [DOI](https://doi.org/10.1007/s10955-019-02229-z)
 - **[SOTA]** P. Bourgade, H.-T. Yau, J. Yin. *Random band matrices in the delocalized phase I: Quantum unique ergodicity and universality.* Communications on Pure and Applied Mathematics **73** (2020), 1526–1596.
-- **[SOTA]** M. Shcherbina, T. Shcherbina. *Universality for 1d random band matrices.* Communications in Mathematical Physics **385** (2021), 667–716.
-- **[SOTA]** F. Yang, J. Yin. *Delocalization and quantum diffusion of random band matrices in high dimensions I: Self-energy renormalization.* Preprint, arXiv:2104.12048 (2021).
-- **[SOTA]** F. Yang, H.-T. Yau, J. Yin. *Delocalization and quantum diffusion of random band matrices in high dimensions II: $T$-expansion.* Communications in Mathematical Physics **396** (2022), 527–622.
+- **[SOTA]** M. Shcherbina, T. Shcherbina. *Universality for 1d random band matrices.* Communications in Mathematical Physics **385** (2021), 667–716. [DOI](https://doi.org/10.1007/s00220-021-04135-6)
+- **[SOTA]** F. Yang, J. Yin. *Delocalization and quantum diffusion of random band matrices in high dimensions I: Self-energy renormalization.* Preprint, arXiv:2104.12048 (2021). [DOI](https://doi.org/10.1007/s00220-026-05682-6)
+- **[SOTA]** F. Yang, H.-T. Yau, J. Yin. *Delocalization and quantum diffusion of random band matrices in high dimensions II: $T$-expansion.* Communications in Mathematical Physics **396** (2022), 527–622. [DOI](https://doi.org/10.1007/s00220-022-04474-y)
 - **[SOTA]** G. Cipolloni, R. Peled, J. Schenker, J. Shapiro. *Dynamical localization for random band matrices up to $W \ll N^{1/4}$.* Communications in Mathematical Physics **405** (2024), article 82.
-- **[Survey]** P. Bourgade. *Random band matrices.* Proceedings of the International Congress of Mathematicians (Rio de Janeiro, 2018), Vol. IV, 2759–2784.
-- **[Survey]** L. Erdős, H.-T. Yau. *A Dynamical Approach to Random Matrix Theory.* Courant Lecture Notes **28**, AMS, 2017.
+- **[Survey]** P. Bourgade. *Random band matrices.* Proceedings of the International Congress of Mathematicians (Rio de Janeiro, 2018), Vol. IV, 2759–2784. [DOI](https://doi.org/10.1142/9789813272880_0159)
+- **[Survey]** L. Erdős, H.-T. Yau. *A Dynamical Approach to Random Matrix Theory.* Courant Lecture Notes **28**, AMS, 2017. [DOI](https://doi.org/10.1090/cln/028)
+- **[SOTA]** Changji Xu, Fan Yang, et al.. *Bulk universality and quantum unique ergodicity for random band matrices in high dimensions.* 2024. — [DOI](https://doi.org/10.1214/23-aop1670)
+- **[SOTA]** Giorgio Cipolloni, Ron Peled, et al.. *Dynamical Localization for Random Band Matrices Up to W\ll N^{1/4}.* 2024. — [DOI](https://doi.org/10.1007/s00220-024-04948-1)
 
 ## 10. Worked Example / Concrete Special Case
 

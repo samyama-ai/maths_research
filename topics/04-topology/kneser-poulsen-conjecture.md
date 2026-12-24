@@ -4,10 +4,11 @@ title: "Kneser-Poulsen Conjecture"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kneser-Poulsen Conjecture
@@ -99,13 +100,15 @@ Everything proven is either (a) two-dimensional, (b) path-dependent, or (c) asym
 
 Route 3 is where the least is known and the most is being attempted.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Central-set and medial-axis methods.** Gorbovickis's central-set approach reformulates union volume via the medial axis of the complement, giving proofs for large radii and, in refined form, for configurations with few deep intersections. Extending the radius threshold downward to a dimension-free constant is an active target *(frontier — verify)*.
 - **Uniform contractions and asymptotics.** Following Bezdek–Naszódi, several groups study contractions with a hard cap $\lambda$ on the new distances, where volume estimates become packing/covering-density estimates. Sharpening the threshold $n_0(d)$ to a polynomial in $d$ is open *(frontier — verify)*.
 - **Non-Euclidean space forms.** Csikós–Horváth-style work on $\mathbb{S}^d$ and $\mathbb{H}^d$: in $\mathbb{S}^d$ the union form is known to fail for antipodal-type configurations without extra hypotheses, so identifying the exact curvature-dependent hypothesis is a live question. Calgary (Bezdek's discrete geometry group), Eötvös Loránd (Csikós), and Cornell (Connelly's rigidity school) remain the main centres.
 - **Rigidity-theoretic reformulation.** Connelly's programme relates the connectivity of the contraction configuration space to tensegrity/stress arguments; a proof that the contraction space is connected in a suitable enlarged ambient space would immediately give route 1.
 - **Discrete/measure analogues.** Versions for Gaussian and other log-concave measures, and for lattice point counts, are being explored as testbeds *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bezdek et al. (2025) on *Selected topics from the theory of intersections of balls* ([DOI](https://doi.org/10.1016/j.dam.2025.11.040)); and Wu et al. (2026) on *The Kneser–Poulsen inequalities on the sphere and the hyperbolic plane* ([DOI](https://doi.org/10.5281/zenodo.24766249)).
 
 ## 8. Future Work
 
@@ -132,6 +135,8 @@ Route 3 is where the least is known and the most is being attempted.
 - **[Survey]** K. Bezdek. *From the Kneser–Poulsen conjecture to ball-polyhedra.* European Journal of Combinatorics, vol. 29, 2008, pp. 1820–1830. [DOI](https://doi.org/10.1016/j.ejc.2008.01.011)
 - **[Survey / Book]** K. Bezdek. *Classical Topics in Discrete Geometry.* CMS Books in Mathematics, Springer, 2010 (Part on the Kneser–Poulsen conjecture). [DOI](https://doi.org/10.1007/978-1-4419-0600-7)
 - **[Survey / Book]** V. Klee, S. Wagon. *Old and New Unsolved Problems in Plane Geometry and Number Theory.* Mathematical Association of America, 1991. [DOI](https://doi.org/10.1090/dol/011)
+- **[SOTA]** Károly Bezdek, Zsolt Lángi, Márton Naszódi. *Selected topics from the theory of intersections of balls.* 2025. — [DOI](https://doi.org/10.1016/j.dam.2025.11.040)
+- **[SOTA]** Peiwei Wu, Qian Peng. *The Kneser–Poulsen inequalities on the sphere and the hyperbolic plane.* 2026. — [DOI](https://doi.org/10.5281/zenodo.24766249)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Borodin–Kostochka Conjecture"
 topic: 07-combinatorics
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Borodin–Kostochka Conjecture
@@ -104,16 +105,16 @@ The precise step needed: show that a $\Delta$-critical graph with $\Delta \ge 9$
 
 - **[Foundational]** O. V. Borodin and A. V. Kostochka. *On an upper bound of a graph's chromatic number, depending on the graph's degree and density.* Journal of Combinatorial Theory, Series B, 23(2–3):247–250, 1977.
 - **[Foundational]** R. L. Brooks. *On colouring the nodes of a network.* Mathematical Proceedings of the Cambridge Philosophical Society, 37(2):194–197, 1941.
-- **[SOTA]** B. Reed. *A strengthening of Brooks' theorem.* Journal of Combinatorial Theory, Series B, 76(2):136–149, 1999.
+- **[SOTA]** B. Reed. *A strengthening of Brooks' theorem.* Journal of Combinatorial Theory, Series B, 76(2):136–149, 1999. [DOI](https://doi.org/10.1006/jctb.1998.1891)
 - **[SOTA]** D. W. Cranston and L. Rabern. *Coloring claw-free graphs with $\Delta-1$ colors.* SIAM Journal on Discrete Mathematics, 27(1):534–549, 2013.
-- **[SOTA]** D. W. Cranston and L. Rabern. *Graphs with $\chi = \Delta$ have big cliques.* SIAM Journal on Discrete Mathematics, 29(4):1792–1814, 2015.
-- **[SOTA]** L. Rabern. *A strengthening of Brooks' Theorem for line graphs.* Electronic Journal of Combinatorics, 18(1):\#P145, 2011.
-- **[SOTA]** L. Rabern. *Coloring graphs with dense neighborhoods.* Journal of Graph Theory, 76(4):323–340, 2014.
+- **[SOTA]** D. W. Cranston and L. Rabern. *Graphs with $\chi = \Delta$ have big cliques.* SIAM Journal on Discrete Mathematics, 29(4):1792–1814, 2015. [DOI](https://doi.org/10.1137/130929515)
+- **[SOTA]** L. Rabern. *A strengthening of Brooks' Theorem for line graphs.* Electronic Journal of Combinatorics, 18(1):\#P145, 2011. [DOI](https://doi.org/10.37236/632)
+- **[SOTA]** L. Rabern. *Coloring graphs with dense neighborhoods.* Journal of Graph Theory, 76(4):323–340, 2014. [DOI](https://doi.org/10.1002/jgt.21768)
 - **[Recent]** D. W. Cranston and L. Rabern. *Conjectures equivalent to the Borodin–Kostochka conjecture that appear weaker.* Electronic Journal of Combinatorics, 23(2):\#P2.19, 2016.
-- **[Related]** A. V. Kostochka, L. Rabern, and M. Stiebitz. *Graphs with chromatic number close to maximum degree.* Discrete Mathematics, 312(6):1273–1281, 2012.
+- **[Related]** A. V. Kostochka, L. Rabern, and M. Stiebitz. *Graphs with chromatic number close to maximum degree.* Discrete Mathematics, 312(6):1273–1281, 2012. [DOI](https://doi.org/10.1016/j.disc.2011.12.014)
 - **[Related]** S. A. Dhurandhar. *Improvement on Brooks' chromatic bound for a class of graphs.* Discrete Mathematics, 42(1):51–56, 1982.
-- **[Survey / Book]** M. Molloy and B. Reed. *Graph Colouring and the Probabilistic Method.* Springer, Algorithms and Combinatorics 23, 2002.
-- **[Survey / Book]** T. R. Jensen and B. Toft. *Graph Coloring Problems.* Wiley-Interscience, 1995. (Problem 4.8.)
+- **[Survey / Book]** M. Molloy and B. Reed. *Graph Colouring and the Probabilistic Method.* Springer, Algorithms and Combinatorics 23, 2002. [DOI](https://doi.org/10.1007/978-3-642-04016-0)
+- **[Survey / Book]** T. R. Jensen and B. Toft. *Graph Coloring Problems.* Wiley-Interscience, 1995. (Problem 4.8.). [DOI](https://doi.org/10.1002/9781118032497)
 
 ## 10. Worked Example / Concrete Special Case
 

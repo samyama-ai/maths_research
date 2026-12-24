@@ -4,10 +4,11 @@ title: "Navier Stokes Fractional Dissipation"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Navier–Stokes with Fractional Dissipation (Hyperdissipative and Hypodissipative Regularity)
@@ -96,13 +97,15 @@ Proven: global regularity for $\alpha\ge5/4$ and for logarithmic relaxations $\L
 
 Open: the entire **power-supercritical** window $\alpha\in(0,5/4)$ for *smooth* solutions. The precise barrier is quantitative. Tao's method gains a factor $g(N)^4$ over criticality on frequency $N$; a power gain $N^{4(5/4-\alpha)}$ is needed. The log-to-power gap corresponds to controlling energy flux across infinitely many dyadic scales at a *fixed* rate rather than a summably-improving one. Equivalently: find a coercive, scaling-critical or subcritical quantity $\mathcal{Q}[u]$ with $\frac{d}{dt}\mathcal{Q}\le C\mathcal{Q}$ for $\alpha<5/4$ — no candidate is known, and Tao's averaged construction shows none can come from energy structure alone.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Convex integration for stronger topologies.** Following Buckmaster–Vicol and Luo–Titi, groups at EPFL (Colombo), Princeton/NYU (Vicol, Buckmaster) and IAS push non-uniqueness toward the Leray–Hopf class for larger $\alpha$; intermittent Beltrami/Mikado flows with fractional temporal correctors are the main tool. Reaching Leray–Hopf non-uniqueness for $\alpha\in[1/3,1)$ is the stated target. *(frontier — verify)*
 - **Partial regularity refinements.** Improving the Katz–Pavlović bound $5-4\alpha$ using nonlocal $\varepsilon$-regularity with tail control; work of Colombo–Haffter (JDE 2021) obtains global regularity below $\alpha=5/4$ for classes of data satisfying a scaling-invariant smallness or symmetry condition.
 - **Self-similar and discretely self-similar solutions.** Extending Nečas–Růžička–Šverák and Tsai-type exclusion arguments to $\alpha<5/4$; the fractional Liouville theorem needed is open. *(frontier — verify)*
 - **Dyadic and averaged models.** Cheskidov, Dascaliuc, Grujić and collaborators use shell models where blowup at $\alpha<5/4$ is provable, to isolate which cancellation the true equation possesses that the models lack.
 - **Numerics.** Spectral simulations of hyperdissipative 3D turbulence (e.g. bottleneck studies) test whether the singular-set dimension bound $5-4\alpha$ is attained; no computation exhibits blowup for $\alpha>1$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Córdoba et al. (2026) on *Finite Time Blow-Up for the Hypodissipative Navier Stokes Equations with a Force in L^1_t C_x^{1,\epsilon }\cap L^{\infty }_{t} L^{2}_{x}* ([DOI](https://doi.org/10.1007/s00205-026-02198-0)); and Li et al. (2024) on *Sharp non-uniqueness for the 3D hyperdissipative Navier-Stokes equations: Beyond the Lions exponent* ([DOI](https://doi.org/10.1016/j.matpur.2024.103602)).
 
 ## 8. Future Work
 
@@ -116,18 +119,20 @@ Open: the entire **power-supercritical** window $\alpha\in(0,5/4)$ for *smooth* 
 
 - **[Foundational]** J.-L. Lions. *Quelques méthodes de résolution des problèmes aux limites non linéaires.* Dunod/Gauthier-Villars, Paris, 1969.
 - **[Foundational]** J. Leray. *Sur le mouvement d'un liquide visqueux emplissant l'espace.* Acta Mathematica 63 (1934), 193–248.
-- **[Foundational]** L. Caffarelli, R. Kohn, L. Nirenberg. *Partial regularity of suitable weak solutions of the Navier–Stokes equations.* Communications on Pure and Applied Mathematics 35 (1982), 771–831.
-- **[Foundational]** N. Katz, N. Pavlović. *A cheap Caffarelli–Kohn–Nirenberg inequality for the Navier–Stokes equation with hyper-dissipation.* Geometric and Functional Analysis 12 (2002), 355–379.
+- **[Foundational]** L. Caffarelli, R. Kohn, L. Nirenberg. *Partial regularity of suitable weak solutions of the Navier–Stokes equations.* Communications on Pure and Applied Mathematics 35 (1982), 771–831. [DOI](https://doi.org/10.1002/cpa.3160350604)
+- **[Foundational]** N. Katz, N. Pavlović. *A cheap Caffarelli–Kohn–Nirenberg inequality for the Navier–Stokes equation with hyper-dissipation.* Geometric and Functional Analysis 12 (2002), 355–379. [DOI](https://doi.org/10.1007/s00039-002-8250-z)
 - **[SOTA]** T. Tao. *Global regularity for a logarithmically supercritical hyperdissipative Navier–Stokes equation.* Analysis & PDE 2 (2009), 361–366.
 - **[SOTA]** D. Barbato, F. Morandin, M. Romito. *Global regularity for a slightly supercritical hyperdissipative Navier–Stokes system.* Analysis & PDE 7 (2014), 2009–2027.
-- **[SOTA]** T. Tao. *Finite time blowup for an averaged three-dimensional Navier–Stokes equation.* Journal of the American Mathematical Society 29 (2016), 601–674.
+- **[SOTA]** T. Tao. *Finite time blowup for an averaged three-dimensional Navier–Stokes equation.* Journal of the American Mathematical Society 29 (2016), 601–674. [DOI](https://doi.org/10.1090/jams/838)
 - **[SOTA]** T. Luo, E. S. Titi. *Non-uniqueness of weak solutions to hyperviscous Navier–Stokes equations: on sharpness of J.-L. Lions exponent.* Calculus of Variations and PDE 59 (2020), art. 92.
-- **[SOTA]** M. Colombo, C. De Lellis, L. De Rosa. *Ill-posedness of Leray solutions for the hypodissipative Navier–Stokes equations.* Communications in Mathematical Physics 362 (2018), 659–688.
-- **[SOTA]** L. De Rosa. *Infinitely many Leray–Hopf solutions for the fractional Navier–Stokes equations.* Communications in Partial Differential Equations 44 (2019), 335–365.
-- **[SOTA]** M. Colombo, S. Haffter. *Global regularity for the hyperdissipative Navier–Stokes equation below the critical order.* Journal of Differential Equations 275 (2021), 815–836.
-- **[SOTA]** T. Buckmaster, V. Vicol. *Nonuniqueness of weak solutions to the Navier–Stokes equation.* Annals of Mathematics 189 (2019), 101–144.
-- **[Survey]** J. Wu. *Lower bounds for an integral involving fractional Laplacians and the generalized Navier–Stokes equations in Besov spaces.* Communications in Mathematical Physics 263 (2006), 803–831.
+- **[SOTA]** M. Colombo, C. De Lellis, L. De Rosa. *Ill-posedness of Leray solutions for the hypodissipative Navier–Stokes equations.* Communications in Mathematical Physics 362 (2018), 659–688. [DOI](https://doi.org/10.1007/s00220-018-3177-x)
+- **[SOTA]** L. De Rosa. *Infinitely many Leray–Hopf solutions for the fractional Navier–Stokes equations.* Communications in Partial Differential Equations 44 (2019), 335–365. [DOI](https://doi.org/10.1080/03605302.2018.1547745)
+- **[SOTA]** M. Colombo, S. Haffter. *Global regularity for the hyperdissipative Navier–Stokes equation below the critical order.* Journal of Differential Equations 275 (2021), 815–836. [DOI](https://doi.org/10.1016/j.jde.2020.11.006)
+- **[SOTA]** T. Buckmaster, V. Vicol. *Nonuniqueness of weak solutions to the Navier–Stokes equation.* Annals of Mathematics 189 (2019), 101–144. [DOI](https://doi.org/10.4007/annals.2019.189.1.3)
+- **[Survey]** J. Wu. *Lower bounds for an integral involving fractional Laplacians and the generalized Navier–Stokes equations in Besov spaces.* Communications in Mathematical Physics 263 (2006), 803–831. [DOI](https://doi.org/10.1007/s00220-005-1483-6)
 - **[Survey]** C. L. Fefferman. *Existence and smoothness of the Navier–Stokes equation.* Clay Mathematics Institute Millennium Problem description, 2000.
+- **[SOTA]** Diego Córdoba, Luis Martínez-Zoroa, Fan Zheng. *Finite Time Blow-Up for the Hypodissipative Navier Stokes Equations with a Force in L^1_t C_x^{1,\epsilon }\cap L^{\infty }_{t} L^{2}_{x}.* 2026. — [DOI](https://doi.org/10.1007/s00205-026-02198-0)
+- **[SOTA]** Yachun Li, Peng Qu, et al.. *Sharp non-uniqueness for the 3D hyperdissipative Navier-Stokes equations: Beyond the Lions exponent.* 2024. — [DOI](https://doi.org/10.1016/j.matpur.2024.103602)
 
 ## 10. Worked Example / Concrete Special Case
 

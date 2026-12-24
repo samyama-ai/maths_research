@@ -4,10 +4,11 @@ title: "Ramsey Cardinals Existence"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Ramsey Cardinals Existence
@@ -100,22 +101,22 @@ Not proven: (i) a canonical inner model $K^{\mathrm{Ramsey}}$ with fine structur
 
 ## 9. Key References
 
-- **[Foundational]** P. Erdős, A. Hajnal, R. Rado. *Partition relations for cardinal numbers.* Acta Mathematica Academiae Scientiarum Hungaricae 16 (1965), 93–196.
-- **[Foundational]** P. Erdős, A. Hajnal. *On the structure of set-mappings.* Acta Mathematica Academiae Scientiarum Hungaricae 9 (1958), 111–131.
-- **[Foundational]** F. Rowbottom. *Some strong axioms of infinity incompatible with the axiom of constructibility.* Annals of Mathematical Logic 3 (1971), 1–44.
-- **[Foundational]** J. Silver. *Some applications of model theory in set theory.* Annals of Mathematical Logic 3 (1971), 45–110.
-- **[Foundational]** A. Dodd, R. Jensen. *The core model.* Annals of Mathematical Logic 20 (1981), 43–75.
-- **[Structural]** W. Mitchell. *Ramsey cardinals and constructibility.* Journal of Symbolic Logic 44 (1979), 260–266.
-- **[Structural]** Q. Feng. *A hierarchy of Ramsey cardinals.* Annals of Pure and Applied Logic 49 (1990), 257–277.
-- **[SOTA / Recent]** V. Gitman. *Ramsey-like cardinals.* Journal of Symbolic Logic 76 (2011), 519–540.
-- **[SOTA / Recent]** V. Gitman, P. D. Welch. *Ramsey-like cardinals II.* Journal of Symbolic Logic 76 (2011), 541–560.
-- **[SOTA / Recent]** P. Holy, P. Schlicht. *A hierarchy of Ramsey-like cardinals.* Fundamenta Mathematicae 242 (2018), 49–74.
-- **[SOTA / Recent]** D. S. Nielsen, P. D. Welch. *Games and Ramsey-like cardinals.* Journal of Symbolic Logic 84 (2019), 408–437.
+- **[Foundational]** P. Erdős, A. Hajnal, R. Rado. *Partition relations for cardinal numbers.* Acta Mathematica Academiae Scientiarum Hungaricae 16 (1965), 93–196. [DOI](https://doi.org/10.1007/bf01886396)
+- **[Foundational]** P. Erdős, A. Hajnal. *On the structure of set-mappings.* Acta Mathematica Academiae Scientiarum Hungaricae 9 (1958), 111–131. [DOI](https://doi.org/10.1007/bf02023868)
+- **[Foundational]** F. Rowbottom. *Some strong axioms of infinity incompatible with the axiom of constructibility.* Annals of Mathematical Logic 3 (1971), 1–44. [DOI](https://doi.org/10.1016/0003-4843(71)90009-x)
+- **[Foundational]** J. Silver. *Some applications of model theory in set theory.* Annals of Mathematical Logic 3 (1971), 45–110. [DOI](https://doi.org/10.1016/0003-4843(71)90010-6)
+- **[Foundational]** A. Dodd, R. Jensen. *The core model.* Annals of Mathematical Logic 20 (1981), 43–75. [DOI](https://doi.org/10.1017/cbo9780511600586)
+- **[Structural]** W. Mitchell. *Ramsey cardinals and constructibility.* Journal of Symbolic Logic 44 (1979), 260–266. [DOI](https://doi.org/10.2307/2273732)
+- **[Structural]** Q. Feng. *A hierarchy of Ramsey cardinals.* Annals of Pure and Applied Logic 49 (1990), 257–277. [DOI](https://doi.org/10.1016/0168-0072(90)90028-z)
+- **[SOTA / Recent]** V. Gitman. *Ramsey-like cardinals.* Journal of Symbolic Logic 76 (2011), 519–540. [DOI](https://doi.org/10.2178/jsl/1305810762)
+- **[SOTA / Recent]** V. Gitman, P. D. Welch. *Ramsey-like cardinals II.* Journal of Symbolic Logic 76 (2011), 541–560. [DOI](https://doi.org/10.2178/jsl/1305810763)
+- **[SOTA / Recent]** P. Holy, P. Schlicht. *A hierarchy of Ramsey-like cardinals.* Fundamenta Mathematicae 242 (2018), 49–74. [DOI](https://doi.org/10.4064/fm396-9-2017)
+- **[SOTA / Recent]** D. S. Nielsen, P. D. Welch. *Games and Ramsey-like cardinals.* Journal of Symbolic Logic 84 (2019), 408–437. [DOI](https://doi.org/10.1017/jsl.2018.75)
 - **[SOTA / Recent]** I. Sharpe, P. D. Welch. *Greatly Erdős cardinals with some generalizations to the Chang and Ramsey properties.* Annals of Pure and Applied Logic 162 (2011), 863–902.
 - **[SOTA / Recent]** V. Gitman, T. A. Johnstone. *Indestructibility for Ramsey and Ramsey-like cardinals.* Annals of Pure and Applied Logic (2019).
 - **[Survey]** A. Kanamori. *The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings.* 2nd ed., Springer, 2003 (§7–8).
-- **[Survey]** T. Jech. *Set Theory,* 3rd millennium edition. Springer, 2003 (Chs. 9, 17–18).
-- **[Related]** A. Levy, R. Solovay. *Measurable cardinals and the continuum hypothesis.* Israel Journal of Mathematics 5 (1967), 234–248.
+- **[Survey]** T. Jech. *Set Theory,* 3rd millennium edition. Springer, 2003 (Chs. 9, 17–18). [DOI](https://doi.org/10.1007/3-540-44761-x)
+- **[Related]** A. Levy, R. Solovay. *Measurable cardinals and the continuum hypothesis.* Israel Journal of Mathematics 5 (1967), 234–248. [DOI](https://doi.org/10.1007/bf02771612)
 - **[Related]** L. Harrington. *Analytic determinacy and $0^\sharp$.* Journal of Symbolic Logic 43 (1978), 685–693.
 
 ## 10. Worked Example / Concrete Special Case

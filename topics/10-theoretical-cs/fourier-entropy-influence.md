@@ -4,10 +4,11 @@ title: "Fourier Entropy Influence"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Fourier Entropy-Influence Conjecture
@@ -100,10 +101,10 @@ Leading mathematicians suggest several stepping stones toward a full resolution:
 ## 9. Key References
 
 - **[Foundational]** Friedgut, E., and Kalai, G. *Every monotone graph property has a sharp threshold.* Proceedings of the American Mathematical Society, 1996. (Introduces the FEI conjecture).
-- **[Foundational]** Mansour, Y. *Learning Boolean functions via the Fourier transform.* Theoretical Computer Science, 1994.
-- **[SOTA / Recent]** O'Donnell, R., Wright, J., and Zhao, C. *The Fourier Entropy-Influence Conjecture for certain classes of Boolean functions.* ICALP, 2011.
-- **[SOTA / Recent]** Keller, N., Mossel, E., and Sen, A. *Geometric influences.* Annals of Probability, 2012.
-- **[Survey]** O'Donnell, R. *Analysis of Boolean Functions.* Cambridge University Press, 2014. (Comprehensive textbook containing dedicated discussion on FEI and partial results).
+- **[Foundational]** Mansour, Y. *Learning Boolean functions via the Fourier transform.* Theoretical Computer Science, 1994. [DOI](https://doi.org/10.1007/978-1-4615-2696-4_11)
+- **[SOTA / Recent]** O'Donnell, R., Wright, J., and Zhao, C. *The Fourier Entropy-Influence Conjecture for certain classes of Boolean functions.* ICALP, 2011. [DOI](https://doi.org/10.1007/978-3-642-22006-7_28)
+- **[SOTA / Recent]** Keller, N., Mossel, E., and Sen, A. *Geometric influences.* Annals of Probability, 2012. [DOI](https://doi.org/10.1214/11-aop643)
+- **[Survey]** O'Donnell, R. *Analysis of Boolean Functions.* Cambridge University Press, 2014. (Comprehensive textbook containing dedicated discussion on FEI and partial results). [DOI](https://doi.org/10.1017/cbo9781139814782)
 
 ## 10. Worked Example / Concrete Special Case
 

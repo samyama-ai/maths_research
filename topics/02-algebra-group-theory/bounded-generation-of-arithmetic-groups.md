@@ -4,10 +4,11 @@ title: "Bounded Generation of Arithmetic Groups"
 topic: 02-algebra-group-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bounded Generation of Arithmetic Groups
@@ -119,13 +120,13 @@ The single technical step to cross for (2): produce a bounded-length reduction a
 - **[Foundational]** P. M. Cohn. *On the structure of the $GL_2$ of a ring.* Publications Mathématiques de l'IHÉS 30 (1966), 5–53.
 - **[Foundational]** O. I. Tavgen. *Bounded generability of Chevalley groups over rings of $S$-integer algebraic numbers.* Izvestiya Akademii Nauk SSSR, Ser. Mat. 54 (1990), 97–122.
 - **[SOTA / Recent]** A. V. Morgan, A. S. Rapinchuk, B. Sury. *Bounded generation of $SL_2$ over rings of $S$-integers with infinitely many units.* Algebra & Number Theory 12 (2018), 1949–1974.
-- **[SOTA / Recent]** P. Corvaja, A. S. Rapinchuk, J. Ren, U. Zannier. *Non-virtually abelian anisotropic linear groups are not boundedly generated.* Inventiones Mathematicae 227 (2022), 1–26.
+- **[SOTA / Recent]** P. Corvaja, A. S. Rapinchuk, J. Ren, U. Zannier. *Non-virtually abelian anisotropic linear groups are not boundedly generated.* Inventiones Mathematicae 227 (2022), 1–26. [DOI](https://doi.org/10.1007/s00222-021-01064-y)
 - **[SOTA / Recent]** N. Avni and C. Meiri. *Words have bounded width in $SL(n,\mathbb{Z})$.* Compositio Mathematica 155 (2019), 1245–1258.
 - **[Related]** I. V. Erovenko and A. S. Rapinchuk. *Bounded generation of $S$-arithmetic subgroups of isotropic orthogonal groups over number fields.* Journal of Number Theory 119 (2006), 28–48.
 - **[Related]** B. Liehl. *Beschränkte Wortlänge in $SL_2$.* Mathematische Zeitschrift 186 (1984), 509–524.
-- **[Related]** A. Lubotzky, S. Mozes, M. S. Raghunathan. *The word and Riemannian metrics on lattices of semisimple groups.* Publications Mathématiques de l'IHÉS 91 (2000), 5–53.
+- **[Related]** A. Lubotzky, S. Mozes, M. S. Raghunathan. *The word and Riemannian metrics on lattices of semisimple groups.* Publications Mathématiques de l'IHÉS 91 (2000), 5–53. [DOI](https://doi.org/10.1007/bf02698740)
 - **[Survey]** D. W. Morris. *Bounded generation of $SL(n,A)$ (after D. Carter, G. Keller, and E. Paige).* New York Journal of Mathematics 13 (2007), 383–421.
-- **[Survey]** V. Platonov and A. Rapinchuk. *Algebraic Groups and Number Theory.* Academic Press, 1994 (Ch. 9, congruence subgroup problem).
+- **[Survey]** V. Platonov and A. Rapinchuk. *Algebraic Groups and Number Theory.* Academic Press, 1994 (Ch. 9, congruence subgroup problem). [DOI](https://doi.org/10.1070/rm1992v047n02abeh000879)
 
 ## 10. Worked Example / Concrete Special Case
 

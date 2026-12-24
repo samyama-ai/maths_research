@@ -4,10 +4,11 @@ title: "Plateau Problem Uniqueness"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Plateau Problem Uniqueness
@@ -93,13 +94,15 @@ Proven: uniqueness under a *geometric smallness or graphicality* hypothesis ($\t
 
 The precise missing step is a **compactness-plus-transversality statement without genericity**: show that for a fixed real-analytic (or $C^\infty$) $\Gamma$, the solution set $\mathcal{M}(\Gamma) \subset H^{1/2}(\partial D,\Gamma)$ of conformal harmonic disks is finite, i.e. that a degenerate solution ($\ker L \ne 0$) cannot occur in a positive-dimensional family. Equivalently: rule out a nontrivial Jacobi field vanishing on $\partial\Sigma$ arising as the tangent to a curve of solutions with fixed boundary. Tomi 1973 does this for *minimizers* via analyticity of the Douglas functional's critical set; extending it to unstable critical points and to $C^\infty$ boundaries is the open boundary. For (Q2) the gap is narrower: EWW supplies embeddedness and unbranchedness for $\tau < 4\pi$; what remains is to upgrade "every solution is an embedded disk" to "there is only one", without analytic continuation.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Global analysis / Morse theory schools** (successors of the Tromba–Böhme program; Bonn, Duisburg-Essen, Leipzig): index theorems for boundary-branched strata and Morse-theoretic counts of unstable minimal disks. Structural results are in the Dierkes–Hildebrandt–Tromba volumes; incremental refinements continue.
 - **Geometric measure theory** (Stanford/White school): generic uniqueness and finiteness for varying metrics and boundaries, following White's transversality theory; extensions to minimizers in Riemannian $3$-manifolds and to free-boundary Plateau problems.
 - **Small-total-curvature program**: attempts to remove analyticity from Nitsche's theorem using EWW's monotonicity/Gauss-map cone arguments rather than analytic continuation. *(frontier — verify)*
 - **Asymptotic Plateau problem in $\mathbb{H}^3$** (Coskunuzer and collaborators): generic uniqueness for asymptotic boundaries at infinity; a testbed where the boundary data are more flexible than in $\mathbb{R}^3$.
 - **Numerical/computational**: discrete minimal surface solvers (Brakke's Surface Evolver lineage, discrete conformal methods) used to hunt for a real-analytic curve with many minimal disks; no candidate counterexample to (Q1) has been reported. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bellettini et al. (2024) on *A non-parametric Plateau problem with partial free boundary* ([DOI](https://doi.org/10.5802/jep.273)).
 
 ## 8. Future Work
 
@@ -112,24 +115,25 @@ The precise missing step is a **compactness-plus-transversality statement withou
 ## 9. Key References
 
 - **[Foundational]** T. Radó. *On Plateau's problem.* Annals of Mathematics **31** (1930), 457–469.
-- **[Foundational]** T. Radó. *The problem of the least area and the problem of Plateau.* Mathematische Zeitschrift **32** (1930), 763–796.
-- **[Foundational]** J. Douglas. *Solution of the problem of Plateau.* Transactions of the AMS **33** (1931), 263–321.
+- **[Foundational]** T. Radó. *The problem of the least area and the problem of Plateau.* Mathematische Zeitschrift **32** (1930), 763–796. [DOI](https://doi.org/10.1007/bf01194665)
+- **[Foundational]** J. Douglas. *Solution of the problem of Plateau.* Transactions of the AMS **33** (1931), 263–321. [DOI](https://doi.org/10.1090/s0002-9947-1931-1501590-9)
 - **[Foundational]** R. Courant. *Dirichlet's Principle, Conformal Mapping, and Minimal Surfaces.* Interscience, 1950.
-- **[Foundational]** M. Morse, C. Tompkins. *The existence of minimal surfaces of general critical types.* Annals of Mathematics **40** (1939), 443–472.
-- **[Foundational]** M. Shiffman. *The Plateau problem for non-relative minima.* Annals of Mathematics **40** (1939), 834–854.
-- **[Uniqueness]** J. C. C. Nitsche. *A new uniqueness theorem for minimal surfaces.* Archive for Rational Mechanics and Analysis **52** (1973), 319–329.
-- **[Uniqueness]** F. Tomi. *On the local uniqueness of the problem of least area.* Archive for Rational Mechanics and Analysis **52** (1973), 312–318.
+- **[Foundational]** M. Morse, C. Tompkins. *The existence of minimal surfaces of general critical types.* Annals of Mathematics **40** (1939), 443–472. [DOI](https://doi.org/10.2307/1968932)
+- **[Foundational]** M. Shiffman. *The Plateau problem for non-relative minima.* Annals of Mathematics **40** (1939), 834–854. [DOI](https://doi.org/10.2307/1968897)
+- **[Uniqueness]** J. C. C. Nitsche. *A new uniqueness theorem for minimal surfaces.* Archive for Rational Mechanics and Analysis **52** (1973), 319–329. [DOI](https://doi.org/10.1007/bf00247466)
+- **[Uniqueness]** F. Tomi. *On the local uniqueness of the problem of least area.* Archive for Rational Mechanics and Analysis **52** (1973), 312–318. [DOI](https://doi.org/10.1007/bf00247465)
 - **[Non-uniqueness]** F. Morgan. *A smooth curve in $\mathbb{R}^4$ bounding a continuum of area minimizing surfaces.* Duke Mathematical Journal **43** (1976), 867–870.
 - **[Genericity]** F. Morgan. *Almost every curve in $\mathbb{R}^3$ bounds a unique area minimizing surface.* Inventiones Mathematicae **45** (1978), 253–297.
-- **[Structural]** R. Böhme, A. J. Tromba. *The index theorem for classical minimal surfaces.* Annals of Mathematics **113** (1981), 447–499.
+- **[Structural]** R. Böhme, A. J. Tromba. *The index theorem for classical minimal surfaces.* Annals of Mathematics **113** (1981), 447–499. [DOI](https://doi.org/10.2307/2006993)
 - **[SOTA]** T. Ekholm, B. White, D. Wienholtz. *Embeddedness of minimal surfaces with total boundary curvature at most $4\pi$.* Annals of Mathematics **155** (2002), 209–234.
-- **[SOTA]** B. Coskunuzer. *Generic uniqueness of area minimizing disks for extreme curves.* American Journal of Mathematics **132** (2010), 1091–1104.
+- **[SOTA]** B. Coskunuzer. *Generic uniqueness of area minimizing disks for extreme curves.* American Journal of Mathematics **132** (2010), 1091–1104. [DOI](https://doi.org/10.1353/ajm.0.0129)
 - **[Embeddedness]** W. Meeks III, S.-T. Yau. *The classical Plateau problem and the topological structure of three-dimensional manifolds.* Topology **21** (1982), 409–442.
 - **[Transversality]** B. White. *The space of minimal submanifolds for varying Riemannian metrics.* Indiana University Mathematics Journal **40** (1991), 161–200.
 - **[Survey]** J. C. C. Nitsche. *Lectures on Minimal Surfaces, Vol. 1.* Cambridge University Press, 1989.
-- **[Survey]** U. Dierkes, S. Hildebrandt, F. Sauvigny. *Minimal Surfaces.* Grundlehren 339, Springer, 2nd ed., 2010.
+- **[Survey]** U. Dierkes, S. Hildebrandt, F. Sauvigny. *Minimal Surfaces.* Grundlehren 339, Springer, 2nd ed., 2010. [DOI](https://doi.org/10.1007/978-3-642-11698-8)
 - **[Survey]** U. Dierkes, S. Hildebrandt, A. J. Tromba. *Global Analysis of Minimal Surfaces.* Grundlehren 341, Springer, 2010.
 - **[Survey]** M. Struwe. *Plateau's Problem and the Calculus of Variations.* Mathematical Notes 35, Princeton University Press, 1988.
+- **[SOTA]** Giovanni Bellettini, Roberta Marziani, Riccardo Scala. *A non-parametric Plateau problem with partial free boundary.* 2024. — [DOI](https://doi.org/10.5802/jep.273)
 
 ## 10. Worked Example / Concrete Special Case
 

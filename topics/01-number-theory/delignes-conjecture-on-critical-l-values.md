@@ -4,10 +4,11 @@ title: "Deligne's Conjecture on Critical L-Values"
 topic: 01-number-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Deligne's Conjecture on Critical L-Values
@@ -81,13 +82,15 @@ with $P_{\mathrm{aut}}$ an automorphic period (Whittaker, Petersson, or arithmet
 
 Crossing step (2) means proving that the ratio of two transcendental quantities defined by entirely different constructions (an $L^2$-norm vs. a Betti–de Rham determinant) is algebraic — currently only accessible by exhibiting both inside the same cohomology of the same variety.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Period relations for $\mathrm{GL}_n$ over CM fields.** Continuation of the Grobner–Harris–Lin program: factorizing Whittaker periods into products of "motivic-type" periods $p^{(s)}(\pi)$ via the refined Gan–Gross–Prasad conjecture (Grobner–Lin, *Amer. J. Math.* 143 (2021)). Recent work extends this to non-conjugate-self-dual $\pi$ *(frontier — verify)*.
 - **Eisenstein cohomology.** The Harder–Raghuram machine (Bonn, IISER Pune) is being pushed from ratios to individual values and to $\mathrm{GL}_n \times \mathrm{GL}_m$ with $m < n-1$.
 - **Unitary-group branching and theta correspondence.** Harris, Ichino, Beuzart-Plessis and collaborators use branching-law period identities to compute critical values of standard $L$-functions on unitary groups.
 - **$p$-adic and Iwasawa side.** Constructions of $p$-adic $L$-functions (Panchishkin-type interpolation) supply strong indirect evidence: every interpolated value must be algebraic after dividing by the conjectured period.
 - **Bloch–Kato refinement.** Groups at Regensburg, Münster and Cambridge work on Tamagawa-number formulas that imply Deligne's statement as a corollary in Rankin–Selberg and Hilbert-modular settings.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Li et al. (2024) on *Period relations for Rankin–Selberg convolutions for {\mathrm {GL}}(n)\times {\mathrm {GL}}(n-1)* ([DOI](https://doi.org/10.1112/s0010437x24007280)).
 
 ## 8. Future Work
 
@@ -99,21 +102,22 @@ Crossing step (2) means proving that the ratio of two transcendental quantities 
 
 ## 9. Key References
 
-- **[Foundational]** P. Deligne. *Valeurs de fonctions $L$ et périodes d'intégrales.* In *Automorphic Forms, Representations and L-functions*, Proc. Sympos. Pure Math. 33, Part 2, AMS, 1979, pp. 313–346.
-- **[Foundational]** G. Shimura. *The special values of the zeta functions associated with cusp forms.* Comm. Pure Appl. Math. 29 (1976), 783–804.
-- **[Foundational]** G. Shimura. *On the periods of modular forms.* Math. Ann. 229 (1977), 211–221.
+- **[Foundational]** P. Deligne. *Valeurs de fonctions $L$ et périodes d'intégrales.* In *Automorphic Forms, Representations and L-functions*, Proc. Sympos. Pure Math. 33, Part 2, AMS, 1979, pp. 313–346. [DOI](https://doi.org/10.1090/pspum/033.2/546622)
+- **[Foundational]** G. Shimura. *The special values of the zeta functions associated with cusp forms.* Comm. Pure Appl. Math. 29 (1976), 783–804. [DOI](https://doi.org/10.1002/cpa.3160290618)
+- **[Foundational]** G. Shimura. *On the periods of modular forms.* Math. Ann. 229 (1977), 211–221. [DOI](https://doi.org/10.1007/bf01391466)
 - **[Major case]** D. Blasius. *On the critical values of Hecke L-series.* Annals of Mathematics (2) 124 (1986), 23–63.
 - **[Related]** G. Anderson. *Cyclotomy and an extension of the Taniyama group.* Compositio Mathematica 57 (1986), 153–217.
 - **[SOTA]** G. Harder, A. Raghuram. *Eisenstein Cohomology for $\mathrm{GL}_N$ and the Special Values of Rankin–Selberg L-Functions.* Annals of Mathematics Studies 203, Princeton University Press, 2020.
-- **[SOTA]** H. Grobner, M. Harris. *Whittaker periods, motivic periods, and special values of tensor product L-functions.* Journal of the Institute of Mathematics of Jussieu 15 (2016), 711–769.
+- **[SOTA]** H. Grobner, M. Harris. *Whittaker periods, motivic periods, and special values of tensor product L-functions.* Journal of the Institute of Mathematics of Jussieu 15 (2016), 711–769. [DOI](https://doi.org/10.1017/s1474748014000462)
 - **[SOTA]** H. Grobner, J. Lin. *Special values of L-functions and the refined Gan–Gross–Prasad conjecture.* American Journal of Mathematics 143 (2021), 859–937.
-- **[Structural]** M. Harris. *L-functions and periods of polarized regular motives.* J. reine angew. Math. (Crelle) 483 (1997), 75–161.
+- **[Structural]** M. Harris. *L-functions and periods of polarized regular motives.* J. reine angew. Math. (Crelle) 483 (1997), 75–161. [DOI](https://doi.org/10.1515/crll.1997.483.75)
 - **[Refinement]** S. Bloch, K. Kato. *L-functions and Tamagawa numbers of motives.* In *The Grothendieck Festschrift I*, Birkhäuser, 1990, pp. 333–400.
-- **[Refinement]** A. Beilinson. *Higher regulators and values of L-functions.* J. Soviet Math. 30 (1985), 2036–2070.
+- **[Refinement]** A. Beilinson. *Higher regulators and values of L-functions.* J. Soviet Math. 30 (1985), 2036–2070. [DOI](https://doi.org/10.1007/bf02105861)
 - **[Survey]** M. Rapoport, N. Schappacher, P. Schneider (eds.). *Beilinson's Conjectures on Special Values of L-Functions.* Perspectives in Mathematics 4, Academic Press, 1988.
 - **[Survey/Periods]** H. Yoshida. *Absolute CM-Periods.* Mathematical Surveys and Monographs 106, AMS, 2003.
-- **[Case]** J. Sturm. *Special values of zeta functions, and Eisenstein series of half integral weight.* Amer. J. Math. 102 (1980), 219–240.
-- **[Background]** L. Washington. *Introduction to Cyclotomic Fields.* 2nd ed., Graduate Texts in Mathematics 83, Springer, 1997.
+- **[Case]** J. Sturm. *Special values of zeta functions, and Eisenstein series of half integral weight.* Amer. J. Math. 102 (1980), 219–240. [DOI](https://doi.org/10.2307/2374237)
+- **[Background]** L. Washington. *Introduction to Cyclotomic Fields.* 2nd ed., Graduate Texts in Mathematics 83, Springer, 1997. [DOI](https://doi.org/10.1007/978-1-4612-1934-7)
+- **[SOTA]** Jian-Shu Li, Dongwen Liu, Binyong Sun. *Period relations for Rankin–Selberg convolutions for {\mathrm {GL}}(n)\times {\mathrm {GL}}(n-1).* 2024. — [DOI](https://doi.org/10.1112/s0010437x24007280)
 
 ## 10. Worked Example / Concrete Special Case
 

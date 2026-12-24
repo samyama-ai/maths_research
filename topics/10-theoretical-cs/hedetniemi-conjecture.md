@@ -4,10 +4,11 @@ title: "Hedetniemi Conjecture"
 topic: 10-theoretical-cs
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hedetniemi Conjecture
@@ -99,13 +100,15 @@ Unproven, and the exact frontier:
 1. **The window $5\le n\le 13$.** Is $f(5)=5$, i.e. is $K_4$ multiplicative? Crossing this needs either a structural theory of $5$-critical graphs under products (extending El-Zahar–Sauer) or a counterexample construction whose overhead is $O(1)$ rather than requiring girth-driven blowup.
 2. **Boundedness.** Poljak–Rödl: either $f\le 4$ everywhere or $f\to\infty$. Since $f(4)=4$, the live question is whether $f$ is bounded by a constant (necessarily $\le 4$ in the strong dichotomy sense, hence essentially whether $f(n)\le 4$ for large $n$) or grows. He–Wigderson shows $f(n)=O(n)$ with constant $<1$; no super-constant lower bound beyond $f(n)\ge 4$ is known. **The gap is between the lower bound $4$ and the upper bound $(\tfrac12+o(1))n$ — a constant versus a linear function.**
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Shrinking $n$.** Tardif (Royal Military College of Canada) and Zhu (Zhejiang Normal University) continue the descent from $14$ toward $5$; the bottleneck is the girth requirement in the wide-graph input.
 - **Simplified proofs.** Wrochna's *Smaller counterexamples to Hedetniemi's conjecture* (arXiv, 2020) reworks Shitov's argument through fractional/topological covering language and reduces the parameters *(frontier — verify the precise chromatic numbers claimed)*.
 - **The Poljak–Rödl function.** He (Stanford/Caltech circle) and Wigderson: whether $f(n)=\Omega(n)$ or $f$ is bounded; current belief among specialists is split, with recent evidence leaning toward $f$ unbounded but sublinear behaviour not excluded.
 - **Kneser-graph inputs.** Stahl's conjecture on multichromatic numbers of Kneser graphs enters through Tardif–Zhu; progress on Stahl mechanically improves the counterexample parameters.
 - **Constraint-satisfaction angle.** Multiplicativity of general targets $K$ links to the algebraic CSP dichotomy programme (Hell–Nešetřil, Barto–Kozik school in Prague/Kraków); multiplicativity of $K$ is a statement about $\mathrm{Hom}(-,K)$ preserving products.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zhu (2025) on *A survey on Hedetniemi’s conjecture* ([DOI](https://doi.org/10.1016/j.cosrev.2025.100794)).
 
 ## 8. Future Work
 
@@ -117,19 +120,20 @@ Unproven, and the exact frontier:
 
 ## 9. Key References
 
-- **[Foundational]** Hedetniemi, S. T. *Homomorphisms of graphs and automata.* University of Michigan Technical Report 03105-44-T, 1966.
+- **[Foundational]** Hedetniemi, S. T. *Homomorphisms of graphs and automata.* University of Michigan Technical Report 03105-44-T, 1966. [DOI](https://doi.org/10.7302/14840)
 - **[Foundational]** El-Zahar, M., Sauer, N. *The chromatic number of the product of two 4-chromatic graphs is 4.* Combinatorica **5** (1985), 121–126.
 - **[Foundational]** Poljak, S., Rödl, V. *On the arc-chromatic number of a digraph.* Journal of Combinatorial Theory, Series B **31** (1981), 190–198.
 - **[SOTA]** Shitov, Y. *Counterexamples to Hedetniemi's conjecture.* Annals of Mathematics **190** (2019), no. 2, 663–667.
 - **[SOTA]** He, X., Wigderson, Y. *Hedetniemi's conjecture is asymptotically false.* Journal of Combinatorial Theory, Series B **146** (2021), 485–494.
-- **[SOTA]** Zhu, X. *Relatively small counterexamples to Hedetniemi's conjecture.* Journal of Combinatorial Theory, Series B **146** (2021), 141–150.
-- **[SOTA]** Tardif, C. *The chromatic number of the product of 14-chromatic graphs can be 13.* Combinatorica **42** (2022).
+- **[SOTA]** Zhu, X. *Relatively small counterexamples to Hedetniemi's conjecture.* Journal of Combinatorial Theory, Series B **146** (2021), 141–150. [DOI](https://doi.org/10.1016/j.jctb.2020.09.005)
+- **[SOTA]** Tardif, C. *The chromatic number of the product of 14-chromatic graphs can be 13.* Combinatorica **42** (2022). [DOI](https://doi.org/10.1007/s00493-021-4781-5)
 - **[Recent]** Tardif, C., Zhu, X. *A note on Hedetniemi's conjecture, Stahl's conjecture and the Poljak–Rödl function.* Electronic Journal of Combinatorics **26** (2019), \#P4.32.
-- **[Recent]** Zhu, X. *The fractional version of Hedetniemi's conjecture is true.* European Journal of Combinatorics **32** (2011), 1168–1175.
+- **[Recent]** Zhu, X. *The fractional version of Hedetniemi's conjecture is true.* European Journal of Combinatorics **32** (2011), 1168–1175. [DOI](https://doi.org/10.1016/j.ejc.2011.03.004)
 - **[Survey]** Zhu, X. *A survey on Hedetniemi's conjecture.* Taiwanese Journal of Mathematics **2** (1998), 1–24.
 - **[Survey]** Sauer, N. *Hedetniemi's conjecture — a survey.* Discrete Mathematics **229** (2001), 261–292.
 - **[Survey]** Tardif, C. *Hedetniemi's conjecture, 40 years later.* Graph Theory Notes of New York **54** (2008), 46–57.
-- **[Book]** Hell, P., Nešetřil, J. *Graphs and Homomorphisms.* Oxford University Press, 2004.
+- **[Book]** Hell, P., Nešetřil, J. *Graphs and Homomorphisms.* Oxford University Press, 2004. [DOI](https://doi.org/10.1093/acprof:oso/9780198528173.001.0001)
+- **[SOTA]** Xuding Zhu. *A survey on Hedetniemi’s conjecture.* 2025. — [DOI](https://doi.org/10.1016/j.cosrev.2025.100794)
 
 ## 10. Worked Example / Concrete Special Case
 

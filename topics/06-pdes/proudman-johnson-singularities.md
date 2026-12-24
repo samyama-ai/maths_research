@@ -4,10 +4,11 @@ title: "Proudman-Johnson Equation Singularities"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Proudman–Johnson Equation Singularities
@@ -87,12 +88,14 @@ coupled to all other characteristics only through $I(t)$. A short computation gi
 
 Proven behaviour is confined to the exactly solvable coefficients ($a=-3,-2,-1$), to small data, and to $a$-windows for which a monotone quantity or maximum principle happens to close. The general statement of Section 1 asks for the entire $(a,\nu)$ plane. The exact step to be crossed is a two-sided control of the nonlocal quantity $I(t)$ in terms of the local peak $\|v(t)\|_{L^\infty}$: a lower bound of the form $I(t)\le (1-\epsilon)\|v(t)\|_{L^\infty}^2$ propagated in time would convert the Riccati ODE into a genuine blow-up proof; an upper bound of the reverse type would give global regularity. No mechanism currently produces either bound for $a\notin\{-3,-2,-1\}$, because both require quantitative control on how the characteristic map concentrates mass near the extremum of $v_0$ — precisely the information that Sarria–Saxton's representation formula supplies for $\nu=0$ but that no known formula supplies once $\nu>0$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Transfer from the De Gregorio/CLM family.** The same $L^\infty$-critical Riccati-plus-nonlocal structure was cracked for the 1D models of 3D Euler: Elgindi and Jeong on the effect of advection versus stretching, and Chen–Hou–Huang's computer-assisted stability analysis of self-similar profiles. Groups in Princeton/NYU, Caltech and Duke are adapting the modulation + computer-assisted spectral-gap method to the Proudman–Johnson family *(frontier — verify)*.
 - **Computer-assisted proofs of self-similar profiles.** Rigorous interval-arithmetic enclosures of a stationary profile of the renormalized equation, plus a spectral-gap certificate, would settle blow-up for individual $a$ values. This is the most likely near-term route to a first unconditional blow-up theorem at $a>0$ with $\nu>0$ *(frontier — verify)*.
 - **Japanese school (Kyoto/Gakushuin).** Continued numerical bifurcation analysis of steady and time-periodic states of the viscous problem as $a$ varies, mapping the boundary of the global-existence region.
 - **Weak/continuation theory.** Extension of the Hunter–Saxton conservative/dissipative weak-solution framework to other $a$, to make "what happens after $T$" a well-posed question.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Collot et al. (2026) on *Stable Self-similar Singularity Formation for Infinite Energy Solutions of the Incompressible Porous Medium Equations* ([DOI](https://doi.org/10.1007/s00220-026-05688-0)).
 
 ## 8. Future Work
 
@@ -105,18 +108,19 @@ Proven behaviour is confined to the exactly solvable coefficients ($a=-3,-2,-1$)
 ## 9. Key References
 
 - **[Foundational]** I. Proudman, K. Johnson. *Boundary-layer growth near a rear stagnation point.* Journal of Fluid Mechanics **12** (1962), 161–168.
-- **[Foundational]** S. Childress, G. R. Ierley, E. A. Spiegel, W. R. Young. *Blow-up of unsteady two-dimensional Euler and Navier–Stokes solutions having stagnation-point form.* Journal of Fluid Mechanics **203** (1989), 1–22.
-- **[Foundational]** H. Okamoto, J. Zhu. *Some similarity solutions of the Navier–Stokes equations and related topics.* Taiwanese Journal of Mathematics **4** (2000), 65–103.
-- **[SOTA]** X. Chen, H. Okamoto. *Global existence of solutions to the Proudman–Johnson equation.* Proceedings of the Japan Academy, Series A **76** (2000), 149–152.
-- **[SOTA]** X. Chen, H. Okamoto. *Global existence of solutions to the generalized Proudman–Johnson equation.* Proceedings of the Japan Academy, Series A **78** (2002), 136–139.
-- **[Survey]** H. Okamoto, T. Sakajo, M. Wunsch. *On a generalization of the Constantin–Lax–Majda equation.* Nonlinearity **21** (2008), 2447–2461.
-- **[SOTA]** H. Okamoto. *Well-posedness of the generalized Proudman–Johnson equation without viscosity.* Journal of Mathematical Fluid Mechanics **11** (2009), 46–59.
-- **[SOTA]** A. Constantin, M. Wunsch. *On the inviscid Proudman–Johnson equation.* Proceedings of the Japan Academy, Series A **85** (2009), 81–83.
-- **[SOTA]** M. Wunsch. *The generalized Proudman–Johnson equation revisited.* Journal of Mathematical Fluid Mechanics **13** (2011), 147–154.
-- **[SOTA / Recent]** A. Sarria, R. Saxton. *Blow-up of solutions to the generalized inviscid Proudman–Johnson equation.* Journal of Mathematical Fluid Mechanics **15** (2013), 493–523.
-- **[SOTA / Recent]** A. Sarria, R. Saxton. *The role of initial curvature in solutions to the generalized inviscid Proudman–Johnson equation.* Quarterly of Applied Mathematics **73** (2015), 55–91.
-- **[Related]** J. K. Hunter, R. Saxton. *Dynamics of director fields.* SIAM Journal on Applied Mathematics **51** (1991), 1498–1521.
-- **[Related]** T. Y. Hou, J. Chen, D. Huang. *Asymptotically self-similar blowup of the Hou–Luo model for the 3D Euler equations.* Annals of PDE / arXiv preprint series, 2021–2022.
+- **[Foundational]** S. Childress, G. R. Ierley, E. A. Spiegel, W. R. Young. *Blow-up of unsteady two-dimensional Euler and Navier–Stokes solutions having stagnation-point form.* Journal of Fluid Mechanics **203** (1989), 1–22. [DOI](https://doi.org/10.1017/s0022112089001357)
+- **[Foundational]** H. Okamoto, J. Zhu. *Some similarity solutions of the Navier–Stokes equations and related topics.* Taiwanese Journal of Mathematics **4** (2000), 65–103. [DOI](https://doi.org/10.11650/twjm/1500407199)
+- **[SOTA]** X. Chen, H. Okamoto. *Global existence of solutions to the Proudman–Johnson equation.* Proceedings of the Japan Academy, Series A **76** (2000), 149–152. [DOI](https://doi.org/10.3792/pjaa.76.149)
+- **[SOTA]** X. Chen, H. Okamoto. *Global existence of solutions to the generalized Proudman–Johnson equation.* Proceedings of the Japan Academy, Series A **78** (2002), 136–139. [DOI](https://doi.org/10.3792/pjaa.78.136)
+- **[Survey]** H. Okamoto, T. Sakajo, M. Wunsch. *On a generalization of the Constantin–Lax–Majda equation.* Nonlinearity **21** (2008), 2447–2461. [DOI](https://doi.org/10.1088/0951-7715/21/10/013)
+- **[SOTA]** H. Okamoto. *Well-posedness of the generalized Proudman–Johnson equation without viscosity.* Journal of Mathematical Fluid Mechanics **11** (2009), 46–59. [DOI](https://doi.org/10.1007/s00021-007-0247-9)
+- **[SOTA]** A. Constantin, M. Wunsch. *On the inviscid Proudman–Johnson equation.* Proceedings of the Japan Academy, Series A **85** (2009), 81–83. [DOI](https://doi.org/10.3792/pjaa.85.81)
+- **[SOTA]** M. Wunsch. *The generalized Proudman–Johnson equation revisited.* Journal of Mathematical Fluid Mechanics **13** (2011), 147–154. [DOI](https://doi.org/10.1007/s00021-009-0004-3)
+- **[SOTA / Recent]** A. Sarria, R. Saxton. *Blow-up of solutions to the generalized inviscid Proudman–Johnson equation.* Journal of Mathematical Fluid Mechanics **15** (2013), 493–523. [DOI](https://doi.org/10.1007/s00021-012-0126-x)
+- **[SOTA / Recent]** A. Sarria, R. Saxton. *The role of initial curvature in solutions to the generalized inviscid Proudman–Johnson equation.* Quarterly of Applied Mathematics **73** (2015), 55–91. [DOI](https://doi.org/10.1090/s0033-569x-2015-01378-3)
+- **[Related]** J. K. Hunter, R. Saxton. *Dynamics of director fields.* SIAM Journal on Applied Mathematics **51** (1991), 1498–1521. [DOI](https://doi.org/10.1137/0151075)
+- **[Related]** T. Y. Hou, J. Chen, D. Huang. *Asymptotically self-similar blowup of the Hou–Luo model for the 3D Euler equations.* Annals of PDE / arXiv preprint series, 2021–2022. [DOI](https://doi.org/10.1007/s40818-022-00140-7)
+- **[SOTA]** Charles Collot, Christophe Prange, Jin Tan. *Stable Self-similar Singularity Formation for Infinite Energy Solutions of the Incompressible Porous Medium Equations.* 2026. — [DOI](https://doi.org/10.1007/s00220-026-05688-0)
 
 ## 10. Worked Example / Concrete Special Case
 

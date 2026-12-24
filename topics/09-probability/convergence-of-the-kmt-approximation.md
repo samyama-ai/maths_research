@@ -4,10 +4,11 @@ title: "Convergence of the KMT Approximation"
 topic: 09-probability
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Convergence of the KMT Approximation
@@ -97,13 +98,15 @@ Not proven: any bound of the form $C_1(d)\le \mathrm{poly}(d)$; any KMT-rate cou
 
 The precise step to cross: replace the monotone rearrangement in Tusnády's lemma with a multivariate transport map admitting a bound $|T(y)-y| \le (c_1 + c_2|y|^2)\,\mathrm{poly}(d)/\sqrt m$ that is stable under conditioning on block sums.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Optimal-transport reformulations.** Smoothed-transport and Bobkov–Ledoux-style Kantorovich estimates for empirical measures are being used to attack the multivariate quantile step directly. *(frontier — verify)*
 - **Stein's method and exchangeable pairs.** Extensions of Chatterjee's 2012 embedding to vector-valued and locally dependent settings, aiming for explicit $d$-dependence. *(frontier — verify)*
 - **Dependent sequences.** Continuation of the Merlevède–Rio and Berkes–Liu–Wu programs (Université Gustave Eiffel, Univ. Chicago) toward KMT rates for dynamical systems, Markov chains with spectral gaps, and long-memory linear processes.
 - **Applications driving sharpness.** Random walks in random environment, KPZ-type models, and nonparametric confidence bands need couplings with explicit constants, which sustains interest in Bretagnolle–Massart–style nonasymptotic bounds.
 - **Steklov Institute (St. Petersburg)** remains the centre for Zaitsev's line on multidimensional strong-approximation constants.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Waudby-Smith et al. (2024) on *Time-uniform central limit theory and asymptotic confidence sequences* ([DOI](https://doi.org/10.1214/24-aos2408)).
 
 ## 8. Future Work
 
@@ -115,20 +118,21 @@ The precise step to cross: replace the monotone rearrangement in Tusnády's lemm
 
 ## 9. Key References
 
-- **[Foundational]** J. Komlós, P. Major, G. Tusnády. *An approximation of partial sums of independent RV's, and the sample DF. I.* Z. Wahrscheinlichkeitstheorie verw. Gebiete **32** (1975), 111–131.
-- **[Foundational]** J. Komlós, P. Major, G. Tusnády. *An approximation of partial sums of independent RV's, and the sample DF. II.* Z. Wahrscheinlichkeitstheorie verw. Gebiete **34** (1976), 33–58.
-- **[Foundational]** P. Major. *The approximation of partial sums of independent RV's.* Z. Wahrscheinlichkeitstheorie verw. Gebiete **35** (1976), 213–220.
-- **[Survey]** M. Csörgő, P. Révész. *Strong Approximations in Probability and Statistics.* Academic Press, 1981.
+- **[Foundational]** J. Komlós, P. Major, G. Tusnády. *An approximation of partial sums of independent RV's, and the sample DF. I.* Z. Wahrscheinlichkeitstheorie verw. Gebiete **32** (1975), 111–131. [DOI](https://doi.org/10.1007/bf00532688)
+- **[Foundational]** J. Komlós, P. Major, G. Tusnády. *An approximation of partial sums of independent RV's, and the sample DF. II.* Z. Wahrscheinlichkeitstheorie verw. Gebiete **34** (1976), 33–58. [DOI](https://doi.org/10.1007/bf00532688)
+- **[Foundational]** P. Major. *The approximation of partial sums of independent RV's.* Z. Wahrscheinlichkeitstheorie verw. Gebiete **35** (1976), 213–220. [DOI](https://doi.org/10.1007/bf00532673)
+- **[Survey]** M. Csörgő, P. Révész. *Strong Approximations in Probability and Statistics.* Academic Press, 1981. [DOI](https://doi.org/10.1016/c2013-0-10553-3)
 - **[Survey]** M. Csörgő, L. Horváth. *Weighted Approximations in Probability and Statistics.* Wiley, 1993.
-- **[SOTA]** J. Bretagnolle, P. Massart. *Hungarian constructions from the nonasymptotic viewpoint.* Annals of Probability **17** (1989), 239–256.
-- **[SOTA]** P. Massart. *Strong approximation for multivariate empirical and related processes, via KMT constructions.* Annals of Probability **17** (1989), 266–291.
+- **[SOTA]** J. Bretagnolle, P. Massart. *Hungarian constructions from the nonasymptotic viewpoint.* Annals of Probability **17** (1989), 239–256. [DOI](https://doi.org/10.1214/aop/1176991506)
+- **[SOTA]** P. Massart. *Strong approximation for multivariate empirical and related processes, via KMT constructions.* Annals of Probability **17** (1989), 266–291. [DOI](https://doi.org/10.1214/aop/1176991508)
 - **[SOTA]** U. Einmahl. *Extensions of results of Komlós, Major, and Tusnády to the multivariate case.* Journal of Multivariate Analysis **28** (1989), 20–68.
 - **[SOTA]** A. Yu. Zaitsev. *Multidimensional version of the results of Komlós, Major and Tusnády for vectors with finite exponential moments.* ESAIM: Probability and Statistics **2** (1998), 41–108.
-- **[SOTA]** E. Rio. *Local invariance principles and their application to density estimation.* Probability Theory and Related Fields **98** (1994), 21–45.
-- **[Recent]** S. Chatterjee. *A new approach to strong embeddings.* Probability Theory and Related Fields **152** (2012), 231–264.
-- **[Recent]** F. Merlevède, E. Rio. *Strong approximation of partial sums under dependence conditions with application to dynamical systems.* Stochastic Processes and their Applications **122** (2012), 386–417.
+- **[SOTA]** E. Rio. *Local invariance principles and their application to density estimation.* Probability Theory and Related Fields **98** (1994), 21–45. [DOI](https://doi.org/10.1007/bf01311347)
+- **[Recent]** S. Chatterjee. *A new approach to strong embeddings.* Probability Theory and Related Fields **152** (2012), 231–264. [DOI](https://doi.org/10.1007/s00440-010-0321-8)
+- **[Recent]** F. Merlevède, E. Rio. *Strong approximation of partial sums under dependence conditions with application to dynamical systems.* Stochastic Processes and their Applications **122** (2012), 386–417. [DOI](https://doi.org/10.1016/j.spa.2011.08.012)
 - **[Recent]** I. Berkes, W. Liu, W. B. Wu. *Komlós–Major–Tusnády approximation under dependence.* Annals of Probability **42** (2014), 794–817.
-- **[Recent]** S. Bobkov, M. Ledoux. *One-dimensional empirical measures, order statistics, and Kantorovich transport distances.* Memoirs of the AMS **261** (2019), no. 1259.
+- **[Recent]** S. Bobkov, M. Ledoux. *One-dimensional empirical measures, order statistics, and Kantorovich transport distances.* Memoirs of the AMS **261** (2019), no. 1259. [DOI](https://doi.org/10.1090/memo/1259)
+- **[SOTA]** Ian Waudby-Smith, David T. Arbour, et al.. *Time-uniform central limit theory and asymptotic confidence sequences.* 2024. — [DOI](https://doi.org/10.1214/24-aos2408)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Wilkie's Problem on Models of Bounded Arithmetic and Factoring"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Wilkie's Problem on Models of Bounded Arithmetic and Factoring
@@ -78,13 +79,15 @@ Proven: $I\Delta_0 \vdash$ "every $x>1$ has a prime divisor"; $S^2_2 \vdash \mat
 
 The precise barrier is the **quantifier complexity of the induction formula**. One must either (i) replace $\Pi^b_2$-LIND on $\Theta(i)$ by a $\Sigma^b_1$-LIND argument — which by witnessing *is* a polynomial-time factoring algorithm — or (ii) construct $M \models S^1_2$ and $a \in M$ with no coded factorization, which requires showing that no polynomial-time function is provably a factoring algorithm, an unconditional statement currently out of reach.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Prague school** (Krajíček, Pudlák, Jeřábek, Thapen; Czech Academy of Sciences and Charles University): forcing with random variables, and the classification of $\forall\Sigma^b_1$ consequences of weak theories by $\mathrm{TFNP}$ subclasses. The factoring sentence is a benchmark in this classification.
 - **TFNP–proof-complexity correspondence** (Göös, Kamath, Robere, Sokolov and collaborators; Buss and students at UCSD): each $\mathrm{TFNP}$ subclass is matched to a proof system, so locating factoring precisely inside $\mathrm{PPA}\cap\mathrm{PPP}$ localizes which theory proves $\mathrm{FACT}$. *(frontier — verify)*
 - **Warsaw group** (Kołodziejczyk, Nguyen and collaborators): conservativity and model-theoretic separations for $S^i_2/T^i_2$, plus the formalization strength of elementary number theory in $I\Delta_0+\Omega_1$.
 - **Meta-complexity and unprovability** (Oliveira, Santhanam, Li): unprovability of complexity lower bounds in bounded arithmetic; the same technology is being probed for unprovability of algorithmic *upper* bounds such as $\mathrm{FACT}$. *(frontier — verify)*
 - **Formalizing AKS.** Ongoing effort to show $\mathrm{PV}_1$ or $S^1_2 + \mathrm{dWPHP}$ proves the AKS primality criterion correct, which would remove the Pratt-certificate circularity. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2024) on *Reverse Mathematics of Complexity Lower Bounds* ([DOI](https://doi.org/10.1137/24m1717865)); and Li et al. (2026) on *Finding Bugs in Short Proofs: The Metamathematics of Resolution Lower Bounds* ([DOI](https://doi.org/10.1145/3798129.3800793)).
 
 ## 8. Future Work
 
@@ -97,20 +100,22 @@ The precise barrier is the **quantifier complexity of the induction formula**. O
 ## 9. Key References
 
 - **[Foundational]** S. R. Buss. *Bounded Arithmetic.* Bibliopolis, Naples, 1986.
-- **[Foundational]** J. B. Paris, A. J. Wilkie, A. R. Woods. *Provability of the pigeonhole principle and the existence of infinitely many primes.* The Journal of Symbolic Logic, 53(4):1235–1244, 1988.
+- **[Foundational]** J. B. Paris, A. J. Wilkie, A. R. Woods. *Provability of the pigeonhole principle and the existence of infinitely many primes.* The Journal of Symbolic Logic, 53(4):1235–1244, 1988. [DOI](https://doi.org/10.2307/2274618)
 - **[Foundational]** A. R. Woods. *Some problems in logic and number theory, and their connections.* PhD thesis, University of Manchester, 1981.
-- **[Monograph]** J. Krajíček. *Bounded Arithmetic, Propositional Logic, and Complexity Theory.* Cambridge University Press, 1995.
-- **[Monograph]** J. Krajíček. *Proof Complexity.* Cambridge University Press, 2019.
-- **[Monograph]** S. A. Cook, P. Nguyen. *Logical Foundations of Proof Complexity.* Cambridge University Press, 2010.
-- **[SOTA / Recent]** E. Jeřábek. *Integer factoring and modular square roots.* Journal of Computer and System Sciences, 82(2):380–394, 2016.
-- **[SOTA]** E. Jeřábek. *Dual weak pigeonhole principle, Boolean complexity, and derandomization.* Annals of Pure and Applied Logic, 129(1–3):1–37, 2004.
+- **[Monograph]** J. Krajíček. *Bounded Arithmetic, Propositional Logic, and Complexity Theory.* Cambridge University Press, 1995. [DOI](https://doi.org/10.1017/cbo9780511529948)
+- **[Monograph]** J. Krajíček. *Proof Complexity.* Cambridge University Press, 2019. [DOI](https://doi.org/10.1017/9781108242066)
+- **[Monograph]** S. A. Cook, P. Nguyen. *Logical Foundations of Proof Complexity.* Cambridge University Press, 2010. [DOI](https://doi.org/10.1017/cbo9780511676277)
+- **[SOTA / Recent]** E. Jeřábek. *Integer factoring and modular square roots.* Journal of Computer and System Sciences, 82(2):380–394, 2016. [DOI](https://doi.org/10.1016/j.jcss.2015.08.001)
+- **[SOTA]** E. Jeřábek. *Dual weak pigeonhole principle, Boolean complexity, and derandomization.* Annals of Pure and Applied Logic, 129(1–3):1–37, 2004. [DOI](https://doi.org/10.1016/j.apal.2003.12.003)
 - **[SOTA]** J. Krajíček, P. Pudlák. *Some consequences of cryptographical conjectures for $S^1_2$ and EF.* Information and Computation, 140(1):82–94, 1998.
-- **[Related]** S. R. Buss, J. Krajíček. *An application of Boolean complexity to separation problems in bounded arithmetic.* Proceedings of the London Mathematical Society, 69(3):1–21, 1994.
+- **[Related]** S. R. Buss, J. Krajíček. *An application of Boolean complexity to separation problems in bounded arithmetic.* Proceedings of the London Mathematical Society, 69(3):1–21, 1994. [DOI](https://doi.org/10.1112/plms/s3-69.1.1)
 - **[Related]** P. D'Aquino. *Local behaviour of Chebyshev's theorem in models of $I\Delta_0$.* The Journal of Symbolic Logic, 57(1):12–27, 1992.
 - **[Related]** C. Cornaros, C. Dimitracopoulos. *The prime number theorem and fragments of PA.* Archive for Mathematical Logic, 33(4):265–281, 1994.
-- **[Related]** A. Berarducci, B. Intrigila. *Combinatorial principles in elementary number theory.* Annals of Pure and Applied Logic, 55(1):35–50, 1991.
-- **[Survey]** P. Clote, J. Krajíček (eds.). *Arithmetic, Proof Theory, and Computational Complexity.* Oxford University Press, 1993.
-- **[Related]** M. Agrawal, N. Kayal, N. Saxena. *PRIMES is in P.* Annals of Mathematics, 160(2):781–793, 2004.
+- **[Related]** A. Berarducci, B. Intrigila. *Combinatorial principles in elementary number theory.* Annals of Pure and Applied Logic, 55(1):35–50, 1991. [DOI](https://doi.org/10.1016/0168-0072(91)90096-5)
+- **[Survey]** P. Clote, J. Krajíček (eds.). *Arithmetic, Proof Theory, and Computational Complexity.* Oxford University Press, 1993. [DOI](https://doi.org/10.1093/oso/9780198536901.001.0001)
+- **[Related]** M. Agrawal, N. Kayal, N. Saxena. *PRIMES is in P.* Annals of Mathematics, 160(2):781–793, 2004. [DOI](https://doi.org/10.4007/annals.2004.160.781)
+- **[SOTA]** Lijie Chen, Jiatu Li, Igor Carboni Oliveira. *Reverse Mathematics of Complexity Lower Bounds.* 2024. — [DOI](https://doi.org/10.1137/24m1717865)
+- **[SOTA]** Jiawei Li, Yuhao Li, Hanlin Ren. *Finding Bugs in Short Proofs: The Metamathematics of Resolution Lower Bounds.* 2026. — [DOI](https://doi.org/10.1145/3798129.3800793)
 
 ## 10. Worked Example / Concrete Special Case
 

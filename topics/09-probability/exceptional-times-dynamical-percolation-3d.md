@@ -4,10 +4,11 @@ title: "Exceptional Times for Dynamical Percolation in 3D"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Exceptional Times for Dynamical Percolation in 3D
@@ -95,12 +96,14 @@ $$\mathbb{P}\big[0 \leftrightarrow_{\omega_0} \partial B_R,\ 0 \leftrightarrow_{
 
 with $L(t)$ the dynamical length scale and $\tau_R$ the decorrelation time of the arm event, valid on $\mathbb{Z}^3$. Every known derivation of such a bound routes through the Fourier–Walsh spectrum or through a randomized algorithm; supplying either in 3D is the barrier. Even a soft, non-quantitative proof of $\mathcal{E}\neq\emptyset$ in 3D — with no dimension statement — would be a breakthrough, and it would presumably have to first prove $\theta(p_c)=0$ in $d=3$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Differential-inequality noise sensitivity.** Vanneuville's derivation of noise sensitivity for percolation from OSSS/differential inequalities rather than Fourier analysis is the most promising dimension-agnostic route; it currently yields sensitivity at scales too coarse for exceptional times *(frontier — verify quantitative reach in $d\ge3$)*.
 - **Decision-tree / OSSS technology** (Duminil-Copin, Raoufi, Tassion) proved sharpness of the phase transition in general settings; adapting the same randomized-algorithm inequality to *critical* 3D arm events is an active target (IHES / Geneva / Copenhagen groups).
 - **Continuity at $p_c$ in intermediate dimensions.** Work of Hutchcroft and collaborators on critical percolation without perturbative input (exponential-growth graphs, hierarchical models, long-range models) aims at the $3 \le d \le 10$ gap.
 - **Numerics.** High-precision Monte Carlo for 3D percolation ($p_c^{\text{bond}}(\mathbb{Z}^3) = 0.24881182(10)$, $\nu = 0.8774(13)$, $\beta = 0.4181(8)$) supports $\theta(p_c)=0$ and, through the heuristic below, $\dim_H \mathcal{E}\approx 0.58$. No direct simulation of the exceptional set in 3D has been published.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Ganguly et al. (2024) on *Stability and chaos in dynamical last passage percolation* ([DOI](https://doi.org/10.1090/cams/35)); and Hutchcroft (2024) on *The critical two-point function for long-range percolation on the hierarchical lattice* ([DOI](https://doi.org/10.1214/23-aap1982)).
 
 ## 8. Future Work
 
@@ -112,20 +115,22 @@ with $L(t)$ the dynamical length scale and $\tau_R$ the decorrelation time of th
 
 ## 9. Key References
 
-- **[Foundational]** O. Häggström, Y. Peres, J. Steif. *Dynamical percolation.* Annales de l'Institut Henri Poincaré, Probabilités et Statistiques 33 (1997), 497–528.
-- **[Foundational]** I. Benjamini, G. Kalai, O. Schramm. *Noise sensitivity of Boolean functions and applications to percolation.* Publications Mathématiques de l'IHÉS 90 (1999), 5–43.
-- **[SOTA]** O. Schramm, J. Steif. *Quantitative noise sensitivity and exceptional times for percolation.* Annals of Mathematics 171 (2010), 619–672.
-- **[SOTA]** C. Garban, G. Pete, O. Schramm. *The Fourier spectrum of critical percolation.* Acta Mathematica 205 (2010), 19–104.
-- **[SOTA]** A. Hammond, G. Pete, O. Schramm. *Local time on the exceptional set of dynamical percolation and the incipient infinite cluster.* Annals of Probability 43 (2015), 2949–3005.
-- **[High dimensions]** T. Hara, G. Slade. *Mean-field critical behaviour for percolation in high dimensions.* Communications in Mathematical Physics 128 (1990), 333–391.
+- **[Foundational]** O. Häggström, Y. Peres, J. Steif. *Dynamical percolation.* Annales de l'Institut Henri Poincaré, Probabilités et Statistiques 33 (1997), 497–528. [DOI](https://doi.org/10.1016/s0246-0203(97)80103-3)
+- **[Foundational]** I. Benjamini, G. Kalai, O. Schramm. *Noise sensitivity of Boolean functions and applications to percolation.* Publications Mathématiques de l'IHÉS 90 (1999), 5–43. [DOI](https://doi.org/10.1007/bf02698830)
+- **[SOTA]** O. Schramm, J. Steif. *Quantitative noise sensitivity and exceptional times for percolation.* Annals of Mathematics 171 (2010), 619–672. [DOI](https://doi.org/10.4007/annals.2010.171.619)
+- **[SOTA]** C. Garban, G. Pete, O. Schramm. *The Fourier spectrum of critical percolation.* Acta Mathematica 205 (2010), 19–104. [DOI](https://doi.org/10.1007/s11511-010-0051-x)
+- **[SOTA]** A. Hammond, G. Pete, O. Schramm. *Local time on the exceptional set of dynamical percolation and the incipient infinite cluster.* Annals of Probability 43 (2015), 2949–3005. [DOI](https://doi.org/10.1214/14-aop950)
+- **[High dimensions]** T. Hara, G. Slade. *Mean-field critical behaviour for percolation in high dimensions.* Communications in Mathematical Physics 128 (1990), 333–391. [DOI](https://doi.org/10.1007/bf02108785)
 - **[High dimensions]** R. Fitzner, R. van der Hofstad. *Mean-field behavior for nearest-neighbor percolation in $d>10$.* Electronic Journal of Probability 22 (2017), paper 43.
-- **[High dimensions]** G. Kozma, A. Nachmias. *Arm exponents in high dimensional percolation.* Journal of the AMS 24 (2011), 375–409.
+- **[High dimensions]** G. Kozma, A. Nachmias. *Arm exponents in high dimensional percolation.* Journal of the AMS 24 (2011), 375–409. [DOI](https://doi.org/10.1090/s0894-0347-2010-00684-4)
 - **[3D bounds]** R. Cerf. *A lower bound on the two-arm exponent for critical percolation on the lattice.* Annals of Probability 43 (2015), 2458–2480.
-- **[Survey]** J. Steif. *A survey of dynamical percolation.* In *Fractal Geometry and Stochastics IV*, Progress in Probability 61, Birkhäuser, 2009, 145–174.
-- **[Book]** C. Garban, J. Steif. *Noise Sensitivity of Boolean Functions and Percolation.* Cambridge University Press, 2014.
-- **[Book]** G. Grimmett. *Percolation*, 2nd edition. Springer, 1999.
+- **[Survey]** J. Steif. *A survey of dynamical percolation.* In *Fractal Geometry and Stochastics IV*, Progress in Probability 61, Birkhäuser, 2009, 145–174. [DOI](https://doi.org/10.1007/978-3-0346-0030-9_5)
+- **[Book]** C. Garban, J. Steif. *Noise Sensitivity of Boolean Functions and Percolation.* Cambridge University Press, 2014. [DOI](https://doi.org/10.1017/cbo9781139924160)
+- **[Book]** G. Grimmett. *Percolation*, 2nd edition. Springer, 1999. [DOI](https://doi.org/10.1007/978-3-662-03981-6)
 - **[Related]** M. Roberts, B. Şengül. *Exceptional times of the critical dynamical Erdős–Rényi graph.* Annals of Applied Probability 28 (2018), 2275–2308.
-- **[Numerics]** J. Wang, Z. Zhou, W. Zhang, T. M. Garoni, Y. Deng. *Bond and site percolation in three dimensions.* Physical Review E 87 (2013), 052107.
+- **[Numerics]** J. Wang, Z. Zhou, W. Zhang, T. M. Garoni, Y. Deng. *Bond and site percolation in three dimensions.* Physical Review E 87 (2013), 052107. [DOI](https://doi.org/10.1103/physreve.87.052107)
+- **[SOTA]** Shirshendu Ganguly, Alan Hammond. *Stability and chaos in dynamical last passage percolation.* 2024. — [DOI](https://doi.org/10.1090/cams/35)
+- **[SOTA]** Tom Hutchcroft. *The critical two-point function for long-range percolation on the hierarchical lattice.* 2024. — [DOI](https://doi.org/10.1214/23-aap1982)
 
 ## 10. Worked Example / Concrete Special Case
 

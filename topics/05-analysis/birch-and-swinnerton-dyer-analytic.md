@@ -4,10 +4,11 @@ title: "Birch and Swinnerton-Dyer Analytic"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Birch and Swinnerton-Dyer Analytic
@@ -80,12 +81,14 @@ plus $p$-parts of the leading-coefficient formula under ordinary/irreducibility 
 2. **Finiteness of $Ш$ when $r_{\mathrm{an}}\ge2$.** No case is known.
 3. **From $p$-parts to the full identity.** Even where the $p$-part is proved for a set of $p$, the hypotheses (good ordinary, $\bar\rho_{E,p}$ irreducible and suitably ramified) exclude infinitely many $p$ per curve; assembling all $p$ plus the archimedean normalisation into the exact rational identity is unfinished.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **$p$-converse theorems and Iwasawa theory.** Burungale, Castella, Skinner, Tian and collaborators continue to relax hypotheses in the anticyclotomic main conjecture, targeting supersingular and additive-reduction primes and residually reducible $\bar\rho$. Full removal of the ordinariness hypothesis is the stated goal *(frontier — verify)*.
 - **Diagonal cycles for rank $2$.** Darmon–Rotger's conjectures on Gross–Kudla–Schoen cycles, and the reciprocity laws of Bertolini–Seveso–Venerucci, aim at a rank-$2$ analogue of Gross–Zagier in the $p$-adic setting. Progress remains conditional on non-vanishing of the relevant $p$-adic $L$-values *(frontier — verify)*.
 - **Distribution and statistics.** Post-Bhargava work on average Selmer ranks and Smith's $2^\infty$-Selmer machinery push toward Goldfeld's conjecture ($50\%$ rank $0$, $50\%$ rank $1$) beyond full-$2$-torsion families *(frontier — verify)*.
 - **Computation.** The LMFDB and Cremona tables extend verified $\\#Ш$ ranges; quadratic Chabauty and $p$-adic height methods (Balakrishnan and collaborators) certify ranks for curves where descent alone is inconclusive.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kim (2026) on *The structure of Selmer groups and the Iwasawa main conjecture for elliptic curves* ([DOI](https://doi.org/10.1353/ajm.2026.a980769)).
 
 ## 8. Future Work
 
@@ -100,7 +103,7 @@ plus $p$-parts of the leading-coefficient formula under ordinary/irreducibility 
 - **[Foundational]** B. Birch and H. P. F. Swinnerton-Dyer. *Notes on elliptic curves. II.* Journal für die reine und angewandte Mathematik 218 (1965), 79–108.
 - **[Foundational]** B. Gross and D. Zagier. *Heegner points and derivatives of $L$-series.* Inventiones Mathematicae 84 (1986), 225–320.
 - **[Foundational]** V. A. Kolyvagin. *Finiteness of $E(\mathbb{Q})$ and $Ш(E,\mathbb{Q})$ for a subclass of Weil curves.* Izvestiya Akademii Nauk SSSR, Ser. Mat. 52 (1988), 522–540.
-- **[Foundational]** J. Coates and A. Wiles. *On the conjecture of Birch and Swinnerton-Dyer.* Inventiones Mathematicae 39 (1977), 223–251.
+- **[Foundational]** J. Coates and A. Wiles. *On the conjecture of Birch and Swinnerton-Dyer.* Inventiones Mathematicae 39 (1977), 223–251. [DOI](https://doi.org/10.1007/bf01402975)
 - **[SOTA / Recent]** C. Skinner and E. Urban. *The Iwasawa main conjectures for $\mathrm{GL}_2$.* Inventiones Mathematicae 195 (2014), 1–277.
 - **[SOTA / Recent]** K. Rubin. *The "main conjectures" of Iwasawa theory for imaginary quadratic fields.* Inventiones Mathematicae 103 (1991), 25–68. [DOI](https://doi.org/10.1007/bf01239508)
 - **[SOTA / Recent]** K. Kato. *$p$-adic Hodge theory and values of zeta functions of modular forms.* Astérisque 295 (2004), 117–290.
@@ -108,10 +111,11 @@ plus $p$-parts of the leading-coefficient formula under ordinary/irreducibility 
 - **[SOTA / Recent]** W. Zhang. *Selmer groups and the indivisibility of Kolyvagin classes.* Cambridge Journal of Mathematics 2 (2014), 191–253.
 - **[SOTA / Recent]** G. Grigorov, A. Jorza, S. Patrikis, W. Stein and C. Tarniţă. *Computational verification of the Birch and Swinnerton-Dyer conjecture for individual elliptic curves.* Mathematics of Computation 78 (2009), 2397–2425. [DOI](https://doi.org/10.1090/s0025-5718-09-02253-4)
 - **[Survey]** A. Wiles. *The Birch and Swinnerton-Dyer conjecture.* In *The Millennium Prize Problems*, Clay Mathematics Institute / AMS, 2006.
-- **[Survey]** J. H. Silverman. *The Arithmetic of Elliptic Curves*, 2nd ed. Graduate Texts in Mathematics 106, Springer, 2009.
+- **[Survey]** J. H. Silverman. *The Arithmetic of Elliptic Curves*, 2nd ed. Graduate Texts in Mathematics 106, Springer, 2009. [DOI](https://doi.org/10.1007/978-0-387-09494-6)
 - **[Survey]** J. E. Cremona. *Algorithms for Modular Elliptic Curves*, 2nd ed. Cambridge University Press, 1997.
 - **[Related]** J. B. Tunnell. *A classical Diophantine problem and modular forms of weight $3/2$.* Inventiones Mathematicae 72 (1983), 323–334. [DOI](https://doi.org/10.1007/bf01389327)
 - **[Related]** C. Breuil, B. Conrad, F. Diamond and R. Taylor. *On the modularity of elliptic curves over $\mathbb{Q}$: wild 3-adic exercises.* Journal of the AMS 14 (2001), 843–939. [DOI](https://doi.org/10.1090/s0894-0347-01-00370-8)
+- **[SOTA]** Chan-Ho Kim. *The structure of Selmer groups and the Iwasawa main conjecture for elliptic curves.* 2026. — [DOI](https://doi.org/10.1353/ajm.2026.a980769)
 
 ## 10. Worked Example / Concrete Special Case
 

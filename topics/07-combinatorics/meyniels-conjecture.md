@@ -4,10 +4,11 @@ title: "Meyniel's Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Meyniel's Conjecture
@@ -77,12 +78,14 @@ The mathematical gap to fully resolving the problem is immense. We currently sta
 
 Currently, it is not even known whether there exists some constant $\epsilon > 0$ such that $c(n) = O(n^{1-\epsilon})$. Bridging the gap from a sub-exponential improvement over $n$ to a polynomial improvement $n^{1-\epsilon}$ is the immediate, and currently insurmountable, hurdle. 
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Active research on Meyniel's Conjecture is highly diversified across probabilistic combinatorics and theoretical computer science. 
 - **The Diameter 2 Bottleneck:** A major current sub-goal is proving the conjecture for graphs of diameter 2. It is widely suspected among researchers that if Meyniel's conjecture is false, a counterexample is most likely to be found among diameter-2 graphs with highly asymmetric expansion properties.
 - **Fractional Cop Number:** Researchers have introduced a linear-programming relaxation of the game, known as the fractional cop number, where cops and robbers can split their mass across vertices. This has yielded new insights, though translating fractional bounds back to integral bounds remains lossy.
-- **Computational Verification:** SAT-solvers and deep reinforcement learning *(frontier — verify)* are actively being used by groups in structural graph theory to compute exact cop numbers of graphs up to $n \approx 100$, searching for anomalous families that exhibit rapid growth in $c(G)$. 
+- **Computational Verification:** SAT-solvers and deep reinforcement learning *(frontier — verify)* are actively being used by groups in structural graph theory to compute exact cop numbers of graphs up to $n \approx 100$, searching for anomalous families that exhibit rapid growth in $c(G)$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Gahlawat et al. (2026) on *Parameterized analysis of the cops and robber problem* ([DOI](https://doi.org/10.1016/j.jcss.2026.103781)); and Enright et al. (2026) on *Cops and robbers on multi-layer graphs* ([DOI](https://doi.org/10.1016/j.dam.2026.01.017)).
 
 ## 8. Future Work
 
@@ -93,13 +96,15 @@ Leading combinatorists suggest the following open pathways:
 
 ## 9. Key References
 
-- **[Foundational]** Frankl, P. *Cops and robbers in graphs with large girth and Cayley graphs.* Discrete Applied Mathematics, 1987.
-- **[Foundational]** Aigner, M., and Fromme, M. *A game of cops and robbers.* Discrete Applied Mathematics, 1984.
+- **[Foundational]** Frankl, P. *Cops and robbers in graphs with large girth and Cayley graphs.* Discrete Applied Mathematics, 1987. [DOI](https://doi.org/10.1016/0166-218x(87)90033-3)
+- **[Foundational]** Aigner, M., and Fromme, M. *A game of cops and robbers.* Discrete Applied Mathematics, 1984. [DOI](https://doi.org/10.1016/0166-218x(84)90073-8)
 - **[SOTA / Recent]** Lu, L., and Peng, X. *On Meyniel's conjecture of the cop number.* Journal of Graph Theory, 2012.
-- **[SOTA / Recent]** Scott, A., and Sudakov, B. *A bound for the cops and robbers problem.* SIAM Journal on Discrete Mathematics, 2011.
-- **[SOTA / Recent]** Frieze, A., Krivelevich, M., and Loh, P. *Variations on cops and robbers.* Journal of Combinatorial Theory, Series B, 2012.
+- **[SOTA / Recent]** Scott, A., and Sudakov, B. *A bound for the cops and robbers problem.* SIAM Journal on Discrete Mathematics, 2011. [DOI](https://doi.org/10.1137/100812963)
+- **[SOTA / Recent]** Frieze, A., Krivelevich, M., and Loh, P. *Variations on cops and robbers.* Journal of Combinatorial Theory, Series B, 2012. [DOI](https://doi.org/10.1002/jgt.20591)
 - **[Survey]** Baird, W., and Bonato, A. *Meyniel's conjecture on the cop number: a survey.* Journal of Combinatorics, 2012.
-- **[Survey]** Bonato, A., and Nowakowski, R. J. *The Game of Cops and Robbers on Graphs.* American Mathematical Society (Student Mathematical Library), 2011.
+- **[Survey]** Bonato, A., and Nowakowski, R. J. *The Game of Cops and Robbers on Graphs.* American Mathematical Society (Student Mathematical Library), 2011. [DOI](https://doi.org/10.1090/stml/061)
+- **[SOTA]** Harmender Gahlawat, Meirav Zehavi. *Parameterized analysis of the cops and robber problem.* 2026. — [DOI](https://doi.org/10.1016/j.jcss.2026.103781)
+- **[SOTA]** Jessica A. Enright, Kitty Meeks, et al.. *Cops and robbers on multi-layer graphs.* 2026. — [DOI](https://doi.org/10.1016/j.dam.2026.01.017)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Erdős-Moser Problem"
 topic: 07-combinatorics
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Erdős-Moser Problem
@@ -103,12 +104,14 @@ Proven: for distinct **reals**, $\max_x f(A,x)\le f(A_n^\ast,0)\sim 2\sqrt{6/\pi
 2. **Higher exponents.** Halász's $n^{-(2k+1)/2}$ bounds require hypotheses on $k$-fold additive energy. The clean combinatorial statement "if all subset sums of size $\le k$ are distinct then $f=O(2^n n^{-(2k+1)/2})$" with the *sharp* constant is unproved for $k\ge2$.
 3. **Stability.** No characterization of sets with $f(A,x)\ge(1-\varepsilon)f(n)$ exists. Crossing this requires an inverse theorem at the exact-extremal scale, whereas current inverse Littlewood–Offord results operate at the $2^n n^{-C}$ scale with unspecified constants.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Inverse and counting Littlewood–Offord theory** (Vu and collaborators at Yale; Ferber at UC Irvine; Jain; Samotij at Tel Aviv; Kwan, Sah and Sawhney) — sharp counting of coefficient vectors with prescribed concentration, and applications to random-matrix singularity. This is the most active descendant of the Erdős–Moser question.
 - **Group-theoretic Littlewood–Offord.** Juškevičius and coauthors (Vilnius) obtain optimal inequalities in abelian and some non-abelian groups; the distinct-element ("Erdős–Moser") analogue in $\mathbb{Z}_p$ and in $\mathbb{Z}^d$ is under active study. *(frontier — verify)*
 - **Algebraic unimodality.** Continued search for a combinatorial (injective) proof of unimodality of $\binom{n}{k}_q$, which would give the first non-Lefschetz proof of Stanley's theorem and plausibly generalize to $\mathbb{R}^d$. *(frontier — verify)*
 - **Anticoncentration for polynomials and subgraph counts**, where the Erdős–Moser exponent $3/2$ is the degree-1 base case of a conjectural hierarchy.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Campos et al. (2024) on *The singularity probability of a random symmetric matrix is exponentially small* ([DOI](https://doi.org/10.1090/jams/1042)); and Kwan et al. (2025) on *Resolution of the quadratic Littlewood–Offord problem* ([DOI](https://doi.org/10.1112/s0010437x25102789)).
 
 ## 8. Future Work
 
@@ -122,19 +125,21 @@ Proven: for distinct **reals**, $\max_x f(A,x)\le f(A_n^\ast,0)\sim 2\sqrt{6/\pi
 
 - **[Foundational]** J. E. Littlewood, A. C. Offord. *On the number of real roots of a random algebraic equation (III).* Rec. Math. (Mat. Sbornik) 12, 1943.
 - **[Foundational]** P. Erdős. *On a lemma of Littlewood and Offord.* Bulletin of the AMS 51, 1945, 898–902.
-- **[Foundational]** P. Erdős. *Extremal problems in number theory.* Proc. Sympos. Pure Math. VIII, AMS, 1965, 181–189.
+- **[Foundational]** P. Erdős. *Extremal problems in number theory.* Proc. Sympos. Pure Math. VIII, AMS, 1965, 181–189. [DOI](https://doi.org/10.1090/pspum/008/0174539)
 - **[Milestone]** A. Sárközy, E. Szemerédi. *Über ein Problem von Erdős und Moser.* Acta Arithmetica 11, 1965, 205–208.
-- **[Solution]** R. P. Stanley. *Weyl groups, the hard Lefschetz theorem, and the Sperner property.* SIAM J. on Algebraic and Discrete Methods 1(2), 1980, 168–184.
-- **[Solution / elementary]** R. A. Proctor. *Solution of two difficult combinatorial problems with linear algebra.* American Mathematical Monthly 89(10), 1982, 721–734.
-- **[Related]** D. J. Kleitman. *On a lemma of Littlewood and Offord on the distributions of linear combinations of vectors.* Advances in Mathematics 5, 1970, 155–157.
-- **[Related]** G. Halász. *Estimates for the concentration function of combinatorial number theory and probability.* Periodica Mathematica Hungarica 8, 1977, 197–211.
-- **[Related]** P. Frankl, Z. Füredi. *Solution of the Littlewood–Offord problem in high dimensions.* Annals of Mathematics 128, 1988, 259–270.
-- **[SOTA]** T. Tao, V. Vu. *Inverse Littlewood–Offord theorems and the condition number of random discrete matrices.* Annals of Mathematics 169, 2009, 595–632.
-- **[SOTA]** A. Ferber, V. Jain, K. Luh, W. Samotij. *On the counting problem in inverse Littlewood–Offord theory.* Journal of the London Mathematical Society 103, 2021.
-- **[SOTA]** T. Juškevičius, G. Šemetulskis. *Optimal Littlewood–Offord inequalities in groups.* Combinatorica 39, 2019.
+- **[Solution]** R. P. Stanley. *Weyl groups, the hard Lefschetz theorem, and the Sperner property.* SIAM J. on Algebraic and Discrete Methods 1(2), 1980, 168–184. [DOI](https://doi.org/10.1137/0601021)
+- **[Solution / elementary]** R. A. Proctor. *Solution of two difficult combinatorial problems with linear algebra.* American Mathematical Monthly 89(10), 1982, 721–734. [DOI](https://doi.org/10.1080/00029890.1982.11995524)
+- **[Related]** D. J. Kleitman. *On a lemma of Littlewood and Offord on the distributions of linear combinations of vectors.* Advances in Mathematics 5, 1970, 155–157. [DOI](https://doi.org/10.1016/0001-8708(70)90038-1)
+- **[Related]** G. Halász. *Estimates for the concentration function of combinatorial number theory and probability.* Periodica Mathematica Hungarica 8, 1977, 197–211. [DOI](https://doi.org/10.1007/bf02018403)
+- **[Related]** P. Frankl, Z. Füredi. *Solution of the Littlewood–Offord problem in high dimensions.* Annals of Mathematics 128, 1988, 259–270. [DOI](https://doi.org/10.2307/1971442)
+- **[SOTA]** T. Tao, V. Vu. *Inverse Littlewood–Offord theorems and the condition number of random discrete matrices.* Annals of Mathematics 169, 2009, 595–632. [DOI](https://doi.org/10.4007/annals.2009.169.595)
+- **[SOTA]** A. Ferber, V. Jain, K. Luh, W. Samotij. *On the counting problem in inverse Littlewood–Offord theory.* Journal of the London Mathematical Society 103, 2021. [DOI](https://doi.org/10.1112/jlms.12409)
+- **[SOTA]** T. Juškevičius, G. Šemetulskis. *Optimal Littlewood–Offord inequalities in groups.* Combinatorica 39, 2019. [DOI](https://doi.org/10.1007/s00493-018-3845-7)
 - **[Survey]** R. P. Stanley. *Log-concave and unimodal sequences in algebra, combinatorics, and geometry.* Annals of the New York Academy of Sciences 576, 1989, 500–535.
-- **[Survey]** H. Nguyen, V. Vu. *Small ball probability, inverse theorems, and applications.* In *Erdős Centennial*, Bolyai Society Mathematical Studies 25, Springer, 2013.
+- **[Survey]** H. Nguyen, V. Vu. *Small ball probability, inverse theorems, and applications.* In *Erdős Centennial*, Bolyai Society Mathematical Studies 25, Springer, 2013. [DOI](https://doi.org/10.1007/978-3-642-39286-3_16)
 - **[Other EM problem]** Y. Gallot, P. Moree, W. Zudilin. *The Erdős–Moser equation $1^k+2^k+\cdots+(m-1)^k=m^k$ revisited using continued fractions.* Mathematics of Computation 80, 2011, 1221–1237.
+- **[SOTA]** Marcelo Campos, Matthew Jenssen, et al.. *The singularity probability of a random symmetric matrix is exponentially small.* 2024. — [DOI](https://doi.org/10.1090/jams/1042)
+- **[SOTA]** Matthew Kwan, Lisa Sauermann. *Resolution of the quadratic Littlewood–Offord problem.* 2025. — [DOI](https://doi.org/10.1112/s0010437x25102789)
 
 ## 10. Worked Example / Concrete Special Case
 

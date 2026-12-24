@@ -4,10 +4,11 @@ title: "Conformal Invariance of the 2D On Model"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Conformal Invariance of the 2D O(n) Model
@@ -89,13 +90,15 @@ Missing: (a) tightness of the loop collection for generic $n$, i.e. uniform annu
 
 The single sharpest step: prove RSW-type crossing estimates uniform in scale for the loop $O(n)$ model at $n \in (0,2)$, $x \ge x_c(n)$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Geneva / IHÉS (Duminil-Copin and collaborators).** Extending the Bethe-ansatz/Yang–Baxter deformation programme from random-cluster to loop $O(n)$; the aim is rotational invariance for $n\in[1,2]$ as a stepping stone *(frontier — verify)*.
 - **Tel Aviv / Weizmann (Peled, Spinka, Glazman).** Height-function delocalisation techniques (Ginzburg–Landau comparison, Lipschitz-function arguments) to extend the $n \in [1,2]$ macroscopic-loop result to $n<1$.
 - **Chelkak school (s-embeddings).** Chelkak's s-embeddings give universality for Ising-type ($\sigma=1/2$) observables on arbitrary weighted planar graphs; the open question is whether a comparable geometric embedding exists for $\sigma \neq 1/2$.
 - **Discrete complex analysis on quantum surfaces (LQG route).** Miller–Sheffield–Werner-style constructions realise $\mathrm{CLE}_\kappa$ on Liouville quantum gravity; mating-of-trees exponents give predicted values that match Nienhuis, but transfer to the Euclidean lattice model remains conditional.
 - **Numerics.** High-precision Monte Carlo continues to match $\kappa(n) = 4\pi/(2\pi - \arccos(-n/2))$ for the dilute branch to several digits.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Glazman et al. (2025) on *Delocalisation and Continuity in 2D: Loop \textrm{O}(2), Six-Vertex, and Random-Cluster Models* ([DOI](https://doi.org/10.1007/s00220-025-05259-9)); and Duminil‐Copin et al. (2025) on *Conformal invariance of double random currents I: Identification of the limit* ([DOI](https://doi.org/10.1112/plms.70022)).
 
 ## 8. Future Work
 
@@ -108,21 +111,23 @@ The single sharpest step: prove RSW-type crossing estimates uniform in scale for
 ## 9. Key References
 
 - **[Foundational]** B. Nienhuis. *Exact critical point and critical exponents of $O(n)$ models in two dimensions.* Physical Review Letters 49, 1062–1065, 1982.
-- **[Foundational]** R. J. Baxter, S. B. Kelland, F. Y. Wu. *Equivalence of the Potts model or Whitney polynomial with an ice-type model.* Journal of Physics A 9, 397–406, 1976.
-- **[Foundational]** O. Schramm. *Scaling limits of loop-erased random walks and uniform spanning trees.* Israel Journal of Mathematics 118, 221–288, 2000.
-- **[Foundational]** S. Smirnov. *Critical percolation in the plane: conformal invariance, Cardy's formula, scaling limits.* Comptes Rendus de l'Académie des Sciences Paris 333, 239–244, 2001.
+- **[Foundational]** R. J. Baxter, S. B. Kelland, F. Y. Wu. *Equivalence of the Potts model or Whitney polynomial with an ice-type model.* Journal of Physics A 9, 397–406, 1976. [DOI](https://doi.org/10.1088/0305-4470/9/3/009)
+- **[Foundational]** O. Schramm. *Scaling limits of loop-erased random walks and uniform spanning trees.* Israel Journal of Mathematics 118, 221–288, 2000. [DOI](https://doi.org/10.1007/bf02803524)
+- **[Foundational]** S. Smirnov. *Critical percolation in the plane: conformal invariance, Cardy's formula, scaling limits.* Comptes Rendus de l'Académie des Sciences Paris 333, 239–244, 2001. [DOI](https://doi.org/10.1016/s0764-4442(01)01991-7)
 - **[SOTA]** S. Smirnov. *Conformal invariance in random cluster models. I. Holomorphic fermions in the Ising model.* Annals of Mathematics 172, 1435–1467, 2010.
 - **[SOTA]** H. Duminil-Copin, S. Smirnov. *The connective constant of the honeycomb lattice equals $\sqrt{2+\sqrt2}$.* Annals of Mathematics 175, 1653–1665, 2012.
-- **[SOTA]** D. Chelkak, S. Smirnov. *Universality in the 2D Ising model and conformal invariance of fermionic observables.* Inventiones Mathematicae 189, 515–580, 2012.
-- **[SOTA]** D. Chelkak, H. Duminil-Copin, C. Hongler, A. Kemppainen, S. Smirnov. *Convergence of Ising interfaces to Schramm's SLE curves.* Comptes Rendus Mathematique 352, 157–161, 2014.
+- **[SOTA]** D. Chelkak, S. Smirnov. *Universality in the 2D Ising model and conformal invariance of fermionic observables.* Inventiones Mathematicae 189, 515–580, 2012. [DOI](https://doi.org/10.1007/s00222-011-0371-2)
+- **[SOTA]** D. Chelkak, H. Duminil-Copin, C. Hongler, A. Kemppainen, S. Smirnov. *Convergence of Ising interfaces to Schramm's SLE curves.* Comptes Rendus Mathematique 352, 157–161, 2014. [DOI](https://doi.org/10.1016/j.crma.2013.12.002)
 - **[SOTA]** H. Duminil-Copin, R. Peled, W. Samotij, Y. Spinka. *Exponential decay of loop lengths in the loop $O(n)$ model with large $n$.* Communications in Mathematical Physics 349, 777–817, 2017.
 - **[SOTA]** H. Duminil-Copin, A. Glazman, R. Peled, Y. Spinka. *Macroscopic loops in the loop $O(n)$ model at Nienhuis' critical point.* Journal of the European Mathematical Society 23, 315–347, 2021.
-- **[SOTA]** A. Glazman, I. Manolescu. *Uniform Lipschitz functions on the triangular lattice have logarithmic variations.* Communications in Mathematical Physics 381, 1153–1221, 2021.
+- **[SOTA]** A. Glazman, I. Manolescu. *Uniform Lipschitz functions on the triangular lattice have logarithmic variations.* Communications in Mathematical Physics 381, 1153–1221, 2021. [DOI](https://doi.org/10.1007/s00220-020-03920-z)
 - **[SOTA]** H. Duminil-Copin, K. K. Kozlowski, D. Krachun, I. Manolescu, M. Oulamara. *Rotational invariance in critical planar lattice models.* arXiv:2012.11672, 2020.
-- **[Structural]** S. Sheffield. *Exploration trees and conformal loop ensembles.* Duke Mathematical Journal 147, 79–129, 2009.
-- **[Structural]** S. Sheffield, W. Werner. *Conformal loop ensembles: the Markovian characterization and the loop-soup construction.* Annals of Mathematics 176, 1827–1917, 2012.
+- **[Structural]** S. Sheffield. *Exploration trees and conformal loop ensembles.* Duke Mathematical Journal 147, 79–129, 2009. [DOI](https://doi.org/10.1215/00127094-2009-007)
+- **[Structural]** S. Sheffield, W. Werner. *Conformal loop ensembles: the Markovian characterization and the loop-soup construction.* Annals of Mathematics 176, 1827–1917, 2012. [DOI](https://doi.org/10.4007/annals.2012.176.3.8)
 - **[Survey]** R. Peled, Y. Spinka. *Lectures on the spin and loop $O(n)$ models.* In *Sojourns in Probability Theory and Statistical Physics – I*, Springer PROMS 298, 246–320, 2019.
 - **[Survey]** W. Kager, B. Nienhuis. *A guide to stochastic Löwner evolution and its applications.* Journal of Statistical Physics 115, 1149–1229, 2004.
+- **[SOTA]** Alexander Glazman, Piet Lammers. *Delocalisation and Continuity in 2D: Loop \textrm{O}(2), Six-Vertex, and Random-Cluster Models.* 2025. — [DOI](https://doi.org/10.1007/s00220-025-05259-9)
+- **[SOTA]** Hugo Duminil‐Copin, Marcin Lis, Wei Qian. *Conformal invariance of double random currents I: Identification of the limit.* 2025. — [DOI](https://doi.org/10.1112/plms.70022)
 
 ## 10. Worked Example / Concrete Special Case
 

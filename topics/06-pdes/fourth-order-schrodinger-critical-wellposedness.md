@@ -4,10 +4,11 @@ title: "Sharp Well-posedness Threshold for the Cubic Fourth-Order Schrodinger Eq
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Sharp Well-posedness Threshold for the Cubic Fourth-Order Schrödinger Equation
@@ -119,16 +120,16 @@ The exact step to be crossed: prove a trilinear estimate in a function space $X$
 - **[Foundational]** V. I. Karpman. *Stabilization of soliton instabilities by higher-order dispersion: Fourth-order nonlinear Schrödinger-type equations.* Physical Review E 53 (1996), R1336–R1339.
 - **[Foundational]** V. I. Karpman, A. G. Shagalov. *Stability of solitons described by nonlinear Schrödinger-type equations with higher-order dispersion.* Physica D 144 (2000), 194–210.
 - **[Foundational]** M. Ben-Artzi, H. Koch, J.-C. Saut. *Dispersion estimates for fourth order Schrödinger equations.* C. R. Acad. Sci. Paris Sér. I Math. 330 (2000), 87–92.
-- **[Foundational]** C. E. Kenig, G. Ponce, L. Vega. *On the ill-posedness of some canonical dispersive equations.* Duke Mathematical Journal 106 (2001), 617–633.
+- **[Foundational]** C. E. Kenig, G. Ponce, L. Vega. *On the ill-posedness of some canonical dispersive equations.* Duke Mathematical Journal 106 (2001), 617–633. [DOI](https://doi.org/10.1215/s0012-7094-01-10638-8)
 - **[SOTA]** B. Pausader. *The cubic fourth-order Schrödinger equation.* Journal of Functional Analysis 256 (2009), 2473–2517.
 - **[SOTA]** B. Pausader. *Global well-posedness for energy critical fourth-order Schrödinger equations in the radial case.* Dynamics of Partial Differential Equations 4 (2007), 197–225.
 - **[SOTA]** B. Pausader, S. Shao. *The mass-critical fourth-order Schrödinger equation in high dimensions.* Journal of Hyperbolic Differential Equations 7 (2010), 651–705.
 - **[SOTA]** C. Miao, G. Xu, L. Zhao. *Global well-posedness and scattering for the defocusing energy-critical nonlinear Schrödinger equations of fourth order in dimensions $d \ge 9$.* Journal of Differential Equations 251 (2011), 3381–3402.
-- **[SOTA / Recent]** T. Oh, Y. Wang. *Global well-posedness of the periodic cubic fourth order NLS in negative Sobolev spaces.* Forum of Mathematics, Sigma 6 (2018), e5.
+- **[SOTA / Recent]** T. Oh, Y. Wang. *Global well-posedness of the periodic cubic fourth order NLS in negative Sobolev spaces.* Forum of Mathematics, Sigma 6 (2018), e5. [DOI](https://doi.org/10.1017/fms.2018.4)
 - **[SOTA / Recent]** M. Ruzhansky, B. Wang, H. Zhang. *Global well-posedness and scattering for the fourth order nonlinear Schrödinger equations with small data in modulation and Sobolev spaces.* Journal de Mathématiques Pures et Appliquées 105 (2016), 31–65.
 - **[Recent]** V. D. Dinh. *On well-posedness, regularity and ill-posedness for the nonlinear fourth-order Schrödinger equation.* Bulletin of the Belgian Mathematical Society – Simon Stevin 25 (2018), 415–437.
 - **[Related]** J. Segata. *Modified wave operators for the fourth-order non-linear Schrödinger-type equation with cubic non-linearity.* Mathematical Methods in the Applied Sciences 29 (2006), 1785–1800.
-- **[Related]** M. Christ, J. Colliander, T. Tao. *Asymptotics, frequency modulation, and low regularity ill-posedness for canonical defocusing equations.* American Journal of Mathematics 125 (2003), 1235–1293.
+- **[Related]** M. Christ, J. Colliander, T. Tao. *Asymptotics, frequency modulation, and low regularity ill-posedness for canonical defocusing equations.* American Journal of Mathematics 125 (2003), 1235–1293. [DOI](https://doi.org/10.1353/ajm.2003.0040)
 - **[Survey]** T. Cazenave. *Semilinear Schrödinger Equations.* Courant Lecture Notes 10, AMS, 2003.
 - **[Survey]** T. Tao. *Nonlinear Dispersive Equations: Local and Global Analysis.* CBMS Regional Conference Series in Mathematics 106, AMS, 2006.
 

@@ -4,10 +4,11 @@ title: "Kneser's Conjecture"
 topic: 07-combinatorics
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kneser's Conjecture
@@ -97,13 +98,15 @@ The original conjecture has no gap: it is a theorem. The residual gaps are:
 2. **Parametric.** For $s$-stable $r$-uniform Kneser hypergraphs, the proven range is $r \in \{2,4,8,16,\dots\}$ (all $s\ge r$) plus large-$s$ cases; the conjectured formula for $r=3,5,6,\dots$ with $s=r$ is unproved. The missing step is a $\mathbb{Z}_r$-equivariant obstruction valid for composite $r$.
 3. **Tightness of the topological bound.** For general graphs, $\chi(G) \ge \mathrm{ind}_{\mathbb{Z}_2}(B(G))+2$ can be arbitrarily far from tight; characterizing graphs where it is tight (Kneser, Schrijver, generalized Mycielskians) remains open.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Complexity of Kneser-type total search problems.** Ishay Haviv (Academic College of Tel Aviv-Yaffo) established PPA-completeness of the Kneser problem and fixed-parameter algorithms for it; ongoing work extends to Schrijver and Agreeable-Set problems *(frontier — verify)*.
 - **Stable Kneser hypergraphs.** Frédéric Meunier (École des Ponts), Florian Frick (Carnegie Mellon), Hamid Reza Daneshpajouh, and the Belgrade school (Jojić, Panina, Živaljević) pursue the Alon–Drewnowski–Łuczak conjecture through constrained-Tverberg and necklace-splitting reductions.
 - **Hamiltonicity and structure.** Torsten Mütze (Warwick) and coauthors resolved Hamiltonicity of Kneser graphs (STOC 2023) and continue on Hamilton cycles in Kneser-like and Johnson graphs.
 - **Hom-complex / graph-homomorphism complexes.** Kozlov, Schultz, Dochtermann: refined lower bounds beyond $\mathcal{N}(G)$, and the question of which topological invariants of $\mathrm{Hom}(K_2,G)$ control $\chi$.
 - **Local chromatic and circular chromatic refinements.** Simonyi and Tardos (Rényi Institute) compute local and circular chromatic numbers of Schrijver graphs via Ky Fan's theorem; sharp values in some parameter ranges remain open.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Daneshpajouh et al. (2025) on *Box complexes: At the crossroad of graph theory and topology* ([DOI](https://doi.org/10.1016/j.disc.2025.114422)).
 
 ## 8. Future Work
 
@@ -116,20 +119,21 @@ The original conjecture has no gap: it is a theorem. The residual gaps are:
 ## 9. Key References
 
 - **[Foundational]** M. Kneser. *Aufgabe 360.* Jahresbericht der Deutschen Mathematiker-Vereinigung 58 (2. Abteilung), 27, 1955/56.
-- **[Foundational]** L. Lovász. *Kneser's conjecture, chromatic number, and homotopy.* Journal of Combinatorial Theory, Series A 25(3), 319–324, 1978.
+- **[Foundational]** L. Lovász. *Kneser's conjecture, chromatic number, and homotopy.* Journal of Combinatorial Theory, Series A 25(3), 319–324, 1978. [DOI](https://doi.org/10.1016/0097-3165(78)90022-5)
 - **[Foundational]** I. Bárány. *A short proof of Kneser's conjecture.* Journal of Combinatorial Theory, Series A 25(3), 325–326, 1978.
 - **[Foundational]** A. Schrijver. *Vertex-critical subgraphs of Kneser graphs.* Nieuw Archief voor Wiskunde (3) 26, 454–461, 1978.
-- **[Foundational]** N. Alon, P. Frankl, L. Lovász. *The chromatic number of Kneser hypergraphs.* Transactions of the American Mathematical Society 298(1), 359–370, 1986.
-- **[Short proof]** J. E. Greene. *A new short proof of Kneser's conjecture.* American Mathematical Monthly 109(10), 918–920, 2002.
+- **[Foundational]** N. Alon, P. Frankl, L. Lovász. *The chromatic number of Kneser hypergraphs.* Transactions of the American Mathematical Society 298(1), 359–370, 1986. [DOI](https://doi.org/10.1090/s0002-9947-1986-0857448-8)
+- **[Short proof]** J. E. Greene. *A new short proof of Kneser's conjecture.* American Mathematical Monthly 109(10), 918–920, 2002. [DOI](https://doi.org/10.1080/00029890.2002.11919930)
 - **[Combinatorial proof]** J. Matoušek. *A combinatorial proof of Kneser's conjecture.* Combinatorica 24(1), 163–170, 2004.
-- **[Combinatorial proof]** G. M. Ziegler. *Generalized Kneser coloring theorems with combinatorial proofs.* Inventiones Mathematicae 147(3), 671–691, 2002.
-- **[Survey / Book]** J. Matoušek. *Using the Borsuk–Ulam Theorem: Lectures on Topological Methods in Combinatorics and Geometry.* Springer, 2003.
-- **[Structure]** A. Björner, M. de Longueville. *Neighborhood complexes of stable Kneser graphs.* Combinatorica 23(1), 23–34, 2003.
+- **[Combinatorial proof]** G. M. Ziegler. *Generalized Kneser coloring theorems with combinatorial proofs.* Inventiones Mathematicae 147(3), 671–691, 2002. [DOI](https://doi.org/10.1007/s002220100188)
+- **[Survey / Book]** J. Matoušek. *Using the Borsuk–Ulam Theorem: Lectures on Topological Methods in Combinatorics and Geometry.* Springer, 2003. [DOI](https://doi.org/10.5860/choice.41-5956)
+- **[Structure]** A. Björner, M. de Longueville. *Neighborhood complexes of stable Kneser graphs.* Combinatorica 23(1), 23–34, 2003. [DOI](https://doi.org/10.1007/s00493-003-0012-5)
 - **[SOTA]** N. Alon, L. Drewnowski, T. Łuczak. *Stable Kneser hypergraphs and ideals in $\mathbb{N}$ with the Nikodym property.* Proceedings of the American Mathematical Society 137(2), 467–471, 2009.
 - **[SOTA]** E. Babson, D. N. Kozlov. *Proof of the Lovász conjecture.* Annals of Mathematics 165(3), 965–1007, 2007.
-- **[SOTA]** A. Merino, T. Mütze, Namrata. *Kneser graphs are Hamiltonian.* Proceedings of STOC 2023, ACM, 2023.
-- **[SOTA]** I. Haviv. *A fixed-parameter algorithm for the Kneser problem.* Proceedings of ICALP 2022, LIPIcs 229, 2022.
-- **[Refinement]** G. Simonyi, G. Tardos. *Local chromatic number, Ky Fan's theorem, and circular colorings.* Combinatorica 26(5), 587–626, 2006.
+- **[SOTA]** A. Merino, T. Mütze, Namrata. *Kneser graphs are Hamiltonian.* Proceedings of STOC 2023, ACM, 2023. [DOI](https://doi.org/10.1145/3564246.3585137)
+- **[SOTA]** I. Haviv. *A fixed-parameter algorithm for the Kneser problem.* Proceedings of ICALP 2022, LIPIcs 229, 2022. [DOI](https://doi.org/10.4230/lipics.icalp.2022.72)
+- **[Refinement]** G. Simonyi, G. Tardos. *Local chromatic number, Ky Fan's theorem, and circular colorings.* Combinatorica 26(5), 587–626, 2006. [DOI](https://doi.org/10.1007/s00493-006-0034-x)
+- **[SOTA]** Hamid Reza Daneshpajouh, Frédéric Meunier. *Box complexes: At the crossroad of graph theory and topology.* 2025. — [DOI](https://doi.org/10.1016/j.disc.2025.114422)
 
 ## 10. Worked Example / Concrete Special Case
 

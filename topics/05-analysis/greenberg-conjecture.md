@@ -4,10 +4,11 @@ title: "Greenberg Conjecture"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Greenberg Conjecture
@@ -83,12 +84,14 @@ The exact boundary of human mathematical knowledge on this problem lies in the g
 
 Algebraically, to cross this gap, one must prove that $X$ is a finite group. By Nakayama's Lemma for $\Lambda$-modules, knowing that $X/TX \cong A_0$ is finite is insufficient; one must rigorously exclude the possibility that $X$ contains a non-trivial free $\mathbb{Z}_p$-submodule. This requires proving that the global units of the tower $F_\infty$ generate a sufficiently large subgroup of the local units to annihilate any unramified $p$-extensions. Currently, we lack the non-abelian algebraic machinery to strictly enforce this unit generation across infinite layers of the cyclotomic tower.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 The pursuit of the Greenberg Conjecture is actively bifurcated into two elite mathematical pathways:
 1. **Euler Systems and Stark Units:** Researchers (following frameworks laid out by Kurihara, Rubin, and Kolyvagin) are attempting to construct definitive Euler systems from conjectural Stark elements. If an unconditional Kolyvagin system of Stark units can be constructed for totally real fields, it could directly bound the Selmer groups and force $X$ to be finite.
 2. **Equivariant and Non-commutative Iwasawa Theory:** Schools at Cambridge and Münster are embedding the cyclotomic tower into larger $p$-adic Lie extensions. By utilizing the rigid structural constraints of higher-dimensional $p$-adic Lie groups, they hope to prove that $\lambda$ must vanish on the one-dimensional cyclotomic slice. 
 3. `*(frontier — verify)*`: Recent preprints claim to reduce Greenberg's conjecture to the non-vanishing of a specialized $p$-adic regulator associated with higher algebraic K-theory groups $K_{2n}(F)$ of totally real fields, proposing a massive computational pathway to resolve $\lambda = 0$ for non-abelian extensions.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Fukaya et al. (2024) on *On conjectures of Sharifi* ([DOI](https://doi.org/10.1215/21562261-2023-0018)).
 
 ## 8. Future Work
 
@@ -104,7 +107,8 @@ Leading mathematicians suggest that future breakthroughs will likely not come fr
 - **[Foundational]** Wiles, A. *The Iwasawa Conjecture for Totally Real Fields.* Annals of Mathematics, 1990. [DOI](https://doi.org/10.2307/1971468)
 - **[SOTA / Recent]** Fukuda, T., and Komatsu, K. *On the $\lambda$ invariants of $\mathbb{Z}_p$-extensions of real quadratic fields.* Journal of Number Theory, 2010.
 - **[SOTA / Recent]** Kurihara, M. *Refined Iwasawa theory and Kolyvagin systems of Stark units.* Euler Systems and Applications, 2012.
-- **[Survey]** Greenberg, R. *Iwasawa Theory - Past and Present.* Advanced Studies in Pure Mathematics, 2000.
+- **[Survey]** Greenberg, R. *Iwasawa Theory - Past and Present.* Advanced Studies in Pure Mathematics, 2000. [DOI](https://doi.org/10.2969/aspm/03010335)
+- **[SOTA]** Takako Fukaya, Kazuya Katô. *On conjectures of Sharifi.* 2024. — [DOI](https://doi.org/10.1215/21562261-2023-0018)
 
 ## 10. Worked Example / Concrete Special Case
 

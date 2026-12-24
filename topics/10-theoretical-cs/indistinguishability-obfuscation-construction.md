@@ -4,10 +4,11 @@ title: "Indistinguishability Obfuscation Construction"
 topic: 10-theoretical-cs
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Indistinguishability Obfuscation Construction
@@ -101,13 +102,15 @@ Target (Section 1, parts 2–3): iO from a *single* well-studied assumption — 
 
 The exact barrier: current constructions use bilinear maps to evaluate degree-2 polynomials *in the exponent* on committed secrets, and LPN to hide the degree-2 "noise" terms. Removing bilinear maps means finding another way to publicly evaluate a quadratic form on hidden values while keeping the result pseudorandom. The candidate replacement is *evasive LWE* or circular security of FHE, but Hopkins–Jain–Lin (STOC 2021) exhibited counterexamples to several natural formulations, and later work has found counterexamples to strong evasive-LWE variants. The open step is to state an LWE-flavoured assumption strong enough to give sublinear FE and weak enough to survive these counterexample families.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Post-quantum iO.** Groups at MIT (Vaikuntanathan), NTT/Kyoto, and Weizmann pursue succinct LWE sampling, evasive LWE, and homomorphic pseudorandom functions. Devadas, Quach, Vaikuntanathan, Wee, Wichs (TCC 2021) reduce iO to a succinct-randomised-encoding-style LWE sampling assumption; the assumption remains uncryptanalysed. *(frontier — verify)*
 - **Assumption pruning.** Ragavan–Vafa–Vaikuntanathan (TCC 2024) obtain iO from bilinear maps plus LPN variants; follow-ups aim to drop the $\mathsf{NC}^0$ PRG. *(frontier — verify)*
 - **Cryptanalysis of Goldreich's PRG.** Groups at Weizmann, Tel Aviv, and ENS study whether locality-5 predicates (e.g. $\mathrm{XOR}_3 \oplus \mathrm{AND}_2$) resist SDP and algebraic attacks at stretch $n^{1+\tau}$; the tolerable $\tau$ directly sets iO's parameters.
 - **Efficiency.** Work on obfuscating narrow classes (branching programs, matrix products, keyed pseudorandom evaluations) with concrete parameters, rather than general $\mathsf{P}/\mathrm{poly}$.
 - **Consequences.** Continued mining of iO for hardness results: $\mathsf{PPAD}$-hardness, hardness of Nash, succinct arguments, and the Sahai–Waters-style deniable-encryption family.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Canetti et al. (2024) on *Towards General-Purpose Program Obfuscation via Local Mixing* ([DOI](https://doi.org/10.1007/978-3-031-78023-3_2)); and Agrawalr et al. (2024) on *Time-Lock Puzzles from Lattices* ([DOI](https://doi.org/10.1007/978-3-031-68382-4_13)).
 
 ## 8. Future Work
 
@@ -119,19 +122,21 @@ The exact barrier: current constructions use bilinear maps to evaluate degree-2 
 
 ## 9. Key References
 
-- **[Foundational]** B. Barak, O. Goldreich, R. Impagliazzo, S. Rudich, A. Sahai, S. Vadhan, K. Yang. *On the (Im)possibility of Obfuscating Programs.* CRYPTO 2001; Journal of the ACM 59(2), 2012.
-- **[Foundational]** S. Garg, C. Gentry, S. Halevi, M. Raykova, A. Sahai, B. Waters. *Candidate Indistinguishability Obfuscation and Functional Encryption for All Circuits.* FOCS 2013; SIAM J. Computing 45(3), 2016.
-- **[Foundational]** A. Sahai, B. Waters. *How to Use Indistinguishability Obfuscation: Deniable Encryption, and More.* STOC 2014.
-- **[SOTA]** A. Jain, H. Lin, A. Sahai. *Indistinguishability Obfuscation from Well-Founded Assumptions.* STOC 2021.
+- **[Foundational]** B. Barak, O. Goldreich, R. Impagliazzo, S. Rudich, A. Sahai, S. Vadhan, K. Yang. *On the (Im)possibility of Obfuscating Programs.* CRYPTO 2001; Journal of the ACM 59(2), 2012. [DOI](https://doi.org/10.1145/2160158.2160159)
+- **[Foundational]** S. Garg, C. Gentry, S. Halevi, M. Raykova, A. Sahai, B. Waters. *Candidate Indistinguishability Obfuscation and Functional Encryption for All Circuits.* FOCS 2013; SIAM J. Computing 45(3), 2016. [DOI](https://doi.org/10.1137/14095772x)
+- **[Foundational]** A. Sahai, B. Waters. *How to Use Indistinguishability Obfuscation: Deniable Encryption, and More.* STOC 2014. [DOI](https://doi.org/10.1145/2591796.2591825)
+- **[SOTA]** A. Jain, H. Lin, A. Sahai. *Indistinguishability Obfuscation from Well-Founded Assumptions.* STOC 2021. [DOI](https://doi.org/10.1145/3406325.3451093)
 - **[SOTA]** A. Jain, H. Lin, A. Sahai. *Indistinguishability Obfuscation from LPN over $\mathbb{F}_p$, DLIN, and PRGs in $NC^0$.* EUROCRYPT 2022.
-- **[SOTA]** S. Ragavan, N. Vafa, V. Vaikuntanathan. *Indistinguishability Obfuscation from Bilinear Maps and LPN Variants.* TCC 2024.
-- **[Recent]** R. Gay, R. Pass. *Indistinguishability Obfuscation from Circular Security.* STOC 2021.
-- **[Recent]** S. Hopkins, A. Jain, H. Lin. *Counterexamples to New Circular Security Assumptions Underlying iO.* CRYPTO 2021.
-- **[Cryptanalysis]** J. H. Cheon, K. Han, C. Lee, H. Ryu, D. Stehlé. *Cryptanalysis of the Multilinear Map over the Integers.* EUROCRYPT 2015.
-- **[Cryptanalysis]** E. Miles, A. Sahai, M. Zhandry. *Annihilation Attacks for Multilinear Maps: Cryptanalysis of Indistinguishability Obfuscation over GGH13.* CRYPTO 2016.
+- **[SOTA]** S. Ragavan, N. Vafa, V. Vaikuntanathan. *Indistinguishability Obfuscation from Bilinear Maps and LPN Variants.* TCC 2024. [DOI](https://doi.org/10.1007/978-3-031-78023-3_1)
+- **[Recent]** R. Gay, R. Pass. *Indistinguishability Obfuscation from Circular Security.* STOC 2021. [DOI](https://doi.org/10.1145/3406325.3451070)
+- **[Recent]** S. Hopkins, A. Jain, H. Lin. *Counterexamples to New Circular Security Assumptions Underlying iO.* CRYPTO 2021. [DOI](https://doi.org/10.1007/978-3-030-84245-1_23)
+- **[Cryptanalysis]** J. H. Cheon, K. Han, C. Lee, H. Ryu, D. Stehlé. *Cryptanalysis of the Multilinear Map over the Integers.* EUROCRYPT 2015. [DOI](https://doi.org/10.1007/978-3-662-46800-5_1)
+- **[Cryptanalysis]** E. Miles, A. Sahai, M. Zhandry. *Annihilation Attacks for Multilinear Maps: Cryptanalysis of Indistinguishability Obfuscation over GGH13.* CRYPTO 2016. [DOI](https://doi.org/10.1007/978-3-662-53008-5_22)
 - **[Survey]** S. Halevi. *Graded Encoding, Variations on a Scheme.* IACR ePrint 2015/866.
-- **[Survey]** H. Lin. *Indistinguishability Obfuscation from Constant-Degree Graded Encoding Schemes.* EUROCRYPT 2016.
+- **[Survey]** H. Lin. *Indistinguishability Obfuscation from Constant-Degree Graded Encoding Schemes.* EUROCRYPT 2016. [DOI](https://doi.org/10.1007/978-3-662-49890-3_2)
 - **[Book]** O. Goldreich. *Foundations of Cryptography, Vol. 1–2.* Cambridge University Press, 2001/2004.
+- **[SOTA]** Ran Canetti, Claudio de C. Chamon, et al.. *Towards General-Purpose Program Obfuscation via Local Mixing.* 2024. — [DOI](https://doi.org/10.1007/978-3-031-78023-3_2)
+- **[SOTA]** Shweta Agrawalr, Giulio Malavolta, Tianwei Zhang. *Time-Lock Puzzles from Lattices.* 2024. — [DOI](https://doi.org/10.1007/978-3-031-68382-4_13)
 
 ## 10. Worked Example / Concrete Special Case
 

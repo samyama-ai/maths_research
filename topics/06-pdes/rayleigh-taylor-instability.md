@@ -4,10 +4,11 @@ title: "Rayleigh-Taylor Instability"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Rayleigh-Taylor Instability
@@ -81,13 +82,15 @@ Proved: (i) ill-posedness with $\sigma_s=0$, $\rho^+>\rho^-$; (ii) well-posednes
 
 Not proved: any statement valid on the timescale where $h(t)$ becomes comparable to the domain, for a *canonically selected* solution. The precise missing step is a compactness or selection theorem: show that the family $\{u^{\sigma_s}\}$ (or $\{u^{\nu}\}$ from vanishing viscosity) converges as $\sigma_s\to0$ to a single measure-valued or subsolution-type limit, and that this limit — not the convex-integration zoo — is the physical one. Equivalently: identify a coercive relaxed functional whose unique minimizer is the mixing zone, as Otto did for porous media, but for inertial (Euler/Navier–Stokes) dynamics where the relaxation is genuinely non-convex in the velocity.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Convex integration and subsolutions.** Groups around Székelyhidi (Leipzig/MPI MiS), Kolumbán, and Gebhard continue to sharpen the admissible range of mixing-zone speeds, aiming to show the *maximal* subsolution speed matches the buoyancy-drag prediction. *(frontier — verify)*
 - **Free-boundary MHD stabilization.** Jiang Fei and Jiang Song (Fuzhou), Y. Wang and I. Tice (CMU) extend sharp stability thresholds to nonhomogeneous and viscoelastic media, including elasticity-driven stabilization where the shear modulus plays the role of $\sigma_s$.
 - **Vanishing surface tension.** Continued efforts to obtain $\sigma_s$-uniform estimates on $O(\sigma_s^{0})$ timescales for *stable-sign* data, as a stepping stone to the unstable case.
 - **Data-driven / rigorous-numerics hybrids.** High-resolution DNS at $Re\sim10^4$ with controlled initial spectra to test whether $\alpha$ is initial-condition-determined (Livermore, Los Alamos, Cambridge DAMTP). Current consensus: $\alpha_b$ is *not* universal for arbitrary initial perturbation spectra; it is asymptotically universal only for sufficiently steep short-wavelength spectra. *(frontier — verify)*
 - **Relaxation/homogenization for inertial mixing.** Attempts to build an Otto-style gradient-flow relaxation for the Boussinesq system rather than the porous-medium system.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Briard et al. (2024) on *Turbulent mixing in the vertical magnetic Rayleigh–Taylor instability* ([DOI](https://doi.org/10.1017/jfm.2023.1053)).
 
 ## 8. Future Work
 
@@ -99,22 +102,23 @@ Not proved: any statement valid on the timescale where $h(t)$ becomes comparable
 
 ## 9. Key References
 
-- **[Foundational]** Lord Rayleigh. *Investigation of the character of the equilibrium of an incompressible heavy fluid of variable density.* Proc. London Math. Soc. **14**, 170–177, 1883.
+- **[Foundational]** Lord Rayleigh. *Investigation of the character of the equilibrium of an incompressible heavy fluid of variable density.* Proc. London Math. Soc. **14**, 170–177, 1883. [DOI](https://doi.org/10.1112/plms/s1-14.1.170)
 - **[Foundational]** G. I. Taylor. *The instability of liquid surfaces when accelerated in a direction perpendicular to their planes. I.* Proc. Roy. Soc. London A **201**, 192–196, 1950.
 - **[Foundational]** S. Chandrasekhar. *Hydrodynamic and Hydromagnetic Stability.* Oxford University Press, 1961 (Dover reprint 1981), Chapter X.
-- **[Foundational]** D. G. Ebin. *Ill-posedness of the Rayleigh–Taylor and Helmholtz problems for incompressible fluids.* Comm. Partial Differential Equations **13**(10), 1265–1295, 1988.
-- **[Foundational]** S. Wu. *Well-posedness in Sobolev spaces of the full water wave problem in 2-D.* Invent. Math. **130**, 39–72, 1997; and *…in 3-D.* J. Amer. Math. Soc. **12**, 445–495, 1999.
-- **[SOTA]** D. Coutand, S. Shkoller. *Well-posedness of the free-surface incompressible Euler equations with or without surface tension.* J. Amer. Math. Soc. **20**(3), 829–930, 2007.
-- **[SOTA]** C. H. A. Cheng, D. Coutand, S. Shkoller. *On the motion of vortex sheets with surface tension in three-dimensional Euler equations with vorticity.* Comm. Pure Appl. Math. **61**(12), 1715–1752, 2008.
-- **[SOTA]** H. J. Hwang, Y. Guo. *On the dynamical Rayleigh–Taylor instability.* Arch. Ration. Mech. Anal. **167**, 235–253, 2003.
-- **[SOTA]** Y. Guo, I. Tice. *Linear Rayleigh–Taylor instability for viscous, compressible fluids.* SIAM J. Math. Anal. **42**(4), 1688–1720, 2010.
-- **[SOTA]** Y. Wang, I. Tice, C. Kim. *The viscous surface-internal wave problem: global well-posedness and decay.* Arch. Ration. Mech. Anal. **212**, 1–92, 2014.
-- **[SOTA / Recent]** B. Gebhard, J. J. Kolumbán, L. Székelyhidi Jr. *A new approach to the Rayleigh–Taylor instability.* Arch. Ration. Mech. Anal. **241**, 1243–1280, 2021.
+- **[Foundational]** D. G. Ebin. *Ill-posedness of the Rayleigh–Taylor and Helmholtz problems for incompressible fluids.* Comm. Partial Differential Equations **13**(10), 1265–1295, 1988. [DOI](https://doi.org/10.1080/03605308808820576)
+- **[Foundational]** S. Wu. *Well-posedness in Sobolev spaces of the full water wave problem in 2-D.* Invent. Math. **130**, 39–72, 1997; and *…in 3-D.* J. Amer. Math. Soc. **12**, 445–495, 1999. [DOI](https://doi.org/10.1007/s002220050177)
+- **[SOTA]** D. Coutand, S. Shkoller. *Well-posedness of the free-surface incompressible Euler equations with or without surface tension.* J. Amer. Math. Soc. **20**(3), 829–930, 2007. [DOI](https://doi.org/10.1090/s0894-0347-07-00556-5)
+- **[SOTA]** C. H. A. Cheng, D. Coutand, S. Shkoller. *On the motion of vortex sheets with surface tension in three-dimensional Euler equations with vorticity.* Comm. Pure Appl. Math. **61**(12), 1715–1752, 2008. [DOI](https://doi.org/10.1002/cpa.20240)
+- **[SOTA]** H. J. Hwang, Y. Guo. *On the dynamical Rayleigh–Taylor instability.* Arch. Ration. Mech. Anal. **167**, 235–253, 2003. [DOI](https://doi.org/10.1007/s00205-003-0243-z)
+- **[SOTA]** Y. Guo, I. Tice. *Linear Rayleigh–Taylor instability for viscous, compressible fluids.* SIAM J. Math. Anal. **42**(4), 1688–1720, 2010. [DOI](https://doi.org/10.1137/090777438)
+- **[SOTA]** Y. Wang, I. Tice, C. Kim. *The viscous surface-internal wave problem: global well-posedness and decay.* Arch. Ration. Mech. Anal. **212**, 1–92, 2014. [DOI](https://doi.org/10.1007/s00205-013-0700-2)
+- **[SOTA / Recent]** B. Gebhard, J. J. Kolumbán, L. Székelyhidi Jr. *A new approach to the Rayleigh–Taylor instability.* Arch. Ration. Mech. Anal. **241**, 1243–1280, 2021. [DOI](https://doi.org/10.1007/s00205-021-01672-1)
 - **[SOTA]** F. Otto. *Evolution of microstructure in unstable porous media flow: a relaxational approach.* Comm. Pure Appl. Math. **52**(7), 873–915, 1999.
-- **[Computational]** G. Dimonte et al. *A comparative study of the turbulent Rayleigh–Taylor instability using high-resolution three-dimensional numerical simulations: The Alpha-Group collaboration.* Phys. Fluids **16**(5), 1668–1693, 2004.
-- **[Survey]** D. H. Sharp. *An overview of Rayleigh–Taylor instability.* Physica D **12**, 3–18, 1984.
-- **[Survey]** Y. Zhou. *Rayleigh–Taylor and Richtmyer–Meshkov instability induced flow, turbulence, and mixing.* Physics Reports **720–722** and **723–725**, 2017.
+- **[Computational]** G. Dimonte et al. *A comparative study of the turbulent Rayleigh–Taylor instability using high-resolution three-dimensional numerical simulations: The Alpha-Group collaboration.* Phys. Fluids **16**(5), 1668–1693, 2004. [DOI](https://doi.org/10.1063/1.1688328)
+- **[Survey]** D. H. Sharp. *An overview of Rayleigh–Taylor instability.* Physica D **12**, 3–18, 1984. [DOI](https://doi.org/10.1016/0167-2789(84)90510-4)
+- **[Survey]** Y. Zhou. *Rayleigh–Taylor and Richtmyer–Meshkov instability induced flow, turbulence, and mixing.* Physics Reports **720–722** and **723–725**, 2017. [DOI](https://doi.org/10.1016/j.physrep.2017.07.005)
 - **[Survey]** D. Lannes. *The Water Waves Problem: Mathematical Analysis and Asymptotics.* AMS Mathematical Surveys and Monographs **188**, 2013.
+- **[SOTA]** Antoine Briard, Benoît-Joseph Gréa, Florian Nguyen. *Turbulent mixing in the vertical magnetic Rayleigh–Taylor instability.* 2024. — [DOI](https://doi.org/10.1017/jfm.2023.1053)
 
 ## 10. Worked Example / Concrete Special Case
 

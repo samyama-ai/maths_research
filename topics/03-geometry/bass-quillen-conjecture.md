@@ -4,10 +4,11 @@ title: "Bass-Quillen Conjecture"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bass-Quillen Conjecture
@@ -90,13 +91,15 @@ Wanted:
 $$R \text{ regular local, mixed characteristic } (0,p) \;\Longrightarrow\; \mathrm{BQ}_1(R).$$
 The unramified case ($p \notin \mathfrak{m}^2$) is close to reach: it is ind-smooth over an unramified DVR and a Popescu-type desingularization over an excellent DVR is available, but the Lindel transport step still requires separability hypotheses on residue fields that are not automatic. The **ramified** case ($p \in \mathfrak{m}^2$) has no known route at all: one needs a substitute for the étale neighbourhood $(A \to R, f)$ constructed purely from the arithmetic of $R$, or a proof of $\mathbb{A}^1$-invariance of $H^1_{\mathrm{Zar}}(-,GL_r)$ that never leaves $R$. Prismatic and perfectoid techniques are the candidate replacement, but no one has produced the required descent statement for $GL_r$-torsors on $\mathbb{A}^1_R$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Mixed-characteristic Grothendieck–Serre.** Česnavičius (Orsay/Paris-Saclay) and collaborators continue to push the unramified and quasi-split cases; a full mixed-characteristic Grothendieck–Serre would very likely deliver Bass–Quillen in the unramified case *(frontier — verify)*.
 - **$\mathbb{A}^1$-homotopy.** Asok (USC), Hoyois (Regensburg), Wendt (Wuppertal): affine representability and obstruction-theoretic computation of $[X, BGL_r]_{\mathbb{A}^1}$; the program reduces Bass–Quillen over a base $S$ to $S$-affine representability plus $\mathbb{A}^1$-invariance of $\mathrm{Sing}^{\mathbb{A}^1} GL_r$.
 - **Prismatic / $p$-adic descent.** Attempts to import Bhatt–Scholze-style descent to prove ramified desingularization statements; no complete BQ application yet *(frontier — verify)*.
 - **Non-Noetherian and valuation-ring bases.** Extension of BQ-type statements to valuation rings and perfectoid rings, where "regular" must be replaced by weak/coherent regularity.
 - **Explicit algorithms.** Constructive Quillen–Suslin (Fabiańska–Quadrat, Lombardi–Yengui) continues, giving effective versions in the solved cases.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Česnavičius (2024) on *Torsors on the complement of a smooth divisor* ([DOI](https://doi.org/10.4310/cjm.241128010204)); and Fedorov (2025) on *On the purity conjecture of Nisnevich for torsors under reductive group schemes* ([DOI](https://doi.org/10.24033/asens.2594)).
 
 ## 8. Future Work
 
@@ -109,11 +112,11 @@ The unramified case ($p \notin \mathfrak{m}^2$) is close to reach: it is ind-smo
 ## 9. Key References
 
 - **[Foundational]** H. Bass. *Some problems in "classical" algebraic K-theory.* In Algebraic K-Theory II, Lecture Notes in Math. 342, Springer, 1973. [DOI](https://doi.org/10.1007/bfb0073718)
-- **[Foundational]** D. Quillen. *Projective modules over polynomial rings.* Inventiones Mathematicae 36 (1976), 167–171.
+- **[Foundational]** D. Quillen. *Projective modules over polynomial rings.* Inventiones Mathematicae 36 (1976), 167–171. [DOI](https://doi.org/10.1007/bf01390008)
 - **[Foundational]** A. A. Suslin. *Projective modules over polynomial rings are free.* Doklady Akademii Nauk SSSR 229 (1976), 1063–1066.
 - **[Foundational]** G. Horrocks. *Projective modules over an extension of a local ring.* Proceedings of the London Mathematical Society (3) 14 (1964), 714–718. [DOI](https://doi.org/10.1112/plms/s3-14.4.714)
 - **[Key case]** H. Lindel. *On the Bass–Quillen conjecture concerning projective modules over polynomial rings.* Inventiones Mathematicae 65 (1981), 319–323. [DOI](https://doi.org/10.1007/bf01389017)
-- **[Key case]** M. Roitman. *On projective modules over polynomial rings.* Journal of Algebra 58 (1979), 51–63.
+- **[Key case]** M. Roitman. *On projective modules over polynomial rings.* Journal of Algebra 58 (1979), 51–63. [DOI](https://doi.org/10.1016/0021-8693(79)90188-1)
 - **[Key case]** D. Popescu. *General Néron desingularization and approximation.* Nagoya Mathematical Journal 104 (1986), 85–115. [DOI](https://doi.org/10.1017/s0027763000022698)
 - **[Survey]** R. G. Swan. *Néron–Popescu desingularization.* In Algebra and Geometry (Taipei 1995), Lectures in Algebra and Geometry 2, International Press, 1998, 135–192.
 - **[Survey]** T. Y. Lam. *Serre's Problem on Projective Modules.* Springer Monographs in Mathematics, Springer, 2006. [DOI](https://doi.org/10.1007/978-3-540-34575-6)
@@ -126,6 +129,8 @@ The unramified case ($p \notin \mathfrak{m}^2$) is close to reach: it is ind-smo
 - **[SOTA]** A. Asok, M. Hoyois, M. Wendt. *Affine representability results in $\mathbb{A}^1$-homotopy theory III: finite fields and complements.* Algebraic Geometry 7 (2020), 634–644. [DOI](https://doi.org/10.14231/ag-2020-023)
 - **[SOTA / Survey]** K. Česnavičius. *Problems about torsors over regular rings.* Acta Mathematica Vietnamica 47 (2022), 39–107. [DOI](https://doi.org/10.1007/s40306-022-00477-y)
 - **[SOTA]** K. Česnavičius. *Grothendieck–Serre in the quasi-split unramified case.* Forum of Mathematics, Pi 10 (2022), e9. [DOI](https://doi.org/10.1017/fmp.2022.5)
+- **[SOTA]** Kęstutis Česnavičius. *Torsors on the complement of a smooth divisor.* 2024. — [DOI](https://doi.org/10.4310/cjm.241128010204)
+- **[SOTA]** Roman Fedorov. *On the purity conjecture of Nisnevich for torsors under reductive group schemes.* 2025. — [DOI](https://doi.org/10.24033/asens.2594)
 
 ## 10. Worked Example / Concrete Special Case
 

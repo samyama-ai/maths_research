@@ -4,10 +4,11 @@ title: "Chern-Ricci Flow"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Chern-Ricci Flow
@@ -90,13 +91,15 @@ The missing step is a **uniform, hypothesis-free scalar estimate near a finite-t
 $$\|\varphi(t)\|_{L^\infty(X)} \le C \quad\text{and}\quad C^{-1}\hat\omega_t \le \omega(t)\le C\hat\omega_t \ \text{ on } X\setminus E$$
 for $t\in[0,T)$, where $E$ is the (conjecturally analytic) singular set, with $C$ independent of $t$ and not requiring $\sqrt{-1}\partial\bar\partial\omega_0=0$ or a torus symmetry. Given such a bound, Sherman–Weinkove local estimates upgrade it to $C^\infty_{loc}$ convergence off $E$, and Nie/Tô weak solutions supply the restart. Everything in §1 for surfaces follows. The barrier is that all existing routes to this bound consume either the closedness of $\omega_0$ or an explicit ansatz.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Northwestern / Columbia school (Tosatti, Weinkove and students).** Extending the surface programme to precise singularity structure, and to $(n-1)$-plurisubharmonic and Gauduchon settings via Monge-Ampère equations for $(n-1,n-1)$-forms.
 - **Pluripotential methods for Hermitian Monge-Ampère flows.** Guedj, Lu, Tô and collaborators push regularizing properties of degenerate complex Monge-Ampère flows on Hermitian manifolds; the target is a Kolodziej-type $L^\infty$ estimate uniform in $t$ that would close the gap of §6. *(frontier — verify)*
 - **Homogeneous and solvmanifold test cases.** Zheng, Kawamura and coauthors compute the flow on Oeljeklaus-Toma manifolds, Vaisman manifolds, and complex Lie groups, giving a growing list of long-time limits that any general theorem must reproduce.
 - **Comparison with pluriclosed flow.** Streets–Tian's pluriclosed flow, with its generalized Kähler and Bismut-flat rigidity theorems, is being used to predict what the Chern-Ricci flow should do on class VII surfaces; recent Bismut-flat classification results suggest a Chern-Ricci analogue on Hopf surfaces. *(frontier — verify)*
 - **Higher-dimensional statements.** Which non-Kähler "MMP" the flow should implement in $n\ge 3$ is unsettled — candidates involve contracting subvarieties on which $\int\omega^{\dim}$ tends to $0$ rather than cohomological criteria.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dang (2026) on *Singularities of the Chern–Ricci flow* ([DOI](https://doi.org/10.2140/apde.2026.19.449)); and Dang (2026) on *Hermitian null loci* ([DOI](https://doi.org/10.1090/tran/9868)).
 
 ## 8. Future Work
 
@@ -110,16 +113,18 @@ for $t\in[0,T)$, where $E$ is the (conjecturally analytic) singular set, with $C
 
 - **[Foundational]** H.-D. Cao. *Deformation of Kähler metrics to Kähler-Einstein metrics on compact Kähler manifolds.* Inventiones Mathematicae 81 (1985), 359-372.
 - **[Foundational]** M. Gill. *Convergence of the parabolic complex Monge-Ampère equation on compact Hermitian manifolds.* Communications in Analysis and Geometry 19 (2011), 277-303. [DOI](https://doi.org/10.4310/cag.2011.v19.n2.a2)
-- **[Foundational]** V. Tosatti, B. Weinkove. *On the evolution of a Hermitian metric by its Chern-Ricci form.* Journal of Differential Geometry 99 (2015), 125-157.
+- **[Foundational]** V. Tosatti, B. Weinkove. *On the evolution of a Hermitian metric by its Chern-Ricci form.* Journal of Differential Geometry 99 (2015), 125-157. [DOI](https://doi.org/10.4310/jdg/1418345539)
 - **[Foundational]** V. Tosatti, B. Weinkove. *The Chern-Ricci flow on complex surfaces.* Compositio Mathematica 149 (2013), 2101-2138. [DOI](https://doi.org/10.1112/s0010437x13007471)
-- **[SOTA / Recent]** M. Sherman, B. Weinkove. *Local Calabi and curvature estimates for the Chern-Ricci flow.* New York Journal of Mathematics 19 (2013), 565-582.
+- **[SOTA / Recent]** M. Sherman, B. Weinkove. *Local Calabi and curvature estimates for the Chern-Ricci flow.* New York Journal of Mathematics 19 (2013), 565-582. [arXiv:1301.1622](https://arxiv.org/abs/1301.1622)
 - **[SOTA / Recent]** V. Tosatti, B. Weinkove, X. Yang. *Collapsing of the Chern-Ricci flow on elliptic surfaces.* Mathematische Annalen 362 (2015), 1223-1271. [DOI](https://doi.org/10.1007/s00208-014-1160-1)
 - **[SOTA / Recent]** S. Fang, V. Tosatti, B. Weinkove, T. Zheng. *Inoue surfaces and the Chern-Ricci flow.* Journal of Functional Analysis 271 (2016), 3162-3185. [DOI](https://doi.org/10.1016/j.jfa.2016.08.013)
 - **[SOTA / Recent]** X. Nie. *Weak solutions of the Chern-Ricci flow on compact complex surfaces.* Mathematical Research Letters 24 (2017), 1819-1844. [DOI](https://doi.org/10.4310/mrl.2017.v24.n6.a13)
 - **[SOTA / Recent]** T. D. Tô. *Regularizing properties of complex Monge-Ampère flows II: Hermitian manifolds.* Mathematische Annalen 372 (2018), 699-741. [DOI](https://doi.org/10.1007/s00208-017-1574-7)
-- **[Related flow]** J. Streets, G. Tian. *Hermitian curvature flow.* Journal of the European Mathematical Society 13 (2011), 601-634.
-- **[Survey]** V. Tosatti, B. Weinkove. *The Chern-Ricci flow.* Rendiconti dell'Istituto di Matematica dell'Università di Trieste 54 (2022).
+- **[Related flow]** J. Streets, G. Tian. *Hermitian curvature flow.* Journal of the European Mathematical Society 13 (2011), 601-634. [DOI](https://doi.org/10.4171/jems/262)
+- **[Survey]** V. Tosatti, B. Weinkove. *The Chern-Ricci flow.* Rendiconti dell'Istituto di Matematica dell'Università di Trieste 54 (2022). [DOI](https://doi.org/10.4171/rlm/965)
 - **[Survey]** J. Song, B. Weinkove. *An introduction to the Kähler-Ricci flow.* In *An Introduction to the Kähler-Ricci Flow*, Lecture Notes in Mathematics 2086, Springer, 2013. [DOI](https://doi.org/10.1007/978-3-319-00819-6_3)
+- **[SOTA]** Quang-Tuan Dang. *Singularities of the Chern–Ricci flow.* 2026. — [DOI](https://doi.org/10.2140/apde.2026.19.449)
+- **[SOTA]** Quang-Tuan Dang. *Hermitian null loci.* 2026. — [DOI](https://doi.org/10.1090/tran/9868)
 
 ## 10. Worked Example / Concrete Special Case
 

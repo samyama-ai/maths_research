@@ -4,10 +4,11 @@ title: "Novikov Topological Conjecture"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Novikov Topological Conjecture
@@ -110,13 +111,15 @@ Every proof to date factors through a **geometric largeness hypothesis** on $\Ga
 
 Precisely: no known argument produces homotopy invariance of $\mathrm{sign}_x$ for $\deg x \ge 3$ without first constructing a Dirac–dual-Dirac pair or a coarse embedding. What must be crossed is either (a) a proof of rational injectivity of $\mu$ that is *insensitive* to expanders, or (b) a genuinely non-$KK$-theoretic mechanism (controlled topology, $\ell^1$- or bounded-cohomology, or Farrell–Jones-style flow-space methods) that reaches groups with no coarse embedding.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Coarse geometry beyond Hilbert space.** Willett–Yu's programme on higher index theory and the maximal coarse Baum–Connes conjecture; expanders with large girth satisfy the *maximal* version even when the reduced one fails. Extending to Osajda-type monsters remains the target *(frontier — verify)*.
 - **Farrell–Jones methods.** Bartels–Lück–Reich-style flow spaces have proved Farrell–Jones (hence Novikov) for hyperbolic and CAT(0)-cocompact groups, $GL_n(\mathbb{Z})$, and lattices in virtually connected Lie groups (Bartels–Lück–Reich–Rüping). Current work pushes to mapping class groups and $\mathrm{Out}(F_N)$ *(frontier — verify)*.
 - **Secondary invariants.** Weinberger–Yu and Weinberger–Xie–Yu use the finite part of $K_*(C^*_r\Gamma)$ and $\rho$-invariants to derive lower bounds on structure sets, giving Novikov-adjacent rigidity for groups with torsion.
 - **Groups acting on finite-dimensional CAT(0) cube complexes and hierarchically hyperbolic groups**, where finite asymptotic dimension is being established case by case (Behrstock–Hagen–Sisto and successors).
 - **Institutions:** Texas A&M (Yu, Guo), Münster (Bartels, Lück's school), Vanderbilt, IHÉS, Fudan, Warsaw (Osajda), Copenhagen.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Guentner et al. (2024) on *Dynamical complexity and controlled operator K-Theory* ([DOI](https://doi.org/10.24033/ast.1224)); and Willett et al. (2024) on *The Universal Coefficient Theorem for 𝐶\*-Algebras with Finite Complexity* ([DOI](https://doi.org/10.4171/mems/8)).
 
 ## 8. Future Work
 
@@ -129,20 +132,22 @@ Precisely: no known argument produces homotopy invariance of $\mathrm{sign}_x$ f
 ## 9. Key References
 
 - **[Foundational]** S. P. Novikov. *On manifolds with free abelian fundamental group and their application.* Izv. Akad. Nauk SSSR Ser. Mat. **30** (1966), 207–246.
-- **[Foundational]** G. Lusztig. *Novikov's higher signature and families of elliptic operators.* J. Differential Geometry **7** (1972), 229–256.
-- **[Foundational]** A. S. Mishchenko, A. T. Fomenko. *The index of elliptic operators over $C^*$-algebras.* Izv. Akad. Nauk SSSR Ser. Mat. **43** (1979), 831–859.
+- **[Foundational]** G. Lusztig. *Novikov's higher signature and families of elliptic operators.* J. Differential Geometry **7** (1972), 229–256. [DOI](https://doi.org/10.4310/jdg/1214430829)
+- **[Foundational]** A. S. Mishchenko, A. T. Fomenko. *The index of elliptic operators over $C^*$-algebras.* Izv. Akad. Nauk SSSR Ser. Mat. **43** (1979), 831–859. [DOI](https://doi.org/10.1070/im1980v015n01abeh001207)
 - **[Foundational]** G. G. Kasparov. *Equivariant $KK$-theory and the Novikov conjecture.* Invent. Math. **91** (1988), 147–201.
-- **[Foundational]** A. Connes, H. Moscovici. *Cyclic cohomology, the Novikov conjecture and hyperbolic groups.* Topology **29** (1990), 345–388.
-- **[SOTA]** G. Yu. *The Novikov conjecture for groups with finite asymptotic dimension.* Ann. of Math. **147** (1998), 325–355.
-- **[SOTA]** G. Yu. *The coarse Baum–Connes conjecture for spaces which admit a uniform embedding into Hilbert space.* Invent. Math. **139** (2000), 201–240.
-- **[SOTA]** N. Higson, G. Kasparov. *E-theory and KK-theory for groups which act properly and isometrically on Hilbert space.* Invent. Math. **144** (2001), 23–74.
-- **[SOTA]** E. Guentner, N. Higson, S. Weinberger. *The Novikov conjecture for linear groups.* Publ. Math. IHÉS **101** (2005), 243–268.
-- **[SOTA]** G. Kasparov, G. Yu. *The coarse geometric Novikov conjecture and uniform convexity.* Adv. Math. **206** (2006), 1–56.
-- **[Obstruction]** N. Higson, V. Lafforgue, G. Skandalis. *Counterexamples to the Baum–Connes conjecture.* Geom. Funct. Anal. **12** (2002), 330–354.
-- **[Obstruction]** D. Osajda. *Small cancellation labellings of some infinite graphs and applications.* Acta Math. **225** (2020), 159–191.
+- **[Foundational]** A. Connes, H. Moscovici. *Cyclic cohomology, the Novikov conjecture and hyperbolic groups.* Topology **29** (1990), 345–388. [DOI](https://doi.org/10.1016/0040-9383(90)90003-3)
+- **[SOTA]** G. Yu. *The Novikov conjecture for groups with finite asymptotic dimension.* Ann. of Math. **147** (1998), 325–355. [DOI](https://doi.org/10.2307/121011)
+- **[SOTA]** G. Yu. *The coarse Baum–Connes conjecture for spaces which admit a uniform embedding into Hilbert space.* Invent. Math. **139** (2000), 201–240. [DOI](https://doi.org/10.1007/s002229900032)
+- **[SOTA]** N. Higson, G. Kasparov. *E-theory and KK-theory for groups which act properly and isometrically on Hilbert space.* Invent. Math. **144** (2001), 23–74. [DOI](https://doi.org/10.1007/s002220000118)
+- **[SOTA]** E. Guentner, N. Higson, S. Weinberger. *The Novikov conjecture for linear groups.* Publ. Math. IHÉS **101** (2005), 243–268. [DOI](https://doi.org/10.1007/s10240-005-0030-5)
+- **[SOTA]** G. Kasparov, G. Yu. *The coarse geometric Novikov conjecture and uniform convexity.* Adv. Math. **206** (2006), 1–56. [DOI](https://doi.org/10.1016/j.aim.2005.08.004)
+- **[Obstruction]** N. Higson, V. Lafforgue, G. Skandalis. *Counterexamples to the Baum–Connes conjecture.* Geom. Funct. Anal. **12** (2002), 330–354. [DOI](https://doi.org/10.1007/s00039-002-8249-5)
+- **[Obstruction]** D. Osajda. *Small cancellation labellings of some infinite graphs and applications.* Acta Math. **225** (2020), 159–191. [DOI](https://doi.org/10.4310/acta.2020.v225.n1.a3)
 - **[Recent]** M. Bestvina, V. Guirardel, C. Horbez. *Boundary amenability of $\mathrm{Out}(F_N)$.* Ann. Sci. Éc. Norm. Supér. **54** (2021).
-- **[Survey]** S. Ferry, A. Ranicki, J. Rosenberg (eds.). *Novikov Conjectures, Index Theorems and Rigidity*, Vols. 1–2. LMS Lecture Note Series 226–227, Cambridge University Press, 1995.
-- **[Survey]** R. Willett, G. Yu. *Higher Index Theory.* Cambridge Studies in Advanced Mathematics 189, Cambridge University Press, 2020.
+- **[Survey]** S. Ferry, A. Ranicki, J. Rosenberg (eds.). *Novikov Conjectures, Index Theorems and Rigidity*, Vols. 1–2. LMS Lecture Note Series 226–227, Cambridge University Press, 1995. [DOI](https://doi.org/10.1017/cbo9780511629365)
+- **[Survey]** R. Willett, G. Yu. *Higher Index Theory.* Cambridge Studies in Advanced Mathematics 189, Cambridge University Press, 2020. [DOI](https://doi.org/10.1017/9781108867351)
+- **[SOTA]** Erik Guentner, Rufus Willett, Guoliang Yu. *Dynamical complexity and controlled operator K-Theory.* 2024. — [DOI](https://doi.org/10.24033/ast.1224)
+- **[SOTA]** Rufus Willett, Guoliang Yu. *The Universal Coefficient Theorem for 𝐶\*-Algebras with Finite Complexity.* 2024. — [DOI](https://doi.org/10.4171/mems/8)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Chvátal's Toughness Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Chvátal's Toughness Conjecture
@@ -101,7 +102,7 @@ Leading graph theorists suggest the following pathways:
 
 ## 9. Key References
 
-- **[Foundational]** Chvátal, V. *Tough graphs and hamiltonian circuits.* Discrete Mathematics, 1973.
+- **[Foundational]** Chvátal, V. *Tough graphs and hamiltonian circuits.* Discrete Mathematics, 1973. [DOI](https://doi.org/10.1016/0012-365x(73)90138-6)
 - **[Foundational]** Bauer, D., Broersma, H., & Veldman, H. J. *Not every 2-tough graph is Hamiltonian.* Discrete Applied Mathematics, 2000.
 - **[Foundational]** Enomoto, H., Jackson, B., Katerinis, P., & Saito, A. *Toughness and the existence of k-factors.* Journal of Graph Theory, 1985.
 - **[SOTA / Survey]** Bauer, D., Broersma, H., & Schmeichel, E. *Toughness in graphs—a survey.* Graphs and Combinatorics, 2006.

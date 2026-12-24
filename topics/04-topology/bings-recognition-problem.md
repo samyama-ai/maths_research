@@ -4,10 +4,11 @@ title: "Bing's Recognition Problem"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bing's Recognition Problem
@@ -92,13 +93,15 @@ Precisely, for (R1) the missing step is a computable bound $f(t)$ on the number 
 
 For (R2) the missing step in $n=3$ is: show a homogeneous ANR $X^3$ is a homology $3$-manifold, then apply geometrization. Even homogeneity $\Rightarrow$ local homology constancy is unproved.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Complexity of $3$-sphere recognition.** Lackenby and Schleimer's programme on efficient certificates for elliptic manifolds aims to place $S^3$-recognition in $\mathbf{NP} \cap \mathbf{co\text{-}NP}$ unconditionally, removing the GRH hypothesis inherited from Kuperberg–Zentner *(frontier — verify)*. Oxford, Warwick, UC Davis.
 - **Fixed-parameter tractability.** Burton, Maria and collaborators (Queensland, INRIA) push treewidth-parameterized algorithms in Regina; sphere recognition is FPT in the treewidth of the dual graph *(frontier — verify)*.
 - **Bing–Borsuk / Busemann.** Repovš, Halverson, Bryant and the Ljubljana–Binghamton circle continue work on homogeneity implying local homology constancy, and on the equivalent Moore-type conditions.
 - **Exotic homology manifolds.** Ferry, Mio, Weinberger and successors ask whether BFMW spaces are homogeneous — an affirmative answer in dimension $\ge 6$ would *disprove* Bing–Borsuk there and is the most likely route to a counterexample.
 - **Dimension 4.** Interaction with the smooth $4$-dimensional Poincaré conjecture: Gompf's and Manolescu–Piccirillo's potential counterexample families give explicit homotopy $4$-spheres whose recognizability is the practical test case.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Jackson (2024) on *Recognition of Seifert fibered spaces with boundary is in NP* ([DOI](https://doi.org/10.1007/s00208-024-02920-x)); and Lackenby et al. (2025) on *Recognising elliptic manifolds* ([DOI](https://doi.org/10.4171/cmh/597)).
 
 ## 8. Future Work
 
@@ -116,18 +119,20 @@ For (R2) the missing step in $n=3$ is: show a homogeneous ANR $X^3$ is a homolog
 - **[Foundational]** J. W. Cannon. *Shrinking cell-like decompositions of manifolds. Codimension three.* Annals of Mathematics **110** (1979), 83–112. [DOI](https://doi.org/10.2307/1971245)
 - **[Foundational]** R. D. Edwards. *The topology of manifolds and cell-like maps.* Proceedings of the ICM, Helsinki 1978, 111–127.
 - **[Foundational]** F. Quinn. *Resolutions of homology manifolds, and the topological characterization of manifolds.* Inventiones Mathematicae **72** (1983), 267–284; erratum **85** (1986), 653. [DOI](https://doi.org/10.1007/bf01389323)
-- **[SOTA]** J. Bryant, S. Ferry, W. Mio, S. Weinberger. *Topology of homology manifolds.* Annals of Mathematics **143** (1996), 435–467.
+- **[SOTA]** J. Bryant, S. Ferry, W. Mio, S. Weinberger. *Topology of homology manifolds.* Annals of Mathematics **143** (1996), 435–467. [DOI](https://doi.org/10.2307/2118532)
 - **[SOTA]** J. H. Rubinstein. *An algorithm to recognize the 3-sphere.* Proceedings of the ICM, Zürich 1994, 601–611. [DOI](https://doi.org/10.1007/978-3-0348-9078-6_54)
 - **[SOTA]** A. Thompson. *Thin position and the recognition problem for $S^3$.* Mathematical Research Letters **1** (1994), 613–630. [DOI](https://doi.org/10.4310/mrl.1994.v1.n5.a9)
 - **[SOTA]** S. Schleimer. *Sphere recognition lies in NP.* In *Low-dimensional and Symplectic Topology*, Proc. Sympos. Pure Math. **82**, AMS, 2011, 183–213. [DOI](https://doi.org/10.1090/pspum/082/2768660)
 - **[SOTA]** G. Kuperberg. *Algorithmic homeomorphism of 3-manifolds as a corollary of geometrization.* Pacific Journal of Mathematics **301** (2019), 189–241. [DOI](https://doi.org/10.2140/pjm.2019.301.189)
 - **[SOTA]** M. Lackenby. *The efficient certification of knottedness and Thurston norm.* Advances in Mathematics **387** (2021), 107796. [DOI](https://doi.org/10.1016/j.aim.2021.107796)
 - **[Recent]** R. Zentner. *Integer homology 3-spheres admit irreducible representations in $SL(2,\mathbb{C})$.* Journal of the London Mathematical Society **98** (2018), 577–595. [DOI](https://doi.org/10.1215/00127094-2018-0004)
-- **[Survey]** R. J. Daverman. *Decompositions of Manifolds.* Academic Press, 1986.
-- **[Survey]** D. Halverson, D. Repovš. *The Bing–Borsuk and the Busemann conjectures.* Mathematical Communications **13** (2008), 163–184.
+- **[Survey]** R. J. Daverman. *Decompositions of Manifolds.* Academic Press, 1986. [DOI](https://doi.org/10.1080/00029890.1988.11972035)
+- **[Survey]** D. Halverson, D. Repovš. *The Bing–Borsuk and the Busemann conjectures.* Mathematical Communications **13** (2008), 163–184. [arXiv:0811.0886](https://arxiv.org/abs/0811.0886)
 - **[Survey]** R. H. Bing. *The Geometric Topology of 3-Manifolds.* AMS Colloquium Publications **40**, 1983.
 - **[Related]** W. Jakobsche. *The Bing–Borsuk conjecture is stronger than the Poincaré conjecture.* Fundamenta Mathematicae **106** (1980), 127–134. [DOI](https://doi.org/10.4064/fm-106-2-127-134)
 - **[Related]** J. Hass, J. Lagarias, N. Pippenger. *The computational complexity of knot and link problems.* Journal of the ACM **46** (1999), 185–211. [DOI](https://doi.org/10.1145/301970.301971)
+- **[SOTA]** Adele Jackson. *Recognition of Seifert fibered spaces with boundary is in NP.* 2024. — [DOI](https://doi.org/10.1007/s00208-024-02920-x)
+- **[SOTA]** Marc Lackenby, Saul Schleimer. *Recognising elliptic manifolds.* 2025. — [DOI](https://doi.org/10.4171/cmh/597)
 
 ## 10. Worked Example / Concrete Special Case
 

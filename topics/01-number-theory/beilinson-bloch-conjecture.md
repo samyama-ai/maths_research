@@ -4,10 +4,11 @@ title: "Beilinson-Bloch Conjecture on Heights"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Beilinson-Bloch Conjecture on Heights
@@ -86,13 +87,15 @@ The gap has three sharply separable components:
 2. **Finiteness / descent.** Prove $\dim_\mathbb{Q}\mathrm{CH}^2(X)_0\otimes\mathbb{Q} < \infty$ for even one surface over $\mathbb{Q}$ with $p_g>0$. This is the higher Mordell–Weil problem and no strategy is known.
 3. **Order $\ge 2$.** Construct cycles from higher derivatives. Yun–Zhang show this is possible over $\mathbb{F}_q(t)$ using moduli of shtukas with $r$ legs; the number-field side has no object playing the role of "$r$ legs".
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Arithmetic Gan–Gross–Prasad / Kudla programme** (Columbia, MIT, Bonn, Tsinghua/BICMR): Chao Li, Wei Zhang, Yifeng Liu, Rapoport, Smithling. Extending arithmetic Siegel–Weil and the Kudla–Rapoport conjecture to ramified and archimedean places, removing hypotheses from the Li–Liu theorems.
 - **Higher Gross–Zagier over number fields:** attempts to import Yun–Zhang's shtuka argument, e.g. via derived Hecke actions and derived special cycles in derived algebraic geometry (Feng–Yun–W. Zhang's "higher theta series" and modularity of derived special cycle classes). *(frontier — verify)*
 - **$p$-adic and Iwasawa-theoretic surrogates:** $p$-adic height pairings on Selmer complexes (Nekovář), plectic and Bloch–Kato refinements; these are defined unconditionally more often than the archimedean pairing.
 - **Beilinson–Bloch for Rankin–Selberg and $\mathrm{GSp}_4$ motives** via Euler systems (Loeffler–Skinner–Zerbes) giving rank-0 and rank-1 results for codimension-2 cycles on Siegel threefolds. *(frontier — verify)*
 - **Unconditional height pairings** via Yuan–Zhang's adelic line bundles and arithmetic Hodge index, extending definedness beyond divisors.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Qiu et al. (2025) on *Modularity of arithmetic special divisors for unitary Shimura varieties (with an appendix by Yujie Xu)* ([DOI](https://doi.org/10.1017/s2050509425000003)); and Yuan et al. (2025) on *Adelic Line Bundles on Quasi-Projective Varieties* ([DOI](https://doi.org/10.2307/jj.31510370)).
 
 ## 8. Future Work
 
@@ -104,25 +107,27 @@ The gap has three sharply separable components:
 
 ## 9. Key References
 
-- **[Foundational]** S. Bloch. *Height pairings for algebraic cycles.* Journal of Pure and Applied Algebra 34 (1984), 119–145.
-- **[Foundational]** A. Beilinson. *Height pairing between algebraic cycles.* In *K-theory, Arithmetic and Geometry*, Lecture Notes in Math. 1289, Springer, 1987, 1–25.
-- **[Foundational]** A. Beilinson. *Higher regulators and values of $L$-functions.* Journal of Soviet Mathematics 30 (1985), 2036–2070.
+- **[Foundational]** S. Bloch. *Height pairings for algebraic cycles.* Journal of Pure and Applied Algebra 34 (1984), 119–145. [DOI](https://doi.org/10.1016/0022-4049(84)90032-x)
+- **[Foundational]** A. Beilinson. *Height pairing between algebraic cycles.* In *K-theory, Arithmetic and Geometry*, Lecture Notes in Math. 1289, Springer, 1987, 1–25. [DOI](https://doi.org/10.1090/conm/067/902590)
+- **[Foundational]** A. Beilinson. *Higher regulators and values of $L$-functions.* Journal of Soviet Mathematics 30 (1985), 2036–2070. [DOI](https://doi.org/10.1007/bf02105861)
 - **[Foundational]** B. Gross and D. Zagier. *Heegner points and derivatives of $L$-series.* Inventiones Mathematicae 84 (1986), 225–320.
-- **[Foundational]** H. Gillet and C. Soulé. *Arithmetic intersection theory.* Publications Mathématiques de l'IHÉS 72 (1990), 93–174.
-- **[Partial results]** J. Nekovář. *Kolyvagin's method for Chow groups of Kuga–Sato varieties.* Inventiones Mathematicae 107 (1992), 99–125.
+- **[Foundational]** H. Gillet and C. Soulé. *Arithmetic intersection theory.* Publications Mathématiques de l'IHÉS 72 (1990), 93–174. [DOI](https://doi.org/10.1007/bf02699132)
+- **[Partial results]** J. Nekovář. *Kolyvagin's method for Chow groups of Kuga–Sato varieties.* Inventiones Mathematicae 107 (1992), 99–125. [DOI](https://doi.org/10.1007/bf01231883)
 - **[Partial results]** S.-W. Zhang. *Heights of Heegner cycles and derivatives of $L$-series.* Inventiones Mathematicae 130 (1997), 99–152.
 - **[Partial results]** B. Gross and C. Schoen. *The modified diagonal cycle on the triple product of a pointed curve.* Annales de l'Institut Fourier 45 (1995), 649–679.
-- **[Partial results]** H. Clemens. *Homological equivalence, modulo algebraic equivalence, is not finitely generated.* Publications Mathématiques de l'IHÉS 58 (1983), 19–38.
-- **[SOTA / Recent]** X. Yuan, S.-W. Zhang, W. Zhang. *The Gross–Zagier Formula on Shimura Curves.* Annals of Mathematics Studies 184, Princeton University Press, 2013.
+- **[Partial results]** H. Clemens. *Homological equivalence, modulo algebraic equivalence, is not finitely generated.* Publications Mathématiques de l'IHÉS 58 (1983), 19–38. [DOI](https://doi.org/10.1007/bf02953771)
+- **[SOTA / Recent]** X. Yuan, S.-W. Zhang, W. Zhang. *The Gross–Zagier Formula on Shimura Curves.* Annals of Mathematics Studies 184, Princeton University Press, 2013. [DOI](https://doi.org/10.23943/princeton/9780691155913.001.0001)
 - **[SOTA / Recent]** Z. Yun and W. Zhang. *Shtukas and the Taylor expansion of $L$-functions.* Annals of Mathematics 186 (2017), 767–911.
-- **[SOTA / Recent]** W. Zhang. *Weil representation and arithmetic fundamental lemma.* Annals of Mathematics 193 (2021), 863–978.
+- **[SOTA / Recent]** W. Zhang. *Weil representation and arithmetic fundamental lemma.* Annals of Mathematics 193 (2021), 863–978. [DOI](https://doi.org/10.4007/annals.2021.193.3.5)
 - **[SOTA / Recent]** C. Li and Y. Liu. *Chow groups and $L$-derivatives of automorphic motives for unitary groups.* Annals of Mathematics 194 (2021), 817–901; part II, Forum of Mathematics Pi 10 (2022), e5.
 - **[SOTA / Recent]** M. Rapoport, B. Smithling, W. Zhang. *Arithmetic diagonal cycles on unitary Shimura varieties.* Compositio Mathematica 156 (2020), 1745–1824.
-- **[SOTA / Recent]** C. Li and W. Zhang. *Kudla–Rapoport cycles and derivatives of local densities.* Journal of the American Mathematical Society 35 (2022), 705–797.
-- **[SOTA / Recent]** X. Yuan and S.-W. Zhang. *The arithmetic Hodge index theorem for adelic line bundles.* Mathematische Annalen 367 (2017), 1123–1171.
-- **[Survey]** U. Jannsen. *Motivic sheaves and filtrations on Chow groups.* In *Motives*, Proceedings of Symposia in Pure Mathematics 55, AMS, 1994, 245–302.
-- **[Survey]** S. Bloch. *Lectures on Algebraic Cycles*, 2nd edition. Cambridge University Press, 2010.
-- **[Survey]** C. Soulé, D. Abramovich, J.-F. Burnol, J. Kramer. *Lectures on Arakelov Geometry.* Cambridge University Press, 1992.
+- **[SOTA / Recent]** C. Li and W. Zhang. *Kudla–Rapoport cycles and derivatives of local densities.* Journal of the American Mathematical Society 35 (2022), 705–797. [DOI](https://doi.org/10.1090/jams/988)
+- **[SOTA / Recent]** X. Yuan and S.-W. Zhang. *The arithmetic Hodge index theorem for adelic line bundles.* Mathematische Annalen 367 (2017), 1123–1171. [DOI](https://doi.org/10.1007/s00208-016-1414-1)
+- **[Survey]** U. Jannsen. *Motivic sheaves and filtrations on Chow groups.* In *Motives*, Proceedings of Symposia in Pure Mathematics 55, AMS, 1994, 245–302. [DOI](https://doi.org/10.1090/pspum/055.1/1265533)
+- **[Survey]** S. Bloch. *Lectures on Algebraic Cycles*, 2nd edition. Cambridge University Press, 2010. [DOI](https://doi.org/10.1017/cbo9780511760693)
+- **[Survey]** C. Soulé, D. Abramovich, J.-F. Burnol, J. Kramer. *Lectures on Arakelov Geometry.* Cambridge University Press, 1992. [DOI](https://doi.org/10.1017/cbo9780511623950)
+- **[SOTA]** Congling Qiu, Yujie Xu. *Modularity of arithmetic special divisors for unitary Shimura varieties (with an appendix by Yujie Xu).* 2025. — [DOI](https://doi.org/10.1017/s2050509425000003)
+- **[SOTA]** Xinyi Yuan, Shou-Wu Zhang. *Adelic Line Bundles on Quasi-Projective Varieties.* 2025. — [DOI](https://doi.org/10.2307/jj.31510370)
 
 ## 10. Worked Example / Concrete Special Case
 

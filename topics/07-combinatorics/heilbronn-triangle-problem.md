@@ -4,10 +4,11 @@ title: "Heilbronn Triangle Problem"
 topic: 07-combinatorics
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Heilbronn Triangle Problem
@@ -119,8 +120,8 @@ The precise barrier is a missing **inverse theorem**: given $n$ points in $[0,1]
 - **[SOTA / Recent]** T. Jiang, M. Li, V. Vu. *The asymptotic probability distribution of the smallest triangle.* (On the smallest triangle determined by random points), Journal of Applied Probability / related venue, 2002.
 - **[Computational]** M. Goldberg. *Maximizing the smallest triangle made by $N$ points in a square.* Mathematics Magazine, 45 (1972), 135–144.
 - **[Computational]** F. Comellas, J. Yebra. *Optimal configurations for the Heilbronn triangle problem.* Journal of Combinatorial Theory / electronic journals of combinatorics-style venue, 2002.
-- **[Survey]** R. K. Guy. *Unsolved Problems in Number Theory*, 3rd ed., Springer, 2004 (Problem F4).
-- **[Survey]** P. Brass, W. Moser, J. Pach. *Research Problems in Discrete Geometry.* Springer, 2005 (Chapter on area problems).
+- **[Survey]** R. K. Guy. *Unsolved Problems in Number Theory*, 3rd ed., Springer, 2004 (Problem F4). [DOI](https://doi.org/10.1017/s0025557200178817)
+- **[Survey]** P. Brass, W. Moser, J. Pach. *Research Problems in Discrete Geometry.* Springer, 2005 (Chapter on area problems). [DOI](https://doi.org/10.1007/0-387-29929-7)
 
 ## 10. Worked Example / Concrete Special Case
 

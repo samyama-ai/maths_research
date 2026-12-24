@@ -4,10 +4,11 @@ title: "Cutoff Phenomenon Universality for Markov Chains"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cutoff Phenomenon Universality for Markov Chains
@@ -108,12 +109,12 @@ Leading probability theorists indicate three primary pathways to conclusively re
 
 ## 9. Key References
 
-- **[Foundational]** Aldous, D., & Diaconis, P. *Shuffling cards and stopping times.* The American Mathematical Monthly, 1986.
-- **[Foundational]** Diaconis, P. *The cutoff phenomenon in finite Markov chains.* Proceedings of the National Academy of Sciences, 1996.
-- **[SOTA / Recent]** Ding, J., Lubetzky, E., & Peres, Y. *Total variation cutoff in birth-and-death chains.* Probability Theory and Related Fields, 2010.
-- **[SOTA / Recent]** Lubetzky, E., & Sly, A. *Cutoff phenomena for random walks on random regular graphs.* Duke Mathematical Journal, 2010.
-- **[SOTA / Recent]** Basu, R., Hermon, J., & Peres, Y. *Characterization of cutoff for reversible Markov chains.* Annals of Probability, 2017.
-- **[Survey]** Levin, D. A., & Peres, Y. *Markov Chains and Mixing Times* (2nd ed.). American Mathematical Society, 2017.
+- **[Foundational]** Aldous, D., & Diaconis, P. *Shuffling cards and stopping times.* The American Mathematical Monthly, 1986. [DOI](https://doi.org/10.1080/00029890.1986.11971821)
+- **[Foundational]** Diaconis, P. *The cutoff phenomenon in finite Markov chains.* Proceedings of the National Academy of Sciences, 1996. [DOI](https://doi.org/10.1073/pnas.93.4.1659)
+- **[SOTA / Recent]** Ding, J., Lubetzky, E., & Peres, Y. *Total variation cutoff in birth-and-death chains.* Probability Theory and Related Fields, 2010. [DOI](https://doi.org/10.1007/s00440-008-0185-3)
+- **[SOTA / Recent]** Lubetzky, E., & Sly, A. *Cutoff phenomena for random walks on random regular graphs.* Duke Mathematical Journal, 2010. [DOI](https://doi.org/10.1215/00127094-2010-029)
+- **[SOTA / Recent]** Basu, R., Hermon, J., & Peres, Y. *Characterization of cutoff for reversible Markov chains.* Annals of Probability, 2017. [DOI](https://doi.org/10.1214/16-aop1090)
+- **[Survey]** Levin, D. A., & Peres, Y. *Markov Chains and Mixing Times* (2nd ed.). American Mathematical Society, 2017. [DOI](https://doi.org/10.1090/mbk/107)
 
 ## 10. Worked Example / Concrete Special Case
 

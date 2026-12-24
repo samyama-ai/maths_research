@@ -4,10 +4,11 @@ title: "Keller Segel Blow Up Profile"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Keller–Segel Blow-Up Profile
@@ -95,13 +96,15 @@ Proved: for an **open set** of data in $n=2$, blow-up occurs with the profile $U
 
 The precise missing step is a **rigidity theorem for the rescaled flow**: show that for any blow-up solution, the rescaled density $\lambda(t)^2u(x_0+\lambda(t)y,t)$ converges (locally, in a suitably weighted space) to some $U_\mu$, i.e. that the $\omega$-limit set of the renormalized flow is exactly the stationary manifold $\{U_\mu\}$. Equivalently: exclude the formally predicted unstable $8\pi k$, $k\ge2$, regimes, or construct them rigorously and show they are the only alternatives. In $n\ge3$, the gap is the absence of any classification of the concentration set — point versus ring versus higher-dimensional sets.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Modulation-analysis school** (Masmoudi, Nguyen, Ghoul, Collot, Raphaël, Merle, Schweyer; NYU/Abu Dhabi, Courant, Sorbonne, Nice): pushing the refined-description technique from radial to non-radial data, and to the fully parabolic system.
 - **Gluing methods** (del Pino, Musso, Wei, Dávila; Bath, Heriot-Watt, UBC/CUHK): inner–outer parabolic gluing constructs multi-point and infinite-time singularities; expected to yield $8\pi k$ regimes and blow-up with prescribed sets. *(frontier — verify)*
 - **Ring and Type II dynamics in $n\ge3$**: stability of the collapsing-ring regime and its co-dimension count remain the active question. *(frontier — verify)*
 - **Rigidity / continuation**: Souplet, Winkler, Mizoguchi and collaborators pursue universal a priori pointwise bounds ($u\lesssim |x-x_0|^{-2}$) and weak-solution continuation past blow-up.
 - **Optimal transport and gradient-flow viewpoint** (Carrillo, Blanchet, Calvez): Wasserstein gradient-flow structure and JKO discretization for measure-valued continuations.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Buseghin et al. (2026) on *Existence of Finite Time Blow-Up in Keller-Segel System* ([DOI](https://doi.org/10.1007/s40818-026-00241-7)); and Glogić et al. (2024) on *Stable Singularity Formation for the Keller–Segel System in Three Dimensions* ([DOI](https://doi.org/10.1007/s00205-023-01947-9)).
 
 ## 8. Future Work
 
@@ -113,25 +116,27 @@ The precise missing step is a **rigidity theorem for the rescaled flow**: show t
 
 ## 9. Key References
 
-- **[Foundational]** C. S. Patlak. *Random walk with persistence and external bias.* Bulletin of Mathematical Biophysics 15, 311–338, 1953.
-- **[Foundational]** E. F. Keller, L. A. Segel. *Initiation of slime mold aggregation viewed as an instability.* Journal of Theoretical Biology 26, 399–415, 1970.
+- **[Foundational]** C. S. Patlak. *Random walk with persistence and external bias.* Bulletin of Mathematical Biophysics 15, 311–338, 1953. [DOI](https://doi.org/10.1007/bf02476407)
+- **[Foundational]** E. F. Keller, L. A. Segel. *Initiation of slime mold aggregation viewed as an instability.* Journal of Theoretical Biology 26, 399–415, 1970. [DOI](https://doi.org/10.1016/0022-5193(70)90092-5)
 - **[Foundational]** W. Jäger, S. Luckhaus. *On explosions of solutions to a system of partial differential equations modelling chemotaxis.* Transactions of the AMS 329, 819–824, 1992.
 - **[Foundational]** M. A. Herrero, J. J. L. Velázquez. *Singularity patterns in a chemotaxis model.* Mathematische Annalen 306, 583–623, 1996.
 - **[Foundational]** T. Nagai. *Blow-up of radially symmetric solutions to a chemotaxis system.* Advances in Mathematical Sciences and Applications 5, 581–601, 1995.
 - **[Key]** A. Blanchet, J. Dolbeault, B. Perthame. *Two-dimensional Keller–Segel model: optimal critical mass and qualitative properties of the solutions.* Electronic Journal of Differential Equations 2006, no. 44, 2006.
 - **[Key]** A. Blanchet, J. A. Carrillo, N. Masmoudi. *Infinite time aggregation for the critical Patlak–Keller–Segel model in $\mathbb{R}^2$.* Communications on Pure and Applied Mathematics 61, 1449–1481, 2008.
-- **[Key]** J. J. L. Velázquez. *Stability of some mechanisms of chemotactic aggregation.* SIAM Journal on Applied Mathematics 62, 1581–1633, 2002.
-- **[SOTA]** P. Raphaël, R. Schweyer. *On the stability of critical chemotactic aggregation.* Mathematische Annalen 359, 267–377, 2014.
-- **[SOTA]** T. Ghoul, N. Masmoudi. *Minimal mass blowup solutions for the Patlak–Keller–Segel equation.* Communications on Pure and Applied Mathematics 71, 1957–2015, 2018.
-- **[SOTA]** C. Collot, T. Ghoul, N. Masmoudi, V. T. Nguyen. *Refined description and stability for singular solutions of the 2D Keller–Segel system.* Communications on Pure and Applied Mathematics 75, 1419–1516, 2022.
-- **[SOTA]** C. Collot, T. Ghoul, N. Masmoudi, V. T. Nguyen. *Collapsing-ring blowup solutions for the Keller–Segel system in three dimensions and higher.* arXiv:2112.15518, 2021.
+- **[Key]** J. J. L. Velázquez. *Stability of some mechanisms of chemotactic aggregation.* SIAM Journal on Applied Mathematics 62, 1581–1633, 2002. [DOI](https://doi.org/10.1137/s0036139900380049)
+- **[SOTA]** P. Raphaël, R. Schweyer. *On the stability of critical chemotactic aggregation.* Mathematische Annalen 359, 267–377, 2014. [DOI](https://doi.org/10.1007/s00208-013-1002-6)
+- **[SOTA]** T. Ghoul, N. Masmoudi. *Minimal mass blowup solutions for the Patlak–Keller–Segel equation.* Communications on Pure and Applied Mathematics 71, 1957–2015, 2018. [DOI](https://doi.org/10.1002/cpa.21787)
+- **[SOTA]** C. Collot, T. Ghoul, N. Masmoudi, V. T. Nguyen. *Refined description and stability for singular solutions of the 2D Keller–Segel system.* Communications on Pure and Applied Mathematics 75, 1419–1516, 2022. [DOI](https://doi.org/10.1002/cpa.21988)
+- **[SOTA]** C. Collot, T. Ghoul, N. Masmoudi, V. T. Nguyen. *Collapsing-ring blowup solutions for the Keller–Segel system in three dimensions and higher.* arXiv:2112.15518, 2021. [DOI](https://doi.org/10.1016/j.jfa.2023.110065)
 - **[SOTA]** J. Dávila, M. del Pino, J. Dolbeault, M. Musso, J. Wei. *Infinite time blow-up in the Patlak–Keller–Segel system: existence and stability.* arXiv:1911.12417, 2019.
 - **[SOTA]** P. Souplet, M. Winkler. *Blow-up profiles for the parabolic–elliptic Keller–Segel system in dimensions $n\ge3$.* Communications in Mathematical Physics 367, 665–681, 2019.
-- **[SOTA]** M. Winkler. *Finite-time blow-up in the higher-dimensional parabolic–parabolic Keller–Segel system.* Journal de Mathématiques Pures et Appliquées 100, 748–767, 2013.
-- **[SOTA]** N. Mizoguchi. *Finite-time blowup in Cauchy problem of parabolic–parabolic chemotaxis system.* Journal de Mathématiques Pures et Appliquées 136, 2020.
+- **[SOTA]** M. Winkler. *Finite-time blow-up in the higher-dimensional parabolic–parabolic Keller–Segel system.* Journal de Mathématiques Pures et Appliquées 100, 748–767, 2013. [DOI](https://doi.org/10.1016/j.matpur.2013.01.020)
+- **[SOTA]** N. Mizoguchi. *Finite-time blowup in Cauchy problem of parabolic–parabolic chemotaxis system.* Journal de Mathématiques Pures et Appliquées 136, 2020. [DOI](https://doi.org/10.1016/j.matpur.2019.10.004)
 - **[Survey]** D. Horstmann. *From 1970 until present: the Keller–Segel model in chemotaxis and its consequences, I.* Jahresbericht der DMV 105, 103–165, 2003.
 - **[Survey]** N. Bellomo, A. Bellouquid, Y. Tao, M. Winkler. *Toward a mathematical theory of Keller–Segel models of pattern formation in biological tissues.* Mathematical Models and Methods in Applied Sciences 25, 1663–1763, 2015.
-- **[Book]** T. Suzuki. *Free Energy and Self-Interacting Particles.* Birkhäuser, 2005.
+- **[Book]** T. Suzuki. *Free Energy and Self-Interacting Particles.* Birkhäuser, 2005. [DOI](https://doi.org/10.1007/0-8176-4436-9)
+- **[SOTA]** Federico Buseghin, Juan Dávila, et al.. *Existence of Finite Time Blow-Up in Keller-Segel System.* 2026. — [DOI](https://doi.org/10.1007/s40818-026-00241-7)
+- **[SOTA]** Irfan Glogić, Birgit Schörkhuber. *Stable Singularity Formation for the Keller–Segel System in Three Dimensions.* 2024. — [DOI](https://doi.org/10.1007/s00205-023-01947-9)
 
 ## 10. Worked Example / Concrete Special Case
 

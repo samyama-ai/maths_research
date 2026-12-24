@@ -4,10 +4,11 @@ title: "Marino-Vafa Conjecture"
 topic: 04-topology
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Mariño-Vafa Conjecture
@@ -102,12 +103,14 @@ For the conjecture itself, the gap is closed: the ODE argument plus the $\tau=0$
 - **From the unknot to general knots.** The Mariño–Vafa formula is the framed *unknot* case. The **LMOV (Labastida–Mariño–Ooguri–Vafa) integrality conjecture** — that reformulated colored HOMFLY-PT invariants of an arbitrary knot $K$ have integer BPS expansion coefficients $N_{\nu,g,Q}\in\mathbb{Z}$ — is open in general. Proved: integrality of the *first* reformulated invariants (Kontsevich–Schwarz–Vologodsky-type arguments; Liu–Peng 2010 for a large class), torus knots (Kucharski–Sułkowski and others).
 - **Geometric interpretation.** No construction assigns to a general knot $K\subset S^3$ a Lagrangian $L_K\subset T^*S^3$ together with a rigorously defined open GW theory whose invariants are the HOMFLY-PT colored polynomials. Ekholm–Shende's skein-valued curve counting (2019–2023) is the most advanced attempt.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Skein-valued open GW.** Ekholm–Shende's *skein-valued curve counting* and the "HOMFLY skein of the brane" program give a rigorous framework in which the Mariño–Vafa amplitude is a skein-module element; the framed-unknot case is recovered and general knots are being pushed through. *(frontier — verify)*
 - **Topological recursion.** Eynard–Orantin recursion applied to the mirror curve $e^u+e^v=1$ reproduces the Mariño–Vafa amplitudes; the Bouchard–Klemm–Mariño–Pasquetti "remodeling conjecture" was proved for toric CY3 by Fang–Liu–Zong (2020), placing the framed-vertex amplitudes in a spectral-curve framework.
 - **Knots-quivers correspondence.** Kucharski–Reineke–Stošić–Sułkowski relate LMOV integrality to Donaldson–Thomas invariants of symmetric quivers; active at IFT Warsaw, Caltech, Uppsala. *(frontier — verify)*
 - **Groups.** Columbia (C.-C. M. Liu), Tsinghua/YMSC (K. Liu, J. Zhou circle), Caltech/Uppsala (Ekholm, Shende, Sułkowski), IHES/Saclay (Eynard).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Yang et al. (2024) on *On the Hodge-BGW correspondence* ([DOI](https://doi.org/10.4310/cntp.240904012105)); and Bousseau et al. (2024) on *Stable maps to Looijenga pairs* ([DOI](https://doi.org/10.2140/gt.2024.28.393)).
 
 ## 8. Future Work
 
@@ -118,7 +121,7 @@ For the conjecture itself, the gap is closed: the ODE argument plus the $\tau=0$
 
 ## 9. Key References
 
-- **[Foundational]** M. Mariño, C. Vafa. *Framed knots at large $N$.* In *Orbifolds in Mathematics and Physics*, Contemp. Math. **310**, AMS, 2002, pp. 185–204.
+- **[Foundational]** M. Mariño, C. Vafa. *Framed knots at large $N$.* In *Orbifolds in Mathematics and Physics*, Contemp. Math. **310**, AMS, 2002, pp. 185–204. [DOI](https://doi.org/10.1090/conm/310/05404)
 - **[Foundational]** C. Faber, R. Pandharipande. *Hodge integrals and Gromov–Witten theory.* Inventiones Mathematicae **139** (2000), 173–199. [DOI](https://doi.org/10.1007/s002229900028)
 - **[Foundational]** T. Ekedahl, S. Lando, M. Shapiro, A. Vainshtein. *Hodge integrals and Hurwitz numbers.* Inventiones Mathematicae **146** (2001), 297–327.
 - **[Proof]** C.-C. M. Liu, K. Liu, J. Zhou. *A proof of a conjecture of Mariño–Vafa on Hodge integrals.* Journal of Differential Geometry **65** (2003), no. 2, 289–340. [DOI](https://doi.org/10.4310/jdg/1090511689)
@@ -128,7 +131,9 @@ For the conjecture itself, the gap is closed: the ODE argument plus the $\tau=0$
 - **[Physics origin]** H. Ooguri, C. Vafa. *Knot invariants and topological strings.* Nuclear Physics B **577** (2000), 419–438. [DOI](https://doi.org/10.1016/s0550-3213(00)00118-8)
 - **[Physics origin]** M. Aganagic, A. Klemm, M. Mariño, C. Vafa. *The topological vertex.* Communications in Mathematical Physics **254** (2005), 425–478. [DOI](https://doi.org/10.1093/acprof:oso/9780198568490.003.0009)
 - **[Survey]** C.-C. M. Liu, K. Liu, J. Zhou. *Mariño–Vafa formula and Hodge integral identities.* Journal of Algebraic Geometry **15** (2006), 379–398. [DOI](https://doi.org/10.1090/s1056-3911-05-00419-4)
-- **[Survey]** M. Mariño. *Chern–Simons Theory, Matrix Models, and Topological Strings.* Oxford University Press, 2005.
+- **[Survey]** M. Mariño. *Chern–Simons Theory, Matrix Models, and Topological Strings.* Oxford University Press, 2005. [DOI](https://doi.org/10.1093/acprof:oso/9780198568490.001.0001)
+- **[SOTA]** Di Yang, Qingsheng Zhang. *On the Hodge-BGW correspondence.* 2024. — [DOI](https://doi.org/10.4310/cntp.240904012105)
+- **[SOTA]** Pierrick Bousseau, Andrea Brini, Michel van Garrel. *Stable maps to Looijenga pairs.* 2024. — [DOI](https://doi.org/10.2140/gt.2024.28.393)
 
 ## 10. Worked Example / Concrete Special Case
 

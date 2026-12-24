@@ -4,10 +4,11 @@ title: "Penrose Inequality"
 topic: 03-geometry
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Penrose Inequality
@@ -94,7 +95,7 @@ Proven: $R_g \ge 0$, $k=0$, $3\le n\le 7$, minimal-surface horizon. Conjectured:
 
 The exact missing step is a **quasi-local mass monotone along a flow that starts at a MOTS**. For a MOTS, $H = -\mathrm{tr}_\Sigma k \ne 0$, so $m_H(\Sigma) = \sqrt{|\Sigma|/16\pi}\,(1-\frac{1}{16\pi}\int H^2) < \sqrt{|\Sigma|/16\pi}$ in general: the Hawking mass **undershoots** the target at $t=0$, and no known substitute (Bartnik, Brown–York, Wang–Yau, Bray–Khuri's generalized Jang mass) is simultaneously (i) $\ge \sqrt{|\Sigma|/16\pi}$ on a MOTS, (ii) monotone under DEC, and (iii) asymptotic to the ADM mass. Producing such a functional — or a global flow of data sets converging to Schwarzschild through the constraint set — is the crossing point.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Spacetime harmonic functions.** Bray–Kazaras–Khuri–Stern's level-set technique (used for the spacetime positive mass theorem and mass–capacity estimates) is being pushed toward the Penrose bound; the obstruction is controlling the horizon term in the Stern-type integral identity. Groups at Duke, Stony Brook, and Columbia. *(frontier — verify)*
 - **Nonlinear potential theory.** Agostiniani–Mantegazza–Mazzieri–Oronzio give an IMCF-free proof of the $n=3$ Riemannian inequality via monotonicity along level sets of the harmonic/$p$-harmonic potential (Invent. Math. 2022 / CMP 2022); extensions to $n \ge 8$ and to charged and hyperbolic settings are active.
@@ -102,6 +103,8 @@ The exact missing step is a **quasi-local mass monotone along a flow that starts
 - **Null Penrose inequality.** Roesch–Scheuer and Alexakis develop foliations of null cones (shear-free / "cross-sections of foliation") along which a null Hawking mass is monotone; the general asymptotically-flat null cone remains open.
 - **Angular momentum and charge.** Conjectured $m \ge \sqrt{\frac{A}{16\pi} + \frac{\pi (2J)^2}{A}}$ (Kerr form) — proved only in axisymmetric, maximal, special classes (Dain, Khuri, Weinstein).
 - **Asymptotically hyperbolic Penrose inequality**, relevant to AdS/CFT and to the Bondi mass; open beyond graphical/conformally-flat classes.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Agostiniani et al. (2025) on *Riemannian Penrose inequality via nonlinear potential theory* ([DOI](https://doi.org/10.2422/2036-2145.202409_028)); and Hirsch et al. (2024) on *Monotone quantities of p-harmonic functions and their applications* ([DOI](https://doi.org/10.4310/pamq.2024.v20.n2.a1)).
 
 ## 8. Future Work
 
@@ -113,8 +116,8 @@ The exact missing step is a **quasi-local mass monotone along a flow that starts
 
 ## 9. Key References
 
-- **[Foundational]** R. Penrose. *Naked singularities.* Annals of the New York Academy of Sciences 224 (1973), 125–134.
-- **[Foundational]** R. Geroch. *Energy extraction.* Annals of the New York Academy of Sciences 224 (1973), 108–117.
+- **[Foundational]** R. Penrose. *Naked singularities.* Annals of the New York Academy of Sciences 224 (1973), 125–134. [DOI](https://doi.org/10.1111/j.1749-6632.1973.tb41447.x)
+- **[Foundational]** R. Geroch. *Energy extraction.* Annals of the New York Academy of Sciences 224 (1973), 108–117. [DOI](https://doi.org/10.1111/j.1749-6632.1973.tb41445.x)
 - **[Foundational]** P. S. Jang, R. M. Wald. *The positive energy conjecture and the cosmic censor hypothesis.* J. Math. Phys. 18 (1977), 41–44. [DOI](https://doi.org/10.1063/1.523134)
 - **[Foundational]** G. Huisken, T. Ilmanen. *The inverse mean curvature flow and the Riemannian Penrose inequality.* Journal of Differential Geometry 59 (2001), 353–437. [DOI](https://doi.org/10.4310/jdg/1090349447)
 - **[Foundational]** H. L. Bray. *Proof of the Riemannian Penrose inequality using the positive mass theorem.* Journal of Differential Geometry 59 (2001), 177–267. [DOI](https://doi.org/10.4310/jdg/1090349428)
@@ -124,9 +127,11 @@ The exact missing step is a **quasi-local mass monotone along a flow that starts
 - **[SOTA]** H. L. Bray, D. Kazaras, M. Khuri, D. Stern. *Harmonic functions and the mass of 3-dimensional asymptotically flat Riemannian manifolds.* Journal of Geometric Analysis 32 (2022), 184. [DOI](https://doi.org/10.1007/s12220-022-00924-0)
 - **[Counterexample]** G. Weinstein, S. Yamada. *On a Penrose inequality with charge.* Communications in Mathematical Physics 257 (2005), 703–723. [DOI](https://doi.org/10.1007/s00220-005-1355-0)
 - **[Counterexample]** A. Carrasco, M. Mars. *A counter-example to a recent version of the Penrose conjecture.* Classical and Quantum Gravity 27 (2010), 062001.
-- **[Survey]** H. L. Bray, P. T. Chruściel. *The Penrose inequality.* In *The Einstein Equations and the Large Scale Behavior of Gravitational Fields*, Birkhäuser, 2004, 39–70.
+- **[Survey]** H. L. Bray, P. T. Chruściel. *The Penrose inequality.* In *The Einstein Equations and the Large Scale Behavior of Gravitational Fields*, Birkhäuser, 2004, 39–70. [DOI](https://doi.org/10.1007/978-3-0348-7953-8_2)
 - **[Survey]** M. Mars. *Present status of the Penrose inequality.* Classical and Quantum Gravity 26 (2009), 193001. [DOI](https://doi.org/10.1088/0264-9381/26/19/193001)
-- **[Book]** D. A. Lee. *Geometric Relativity.* Graduate Studies in Mathematics 201, AMS, 2019.
+- **[Book]** D. A. Lee. *Geometric Relativity.* Graduate Studies in Mathematics 201, AMS, 2019. [DOI](https://doi.org/10.1090/gsm/201)
+- **[SOTA]** Virginia Agostiniani, Carlo Mantegazza, et al.. *Riemannian Penrose inequality via nonlinear potential theory.* 2025. — [DOI](https://doi.org/10.2422/2036-2145.202409_028)
+- **[SOTA]** Sven Hirsch, Pengzi Miao, Luen-Fai Tam. *Monotone quantities of p-harmonic functions and their applications.* 2024. — [DOI](https://doi.org/10.4310/pamq.2024.v20.n2.a1)
 
 ## 10. Worked Example / Concrete Special Case
 

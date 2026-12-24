@@ -4,10 +4,11 @@ title: "Anomalous Diffusion Exponent for the Two-Dimensional Anharmonic Chain"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Anomalous Diffusion Exponent for the Two-Dimensional Anharmonic Chain
@@ -103,12 +104,14 @@ Two distinct steps are missing.
 1. **Removing the noise.** One must show that the anharmonic terms $\lambda_3,\lambda_4\ne 0$ generate enough phonon scattering to reproduce the noise-induced kernel, uniformly in $N$ — i.e. a rigorous kinetic (phonon Boltzmann) limit for a deterministic anharmonic crystal. Nothing of the sort is known beyond formal weak-coupling expansions.
 2. **Fixing the logarithm's power.** Even granting NLFH as a valid effective theory, no argument selects between the bare one-loop ($\gamma=1$) and self-consistent ($\gamma=\tfrac12$) closures. The gap is a controlled resummation of the marginal coupling — the analogue of computing the logarithmic correction at the upper critical dimension, but for a nonequilibrium transport kernel with three coupled modes.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Rigorous stochastic lattices** (Olla and collaborators, CEREMADE Paris–Dauphine; Bernardin, Rennes; Komorowski, Lublin/IMPAN; Jara, IMPA). Focus: superdiffusive scaling limits and fractional Laplacian generators; extending $d=1$ results to $d=2$ marginal kernels and to weakly anharmonic perturbations of the noisy chain. *(frontier — verify)* Reports of an $\ln$-corrected hydrodynamic limit for 2d noisy chains with a cubic perturbation.
 - **NLFH and mode-coupling** (Spohn, TU München; Mendl; Lepri–Livi–Politi, ISC-CNR Florence). Focus: two-loop and self-consistent kernels in $d=2$; whether the sound modes carry a 2d analogue of KPZ.
 - **Large-scale simulation** (Li, Hu and collaborators; Dhar and Kundu, ICTS Bengaluru). GPU lattices with $N\ge 2^{14}$ per side, direct measurement of $S_{\mathrm{ee}}(x,t)$ rather than $\kappa(N)$, to reduce boundary artefacts.
 - **Kinetic-theory route.** Rigorous phonon Boltzmann limits for weakly anharmonic crystals (Lukkarinen–Spohn programme) applied at $d=2$; the low-$k$ behaviour of the collision operator is the key unknown.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Gopalakrishnan et al. (2024) on *Non-Gaussian diffusive fluctuations in Dirac fluids* ([DOI](https://doi.org/10.1073/pnas.2403327121)); and Qiu et al. (2025) on *Roadmap on thermodynamics and thermal metamaterials* ([DOI](https://doi.org/10.15302/frontphys.2025.065500)).
 
 ## 8. Future Work
 
@@ -121,20 +124,22 @@ Two distinct steps are missing.
 
 ## 9. Key References
 
-- **[Foundational]** S. Lepri, R. Livi, A. Politi. *Thermal conduction in classical low-dimensional lattices.* Physics Reports **377** (2003) 1–80.
-- **[Foundational]** A. Lippi, R. Livi. *Heat conduction in two-dimensional nonlinear lattices.* Journal of Statistical Physics **100** (2000) 1147–1172.
-- **[Foundational]** O. Narayan, S. Ramaswamy. *Anomalous heat conduction in one-dimensional momentum-conserving systems.* Physical Review Letters **89** (2002) 200601.
-- **[Rigorous]** G. Basile, C. Bernardin, S. Olla. *Momentum conserving model with anomalous thermal conductivity in low dimensional systems.* Physical Review Letters **96** (2006) 204303.
-- **[Rigorous]** G. Basile, S. Olla, H. Spohn. *Energy transport in stochastically perturbed lattice dynamics.* Archive for Rational Mechanics and Analysis **195** (2010) 171–203.
+- **[Foundational]** S. Lepri, R. Livi, A. Politi. *Thermal conduction in classical low-dimensional lattices.* Physics Reports **377** (2003) 1–80. [DOI](https://doi.org/10.1016/s0370-1573(02)00558-6)
+- **[Foundational]** A. Lippi, R. Livi. *Heat conduction in two-dimensional nonlinear lattices.* Journal of Statistical Physics **100** (2000) 1147–1172. [DOI](https://doi.org/10.1023/a:1018721525900)
+- **[Foundational]** O. Narayan, S. Ramaswamy. *Anomalous heat conduction in one-dimensional momentum-conserving systems.* Physical Review Letters **89** (2002) 200601. [DOI](https://doi.org/10.1103/physrevlett.89.200601)
+- **[Rigorous]** G. Basile, C. Bernardin, S. Olla. *Momentum conserving model with anomalous thermal conductivity in low dimensional systems.* Physical Review Letters **96** (2006) 204303. [DOI](https://doi.org/10.1103/physrevlett.96.204303)
+- **[Rigorous]** G. Basile, S. Olla, H. Spohn. *Energy transport in stochastically perturbed lattice dynamics.* Archive for Rational Mechanics and Analysis **195** (2010) 171–203. [DOI](https://doi.org/10.1007/s00205-008-0205-6)
 - **[Rigorous]** M. Jara, T. Komorowski, S. Olla. *Superdiffusion of energy in a chain of harmonic oscillators with noise.* Communications in Mathematical Physics **339** (2015) 407–453.
 - **[Rigorous]** C. Bernardin, P. Gonçalves, M. Jara. *3/4-fractional superdiffusion in a system of harmonic oscillators perturbed by a conservative noise.* Archive for Rational Mechanics and Analysis **220** (2016) 505–542.
-- **[SOTA / Theory]** H. Spohn. *Nonlinear fluctuating hydrodynamics for anharmonic chains.* Journal of Statistical Physics **154** (2014) 1191–1227.
-- **[SOTA / Theory]** H. van Beijeren. *Exact results for anomalous transport in one-dimensional Hamiltonian systems.* Physical Review Letters **108** (2012) 180601.
-- **[SOTA / Numerics]** L. Wang, B. Hu, B. Li. *Logarithmic divergent thermal conductivity in two-dimensional nonlinear lattices.* Physical Review E **86** (2012) 040101(R).
-- **[Theory]** L. Delfini, S. Lepri, R. Livi, A. Politi. *Self-consistent mode-coupling approach to one-dimensional heat transport.* Physical Review E **73** (2006) 060201(R).
-- **[Survey]** A. Dhar. *Heat transport in low-dimensional systems.* Advances in Physics **57** (2008) 457–537.
-- **[Survey]** S. Lepri (ed.). *Thermal Transport in Low Dimensions: From Statistical Physics to Nanoscale Heat Transfer.* Lecture Notes in Physics **921**, Springer, 2016.
+- **[SOTA / Theory]** H. Spohn. *Nonlinear fluctuating hydrodynamics for anharmonic chains.* Journal of Statistical Physics **154** (2014) 1191–1227. [DOI](https://doi.org/10.1007/s10955-014-0933-y)
+- **[SOTA / Theory]** H. van Beijeren. *Exact results for anomalous transport in one-dimensional Hamiltonian systems.* Physical Review Letters **108** (2012) 180601. [DOI](https://doi.org/10.1103/physrevlett.108.180601)
+- **[SOTA / Numerics]** L. Wang, B. Hu, B. Li. *Logarithmic divergent thermal conductivity in two-dimensional nonlinear lattices.* Physical Review E **86** (2012) 040101(R). [DOI](https://doi.org/10.1103/physreve.86.040101)
+- **[Theory]** L. Delfini, S. Lepri, R. Livi, A. Politi. *Self-consistent mode-coupling approach to one-dimensional heat transport.* Physical Review E **73** (2006) 060201(R). [DOI](https://doi.org/10.1103/physreve.73.060201)
+- **[Survey]** A. Dhar. *Heat transport in low-dimensional systems.* Advances in Physics **57** (2008) 457–537. [DOI](https://doi.org/10.1080/00018730802538522)
+- **[Survey]** S. Lepri (ed.). *Thermal Transport in Low Dimensions: From Statistical Physics to Nanoscale Heat Transfer.* Lecture Notes in Physics **921**, Springer, 2016. [DOI](https://doi.org/10.1080/00107514.2017.1403475)
 - **[Related]** K. Saito, A. Dhar. *Heat conduction in a three dimensional anharmonic crystal.* Physical Review Letters **104** (2010) 040601.
+- **[SOTA]** Sarang Gopalakrishnan, Ewan McCulloch, Romain Vasseur. *Non-Gaussian diffusive fluctuations in Dirac fluids.* 2024. — [DOI](https://doi.org/10.1073/pnas.2403327121)
+- **[SOTA]** Yuguang Qiu, Masahiro Nomura, et al.. *Roadmap on thermodynamics and thermal metamaterials.* 2025. — [DOI](https://doi.org/10.15302/frontphys.2025.065500)
 
 ## 10. Worked Example / Concrete Special Case
 

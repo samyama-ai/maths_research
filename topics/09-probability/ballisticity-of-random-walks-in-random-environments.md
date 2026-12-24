@@ -4,10 +4,11 @@ title: "Ballisticity of Random Walks in Random Environments"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Ballisticity of Random Walks in Random Environments
@@ -93,13 +94,15 @@ The gap is exactly the implication
 $$\text{transience in } \ell \ \Longrightarrow \ (P)_M \mid \ell \ \text{ for some } M \ge 15d+5 .$$
 Equivalently: prove $E_0[\tau_2 - \tau_1 \mid A_\ell] < \infty$, or exclude environments in which the annealed backtracking probability decays slower than any power of $L$ while still vanishing.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 * **Post-Guerra–Ramírez consolidation.** With $(T)_\gamma \equiv (T')$ settled, effort has shifted to whether $(T')$ itself is *equivalent* to directional transience under uniform ellipticity — i.e. whether the condition hierarchy is not merely internally collapsed but complete. Groups at PUC Chile / NYU Shanghai (Ramírez and collaborators) drive this line.
 * **Trap geometry and ellipticity thresholds.** Fribergh, Kious and coauthors quantify local trapping for elliptic (non-uniformly elliptic) walks, mapping the exact ellipticity moment at which zero-speed transience appears — narrowing where a counterexample could live. *(frontier — verify)*
 * **Dirichlet and random-conductance models** remain the testing ground: exactly solvable ballisticity thresholds ($\kappa = 1$) give the sharp shape of the trapping mechanism the conjecture must exclude.
 * **Renormalisation with fewer inputs.** Attempts to run the Berger–Drewitz–Ramírez scheme starting from purely qualitative transience, using entropy bounds on trap configurations instead of a seed polynomial estimate. No success reported. *(frontier — verify)*
 * **Quenched CLT in $d = 2, 3$ under $(T')$** is still incomplete and is pursued in parallel.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Poudevigne (2024) on *Limit theorem for sub-ballistic Random Walks in Dirichlet Environment in dimension d≥3* ([DOI](https://doi.org/10.1214/23-ejp945)); and Peretz (2025) on *Environment viewed from the particle and slowdown for ballistic RWRE in low dimensions* ([DOI](https://doi.org/10.1214/25-ejp1377)).
 
 ## 8. Future Work
 
@@ -115,19 +118,21 @@ Equivalently: prove $E_0[\tau_2 - \tau_1 \mid A_\ell] < \infty$, or exclude envi
 - **[Foundational]** H. Kesten, M. Kozlov, F. Spitzer. *A limit law for random walk in a random environment.* Compositio Mathematica 30, 145–168, 1975.
 - **[Foundational]** S. Kalikow. *Generalized random walk in a random environment.* Annals of Probability 9(5), 753–768, 1981.
 - **[Foundational]** Ya. G. Sinai. *The limiting behavior of a one-dimensional random walk in a random medium.* Theory of Probability and Its Applications 27(2), 256–268, 1982.
-- **[Foundational]** A.-S. Sznitman, M. Zerner. *A law of large numbers for random walks in random environment.* Annals of Probability 27(4), 1851–1869, 1999.
-- **[Foundational]** A.-S. Sznitman. *On a class of transient random walks in random environment.* Annals of Probability 29(2), 724–765, 2001.
-- **[Foundational]** A.-S. Sznitman. *An effective criterion for ballistic behavior of random walks in random environment.* Probability Theory and Related Fields 122(4), 509–544, 2002.
-- **[Foundational]** M. Zerner, F. Merkl. *A zero-one law for planar random walks in random environment.* Annals of Probability 29(4), 1716–1732, 2001.
-- **[SOTA / Recent]** N. Berger, A. Drewitz, A. F. Ramírez. *Effective polynomial ballisticity conditions for random walk in random environment.* Communications on Pure and Applied Mathematics 67(12), 1947–1973, 2014.
+- **[Foundational]** A.-S. Sznitman, M. Zerner. *A law of large numbers for random walks in random environment.* Annals of Probability 27(4), 1851–1869, 1999. [DOI](https://doi.org/10.1214/aop/1022874818)
+- **[Foundational]** A.-S. Sznitman. *On a class of transient random walks in random environment.* Annals of Probability 29(2), 724–765, 2001. [DOI](https://doi.org/10.1214/aop/1008956691)
+- **[Foundational]** A.-S. Sznitman. *An effective criterion for ballistic behavior of random walks in random environment.* Probability Theory and Related Fields 122(4), 509–544, 2002. [DOI](https://doi.org/10.1007/s004400100177)
+- **[Foundational]** M. Zerner, F. Merkl. *A zero-one law for planar random walks in random environment.* Annals of Probability 29(4), 1716–1732, 2001. [DOI](https://doi.org/10.1214/aop/1015345769)
+- **[SOTA / Recent]** N. Berger, A. Drewitz, A. F. Ramírez. *Effective polynomial ballisticity conditions for random walk in random environment.* Communications on Pure and Applied Mathematics 67(12), 1947–1973, 2014. [DOI](https://doi.org/10.1002/cpa.21500)
 - **[SOTA / Recent]** E. Guerra, A. F. Ramírez. *A proof of Sznitman's conjecture about ballistic random walks in random environments.* Journal of the London Mathematical Society, 2020.
 - **[SOTA / Recent]** C. Sabot. *Random Dirichlet environment viewed from the particle in dimension $d \ge 3$.* Annals of Probability 41(2), 722–743, 2013.
-- **[SOTA / Recent]** É. Bouchet. *Sub-ballistic random walk in Dirichlet environment.* Electronic Journal of Probability 18, paper 58, 2013.
+- **[SOTA / Recent]** É. Bouchet. *Sub-ballistic random walk in Dirichlet environment.* Electronic Journal of Probability 18, paper 58, 2013. [DOI](https://doi.org/10.1214/ejp.v18-2109)
 - **[SOTA / Recent]** M. Bramson, O. Zeitouni, M. Zerner. *Shortest spanning trees and a counterexample for random walks in random environments.* Annals of Probability 34(3), 821–856, 2006.
-- **[SOTA / Recent]** D. Campos, A. F. Ramírez. *Ellipticity criteria for ballistic behavior of random walks in random environment.* Probability Theory and Related Fields 160(1–2), 189–251, 2014.
+- **[SOTA / Recent]** D. Campos, A. F. Ramírez. *Ellipticity criteria for ballistic behavior of random walks in random environment.* Probability Theory and Related Fields 160(1–2), 189–251, 2014. [DOI](https://doi.org/10.1007/s00440-013-0527-7)
 - **[Survey]** O. Zeitouni. *Random walks in random environment.* Lectures on Probability Theory and Statistics, École d'Été de Probabilités de Saint-Flour XXXI, Lecture Notes in Mathematics 1837, Springer, 2004.
-- **[Survey]** A. Drewitz, A. F. Ramírez. *Selected topics in random walks in random environment.* In *Topics in Percolative and Disordered Systems*, Springer Proceedings in Mathematics & Statistics 69, 23–83, 2014.
-- **[Survey]** C. Sabot, L. Tournier. *Random walks in Dirichlet environment: an overview.* Annales de la Faculté des Sciences de Toulouse 26(2), 463–509, 2017.
+- **[Survey]** A. Drewitz, A. F. Ramírez. *Selected topics in random walks in random environment.* In *Topics in Percolative and Disordered Systems*, Springer Proceedings in Mathematics & Statistics 69, 23–83, 2014. [DOI](https://doi.org/10.1007/978-1-4939-0339-9_3)
+- **[Survey]** C. Sabot, L. Tournier. *Random walks in Dirichlet environment: an overview.* Annales de la Faculté des Sciences de Toulouse 26(2), 463–509, 2017. [DOI](https://doi.org/10.5802/afst.1542)
+- **[SOTA]** Rémy Poudevigne. *Limit theorem for sub-ballistic Random Walks in Dirichlet Environment in dimension d≥3.* 2024. — [DOI](https://doi.org/10.1214/23-ejp945)
+- **[SOTA]** Tal Peretz. *Environment viewed from the particle and slowdown for ballistic RWRE in low dimensions.* 2025. — [DOI](https://doi.org/10.1214/25-ejp1377)
 
 ## 10. Worked Example / Concrete Special Case
 

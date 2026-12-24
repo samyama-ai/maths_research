@@ -4,10 +4,11 @@ title: "Harris-Kesten Theorem for Bond Percolation"
 topic: 09-probability
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Harris-Kesten Theorem for Bond Percolation
@@ -95,13 +96,15 @@ Proven: $p_c(\mathbb{Z}^2)=1/2$ with $\theta(1/2)=0$; exact values for the self-
 
 Not proven: (i) $\theta(p_c)=0$ for $3 \le d \le 10$ — the single most-cited open problem descended from Harris–Kesten; (ii) any exact evaluation of $p_c$ outside the planar exactly-solvable list; (iii) conformal invariance of critical **bond** percolation on $\mathbb{Z}^2$ (Smirnov's proof is specific to the triangular site model, where the colour-swap symmetry of the hexagonal tiling is used); (iv) universality — that bond-$\mathbb{Z}^2$ has the same exponents ($5/36$, $5/48$, $43/18$) as site-triangular. The exact step needed for (i) is a proof that the one-arm probability $\mathbb{P}_{p_c}(0 \leftrightarrow \partial B_n)$ tends to $0$ in $d=3$, for which no mechanism — neither duality nor diagrammatic bound — is currently available.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Geneva school (Duminil-Copin and collaborators).** Randomised-algorithm and OSSS-inequality proofs of sharpness, extended to dependent models (random-cluster, Ising, Voronoi, Poisson-Boolean). Ongoing work on RSW without symmetry assumptions and on continuity of the phase transition for FK models with $1 \le q \le 4$.
 - **Universality of planar percolation.** Efforts to prove conformal invariance for bond-$\mathbb{Z}^2$ via discrete holomorphic observables or via Cardy's formula transported by coupling. Still unresolved *(frontier — verify)*.
 - **Lace expansion at lower $d$.** Fitzner–van der Hofstad's non-backtracking expansion reached $d \ge 11$; incremental improvements toward $d \ge 7$ are announced but not published *(frontier — verify)*.
 - **$d=3$ critical exponents.** Conformal-bootstrap and rigorous-numerics estimates for 3D percolation ($\beta \approx 0.4181$) sit outside rigorous reach; several groups (IHES, Cambridge, Kyoto) probe whether reflection positivity or a Ward-type identity could constrain them.
 - **Boolean-function methods.** Sharp-threshold and noise-sensitivity technology (Kalai, Schramm, Steif; Garban–Steif's monograph) continues to yield quantitative versions of Kesten's argument, including scaling limits of the near-critical and dynamical models.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Contreras et al. (2024) on *Supercritical percolation on graphs of polynomial growth* ([DOI](https://doi.org/10.1215/00127094-2023-0032)); and Glazman et al. (2025) on *Delocalisation and Continuity in 2D: Loop \textrm{O}(2), Six-Vertex, and Random-Cluster Models* ([DOI](https://doi.org/10.1007/s00220-025-05259-9)).
 
 ## 8. Future Work
 
@@ -115,19 +118,21 @@ Not proven: (i) $\theta(p_c)=0$ for $3 \le d \le 10$ — the single most-cited o
 
 - **[Foundational]** S. R. Broadbent and J. M. Hammersley. *Percolation processes I. Crystals and mazes.* Mathematical Proceedings of the Cambridge Philosophical Society **53** (1957), 629–641.
 - **[Foundational]** T. E. Harris. *A lower bound for the critical probability in a certain percolation process.* Mathematical Proceedings of the Cambridge Philosophical Society **56** (1960), 13–20.
-- **[Foundational]** H. Kesten. *The critical probability of bond percolation on the square lattice equals 1/2.* Communications in Mathematical Physics **74** (1980), 41–59.
-- **[Foundational]** L. Russo. *A note on percolation.* Zeitschrift für Wahrscheinlichkeitstheorie und verwandte Gebiete **43** (1978), 39–48.
-- **[Foundational]** P. D. Seymour and D. J. A. Welsh. *Percolation probabilities on the square lattice.* Annals of Discrete Mathematics **3** (1978), 227–245.
-- **[SOTA / Recent]** B. Bollobás and O. Riordan. *A short proof of the Harris–Kesten theorem.* Bulletin of the London Mathematical Society **38** (2006), 470–484.
-- **[SOTA / Recent]** H. Duminil-Copin and V. Tassion. *A new proof of the sharpness of the phase transition for Bernoulli percolation and the Ising model.* Communications in Mathematical Physics **343** (2016), 725–745.
-- **[SOTA / Recent]** V. Beffara and H. Duminil-Copin. *The self-dual point of the two-dimensional random-cluster model is critical for $q \ge 1$.* Probability Theory and Related Fields **153** (2012), 511–542.
+- **[Foundational]** H. Kesten. *The critical probability of bond percolation on the square lattice equals 1/2.* Communications in Mathematical Physics **74** (1980), 41–59. [DOI](https://doi.org/10.1007/bf01197577)
+- **[Foundational]** L. Russo. *A note on percolation.* Zeitschrift für Wahrscheinlichkeitstheorie und verwandte Gebiete **43** (1978), 39–48. [DOI](https://doi.org/10.1007/bf00535274)
+- **[Foundational]** P. D. Seymour and D. J. A. Welsh. *Percolation probabilities on the square lattice.* Annals of Discrete Mathematics **3** (1978), 227–245. [DOI](https://doi.org/10.1016/s0167-5060(08)70509-0)
+- **[SOTA / Recent]** B. Bollobás and O. Riordan. *A short proof of the Harris–Kesten theorem.* Bulletin of the London Mathematical Society **38** (2006), 470–484. [DOI](https://doi.org/10.1112/s002460930601842x)
+- **[SOTA / Recent]** H. Duminil-Copin and V. Tassion. *A new proof of the sharpness of the phase transition for Bernoulli percolation and the Ising model.* Communications in Mathematical Physics **343** (2016), 725–745. [DOI](https://doi.org/10.1007/s00220-015-2480-z)
+- **[SOTA / Recent]** V. Beffara and H. Duminil-Copin. *The self-dual point of the two-dimensional random-cluster model is critical for $q \ge 1$.* Probability Theory and Related Fields **153** (2012), 511–542. [DOI](https://doi.org/10.1007/s00440-011-0353-8)
 - **[SOTA / Recent]** R. Fitzner and R. van der Hofstad. *Mean-field behavior for nearest-neighbor percolation in $d>10$.* Electronic Journal of Probability **22** (2017), paper 43.
-- **[SOTA / Recent]** S. Smirnov. *Critical percolation in the plane: conformal invariance, Cardy's formula, scaling limits.* Comptes Rendus de l'Académie des Sciences, Série I **333** (2001), 239–244.
-- **[Survey]** G. Grimmett. *Percolation.* 2nd edition, Grundlehren der mathematischen Wissenschaften **321**, Springer, 1999.
-- **[Survey]** B. Bollobás and O. Riordan. *Percolation.* Cambridge University Press, 2006.
-- **[Survey]** H. Kesten. *Percolation Theory for Mathematicians.* Birkhäuser, 1982.
-- **[Survey]** C. Garban and J. E. Steif. *Noise Sensitivity of Boolean Functions and Percolation.* Cambridge University Press, 2014.
-- **[Related]** R. M. Burton and M. Keane. *Density and uniqueness in percolation.* Communications in Mathematical Physics **121** (1989), 501–505.
+- **[SOTA / Recent]** S. Smirnov. *Critical percolation in the plane: conformal invariance, Cardy's formula, scaling limits.* Comptes Rendus de l'Académie des Sciences, Série I **333** (2001), 239–244. [DOI](https://doi.org/10.1016/s0764-4442(01)01991-7)
+- **[Survey]** G. Grimmett. *Percolation.* 2nd edition, Grundlehren der mathematischen Wissenschaften **321**, Springer, 1999. [DOI](https://doi.org/10.1007/978-3-662-03981-6)
+- **[Survey]** B. Bollobás and O. Riordan. *Percolation.* Cambridge University Press, 2006. [DOI](https://doi.org/10.1017/cbo9781139167383)
+- **[Survey]** H. Kesten. *Percolation Theory for Mathematicians.* Birkhäuser, 1982. [DOI](https://doi.org/10.1007/978-1-4899-2730-9)
+- **[Survey]** C. Garban and J. E. Steif. *Noise Sensitivity of Boolean Functions and Percolation.* Cambridge University Press, 2014. [DOI](https://doi.org/10.1017/cbo9781139924160)
+- **[Related]** R. M. Burton and M. Keane. *Density and uniqueness in percolation.* Communications in Mathematical Physics **121** (1989), 501–505. [DOI](https://doi.org/10.1007/bf01217735)
+- **[SOTA]** Daniel Contreras, Sébastien Martineau, Vincent Tassion. *Supercritical percolation on graphs of polynomial growth.* 2024. — [DOI](https://doi.org/10.1215/00127094-2023-0032)
+- **[SOTA]** Alexander Glazman, Piet Lammers. *Delocalisation and Continuity in 2D: Loop \textrm{O}(2), Six-Vertex, and Random-Cluster Models.* 2025. — [DOI](https://doi.org/10.1007/s00220-025-05259-9)
 
 ## 10. Worked Example / Concrete Special Case
 

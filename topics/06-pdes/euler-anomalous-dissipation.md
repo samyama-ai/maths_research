@@ -4,10 +4,11 @@ title: "Euler Anomalous Dissipation"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Euler Anomalous Dissipation
@@ -83,13 +84,15 @@ The exact mathematical gap lies in establishing the mapping between viscous regu
 
 The barrier is proving that for a generic, open set of high-Reynolds initial data $u_0 \in L^2$, the deterministic sequence of viscous solutions $u^\nu(t)$ specifically satisfies $\lim_{\nu \to 0} \epsilon_\nu(t) > 0$. Convex integration inherently relies on adding high-frequency, non-local oscillations to the flow field; however, these exact high-frequency modes are aggressively damped by the Laplacian $\nu \Delta u^\nu$ in the Navier-Stokes equations, making it currently impossible to smoothly bridge the viscous construction with the inviscid wild solutions.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Active research directions are heavily focused on probabilistic and computational approaches:
 
 - **Spontaneous Stochasticity:** Researchers including Eyink, Drivas, and Flandoli are pursuing the hypothesis that deterministic rough initial data leads to a probabilistic ensemble of solutions in the $\nu \to 0$ limit. Under this framework, the trajectories $u^\nu$ converge to a Markovian measure on the space of trajectories. *(frontier — verify)* Anomalous dissipation is formulated as a property of this limiting measure rather than a single deterministic limit.
 - **Computer-Assisted Singularity Profiling:** Following Hou and Chen's recent breakthroughs (2022) demonstrating finite-time singularity formation for the 3D Euler equations, efforts are underway to perturb these singular profiles with small viscosity to analytically extract a strictly positive anomalous dissipation rate as the blow-up is regularized.
 - **Intermittency Corrections:** Exploring the discrepancy between the $1/3$ Onsager threshold and the slightly lower exponents observed empirically in turbulent flows due to spatial intermittency (multifractal models), requiring fine-tuned Besov and Triebel-Lizorkin space analysis.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Eyink (2024) on *Onsager's ‘ideal turbulence’ theory* ([DOI](https://doi.org/10.1017/jfm.2024.415)); and Giri et al. (2026) on *The L^3-based strong Onsager theorem* ([DOI](https://doi.org/10.4007/annals.2026.204.1.4)).
 
 ## 8. Future Work
 
@@ -100,13 +103,15 @@ Leading researchers have articulated several strategic pathways to cross the cur
 
 ## 9. Key References
 
-- **[Foundational]** Onsager, L. *Statistical hydrodynamics.* Il Nuovo Cimento (1943-1954), 6(2), 279-287, 1949.
+- **[Foundational]** Onsager, L. *Statistical hydrodynamics.* Il Nuovo Cimento (1943-1954), 6(2), 279-287, 1949. [DOI](https://doi.org/10.1007/bf02780991)
 - **[Foundational]** Constantin, P., E, W., & Titi, E. S. *Onsager's conjecture on the energy conservation for solutions of Euler's equation.* Communications in Mathematical Physics, 165(1), 207-209, 1994. [DOI](https://doi.org/10.1007/bf02099744)
 - **[Foundational]** Duchon, J., & Robert, R. *Inertial energy dissipation for weak solutions of incompressible Euler and Navier-Stokes equations.* Nonlinearity, 13(1), 249, 2000. [DOI](https://doi.org/10.1088/0951-7715/13/1/312)
 - **[SOTA / Recent]** Isett, P. *A proof of Onsager's conjecture.* Annals of Mathematics, 188(3), 871-963, 2018.
 - **[SOTA / Recent]** Buckmaster, T., De Lellis, C., Székelyhidi Jr, L., & Vicol, V. *Onsager's conjecture for admissible weak solutions.* Communications on Pure and Applied Mathematics, 72(2), 229-274, 2019. [DOI](https://doi.org/10.1002/cpa.21781)
 - **[SOTA / Recent]** Bedrossian, J., Blumenthal, A., & Punshon-Smith, S. *The Batchelor spectrum of passive scalar turbulence in stochastic fluid mechanics.* Communications on Pure and Applied Mathematics, 75(1), 143-221, 2022.
 - **[Survey]** Eyink, G. L. *Review of the Onsager "Ideal Turbulence" Theory.* arXiv preprint arXiv:1803.02223, 2018.
+- **[SOTA]** Gregory L. Eyink. *Onsager's ‘ideal turbulence’ theory.* 2024. — [DOI](https://doi.org/10.1017/jfm.2024.415)
+- **[SOTA]** Vikram Giri, HyunjuVE Kwon, Matthew Novack. *The L^3-based strong Onsager theorem.* 2026. — [DOI](https://doi.org/10.4007/annals.2026.204.1.4)
 
 ## 10. Worked Example / Concrete Special Case
 

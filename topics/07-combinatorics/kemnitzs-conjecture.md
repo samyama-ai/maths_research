@@ -4,10 +4,11 @@ title: "Kemnitz's Conjecture"
 topic: 07-combinatorics
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kemnitz's Conjecture
@@ -94,13 +95,15 @@ $$\text{Determine } c(d) = \lim_{n\to\infty} \frac{s(\mathbb{Z}_n^d)}{n}, \quad\
 
 Current knowledge for $d=3$: $8n-7 \le s(\mathbb{Z}_n^3) \le c(3)\,n$ with $c(3)$ known only via Alon–Dubiner's general bound, and $s(\mathbb{Z}_3^3)=19$ already exceeding $8\cdot 3-7=17$. The precise step needed is a structure theorem for length-$\ell$ sequences over $\mathbb{Z}_n^3$ with no zero-sum $n$-subsequence — an analogue of the "$\{0,1\}^2$ with multiplicity $n-1$ is essentially the only extremum" statement that Savchev–Chen establish in the plane.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Exact EGZ constants in dimension 3.** Groups around Geroldinger (Graz), Gao (Nankai) and Schmid continue to compute $s(\mathbb{Z}_n^3)$ for small $n$ and to test whether $s(\mathbb{Z}_n^3) = 9n-8$ holds for $n=3^k$ *(frontier — verify)*.
 - **Slice-rank / polynomial-method bounds.** Following Croot–Lev–Pach and Ellenberg–Gijswijt, Fox–Sauermann and Naslund gave $s(\mathbb{Z}_p^d) \le (Cp)^d$; refinements aimed at making $C$ explicit and small are active.
 - **Inverse problems.** Characterizing sequences of length $4n-4$ over $\mathbb{Z}_n^2$ with no zero-sum $n$-subsequence (the inverse Kemnitz problem) — Savchev–Chen's proof method is the natural entry point.
 - **Non-homocyclic groups.** $s(\mathbb{Z}_{n_1}\oplus\mathbb{Z}_{n_2})$ for $n_1 \mid n_2$ is settled ($= 2n_1+2n_2-3$), but rank-3 analogues remain open.
 - **Affine-cap connection.** The Edel et al. link between $\eta(\mathbb{Z}_3^d)$ and caps in $AG(d,3)$ ties higher-dimensional Kemnitz directly to cap-set progress.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes PENG et al. (2026) on *Exact Erdős–Ginzburg–Ziv and Short Zero-Sum Constants of Z_p^3 for p = 7, p = 11, and Primes p ≥ 2^131* ([DOI](https://doi.org/10.5281/zenodo.25055993)); and Wu et al. (2026) on *Improved Asymptotic Erdős–Ginzburg–Ziv Bounds in All Dimensions via Free-Argument Contraction and Marked-Face Localization* ([DOI](https://doi.org/10.5281/zenodo.25068161)).
 
 ## 8. Future Work
 
@@ -115,15 +118,17 @@ Current knowledge for $d=3$: $8n-7 \le s(\mathbb{Z}_n^3) \le c(3)\,n$ with $c(3)
 - **[Foundational]** P. Erdős, A. Ginzburg, A. Ziv. *Theorem in the additive number theory.* Bull. Res. Council Israel 10F (1961), 41–43.
 - **[Foundational]** H. Harborth. *Ein Extremalproblem für Gitterpunkte.* J. Reine Angew. Math. 262/263 (1973), 356–360.
 - **[Foundational]** A. Kemnitz. *On a lattice point problem.* Ars Combinatoria 16B (1983), 151–160.
-- **[Key bound]** N. Alon, M. Dubiner. *A lattice point problem and additive number theory.* Combinatorica 15 (1995), 301–309.
+- **[Key bound]** N. Alon, M. Dubiner. *A lattice point problem and additive number theory.* Combinatorica 15 (1995), 301–309. [DOI](https://doi.org/10.1007/bf01299737)
 - **[Key bound]** L. Rónyai. *On a conjecture of Kemnitz.* Combinatorica 20 (2000), 569–573.
-- **[SOTA / Resolution]** C. Reiher. *On Kemnitz' conjecture concerning lattice points in the plane.* The Ramanujan Journal 13 (2007), 333–337.
-- **[SOTA / Resolution]** S. Savchev, F. Chen. *Kemnitz' conjecture revisited.* Discrete Mathematics 307 (2007), 2671–2679.
-- **[Higher dimensions]** C. Elsholtz. *Lower bounds for multidimensional zero sums.* Combinatorica 24 (2004), 351–358.
-- **[Higher dimensions]** Y. Edel, C. Elsholtz, A. Geroldinger, S. Kubertin, L. Rackham. *Zero-sum problems in finite abelian groups and affine caps.* Quarterly J. Math. 58 (2007), 159–186.
+- **[SOTA / Resolution]** C. Reiher. *On Kemnitz' conjecture concerning lattice points in the plane.* The Ramanujan Journal 13 (2007), 333–337. [DOI](https://doi.org/10.1007/s11139-006-0256-y)
+- **[SOTA / Resolution]** S. Savchev, F. Chen. *Kemnitz' conjecture revisited.* Discrete Mathematics 307 (2007), 2671–2679. [DOI](https://doi.org/10.1016/j.disc.2005.02.018)
+- **[Higher dimensions]** C. Elsholtz. *Lower bounds for multidimensional zero sums.* Combinatorica 24 (2004), 351–358. [DOI](https://doi.org/10.1007/s00493-004-0022-y)
+- **[Higher dimensions]** Y. Edel, C. Elsholtz, A. Geroldinger, S. Kubertin, L. Rackham. *Zero-sum problems in finite abelian groups and affine caps.* Quarterly J. Math. 58 (2007), 159–186. [DOI](https://doi.org/10.1093/qmath/ham003)
 - **[Recent]** J. Fox, L. Sauermann. *Erdős–Ginzburg–Ziv constants by avoiding three-term arithmetic progressions.* Electronic J. Combinatorics 25 (2018), \#P2.14.
 - **[Recent]** E. Naslund. *Exponential bounds for the Erdős–Ginzburg–Ziv constant.* J. Combinatorial Theory Ser. A 174 (2020), 105185.
 - **[Survey]** W. Gao, A. Geroldinger. *Zero-sum problems in finite abelian groups: a survey.* Expositiones Mathematicae 24 (2006), 337–369.
+- **[SOTA]** Qian PENG, Peiwei Wu. *Exact Erdős–Ginzburg–Ziv and Short Zero-Sum Constants of Z_p^3 for p = 7, p = 11, and Primes p ≥ 2^131.* 2026. — [DOI](https://doi.org/10.5281/zenodo.25055993)
+- **[SOTA]** Peiwei Wu, Qian PENG. *Improved Asymptotic Erdős–Ginzburg–Ziv Bounds in All Dimensions via Free-Argument Contraction and Marked-Face Localization.* 2026. — [DOI](https://doi.org/10.5281/zenodo.25068161)
 
 ## 10. Worked Example / Concrete Special Case
 

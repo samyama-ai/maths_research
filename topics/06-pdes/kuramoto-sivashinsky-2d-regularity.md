@@ -4,10 +4,11 @@ title: "Kuramoto-Sivashinsky 2D Regularity"
 topic: 06-pdes
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kuramoto–Sivashinsky 2D Regularity
@@ -105,22 +106,22 @@ for arbitrary $L_1,L_2$ and arbitrary data, with **no** smallness. Equivalently:
 
 ## 9. Key References
 
-- **[Foundational]** Y. Kuramoto, T. Tsuzuki. *Persistent propagation of concentration waves in dissipative media far from thermal equilibrium.* Progress of Theoretical Physics **55** (1976), 356–369.
+- **[Foundational]** Y. Kuramoto, T. Tsuzuki. *Persistent propagation of concentration waves in dissipative media far from thermal equilibrium.* Progress of Theoretical Physics **55** (1976), 356–369. [DOI](https://doi.org/10.1143/ptp.55.356)
 - **[Foundational]** G. I. Sivashinsky. *Nonlinear analysis of hydrodynamic instability in laminar flames — I. Derivation of basic equations.* Acta Astronautica **4** (1977), 1177–1206.
-- **[Foundational]** B. Nicolaenko, B. Scheurer, R. Temam. *Some global dynamical properties of the Kuramoto–Sivashinsky equations: nonlinear stability and attractors.* Physica D **16** (1985), 155–183.
-- **[Foundational / 1D SOTA]** F. Otto. *Optimal bounds on the Kuramoto–Sivashinsky equation.* Journal of Functional Analysis **257** (2009), 2188–2245.
+- **[Foundational]** B. Nicolaenko, B. Scheurer, R. Temam. *Some global dynamical properties of the Kuramoto–Sivashinsky equations: nonlinear stability and attractors.* Physica D **16** (1985), 155–183. [DOI](https://doi.org/10.1016/0167-2789(85)90056-9)
+- **[Foundational / 1D SOTA]** F. Otto. *Optimal bounds on the Kuramoto–Sivashinsky equation.* Journal of Functional Analysis **257** (2009), 2188–2245. [DOI](https://doi.org/10.1016/j.jfa.2009.01.034)
 - **[1D bounds]** J. C. Bronski, T. N. Gambill. *Uncertainty estimates and $L^2$ bounds for the Kuramoto–Sivashinsky equation.* Nonlinearity **19** (2006), 2023–2039.
-- **[1D bounds]** P. Collet, J.-P. Eckmann, H. Epstein, J. Stubbe. *A global attracting set for the Kuramoto–Sivashinsky equation.* Communications in Mathematical Physics **152** (1993), 203–214.
-- **[2D thin domains]** G. R. Sell, M. Taboada. *Local dissipativity and attractors for the Kuramoto–Sivashinsky equation in thin 2D domains.* Nonlinear Analysis: TMA **18** (1992), 671–687.
+- **[1D bounds]** P. Collet, J.-P. Eckmann, H. Epstein, J. Stubbe. *A global attracting set for the Kuramoto–Sivashinsky equation.* Communications in Mathematical Physics **152** (1993), 203–214. [DOI](https://doi.org/10.1007/bf02097064)
+- **[2D thin domains]** G. R. Sell, M. Taboada. *Local dissipativity and attractors for the Kuramoto–Sivashinsky equation in thin 2D domains.* Nonlinear Analysis: TMA **18** (1992), 671–687. [DOI](https://doi.org/10.1016/0362-546x(92)90006-z)
 - **[2D]** L. Molinet. *Local dissipativity in $L^2$ for the Kuramoto–Sivashinsky equation in spatial dimension 2.* Journal of Dynamics and Differential Equations **12** (2000), 533–556.
-- **[2D anisotropic]** S. Benachour, I. Kukavica, W. Rusin, M. Ziane. *Anisotropic estimates for the two-dimensional Kuramoto–Sivashinsky equation.* Journal of Dynamics and Differential Equations **26** (2014), 461–476.
-- **[SOTA / Recent]** D. M. Ambrose, A. L. Mazzucato. *Global existence and analyticity for the 2D Kuramoto–Sivashinsky equation.* Journal of Dynamics and Differential Equations **31** (2019), 1525–1547.
+- **[2D anisotropic]** S. Benachour, I. Kukavica, W. Rusin, M. Ziane. *Anisotropic estimates for the two-dimensional Kuramoto–Sivashinsky equation.* Journal of Dynamics and Differential Equations **26** (2014), 461–476. [DOI](https://doi.org/10.1007/s10884-014-9372-3)
+- **[SOTA / Recent]** D. M. Ambrose, A. L. Mazzucato. *Global existence and analyticity for the 2D Kuramoto–Sivashinsky equation.* Journal of Dynamics and Differential Equations **31** (2019), 1525–1547. [DOI](https://doi.org/10.1007/s10884-018-9656-0)
 - **[SOTA / Recent]** D. M. Ambrose, A. L. Mazzucato. *Global solutions of the two-dimensional Kuramoto–Sivashinsky equation with a linearly growing mode in each direction.* Journal of Nonlinear Science **31** (2021), article 96.
 - **[SOTA / Recent]** M. Coti Zelati, M. Dolce, Y. Feng, A. L. Mazzucato. *Global existence for the two-dimensional Kuramoto–Sivashinsky equation with a shear flow.* Journal of Evolution Equations **21** (2021), 5079–5099.
-- **[SOTA / Recent]** Y. Feng, A. L. Mazzucato. *Global existence for the two-dimensional Kuramoto–Sivashinsky equation with advection.* Communications in Partial Differential Equations **47** (2022), 279–306.
-- **[SOTA / Recent]** A. Larios, K. Yamazaki. *On the well-posedness of an anisotropically-reduced two-dimensional Kuramoto–Sivashinsky equation.* Physica D **411** (2020), 132560.
-- **[Computational]** A. Kalogirou, E. E. Keaveny, D. T. Papageorgiou. *An in-depth numerical study of the two-dimensional Kuramoto–Sivashinsky equation.* Proceedings of the Royal Society A **471** (2015), 20140932.
-- **[Survey]** R. Temam. *Infinite-Dimensional Dynamical Systems in Mechanics and Physics*, 2nd ed. Springer Applied Mathematical Sciences 68, 1997.
+- **[SOTA / Recent]** Y. Feng, A. L. Mazzucato. *Global existence for the two-dimensional Kuramoto–Sivashinsky equation with advection.* Communications in Partial Differential Equations **47** (2022), 279–306. [DOI](https://doi.org/10.1080/03605302.2021.1975131)
+- **[SOTA / Recent]** A. Larios, K. Yamazaki. *On the well-posedness of an anisotropically-reduced two-dimensional Kuramoto–Sivashinsky equation.* Physica D **411** (2020), 132560. [DOI](https://doi.org/10.1016/j.physd.2020.132560)
+- **[Computational]** A. Kalogirou, E. E. Keaveny, D. T. Papageorgiou. *An in-depth numerical study of the two-dimensional Kuramoto–Sivashinsky equation.* Proceedings of the Royal Society A **471** (2015), 20140932. [DOI](https://doi.org/10.1098/rspa.2014.0932)
+- **[Survey]** R. Temam. *Infinite-Dimensional Dynamical Systems in Mechanics and Physics*, 2nd ed. Springer Applied Mathematical Sciences 68, 1997. [DOI](https://doi.org/10.1007/978-1-4612-0645-3)
 
 ## 10. Worked Example / Concrete Special Case
 

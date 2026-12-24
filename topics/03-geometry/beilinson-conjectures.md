@@ -4,10 +4,11 @@ title: "Beilinson Conjectures"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Beilinson Conjectures
@@ -101,7 +102,7 @@ Proved cases occupy the region where the motive is *automorphic and of small ran
 
 The exact missing step is a **two-sided rank computation**: a construction functor producing $\ge \operatorname{ord}_{s=i+1-n}L$ independent motivic classes for arbitrary $X$, matched by an Euler-system bound showing no more exist. Currently only sporadic constructions on one side and Kato-type bounds in one family on the other are available. Bridging requires either (a) a general theory of motivic $L$-values from the conjectural motivic $t$-structure on $\mathrm{DM}(\mathbb{Q})$ — which itself needs the standard conjectures — or (b) a functorial transfer moving proved automorphic cases along Langlands functoriality to all motives, which needs full potential automorphy in every rank and weight.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Higher regulators of Shimura varieties.** Kings (Regensburg), Lemma (Paris), Cauchi, Rodrigues Jacinto: motivic Eisenstein classes and Siegel units for $\mathrm{GSp}_4$, $\mathrm{GU}(2,1)$, aiming at $n$ near-central. Non-vanishing at the boundary is the recurring technical core.
 - **Euler systems programme.** Loeffler–Zerbes (UCL/Heidelberg) and collaborators: Lefschetz-type and Rankin–Eisenstein classes give Bloch–Kato bounds for $\mathrm{GSp}_4$ and $\mathrm{GL}_2\times\mathrm{GL}_2$ motives; these feed the upper-bound half of Beilinson's rank prediction. *(frontier — verify: extensions to higher-rank groups announced in preprint form.)*
@@ -109,6 +110,8 @@ The exact missing step is a **two-sided rank computation**: a construction funct
 - **$p$-adic analogues.** Syntomic regulators and rigid-syntomic Beilinson conjectures (Besser, Bannai, Nekovář–Nizioł); progress here is faster because $p$-adic $L$-functions are constructible.
 - **Motivic homotopy input.** Use of $\mathbb{A}^1$-homotopy and Milnor–Witt refinements to control the integral part. *(frontier — verify.)*
 - **Numerics.** PARI/Magma and de Jeu's algorithms verify new curve and surface families to high precision; useful as falsification tests, never as proof.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Longo et al. (2026) on *The Tamagawa number conjecture and Kolyvagin’s conjecture for motives of modular forms* ([DOI](https://doi.org/10.1007/s40687-026-00646-7)).
 
 ## 8. Future Work
 
@@ -133,9 +136,10 @@ The exact missing step is a **two-sided rank computation**: a construction funct
 - **[Partial]** A. Huber, G. Kings. *Bloch–Kato conjecture and Main Conjecture of Iwasawa theory for Dirichlet characters.* Duke Math. J. 119 (2003), 393–464. [DOI](https://doi.org/10.1215/s0012-7094-03-11931-6)
 - **[Partial]** K. Kato. *$p$-adic Hodge theory and values of zeta functions of modular forms.* Astérisque 295 (2004), 117–290.
 - **[Structural]** A. J. Scholl. *Integral elements in $K$-theory and products of modular curves.* NATO Sci. Ser. C 548, Kluwer, 2000, 467–489. [DOI](https://doi.org/10.1007/978-94-011-4098-0_17)
-- **[Computational]** S. Bloch, D. Grayson. *$K_2$ and $L$-functions of elliptic curves: computer calculations.* Contemp. Math. 55 (1986), 79–88.
+- **[Computational]** S. Bloch, D. Grayson. *$K_2$ and $L$-functions of elliptic curves: computer calculations.* Contemp. Math. 55 (1986), 79–88. [DOI](https://doi.org/10.1090/conm/055.1/862631)
 - **[SOTA / Recent]** T. Dokchitser, R. de Jeu, D. Zagier. *Numerical verification of Beilinson's conjecture for $K_2$ of hyperelliptic curves.* Compositio Math. 142 (2006), 339–373.
 - **[SOTA / Recent]** F. Brunault, W. Zudilin. *Many Variations of Mahler Measures: A Lasting Symphony.* Aust. Math. Soc. Lecture Series 28, Cambridge University Press, 2020.
+- **[SOTA]** Matteo Longo, Stefano Vigni. *The Tamagawa number conjecture and Kolyvagin’s conjecture for motives of modular forms.* 2026. — [DOI](https://doi.org/10.1007/s40687-026-00646-7)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Boussinesq Stratification Limit"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Boussinesq Stratification Limit
@@ -90,13 +91,15 @@ Proven: convergence on $[0,T]$ with $T$ fixed and $N$-independent, plus global e
 
 The exact missing step is a **uniform-in-$N$ a priori estimate in $H^s$, $s>5/2$, on time scales $\to\infty$**, which requires quantifying the cancellation in the non-resonant part of the nonlinearity beyond one normal-form step. Concretely: after one normal form, the remaining terms are (i) resonant, controlled only by the limit system's own regularity theory, and (ii) near-resonant terms with small denominators $|\omega(\xi)\pm\omega(\eta)\pm\omega(\xi+\eta)|$ that are not bounded below by any power of $N$ because $\omega$ is degree-0 homogeneous. Closing (ii) needs a genuinely new multilinear estimate; closing (i) needs global regularity for the VSHF-coupled limit system, itself open.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Dispersive/normal-form school** (Widmayer, Ionescu, Pausader, Pusateri, and collaborators): space-time resonance methods for anisotropic degenerate dispersion; the rotating 3D Euler stabilization result of Guo–Huang–Pausader–Widmayer (CPAM 2023) is the model to transfer to the stratified case. Extending it to $\omega=N|\xi_h|/|\xi|$ is an active target. *(frontier — verify)*
 - **Stratified shear stability** (Bianchini, Coti Zelati, Dolce, Zelati's group at Imperial/SISSA): inviscid damping and enhanced dissipation near stratified Couette flow at $\mathrm{Ri}>1/4$, giving quantitative control of the slow manifold's own dynamics.
 - **Japanese school** (Takada, Lee, Iwabuchi): sharper Strichartz and bilinear estimates for the stratified and rotating-stratified semigroups; scaling-critical global well-posedness with $N$-dependent smallness thresholds.
 - **Compressible derivation** (Feireisl, Novotný, Bella, Brezina): stratified/anelastic limits with variable background density and on domains with large volume, and quantitative relative-energy error rates. *(frontier — verify)*
 - **Numerical/asymptotic** (Wingate, Julien, Knobloch): reduced models at low Rossby with finite Froude number, and identification of which resonant families survive.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Zelati et al. (2026) on *Stability of Viscous Three‐Dimensional Stratified Couette Flow via Dispersion and Mixing* ([DOI](https://doi.org/10.1002/cpa.70048)); and Lin et al. (2025) on *Stability and Large-Time Behavior on 3D Incompressible MHD Equations with Partial Dissipation Near a Background Magnetic Field* ([DOI](https://doi.org/10.1007/s00205-025-02100-4)).
 
 ## 8. Future Work
 
@@ -109,7 +112,7 @@ The exact missing step is a **uniform-in-$N$ a priori estimate in $H^s$, $s>5/2$
 ## 9. Key References
 
 - **[Foundational]** J. Boussinesq. *Théorie analytique de la chaleur*, vol. 2. Gauthier-Villars, Paris, 1903.
-- **[Foundational]** K. R. Rajagopal, M. Růžička, A. R. Srinivasa. *On the Oberbeck–Boussinesq approximation.* Mathematical Models and Methods in Applied Sciences 6(8), 1996.
+- **[Foundational]** K. R. Rajagopal, M. Růžička, A. R. Srinivasa. *On the Oberbeck–Boussinesq approximation.* Mathematical Models and Methods in Applied Sciences 6(8), 1996. [DOI](https://doi.org/10.1142/s0218202596000481)
 - **[Foundational]** A. Babin, A. Mahalov, B. Nicolaenko. *Fast singular oscillating limits and global regularity for the 3D primitive equations of geophysics.* M2AN Mathematical Modelling and Numerical Analysis 34(2), 2000. [DOI](https://doi.org/10.1051/m2an:2000138)
 - **[Foundational]** P. F. Embid, A. J. Majda. *Averaging over fast gravity waves for geophysical flows with arbitrary potential vorticity.* Communications in Partial Differential Equations 21, 1996.
 - **[Foundational]** D. Bourgeois, J. T. Beale. *Validity of the quasigeostrophic model for large-scale flow in the atmosphere and ocean.* SIAM Journal on Mathematical Analysis 25(4), 1994. [DOI](https://doi.org/10.1137/s0036141092234980)
@@ -120,9 +123,11 @@ The exact missing step is a **uniform-in-$N$ a priori estimate in $H^s$, $s>5/2$
 - **[SOTA]** E. Feireisl, A. Novotný. *The Oberbeck–Boussinesq approximation as a singular limit of the full Navier–Stokes–Fourier system.* Journal of Mathematical Fluid Mechanics 11, 2009.
 - **[SOTA]** F. Charve. *Global well-posedness and asymptotics for a geophysical fluid system.* Communications in Partial Differential Equations 29, 2004. [DOI](https://doi.org/10.1081/pde-200043510)
 - **[SOTA]** R. Bianchini, M. Coti Zelati, M. Dolce. *Linear inviscid damping for shear flows near Couette in the 2D stably stratified regime.* Indiana University Mathematics Journal 71(4), 2022. [DOI](https://doi.org/10.1512/iumj.2022.71.9040)
-- **[Survey/Book]** J.-Y. Chemin, B. Desjardins, I. Gallagher, E. Grenier. *Mathematical Geophysics: An Introduction to Rotating Fluids and the Navier–Stokes Equations.* Oxford University Press, 2006.
+- **[Survey/Book]** J.-Y. Chemin, B. Desjardins, I. Gallagher, E. Grenier. *Mathematical Geophysics: An Introduction to Rotating Fluids and the Navier–Stokes Equations.* Oxford University Press, 2006. [DOI](https://doi.org/10.1093/oso/9780198571339.001.0001)
 - **[Survey/Book]** E. Feireisl, A. Novotný. *Singular Limits in Thermodynamics of Viscous Fluids.* Birkhäuser, 2009 (2nd ed. 2017). [DOI](https://doi.org/10.1007/978-3-7643-8843-0)
 - **[Survey/Book]** A. J. Majda. *Introduction to PDEs and Waves for the Atmosphere and Ocean.* Courant Lecture Notes 9, AMS, 2003. [DOI](https://doi.org/10.1090/cln/009)
+- **[SOTA]** Michele Coti Zelati, Augusto Del Zotto, Klaus Widmayer. *Stability of Viscous Three‐Dimensional Stratified Couette Flow via Dispersion and Mixing.* 2026. — [DOI](https://doi.org/10.1002/cpa.70048)
+- **[SOTA]** Hongxia Lin, Jiahong Wu, Yi Zhu. *Stability and Large-Time Behavior on 3D Incompressible MHD Equations with Partial Dissipation Near a Background Magnetic Field.* 2025. — [DOI](https://doi.org/10.1007/s00205-025-02100-4)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Hydrodynamic Limit of the Zero-Range Process"
 topic: 09-probability
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hydrodynamic Limit of the Zero-Range Process
@@ -106,13 +107,15 @@ Crossing it requires an *equivalence-of-ensembles substitute at supercritical de
 $$\lim_{k\to\infty}\lim_{N\to\infty}\ \mathbb{E}_{\mu_N}\Big|\frac{1}{|\Lambda_k|}\sum_{y\in\Lambda_k}\big(g(\eta_y)-\Phi(\rho^k_x)\big)\Big| = 0$$
 that survives when $\rho^k_x>\rho_c$. Since the excess sits on $O(1)$ sites, the block average of $g$ still converges to $\varphi_c$ — the heuristic is correct — but no proof controls the fluctuation of the condensate location on the diffusive time scale.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Condensing hydrodynamics beyond subcriticality.** Groups around Stamatakis (Athens), Grosskinsky (Augsburg), Loulakis and Armendáriz (Athens / Buenos Aires) pursue the supercritical case via a two-scale decomposition: fluid phase + point-mass condensate tracked as a separate measure-valued process. *(frontier — verify)* Preprints propose a limit in the space of finite measures where the condensate contributes a Dirac atom whose weight solves a mass-balance ODE coupled to the PDE.
 - **Metastable condensate motion.** Beltrán–Landim martingale/trace-process approach and the Armendáriz–Grosskinsky–Loulakis thermodynamic-limit result are being pushed to $d\ge2$ and non-reversible kernels.
 - **Fluctuations and KPZ.** Weakly asymmetric ZRP as a microscopic model for the KPZ equation via energy solutions (Gonçalves–Jara; Gubinelli–Perkowski uniqueness, *JAMS* 31, 2018). Open: KPZ fluctuations at criticality $\rho=\rho_c$.
 - **Constructive / variational Euler hydrodynamics.** Bahadoran–Saada school (Clermont, Paris 13) extending Euler hydrodynamics to random environments and to non-translation-invariant condensing rates.
 - **Non-attractive Euler limit.** Relative-entropy and $L^1$-stability approaches (following Jara–Menezes-type quantitative hydrodynamics) *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Cannizzaro et al. (2024) on *From ABC to KPZ* ([DOI](https://doi.org/10.1007/s00440-024-01314-z)).
 
 ## 8. Future Work
 
@@ -124,20 +127,21 @@ that survives when $\rho^k_x>\rho_c$. Since the excess sits on $O(1)$ sites, the
 
 ## 9. Key References
 
-- **[Foundational]** F. Spitzer. *Interaction of Markov processes.* Advances in Mathematics 5, 246–290, 1970.
-- **[Foundational]** E. D. Andjel. *Invariant measures for the zero range process.* Annals of Probability 10(3), 525–547, 1982.
+- **[Foundational]** F. Spitzer. *Interaction of Markov processes.* Advances in Mathematics 5, 246–290, 1970. [DOI](https://doi.org/10.1016/0001-8708(70)90034-4)
+- **[Foundational]** E. D. Andjel. *Invariant measures for the zero range process.* Annals of Probability 10(3), 525–547, 1982. [DOI](https://doi.org/10.1214/aop/1176993765)
 - **[Foundational]** F. Rezakhanlou. *Hydrodynamic limit for attractive particle systems on $\mathbb{Z}^d$.* Communications in Mathematical Physics 140(3), 417–448, 1991.
 - **[Foundational]** C. Landim. *Hydrodynamical limit for asymmetric attractive particle systems on $\mathbb{Z}^d$.* Annales de l'IHP Probabilités et Statistiques 27, 559–581, 1991.
-- **[Book / Survey]** C. Kipnis, C. Landim. *Scaling Limits of Interacting Particle Systems.* Grundlehren der mathematischen Wissenschaften 320, Springer, 1999.
-- **[Book]** T. M. Liggett. *Interacting Particle Systems.* Springer, 1985 (reprinted 2005).
-- **[SOTA]** S. Grosskinsky, G. M. Schütz, H. Spohn. *Condensation in the zero range process: stationary and dynamical properties.* Journal of Statistical Physics 113, 389–410, 2003.
-- **[SOTA]** I. Armendáriz, M. Loulakis. *Thermodynamic limit for the invariant measures in supercritical zero range processes.* Probability Theory and Related Fields 145, 175–188, 2009.
-- **[SOTA]** M. Stamatakis. *Hydrodynamic limit of mean zero condensing zero range processes with sub-critical initial profiles.* Journal of Statistical Physics 158, 87–104, 2015.
+- **[Book / Survey]** C. Kipnis, C. Landim. *Scaling Limits of Interacting Particle Systems.* Grundlehren der mathematischen Wissenschaften 320, Springer, 1999. [DOI](https://doi.org/10.1007/978-3-662-03752-2)
+- **[Book]** T. M. Liggett. *Interacting Particle Systems.* Springer, 1985 (reprinted 2005). [DOI](https://doi.org/10.1007/b138374)
+- **[SOTA]** S. Grosskinsky, G. M. Schütz, H. Spohn. *Condensation in the zero range process: stationary and dynamical properties.* Journal of Statistical Physics 113, 389–410, 2003. [DOI](https://doi.org/10.1023/a:1026008532442)
+- **[SOTA]** I. Armendáriz, M. Loulakis. *Thermodynamic limit for the invariant measures in supercritical zero range processes.* Probability Theory and Related Fields 145, 175–188, 2009. [DOI](https://doi.org/10.1007/s00440-008-0165-7)
+- **[SOTA]** M. Stamatakis. *Hydrodynamic limit of mean zero condensing zero range processes with sub-critical initial profiles.* Journal of Statistical Physics 158, 87–104, 2015. [DOI](https://doi.org/10.1007/s10955-014-1113-9)
 - **[SOTA]** I. Armendáriz, S. Grosskinsky, M. Loulakis. *Metastability in a condensing zero-range process in the thermodynamic limit.* Probability Theory and Related Fields 169, 105–175, 2017.
 - **[SOTA]** J. Beltrán, C. Landim. *Metastability of reversible condensed zero range processes on a finite set.* Probability Theory and Related Fields 152, 781–807, 2012.
 - **[SOTA]** C. Bahadoran, H. Guiol, K. Ravishankar, E. Saada. *A constructive approach to Euler hydrodynamics for attractive processes.* Annales de l'IHP Probabilités et Statistiques 38, 657–673, 2002.
-- **[Fluctuations]** P. Gonçalves, M. Jara. *Nonlinear fluctuations of weakly asymmetric interacting particle systems.* Archive for Rational Mechanics and Analysis 212, 597–644, 2014.
+- **[Fluctuations]** P. Gonçalves, M. Jara. *Nonlinear fluctuations of weakly asymmetric interacting particle systems.* Archive for Rational Mechanics and Analysis 212, 597–644, 2014. [DOI](https://doi.org/10.1007/s00205-013-0693-x)
 - **[Large deviations]** O. Benois, C. Kipnis, C. Landim. *Large deviations from the hydrodynamical limit of mean zero asymmetric interacting particle systems.* Stochastic Processes and their Applications 55, 65–89, 1995.
+- **[SOTA]** Giuseppe Cannizzaro, Patrícia Gonçalves, et al.. *From ABC to KPZ.* 2024. — [DOI](https://doi.org/10.1007/s00440-024-01314-z)
 
 ## 10. Worked Example / Concrete Special Case
 

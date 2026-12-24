@@ -4,10 +4,11 @@ title: "3D-3D Correspondence"
 topic: 04-topology
 status: empirically-supported
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # 3D-3D Correspondence
@@ -85,13 +86,15 @@ Claimed: a *functor* $M\mapsto T[M;\mathfrak{g}]$ from a bordism-like category o
 
 The gap is precisely: (i) an axiomatic target category — infrared equivalence of 3d $\mathcal{N}=2$ theories is itself undefined mathematically; (ii) capturing flat connections invisible to triangulations, so that the assignment is genuinely triangulation-independent; (iii) extending from cusped to closed $M$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **$\hat{Z}$ program.** Extension of $\hat{Z}_a(q)$ beyond negative-definite plumbings — Dehn surgery formulas from $F_K(x,q)$, higher-rank $\hat{Z}$, and the conjectural quantum-modularity of $\hat{Z}$ (Caltech: Gukov, Park; Bonn/MPIM: Zagier-adjacent circle). *(frontier — verify)*
 - **Resurgence and Stokes data.** Garoufalidis–Gu–Mariño's work on resurgence of the Kashaev invariant and matrices of state integrals; conjectural identification of Stokes constants with counts of BPS states / $\hat{Z}$ coefficients.
 - **Rigorous Teichmüller TQFT.** Andersen–Kashaev's volume conjecture proven for further knot families; Andersen–Malusà on the AJ/quantization side.
 - **Higher rank and Fock–Goncharov.** $SL(N)$ 3d-3d dictionaries and cluster-algebraic mapping class group representations (Kyoto: Yamazaki; Seoul/KIAS: Gang).
 - **Closed manifolds.** Gang–Yamazaki and collaborators propose rank-0 $\mathcal{N}=4$ theories $T[M]$ for closed hyperbolic $M$ whose topologically twisted indices reproduce log-CFT / non-semisimple TQFT invariants. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Garoufalidis et al. (2024) on *Resurgence of Chern–Simons Theory at the Trivial Flat Connection* ([DOI](https://doi.org/10.1007/s00220-024-05149-6)); and Garoufalidis et al. (2024) on *Knots, Perturbative Series and Quantum Modularity* ([DOI](https://doi.org/10.3842/sigma.2024.055)).
 
 ## 8. Future Work
 
@@ -115,7 +118,9 @@ The gap is precisely: (i) an axiomatic target category — infrared equivalence 
 - **[SOTA / Recent]** S. Garoufalidis, C. Hodgson, H. Rubinstein, H. Segerman. *1-efficient triangulations and the index of a cusped hyperbolic 3-manifold.* Geometry & Topology 19 (2015) 2619–2689. [DOI](https://doi.org/10.2140/gt.2015.19.2619)
 - **[SOTA / Recent]** S. Garoufalidis, J. Gu, M. Mariño. *The resurgent structure of quantum knot invariants.* Communications in Mathematical Physics 386 (2021) 469–493. [DOI](https://doi.org/10.1007/s00220-021-04076-0)
 - **[Survey]** T. Dimofte. *Perturbative and nonperturbative aspects of complex Chern–Simons theory.* Journal of Physics A 50 (2017) 443009. [DOI](https://doi.org/10.1088/1751-8121/aa6a5b)
-- **[Survey]** S. Gukov, M. Mariño, P. Putrov. *Resurgence in complex Chern–Simons theory.* arXiv (2016).
+- **[Survey]** S. Gukov, M. Mariño, P. Putrov. *Resurgence in complex Chern–Simons theory.* arXiv (2016). [arXiv:1605.07615](https://arxiv.org/abs/1605.07615)
+- **[SOTA]** Stavros Garoufalidis, Jie Gu, et al.. *Resurgence of Chern–Simons Theory at the Trivial Flat Connection.* 2024. — [DOI](https://doi.org/10.1007/s00220-024-05149-6)
+- **[SOTA]** Stavros Garoufalidis, Don Bernard Zagier. *Knots, Perturbative Series and Quantum Modularity.* 2024. — [DOI](https://doi.org/10.3842/sigma.2024.055)
 
 ## 10. Worked Example: the figure-eight knot complement $M=S^3\setminus 4_1$
 

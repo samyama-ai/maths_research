@@ -4,10 +4,11 @@ title: "Uniqueness of Blow-up Profiles for the Energy-Critical Heat Equation"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Uniqueness of Blow-up Profiles for the Energy-Critical Heat Equation
@@ -101,13 +102,15 @@ $$\mathrm{dist}_{\dot H^1}\big(u,\mathcal{M}_k\big)^{1+\theta} \;\lesssim\; \big
 
 uniform as $\lambda_1/\lambda_2 \to 0$, together with a proof that the resulting modulation ODE system for $(\lambda_1,\dots,\lambda_k)$ admits only the quantized solution branches. Deng–Sun–Wei supply the *static* version of the left-hand side; converting it into a dynamical statement that pins down $\lambda(t)$ up to the discrete list is the open crossing.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Soliton resolution for the radial critical heat flow.** Work in the tradition of Jendrej–Lawrie (wave maps) transported to the parabolic setting: continuous-in-time bubble decomposition for radial finite-energy solutions in low dimensions, via collision analysis and virial/localized-energy monotonicity. *(frontier — verify)*
 - **Quantitative Struwe stability as a dynamical tool.** Groups around Wei (UBC/CUHK), Sun (Chinese Academy of Sciences), Figalli and Glaudo (ETH) are pushing the sharp elliptic estimates into parabolic convergence-rate theorems, including $n=6$ with logarithmic loss.
 - **Inner–outer gluing.** del Pino, Musso, Wei and collaborators continue to use the gluing scheme to produce prescribed rates, sign-changing towers, and non-radial multi-point blow-up, mapping out the *lower* bound on how many profiles exist.
 - **Rigidity in high dimensions.** Collot, Merle, Raphaël and students work on removing the $L^\infty$ proximity assumption and extending the trichotomy to $n=5,6$.
 - **Numerics.** Adaptive-mesh and rescaling-based simulations in $n=3,4,5$ are used to test the Filippas–Herrero–Velázquez rate list and to look for unlisted rates; no counterexample rate has been reported. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kim et al. (2025) on *On classification of global dynamics for energy‐critical equivariant harmonic map heat flows and radial nonlinear heat equation* ([DOI](https://doi.org/10.1002/cpa.22253)); and Bhakta et al. (2025) on *Sharp quantitative stability of Struwe's decomposition of the Poincaré-Sobolev inequalities on the hyperbolic space: Part I* ([DOI](https://doi.org/10.1016/j.aim.2025.110447)).
 
 ## 8. Future Work
 
@@ -119,21 +122,23 @@ uniform as $\lambda_1/\lambda_2 \to 0$, together with a proof that the resulting
 
 ## 9. Key References
 
-- **[Foundational]** T. Aubin. *Problèmes isopérimétriques et espaces de Sobolev.* J. Differential Geometry 11 (1976), 573–598.
-- **[Foundational]** G. Talenti. *Best constant in Sobolev inequality.* Ann. Mat. Pura Appl. 110 (1976), 353–372.
-- **[Foundational]** M. Struwe. *A global compactness result for elliptic boundary value problems involving limiting nonlinearities.* Math. Z. 187 (1984), 511–517.
-- **[Foundational]** Y. Giga, R. V. Kohn. *Asymptotically self-similar blow-up of semilinear heat equations.* Comm. Pure Appl. Math. 38 (1985), 297–319.
+- **[Foundational]** T. Aubin. *Problèmes isopérimétriques et espaces de Sobolev.* J. Differential Geometry 11 (1976), 573–598. [DOI](https://doi.org/10.4310/jdg/1214433725)
+- **[Foundational]** G. Talenti. *Best constant in Sobolev inequality.* Ann. Mat. Pura Appl. 110 (1976), 353–372. [DOI](https://doi.org/10.1007/bf02418013)
+- **[Foundational]** M. Struwe. *A global compactness result for elliptic boundary value problems involving limiting nonlinearities.* Math. Z. 187 (1984), 511–517. [DOI](https://doi.org/10.1007/bf01174186)
+- **[Foundational]** Y. Giga, R. V. Kohn. *Asymptotically self-similar blow-up of semilinear heat equations.* Comm. Pure Appl. Math. 38 (1985), 297–319. [DOI](https://doi.org/10.1002/cpa.3160380304)
 - **[Foundational]** S. Filippas, M. A. Herrero, J. J. L. Velázquez. *Fast blow-up mechanisms for sign-changing solutions of a semilinear parabolic equation with critical nonlinearity.* Proc. Roy. Soc. London Ser. A 456 (2000), 2957–2982.
-- **[SOTA]** R. Schweyer. *Type II blow-up for the four dimensional energy critical semi linear heat equation.* J. Funct. Anal. 263 (2012), 3922–3983.
-- **[SOTA]** C. Collot, F. Merle, P. Raphaël. *Dynamics near the ground state for the energy critical nonlinear heat equation in large dimensions.* Comm. Math. Phys. 352 (2017), 215–285.
+- **[SOTA]** R. Schweyer. *Type II blow-up for the four dimensional energy critical semi linear heat equation.* J. Funct. Anal. 263 (2012), 3922–3983. [DOI](https://doi.org/10.1016/j.jfa.2012.09.015)
+- **[SOTA]** C. Collot, F. Merle, P. Raphaël. *Dynamics near the ground state for the energy critical nonlinear heat equation in large dimensions.* Comm. Math. Phys. 352 (2017), 215–285. [DOI](https://doi.org/10.1007/s00220-016-2795-4)
 - **[SOTA]** C. Collot, F. Merle, P. Raphaël. *Strongly anisotropic type II blow up at isolated points.* J. Amer. Math. Soc. 33 (2020), 527–607.
 - **[SOTA]** M. del Pino, M. Musso, J. Wei. *Type II blow-up in the 5-dimensional energy critical heat equation.* Acta Math. Sin. (Engl. Ser.) 35 (2019), 1027–1042.
-- **[SOTA]** C. Cortázar, M. del Pino, M. Musso. *Green's function and infinite-time bubbling in the critical nonlinear heat equation.* J. Eur. Math. Soc. 22 (2020), 283–344.
-- **[SOTA]** J. Harada. *A higher speed type II blowup for the five dimensional energy critical heat equation.* Ann. Inst. H. Poincaré C Anal. Non Linéaire 37 (2020), 309–341.
-- **[SOTA]** A. Figalli, F. Glaudo. *On the sharp stability of critical points of the Sobolev inequality.* Arch. Ration. Mech. Anal. 237 (2020), 201–258.
-- **[SOTA]** B. Deng, L. Sun, J. Wei. *Sharp quantitative estimates of Struwe's decomposition.* Preprint, arXiv:2103.15360 (2021).
+- **[SOTA]** C. Cortázar, M. del Pino, M. Musso. *Green's function and infinite-time bubbling in the critical nonlinear heat equation.* J. Eur. Math. Soc. 22 (2020), 283–344. [DOI](https://doi.org/10.4171/jems/922)
+- **[SOTA]** J. Harada. *A higher speed type II blowup for the five dimensional energy critical heat equation.* Ann. Inst. H. Poincaré C Anal. Non Linéaire 37 (2020), 309–341. [DOI](https://doi.org/10.1016/j.anihpc.2019.09.006)
+- **[SOTA]** A. Figalli, F. Glaudo. *On the sharp stability of critical points of the Sobolev inequality.* Arch. Ration. Mech. Anal. 237 (2020), 201–258. [DOI](https://doi.org/10.1007/s00205-020-01506-6)
+- **[SOTA]** B. Deng, L. Sun, J. Wei. *Sharp quantitative estimates of Struwe's decomposition.* Preprint, arXiv:2103.15360 (2021). [DOI](https://doi.org/10.1215/00127094-2024-0026)
 - **[Structure]** H. Matano, F. Merle. *Classification of type I and type II behaviors for a supercritical nonlinear heat equation.* J. Funct. Anal. 256 (2009), 992–1064.
-- **[Survey]** P. Quittner, P. Souplet. *Superlinear Parabolic Problems: Blow-up, Global Existence and Steady States.* 2nd ed., Birkhäuser, 2019.
+- **[Survey]** P. Quittner, P. Souplet. *Superlinear Parabolic Problems: Blow-up, Global Existence and Steady States.* 2nd ed., Birkhäuser, 2019. [DOI](https://doi.org/10.1007/978-3-030-18222-9)
+- **[SOTA]** Kihyun Kim, Frank Merle. *On classification of global dynamics for energy‐critical equivariant harmonic map heat flows and radial nonlinear heat equation.* 2025. — [DOI](https://doi.org/10.1002/cpa.22253)
+- **[SOTA]** Mousomi Bhakta, Debdip Ganguly, et al.. *Sharp quantitative stability of Struwe's decomposition of the Poincaré-Sobolev inequalities on the hyperbolic space: Part I.* 2025. — [DOI](https://doi.org/10.1016/j.aim.2025.110447)
 
 ## 10. Worked Example / Concrete Special Case
 

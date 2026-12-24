@@ -4,10 +4,11 @@ title: "Automorphism Problem for Turing Degrees"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Automorphism Problem for Turing Degrees
@@ -88,12 +89,14 @@ Wanted: $\pi \upharpoonright \mathcal{D} = \mathrm{id}$.
 
 The gap is a single step: **eliminate the parameters from the Slaman–Woodin coding.** Formally, one must show that there is a first-order formula $\varphi(\mathbf{x}, i)$ — without parameters, or with parameters that are themselves definable — expressing that $\mathbf{x}$ is the degree of the set with index $i$ in a definable copy of $\mathbb{N}$. Equivalently: show that for every $\mathbf{a} \not\geq_T \mathbf{0}''$, some order-theoretic configuration around $\mathbf{a}$ determines a real representative of $\mathbf{a}$ up to $\equiv_T$. Given that, $\pi$ fixes every degree because it fixes the coded reals pointwise. Conversely, a nontrivial automorphism refutes biinterpretability with parameters and shows some degree-invariant arithmetic relation is undefinable in $\mathcal{D}$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Berkeley (Slaman) and Cornell/Chicago (Shore, and students).** Continued development of the Slaman–Woodin definability programme; the long-awaited monograph *Definability in Degree Structures* remains the reference manuscript. Focus: pushing cone rigidity below $\mathbf{0}''$ by refining the coding with pseudo-jump and Posner–Robinson techniques. *(frontier — verify)*
 - **Martin's Conjecture interface.** Work on degree-invariant functions (Kumabe–Slaman, Steel, Slaman–Steel; more recently Marks, Monin–Patey, Lutz) treats the "on a cone" behaviour of order-preserving maps. A proof of Martin's Conjecture for Borel order-preserving functions would classify all uniformly degree-invariant self-maps of $\mathcal{D}$ and directly constrain $\mathrm{Aut}(\mathcal{D})$ under determinacy hypotheses. *(frontier — verify)*
 - **Local structures.** Definability in $\mathcal{R}$ and $\mathcal{D}(\leq \mathbf{0}')$ (Nies–Shore–Slaman line, continued by Shore's students and the Singapore/NUS group around Yu and Wu): whether $\mathcal{R}$ has a nontrivial automorphism remains open and is regarded as possibly easier or possibly harder than the global problem.
 - **Descriptive set theory of $\mathcal{D}$.** Treating $\mathrm{Aut}(\mathcal{D})$ as a definable group and asking for a $\Sigma^1_1$ or Borel bound on its complexity; also whether $\mathrm{Aut}(\mathcal{D})$ can be shown trivial in $L$ or under $\mathrm{AD}^{L(\mathbb{R})}$ but not in $\mathrm{ZFC}$ — no independence result is known, and most researchers expect none.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kjos-Hanssen (2025) on *A Tractable Case of the Turing Automorphism Problem: Bi-uniformly E 0 -invariant Cantor Homeomorphisms* ([DOI](https://doi.org/10.1142/9789819806584_0007)).
 
 ## 8. Future Work
 
@@ -106,19 +109,20 @@ The gap is a single step: **eliminate the parameters from the Slaman–Woodin co
 
 ## 9. Key References
 
-- **[Foundational]** G. E. Sacks. *Degrees of Unsolvability.* Annals of Mathematics Studies 55, Princeton University Press, 1963 (2nd ed. 1966).
-- **[Foundational]** S. G. Simpson. *First-order theory of the degrees of recursive unsolvability.* Annals of Mathematics 105 (1977), 121–139.
-- **[Foundational]** C. G. Jockusch, Jr. and R. M. Solovay. *Fixed points of jump preserving automorphisms of degrees.* Journal of Symbolic Logic 42 (1977), 782–785.
-- **[Foundational]** A. Nerode and R. A. Shore. *Reducibility orderings: theories, definability and automorphisms.* Annals of Mathematical Logic 18 (1980), 61–89.
-- **[Foundational]** C. G. Jockusch, Jr. and D. B. Posner. *Automorphism bases for degrees of unsolvability.* Israel Journal of Mathematics 40 (1981), 150–164.
-- **[Key]** T. A. Slaman and W. H. Woodin. *Definability in the Turing degrees.* Illinois Journal of Mathematics 30 (1986), 320–334.
-- **[SOTA]** R. A. Shore and T. A. Slaman. *Defining the Turing jump.* Mathematical Research Letters 6 (1999), 711–722.
-- **[SOTA]** A. Nies, R. A. Shore and T. A. Slaman. *Interpretability and definability in the recursively enumerable degrees.* Proceedings of the London Mathematical Society (3) 77 (1998), 241–291.
-- **[SOTA]** T. A. Slaman. *Global properties of the Turing degrees and the Turing jump.* In *Computational Prospects of Infinity, Part I: Tutorials*, Lecture Notes Series, IMS, NUS, vol. 14, World Scientific, 2008, 83–101.
-- **[Survey]** R. A. Shore. *Degree structures: local and global investigations.* Bulletin of Symbolic Logic 12 (2006), 369–389.
+- **[Foundational]** G. E. Sacks. *Degrees of Unsolvability.* Annals of Mathematics Studies 55, Princeton University Press, 1963 (2nd ed. 1966). [DOI](https://doi.org/10.2307/2314466)
+- **[Foundational]** S. G. Simpson. *First-order theory of the degrees of recursive unsolvability.* Annals of Mathematics 105 (1977), 121–139. [DOI](https://doi.org/10.2307/1971028)
+- **[Foundational]** C. G. Jockusch, Jr. and R. M. Solovay. *Fixed points of jump preserving automorphisms of degrees.* Journal of Symbolic Logic 42 (1977), 782–785. [DOI](https://doi.org/10.1007/bf03007659)
+- **[Foundational]** A. Nerode and R. A. Shore. *Reducibility orderings: theories, definability and automorphisms.* Annals of Mathematical Logic 18 (1980), 61–89. [DOI](https://doi.org/10.1016/0003-4843(80)90004-2)
+- **[Foundational]** C. G. Jockusch, Jr. and D. B. Posner. *Automorphism bases for degrees of unsolvability.* Israel Journal of Mathematics 40 (1981), 150–164. [DOI](https://doi.org/10.1007/bf02761906)
+- **[Key]** T. A. Slaman and W. H. Woodin. *Definability in the Turing degrees.* Illinois Journal of Mathematics 30 (1986), 320–334. [DOI](https://doi.org/10.1215/ijm/1256044641)
+- **[SOTA]** R. A. Shore and T. A. Slaman. *Defining the Turing jump.* Mathematical Research Letters 6 (1999), 711–722. [DOI](https://doi.org/10.4310/mrl.1999.v6.n6.a10)
+- **[SOTA]** A. Nies, R. A. Shore and T. A. Slaman. *Interpretability and definability in the recursively enumerable degrees.* Proceedings of the London Mathematical Society (3) 77 (1998), 241–291. [DOI](https://doi.org/10.1112/s002461159800046x)
+- **[SOTA]** T. A. Slaman. *Global properties of the Turing degrees and the Turing jump.* In *Computational Prospects of Infinity, Part I: Tutorials*, Lecture Notes Series, IMS, NUS, vol. 14, World Scientific, 2008, 83–101. [DOI](https://doi.org/10.1142/9789812794055_0002)
+- **[Survey]** R. A. Shore. *Degree structures: local and global investigations.* Bulletin of Symbolic Logic 12 (2006), 369–389. [DOI](https://doi.org/10.2178/bsl/1154698739)
 - **[Survey]** P. Odifreddi. *Classical Recursion Theory, Volume II.* Studies in Logic and the Foundations of Mathematics 143, North-Holland, 1999.
 - **[Reference]** M. Lerman. *Degrees of Unsolvability: Local and Global Theory.* Perspectives in Mathematical Logic, Springer, 1983.
 - **[Disputed]** S. B. Cooper. *The Turing universe is not rigid.* Unpublished preprint, University of Leeds, 1997. (Announced nontrivial automorphism; never accepted or published in refereed form.)
+- **[SOTA]** Bjørn Kjos-Hanssen. *A Tractable Case of the Turing Automorphism Problem: Bi-uniformly E 0 -invariant Cantor Homeomorphisms.* 2025. — [DOI](https://doi.org/10.1142/9789819806584_0007)
 
 ## 10. Worked Example / Concrete Special Case
 

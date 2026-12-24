@@ -4,10 +4,11 @@ title: "Morrey's Conjecture"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Morrey's Conjecture
@@ -89,13 +90,15 @@ The precise barrier is:
 
 If yes, rank-one convexity implies quasiconvexity in $2\times2$. If no, the gap is a single non-laminate gradient Young measure $\nu$ whose barycenter violates Jensen for some rank-one convex $f$. Both directions need a genuinely new construction: an approximation theorem building arbitrary $2\times2$ gradient measures from laminates, or a "$T_5$-style" configuration in $\mathbb{R}^{2\times2}$ that is quasiconvexly but not rank-one convexly nontrivial.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Oxford / ETH school (Kristensen, Guerra, Kirchheim).** Structure of *extremal* rank-one convex integrands: Guerra's classification (Calc. Var. PDE 2019) reduces Šverák's conjecture on extremals in $2\times2$ to a rigidity statement about $1$-homogeneous functions. Ongoing work couples this to compensated compactness and Hardy-space integrability of minors.
 - **Helsinki / Aalto (Astala, Prause, Saksman) and Syracuse (Iwaniec).** The Burkholder route: verify $\int_{\mathbb{T}^2}\mathbf{B}_p(Df)\le \mathbf{B}_p(\bar{Df})$ for wider classes of quasiregular maps; each extension of the admissible distortion range narrows the possible counterexample. *(frontier — verify)* Extensions to non-negative-Jacobian $W^{1,p}$ classes are reported in recent preprints.
 - **Duisburg-Essen / Dortmund (Neff, Martin, Voss) with Kochmann (ETH).** Computational quasiconvexity envelopes for isotropic energies in planar elasticity; the "Morrey conjecture testbed" of candidate integrands remains unbroken numerically.
 - **Temple (Grabovsky).** Composite-material microstructure-independent formulas as a factory for rank-one convex non-quasiconvex functions; the open question is whether the construction can be compressed into $\mathbb{R}^{2\times2}$. *(frontier — verify)*
 - **Machine-learning searches.** Parameterized neural integrands trained to maximize the Jensen defect subject to rank-one convexity constraints; so far only rediscoveries of known extremals. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Gmeineder et al. (2024) on *Quasiconvex Functionals of (p, q)-Growth and the Partial Regularity of Relaxed Minimizers* ([DOI](https://doi.org/10.1007/s00205-024-02013-8)); and Vijayakumaran et al. (2024) on *Consistent machine learning for topology optimization with microstructure-dependent neural network material models* ([DOI](https://doi.org/10.1016/j.jmps.2024.106015)).
 
 ## 8. Future Work
 
@@ -108,7 +111,7 @@ If yes, rank-one convexity implies quasiconvexity in $2\times2$. If no, the gap 
 ## 9. Key References
 
 - **[Foundational]** C. B. Morrey, Jr. *Quasi-convexity and the lower semicontinuity of multiple integrals.* Pacific Journal of Mathematics 2 (1952), 25–53. [DOI](https://doi.org/10.2140/pjm.1952.2.25)
-- **[Foundational]** C. B. Morrey, Jr. *Multiple Integrals in the Calculus of Variations.* Springer, 1966.
+- **[Foundational]** C. B. Morrey, Jr. *Multiple Integrals in the Calculus of Variations.* Springer, 1966. [DOI](https://doi.org/10.1007/978-3-540-69952-1)
 - **[Foundational]** F. J. Terpstra. *Die Darstellung biquadratischer Formen als Summen von Quadraten mit Anwendung auf die Variationsrechnung.* Mathematische Annalen 116 (1939), 166–180. [DOI](https://doi.org/10.1007/bf01597353)
 - **[Foundational]** J. M. Ball. *Convexity conditions and existence theorems in nonlinear elasticity.* Archive for Rational Mechanics and Analysis 63 (1977), 337–403. [DOI](https://doi.org/10.1007/bf00279992)
 - **[Breakthrough]** V. Šverák. *Rank-one convexity does not imply quasiconvexity.* Proceedings of the Royal Society of Edinburgh Section A 120 (1992), 185–189. [DOI](https://doi.org/10.1017/s0308210500015080)
@@ -122,6 +125,8 @@ If yes, rank-one convexity implies quasiconvexity in $2\times2$. If no, the gap 
 - **[Structure]** J. Kristensen. *On the non-locality of quasiconvexity.* Annales de l'IHP, Analyse Non Linéaire 16 (1999), 1–13. [DOI](https://doi.org/10.1016/s0294-1449(99)80006-7)
 - **[Computational]** J. Voss, R. J. Martin, O. Sander, S. Kumar, D. M. Kochmann, P. Neff. *Numerical approaches for investigating quasiconvexity in the context of Morrey's conjecture.* Journal of Nonlinear Science 32 (2022), art. 77. [DOI](https://doi.org/10.1007/s00332-022-09820-x)
 - **[Survey / Textbook]** B. Dacorogna. *Direct Methods in the Calculus of Variations*, 2nd ed. Springer, 2008. [DOI](https://doi.org/10.1007/978-0-387-55249-1)
+- **[SOTA]** Franz Gmeineder, Jan Kristensen. *Quasiconvex Functionals of (p, q)-Growth and the Partial Regularity of Relaxed Minimizers.* 2024. — [DOI](https://doi.org/10.1007/s00205-024-02013-8)
+- **[SOTA]** Harikrishnan Vijayakumaran, Jonathan B. Russ, et al.. *Consistent machine learning for topology optimization with microstructure-dependent neural network material models.* 2024. — [DOI](https://doi.org/10.1016/j.jmps.2024.106015)
 
 ## 10. Worked Example / Concrete Special Case
 

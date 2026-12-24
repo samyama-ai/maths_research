@@ -4,10 +4,11 @@ title: "Random Matrix Eigenvector Delocalization at the Spectral Edge"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Random Matrix Eigenvector Delocalization at the Spectral Edge
@@ -87,13 +88,15 @@ Missing:
 2. For $\alpha \in (2,4)$, the edge behaviour of $\|u_k\|_\infty$ as a function of $k$ is completely open. Heuristically, eigenvector $u_k$ should be localized while the $k$-th largest entry-driven outlier exceeds the semicircle edge, i.e. for $k \ll N^{2 - \alpha/2}$, and delocalized beyond; proving either direction requires a local law at scales below $N^{-2/3}$ that does not exist.
 3. The necessary-and-sufficient claim (statement 3 of §1) is missing the "necessary" half for eigenvectors: no theorem says that $t^4\mathbb{P}(|x|>t)\not\to0$ *forces* $\liminf \|u_{k}\|_\infty \gg N^{-1/2}$ for $k$ in a growing window.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **NYU / Courant and Princeton (Aggarwal, Lopatto, Yau, Marcinek).** Extending eigenvector moment flow arguments to Lévy ensembles; the current frontier is pushing the delocalized window in $\alpha \in (0,1)$ from a neighbourhood of $0$ to all bounded energies. *(frontier — verify)*
 - **IST Austria (Erdős, Cipolloni, Schröder).** Eigenstate thermalization (ETH) for Wigner matrices — $|\langle u_i, A u_j\rangle - \langle A\rangle \delta_{ij}| \prec N^{-1/2}$ — with ongoing work to lower the moment assumption toward the $4$-moment threshold and to reach the edge. *(frontier — verify)*
 - **Toulouse / Paris (Bordenave, Guionnet, Male, Benaych-Georges).** Operator-algebraic and PWIT approaches; the fixed-point stability analysis of the recursive distributional equation at large $E$ is the direct route to the mobility-edge question.
 - **Statistical physics (Biroli, Tarzia, Parisi school).** Multifractality exponents $\tau(q)$ for Lévy matrices and the analogy with Anderson localization on the Bethe lattice; numerics at $N \sim 10^5$ suggest non-ergodic-but-delocalized states over a wide range of $E$, which if correct means the dichotomy in §1 is itself the wrong question. *(frontier — verify)*
 - **Sparse/adjacency analogues.** Erdős–Rényi graphs at $d \sim \log N$ show a rigorously established localization–delocalization transition (Alt–Ducatez–Knowles), and their techniques — quantitative resolvent estimates on the "large-degree" sparse part — are the most promising import into the heavy-tailed edge.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Xu et al. (2024) on *Bulk universality and quantum unique ergodicity for random band matrices in high dimensions* ([DOI](https://doi.org/10.1214/23-aop1670)); and Hiesmayr et al. (2025) on *The Spectral Edge of Constant Degree Erdős–Rényi Graphs* ([DOI](https://doi.org/10.1002/rsa.70011)).
 
 ## 8. Future Work
 
@@ -106,19 +109,21 @@ Missing:
 ## 9. Key References
 
 - **[Foundational]** P. Cizeau and J.-P. Bouchaud. *Theory of Lévy matrices.* Physical Review E 50(3), 1810–1822, 1994.
-- **[Foundational]** A. Soshnikov. *Poisson statistics for the largest eigenvalues of Wigner random matrices with heavy tails.* Electronic Communications in Probability 9, 82–91, 2004.
-- **[Foundational]** A. Auffinger, G. Ben Arous, S. Péché. *Poisson convergence for the largest eigenvalues of heavy tailed random matrices.* Annales de l'IHP Probabilités et Statistiques 45(3), 589–610, 2009.
-- **[Foundational]** L. Erdős, B. Schlein, H.-T. Yau. *Semicircle law on short scales and delocalization of eigenvectors for Wigner random matrices.* Annals of Probability 37(3), 815–852, 2009.
-- **[SOTA]** C. Bordenave, A. Guionnet. *Localization and delocalization of eigenvectors for heavy-tailed random matrices.* Probability Theory and Related Fields 157, 885–953, 2013.
-- **[SOTA]** C. Bordenave, A. Guionnet. *Delocalization at small energy for heavy-tailed random matrices.* Communications in Mathematical Physics 354, 115–159, 2017.
-- **[SOTA]** J. O. Lee, J. Yin. *A necessary and sufficient condition for edge universality of Wigner matrices.* Duke Mathematical Journal 163(1), 117–173, 2014.
+- **[Foundational]** A. Soshnikov. *Poisson statistics for the largest eigenvalues of Wigner random matrices with heavy tails.* Electronic Communications in Probability 9, 82–91, 2004. [DOI](https://doi.org/10.1214/ecp.v9-1112)
+- **[Foundational]** A. Auffinger, G. Ben Arous, S. Péché. *Poisson convergence for the largest eigenvalues of heavy tailed random matrices.* Annales de l'IHP Probabilités et Statistiques 45(3), 589–610, 2009. [DOI](https://doi.org/10.1214/08-aihp188)
+- **[Foundational]** L. Erdős, B. Schlein, H.-T. Yau. *Semicircle law on short scales and delocalization of eigenvectors for Wigner random matrices.* Annals of Probability 37(3), 815–852, 2009. [DOI](https://doi.org/10.1214/08-aop421)
+- **[SOTA]** C. Bordenave, A. Guionnet. *Localization and delocalization of eigenvectors for heavy-tailed random matrices.* Probability Theory and Related Fields 157, 885–953, 2013. [DOI](https://doi.org/10.1007/s00440-012-0473-9)
+- **[SOTA]** C. Bordenave, A. Guionnet. *Delocalization at small energy for heavy-tailed random matrices.* Communications in Mathematical Physics 354, 115–159, 2017. [DOI](https://doi.org/10.1007/s00220-017-2914-x)
+- **[SOTA]** J. O. Lee, J. Yin. *A necessary and sufficient condition for edge universality of Wigner matrices.* Duke Mathematical Journal 163(1), 117–173, 2014. [DOI](https://doi.org/10.1215/00127094-2414767)
 - **[SOTA]** A. Aggarwal, P. Lopatto, H.-T. Yau. *GOE statistics for Lévy matrices.* Journal of the European Mathematical Society 23(11), 3707–3800, 2021.
 - **[SOTA]** A. Aggarwal, P. Lopatto, J. Marcinek. *Eigenvector statistics of Lévy matrices.* Annals of Probability 49(4), 1778–1846, 2021.
 - **[SOTA]** J. Alt, R. Ducatez, A. Knowles. *Delocalization transition for critical Erdős–Rényi graphs.* Communications in Mathematical Physics 388, 507–579, 2021.
-- **[SOTA]** P. Bourgade, H.-T. Yau. *The eigenvector moment flow and local quantum unique ergodicity.* Communications in Mathematical Physics 350, 231–278, 2017.
-- **[SOTA]** M. Rudelson, R. Vershynin. *No-gaps delocalization for general random matrices.* Geometric and Functional Analysis 26, 1716–1776, 2016.
+- **[SOTA]** P. Bourgade, H.-T. Yau. *The eigenvector moment flow and local quantum unique ergodicity.* Communications in Mathematical Physics 350, 231–278, 2017. [DOI](https://doi.org/10.1007/s00220-016-2627-6)
+- **[SOTA]** M. Rudelson, R. Vershynin. *No-gaps delocalization for general random matrices.* Geometric and Functional Analysis 26, 1716–1776, 2016. [DOI](https://doi.org/10.1007/s00039-016-0389-0)
 - **[Survey]** E. Tarquini, G. Biroli, M. Tarzia. *Level statistics and localization transitions of Lévy matrices.* Physical Review Letters 116, 010601, 2016.
-- **[Survey]** L. Erdős, H.-T. Yau. *A Dynamical Approach to Random Matrix Theory.* Courant Lecture Notes 28, AMS, 2017.
+- **[Survey]** L. Erdős, H.-T. Yau. *A Dynamical Approach to Random Matrix Theory.* Courant Lecture Notes 28, AMS, 2017. [DOI](https://doi.org/10.1090/cln/028)
+- **[SOTA]** Changji Xu, Fan Yang, et al.. *Bulk universality and quantum unique ergodicity for random band matrices in high dimensions.* 2024. — [DOI](https://doi.org/10.1214/23-aop1670)
+- **[SOTA]** Ella Hiesmayr, Theo McKenzie. *The Spectral Edge of Constant Degree Erdős–Rényi Graphs.* 2025. — [DOI](https://doi.org/10.1002/rsa.70011)
 
 ## 10. Worked Example / Concrete Special Case
 

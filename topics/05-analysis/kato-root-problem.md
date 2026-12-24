@@ -4,10 +4,11 @@ title: "Kato's Root Problem"
 topic: 05-analysis
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Kato's Root Problem
@@ -128,7 +129,7 @@ For the classical statement of Section 1 there is **no gap**: the theorem is pro
 - **[Survey]** P. Auscher, Ph. Tchamitchian. *Square root problem for divergence operators and related topics.* Astérisque 249, Soc. Math. France, 1998.
 - **[Survey]** S. Hofmann. *A short course on the Kato problem.* Contemp. Math. 289 (2001), 61–77. [DOI](https://doi.org/10.1090/conm/289/04875)
 - **[Survey]** P. Auscher. *On necessary and sufficient conditions for $L^p$ estimates of Riesz transforms associated to elliptic operators on $\mathbb{R}^n$ and related estimates.* Mem. Amer. Math. Soc. 186 (2007), no. 871.
-- **[Book]** T. Kato. *Perturbation Theory for Linear Operators.* Springer, 1966.
+- **[Book]** T. Kato. *Perturbation Theory for Linear Operators.* Springer, 1966. [DOI](https://doi.org/10.1007/978-3-642-53393-8)
 
 ## 10. Worked Example / Concrete Special Case
 

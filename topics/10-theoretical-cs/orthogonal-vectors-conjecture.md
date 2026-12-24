@@ -4,10 +4,11 @@ title: "Orthogonal Vectors Conjecture"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Orthogonal Vectors Conjecture
@@ -83,13 +84,15 @@ Known: OV in dimension $d = c\log n$ takes at most $n^{2-1/O(\log c)}$ time. Con
 
 Direction (2) is the live target: Chen–Williams 2019 enlarged OV's equivalence class but did not reach SETH, and NSETH-type results suggest natural deterministic reductions from OV to CNF-SAT would themselves have unlikely consequences.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Equivalence classes and completeness.** Extending Chen–Williams to pull more problems (Max-IP approximation, bichromatic closest pair, sparse graph diameter) into an OV-equivalent class. Groups: MIT (V. Vassilevska Williams, R. Williams' school), Weizmann/Tel Aviv (Abboud, Rubinstein), MPI-INF Saarbrücken (Bringmann, Künnemann).
 - **Distributed PCPs and hardness of approximation in P.** Abboud–Rubinstein–Williams' framework continues to yield OV-based inapproximability, e.g. for Max-IP and closest pair; ongoing work seeks approximation-resistance results matching the exact-OV threshold. *(frontier — verify)*
 - **Quantum OV.** Grover-type search gives $\tilde O(n\sqrt{d})$ for the decision version on quantum RAM; the "quantum OVC" — no $n^{1-\varepsilon}$ quantum algorithm — is used to derive quantum fine-grained lower bounds (Aaronson–Chia–Lin–Wang–Zhang, Buhrman–Patro–Speelman). Current work asks whether quantum OVC follows from quantum SETH. *(frontier — verify)*
 - **Derandomization and circuit connections.** Chan–Williams-style derandomization is being pushed toward $k$-OV and toward the "shaving logs" regime linked to Formula-SAT algorithms (Abboud–Bringmann).
 - **Average-case and structured OV.** Study of OV on random instances with planted orthogonal pairs, and on vectors with bounded VC dimension or low-rank structure, where subquadratic algorithms do exist.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Williams (2024) on *The Orthogonal Vectors Conjecture and Non-Uniform Circuit Lower Bounds* ([DOI](https://doi.org/10.1109/focs61266.2024.00088)).
 
 ## 8. Future Work
 
@@ -101,21 +104,22 @@ Direction (2) is the live target: Chen–Williams 2019 enlarged OV's equivalence
 
 ## 9. Key References
 
-- **[Foundational]** R. Williams. *A new algorithm for optimal 2-constraint satisfaction and its implications.* Theoretical Computer Science 348(2–3): 357–365, 2005.
-- **[Foundational]** R. Impagliazzo, R. Paturi, F. Zane. *Which problems have strongly exponential complexity?* Journal of Computer and System Sciences 63(4): 512–530, 2001.
+- **[Foundational]** R. Williams. *A new algorithm for optimal 2-constraint satisfaction and its implications.* Theoretical Computer Science 348(2–3): 357–365, 2005. [DOI](https://doi.org/10.1016/j.tcs.2005.09.023)
+- **[Foundational]** R. Impagliazzo, R. Paturi, F. Zane. *Which problems have strongly exponential complexity?* Journal of Computer and System Sciences 63(4): 512–530, 2001. [DOI](https://doi.org/10.1006/jcss.2001.1774)
 - **[Foundational]** R. Impagliazzo, R. Paturi. *On the complexity of $k$-SAT.* Journal of Computer and System Sciences 62(2): 367–375, 2001.
-- **[SOTA]** A. Abboud, R. Williams, H. Yu. *More applications of the polynomial method to algorithm design.* SODA 2015, pp. 218–230.
-- **[SOTA]** T. M. Chan, R. Williams. *Deterministic APSP, orthogonal vectors, and more: quickly derandomizing Razborov–Smolensky.* SODA 2016, pp. 1246–1255.
-- **[SOTA]** L. Chen, R. Williams. *An equivalence class for orthogonal vectors.* SODA 2019, pp. 21–40.
-- **[SOTA]** D. M. Kane, R. Williams. *The orthogonal vectors conjecture for branching programs and formulas.* ITCS 2019, art. 48.
-- **[Applications]** A. Backurs, P. Indyk. *Edit distance cannot be computed in strongly subquadratic time (unless SETH is false).* STOC 2015, pp. 51–58.
+- **[SOTA]** A. Abboud, R. Williams, H. Yu. *More applications of the polynomial method to algorithm design.* SODA 2015, pp. 218–230. [DOI](https://doi.org/10.1137/1.9781611973730.17)
+- **[SOTA]** T. M. Chan, R. Williams. *Deterministic APSP, orthogonal vectors, and more: quickly derandomizing Razborov–Smolensky.* SODA 2016, pp. 1246–1255. [DOI](https://doi.org/10.1137/1.9781611974331.ch87)
+- **[SOTA]** L. Chen, R. Williams. *An equivalence class for orthogonal vectors.* SODA 2019, pp. 21–40. [DOI](https://doi.org/10.1137/1.9781611975482.2)
+- **[SOTA]** D. M. Kane, R. Williams. *The orthogonal vectors conjecture for branching programs and formulas.* ITCS 2019, art. 48. [DOI](https://doi.org/10.4230/lipics.itcs.2019.48)
+- **[Applications]** A. Backurs, P. Indyk. *Edit distance cannot be computed in strongly subquadratic time (unless SETH is false).* STOC 2015, pp. 51–58. [DOI](https://doi.org/10.1145/2746539.2746612)
 - **[Applications]** K. Bringmann. *Why walking the dog takes time: Fréchet distance has no strongly subquadratic algorithms unless SETH fails.* FOCS 2014, pp. 661–670.
-- **[Applications]** K. Bringmann, M. Künnemann. *Quadratic conditional lower bounds for string problems and dynamic time warping.* FOCS 2015, pp. 79–97.
-- **[Completeness]** J. Gao, R. Impagliazzo, A. Kolokolova, R. Williams. *Completeness for first-order properties on sparse structures with algorithmic applications.* ACM Transactions on Algorithms 15(2), 2019 (prelim. SODA 2017).
-- **[Barriers]** M. Carmosino, J. Gao, R. Impagliazzo, I. Mihajlin, R. Paturi, S. Schneider. *Nondeterministic extensions of the strong exponential time hypothesis and consequences for non-reducibility.* ITCS 2016, pp. 261–270.
+- **[Applications]** K. Bringmann, M. Künnemann. *Quadratic conditional lower bounds for string problems and dynamic time warping.* FOCS 2015, pp. 79–97. [DOI](https://doi.org/10.1109/focs.2015.15)
+- **[Completeness]** J. Gao, R. Impagliazzo, A. Kolokolova, R. Williams. *Completeness for first-order properties on sparse structures with algorithmic applications.* ACM Transactions on Algorithms 15(2), 2019 (prelim. SODA 2017). [DOI](https://doi.org/10.1137/1.9781611974782.141)
+- **[Barriers]** M. Carmosino, J. Gao, R. Impagliazzo, I. Mihajlin, R. Paturi, S. Schneider. *Nondeterministic extensions of the strong exponential time hypothesis and consequences for non-reducibility.* ITCS 2016, pp. 261–270. [DOI](https://doi.org/10.1145/2840728.2840746)
 - **[Barriers]** A. Abboud, T. D. Hansen, V. Vassilevska Williams, R. Williams. *Simulating branching programs with edit distance and friends.* STOC 2016, pp. 375–388.
-- **[Survey]** V. Vassilevska Williams. *On some fine-grained questions in algorithms and complexity.* Proceedings of the ICM 2018, Vol. 3, pp. 3447–3487.
-- **[Survey]** K. Bringmann. *Fine-grained complexity theory (tutorial).* STACS 2019, art. 4.
+- **[Survey]** V. Vassilevska Williams. *On some fine-grained questions in algorithms and complexity.* Proceedings of the ICM 2018, Vol. 3, pp. 3447–3487. [DOI](https://doi.org/10.1142/9789813272880_0188)
+- **[Survey]** K. Bringmann. *Fine-grained complexity theory (tutorial).* STACS 2019, art. 4. [DOI](https://doi.org/10.4230/lipics.stacs.2019.4)
+- **[SOTA]** Ryan Williams. *The Orthogonal Vectors Conjecture and Non-Uniform Circuit Lower Bounds.* 2024. — [DOI](https://doi.org/10.1109/focs61266.2024.00088)
 
 ## 10. Worked Example / Concrete Special Case
 

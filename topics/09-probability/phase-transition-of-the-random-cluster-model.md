@@ -4,10 +4,11 @@ title: "Phase Transition of the Random-Cluster Model"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Phase Transition of the Random-Cluster Model
@@ -95,13 +96,15 @@ Proven: $d=2$ completely; $q\in\{1,2\}$ partially or completely in higher dimens
 
 Neither is known. Even the existence of a threshold $q_c(d)$ separating the two behaviours is a conjecture, not a theorem, for $d \ge 3$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Geneva / IHES school (Duminil-Copin and collaborators).** Continued development of crossing-probability technology beyond planarity; the "Bethe-ansatz-free" route to $q_c$ and quantitative RSW. Rotational invariance of critical planar FK models for $1\le q\le4$ (Duminil-Copin, Kozlowski, Krachun, Manolescu, Oulamara) upgrades scaling-limit control in $d=2$ *(frontier — verify final journal version)*.
 - **Random-current substitutes for $q\ge3$.** Attempts to build a signed or loop-based representation supporting a switching lemma for Potts. No working analogue yet *(frontier — verify)*.
 - **Discrete holomorphicity and integrability.** Parafermionic observables at the self-dual point, and transfer-matrix/Bethe-ansatz input, give the conjectured correlation length $\xi(p_{\rm sd}(q))$ for $q>4$ in $d=2$; extending any of this off the plane is the stated aim.
 - **$d=3$ numerics.** Monte Carlo with FK cluster algorithms consistently place $q_c(3)$ between $2$ and $3$ (estimates cluster near $2.2$), and show the $q=3$ Potts transition in $d=3$ is weakly first order.
 - **Long-range and hierarchical models.** One-dimensional $1/|x-y|^2$ Potts/FK models where discontinuity is provable (ACCN 1988) are used as testbeds for mechanisms that might transfer.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Köhler-Schindler et al. (2024) on *The fuzzy Potts model in the plane: scaling limits and arm exponents* ([DOI](https://doi.org/10.1007/s00440-024-01319-8)); and Duminil‐Copin et al. (2024) on *Delocalization of the height function of the six-vertex model* ([DOI](https://doi.org/10.4171/jems/1436)).
 
 ## 8. Future Work
 
@@ -114,19 +117,21 @@ Neither is known. Even the existence of a threshold $q_c(d)$ separating the two 
 ## 9. Key References
 
 - **[Foundational]** C. M. Fortuin, P. W. Kasteleyn. *On the random-cluster model I. Introduction and relation to other models.* Physica **57**, 536–564, 1972.
-- **[Foundational / Survey]** G. Grimmett. *The Random-Cluster Model.* Grundlehren der mathematischen Wissenschaften **333**, Springer, 2006.
-- **[SOTA]** V. Beffara, H. Duminil-Copin. *The self-dual point of the two-dimensional random-cluster model is critical for $q\ge1$.* Probability Theory and Related Fields **153**, 511–542, 2012.
+- **[Foundational / Survey]** G. Grimmett. *The Random-Cluster Model.* Grundlehren der mathematischen Wissenschaften **333**, Springer, 2006. [DOI](https://doi.org/10.1007/3-540-32891-2)
+- **[SOTA]** V. Beffara, H. Duminil-Copin. *The self-dual point of the two-dimensional random-cluster model is critical for $q\ge1$.* Probability Theory and Related Fields **153**, 511–542, 2012. [DOI](https://doi.org/10.1007/s00440-011-0353-8)
 - **[SOTA]** H. Duminil-Copin, V. Sidoravicius, V. Tassion. *Continuity of the phase transition for planar random-cluster and Potts models with $1\le q\le 4$.* Communications in Mathematical Physics **349**, 47–107, 2017.
-- **[SOTA]** H. Duminil-Copin, M. Gagnebin, M. Harel, I. Manolescu, V. Tassion. *Discontinuity of the phase transition for the planar random-cluster and Potts models with $q>4$.* Annales Scientifiques de l'École Normale Supérieure **54**, 1363–1413, 2021.
-- **[SOTA]** G. Ray, Y. Spinka. *A short proof of the discontinuity of phase transition in the planar random-cluster model with $q>4$.* Communications in Mathematical Physics **378**, 1977–1988, 2020.
-- **[SOTA]** H. Duminil-Copin, A. Raoufi, V. Tassion. *Sharp phase transition for the random-cluster and Potts models via decision trees.* Annals of Mathematics **189**, 75–99, 2019.
-- **[SOTA]** M. Aizenman, H. Duminil-Copin, V. Sidoravicius. *Random currents and continuity of Ising model spontaneous magnetization.* Communications in Mathematical Physics **334**, 719–742, 2015.
+- **[SOTA]** H. Duminil-Copin, M. Gagnebin, M. Harel, I. Manolescu, V. Tassion. *Discontinuity of the phase transition for the planar random-cluster and Potts models with $q>4$.* Annales Scientifiques de l'École Normale Supérieure **54**, 1363–1413, 2021. [DOI](https://doi.org/10.24033/asens.2485)
+- **[SOTA]** G. Ray, Y. Spinka. *A short proof of the discontinuity of phase transition in the planar random-cluster model with $q>4$.* Communications in Mathematical Physics **378**, 1977–1988, 2020. [DOI](https://doi.org/10.1007/s00220-020-03827-9)
+- **[SOTA]** H. Duminil-Copin, A. Raoufi, V. Tassion. *Sharp phase transition for the random-cluster and Potts models via decision trees.* Annals of Mathematics **189**, 75–99, 2019. [DOI](https://doi.org/10.4007/annals.2019.189.1.2)
+- **[SOTA]** M. Aizenman, H. Duminil-Copin, V. Sidoravicius. *Random currents and continuity of Ising model spontaneous magnetization.* Communications in Mathematical Physics **334**, 719–742, 2015. [DOI](https://doi.org/10.1007/s00220-014-2093-y)
 - **[Foundational]** L. Laanait, A. Messager, S. Miracle-Solé, J. Ruiz, S. Shlosman. *Interfaces in the Potts model I: Pirogov–Sinai theory of the Fortuin–Kasteleyn representation.* Communications in Mathematical Physics **140**, 81–91, 1991.
-- **[Foundational]** G. Grimmett, J. Marstrand. *The supercritical phase of percolation is well behaved.* Proceedings of the Royal Society A **430**, 439–457, 1990.
-- **[Related]** T. Bodineau. *Slab percolation for the Ising model.* Probability Theory and Related Fields **132**, 83–118, 2005.
+- **[Foundational]** G. Grimmett, J. Marstrand. *The supercritical phase of percolation is well behaved.* Proceedings of the Royal Society A **430**, 439–457, 1990. [DOI](https://doi.org/10.1098/rspa.1990.0100)
+- **[Related]** T. Bodineau. *Slab percolation for the Ising model.* Probability Theory and Related Fields **132**, 83–118, 2005. [DOI](https://doi.org/10.1007/s00440-004-0391-6)
 - **[Related]** S. Smirnov. *Conformal invariance in random cluster models. I. Holomorphic fermions in the Ising model.* Annals of Mathematics **172**, 1435–1467, 2010.
 - **[Related]** R. Fitzner, R. van der Hofstad. *Mean-field behavior for nearest-neighbor percolation in $d>10$.* Electronic Journal of Probability **22**, paper 43, 2017.
-- **[Survey]** H. Duminil-Copin. *Lectures on the Ising and Potts models on the hypercubic lattice.* In *Random Graphs, Phase Transitions, and the Gaussian Free Field*, PIMS-CRM Summer School Proceedings, Springer, 2020.
+- **[Survey]** H. Duminil-Copin. *Lectures on the Ising and Potts models on the hypercubic lattice.* In *Random Graphs, Phase Transitions, and the Gaussian Free Field*, PIMS-CRM Summer School Proceedings, Springer, 2020. [DOI](https://doi.org/10.1007/978-3-030-32011-9_2)
+- **[SOTA]** Laurin Köhler-Schindler, Matthis Lehmkuehler. *The fuzzy Potts model in the plane: scaling limits and arm exponents.* 2024. — [DOI](https://doi.org/10.1007/s00440-024-01319-8)
+- **[SOTA]** Hugo Duminil‐Copin, Alex M. Karrila, et al.. *Delocalization of the height function of the six-vertex model.* 2024. — [DOI](https://doi.org/10.4171/jems/1436)
 
 ## 10. Worked Example / Concrete Special Case
 

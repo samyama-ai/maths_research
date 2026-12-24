@@ -4,10 +4,11 @@ title: "Riesz Criterion"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Riesz Criterion
@@ -100,7 +101,7 @@ Proven: $R(x)\ll x^{\Theta/2+\varepsilon}$ with $\Theta\le 1$ (plus a sub-polyno
 - **[Foundational]** G. H. Hardy, J. E. Littlewood. *Contributions to the Theory of the Riemann Zeta-Function and the Theory of the Distribution of Primes.* Acta Mathematica **41** (1916), 119–196. [DOI](https://doi.org/10.1007/bf02422942)
 - **[Textbook]** E. C. Titchmarsh. *The Theory of the Riemann Zeta-Function*, 2nd ed., revised by D. R. Heath-Brown. Oxford University Press, 1986. (§14.32, Riesz's criterion.)
 - **[Foundational]** L. Báez-Duarte. *A sequential Riesz-like criterion for the Riemann hypothesis.* International Journal of Mathematics and Mathematical Sciences **2005**:21 (2005), 3527–3537. [DOI](https://doi.org/10.1155/ijmms.2005.3527)
-- **[Foundational]** L. Báez-Duarte. *A strengthening of the Nyman–Beurling criterion for the Riemann hypothesis.* Atti della Accademia Nazionale dei Lincei, Rendiconti Lincei Mat. Appl. **14** (2003), 5–11.
+- **[Foundational]** L. Báez-Duarte. *A strengthening of the Nyman–Beurling criterion for the Riemann hypothesis.* Atti della Accademia Nazionale dei Lincei, Rendiconti Lincei Mat. Appl. **14** (2003), 5–11. [arXiv:math/0202141](https://arxiv.org/abs/math/0202141)
 - **[Related]** L. Báez-Duarte, M. Balazard, B. Landreau, E. Saias. *Notes sur la fonction $\zeta$ de Riemann, 3.* Advances in Mathematics **149** (2000), 130–144.
 - **[SOTA / Recent]** A. Dixit, A. Roy, A. Zaharescu. *Riesz-type criteria and theta transformation analogues.* Journal of Number Theory **160** (2016), 385–408. [DOI](https://doi.org/10.1016/j.jnt.2015.08.005)
 - **[SOTA / Recent]** M. Wolf. *Evidence in favor of the Báez-Duarte criterion for the Riemann Hypothesis.* Computational Methods in Science and Technology **14** (2008), 47–54.

@@ -4,10 +4,11 @@ title: "Proof Complexity Lower Bounds for Cutting Planes with Large Coefficients
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Proof Complexity Lower Bounds for Cutting Planes with Large Coefficients
@@ -89,13 +90,15 @@ Wanted: the same bound for width-$O(1)$ formulas with no split.
 
 The exact missing step is a **lifting theorem for real dag-like communication with constant-size gadgets**, or a genuinely different measure. Equivalently: show that some constant-width CNF has search problem with $\mathrm{poly}(n)$ real dag-like communication complexity lower bound $\omega(\log n)$ without gadget composition. The gap is not quantitative slack in an existing bound — it is a structural requirement of the only known simulation.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Lifting with small gadgets.** Groups at Simons/Toronto (Pitassi, Robere), IAS/Prague (Pudlák, Hrubeš) and Copenhagen (Nordström's group) pursue lifting theorems with $O(1)$-bit or sub-logarithmic gadgets; partial results exist for deterministic Boolean lifting but not for real dag-like protocols. *(frontier — verify)*
 - **Stabbing Planes and branch-and-cut.** Lower bounds for Stabbing Planes with large coefficients, and the exact relation between Stabbing Planes size and CP length, are actively studied; the SP-to-CP translation is quasi-polynomial and known to be tight in restricted regimes. *(frontier — verify)*
 - **Monotone circuit transfer.** Following Garg–Göös–Kamath–Sokolov, several groups treat monotone circuit lower bounds and CP lower bounds as one problem, seeking monotone-real-circuit lower bounds for functions with constant-width certificate structure.
 - **Weak systems above CP.** Attempts to lower-bound $\mathrm{CP}$ + counting axioms, or $\mathrm{TC}^0$-Frege, motivate CP as the last frontier before Frege lower bounds. No non-trivial lower bound is known for $\mathrm{AC}^0[p]$-Frege or $\mathrm{TC}^0$-Frege, and CP with large coefficients is regarded as the accessible sub-case.
 - **SAT-solving side.** Pseudo-Boolean solvers (RoundingSat, Sat4j) empirically probe which families need large coefficients; hardness observations there feed candidate hard families back to theory.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Rezende et al. (2025) on *Truly Supercritical Trade-Offs for Resolution, Cutting Planes, Monotone Circuits, and Weisfeiler–Leman* ([DOI](https://doi.org/10.1145/3717823.3718271)); and Li et al. (2026) on *Finding Bugs in Short Proofs: The Metamathematics of Resolution Lower Bounds* ([DOI](https://doi.org/10.1145/3798129.3800793)).
 
 ## 8. Future Work
 
@@ -107,21 +110,23 @@ The exact missing step is a **lifting theorem for real dag-like communication wi
 
 ## 9. Key References
 
-- **[Foundational]** W. Cook, C. R. Coullard, G. Turán. *On the complexity of cutting-plane proofs.* Discrete Applied Mathematics 18(1), 25–38, 1987.
+- **[Foundational]** W. Cook, C. R. Coullard, G. Turán. *On the complexity of cutting-plane proofs.* Discrete Applied Mathematics 18(1), 25–38, 1987. [DOI](https://doi.org/10.1016/0166-218x(87)90039-4)
 - **[Foundational]** V. Chvátal. *Edmonds polytopes and a hierarchy of combinatorial problems.* Discrete Mathematics 4(4), 305–337, 1973.
-- **[Foundational]** P. Pudlák. *Lower bounds for resolution and cutting plane proofs and monotone computations.* Journal of Symbolic Logic 62(3), 981–998, 1997.
-- **[Foundational]** J. Krajíček. *Interpolation theorems, lower bounds for proof systems, and independence results for bounded arithmetic.* Journal of Symbolic Logic 62(2), 457–486, 1997.
-- **[Foundational]** M. L. Bonet, T. Pitassi, R. Raz. *Lower bounds for cutting planes proofs with small coefficients.* Journal of Symbolic Logic 62(3), 708–728, 1997.
+- **[Foundational]** P. Pudlák. *Lower bounds for resolution and cutting plane proofs and monotone computations.* Journal of Symbolic Logic 62(3), 981–998, 1997. [DOI](https://doi.org/10.2307/2275583)
+- **[Foundational]** J. Krajíček. *Interpolation theorems, lower bounds for proof systems, and independence results for bounded arithmetic.* Journal of Symbolic Logic 62(2), 457–486, 1997. [DOI](https://doi.org/10.2307/2275541)
+- **[Foundational]** M. L. Bonet, T. Pitassi, R. Raz. *Lower bounds for cutting planes proofs with small coefficients.* Journal of Symbolic Logic 62(3), 708–728, 1997. [DOI](https://doi.org/10.2307/2275569)
 - **[Foundational]** R. Impagliazzo, T. Pitassi, A. Urquhart. *Upper and lower bounds for tree-like cutting planes proofs.* LICS 1994, 220–228.
 - **[SOTA / Recent]** N. Fleming, D. Pankratov, T. Pitassi, R. Robere. *Random $\Theta(\log n)$-CNFs are hard for cutting planes.* FOCS 2017; Journal of the ACM, 2022.
-- **[SOTA / Recent]** P. Hrubeš, P. Pudlák. *Random formulas, monotone circuits, and interpolation.* FOCS 2017, 121–131.
-- **[SOTA / Recent]** A. Garg, M. Göös, P. Kamath, D. Sokolov. *Monotone circuit lower bounds from resolution.* STOC 2018, 902–911.
-- **[SOTA / Recent]** M. Göös, T. Pitassi. *Communication lower bounds via critical block sensitivity.* SIAM Journal on Computing 47(5), 2018.
-- **[SOTA / Recent]** Y. Filmus, P. Hrubeš, M. Lauria. *Semantic versus syntactic cutting planes.* STACS 2016.
-- **[SOTA / Recent]** D. Dadush, S. Tiwari. *On the complexity of branching proofs.* CCC 2020.
-- **[SOTA / Recent]** P. Beame, N. Fleming, R. Impagliazzo, A. Kolokolova, D. Pankratov, T. Pitassi, R. Robere. *Stabbing planes.* ITCS 2018.
-- **[Survey]** J. Krajíček. *Proof Complexity.* Cambridge University Press, Encyclopedia of Mathematics and its Applications 170, 2019.
-- **[Survey]** S. Buss, P. Clote. *Cutting planes, connectivity, and threshold logic.* Archive for Mathematical Logic 35(1), 33–62, 1996.
+- **[SOTA / Recent]** P. Hrubeš, P. Pudlák. *Random formulas, monotone circuits, and interpolation.* FOCS 2017, 121–131. [DOI](https://doi.org/10.1109/focs.2017.20)
+- **[SOTA / Recent]** A. Garg, M. Göös, P. Kamath, D. Sokolov. *Monotone circuit lower bounds from resolution.* STOC 2018, 902–911. [DOI](https://doi.org/10.1145/3188745.3188838)
+- **[SOTA / Recent]** M. Göös, T. Pitassi. *Communication lower bounds via critical block sensitivity.* SIAM Journal on Computing 47(5), 2018. [DOI](https://doi.org/10.1137/16m1082007)
+- **[SOTA / Recent]** Y. Filmus, P. Hrubeš, M. Lauria. *Semantic versus syntactic cutting planes.* STACS 2016. [DOI](https://doi.org/10.4230/lipics.stacs.2016.35)
+- **[SOTA / Recent]** D. Dadush, S. Tiwari. *On the complexity of branching proofs.* CCC 2020. [DOI](https://doi.org/10.4230/lipics.ccc.2020.34)
+- **[SOTA / Recent]** P. Beame, N. Fleming, R. Impagliazzo, A. Kolokolova, D. Pankratov, T. Pitassi, R. Robere. *Stabbing planes.* ITCS 2018. [DOI](https://doi.org/10.4230/lipics.itcs.2018.10)
+- **[Survey]** J. Krajíček. *Proof Complexity.* Cambridge University Press, Encyclopedia of Mathematics and its Applications 170, 2019. [DOI](https://doi.org/10.1017/9781108242066)
+- **[Survey]** S. Buss, P. Clote. *Cutting planes, connectivity, and threshold logic.* Archive for Mathematical Logic 35(1), 33–62, 1996. [DOI](https://doi.org/10.1007/bf01845704)
+- **[SOTA]** Susanna F. de Rezende, Noah Fleming, et al.. *Truly Supercritical Trade-Offs for Resolution, Cutting Planes, Monotone Circuits, and Weisfeiler–Leman.* 2025. — [DOI](https://doi.org/10.1145/3717823.3718271)
+- **[SOTA]** Jiawei Li, Yuhao Li, Hanlin Ren. *Finding Bugs in Short Proofs: The Metamathematics of Resolution Lower Bounds.* 2026. — [DOI](https://doi.org/10.1145/3798129.3800793)
 
 ## 10. Worked Example / Concrete Special Case
 

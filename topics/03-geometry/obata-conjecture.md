@@ -4,10 +4,11 @@ title: "Obata Conjecture"
 topic: 03-geometry
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Obata Conjecture (Projective Lichnerowicz–Obata Conjecture)
@@ -127,7 +128,7 @@ Precisely: for complete pseudo-Riemannian $(M^n,g)$, $n\ge 3$, the statement is 
 - **[SOTA]** V. S. Matveev, S. Rosemann. *Proof of the Yano–Obata conjecture for holomorph-projective transformations.* Journal of Differential Geometry 92 (2012), no. 2, 221–261. [DOI](https://doi.org/10.4310/jdg/1352297807)
 - **[SOTA]** A. Fedorova, V. Kiosak, V. S. Matveev, S. Rosemann. *The only Kähler manifold with degree of mobility at least 3 is $(\mathbb{C}P(n), g_{Fubini-Study})$.* Proceedings of the London Mathematical Society 105 (2012), 153–188.
 - **[SOTA]** A. Zeghib. *On discrete projective transformation groups of Riemannian manifolds.* Advances in Mathematics 297 (2016), 26–53. [DOI](https://doi.org/10.1016/j.aim.2016.04.002)
-- **[Survey]** D. M. J. Calderbank, M. G. Eastwood, V. S. Matveev, K. Neusser. *C-projective geometry.* Memoirs of the American Mathematical Society, 2021.
+- **[Survey]** D. M. J. Calderbank, M. G. Eastwood, V. S. Matveev, K. Neusser. *C-projective geometry.* Memoirs of the American Mathematical Society, 2021. [DOI](https://doi.org/10.1090/memo/1299)
 - **[Survey]** J. Ferrand. *The action of conformal transformations on Riemannian manifolds.* Mathematische Annalen 304 (1996), 277–291. (Conformal analogue.)
 - **[Survey]** R. Schoen. *On the conformal and CR automorphism groups.* Geometric and Functional Analysis 5 (1995), 464–481. [DOI](https://doi.org/10.1007/978-3-0348-9102-8_13)
 

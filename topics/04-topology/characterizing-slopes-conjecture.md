@@ -4,10 +4,11 @@ title: "Dehn Surgery Characterizing Slopes Conjecture"
 topic: 04-topology
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Dehn Surgery Characterizing Slopes Conjecture
@@ -82,13 +83,15 @@ Two precise gaps remain.
 1. **The satellite gap.** Establish $C(K) < \infty$ for every satellite knot. This needs a JSJ-level uniqueness statement: if $S^3_{p/q}(K) \cong S^3_{p/q}(K')$ with $q$ large, the two surgery solid tori must be isotopic inside a common JSJ piece. No analogue of Thurston's rigidity is available for the Seifert-fibred and graph pieces.
 2. **The effectivity gap.** Replace Lackenby's "$|p|+q$ sufficiently large" by a bound $f(g(K), \mathrm{vol}(E_K))$, and then remove the $|p|$ condition entirely, so that $q \ge 3$ suffices with no constraint on $p$. Equivalently: rule out a knot admitting non-characterizing slopes $p_n/q_n$ with $q_n \ge 3$ and $|p_n| \to \infty$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Sorya's programme (UQAM/McGill, Montreal).** Slope-uniform statements: a constant $C(K)$ depending only on coarse geometric data, with current work extending from hyperbolic and torus knots to satellites via JSJ induction on the companion tree. *(frontier — verify)*
 - **Instanton and Khovanov detection (Baldwin–Sivek, Boston College/Princeton).** Using $SU(2)$ representation-theoretic detection theorems to settle characterizing-slope statements for individual small knots such as $5_2$, where Heegaard Floer is insufficient. *(frontier — verify)*
 - **Effective Lackenby bounds (McCoy, Toronto/UQAM).** Converting the compactness step into explicit genus- and volume-dependent thresholds, aiming at "$q \ge 3$ and $p/q \ge \lambda g(K)$".
 - **Constructions of non-characterizing slopes (Baker, Motegi, Miami/Nihon).** Systematic search for twisting operations realizing $q \ge 3$; a single example would refute the $C(K)=3$ form.
 - **Census computation.** SnapPy/Regina verification of characterizing behaviour for knots up to 15 crossings against surgery-census manifolds, used to test whether $|q| \le 2$ really bounds all counterexamples.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Baldwin et al. (2024) on *Characterizing slopes for 525_2* ([DOI](https://doi.org/10.1112/jlms.12951)); and Sorya (2024) on *Characterizing slopes for satellite knots* ([DOI](https://doi.org/10.1016/j.aim.2024.109746)).
 
 ## 8. Future Work
 
@@ -100,20 +103,22 @@ Two precise gaps remain.
 
 ## 9. Key References
 
-- **[Foundational]** C. McA. Gordon and J. Luecke. *Knots are determined by their complements.* Journal of the American Mathematical Society 2 (1989), 371–415.
-- **[Foundational]** R. Kirby (ed.). *Problems in low-dimensional topology.* In: Geometric Topology (AMS/IP Stud. Adv. Math. 2.2), American Mathematical Society, 1997. (Problem 1.81.)
-- **[Foundational]** P. Kronheimer, T. Mrowka, P. Ozsváth and Z. Szabó. *Monopoles and lens space surgeries.* Annals of Mathematics 165 (2007), 457–546.
-- **[Foundational]** P. Ozsváth and Z. Szabó. *Knot Floer homology and rational surgeries.* Algebraic & Geometric Topology 11 (2011), 1–68.
-- **[Foundational]** Y. Ni. *Knot Floer homology detects fibred knots.* Inventiones Mathematicae 170 (2007), 577–608.
-- **[Foundational]** P. Ghiggini. *Knot Floer homology detects genus-one fibred knots.* American Journal of Mathematics 130 (2008), 1151–1169.
-- **[SOTA]** M. Lackenby. *Every knot has characterising slopes.* Mathematische Annalen 374 (2019), 429–446.
-- **[SOTA]** K. L. Baker and K. Motegi. *Noncharacterizing slopes for hyperbolic knots.* Algebraic & Geometric Topology 18 (2018), 1461–1480.
-- **[SOTA]** Y. Ni and X. Zhang. *Characterizing slopes for torus knots.* Algebraic & Geometric Topology 14 (2014), 1249–1274.
-- **[SOTA]** D. McCoy. *Non-integer characterizing slopes for torus knots.* Communications in Analysis and Geometry, 2020.
-- **[SOTA]** F. Gainullin. *Heegaard Floer homology and knots determined by their complements.* Algebraic & Geometric Topology 18 (2018), 69–109.
-- **[Foundational]** J. K. Osoinach. *Manifolds obtained by surgery on an infinite number of knots in $S^3$.* Topology 45 (2006), 725–733.
-- **[Survey]** J. Hom. *A survey on Heegaard Floer homology and concordance.* Journal of Knot Theory and Its Ramifications 26 (2017), 1740015.
-- **[Survey]** S. Boyer. *Dehn surgery on knots.* In: Handbook of Geometric Topology, North-Holland, 2002.
+- **[Foundational]** C. McA. Gordon and J. Luecke. *Knots are determined by their complements.* Journal of the American Mathematical Society 2 (1989), 371–415. [DOI](https://doi.org/10.1090/s0273-0979-1989-15706-6)
+- **[Foundational]** R. Kirby (ed.). *Problems in low-dimensional topology.* In: Geometric Topology (AMS/IP Stud. Adv. Math. 2.2), American Mathematical Society, 1997. (Problem 1.81.). [DOI](https://doi.org/10.1090/amsip/002.2/02)
+- **[Foundational]** P. Kronheimer, T. Mrowka, P. Ozsváth and Z. Szabó. *Monopoles and lens space surgeries.* Annals of Mathematics 165 (2007), 457–546. [DOI](https://doi.org/10.4007/annals.2007.165.457)
+- **[Foundational]** P. Ozsváth and Z. Szabó. *Knot Floer homology and rational surgeries.* Algebraic & Geometric Topology 11 (2011), 1–68. [DOI](https://doi.org/10.2140/agt.2011.11.1)
+- **[Foundational]** Y. Ni. *Knot Floer homology detects fibred knots.* Inventiones Mathematicae 170 (2007), 577–608. [DOI](https://doi.org/10.1007/s00222-007-0075-9)
+- **[Foundational]** P. Ghiggini. *Knot Floer homology detects genus-one fibred knots.* American Journal of Mathematics 130 (2008), 1151–1169. [DOI](https://doi.org/10.1353/ajm.0.0016)
+- **[SOTA]** M. Lackenby. *Every knot has characterising slopes.* Mathematische Annalen 374 (2019), 429–446. [DOI](https://doi.org/10.1007/s00208-018-1757-x)
+- **[SOTA]** K. L. Baker and K. Motegi. *Noncharacterizing slopes for hyperbolic knots.* Algebraic & Geometric Topology 18 (2018), 1461–1480. [DOI](https://doi.org/10.2140/agt.2018.18.1461)
+- **[SOTA]** Y. Ni and X. Zhang. *Characterizing slopes for torus knots.* Algebraic & Geometric Topology 14 (2014), 1249–1274. [DOI](https://doi.org/10.2140/agt.2014.14.1249)
+- **[SOTA]** D. McCoy. *Non-integer characterizing slopes for torus knots.* Communications in Analysis and Geometry, 2020. [DOI](https://doi.org/10.4310/cag.2020.v28.n7.a5)
+- **[SOTA]** F. Gainullin. *Heegaard Floer homology and knots determined by their complements.* Algebraic & Geometric Topology 18 (2018), 69–109. [DOI](https://doi.org/10.2140/agt.2018.18.69)
+- **[Foundational]** J. K. Osoinach. *Manifolds obtained by surgery on an infinite number of knots in $S^3$.* Topology 45 (2006), 725–733. [DOI](https://doi.org/10.1016/j.top.2006.02.001)
+- **[Survey]** J. Hom. *A survey on Heegaard Floer homology and concordance.* Journal of Knot Theory and Its Ramifications 26 (2017), 1740015. [DOI](https://doi.org/10.1142/s0218216517400156)
+- **[Survey]** S. Boyer. *Dehn surgery on knots.* In: Handbook of Geometric Topology, North-Holland, 2002. [DOI](https://doi.org/10.1016/b978-044482432-5/50005-6)
+- **[SOTA]** John A. Baldwin, Steven Sivek. *Characterizing slopes for 525_2.* 2024. — [DOI](https://doi.org/10.1112/jlms.12951)
+- **[SOTA]** Patricia Sorya. *Characterizing slopes for satellite knots.* 2024. — [DOI](https://doi.org/10.1016/j.aim.2024.109746)
 
 ## 10. Worked Example / Concrete Special Case
 

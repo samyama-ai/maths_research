@@ -4,10 +4,11 @@ title: "Boij-Soderberg Theory"
 topic: 02-algebra-group-theory
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Boij–Söderberg Theory
@@ -80,13 +81,15 @@ Proven: the classification up to positive rational multiple over a *regular* sta
 3. **Multigraded.** Identify the extremal rays of the cone of $\mathbb{Z}^m$-graded Betti tables on $\mathbb{P}^{a_1}\times\cdots\times\mathbb{P}^{a_m}$; the codimension-$2$ bigraded case is the only complete answer.
 4. **Categorification.** Eisenbud–Erman lift the decomposition to a filtration of complexes; extending this to a functorial statement valid over arbitrary rings is the structural version of the gap.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Multigraded / virtual resolutions.** Groups around Berkesch (Minnesota), Erman (Hawai‘i), and Smith (Queen's) continue to develop virtual resolutions on smooth toric varieties as the right replacement for minimal free resolutions; a Boij–Söderberg decomposition for virtual Betti tables is the stated target. *(frontier — verify)*
 - **Non-regular base rings.** Work extending Boij–Fløystad to short Gorenstein and Koszul rings, using Clements–Lindström and exterior-algebra analogues; partial cone descriptions for quotients by pure powers.
 - **Local and totally reflexive modules.** Continuation of Berkesch–Erman–Kummini–Sam on shapes of resolutions over local rings, connected to the Buchsbaum–Eisenbud–Horrocks rank conjecture.
 - **Computation.** The `BoijSoederberg` package in *Macaulay2* implements the decomposition algorithm, pure-diagram bases, and the Eisenbud–Schreyer pairing; large-scale searches for non-attainable integral tables continue.
 - **Representation-theoretic refinements.** Equivariant and Schur-functor constructions of pure complexes in positive characteristic, and supernatural analogues of Beilinson monads (Erman–Sam).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Brown et al. (2024) on *Tate resolutions on toric varieties* ([DOI](https://doi.org/10.4171/jems/1474)); and Villarreal (2026) on *Monomial Algebras* ([DOI](https://doi.org/10.1201/9781003642831)).
 
 ## 8. Future Work
 
@@ -113,6 +116,8 @@ Proven: the classification up to positive rational multiple over a *regular* sta
 - **[Recent]** C. Gibbons, J. Jeffries, S. Mayes, C. Raicu, B. Stone, B. White. *Nonsimplicial decompositions of Betti diagrams of complete intersections.* Journal of Commutative Algebra 7 (2015), 189–206.
 - **[Survey]** G. Fløystad. *Boij–Söderberg theory: introduction and survey.* In: Progress in Commutative Algebra 1, de Gruyter, 2012, 1–54. [DOI](https://doi.org/10.1515/9783110250404.1)
 - **[Survey]** D. Eisenbud, F.-O. Schreyer. *Boij–Söderberg theory.* In: Combinatorial Aspects of Commutative Algebra and Algebraic Geometry, Abel Symposia 6, Springer, 2011, 35–48. [DOI](https://doi.org/10.1007/978-3-642-19492-4_3)
+- **[SOTA]** Michael K. Brown, Daniel Erman. *Tate resolutions on toric varieties.* 2024. — [DOI](https://doi.org/10.4171/jems/1474)
+- **[SOTA]** Rafael H. Villarreal. *Monomial Algebras.* 2026. — [DOI](https://doi.org/10.1201/9781003642831)
 
 ## 10. Worked Example / Concrete Special Case
 

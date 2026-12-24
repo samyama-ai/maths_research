@@ -4,10 +4,11 @@ title: "Davenport Constant of Finite Abelian Groups of Rank Three"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Davenport Constant of Finite Abelian Groups of Rank Three
@@ -91,13 +92,15 @@ Conjectured: $\mathsf D=\mathsf D^*$ for rank three with $n_1,n_2$ arbitrary and
 
 The precise missing step is an *upper bound* argument for $\mathsf D(C_{n_1}\oplus C_{n_2}\oplus C_{n_3})$ that is uniform in $n_1$. All existing proofs eliminate $n_1$ by case analysis whose complexity grows with $n_1$: for $n_1=2$ and $n_1=3$ the number of configurations of a hypothetical long zero-sum-free sequence modulo a cyclic subgroup is finite and small; for $n_1\ge 4$ (and $n_1n_2$ not a prime power) the case tree has no known finite description. Crossing the gap means replacing that enumeration with a structural theorem: a classification of zero-sum-free sequences over $C_{n_1}\oplus C_{n_2}$ of length $\ge n_1+n_2-1-k$ for all $k$ up to $n_1$, which is exactly the unsolved "higher-order inverse problem" in rank two.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Graz school (Geroldinger, Zhong, and collaborators).** Continues to develop the factorization-theoretic side: the *set of distances*, elasticity, and unions of sets of lengths of Krull monoids, all controlled by $\mathsf D(G)$ and $\eta(G)$. Rank-three cases are the standing obstruction to arithmetic characterization results for class groups.
 - **Nankai school (Gao and collaborators).** Works on $\eta(G)$, $\mathsf s(G)$ and the EGZ constant for groups $C_2^r\oplus C_n$ and $C_n^3$; sharp values of $\eta(C_n^3)$ would transfer to Davenport bounds. *(frontier — verify)* Several recent preprints claim improved upper bounds for $\mathsf s(C_n^3)$ using the polynomial method combined with Reiher-type inverse input.
 - **Inverse problems for $C_2\oplus C_2\oplus C_{2n}$ and $C_3^2\oplus C_{3n}$.** Extensions of Schmid's classification to $n_1=n_2=4,5$ are being attempted; the ingredient still lacking is a rank-two inverse result at length $2n-3$.
 - **Computational verification.** SAT/ILP and orderly-generation searches over rank-three groups of moderate order (typically $|G|$ into the low thousands) continue to confirm $\mathsf D=\mathsf D^*$; no counterexample has surfaced. *(frontier — verify)*
 - **Polynomial method / Combinatorial Nullstellensatz.** Effective for prime exponent (Kemnitz-type statements) but so far unable to handle composite $\exp(G)$, which is precisely the open regime.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Schefler (2024) on *The separating Noether number of the direct sum of several copies of a cyclic group* ([DOI](https://doi.org/10.1090/proc/17044)); and Borello et al. (2025) on *The geometry of intersecting codes and applications to additive combinatorics and factorization theory* ([DOI](https://doi.org/10.1016/j.jcta.2025.106023)).
 
 ## 8. Future Work
 
@@ -109,18 +112,20 @@ The precise missing step is an *upper bound* argument for $\mathsf D(C_{n_1}\opl
 
 ## 9. Key References
 
-- **[Foundational]** J. E. Olson. *A combinatorial problem on finite abelian groups, I.* Journal of Number Theory 1 (1969), 8–10.
-- **[Foundational]** J. E. Olson. *A combinatorial problem on finite abelian groups, II.* Journal of Number Theory 1 (1969), 195–199.
-- **[Foundational]** P. van Emde Boas, D. Kruyswijk. *A combinatorial problem on finite abelian groups III.* Report ZW-1969-008, Mathematisch Centrum, Amsterdam, 1969.
+- **[Foundational]** J. E. Olson. *A combinatorial problem on finite abelian groups, I.* Journal of Number Theory 1 (1969), 8–10. [DOI](https://doi.org/10.1016/0022-314x(69)90021-3)
+- **[Foundational]** J. E. Olson. *A combinatorial problem on finite abelian groups, II.* Journal of Number Theory 1 (1969), 195–199. [DOI](https://doi.org/10.1016/0022-314x(69)90037-7)
+- **[Foundational]** P. van Emde Boas, D. Kruyswijk. *A combinatorial problem on finite abelian groups III.* Report ZW-1969-008, Mathematisch Centrum, Amsterdam, 1969. [DOI](https://doi.org/10.1016/0022-314x(69)90037-7)
 - **[Foundational]** A. Geroldinger, R. Schneider. *On Davenport's constant.* Journal of Combinatorial Theory, Series A 61 (1992), 147–152.
-- **[Application]** W. R. Alford, A. Granville, C. Pomerance. *There are infinitely many Carmichael numbers.* Annals of Mathematics 139 (1994), 703–722.
+- **[Application]** W. R. Alford, A. Granville, C. Pomerance. *There are infinitely many Carmichael numbers.* Annals of Mathematics 139 (1994), 703–722. [DOI](https://doi.org/10.2307/2118576)
 - **[Survey]** W. Gao, A. Geroldinger. *Zero-sum problems in finite abelian groups: a survey.* Expositiones Mathematicae 24 (2006), 337–369.
-- **[Monograph]** A. Geroldinger, F. Halter-Koch. *Non-Unique Factorizations: Algebraic, Combinatorial and Analytic Theory.* Chapman & Hall/CRC, 2006.
+- **[Monograph]** A. Geroldinger, F. Halter-Koch. *Non-Unique Factorizations: Algebraic, Combinatorial and Analytic Theory.* Chapman & Hall/CRC, 2006. [DOI](https://doi.org/10.1201/9781420003208)
 - **[SOTA]** G. Bhowmik, J.-C. Schlage-Puchta. *Davenport's constant for groups of the form $\mathbb Z_3 \oplus \mathbb Z_3 \oplus \mathbb Z_{3d}$.* In: Additive Combinatorics, CRM Proceedings and Lecture Notes 43, American Mathematical Society, 2007, 307–326.
-- **[SOTA]** W. Gao, A. Geroldinger, D. J. Grynkiewicz. *Inverse zero-sum problems III.* Acta Arithmetica 141 (2010), 103–152.
+- **[SOTA]** W. Gao, A. Geroldinger, D. J. Grynkiewicz. *Inverse zero-sum problems III.* Acta Arithmetica 141 (2010), 103–152. [DOI](https://doi.org/10.4064/aa141-2-1)
 - **[SOTA]** W. A. Schmid. *The inverse problem associated to the Davenport constant for $C_2\oplus C_2\oplus C_{2n}$, and applications to the arithmetical characterization of class groups.* Electronic Journal of Combinatorics 18 (2011).
-- **[Related]** C. Reiher. *On Kemnitz' conjecture concerning lattice-points in the plane.* The Ramanujan Journal 13 (2007), 333–337.
-- **[Monograph]** D. J. Grynkiewicz. *Structural Additive Theory.* Developments in Mathematics 30, Springer, 2013.
+- **[Related]** C. Reiher. *On Kemnitz' conjecture concerning lattice-points in the plane.* The Ramanujan Journal 13 (2007), 333–337. [DOI](https://doi.org/10.1007/s11139-006-0256-y)
+- **[Monograph]** D. J. Grynkiewicz. *Structural Additive Theory.* Developments in Mathematics 30, Springer, 2013. [DOI](https://doi.org/10.1007/978-3-319-00416-7)
+- **[SOTA]** Barna Schefler. *The separating Noether number of the direct sum of several copies of a cyclic group.* 2024. — [DOI](https://doi.org/10.1090/proc/17044)
+- **[SOTA]** Martino Borello, Wolfgang Schmid, Martin Scotti. *The geometry of intersecting codes and applications to additive combinatorics and factorization theory.* 2025. — [DOI](https://doi.org/10.1016/j.jcta.2025.106023)
 
 ## 10. Worked Example / Concrete Special Case
 

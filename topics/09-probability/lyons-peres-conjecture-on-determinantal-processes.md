@@ -4,10 +4,11 @@ title: "Lyons-Peres Conjecture for Determinantal Point Processes"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Lyons-Peres Conjecture for Determinantal Point Processes
@@ -87,13 +88,15 @@ The precise missing step: given only $K = K^2 = K^*$, show that
 $$\mathbb{P}_K\big[\,H(\mathcal{X}) \neq \{0\}\,\big] = 0,$$
 without assuming (i) number rigidity, (ii) an integrable or holomorphic representation of $K$, or (iii) a transitive symmetry group acting on $E$. Even a *soft* dichotomy — that $\dim H(\mathcal{X})$ is a.s. constant and equal to $0$ or $\infty$ — is not known in general. The discrete infinite-rank case (e.g. $H$ the star space of an infinite graph, where the conjecture asserts the wired uniform spanning forest's edge set spans the star space) is a fully combinatorial special case that remains open and would be the natural first target.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Aix-Marseille / Steklov (Bufetov and collaborators):** extensions of the conditional-kernel description to non-projection kernels and to quasi-invariance/Palm-equivalence questions; the "kernel of the conditional measure" identity is the main engine.
 - **Fudan / Chinese groups (Qiu and coauthors):** completeness and rigidity for DPPs on Hilbert spaces of holomorphic functions with general weights; the borderline between rigidity and non-rigidity as a function of the weight's growth *(frontier — verify)*.
 - **Indian Statistical Institute / NUS (Ghosh and coauthors):** rigidity hierarchies, "critical completeness" and quantitative uniqueness-set thresholds for perturbed sine processes.
 - **Lyons' school (Indiana):** the discrete/matroidal side — uniform spanning forests, tree-entropy, and whether the WUSF sample spans the star space of an infinite transitive graph.
 - **Techniques gaining traction:** Shamov's Gaussian/quasi-free-state representation of DPPs, which recasts completeness as a statement about the zero set of a random field; and transference of Beurling–Malliavin density arguments to de Branges spaces.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Byun et al. (2024) on *Progress on the Study of the Ginibre Ensembles* ([DOI](https://doi.org/10.1007/978-981-97-5173-0)); and Osada et al. (2024) on *Infinite-dimensional stochastic differential equations arising from Airy random point fields* ([DOI](https://doi.org/10.1007/s40072-024-00344-x)).
 
 ## 8. Future Work
 
@@ -105,19 +108,21 @@ without assuming (i) number rigidity, (ii) an integrable or holomorphic represen
 
 ## 9. Key References
 
-- **[Foundational]** Russell Lyons. *Determinantal probability measures.* Publications Mathématiques de l'IHÉS, 98:167–212, 2003.
-- **[Foundational]** Odile Macchi. *The coincidence approach to stochastic point processes.* Advances in Applied Probability, 7:83–122, 1975.
-- **[Foundational]** Alexander Soshnikov. *Determinantal random point fields.* Russian Mathematical Surveys, 55(5):923–975, 2000.
-- **[Conjecture source]** Russell Lyons. *Determinantal probability: basic properties and conjectures.* Proceedings of the International Congress of Mathematicians, Seoul, Vol. IV, 137–161, 2014.
-- **[Book]** Russell Lyons with Yuval Peres. *Probability on Trees and Networks.* Cambridge University Press, 2016.
-- **[Book]** J. Ben Hough, Manjunath Krishnapur, Yuval Peres, Bálint Virág. *Zeros of Gaussian Analytic Functions and Determinantal Point Processes.* American Mathematical Society, University Lecture Series 51, 2009.
-- **[Survey]** J. Ben Hough, Manjunath Krishnapur, Yuval Peres, Bálint Virág. *Determinantal processes and independence.* Probability Surveys, 3:206–229, 2006.
-- **[SOTA]** Alexander I. Bufetov, Yanqi Qiu, Alexander Shamov. *Kernels of conditional determinantal measures and the Lyons–Peres completeness conjecture.* Journal of the European Mathematical Society, 23(5):1477–1519, 2021.
-- **[SOTA]** Subhroshekhar Ghosh. *Determinantal processes and completeness of random exponentials: the critical case.* Probability Theory and Related Fields, 163:643–665, 2015.
-- **[SOTA]** Subhroshekhar Ghosh, Yuval Peres. *Rigidity and tolerance in point processes: Gaussian zeros and Ginibre eigenvalues.* Duke Mathematical Journal, 166(10):1789–1858, 2017.
-- **[Related]** Alexander I. Bufetov. *Rigidity of determinantal point processes with the Airy, the Bessel and the Gamma kernel.* Bulletin of Mathematical Sciences, 6:163–172, 2016.
-- **[Related]** Alexander I. Bufetov, Yanqi Qiu. *Determinantal point processes associated with Hilbert spaces of holomorphic functions.* Communications in Mathematical Physics, 351:1–44, 2017.
-- **[Related]** Russell Lyons. *A note on tail triviality for determinantal point processes.* Electronic Communications in Probability, 23, paper 72, 2018.
+- **[Foundational]** Russell Lyons. *Determinantal probability measures.* Publications Mathématiques de l'IHÉS, 98:167–212, 2003. [DOI](https://doi.org/10.1007/s10240-003-0016-0)
+- **[Foundational]** Odile Macchi. *The coincidence approach to stochastic point processes.* Advances in Applied Probability, 7:83–122, 1975. [DOI](https://doi.org/10.2307/1425855)
+- **[Foundational]** Alexander Soshnikov. *Determinantal random point fields.* Russian Mathematical Surveys, 55(5):923–975, 2000. [DOI](https://doi.org/10.1070/rm2000v055n05abeh000321)
+- **[Conjecture source]** Russell Lyons. *Determinantal probability: basic properties and conjectures.* Proceedings of the International Congress of Mathematicians, Seoul, Vol. IV, 137–161, 2014. [arXiv:1406.2707](https://arxiv.org/abs/1406.2707)
+- **[Book]** Russell Lyons with Yuval Peres. *Probability on Trees and Networks.* Cambridge University Press, 2016. [DOI](https://doi.org/10.1017/9781316672815)
+- **[Book]** J. Ben Hough, Manjunath Krishnapur, Yuval Peres, Bálint Virág. *Zeros of Gaussian Analytic Functions and Determinantal Point Processes.* American Mathematical Society, University Lecture Series 51, 2009. [DOI](https://doi.org/10.1090/ulect/051)
+- **[Survey]** J. Ben Hough, Manjunath Krishnapur, Yuval Peres, Bálint Virág. *Determinantal processes and independence.* Probability Surveys, 3:206–229, 2006. [DOI](https://doi.org/10.1214/154957806000000078)
+- **[SOTA]** Alexander I. Bufetov, Yanqi Qiu, Alexander Shamov. *Kernels of conditional determinantal measures and the Lyons–Peres completeness conjecture.* Journal of the European Mathematical Society, 23(5):1477–1519, 2021. [DOI](https://doi.org/10.4171/jems/1038)
+- **[SOTA]** Subhroshekhar Ghosh. *Determinantal processes and completeness of random exponentials: the critical case.* Probability Theory and Related Fields, 163:643–665, 2015. [DOI](https://doi.org/10.1007/s00440-014-0601-9)
+- **[SOTA]** Subhroshekhar Ghosh, Yuval Peres. *Rigidity and tolerance in point processes: Gaussian zeros and Ginibre eigenvalues.* Duke Mathematical Journal, 166(10):1789–1858, 2017. [DOI](https://doi.org/10.1215/00127094-2017-0002)
+- **[Related]** Alexander I. Bufetov. *Rigidity of determinantal point processes with the Airy, the Bessel and the Gamma kernel.* Bulletin of Mathematical Sciences, 6:163–172, 2016. [DOI](https://doi.org/10.1007/s13373-015-0080-z)
+- **[Related]** Alexander I. Bufetov, Yanqi Qiu. *Determinantal point processes associated with Hilbert spaces of holomorphic functions.* Communications in Mathematical Physics, 351:1–44, 2017. [DOI](https://doi.org/10.1007/s00220-017-2840-y)
+- **[Related]** Russell Lyons. *A note on tail triviality for determinantal point processes.* Electronic Communications in Probability, 23, paper 72, 2018. [DOI](https://doi.org/10.1214/18-ecp175)
+- **[SOTA]** Sung‐Soo Byun, Peter J. Forrester. *Progress on the Study of the Ginibre Ensembles.* 2024. — [DOI](https://doi.org/10.1007/978-981-97-5173-0)
+- **[SOTA]** Hirofumi Osada, Hideki Tanemura. *Infinite-dimensional stochastic differential equations arising from Airy random point fields.* 2024. — [DOI](https://doi.org/10.1007/s40072-024-00344-x)
 
 ## 10. Worked Example / Concrete Special Case
 

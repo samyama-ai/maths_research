@@ -4,10 +4,11 @@ title: "Axiom of Real Determinacy Consistency"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Axiom of Real Determinacy Consistency
@@ -80,13 +81,15 @@ Proven (Section 4): a *sufficient* large-cardinal hypothesis for each of $\maths
 
 Missing: (i) an *exact* large-cardinal characterization of plain $\mathsf{AD}_\mathbb{R}$ — the derived-model hypothesis (limit of Woodins that is also a limit of ${<}\lambda$-strongs) is not known to be optimal, and no matching inner model has been constructed from $\mathsf{AD}_\mathbb{R}$ alone; (ii) an unconditional proof that hod pairs at the $\mathsf{AD}_\mathbb{R}$ level are iterable, removing the $\mathsf{MSC}$/iterability hypothesis from the converse. The precise step to cross is: *from $\mathsf{ZF}+\mathsf{AD}_\mathbb{R}$, construct in $\mathrm{HOD}$ a fully iterable hod premouse whose Woodin cardinals witness the derived-model hypothesis*, i.e. prove $\mathrm{HOD}^{\mathsf{AD}_\mathbb{R}}\models\mathsf{ZFC}+\Phi$ with $\Phi$ the same $\Phi$ used in the upper bound.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Sargsyan–Trang programme (Gdańsk / IMPAN, UNT).** Post-$\mathsf{LSA}$ hod mice: extending the hod hierarchy past the Largest Suslin Axiom toward "$\mathsf{AD}_\mathbb{R} + \Theta$ is measurable" and Woodin-in-$\mathrm{HOD}$ configurations. *(frontier — verify)*
 - **Core model induction from combinatorics.** Deriving $\mathsf{LSA}$-strength determinacy from $\mathsf{PFA}$, from the failure of square principles at singulars, and from generic-absoluteness/Sealing hypotheses (Woodin's Sealing theorem and its consistency-strength consequences). *(frontier — verify)*
 - **$\mathsf{Sealing}$ and $\mathsf{LSA}$-over-uB.** Woodin's Sealing theorem (from a supercompact, Sealing holds in all set-generic extensions) has reoriented work on how much determinacy is forced by generic absoluteness of the theory of the universally Baire sets.
 - **Long games.** Games of length $\omega\cdot n$ and clopen length-$\omega_1$ games on $\omega$ as an alternative route to $\mathsf{AD}_\mathbb{R}$-strength (Trang, Woodin, Neeman's long-game machinery).
 - **Descriptive inner model theory schools.** Berkeley/UC Irvine (Steel, Martin lineage), Münster (Schindler, core model induction), Vienna/Wien logic group, Carnegie Mellon.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Sargsyan et al. (2024) on *The exact consistency strength of the generic absoluteness for the universally Baire sets* ([DOI](https://doi.org/10.1017/fms.2023.127)); and Müller (2025) on *The consistency strength of determinacy when all sets are universally Baire* ([DOI](https://doi.org/10.1016/j.aim.2025.110548)).
 
 ## 8. Future Work
 
@@ -99,15 +102,17 @@ Missing: (i) an *exact* large-cardinal characterization of plain $\mathsf{AD}_\m
 ## 9. Key References
 
 - **[Foundational]** Jan Mycielski, Hugo Steinhaus. *A mathematical axiom contradicting the axiom of choice.* Bulletin de l'Académie Polonaise des Sciences 10, 1962.
-- **[Foundational]** Robert M. Solovay. *The independence of DC from AD.* In: Cabal Seminar 76–77, Lecture Notes in Mathematics 689, Springer, 1978, pp. 171–183.
-- **[Foundational]** Donald A. Martin, John R. Steel. *A proof of projective determinacy.* Journal of the American Mathematical Society 2(1), 1989, pp. 71–125.
+- **[Foundational]** Robert M. Solovay. *The independence of DC from AD.* In: Cabal Seminar 76–77, Lecture Notes in Mathematics 689, Springer, 1978, pp. 171–183. [DOI](https://doi.org/10.1007/bfb0069299)
+- **[Foundational]** Donald A. Martin, John R. Steel. *A proof of projective determinacy.* Journal of the American Mathematical Society 2(1), 1989, pp. 71–125. [DOI](https://doi.org/10.1090/s0894-0347-1989-0955605-x)
 - **[Foundational]** Alexander S. Kechris. *AD + UNIFORMIZATION is equivalent to half-$\mathsf{AD}_\mathbb{R}$.* Journal of Symbolic Logic 53(1), 1988, pp. 15–24.
-- **[SOTA / Recent]** Grigor Sargsyan. *Hod Mice and the Mouse Set Conjecture.* Memoirs of the American Mathematical Society 236(1111), 2015.
-- **[SOTA / Recent]** Grigor Sargsyan, Nam Trang. *The Largest Suslin Axiom.* Lecture Notes in Logic 56, Association for Symbolic Logic / Cambridge University Press, 2024.
-- **[Survey]** John R. Steel. *The derived model theorem.* In: Logic Colloquium 2006, Lecture Notes in Logic 32, ASL/Cambridge University Press, 2009, pp. 280–327.
-- **[Survey]** John R. Steel. *An outline of inner model theory.* In: Handbook of Set Theory (Foreman, Kanamori, eds.), Springer, 2010, pp. 1595–1684.
+- **[SOTA / Recent]** Grigor Sargsyan. *Hod Mice and the Mouse Set Conjecture.* Memoirs of the American Mathematical Society 236(1111), 2015. [DOI](https://doi.org/10.1090/memo/1111)
+- **[SOTA / Recent]** Grigor Sargsyan, Nam Trang. *The Largest Suslin Axiom.* Lecture Notes in Logic 56, Association for Symbolic Logic / Cambridge University Press, 2024. [DOI](https://doi.org/10.1017/9781009520683)
+- **[Survey]** John R. Steel. *The derived model theorem.* In: Logic Colloquium 2006, Lecture Notes in Logic 32, ASL/Cambridge University Press, 2009, pp. 280–327. [DOI](https://doi.org/10.1017/cbo9780511605321.014)
+- **[Survey]** John R. Steel. *An outline of inner model theory.* In: Handbook of Set Theory (Foreman, Kanamori, eds.), Springer, 2010, pp. 1595–1684. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_20)
 - **[Reference]** Akihiro Kanamori. *The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings.* 2nd ed., Springer, 2003.
-- **[Reference]** Alexander S. Kechris, Benedikt Löwe, John R. Steel (eds.). *Games, Scales, and Suslin Cardinals: The Cabal Seminar, Volume I.* Lecture Notes in Logic 31, ASL/Cambridge University Press, 2008.
+- **[Reference]** Alexander S. Kechris, Benedikt Löwe, John R. Steel (eds.). *Games, Scales, and Suslin Cardinals: The Cabal Seminar, Volume I.* Lecture Notes in Logic 31, ASL/Cambridge University Press, 2008. [DOI](https://doi.org/10.1017/cbo9780511546488)
+- **[SOTA]** Grigor Sargsyan, Nam Trang. *The exact consistency strength of the generic absoluteness for the universally Baire sets.* 2024. — [DOI](https://doi.org/10.1017/fms.2023.127)
+- **[SOTA]** Sandra Müller. *The consistency strength of determinacy when all sets are universally Baire.* 2025. — [DOI](https://doi.org/10.1016/j.aim.2025.110548)
 
 ## 10. Worked Example / Concrete Special Case
 

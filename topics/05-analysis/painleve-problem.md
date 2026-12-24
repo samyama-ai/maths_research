@@ -4,10 +4,11 @@ title: "Painlevé Problem"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Painlevé Problem
@@ -87,13 +88,15 @@ So $\gamma(E)=0$ iff $E$ carries **no** nonzero measure with linear growth and f
 
 The gap is exactly this: **for $\mathcal{H}^1$-non-$\sigma$-finite sets, translate "carries a linear-growth measure of finite curvature" into a statement about the metric geometry of $E$** (approximate tangents, $\beta$-numbers, content of projections, or a Wiener-type integral condition). For finite length the translation is David's theorem: it says "finite curvature ⟺ rectifiable". Beyond finite length no rectifiability notion is available, and finding the right substitute — a "measure-theoretic rectifiability at scale" invariant under bilipschitz maps — is the missing step.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Barcelona school (Tolsa, Mateu, Verdera, Dąbrowski at UAB/ICREA):** quantitative rectifiability via $\beta_p$-coefficients and Riesz-transform characterizations of rectifiability for general (non-regular) measures; extension of the David–Semmes program to arbitrary Radon measures.
 - **Riesz transforms in non-integer dimension (Eiderman, Nazarov, Volberg, Jaye):** Wolff-energy methods showing unboundedness of the $s$-Riesz transform for $s$ non-integer, giving capacity-vanishing criteria in the fractional regime.
 - **Favard length decay:** upper bounds $\operatorname{Fav}(E_n)\lesssim n^{-p}$ (Nazarov–Peres–Volberg) versus lower bound $\gtrsim \log n / n$ (Bateman–Volberg); determining the true exponent for the four-corner set remains open and is a natural quantitative testbed. *(frontier — verify)* Work of Cladek, Davey, Taylor and collaborators on Favard length of generalized Cantor sets continues to sharpen these.
 - **Heisenberg/metric-space analogues:** removability and Riesz transforms in Carnot groups (Chousionis, Fässler, Orponen) as a probe of which parts of the proof are Euclidean.
 - Analogous "Painlevé problems" for Lipschitz harmonic capacity in codimension $>1$ and for the heat/caloric setting (Mateu, Prat, Tolsa) are active. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dąbrowski et al. (2025) on *Analytic capacity and dimension of sets with plenty of big projections* ([DOI](https://doi.org/10.1090/tran/9265)); and Tolsa (2026) on *Interactions between Quantitative Rectifiability, Singular Integrals, and Boundary Value Problems for Harmonic Functions* ([DOI](https://doi.org/10.1137/25m1804054)).
 
 ## 8. Future Work
 
@@ -106,7 +109,7 @@ The gap is exactly this: **for $\mathcal{H}^1$-non-$\sigma$-finite sets, transla
 ## 9. Key References
 
 - **[Foundational]** P. Painlevé. *Sur les lignes singulières des fonctions analytiques.* Annales de la Faculté des Sciences de Toulouse, 1888. [DOI](https://doi.org/10.5802/afst.18)
-- **[Foundational]** L. V. Ahlfors. *Bounded analytic functions.* Duke Mathematical Journal 14 (1947), 1–11.
+- **[Foundational]** L. V. Ahlfors. *Bounded analytic functions.* Duke Mathematical Journal 14 (1947), 1–11. [DOI](https://doi.org/10.1215/s0012-7094-47-01401-4)
 - **[Foundational]** A. G. Vitushkin. *The analytic capacity of sets in problems of approximation theory.* Russian Mathematical Surveys 22 (1967), 139–200. [DOI](https://doi.org/10.1070/rm1967v022n06abeh003763)
 - **[Foundational]** A. P. Calderón. *Cauchy integrals on Lipschitz curves and related operators.* PNAS 74 (1977), 1324–1327. [DOI](https://doi.org/10.1073/pnas.74.4.1324)
 - **[Structural]** P. Mattila. *Smooth maps, null-sets for integralgeometric measure and analytic capacity.* Annals of Mathematics 123 (1986), 303–309. [DOI](https://doi.org/10.2307/1971273)
@@ -123,6 +126,8 @@ The gap is exactly this: **for $\mathcal{H}^1$-non-$\sigma$-finite sets, transla
 - **[Survey]** X. Tolsa. *Analytic Capacity, the Cauchy Transform, and Non-homogeneous Calderón–Zygmund Theory.* Progress in Mathematics 307, Birkhäuser, 2014. [DOI](https://doi.org/10.1007/978-3-319-00596-6)
 - **[Survey]** J. J. Dudziak. *Vitushkin's Conjecture for Removable Sets.* Universitext, Springer, 2010. [DOI](https://doi.org/10.1007/978-1-4419-6709-1)
 - **[Survey]** J. Verdera. *Removability, capacity and approximation.* In *Complex Potential Theory*, NATO ASI Series C 439, Kluwer, 1994, 419–473. [DOI](https://doi.org/10.1007/978-94-011-0934-5_10)
+- **[SOTA]** Damian Dąbrowski, Michele Villa. *Analytic capacity and dimension of sets with plenty of big projections.* 2025. — [DOI](https://doi.org/10.1090/tran/9265)
+- **[SOTA]** Xavier Tolsa. *Interactions between Quantitative Rectifiability, Singular Integrals, and Boundary Value Problems for Harmonic Functions.* 2026. — [DOI](https://doi.org/10.1137/25m1804054)
 
 ## 10. Worked Example / Concrete Special Case
 

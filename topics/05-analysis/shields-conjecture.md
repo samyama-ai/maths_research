@@ -4,10 +4,11 @@ title: "Shields Conjecture"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Shields Conjecture (Brown–Shields Conjecture on Cyclic Vectors in the Dirichlet Space)
@@ -93,12 +94,14 @@ The precise missing step: given an outer $f\in\mathcal{D}$ with $\operatorname{c
 $$\|p_n f - 1\|_{\mathcal{D}}^2 \;=\; \|p_nf-1\|_{H^2}^2 + \frac{1}{2\pi}\int_{\mathbb{T}} D_\zeta(p_nf-1)\,|d\zeta| \;\longrightarrow\; 0 ,$$
 uniformly over the family of admissible moduli. Equivalently: show the extremal quantity $\inf_{\deg p \le n}\|pf-1\|_{\mathcal{D}}$ tends to $0$ whenever the equilibrium potential of $Z(f)$ is identically $+\infty$. All known proofs require an a priori link between $\log(1/|f|)$ and the capacitary potential of $Z(f)$; the conjecture asserts none is needed.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Optimal polynomial approximants.** The Bénéteau–Khavinson–Liaw–Seco–Sola programme computes $p_n^* = \arg\min_{\deg p\le n}\|pf-1\|_{\mathcal{D}_\alpha}$ via finite Gram systems, giving numerically exact decay rates and zero-location results for $p_n^*$ (zeros stay outside $\overline{\mathbb{D}}$ and accumulate on $Z(f)$). Extended to several variables (Dirichlet-type spaces on the bidisc), where even the necessary conditions are unsettled. *(frontier — verify)*
 - **Capacitary/potential-theoretic school (Rabat–Bordeaux–Québec).** El-Fallah, Kellay, Ransford and collaborators continue to weaken the regularity hypothesis in §4.7, aiming at a modulus-free criterion.
 - **Operator-model school.** Richter–Sundberg-style $2$-isometry models and complete Nevanlinna–Pick methods (Agler–McCarthy, Aleman, Shimorin, Hartz) are used to transfer cyclicity questions to column-extreme/Corona-type statements in $\mathcal{M}(\mathcal{D})$.
 - **Weak-product and Corona techniques.** Arcozzi–Rochberg–Sawyer–Wick's Carleson-measure and weak-product theory for $\mathcal{D}$ provides duality tools not available in 1984; whether they can certify $1\in[f]$ is open. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Sampat (2024) on *Shift-Cyclicity in Analytic Function Spaces* ([DOI](https://doi.org/10.1007/978-3-032-16356-1_74)); and Ziarati (2026) on *Cyclicity in Poletsky–Stessin weighted Bergman spaces* ([DOI](https://doi.org/10.4153/s0008439526102665)).
 
 ## 8. Future Work
 
@@ -120,8 +123,10 @@ uniformly over the family of admissible moduli. Equivalently: show the extremal 
 - **[SOTA]** O. El-Fallah, K. Kellay, T. Ransford. *Cyclicity in the Dirichlet space.* Arkiv för Matematik **44** (2006), 61–86. [DOI](https://doi.org/10.1007/s11512-005-0008-z)
 - **[SOTA]** O. El-Fallah, K. Kellay, T. Ransford. *On the Brown–Shields conjecture for cyclicity in the Dirichlet space.* Advances in Mathematics **222** (2009), 2196–2214. [DOI](https://doi.org/10.1016/j.aim.2009.07.011)
 - **[SOTA]** C. Bénéteau, A. Condori, C. Liaw, D. Seco, A. Sola. *Cyclicity in Dirichlet-type spaces and extremal polynomials.* Journal d'Analyse Mathématique **126** (2015), 259–286. [DOI](https://doi.org/10.1007/s11854-015-0017-1)
-- **[Survey / Book]** O. El-Fallah, K. Kellay, J. Mashreghi, T. Ransford. *A Primer on the Dirichlet Space.* Cambridge Tracts in Mathematics 203, Cambridge University Press, 2014.
+- **[Survey / Book]** O. El-Fallah, K. Kellay, J. Mashreghi, T. Ransford. *A Primer on the Dirichlet Space.* Cambridge Tracts in Mathematics 203, Cambridge University Press, 2014. [DOI](https://doi.org/10.1017/cbo9781107239425)
 - **[Background]** J. Agler, J. E. McCarthy. *Pick Interpolation and Hilbert Function Spaces.* Graduate Studies in Mathematics 44, American Mathematical Society, 2002. [DOI](https://doi.org/10.1090/gsm/044)
+- **[SOTA]** Jeet Sampat. *Shift-Cyclicity in Analytic Function Spaces.* 2024. — [DOI](https://doi.org/10.1007/978-3-032-16356-1_74)
+- **[SOTA]** Pouriya Torkinejad Ziarati. *Cyclicity in Poletsky–Stessin weighted Bergman spaces.* 2026. — [DOI](https://doi.org/10.4153/s0008439526102665)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Ilin's Conjecture"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Ilin's Conjecture (Ilyeff–Sendov Conjecture)
@@ -95,13 +96,15 @@ Crossing it requires one of two things:
 1. **Effectivisation.** Convert the compactness step in the high-degree proof into a quantitative estimate producing an explicit $n_0$ (ideally $n_0 \le 15$), then close the finite range by computer-assisted verification. The obstruction is that the limiting argument uses a normal-families extraction with no modulus of continuity.
 2. **A uniform-in-$n$ mechanism.** Find a functional $F(p,a)$, monotone under the passage $p \mapsto p'$, that is minimised precisely at $z^n-1$ and certifies $\min_k |a-c_k| \le 1$ directly — i.e. upgrade the geometric-mean identity (2.1) to a genuine minimum bound. No such functional is known.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Effective high-degree bounds.** Several groups are attempting to make Tao's compactness argument quantitative by replacing weak-$*$ convergence with explicit Wasserstein-metric estimates on the zero-counting measures. *(frontier — verify)* No published explicit $n_0$ exists.
 - **Computer-assisted degrees $9$–$10$.** Work using sum-of-squares / Positivstellensatz certificates and interval arithmetic on the Brown–Xiang formulation of the extremal problem. Claims of a complete degree-$9$ verification have circulated in preprint form. *(frontier — verify)*
 - **Structure of extremal polynomials.** Continuation of Miller's programme: proving that any extremal polynomial for $M(n)$ has all zeros on the unit circle, which would reduce the conjecture to a compact $(n-1)$-torus problem.
 - **Hyperbolic / Möbius-invariant refinements.** Reformulations of the conjecture in the Poincaré metric on $\mathbb{D}$, motivated by the observation that the Gauss–Lucas theorem has a hyperbolic analogue; connections to the Schoenberg conjecture (an $\ell^2$ inequality for critical points) and to Smale's mean value conjecture, which concerns $|p(c)-p(a)|$ rather than $|c-a|$.
 - **Groups.** Active work at UCLA (Tao and collaborators, analytic side), the Bulgarian Academy of Sciences (Sendov school, Hausdorff geometry of polynomials), and several computational real-algebraic-geometry groups in Europe.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Krishna (2026) on *C∗-algebraic Gauss-Lucas Theorem and C∗-algebraic Sendov’s Conjecture* ([DOI](https://doi.org/10.26117/2079-6641-2026-54-1-56-63)).
 
 ## 8. Future Work
 
@@ -123,10 +126,11 @@ Crossing it requires one of two things:
 - **[Partial]** J. E. Brown, G. Xiang. *Proof of the Sendov conjecture for polynomials of degree at most eight.* Journal of Mathematical Analysis and Applications, 232 (1999), 272–292. [DOI](https://doi.org/10.1006/jmaa.1999.6267)
 - **[SOTA]** J. Dégot. *Sendov conjecture for high degree polynomials.* Proceedings of the American Mathematical Society, 142 (2014), 1337–1349. [DOI](https://doi.org/10.1090/s0002-9939-2014-11888-0)
 - **[SOTA / Recent]** T. Tao. *Sendov's conjecture for sufficiently high degree polynomials.* Acta Mathematica, 229 (2022); preprint arXiv:2012.04125. [DOI](https://doi.org/10.4310/acta.2022.v229.n2.a3)
-- **[Survey]** Q. I. Rahman, G. Schmeisser. *Analytic Theory of Polynomials.* London Mathematical Society Monographs 26, Oxford University Press, 2002. (Chapter on critical points; extensive Sendov/Ilieff bibliography.)
+- **[Survey]** Q. I. Rahman, G. Schmeisser. *Analytic Theory of Polynomials.* London Mathematical Society Monographs 26, Oxford University Press, 2002. (Chapter on critical points; extensive Sendov/Ilieff bibliography.). [DOI](https://doi.org/10.1093/oso/9780198534938.001.0001)
 - **[Survey]** Bl. Sendov. *Hausdorff geometry of polynomials.* East Journal on Approximation, 7 (2001), 123–178.
 - **[Background]** M. Marden. *Geometry of Polynomials.* 2nd ed., Mathematical Surveys 3, American Mathematical Society, 1966.
-- **[Background]** T. Sheil-Small. *Complex Polynomials.* Cambridge Studies in Advanced Mathematics 75, Cambridge University Press, 2002.
+- **[Background]** T. Sheil-Small. *Complex Polynomials.* Cambridge Studies in Advanced Mathematics 75, Cambridge University Press, 2002. [DOI](https://doi.org/10.1017/cbo9780511543074)
+- **[SOTA]** K.M. Krishna. *C∗-algebraic Gauss-Lucas Theorem and C∗-algebraic Sendov’s Conjecture.* 2026. — [DOI](https://doi.org/10.26117/2079-6641-2026-54-1-56-63)
 
 ## 10. Worked Example / Concrete Special Case
 

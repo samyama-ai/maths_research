@@ -4,10 +4,11 @@ title: "Helfrich Willmore Boundary Value Problem"
 topic: 06-pdes
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Helfrich–Willmore Boundary Value Problem
@@ -111,21 +112,21 @@ The precise missing step is a **replacement for Möbius invariance**: a monotoni
 
 ## 9. Key References
 
-- **[Foundational]** W. Helfrich. *Elastic properties of lipid bilayers: theory and possible experiments.* Zeitschrift für Naturforschung C 28 (1973), 693–703.
+- **[Foundational]** W. Helfrich. *Elastic properties of lipid bilayers: theory and possible experiments.* Zeitschrift für Naturforschung C 28 (1973), 693–703. [DOI](https://doi.org/10.1515/znc-1973-11-1209)
 - **[Foundational]** T. J. Willmore. *Note on embedded surfaces.* An. Şti. Univ. "Al. I. Cuza" Iaşi, Sect. I a Mat. 11B (1965), 493–496.
-- **[Foundational]** J. C. C. Nitsche. *Boundary value problems for variational integrals involving surface curvatures.* Quarterly of Applied Mathematics 51 (1993), 363–387.
-- **[Foundational]** L. Simon. *Existence of surfaces minimizing the Willmore functional.* Communications in Analysis and Geometry 1 (1993), 281–326.
-- **[SOTA]** R. Schätzle. *The Willmore boundary problem.* Calculus of Variations and PDE 37 (2010), 275–302.
-- **[SOTA]** S. Eichmann. *The Helfrich boundary value problem.* Calculus of Variations and PDE 58 (2019), article 34.
-- **[SOTA]** A. Mondino, C. Scharrer. *Existence and regularity of spheres minimising the Canham–Helfrich energy.* Archive for Rational Mechanics and Analysis 236 (2020), 1455–1485.
-- **[SOTA]** A. Dall'Acqua, S. Fröhlich, H.-Ch. Grunau, F. Schieweck. *Symmetric Willmore surfaces of revolution satisfying arbitrary Dirichlet boundary data.* Advances in Calculus of Variations 4 (2011), 1–81.
-- **[SOTA]** K. Deckelnick, H.-Ch. Grunau. *Boundary value problems for the one-dimensional Willmore equation.* Calculus of Variations and PDE 30 (2007), 293–314.
+- **[Foundational]** J. C. C. Nitsche. *Boundary value problems for variational integrals involving surface curvatures.* Quarterly of Applied Mathematics 51 (1993), 363–387. [DOI](https://doi.org/10.1090/qam/1218374)
+- **[Foundational]** L. Simon. *Existence of surfaces minimizing the Willmore functional.* Communications in Analysis and Geometry 1 (1993), 281–326. [DOI](https://doi.org/10.4310/cag.1993.v1.n2.a4)
+- **[SOTA]** R. Schätzle. *The Willmore boundary problem.* Calculus of Variations and PDE 37 (2010), 275–302. [DOI](https://doi.org/10.1007/s00526-009-0244-3)
+- **[SOTA]** S. Eichmann. *The Helfrich boundary value problem.* Calculus of Variations and PDE 58 (2019), article 34. [DOI](https://doi.org/10.1007/s00526-018-1468-x)
+- **[SOTA]** A. Mondino, C. Scharrer. *Existence and regularity of spheres minimising the Canham–Helfrich energy.* Archive for Rational Mechanics and Analysis 236 (2020), 1455–1485. [DOI](https://doi.org/10.1007/s00205-020-01497-4)
+- **[SOTA]** A. Dall'Acqua, S. Fröhlich, H.-Ch. Grunau, F. Schieweck. *Symmetric Willmore surfaces of revolution satisfying arbitrary Dirichlet boundary data.* Advances in Calculus of Variations 4 (2011), 1–81. [DOI](https://doi.org/10.1515/acv.2010.022)
+- **[SOTA]** K. Deckelnick, H.-Ch. Grunau. *Boundary value problems for the one-dimensional Willmore equation.* Calculus of Variations and PDE 30 (2007), 293–314. [DOI](https://doi.org/10.1007/s00526-007-0089-6)
 - **[SOTA]** R. Alessandroni, E. Kuwert. *Local solutions to a free boundary problem for the Willmore functional.* Calculus of Variations and PDE 55 (2016), article 24.
-- **[SOTA]** M. Bergner, A. Dall'Acqua, S. Fröhlich. *Symmetric Willmore surfaces of revolution satisfying natural boundary conditions.* Calculus of Variations and PDE 39 (2010), 361–378.
-- **[SOTA]** R. Choksi, M. Veneroni. *Global minimizers for the doubly-constrained Helfrich energy: the axisymmetric case.* Calculus of Variations and PDE 48 (2013), 337–366.
-- **[SOTA]** K. Brazda, L. Lussardi, U. Stefanelli. *Existence of varifold minimizers for the multiphase Canham–Helfrich functional.* Calculus of Variations and PDE 59 (2020), article 93.
-- **[Survey]** T. Rivière. *Analysis aspects of Willmore surfaces.* Inventiones Mathematicae 174 (2008), 1–45.
-- **[Survey]** E. Kuwert, R. Schätzle. *Removability of point singularities of Willmore surfaces.* Annals of Mathematics 160 (2004), 315–357.
+- **[SOTA]** M. Bergner, A. Dall'Acqua, S. Fröhlich. *Symmetric Willmore surfaces of revolution satisfying natural boundary conditions.* Calculus of Variations and PDE 39 (2010), 361–378. [DOI](https://doi.org/10.1007/s00526-010-0313-7)
+- **[SOTA]** R. Choksi, M. Veneroni. *Global minimizers for the doubly-constrained Helfrich energy: the axisymmetric case.* Calculus of Variations and PDE 48 (2013), 337–366. [DOI](https://doi.org/10.1007/s00526-012-0553-9)
+- **[SOTA]** K. Brazda, L. Lussardi, U. Stefanelli. *Existence of varifold minimizers for the multiphase Canham–Helfrich functional.* Calculus of Variations and PDE 59 (2020), article 93. [DOI](https://doi.org/10.1007/s00526-020-01759-9)
+- **[Survey]** T. Rivière. *Analysis aspects of Willmore surfaces.* Inventiones Mathematicae 174 (2008), 1–45. [DOI](https://doi.org/10.1007/s00222-008-0129-7)
+- **[Survey]** E. Kuwert, R. Schätzle. *Removability of point singularities of Willmore surfaces.* Annals of Mathematics 160 (2004), 315–357. [DOI](https://doi.org/10.4007/annals.2004.160.315)
 
 ## 10. Worked Example / Concrete Special Case
 

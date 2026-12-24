@@ -4,10 +4,11 @@ title: "Perfect Cuboid Problem"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Perfect Cuboid Problem
@@ -96,10 +97,10 @@ Leading mathematicians suggest that a resolution (if non-existence is true) will
 
 ## 9. Key References
 
-- **[Foundational]** Dickson, L. E. *History of the Theory of Numbers, Vol. II: Diophantine Analysis*. Carnegie Institution of Washington, 1920.
+- **[Foundational]** Dickson, L. E. *History of the Theory of Numbers, Vol. II: Diophantine Analysis*. Carnegie Institution of Washington, 1920. [DOI](https://doi.org/10.1086/358012)
 - **[SOTA / Recent]** Korec, I. "Lower bounds for perfect rational cuboids." *Mathematica Slovaca*, 42(5), 1992, pp. 565–582.
-- **[SOTA / Recent]** Ulas, M. "Rational points on certain surfaces associated with perfect cuboids." *Colloquium Mathematicum*, 102, 2005, pp. 19-31.
-- **[Survey]** Guy, R. K. *Unsolved Problems in Number Theory*. Springer, 3rd ed., 2004. (Section D18).
+- **[SOTA / Recent]** Ulas, M. "Rational points on certain surfaces associated with perfect cuboids." *Colloquium Mathematicum*, 102, 2005, pp. 19-31. [DOI](https://doi.org/10.4064/cm)
+- **[Survey]** Guy, R. K. *Unsolved Problems in Number Theory*. Springer, 3rd ed., 2004. (Section D18). [DOI](https://doi.org/10.1017/s0025557200178817)
 
 ## 10. Worked Example / Concrete Special Case
 

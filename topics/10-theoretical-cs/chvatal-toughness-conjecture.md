@@ -4,10 +4,11 @@ title: "Chvatal Toughness Conjecture"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Chvátal's Toughness Conjecture
@@ -92,13 +93,15 @@ The precise missing step is a **connectivity-to-cyclicity upgrade**: given a $2$
 
 The complementary gap is quantitative: the interval $[9/4, \infty]$ for $t_0$ has not been narrowed from either end since 2000.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Forbidden-subgraph thresholds.** The most active line: determine the exact toughness threshold for $H$-free graphs. Shan and collaborators have pushed $2K_2$-free to $t \ge 3$, and extended to $(P_2 \cup P_3)$-free and $P_4$-related families; work on $R$-free classes with $\alpha \le 4$ continues *(frontier — verify)*.
 - **Chordal and clique-tree methods.** Whether $10$ can be reduced toward the $7/4$ lower bound for chordal graphs (Kabela, Kaiser, Prague/Pilsen school) remains the cleanest quantitative target.
 - **Spectral and pseudorandom surrogates.** Toughness bounds from eigenvalue gaps (Alon-type $t \ge \Theta(d/\lambda)$ estimates; Gu, Brouwer–Haemers line) give large-toughness families that are provably Hamiltonian, supporting the conjecture on pseudorandom graphs *(frontier — verify)*.
 - **Walks and factors.** Progress on the Jackson–Wormald $k$-walk conjecture is treated as a testbed: improving $t \ge 4$ for $2$-walks would sharpen the merging technology needed for cycles.
 - **Counterexample search.** Attempts to beat $9/4$ by generalising the BBV gadget; no published improvement.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Hoàng et al. (2024) on *A Closure Lemma for tough graphs and Hamiltonian degree conditions* ([DOI](https://doi.org/10.1016/j.disc.2024.113872)).
 
 ## 8. Future Work
 
@@ -110,20 +113,21 @@ The complementary gap is quantitative: the interval $[9/4, \infty]$ for $t_0$ ha
 
 ## 9. Key References
 
-- **[Foundational]** V. Chvátal. *Tough graphs and hamiltonian circuits.* Discrete Mathematics 5(3), 215–228, 1973.
-- **[Foundational]** W. T. Tutte. *A theorem on planar graphs.* Transactions of the American Mathematical Society 82, 99–116, 1956.
+- **[Foundational]** V. Chvátal. *Tough graphs and hamiltonian circuits.* Discrete Mathematics 5(3), 215–228, 1973. [DOI](https://doi.org/10.1016/0012-365x(73)90138-6)
+- **[Foundational]** W. T. Tutte. *A theorem on planar graphs.* Transactions of the American Mathematical Society 82, 99–116, 1956. [DOI](https://doi.org/10.1090/s0002-9947-1956-0081471-8)
 - **[Key]** H. Enomoto, B. Jackson, P. Katerinis, A. Saito. *Toughness and the existence of $k$-factors.* Journal of Graph Theory 9(1), 87–95, 1985.
 - **[Key]** S. Win. *On a connection between the existence of $k$-trees and the toughness of a graph.* Graphs and Combinatorics 5, 201–205, 1989.
-- **[Complexity]** D. Bauer, S. L. Hakimi, E. Schmeichel. *Recognizing tough graphs is NP-hard.* Discrete Applied Mathematics 28(3), 191–195, 1990.
-- **[Key]** D. Kratsch, J. Lehel, H. Müller. *Toughness, hamiltonicity and split graphs.* Discrete Mathematics 150(1–3), 231–245, 1996.
-- **[Key]** G. Chen, M. S. Jacobson, A. E. Kézdy, J. Lehel. *Tough enough chordal graphs are Hamiltonian.* Networks 31(1), 29–38, 1998.
+- **[Complexity]** D. Bauer, S. L. Hakimi, E. Schmeichel. *Recognizing tough graphs is NP-hard.* Discrete Applied Mathematics 28(3), 191–195, 1990. [DOI](https://doi.org/10.1016/0166-218x(90)90001-s)
+- **[Key]** D. Kratsch, J. Lehel, H. Müller. *Toughness, hamiltonicity and split graphs.* Discrete Mathematics 150(1–3), 231–245, 1996. [DOI](https://doi.org/10.1016/0012-365x(95)00190-8)
+- **[Key]** G. Chen, M. S. Jacobson, A. E. Kézdy, J. Lehel. *Tough enough chordal graphs are Hamiltonian.* Networks 31(1), 29–38, 1998. [DOI](https://doi.org/10.1002/(sici)1097-0037(199801)31:1<29::aid-net4>3.0.co;2-m)
 - **[Counterexample]** D. Bauer, H. J. Broersma, H. J. Veldman. *Not every 2-tough graph is Hamiltonian.* Discrete Applied Mathematics 99(1–3), 317–321, 2000.
-- **[Key]** M. N. Ellingham, X. Zha. *Toughness, trees, and walks.* Journal of Graph Theory 33(3), 125–137, 2000.
+- **[Key]** M. N. Ellingham, X. Zha. *Toughness, trees, and walks.* Journal of Graph Theory 33(3), 125–137, 2000. [DOI](https://doi.org/10.1002/(sici)1097-0118(200003)33:3<125::aid-jgt1>3.0.co;2-x)
 - **[Survey]** D. Bauer, H. J. Broersma, E. Schmeichel. *Toughness in graphs — a survey.* Graphs and Combinatorics 22(1), 1–35, 2006.
 - **[SOTA]** H. Broersma, V. Patel, A. Pyatkin. *On toughness and hamiltonicity of $2K_2$-free graphs.* Journal of Graph Theory 75(3), 244–255, 2014.
 - **[Survey]** H. Broersma. *How tough is toughness?* Bulletin of the EATCS 117, 2015.
-- **[SOTA]** A. Kabela, T. Kaiser. *10-tough chordal graphs are Hamiltonian.* Journal of Combinatorial Theory, Series B 122, 417–427, 2017.
+- **[SOTA]** A. Kabela, T. Kaiser. *10-tough chordal graphs are Hamiltonian.* Journal of Combinatorial Theory, Series B 122, 417–427, 2017. [DOI](https://doi.org/10.1016/j.jctb.2016.07.002)
 - **[SOTA]** S. Shan. *Hamiltonian cycles in 3-tough $2K_2$-free graphs.* Journal of Graph Theory 94(3), 349–363, 2020.
+- **[SOTA]** Chính T. Hoàng, Cléophée Robin. *A Closure Lemma for tough graphs and Hamiltonian degree conditions.* 2024. — [DOI](https://doi.org/10.1016/j.disc.2024.113872)
 
 ## 10. Worked Example / Concrete Special Case
 

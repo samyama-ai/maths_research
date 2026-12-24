@@ -4,10 +4,11 @@ title: "Finiteness of Calabi-Yau Threefold Topological Types"
 topic: 03-geometry
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Finiteness of Calabi-Yau Threefold Topological Types
@@ -92,13 +93,15 @@ The precise missing step is:
 
 Kollár–Matsusaki then finishes. Equivalently: bound $h^{1,1}$ by a universal constant, or bound the number of $GL(b_2,\mathbb{Z})$-classes of the cubic form $\mu$. A weaker but still open sufficient step: show that $\chi(X)$ is universally bounded — no known argument rules out $|\chi|>960$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **MMP/boundedness school** (Birkar, Svaldi, Di Cerbo, Filipazzi, Hacon, Xu, Chen–Jiang): extending birational boundedness for elliptic Calabi–Yau varieties from "with section" to "with multisection of bounded index", and to klt pairs $(X,B)$ with $K_X+B\equiv 0$. The technical engine is the canonical bundle formula plus boundedness of the moduli part. *(frontier — verify: claims of boundedness for CY3s admitting any fibration, without a section, circulate in preprint form.)*
 - **Fibration-existence programme.** A widely discussed reduction: prove that every Calabi–Yau threefold with $h^{1,1}$ sufficiently large necessarily admits a fibration (elliptic or K3), which combined with Gross would give finiteness above a threshold, leaving a bounded-$h^{1,1}$ residue. Evidence: in Kreuzer–Skarke data essentially all examples with $h^{1,1}\gtrsim 10$ are fibred (Anderson–Gao–Gray–Lee, Huang–Taylor).
 - **Landscape enumeration** (Taylor, Wang, Halverson, Long, Demirtas, Kim, McAllister): systematic counts of elliptic Calabi–Yau threefolds and their bases; large-$h^{1,1}$ constructions near $h^{1,1}=491$; computational study of triple intersection numbers and Kähler cones at high $b_2$.
 - **Machine-learning-assisted invariant search** (Gray, Lukas, He, Ruehle): scanning CICY and Kreuzer–Skarke datasets for outliers in $(h^{1,1},\chi)$. No example outside the known shield has been produced.
 - **Non-Kähler and conifold-transition circles** (Rossi, Fu–Li–Yau, Collins–Picard): whether conifold transitions connect all Calabi–Yau threefolds ("Reid's fantasy"), which would relate finiteness to connectedness of the moduli web.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Filipazzi et al. (2024) on *Boundedness of elliptic Calabi–Yau threefolds* ([DOI](https://doi.org/10.4171/jems/1467)).
 
 ## 8. Future Work
 
@@ -110,21 +113,22 @@ Kollár–Matsusaki then finishes. Equivalently: bound $h^{1,1}$ by a universal 
 
 ## 9. Key References
 
-- **[Foundational]** S.-T. Yau. *On the Ricci curvature of a compact Kähler manifold and the complex Monge–Ampère equation, I.* Communications on Pure and Applied Mathematics 31 (1978), 339–411.
-- **[Foundational]** S.-T. Yau. *Open problems in geometry.* In: Differential Geometry (Los Angeles, 1990), Proceedings of Symposia in Pure Mathematics 54, Part 1, AMS, 1993, 1–28.
+- **[Foundational]** S.-T. Yau. *On the Ricci curvature of a compact Kähler manifold and the complex Monge–Ampère equation, I.* Communications on Pure and Applied Mathematics 31 (1978), 339–411. [DOI](https://doi.org/10.1002/cpa.3160310304)
+- **[Foundational]** S.-T. Yau. *Open problems in geometry.* In: Differential Geometry (Los Angeles, 1990), Proceedings of Symposia in Pure Mathematics 54, Part 1, AMS, 1993, 1–28. [DOI](https://doi.org/10.1090/pspum/054.1/1216573)
 - **[Foundational]** C. T. C. Wall. *Classification problems in differential topology V: On certain 6-manifolds.* Inventiones Mathematicae 1 (1966), 355–374; corrigendum ibid. 2 (1967), 306.
-- **[Foundational]** J. Kollár, T. Matsusaka. *Riemann–Roch type inequalities.* American Journal of Mathematics 105 (1983), 229–252.
-- **[Key partial result]** M. Gross. *A finiteness theorem for elliptic Calabi–Yau threefolds.* Duke Mathematical Journal 74 (1994), 271–299.
-- **[Key partial result]** A. Grassi. *On minimal models of elliptic threefolds.* Mathematische Annalen 290 (1991), 287–301.
+- **[Foundational]** J. Kollár, T. Matsusaka. *Riemann–Roch type inequalities.* American Journal of Mathematics 105 (1983), 229–252. [DOI](https://doi.org/10.2307/2374387)
+- **[Key partial result]** M. Gross. *A finiteness theorem for elliptic Calabi–Yau threefolds.* Duke Mathematical Journal 74 (1994), 271–299. [DOI](https://doi.org/10.1215/s0012-7094-94-07414-0)
+- **[Key partial result]** A. Grassi. *On minimal models of elliptic threefolds.* Mathematische Annalen 290 (1991), 287–301. [DOI](https://doi.org/10.1007/bf01459246)
 - **[Structure]** P. M. H. Wilson. *The Kähler cone on Calabi–Yau threefolds.* Inventiones Mathematicae 107 (1992), 561–583; erratum ibid. 114 (1993), 231–233.
-- **[Computational]** P. Candelas, A. M. Dale, C. A. Lütken, R. Schimmrigk. *Complete intersection Calabi–Yau manifolds.* Nuclear Physics B 298 (1988), 493–525.
-- **[Computational]** M. Kreuzer, H. Skarke. *Complete classification of reflexive polyhedra in four dimensions.* Advances in Theoretical and Mathematical Physics 4 (2000), 1209–1230.
+- **[Computational]** P. Candelas, A. M. Dale, C. A. Lütken, R. Schimmrigk. *Complete intersection Calabi–Yau manifolds.* Nuclear Physics B 298 (1988), 493–525. [DOI](https://doi.org/10.1016/0550-3213(88)90352-5)
+- **[Computational]** M. Kreuzer, H. Skarke. *Complete classification of reflexive polyhedra in four dimensions.* Advances in Theoretical and Mathematical Physics 4 (2000), 1209–1230. [DOI](https://doi.org/10.4310/atmp.2000.v4.n6.a2)
 - **[SOTA / Recent]** G. Di Cerbo, R. Svaldi. *Birational boundedness of low-dimensional elliptic Calabi–Yau varieties with a section.* Compositio Mathematica 157 (2021), 1766–1806.
-- **[SOTA / Recent]** C. Birkar, G. Di Cerbo, R. Svaldi. *Boundedness of elliptic Calabi–Yau varieties with a rational section.* arXiv:2010.09769, 2020.
-- **[SOTA / Recent]** C. Birkar. *Singularities of linear systems and boundedness of Fano varieties.* Annals of Mathematics 193 (2021), 347–405.
-- **[Survey]** W. Taylor. *On the Hodge structure of elliptically fibered Calabi–Yau threefolds.* Journal of High Energy Physics 2012:08, 032.
+- **[SOTA / Recent]** C. Birkar, G. Di Cerbo, R. Svaldi. *Boundedness of elliptic Calabi–Yau varieties with a rational section.* arXiv:2010.09769, 2020. [DOI](https://doi.org/10.4310/jdg/1727712887)
+- **[SOTA / Recent]** C. Birkar. *Singularities of linear systems and boundedness of Fano varieties.* Annals of Mathematics 193 (2021), 347–405. [DOI](https://doi.org/10.4007/annals.2021.193.2.1)
+- **[Survey]** W. Taylor. *On the Hodge structure of elliptically fibered Calabi–Yau threefolds.* Journal of High Energy Physics 2012:08, 032. [DOI](https://doi.org/10.1007/jhep08(2012)032)
 - **[Survey]** D. R. Morrison, W. Taylor. *Toric bases for 6D F-theory models.* Fortschritte der Physik 60 (2012), 1187–1216.
-- **[Survey]** Y.-H. He. *The Calabi–Yau Landscape: From Geometry, to Physics, to Machine Learning.* Lecture Notes in Mathematics 2293, Springer, 2021.
+- **[Survey]** Y.-H. He. *The Calabi–Yau Landscape: From Geometry, to Physics, to Machine Learning.* Lecture Notes in Mathematics 2293, Springer, 2021. [DOI](https://doi.org/10.1007/978-3-030-77562-9)
+- **[SOTA]** Stefano Filipazzi, Christopher D. Hacon, Roberto Svaldi. *Boundedness of elliptic Calabi–Yau threefolds.* 2024. — [DOI](https://doi.org/10.4171/jems/1467)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Rate of Convergence in the Multivariate Central Limit Theorem for Convex
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Rate of Convergence in the Multivariate Central Limit Theorem for Convex Sets (Bentkus Problem)
@@ -82,13 +83,15 @@ The gap is therefore a factor $d^{1/4}$ in (Q1) and a full range of exponents $\
 1. a proof that the swap error and the boundary error can be *correlated* — i.e. that the $\varepsilon$-shell mass that smoothing pays for is not actually charged by $S_n - Z$ discrepancy; or
 2. a construction of an isotropic law and a convex body (plausibly Nazarov's many-faceted polytope, or a lattice law aligned with it) whose discrepancy is $\gtrsim d^{1/4}\beta n^{-1/2}$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Stein kernels and fourth-moment bounds.** Fang (CUHK) and Koike (Tokyo/Kyoto) drive the program of replacing $\beta$ by fourth-moment and Stein-kernel functionals to lower the $d$-exponent for convex sets and balls *(frontier — verify exponents)*.
 - **Log-concave and structured laws.** Under isotropic log-concavity, sharper convex-set rates of the form $\mathrm{poly}(\log)\cdot\sqrt{d/n}$ have been announced, exploiting thin-shell and KLS-type concentration to control the boundary shell *(frontier — verify)*. Progress here is coupled to the KLS conjecture programme (Chen; Klartag–Lehec).
 - **Strong approximation / coupling.** Buzun, Naumov and Spokoiny (WIAS Berlin, HSE) pursue Gaussian comparison and strong-approximation bounds for balls and quadratic forms with explicit $d,n$ trade-offs.
 - **Transport and martingale embedding.** Eldan, Mikulincer and collaborators (Weizmann, MIT) study whether entropic/martingale couplings can be post-processed into set-discrepancy bounds without paying Gaussian surface area.
 - **Bootstrap-driven statistics.** Kuchibhotla, Chakrabortty and coauthors (CMU, Penn) push the hyperrectangle and sparse-convex machinery toward wider classes with controlled Gaussian surface area, e.g. $\mathcal{A}$ with $\gamma(A)\le a$, where the natural conjecture is $\Delta \lesssim a\cdot(\text{polylog}/\sqrt n)$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kock et al. (2024) on *A remark on moment-dependent phase transitions in high-dimensional Gaussian approximations* ([DOI](https://doi.org/10.1016/j.spl.2024.110149)).
 
 ## 8. Future Work
 
@@ -100,20 +103,21 @@ The gap is therefore a factor $d^{1/4}$ in (Q1) and a full range of exponents $\
 
 ## 9. Key References
 
-- **[Foundational]** R. N. Bhattacharya and R. Ranga Rao. *Normal Approximation and Asymptotic Expansions.* Wiley, 1976; revised edition SIAM Classics in Applied Mathematics 64, 2010.
-- **[Foundational]** F. Götze. *On the rate of convergence in the multivariate CLT.* Annals of Probability 19(2), 724–739, 1991.
-- **[Foundational]** V. Bentkus. *On the dependence of the Berry–Esseen bound on dimension.* Journal of Statistical Planning and Inference 113(2), 385–402, 2003.
+- **[Foundational]** R. N. Bhattacharya and R. Ranga Rao. *Normal Approximation and Asymptotic Expansions.* Wiley, 1976; revised edition SIAM Classics in Applied Mathematics 64, 2010. [DOI](https://doi.org/10.1137/1.9780898719895)
+- **[Foundational]** F. Götze. *On the rate of convergence in the multivariate CLT.* Annals of Probability 19(2), 724–739, 1991. [DOI](https://doi.org/10.1214/aop/1176990448)
+- **[Foundational]** V. Bentkus. *On the dependence of the Berry–Esseen bound on dimension.* Journal of Statistical Planning and Inference 113(2), 385–402, 2003. [DOI](https://doi.org/10.1016/s0378-3758(02)00094-0)
 - **[SOTA]** V. Bentkus. *A Lyapunov-type bound in $\mathbb{R}^d$.* Theory of Probability and Its Applications 49(2), 311–323, 2005.
-- **[SOTA / Recent]** M. Raič. *A multivariate Berry–Esseen theorem with explicit constants.* Bernoulli 25(4A), 2824–2853, 2019.
-- **[Geometry]** K. Ball. *The reverse isoperimetric problem for Gaussian measure.* Discrete & Computational Geometry 10, 411–420, 1993.
+- **[SOTA / Recent]** M. Raič. *A multivariate Berry–Esseen theorem with explicit constants.* Bernoulli 25(4A), 2824–2853, 2019. [DOI](https://doi.org/10.3150/18-bej1072)
+- **[Geometry]** K. Ball. *The reverse isoperimetric problem for Gaussian measure.* Discrete & Computational Geometry 10, 411–420, 1993. [DOI](https://doi.org/10.1007/bf02573986)
 - **[Geometry]** F. Nazarov. *On the maximal perimeter of a convex set in $\mathbb{R}^n$ with respect to a Gaussian measure.* In: Geometric Aspects of Functional Analysis, Lecture Notes in Mathematics 1807, Springer, 169–187, 2003.
-- **[Balls / quadratic forms]** V. Bentkus and F. Götze. *Optimal rates of convergence in the CLT for quadratic forms.* Annals of Probability 24(1), 466–490, 1996.
-- **[Gaussian comparison]** F. Götze, A. Naumov, V. Spokoiny and V. Ulyanov. *Large ball probabilities, Gaussian comparison and anti-concentration.* Bernoulli 25(4A), 2538–2563, 2019.
-- **[High-dimensional]** V. Chernozhukov, D. Chetverikov and K. Kato. *Central limit theorems and bootstrap in high dimensions.* Annals of Probability 45(4), 2309–2352, 2017.
+- **[Balls / quadratic forms]** V. Bentkus and F. Götze. *Optimal rates of convergence in the CLT for quadratic forms.* Annals of Probability 24(1), 466–490, 1996. [DOI](https://doi.org/10.1214/aop/1042644727)
+- **[Gaussian comparison]** F. Götze, A. Naumov, V. Spokoiny and V. Ulyanov. *Large ball probabilities, Gaussian comparison and anti-concentration.* Bernoulli 25(4A), 2538–2563, 2019. [DOI](https://doi.org/10.3150/18-bej1062)
+- **[High-dimensional]** V. Chernozhukov, D. Chetverikov and K. Kato. *Central limit theorems and bootstrap in high dimensions.* Annals of Probability 45(4), 2309–2352, 2017. [DOI](https://doi.org/10.1214/16-aop1113)
 - **[Transport]** A. Zhai. *A high-dimensional CLT in $W_2$ distance with near optimal convergence rate.* Probability Theory and Related Fields 170, 821–845, 2018.
-- **[Recent]** X. Fang and Y. Koike. *Large-dimensional central limit theorem with fourth-moment error bounds on convex sets and balls.* Annals of Applied Probability, 2024. *(frontier — verify volume/pages)*
+- **[Recent]** X. Fang and Y. Koike. *Large-dimensional central limit theorem with fourth-moment error bounds on convex sets and balls.* Annals of Applied Probability, 2024. *(frontier — verify volume/pages)* — [DOI](https://doi.org/10.1214/23-aap2014)
 - **[Survey]** V. V. Senatov. *Normal Approximation: New Results, New Methods, New Problems.* VSP, Utrecht, 1998.
 - **[Survey]** R. N. Bhattacharya and S. Holmes. *An exposition of Götze's estimate of the rate of convergence in the multivariate central limit theorem.* Technical report, Stanford University, 2010.
+- **[SOTA]** Anders Bredahl Kock, David Preinerstorfer. *A remark on moment-dependent phase transitions in high-dimensional Gaussian approximations.* 2024. — [DOI](https://doi.org/10.1016/j.spl.2024.110149)
 
 ## 10. Worked Example / Concrete Special Case
 

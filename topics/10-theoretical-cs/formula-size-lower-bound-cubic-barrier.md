@@ -4,10 +4,11 @@ title: "Sunflower-Based Formula Size Lower Bounds for Andreev's Function"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Sunflower-Based Formula Size Lower Bounds for Andreev's Function
@@ -84,13 +85,15 @@ The exact missing step is an **amortized shrinkage inequality conditioned on str
 $$\mathbb{E}_{Y \sim \text{sunflower core}}\big[L(F|_Y)\big] \;\le\; O\!\big(p^{2+\varepsilon} L(F)\big) \quad \text{for every } F \text{ computing } A_n,$$
 where $p$ measures the fraction of variables left free. Because $\Gamma = 2$ is tight in general, such an inequality must *use* a property of $A_n$-computing formulas — e.g. that the top-level structure must implement a $2^k$-way selector, forcing many disjoint minterm families and hence a large sunflower. No one has shown that selector structure forces sunflower structure. That implication is the gap.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **KRW program.** Composition-based depth lower bounds (Karchmer–Raz–Wigderson 1995) remain the main non-restriction route: Gavinsky–Meir–Weinstein–Wigderson (universal relation composition), Dinur–Meir, Mihajlin–Smal's XOR-KRW conjecture (CCC 2021), and lifting-based approaches from the Simons/KTH/Toronto proof-complexity community.
 - **Criticality and projections.** Rossman's criticality framework and Filmus–Meir–Tal's random projections are the two live candidates for going past i.i.d. restrictions; projections already reach cubic for $\mathbf{AC^0}$ and are conjectured to extend. *(frontier — verify)*
 - **Post-AWLZ sunflower toolkit.** Groups at UCSD (Lovett), Washington (Rao), Georgia Tech/Warwick (Warnke) continue sharpening robust-sunflower thresholds; applications so far are to DNF compression, $\mathbf{AC^0}$-Frege, and monotone complexity rather than De Morgan formulas.
 - **Hardness magnification.** Results of Oliveira–Pich–Santhanam suggest weak formula bounds for sparse problems (MCSP variants) would already imply major separations, redirecting effort away from raw $n^3$ improvements. *(frontier — verify)*
 - No preprint as of mid-2026 claims $\omega(n^3)$ for an explicit function. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kupavskii et al. (2026) on *Linear dependencies, polynomial factors in the Duke–Erdős forbidden sunflower problem* ([DOI](https://doi.org/10.1017/fms.2026.10264)).
 
 ## 8. Future Work
 
@@ -106,20 +109,21 @@ where $p$ measures the fraction of variables left free. Because $\Gamma = 2$ is 
 - **[Foundational]** B. A. Subbotovskaya. *Realization of linear functions by formulas using $\vee$, $\&$, $^-$.* Soviet Mathematics Doklady, 2:110–112, 1961.
 - **[Foundational]** V. M. Khrapchenko. *A method of determining lower bounds for the complexity of $\Pi$-schemes.* Mathematical Notes of the Academy of Sciences of the USSR, 10:474–479, 1971.
 - **[Foundational]** È. I. Nechiporuk. *On a Boolean function.* Soviet Mathematics Doklady, 7:999–1000, 1966.
-- **[Foundational]** P. Erdős and R. Rado. *Intersection theorems for systems of sets.* Journal of the London Mathematical Society, 35:85–90, 1960.
-- **[Foundational]** J. Håstad. *The shrinkage exponent of De Morgan formulas is 2.* SIAM Journal on Computing, 27(1):48–64, 1998.
-- **[SOTA / Recent]** A. Tal. *Shrinkage of De Morgan formulae by spectral techniques.* FOCS 2014, pp. 551–560.
+- **[Foundational]** P. Erdős and R. Rado. *Intersection theorems for systems of sets.* Journal of the London Mathematical Society, 35:85–90, 1960. [DOI](https://doi.org/10.1112/jlms/s1-35.1.85)
+- **[Foundational]** J. Håstad. *The shrinkage exponent of De Morgan formulas is 2.* SIAM Journal on Computing, 27(1):48–64, 1998. [DOI](https://doi.org/10.1137/s0097539794261556)
+- **[SOTA / Recent]** A. Tal. *Shrinkage of De Morgan formulae by spectral techniques.* FOCS 2014, pp. 551–560. [DOI](https://doi.org/10.1109/focs.2014.65)
 - **[SOTA / Recent]** I. Komargodski, R. Raz, A. Tal. *Improved average-case lower bounds for De Morgan formula size.* FOCS 2013; SIAM Journal on Computing, 46(1):37–57, 2017.
-- **[SOTA / Recent]** R. Alweiss, S. Lovett, K. Wu, J. Zhang. *Improved bounds for the sunflower lemma.* STOC 2020; Annals of Mathematics, 194(3):795–815, 2021.
-- **[SOTA / Recent]** A. Rao. *Coding for sunflowers.* Discrete Analysis, 2020:2.
+- **[SOTA / Recent]** R. Alweiss, S. Lovett, K. Wu, J. Zhang. *Improved bounds for the sunflower lemma.* STOC 2020; Annals of Mathematics, 194(3):795–815, 2021. [DOI](https://doi.org/10.4007/annals.2021.194.3.5)
+- **[SOTA / Recent]** A. Rao. *Coding for sunflowers.* Discrete Analysis, 2020:2. [arXiv:1909.04774](https://arxiv.org/abs/1909.04774)
 - **[SOTA / Recent]** B. Rossman. *The monotone complexity of $k$-clique on random graphs.* SIAM Journal on Computing, 43(1):256–279, 2014.
-- **[SOTA / Recent]** B. Rossman. *Criticality of regular formulas.* CCC 2019, LIPIcs vol. 137.
+- **[SOTA / Recent]** B. Rossman. *Criticality of regular formulas.* CCC 2019, LIPIcs vol. 137. [DOI](https://doi.org/10.4230/lipics.ccc.2019.1)
 - **[SOTA / Recent]** I. Dinur, O. Meir. *Toward the KRW conjecture: cubic lower bounds via communication complexity.* CCC 2016; Computational Complexity, 27(3):375–462, 2018.
 - **[SOTA / Recent]** Y. Filmus, O. Meir, A. Tal. *Shrinkage under random projections, and cubic formula lower bounds for $\mathbf{AC^0}$.* ITCS 2021, LIPIcs vol. 185.
-- **[SOTA / Recent]** S. Lovett, N. Solomon, J. Zhang. *From DNF compression to sunflower theorems via regularity.* CCC 2019, LIPIcs vol. 137.
-- **[SOTA / Recent]** I. Mihajlin, A. Smal. *Toward better depth lower bounds: the XOR-KRW conjecture.* CCC 2021, LIPIcs vol. 200.
-- **[Survey]** S. Jukna. *Boolean Function Complexity: Advances and Frontiers.* Springer, Algorithms and Combinatorics vol. 27, 2012.
-- **[Survey]** M. Karchmer, R. Raz, A. Wigderson. *Super-logarithmic depth lower bounds via the direct sum in communication complexity.* Computational Complexity, 5(3/4):191–204, 1995.
+- **[SOTA / Recent]** S. Lovett, N. Solomon, J. Zhang. *From DNF compression to sunflower theorems via regularity.* CCC 2019, LIPIcs vol. 137. [DOI](https://doi.org/10.4230/lipics.ccc.2019.5)
+- **[SOTA / Recent]** I. Mihajlin, A. Smal. *Toward better depth lower bounds: the XOR-KRW conjecture.* CCC 2021, LIPIcs vol. 200. [DOI](https://doi.org/10.4230/lipics.ccc.2021.38)
+- **[Survey]** S. Jukna. *Boolean Function Complexity: Advances and Frontiers.* Springer, Algorithms and Combinatorics vol. 27, 2012. [DOI](https://doi.org/10.1007/978-3-642-24508-4)
+- **[Survey]** M. Karchmer, R. Raz, A. Wigderson. *Super-logarithmic depth lower bounds via the direct sum in communication complexity.* Computational Complexity, 5(3/4):191–204, 1995. [DOI](https://doi.org/10.1007/bf01206317)
+- **[SOTA]** Andrey Borisovich Kupavskii, Fedor Noskov. *Linear dependencies, polynomial factors in the Duke–Erdős forbidden sunflower problem.* 2026. — [DOI](https://doi.org/10.1017/fms.2026.10264)
 
 ## 10. Worked Example / Concrete Special Case
 

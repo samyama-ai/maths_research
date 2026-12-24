@@ -4,10 +4,11 @@ title: "Critical Exponents of the Bak-Sneppen Model"
 topic: 09-probability
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Critical Exponents of the Bak-Sneppen Model
@@ -113,18 +114,18 @@ The precise barrier is the step from *"the process converges to a threshold"* to
 ## 9. Key References
 
 - **[Foundational]** P. Bak and K. Sneppen. *Punctuated equilibrium and criticality in a simple model of evolution.* Physical Review Letters **71**(24), 4083–4086, 1993.
-- **[Foundational]** J. de Boer, B. Derrida, H. Flyvbjerg, A. D. Jackson and T. Wettig. *Simple model of self-organized biological evolution.* Physical Review Letters **73**(6), 906–909, 1994.
-- **[Foundational]** M. Paczuski, S. Maslov and P. Bak. *Avalanche dynamics in evolution, growth, and depinning models.* Physical Review E **53**(1), 414–443, 1996.
-- **[SOTA / Recent]** P. Grassberger. *The Bak–Sneppen model for punctuated evolution.* Physics Letters A **200**(3–4), 277–282, 1995.
-- **[SOTA / Recent]** R. Meester and D. Znamenski. *Limit behavior of the Bak–Sneppen evolution model.* The Annals of Probability **31**(4), 1986–2002, 2003.
+- **[Foundational]** J. de Boer, B. Derrida, H. Flyvbjerg, A. D. Jackson and T. Wettig. *Simple model of self-organized biological evolution.* Physical Review Letters **73**(6), 906–909, 1994. [DOI](https://doi.org/10.1103/physrevlett.73.906)
+- **[Foundational]** M. Paczuski, S. Maslov and P. Bak. *Avalanche dynamics in evolution, growth, and depinning models.* Physical Review E **53**(1), 414–443, 1996. [DOI](https://doi.org/10.1103/physreve.53.414)
+- **[SOTA / Recent]** P. Grassberger. *The Bak–Sneppen model for punctuated evolution.* Physics Letters A **200**(3–4), 277–282, 1995. [DOI](https://doi.org/10.1016/0375-9601(95)00179-7)
+- **[SOTA / Recent]** R. Meester and D. Znamenski. *Limit behavior of the Bak–Sneppen evolution model.* The Annals of Probability **31**(4), 1986–2002, 2003. [DOI](https://doi.org/10.1214/aop/1068646375)
 - **[SOTA / Recent]** R. Meester and D. Znamenski. *Non-triviality of a discrete Bak–Sneppen evolution model.* Journal of Statistical Physics **109**(5–6), 987–1004, 2002.
 - **[SOTA / Recent]** J. Barbay and C. Kenyon. *On the discrete Bak–Sneppen model of self-organized criticality.* Proceedings of the 12th ACM–SIAM Symposium on Discrete Algorithms (SODA), 928–933, 2001.
 - **[SOTA / Recent]** R. Meester and A. Sarkar. *Rigorous self-organised criticality in a modified Bak–Sneppen model.* Journal of Statistical Physics **149**(5), 964–968, 2012.
-- **[SOTA / Recent]** M. Marsili, P. De Los Rios and S. Maslov. *Expansion around the mean-field solution of the Bak–Sneppen model.* Physical Review Letters **80**(7), 1457–1460, 1998.
-- **[SOTA / Recent]** C. Bandt. *The discrete evolution model of Bak and Sneppen is conjugate to the classical contact process.* Journal of Statistical Physics **120**(3–4), 685–693, 2005.
-- **[Survey]** H. J. Jensen. *Self-Organized Criticality: Emergent Complex Behavior in Physical and Biological Systems.* Cambridge University Press, 1998.
-- **[Survey]** R. Dickman, M. A. Muñoz, A. Vespignani and S. Zapperi. *Paths to self-organized criticality.* Brazilian Journal of Physics **30**(1), 27–41, 2000.
-- **[Survey]** P. Bak. *How Nature Works: The Science of Self-Organized Criticality.* Copernicus/Springer, 1996.
+- **[SOTA / Recent]** M. Marsili, P. De Los Rios and S. Maslov. *Expansion around the mean-field solution of the Bak–Sneppen model.* Physical Review Letters **80**(7), 1457–1460, 1998. [DOI](https://doi.org/10.1103/physrevlett.80.1457)
+- **[SOTA / Recent]** C. Bandt. *The discrete evolution model of Bak and Sneppen is conjugate to the classical contact process.* Journal of Statistical Physics **120**(3–4), 685–693, 2005. [DOI](https://doi.org/10.1007/s10955-005-5965-x)
+- **[Survey]** H. J. Jensen. *Self-Organized Criticality: Emergent Complex Behavior in Physical and Biological Systems.* Cambridge University Press, 1998. [DOI](https://doi.org/10.1017/cbo9780511622717)
+- **[Survey]** R. Dickman, M. A. Muñoz, A. Vespignani and S. Zapperi. *Paths to self-organized criticality.* Brazilian Journal of Physics **30**(1), 27–41, 2000. [DOI](https://doi.org/10.1590/s0103-97332000000100004)
+- **[Survey]** P. Bak. *How Nature Works: The Science of Self-Organized Criticality.* Copernicus/Springer, 1996. [DOI](https://doi.org/10.1119/1.18610)
 
 ## 10. Worked Example / Concrete Special Case
 

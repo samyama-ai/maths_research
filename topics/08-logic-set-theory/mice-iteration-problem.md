@@ -4,10 +4,11 @@ title: "Mice Iteration Problem"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Mice Iteration Problem
@@ -96,13 +97,15 @@ Sought: a branch-selection rule at limit stages when $\delta(\mathcal T)$ *is* W
 
 Everything below this line is theorem; everything above is conjecture.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Steel's normalization programme** (Berkeley/Münster): *full normalization*, "least branch hod pairs", and the conjecture that strategies with hull condensation admit strategy-comparison. Steel's monograph *A Comparison Process for Mouse Pairs* (LNL, 2022) is the reference text.
 - **Schlutzenberg (Münster/Vienna):** definability of the extender sequence over $L[\vec E]$, self-iterability, iterability for transfinite stacks, and the study of *long extenders* / rank-to-rank premice — the most direct assault on the superstrong barrier. *(frontier — verify)*
 - **Sargsyan and Trang (Rényi Institute / UNT):** core model induction past the Largest Suslin Axiom; hod mice with strategies indexed on the sequence.
 - **Jensen-style $\lambda$-indexing school (Bonn/Münster):** Jensen's "stacking mice" and $\Sigma^*$-fine structure as an alternative route to iterability, avoiding some Mitchell–Steel indexing pathologies.
 - **Larson, Neeman, Woodin:** the interaction of iterability with $\mathsf{AD}^+$, the Mouse Set Conjecture, and the ultimate-$L$ programme, where iterability of the hoped-for $\mathrm{Ultimate}\text{-}L$ premice at supercompact level is the key unproven hypothesis. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Sargsyan et al. (2024) on *The Largest Suslin Axiom* ([DOI](https://doi.org/10.1017/9781009520683)); and Sargsyan et al. (2024) on *The exact consistency strength of the generic absoluteness for the universally Baire sets* ([DOI](https://doi.org/10.1017/fms.2023.127)).
 
 ## 8. Future Work
 
@@ -114,19 +117,21 @@ Everything below this line is theorem; everything above is conjecture.
 
 ## 9. Key References
 
-- **[Foundational]** Donald A. Martin and John R. Steel. *Iteration trees.* Journal of the American Mathematical Society 7 (1994), 1–73.
-- **[Foundational]** William J. Mitchell and John R. Steel. *Fine Structure and Iteration Trees.* Lecture Notes in Logic 3, Springer, 1994.
-- **[Foundational]** John R. Steel. *The Core Model Iterability Problem.* Lecture Notes in Logic 8, Springer, 1996.
-- **[Foundational]** A. J. Dodd and Ronald B. Jensen. *The core model.* Annals of Mathematical Logic 20 (1981), 43–75.
-- **[SOTA]** Itay Neeman and John R. Steel. *Counterexamples to the unique and cofinal branches hypotheses.* Journal of Symbolic Logic 71 (2006), 977–988.
+- **[Foundational]** Donald A. Martin and John R. Steel. *Iteration trees.* Journal of the American Mathematical Society 7 (1994), 1–73. [DOI](https://doi.org/10.1090/s0894-0347-1994-1224594-7)
+- **[Foundational]** William J. Mitchell and John R. Steel. *Fine Structure and Iteration Trees.* Lecture Notes in Logic 3, Springer, 1994. [DOI](https://doi.org/10.1007/978-3-662-21903-4)
+- **[Foundational]** John R. Steel. *The Core Model Iterability Problem.* Lecture Notes in Logic 8, Springer, 1996. [DOI](https://doi.org/10.1007/978-3-662-22485-4)
+- **[Foundational]** A. J. Dodd and Ronald B. Jensen. *The core model.* Annals of Mathematical Logic 20 (1981), 43–75. [DOI](https://doi.org/10.1017/cbo9780511600586)
+- **[SOTA]** Itay Neeman and John R. Steel. *Counterexamples to the unique and cofinal branches hypotheses.* Journal of Symbolic Logic 71 (2006), 977–988. [DOI](https://doi.org/10.2178/jsl/1154698586)
 - **[SOTA]** Alessandro Andretta, Itay Neeman, John R. Steel. *The domestic levels of $K^c$ are iterable.* Israel Journal of Mathematics 125 (2001), 157–201.
-- **[SOTA]** Ralf Schindler and John R. Steel. *The self-iterability of $L[E]$.* Journal of Symbolic Logic 74 (2009), 751–779.
+- **[SOTA]** Ralf Schindler and John R. Steel. *The self-iterability of $L[E]$.* Journal of Symbolic Logic 74 (2009), 751–779. [DOI](https://doi.org/10.2178/jsl/1245158084)
 - **[SOTA]** Ronald B. Jensen and John R. Steel. *$K$ without the measurable.* Journal of Symbolic Logic 78 (2013), 708–734.
-- **[SOTA]** Grigor Sargsyan. *Hod Mice and the Mouse Set Conjecture.* Memoirs of the American Mathematical Society 236, no. 1111, 2015.
-- **[SOTA]** Farmer Schlutzenberg. *Iterability for (transfinite) stacks.* Journal of Mathematical Logic 21 (2021), 2150008.
-- **[SOTA]** John R. Steel. *A Comparison Process for Mouse Pairs.* Lecture Notes in Logic 51, Cambridge University Press, 2022.
-- **[Survey]** John R. Steel. *An outline of inner model theory.* In: Handbook of Set Theory (Foreman, Kanamori, eds.), Springer, 2010, 1595–1684.
+- **[SOTA]** Grigor Sargsyan. *Hod Mice and the Mouse Set Conjecture.* Memoirs of the American Mathematical Society 236, no. 1111, 2015. [DOI](https://doi.org/10.1090/memo/1111)
+- **[SOTA]** Farmer Schlutzenberg. *Iterability for (transfinite) stacks.* Journal of Mathematical Logic 21 (2021), 2150008. [DOI](https://doi.org/10.1142/s0219061321500082)
+- **[SOTA]** John R. Steel. *A Comparison Process for Mouse Pairs.* Lecture Notes in Logic 51, Cambridge University Press, 2022. [DOI](https://doi.org/10.1017/9781108886840)
+- **[Survey]** John R. Steel. *An outline of inner model theory.* In: Handbook of Set Theory (Foreman, Kanamori, eds.), Springer, 2010, 1595–1684. [DOI](https://doi.org/10.1007/978-1-4020-5764-9_20)
 - **[Survey]** Itay Neeman. *Determinacy in $L(\mathbb R)$.* In: Handbook of Set Theory, Springer, 2010, 1877–1950.
+- **[SOTA]** Grigor Sargsyan, Nam Trang. *The Largest Suslin Axiom.* 2024. — [DOI](https://doi.org/10.1017/9781009520683)
+- **[SOTA]** Grigor Sargsyan, Nam Trang. *The exact consistency strength of the generic absoluteness for the universally Baire sets.* 2024. — [DOI](https://doi.org/10.1017/fms.2023.127)
 
 ## 10. Worked Example / Concrete Special Case
 

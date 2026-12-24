@@ -4,10 +4,11 @@ title: "Bounded Proper Forcing Axiom"
 topic: 08-logic-set-theory
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Bounded Proper Forcing Axiom
@@ -76,12 +77,14 @@ Proven: BPFA $\Rightarrow$ $2^{\aleph_0}=\aleph_2$, MRP, five-element basis, $\D
 
 The precise barrier: **exhibit a model of BPFA $+$ $\square(\omega_2)$ (or BPFA $+$ an $\omega_2$-Aronszajn tree), or convert the $\Pi_1$ tree-property statement into $\Sigma_1(H(\omega_2))$ form.** The first is expected — the standard Goldstern–Shelah iteration over $L$-like grounds plausibly preserves a square sequence — but no preservation theorem for $\square(\omega_2)$ under countable support proper iteration of length a reflecting cardinal is known. The second is likely impossible, and a proof of impossibility would be a genuine theorem about the expressive strength of bounded axioms.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Münster (Schindler and collaborators).** Inner-model-theoretic calibration of BMM and of BPFA$^{++}$-style strengthenings; core model induction under bounded axioms plus ideal hypotheses. *(frontier — verify)* Continuing work on whether BMM $+$ "$\omega_1$ is $V$-generically inaccessible" reaches $\mathrm{AD}^{L(\mathbb{R})}$.
 - **Barcelona (Bagaria, Asperó).** Generic absoluteness principles graded by quantifier complexity ($\Sigma_2$-absoluteness for $H(\omega_2)$, $(*)$-style axioms), and the effect of bounded axioms on the continuum.
 - **Toronto/Cornell (Todorčević, Moore school).** Walks on ordinals, $\rho$-functions and oscillation used to squeeze further $\Sigma_1(H(\omega_2))$ consequences out of BPFA; the open status of Baumgartner's axiom (all $\aleph_1$-dense sets of reals isomorphic) under BPFA is a live target *(frontier — verify)*.
 - **Vienna/Jerusalem.** Preservation theorems for iterated proper forcing aimed at producing BPFA models with prescribed behaviour at $\omega_2$ and $\omega_3$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bondt (2024) on *Stationary set preserving forcing, side conditions and games* ([DOI](https://doi.org/10.70675/96e48302z41c0z4326zb5acz52938e06ed0f)); and Farah et al. (2025) on *CORONA RIGIDITY* ([DOI](https://doi.org/10.1017/bsl.2025.10084)).
 
 ## 8. Future Work
 
@@ -93,19 +96,21 @@ The precise barrier: **exhibit a model of BPFA $+$ $\square(\omega_2)$ (or BPFA 
 
 ## 9. Key References
 
-- **[Foundational]** M. Goldstern, S. Shelah. *The Bounded Proper Forcing Axiom.* Journal of Symbolic Logic 60(1), 58–73, 1995.
-- **[Foundational]** M. Foreman, M. Magidor, S. Shelah. *Martin's Maximum, saturated ideals, and non-regular ultrafilters. Part I.* Annals of Mathematics 127(1), 1–47, 1988.
-- **[Foundational]** J. Bagaria. *Bounded forcing axioms as principles of generic absoluteness.* Archive for Mathematical Logic 39(6), 393–401, 2000.
-- **[SOTA]** S. Todorčević. *Generic absoluteness and the continuum.* Mathematical Research Letters 9(4), 465–471, 2002.
-- **[SOTA]** J. T. Moore. *Set mapping reflection.* Journal of Mathematical Logic 5(1), 87–97, 2005.
-- **[SOTA]** J. T. Moore. *A five element basis for the uncountable linear orders.* Annals of Mathematics 163(2), 669–688, 2006.
-- **[SOTA]** A. E. Caicedo, B. Veličković. *The bounded proper forcing axiom and well orderings of the reals.* Mathematical Research Letters 13(3), 393–408, 2006.
-- **[SOTA]** R. Schindler. *Proper forcing and remarkable cardinals II.* Journal of Symbolic Logic 66(3), 1481–1492, 2001.
+- **[Foundational]** M. Goldstern, S. Shelah. *The Bounded Proper Forcing Axiom.* Journal of Symbolic Logic 60(1), 58–73, 1995. [DOI](https://doi.org/10.2307/2275509)
+- **[Foundational]** M. Foreman, M. Magidor, S. Shelah. *Martin's Maximum, saturated ideals, and non-regular ultrafilters. Part I.* Annals of Mathematics 127(1), 1–47, 1988. [DOI](https://doi.org/10.2307/1971415)
+- **[Foundational]** J. Bagaria. *Bounded forcing axioms as principles of generic absoluteness.* Archive for Mathematical Logic 39(6), 393–401, 2000. [DOI](https://doi.org/10.1007/s001530050154)
+- **[SOTA]** S. Todorčević. *Generic absoluteness and the continuum.* Mathematical Research Letters 9(4), 465–471, 2002. [DOI](https://doi.org/10.4310/mrl.2002.v9.n4.a6)
+- **[SOTA]** J. T. Moore. *Set mapping reflection.* Journal of Mathematical Logic 5(1), 87–97, 2005. [DOI](https://doi.org/10.1142/s0219061305000407)
+- **[SOTA]** J. T. Moore. *A five element basis for the uncountable linear orders.* Annals of Mathematics 163(2), 669–688, 2006. [DOI](https://doi.org/10.4007/annals.2006.163.669)
+- **[SOTA]** A. E. Caicedo, B. Veličković. *The bounded proper forcing axiom and well orderings of the reals.* Mathematical Research Letters 13(3), 393–408, 2006. [DOI](https://doi.org/10.4310/mrl.2006.v13.n3.a5)
+- **[SOTA]** R. Schindler. *Proper forcing and remarkable cardinals II.* Journal of Symbolic Logic 66(3), 1481–1492, 2001. [DOI](https://doi.org/10.2307/2695120)
 - **[SOTA]** B. Claverie, R. Schindler. *Woodin's axiom $(*)$, bounded forcing axioms, and precipitous ideals on $\omega_1$.* Journal of Symbolic Logic 77(2), 475–498, 2012.
-- **[Recent]** D. Asperó, R. Schindler. *Martin's Maximum$^{++}$ implies Woodin's Axiom $(*)$.* Annals of Mathematics 193(3), 793–835, 2021.
-- **[Survey]** D. Asperó, J. Bagaria. *Bounded forcing axioms and the continuum.* Annals of Pure and Applied Logic 109(3), 3–14, 2001.
-- **[Survey]** J. T. Moore. *The Proper Forcing Axiom.* Proceedings of the International Congress of Mathematicians, Hyderabad, Vol. II, 3–29, 2010.
-- **[Textbook]** S. Shelah. *Proper and Improper Forcing.* 2nd ed., Springer, 1998.
+- **[Recent]** D. Asperó, R. Schindler. *Martin's Maximum$^{++}$ implies Woodin's Axiom $(*)$.* Annals of Mathematics 193(3), 793–835, 2021. [DOI](https://doi.org/10.4007/annals.2021.193.3.3)
+- **[Survey]** D. Asperó, J. Bagaria. *Bounded forcing axioms and the continuum.* Annals of Pure and Applied Logic 109(3), 3–14, 2001. [DOI](https://doi.org/10.1016/s0168-0072(00)00058-0)
+- **[Survey]** J. T. Moore. *The Proper Forcing Axiom.* Proceedings of the International Congress of Mathematicians, Hyderabad, Vol. II, 3–29, 2010. [DOI](https://doi.org/10.1142/9789814324359_0038)
+- **[Textbook]** S. Shelah. *Proper and Improper Forcing.* 2nd ed., Springer, 1998. [DOI](https://doi.org/10.1007/978-3-662-12831-2)
+- **[SOTA]** Ben de Bondt. *Stationary set preserving forcing, side conditions and games.* 2024. — [DOI](https://doi.org/10.70675/96e48302z41c0z4326zb5acz52938e06ed0f)
+- **[SOTA]** Ilijas Farah, Saeed Ghasemi, et al.. *CORONA RIGIDITY.* 2025. — [DOI](https://doi.org/10.1017/bsl.2025.10084)
 
 ## 10. Worked Example / Concrete Special Case
 

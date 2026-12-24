@@ -4,10 +4,11 @@ title: "Matthews-Sumner Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Matthews-Sumner Conjecture
@@ -82,13 +83,15 @@ Proved: Hamiltonicity for $\kappa \ge 5$ with $\delta \ge 6$ (and unconditionall
 $$\kappa(G) = 4, \quad \text{or} \quad \kappa(G)\in\{5,6\} \text{ with } \delta(G) \le 5 .$$
 In line-graph language: for essentially $4$-edge-connected $H$ with $\delta(H) = 3$, produce a dominating closed trail. Kaiser–Vrána's argument builds the trail from a system of edge-cuts and needs enough "spare" edges at each vertex of the trail; at $\delta = 3$ every vertex is tight, and every local repair step can fail. The precise missing step is a *connectivity-preserving augmentation*: given a dominating even subgraph (a $2$-factor-like object obtainable at $\delta = 3$), merge its components into one closed trail using only the four independent paths guaranteed by essential $4$-edge-connectivity. No known lemma performs this merge without an extra degree or cut-density assumption.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Pilsen school (Ryjáček, Vrána, and coauthors, University of West Bohemia).** Refinements of closure operations — multigraph closures, $M$-closures, and closures preserving Hamilton-connectedness — plus systematic classification of forbidden pairs $\{K_{1,3}, X\}$ forcing Hamiltonicity in $3$-connected graphs. The current frontier of that programme is $Z_i$-free classes with $i$ growing.
 - **Kaiser–Vrána line.** Attempts to remove the $\delta \ge 6$ hypothesis from the $5$-connected theorem via improved edge-cut/stable-set trade-offs *(frontier — verify)*.
 - **Chinese school (Lai, Xiong, Shao, and collaborators).** Essential-connectivity thresholds for $3$-connected line graphs, pushing the "essentially $k$-connected" constant below $11$, and supereulerian-graph techniques (collapsible-graph reductions of Catlin) applied to DCT existence.
 - **Cubic-graph reformulation.** Groups working on cycle double covers and dominating cycles (Kaiser, Škrekovski, Mácajová, Škoviera) treat the cyclically $4$-edge-connected cubic case as a testbed; flow- and nowhere-zero-flow reformulations of DCT existence are being explored.
 - **Computational search.** Generation of cyclically $4$-edge-connected cubic graphs (via `genreg`/`snarkhunter`-style tools) with automated DCT testing, aiming either at a counterexample or at structural hypotheses *(frontier — verify: no published exhaustive DCT census beyond ~32 vertices is confirmed)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Baoleer et al. (2025) on *On k‐Edge‐Hamilton‐Connected Line Graphs* ([DOI](https://doi.org/10.1002/jgt.23252)).
 
 ## 8. Future Work
 
@@ -101,20 +104,21 @@ In line-graph language: for essentially $4$-edge-connected $H$ with $\delta(H) =
 ## 9. Key References
 
 - **[Foundational]** M. M. Matthews, D. P. Sumner. *Hamiltonian results in $K_{1,3}$-free graphs.* Journal of Graph Theory 8 (1984), 139–146.
-- **[Foundational]** F. Harary, C. St. J. A. Nash-Williams. *On eulerian and hamiltonian graphs and line graphs.* Canadian Mathematical Bulletin 8 (1965), 701–709.
-- **[Foundational]** C. Thomassen. *Reflections on graph theory.* Journal of Graph Theory 10 (1986), 309–324.
-- **[Foundational]** W. T. Tutte. *A theorem on planar graphs.* Transactions of the American Mathematical Society 82 (1956), 99–116.
-- **[Key technique]** Z. Ryjáček. *On a closure concept in claw-free graphs.* Journal of Combinatorial Theory, Series B 70 (1997), 217–224.
+- **[Foundational]** F. Harary, C. St. J. A. Nash-Williams. *On eulerian and hamiltonian graphs and line graphs.* Canadian Mathematical Bulletin 8 (1965), 701–709. [DOI](https://doi.org/10.4153/cmb-1965-051-3)
+- **[Foundational]** C. Thomassen. *Reflections on graph theory.* Journal of Graph Theory 10 (1986), 309–324. [DOI](https://doi.org/10.1002/jgt.3190100308)
+- **[Foundational]** W. T. Tutte. *A theorem on planar graphs.* Transactions of the American Mathematical Society 82 (1956), 99–116. [DOI](https://doi.org/10.1090/s0002-9947-1956-0081471-8)
+- **[Key technique]** Z. Ryjáček. *On a closure concept in claw-free graphs.* Journal of Combinatorial Theory, Series B 70 (1997), 217–224. [DOI](https://doi.org/10.1006/jctb.1996.1732)
 - **[Reduction]** H. Fleischner, B. Jackson. *A note concerning some conjectures on cyclically 4-edge-connected 3-regular graphs.* Annals of Discrete Mathematics 41 (1989), 171–177.
 - **[SOTA]** T. Kaiser, P. Vrána. *Hamilton cycles in 5-connected line graphs.* European Journal of Combinatorics 33 (2012), 924–947.
-- **[SOTA]** S. Zhan. *On hamiltonian line graphs and connectivity.* Discrete Mathematics 89 (1991), 89–95.
+- **[SOTA]** S. Zhan. *On hamiltonian line graphs and connectivity.* Discrete Mathematics 89 (1991), 89–95. [DOI](https://doi.org/10.1016/0012-365x(91)90401-m)
 - **[SOTA]** H.-J. Lai, Y. Shao, H. Wu, J. Zhou. *Every 3-connected, essentially 11-connected line graph is hamiltonian.* Journal of Combinatorial Theory, Series B 96 (2006), 571–576.
 - **[SOTA]** T. Kaiser, M.-C. Li, Z. Ryjáček, L. Xiong. *Hourglasses and Hamilton cycles in 4-connected claw-free graphs.* Journal of Graph Theory 48 (2005), 267–276.
-- **[SOTA]** Z. Ryjáček, P. Vrána. *Line graphs of multigraphs and Hamilton-connectedness of claw-free graphs.* Journal of Graph Theory 66 (2011), 152–173.
+- **[SOTA]** Z. Ryjáček, P. Vrána. *Line graphs of multigraphs and Hamilton-connectedness of claw-free graphs.* Journal of Graph Theory 66 (2011), 152–173. [DOI](https://doi.org/10.1002/jgt.20498)
 - **[Related]** H. J. Broersma, M. Kriesell, Z. Ryjáček. *On factors of 4-connected claw-free graphs.* Journal of Graph Theory 37 (2001), 125–136.
-- **[Related]** T. Kaiser, R. Škrekovski. *Cycles intersecting edge-cuts of prescribed sizes.* SIAM Journal on Discrete Mathematics 22 (2008), 861–874.
+- **[Related]** T. Kaiser, R. Škrekovski. *Cycles intersecting edge-cuts of prescribed sizes.* SIAM Journal on Discrete Mathematics 22 (2008), 861–874. [DOI](https://doi.org/10.1137/070683635)
 - **[Survey]** R. Faudree, E. Flandrin, Z. Ryjáček. *Claw-free graphs — a survey.* Discrete Mathematics 164 (1997), 87–147.
-- **[Survey]** M. Chudnovsky, P. Seymour. *The structure of claw-free graphs.* In *Surveys in Combinatorics 2005*, London Math. Soc. Lecture Note Series 327, Cambridge University Press, 2005, 153–171.
+- **[Survey]** M. Chudnovsky, P. Seymour. *The structure of claw-free graphs.* In *Surveys in Combinatorics 2005*, London Math. Soc. Lecture Note Series 327, Cambridge University Press, 2005, 153–171. [DOI](https://doi.org/10.1017/cbo9780511734885.008)
+- **[SOTA]** Baoleer, Kenta Ozeki. *On k‐Edge‐Hamilton‐Connected Line Graphs.* 2025. — [DOI](https://doi.org/10.1002/jgt.23252)
 
 ## 10. Worked Example / Concrete Special Case
 

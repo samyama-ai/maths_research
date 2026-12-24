@@ -4,10 +4,11 @@ title: "Correlation Bounds for Polynomials"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Correlation Bounds for Polynomials
@@ -97,20 +98,20 @@ The gap is a single quantitative step: replace the $2^{-d}$-th-power loss of ite
 ## 9. Key References
 
 - **[Foundational]** A. A. Razborov. *Lower bounds on the size of bounded depth circuits over a complete basis with logical addition.* Matematicheskie Zametki 41(4), 598–607, 1987.
-- **[Foundational]** R. Smolensky. *Algebraic methods in the theory of lower bounds for Boolean circuit complexity.* STOC 1987, 77–82.
+- **[Foundational]** R. Smolensky. *Algebraic methods in the theory of lower bounds for Boolean circuit complexity.* STOC 1987, 77–82. [DOI](https://doi.org/10.1145/28395.28404)
 - **[Foundational]** R. Smolensky. *On representations by low-degree polynomials.* FOCS 1993, 130–138.
-- **[SOTA]** J. Bourgain. *Estimation of certain exponential sums arising in complexity theory.* C. R. Acad. Sci. Paris, Ser. I 340(9), 627–631, 2005.
-- **[SOTA]** F. Green, A. Roy, H. Straubing. *Bounds on an exponential sum arising in Boolean circuit complexity.* C. R. Acad. Sci. Paris, Ser. I 341(5), 279–282, 2005.
+- **[SOTA]** J. Bourgain. *Estimation of certain exponential sums arising in complexity theory.* C. R. Acad. Sci. Paris, Ser. I 340(9), 627–631, 2005. [DOI](https://doi.org/10.1016/j.crma.2005.03.008)
+- **[SOTA]** F. Green, A. Roy, H. Straubing. *Bounds on an exponential sum arising in Boolean circuit complexity.* C. R. Acad. Sci. Paris, Ser. I 341(5), 279–282, 2005. [DOI](https://doi.org/10.1016/j.crma.2005.07.011)
 - **[SOTA]** E. Viola, A. Wigderson. *Norms, XOR lemmas, and lower bounds for polynomials and protocols.* Theory of Computing 4, 137–168, 2008.
-- **[Survey]** E. Viola. *Guest column: correlation bounds for polynomials over $\{0,1\}$.* ACM SIGACT News 40(1), 27–44, 2009.
+- **[Survey]** E. Viola. *Guest column: correlation bounds for polynomials over $\{0,1\}$.* ACM SIGACT News 40(1), 27–44, 2009. [DOI](https://doi.org/10.1145/1515698.1515709)
 - **[Structure]** V. Bergelson, T. Tao, T. Ziegler. *An inverse theorem for the uniformity seminorms associated with the action of $\mathbb{F}_p^\infty$.* Geometric and Functional Analysis 19(6), 1539–1596, 2010.
-- **[Structure]** T. Tao, T. Ziegler. *The inverse conjecture for the Gowers norm over finite fields in low characteristic.* Annals of Combinatorics 16(1), 121–188, 2012.
+- **[Structure]** T. Tao, T. Ziegler. *The inverse conjecture for the Gowers norm over finite fields in low characteristic.* Annals of Combinatorics 16(1), 121–188, 2012. [DOI](https://doi.org/10.1007/s00026-011-0124-3)
 - **[Barrier]** A. Bhowmick, S. Lovett. *Nonclassical polynomials as a barrier to polynomial lower bounds.* CCC 2015, 72–87.
-- **[Recent]** A. Chattopadhyay, P. Hatami, K. Hosseini, S. Lovett. *Pseudorandom generators from polarizing random walks.* Theory of Computing 15, 1–26, 2019.
-- **[Recent]** A. Chattopadhyay, P. Hatami, S. Lovett, A. Tal. *Pseudorandom generators from the second Fourier level and applications to AC0 with parity gates.* ITCS 2019.
-- **[Recent]** E. Viola. *Fourier conjectures, correlation bounds, and majority.* ICALP 2021.
-- **[Recent]** A. Bhrushundi, P. Harsha, P. Hatami, S. Kopparty, M. Kumar. *On multilinear forms: bias, correlation, and tensor rank.* RANDOM 2020.
-- **[Context]** B. Green, T. Tao. *The distribution of polynomials over finite fields, with applications to the Gowers norms.* Contributions to Discrete Mathematics 4(2), 1–36, 2009.
+- **[Recent]** A. Chattopadhyay, P. Hatami, K. Hosseini, S. Lovett. *Pseudorandom generators from polarizing random walks.* Theory of Computing 15, 1–26, 2019. [DOI](https://doi.org/10.4230/lipics.ccc.2018.1)
+- **[Recent]** A. Chattopadhyay, P. Hatami, S. Lovett, A. Tal. *Pseudorandom generators from the second Fourier level and applications to AC0 with parity gates.* ITCS 2019. [DOI](https://doi.org/10.4230/lipics.itcs.2019.22)
+- **[Recent]** E. Viola. *Fourier conjectures, correlation bounds, and majority.* ICALP 2021. [DOI](https://doi.org/10.4230/lipics.icalp.2021.111)
+- **[Recent]** A. Bhrushundi, P. Harsha, P. Hatami, S. Kopparty, M. Kumar. *On multilinear forms: bias, correlation, and tensor rank.* RANDOM 2020. [DOI](https://doi.org/10.4230/lipics.approx/random.2020.29)
+- **[Context]** B. Green, T. Tao. *The distribution of polynomials over finite fields, with applications to the Gowers norms.* Contributions to Discrete Mathematics 4(2), 1–36, 2009. [DOI](https://doi.org/10.55016/ojs/cdm.v4i2.62086)
 
 ## 10. Worked Example / Concrete Special Case
 

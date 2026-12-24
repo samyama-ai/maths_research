@@ -4,10 +4,11 @@ title: "Rosenberg Conjecture"
 topic: 03-geometry
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Rosenberg Conjecture
@@ -97,12 +98,14 @@ Not proven, and the precise boundary:
 2. **Bridge $ko$ vs $KO$.** Schick-type counterexamples live in the kernel of periodicity $ko_n(B\pi) \to KO_n(B\pi)$ composed with assembly. Determining exactly which of these kernel elements are psc-representable — i.e. computing $\Omega^{\mathrm{spin},+}_*(B\pi)$ as a functor of $\pi$ — is the open step.
 3. **Stable conjecture for all $\pi$.** Prove (or refute) that $M \times B^{8k}$ carries psc when $\alpha(M,u)=0$, without assuming Baum–Connes.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Secondary and higher index invariants.** $\rho$-invariants, the Higson–Roe surgery exact sequence, and index maps into $K_*(D^*\pi)$ are used to distinguish psc metrics and to obstruct psc where $\alpha$ vanishes (Zeidler; Xie–Yu; Weinberger–Yu). Groups at Münster, Göttingen, Texas A&M, Fudan.
 - **Codimension-2 and submanifold obstructions.** Hanke–Pape–Schick and successors: an incompressible codimension-2 submanifold with nonzero index obstructs psc on the ambient manifold — obstructions genuinely not captured by $\alpha(M,u)$. This is the most direct attack on the incompleteness identified in §6. *(frontier — verify: full classification of which counterexamples are explained this way.)*
 - **$\mu$-bubbles and geometric methods.** Chodosh–Li, Brendle–Hirsch–Johne, Gromov's school: aspherical manifolds in low dimensions admit no psc metric, independent of index theory; extension beyond dimension $7$ is active. *(frontier — verify)*
 - **Spectra and moduli.** Botvinnik–Ebert–Randal-Williams and successors compute homotopy of $\mathcal{R}^+(M)$, the space of psc metrics, giving structural input to the existence question.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Carlotto et al. (2024) on *Constrained deformations of positive scalar curvature metrics* ([DOI](https://doi.org/10.4310/jdg/1712344218)); and Cecchini et al. (2024) on *Scalar and mean curvature comparison via the Dirac operator* ([DOI](https://doi.org/10.2140/gt.2024.28.1167)).
 
 ## 8. Future Work
 
@@ -117,7 +120,7 @@ Not proven, and the precise boundary:
 - **[Foundational]** A. Lichnerowicz. *Spineurs harmoniques.* C. R. Acad. Sci. Paris 257 (1963), 7–9.
 - **[Foundational]** N. Hitchin. *Harmonic spinors.* Advances in Mathematics 14 (1974), 1–55. [DOI](https://doi.org/10.1016/0001-8708(74)90021-8)
 - **[Foundational]** M. Gromov, H. B. Lawson. *The classification of simply connected manifolds of positive scalar curvature.* Annals of Mathematics 111 (1980), 423–434. [DOI](https://doi.org/10.2307/1971103)
-- **[Foundational]** R. Schoen, S.-T. Yau. *On the structure of manifolds with positive scalar curvature.* Manuscripta Mathematica 28 (1979), 159–183.
+- **[Foundational]** R. Schoen, S.-T. Yau. *On the structure of manifolds with positive scalar curvature.* Manuscripta Mathematica 28 (1979), 159–183. [DOI](https://doi.org/10.1007/bf01647970)
 - **[Foundational]** J. Rosenberg. *$C^*$-algebras, positive scalar curvature, and the Novikov conjecture.* Publications Mathématiques de l'IHÉS 58 (1983), 197–212. (Parts II and III: Geometric Methods in Operator Algebras, 1986; Topology 25 (1986), 319–336.)
 - **[SOTA]** S. Stolz. *Simply connected manifolds of positive scalar curvature.* Annals of Mathematics 136 (1992), 511–540. [DOI](https://doi.org/10.2307/2946598)
 - **[SOTA]** J. Rosenberg, S. Stolz. *A "stable" version of the Gromov–Lawson conjecture.* Contemporary Mathematics 181 (1995), 405–418. [DOI](https://doi.org/10.1090/conm/181/02046)
@@ -128,7 +131,9 @@ Not proven, and the precise boundary:
 - **[SOTA]** O. Chodosh, C. Li. *Generalized soap bubbles and the topology of manifolds with positive scalar curvature.* Annals of Mathematics 199 (2024), 707–740. [DOI](https://doi.org/10.4007/annals.2024.199.2.3)
 - **[Survey]** J. Rosenberg. *Manifolds of positive scalar curvature: a progress report.* Surveys in Differential Geometry 11 (2007), 259–294. [DOI](https://doi.org/10.4310/sdg.2006.v11.n1.a9)
 - **[Survey]** J. Rosenberg, S. Stolz. *Metrics of positive scalar curvature and connections with surgery.* In: Surveys on Surgery Theory, Vol. 2, Annals of Mathematics Studies 149, Princeton University Press, 2001. [DOI](https://doi.org/10.1515/9781400865215-010)
-- **[Survey]** T. Schick. *The topology of positive scalar curvature.* Proceedings of the ICM, Seoul, 2014, Vol. II, 1285–1307.
+- **[Survey]** T. Schick. *The topology of positive scalar curvature.* Proceedings of the ICM, Seoul, 2014, Vol. II, 1285–1307. [arXiv:1405.4220](https://arxiv.org/abs/1405.4220)
+- **[SOTA]** Alessandro Carlotto, Chao Li. *Constrained deformations of positive scalar curvature metrics.* 2024. — [DOI](https://doi.org/10.4310/jdg/1712344218)
+- **[SOTA]** Simone Cecchini, Rudolf Zeidler. *Scalar and mean curvature comparison via the Dirac operator.* 2024. — [DOI](https://doi.org/10.2140/gt.2024.28.1167)
 
 ## 10. Worked Example / Concrete Special Case
 

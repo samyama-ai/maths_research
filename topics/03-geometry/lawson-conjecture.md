@@ -4,10 +4,11 @@ title: "Lawson Conjecture"
 topic: 03-geometry
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Lawson Conjecture
@@ -98,13 +99,15 @@ For the original statement there is no gap: Brendle's proof is complete and inde
 3. **Yau's $\lambda_1 = 2$ conjecture** for embedded minimal surfaces in $S^3$ of arbitrary genus.
 4. **Other ambient spaces.** Lawson-type uniqueness in Berger spheres, lens spaces, and for CMC tori in $\mathbb{R}^3/\Lambda$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Free-boundary rigidity.** Groups around Fraser and Schoen (Stanford/UBC) and Kapouleas' school (Brown) pursue the critical catenoid; partial results assume symmetry, low index, or $\lambda_1$ hypotheses.
 - **High-genus Lawson surfaces.** Heller–Heller–Traizet apply DPW (loop-group / Dorfmeister–Pedit–Wu) methods to obtain sharp area asymptotics for the Lawson surfaces $\xi_{g,1}$, confirming $\mathrm{Area}(\xi_{g,1}) \to 8\pi$ from below and giving an asymptotic expansion in $1/g$. *(frontier — verify current published version.)*
 - **Index and spectral data.** Kapouleas–Wiygul computed the Morse index of $\xi_{g,1}$; extensions of index computations to doublings of the Clifford torus are active.
 - **Noncollapsing beyond minimal surfaces.** Andrews' school (ANU) continues to develop two-point maximum principles for curvature flows and for CMC rigidity; the Andrews–Li resolution of Pinkall–Sterling is the template.
 - **Min-max.** Marques–Neves (Princeton) and collaborators use Almgren–Pitts theory and the Weyl law for the volume spectrum to produce and count minimal surfaces of prescribed genus.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Karpukhin et al. (2026) on *Embedded minimal surfaces in \mathbb{S}^{3} and \mathbb{B}^{3} via equivariant eigenvalue optimization* ([DOI](https://doi.org/10.1007/s00222-026-01458-w)); and Ragazzo et al. (2024) on *On the Interplay Between Vortices and Harmonic Flows: Hodge Decomposition of Euler’s Equations in 2d* ([DOI](https://doi.org/10.1134/s1560354724020011)).
 
 ## 8. Future Work
 
@@ -115,7 +118,7 @@ For the original statement there is no gap: Brendle's proof is complete and inde
 
 ## 9. Key References
 
-- **[Foundational]** H. B. Lawson Jr. *Complete minimal surfaces in $S^3$.* Annals of Mathematics 92 (1970), 335–374.
+- **[Foundational]** H. B. Lawson Jr. *Complete minimal surfaces in $S^3$.* Annals of Mathematics 92 (1970), 335–374. [DOI](https://doi.org/10.2307/1970625)
 - **[Foundational]** H. B. Lawson Jr. *The unknottedness of minimal embeddings.* Inventiones Mathematicae 11 (1970), 183–187. [DOI](https://doi.org/10.1007/bf01404649)
 - **[Foundational]** S. S. Chern, M. do Carmo, S. Kobayashi. *Minimal submanifolds of a sphere with second fundamental form of constant length.* In *Functional Analysis and Related Fields*, Springer, 1970, 59–75. [DOI](https://doi.org/10.1007/978-3-642-48272-4_2)
 - **[SOTA]** S. Brendle. *Embedded minimal tori in $S^3$ and the Lawson conjecture.* Acta Mathematica 211 (2013), 177–190.
@@ -126,6 +129,8 @@ For the original statement there is no gap: Brendle's proof is complete and inde
 - **[Related]** A. Ros. *A two-piece property for compact minimal surfaces in a three-sphere.* Indiana University Mathematics Journal 44 (1995), 841–849. [DOI](https://doi.org/10.1512/iumj.1995.44.2011)
 - **[Related]** U. Pinkall, I. Sterling. *On the classification of constant mean curvature tori.* Annals of Mathematics 130 (1989), 407–451. [DOI](https://doi.org/10.2307/1971425)
 - **[Related]** S. Montiel, A. Ros. *Minimal immersions of surfaces by the first eigenfunctions and conformal area.* Inventiones Mathematicae 83 (1986), 153–166. [DOI](https://doi.org/10.1007/bf01388756)
+- **[SOTA]** Mikhail Karpukhin, Robert B. Kusner, et al.. *Embedded minimal surfaces in \mathbb{S}^{3} and \mathbb{B}^{3} via equivariant eigenvalue optimization.* 2026. — [DOI](https://doi.org/10.1007/s00222-026-01458-w)
+- **[SOTA]** Clodoaldo Grotta Ragazzo, Björn Gustafsson, Jair Koiller. *On the Interplay Between Vortices and Harmonic Flows: Hodge Decomposition of Euler’s Equations in 2d.* 2024. — [DOI](https://doi.org/10.1134/s1560354724020011)
 
 ## 10. Worked Example / Concrete Special Case
 

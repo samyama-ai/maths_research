@@ -4,10 +4,11 @@ title: "Reed-Solomon List Decoding Capacity"
 topic: 10-theoretical-cs
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Reed-Solomon List Decoding Capacity
@@ -90,7 +91,7 @@ Proven: random/generic evaluation sets over $q = O_\varepsilon(n)$ give list-dec
 2. **Algorithm.** Even granting a capacity-achieving RS code, produce the list. This requires a decoding principle fundamentally different from bivariate interpolation, since the interpolation lower bound at $\sqrt{kn}$ agreement is tight for the method.
 3. **Exact list size and field size.** Determine the optimal constant in $L = \Theta(1/\varepsilon)$ and whether $q = (1+o(1))n$ suffices.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Field-size optimization for randomly punctured RS.** Following Alrabiah–Guruswami–Li, groups at CMU, Berkeley, and Microsoft Research are pushing the $\varepsilon$-dependence in $q = O_\varepsilon(n)$ toward $q = O(n/\varepsilon)$ and asking whether $q = n + O(1)$ is possible. *(frontier — verify)*
 - **Higher-order MDS theory.** Brakensiek, Dhar, Gopi and collaborators continue to map $\mathrm{MDS}(\ell)$, its field-size requirements, and its links to matroid/Schubert-calculus generic intersection conditions — the most promising route to a certifiable explicit construction.
@@ -98,6 +99,8 @@ Proven: random/generic evaluation sets over $q = O_\varepsilon(n)$ give list-dec
 - **Explicit folded/multiplicity codes.** Chen–Zhang, Srivastava, Tamo and others tighten list sizes to the exact generalized Singleton value; a partial transfer of these ideas back to unfolded RS is being attempted.
 - **Barriers for AG codes.** Brakensiek–Dhar–Gopi–Zhang's "no list-decoding friends" result shows AG codes need exponential alphabets to meet the bound exactly, isolating RS as special and refocusing effort on RS-specific tools.
 - **List recovery and soft decoding.** Extensions of the capacity results to list recovery (where each position gives a set of candidates) remain harder, with known separations.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chen et al. (2025) on *Explicit Folded Reed-Solomon and Multiplicity Codes Achieve Relaxed Generalized Singleton Bounds* ([DOI](https://doi.org/10.1145/3717823.3718114)); and Jeronimo et al. (2025) on *Explicit Codes Approaching Generalized Singleton Bound using Expanders* ([DOI](https://doi.org/10.1145/3717823.3718302)).
 
 ## 8. Future Work
 
@@ -109,22 +112,24 @@ Proven: random/generic evaluation sets over $q = O_\varepsilon(n)$ give list-dec
 
 ## 9. Key References
 
-- **[Foundational]** M. Sudan. *Decoding of Reed–Solomon Codes beyond the Error-Correction Bound.* Journal of Complexity, 13(1):180–193, 1997.
-- **[Foundational]** V. Guruswami and M. Sudan. *Improved Decoding of Reed–Solomon and Algebraic-Geometry Codes.* IEEE Transactions on Information Theory, 45(6):1757–1767, 1999.
-- **[Foundational]** V. Guruswami and A. Rudra. *Explicit Codes Achieving List Decoding Capacity: Error-Correction with Optimal Redundancy.* IEEE Transactions on Information Theory, 54(1):135–150, 2008.
-- **[Barrier]** E. Ben-Sasson, S. Kopparty, J. Radhakrishnan. *Subspace Polynomials and Limits to List Decoding of Reed–Solomon Codes.* IEEE Transactions on Information Theory, 56(1):113–120, 2010.
-- **[Hardness]** V. Guruswami and A. Vardy. *Maximum-Likelihood Decoding of Reed–Solomon Codes is NP-Hard.* IEEE Transactions on Information Theory, 51(7):2249–2256, 2005.
-- **[Hardness]** Q. Cheng and D. Wan. *On the List and Bounded Distance Decodability of Reed–Solomon Codes.* SIAM Journal on Computing, 37(1):195–209, 2007.
-- **[Key bound]** C. Shangguan and I. Tamo. *Combinatorial List-Decoding of Reed–Solomon Codes beyond the Johnson Radius.* Proc. STOC 2020, ACM, pp. 538–551.
-- **[SOTA]** J. Brakensiek, S. Gopi, V. Makam. *Generic Reed–Solomon Codes Achieve List-Decoding Capacity.* Proc. STOC 2023, ACM.
-- **[SOTA]** Z. Guo and Z. Zhang. *Randomly Punctured Reed–Solomon Codes Achieve List-Decoding Capacity over Linear-Sized Fields.* Proc. FOCS 2023, IEEE.
-- **[SOTA]** O. Alrabiah, V. Guruswami, R. Li. *Randomly Punctured Reed–Solomon Codes Achieve List-Decoding Capacity over Linear-Sized Fields.* Proc. FOCS 2024, IEEE. (Field size $O_\varepsilon(n)$.)
-- **[SOTA]** J. Brakensiek, M. Dhar, S. Gopi, Z. Zhang. *AG Codes Have No List-Decoding Friends: Approaching the Generalized Singleton Bound Requires Exponential Alphabets.* Proc. SODA 2024, SIAM.
-- **[Recent]** S. Srivastava. *Improved List Size for Folded Reed–Solomon Codes.* Proc. SODA 2025, SIAM.
+- **[Foundational]** M. Sudan. *Decoding of Reed–Solomon Codes beyond the Error-Correction Bound.* Journal of Complexity, 13(1):180–193, 1997. [DOI](https://doi.org/10.1006/jcom.1997.0439)
+- **[Foundational]** V. Guruswami and M. Sudan. *Improved Decoding of Reed–Solomon and Algebraic-Geometry Codes.* IEEE Transactions on Information Theory, 45(6):1757–1767, 1999. [DOI](https://doi.org/10.1109/18.782097)
+- **[Foundational]** V. Guruswami and A. Rudra. *Explicit Codes Achieving List Decoding Capacity: Error-Correction with Optimal Redundancy.* IEEE Transactions on Information Theory, 54(1):135–150, 2008. [DOI](https://doi.org/10.1109/tit.2007.911222)
+- **[Barrier]** E. Ben-Sasson, S. Kopparty, J. Radhakrishnan. *Subspace Polynomials and Limits to List Decoding of Reed–Solomon Codes.* IEEE Transactions on Information Theory, 56(1):113–120, 2010. [DOI](https://doi.org/10.1109/tit.2009.2034780)
+- **[Hardness]** V. Guruswami and A. Vardy. *Maximum-Likelihood Decoding of Reed–Solomon Codes is NP-Hard.* IEEE Transactions on Information Theory, 51(7):2249–2256, 2005. [DOI](https://doi.org/10.1109/tit.2005.850102)
+- **[Hardness]** Q. Cheng and D. Wan. *On the List and Bounded Distance Decodability of Reed–Solomon Codes.* SIAM Journal on Computing, 37(1):195–209, 2007. [DOI](https://doi.org/10.1137/s0097539705447335)
+- **[Key bound]** C. Shangguan and I. Tamo. *Combinatorial List-Decoding of Reed–Solomon Codes beyond the Johnson Radius.* Proc. STOC 2020, ACM, pp. 538–551. [DOI](https://doi.org/10.1145/3357713.3384295)
+- **[SOTA]** J. Brakensiek, S. Gopi, V. Makam. *Generic Reed–Solomon Codes Achieve List-Decoding Capacity.* Proc. STOC 2023, ACM. [DOI](https://doi.org/10.1145/3564246.3585128)
+- **[SOTA]** Z. Guo and Z. Zhang. *Randomly Punctured Reed–Solomon Codes Achieve List-Decoding Capacity over Linear-Sized Fields.* Proc. FOCS 2023, IEEE. [DOI](https://doi.org/10.1145/3618260.3649634)
+- **[SOTA]** O. Alrabiah, V. Guruswami, R. Li. *Randomly Punctured Reed–Solomon Codes Achieve List-Decoding Capacity over Linear-Sized Fields.* Proc. FOCS 2024, IEEE. (Field size $O_\varepsilon(n)$.). [DOI](https://doi.org/10.1145/3618260.3649634)
+- **[SOTA]** J. Brakensiek, M. Dhar, S. Gopi, Z. Zhang. *AG Codes Have No List-Decoding Friends: Approaching the Generalized Singleton Bound Requires Exponential Alphabets.* Proc. SODA 2024, SIAM. [DOI](https://doi.org/10.1137/1.9781611977912.55)
+- **[Recent]** S. Srivastava. *Improved List Size for Folded Reed–Solomon Codes.* Proc. SODA 2025, SIAM. [DOI](https://doi.org/10.1137/1.9781611978322.64)
 - **[Recent]** Y. Chen and Z. Zhang. *Explicit Folded Reed–Solomon and Multiplicity Codes Achieve Relaxed Generalized Singleton Bound.* Proc. STOC 2024, ACM.
-- **[Prior]** A. Rudra and M. Wootters. *Every List-Decodable Code for High Noise Has Abundant Near-Optimal Rate Puncturings.* Proc. STOC 2014, ACM.
-- **[Survey]** V. Guruswami. *Algorithmic Results in List Decoding.* Foundations and Trends in Theoretical Computer Science, 2(2):107–195, 2007.
+- **[Prior]** A. Rudra and M. Wootters. *Every List-Decodable Code for High Noise Has Abundant Near-Optimal Rate Puncturings.* Proc. STOC 2014, ACM. [DOI](https://doi.org/10.1145/2591796.2591797)
+- **[Survey]** V. Guruswami. *Algorithmic Results in List Decoding.* Foundations and Trends in Theoretical Computer Science, 2(2):107–195, 2007. [DOI](https://doi.org/10.1561/0400000007)
 - **[Book]** V. Guruswami, A. Rudra, M. Sudan. *Essential Coding Theory.* Draft textbook, 2019.
+- **[SOTA]** Yeyuan Chen, Zihan Zhang. *Explicit Folded Reed-Solomon and Multiplicity Codes Achieve Relaxed Generalized Singleton Bounds.* 2025. — [DOI](https://doi.org/10.1145/3717823.3718114)
+- **[SOTA]** Fernando Granha Jeronimo, Tushant Mittal, et al.. *Explicit Codes Approaching Generalized Singleton Bound using Expanders.* 2025. — [DOI](https://doi.org/10.1145/3717823.3718302)
 
 ## 10. Worked Example / Concrete Special Case
 

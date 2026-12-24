@@ -4,10 +4,11 @@ title: "Polignac's Conjecture"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Polignac's Conjecture
@@ -66,12 +67,14 @@ The leading constant $C_2 \approx 0.6601618$ is the traditional twin prime const
 
 The precise mathematical boundary lies between proving the existence of *some unspecified* bounded gap (currently $2k \le 246$) and proving the existence of a *specifically chosen* bounded gap (like $2$ or $4$, or all even integers). The barrier to fully resolving Polignac's conjecture is constructing a completely novel analytic mechanism capable of breaking the parity parity to explicitly detect $P_1-P_1$ pairs at a chosen distance $2k$, rather than relying on the pigeonhole principle over an admissible $m$-tuple of "prime-like" numbers.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - Optimization of the Maynard-Tao sieve weights, utilizing advanced variational calculus, to compress the unconditional bound below 246.
 - Intensive study of the error terms in the Prime Number Theorem for arithmetic progressions to push the level of distribution $\theta$ as close to 1 as possible.
 - Investigating the structure of Dirichlet $L$-functions and the potential existence of Siegel zeros (Landau-Siegel zeros). Paradoxically, due to the Deuring-Heilbronn phenomenon, the existence of a Siegel zero would actually force the Twin Prime Conjecture to be true.
 - Generalizations to function fields (e.g., polynomials over finite fields $\mathbb{F}_q[t]$), where the Riemann Hypothesis analogue is resolved, offering a sandbox for testing variations of sieve weights. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Msliki et al. (2026) on *The conjectures behind the wavesGoldbach's crossing diagonals, prime pairs, the smaller factor and the cells of k on themodulo-30 wheel* ([DOI](https://doi.org/10.5281/zenodo.23643685)); and 张 (2026) on *Spiraling Generation of Primes: Inner Product Deformation Spectral Theory* ([DOI](https://doi.org/10.5281/zenodo.21847087)).
 
 ## 8. Future Work
 
@@ -83,10 +86,12 @@ The precise mathematical boundary lies between proving the existence of *some un
 
 - **[Foundational]** A. de Polignac. *Recherches nouvelles sur les nombres premiers.* Comptes Rendus des Séances de l'Académie des Sciences, 1849.
 - **[Foundational]** G. H. Hardy and J. E. Littlewood. *Some problems of 'Partitio numerorum'; III: On the expression of a number as a sum of primes.* Acta Mathematica, 1923. [DOI](https://doi.org/10.1007/bf02403921)
-- **[SOTA / Recent]** Y. Zhang. *Bounded gaps between primes.* Annals of Mathematics, 2014.
+- **[SOTA / Recent]** Y. Zhang. *Bounded gaps between primes.* Annals of Mathematics, 2014. [DOI](https://doi.org/10.4007/annals.2014.179.3.7)
 - **[SOTA / Recent]** J. Maynard. *Small gaps between primes.* Annals of Mathematics, 2015. [DOI](https://doi.org/10.4007/annals.2015.181.1.7)
 - **[SOTA / Recent]** D. H. J. Polymath. *Variants of the Selberg sieve, and bounded intervals containing many primes.* Research in the Mathematical Sciences, 2014. [DOI](https://doi.org/10.1186/s40687-014-0012-7)
 - **[Survey]** A. Granville. *Primes in intervals of bounded length.* Bulletin of the American Mathematical Society, 2015. [DOI](https://doi.org/10.1090/s0273-0979-2015-01480-1)
+- **[SOTA]** Modhar Mohammed Torki Msliki, Fawaz Modhar Maliki, Muhanad Mohammed Haikal. *The conjectures behind the wavesGoldbach's crossing diagonals, prime pairs, the smaller factor and the cells of k on themodulo-30 wheel.* 2026. — [DOI](https://doi.org/10.5281/zenodo.23643685)
+- **[SOTA]** 智明 张. *Spiraling Generation of Primes: Inner Product Deformation Spectral Theory.* 2026. — [DOI](https://doi.org/10.5281/zenodo.21847087)
 
 ## 10. Worked Example / Concrete Special Case
 

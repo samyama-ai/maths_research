@@ -4,10 +4,11 @@ title: "Borwein Conjecture"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Borwein Conjecture
@@ -88,12 +89,14 @@ The first conjecture is closed. The open boundary is:
 2. **From modulus 3 to modulus 5.** With four factors per block the dissection has five components; the analogue of the "dominant saddle" argument must simultaneously separate five residue classes whose leading asymptotics differ only at exponentially small order.
 3. **From special cases to Bressoud's family.** Warnaar's transforms prove positivity for parameters where a Bailey-type chain closes. There is no known chain reaching $(\alpha,\beta,K) = (1/3,1/3,3)$-type parameters in general, so proving the full generalized conjecture needs either a new positivity-preserving operator or an analytic proof uniform in $(\alpha,\beta,K)$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Vienna (Krattenthaler and collaborators) and Wuhan (Chen Wang).** Extension of the analytic method to the second and third conjectures, and to Bressoud-type parameters; preprints in this line should be checked against the published record. `*(frontier — verify)*`
 - **Brisbane (Warnaar) and Florida (Berkovich).** Algebraic route: new positivity-preserving transformations on $q$-binomial and $q$-trinomial coefficients, Bailey lattices, and connections to characters of $\widehat{\mathfrak{sl}}_2$ coset models.
 - **Experimental mathematics.** Large-scale coefficient computation (modular arithmetic plus FFT-based polynomial multiplication) to test the second/third conjectures far beyond earlier ranges and to look for near-violations that would sharpen the analytic thresholds.
 - **Cylindric partitions / vertex-operator viewpoint.** Attempts to realize $A_n,B_n,C_n$ as principally specialized characters, which would give non-negativity for free.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bérkovich et al. (2025) on *Extension of Bressoud’s generalization of Borwein’s conjecture and some exact results* ([DOI](https://doi.org/10.1007/s11139-025-01063-0)); and Andrews et al. (2025) on *Certain positive q-series and inequalities for two-color partitions* ([DOI](https://doi.org/10.1007/s40065-025-00567-3)).
 
 ## 8. Future Work
 
@@ -113,6 +116,8 @@ The first conjecture is closed. The open boundary is:
 - **[SOTA / Algebraic]** S. O. Warnaar. *The generalized Borwein conjecture. II. Refined q-trinomial coefficients.* Discrete Mathematics **272** (2003), 215–258. [DOI](https://doi.org/10.1016/s0012-365x(03)00047-5)
 - **[SOTA / Algebraic]** A. Berkovich, S. O. Warnaar. *Positivity preserving transformations for q-binomial coefficients.* Transactions of the American Mathematical Society **357** (2005), 2291–2351. [DOI](https://doi.org/10.1090/s0002-9947-04-03680-3)
 - **[SOTA / Recent]** C. Wang. *An analytic proof of the Borwein conjecture.* Advances in Mathematics **394** (2022), Paper 108028 (arXiv:1901.10886). [DOI](https://doi.org/10.1016/j.aim.2021.108028)
+- **[SOTA]** Alexander Bérkovich, Aritram Dhar. *Extension of Bressoud’s generalization of Borwein’s conjecture and some exact results.* 2025. — [DOI](https://doi.org/10.1007/s11139-025-01063-0)
+- **[SOTA]** George E. Andrews, Mohamed El Bachraoui. *Certain positive q-series and inequalities for two-color partitions.* 2025. — [DOI](https://doi.org/10.1007/s40065-025-00567-3)
 
 ## 10. Worked Example / Concrete Special Case
 

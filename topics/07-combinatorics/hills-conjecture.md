@@ -4,10 +4,11 @@ title: "Hill's Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hill's Conjecture
@@ -90,13 +91,15 @@ Conjectured: equality for *all* $n$ and *all* good drawings.
 
 The precise barrier: every known exact proof either (a) enumerates drawings, which fails past $n \approx 13$, or (b) assumes a *shelling order* — a sequence of vertices whose removal leaves each remaining vertex "on the outside" of the residual drawing. The missing step is a proof that an arbitrary good drawing of $K_n$ either admits enough shellability to run the induction, or else carries a compensating surplus of crossings. Closing the residual $1.5\%$ asymptotic gap is a second, independent gap: it requires a lower-bound certificate on 4-set crossing densities that is not a finite-level flag-algebra sum-of-squares.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Extending shellability.** The Ábrego–Fernández-Merchant school (CSU Northridge), with Aichholzer (TU Graz), Richter (Waterloo), Salazar (UASLP) and Mutzel (Bonn), continues to enlarge the drawing classes for which $Z(n)$ is provable — seq-shellable and "$k$-edge"-based generalizations. The stated target is a dichotomy covering all good drawings.
 - **$k$-edge and generalized-configuration methods.** Lower bounds via the number of $(\le k)$-edges convert Hill's conjecture into an extremal question about halving-line-like quantities in pseudo-configurations; this is the technique that resolved the 2-page case.
 - **Flag algebras at higher levels.** Lidický (Iowa State) and collaborators continue to push semidefinite relaxations; incremental improvements past $0.985$ are reported but the exact value $1$ appears unreachable by this route alone. *(frontier — verify)*
 - **Computer search for $n = 13$.** SAT/ILP encodings of realizable rotation systems aimed at deciding whether $\mathrm{cr}(K_{13}) = 225$ remain active; no verified resolution has been published. *(frontier — verify)*
 - **Related surfaces.** Crossing numbers of $K_n$ on the torus and projective plane, and the "convex/pseudolinear" variants, are studied as sources of transferable structure.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Felsner (2026) on *Antipodal Pairs and Crossing Numbers* ([DOI](https://doi.org/10.4230/lipics.gd.2026.22)); and Löffler et al. (2026) on *LIPIcs, Volume 396, GD 2026, Complete Volume* ([DOI](https://doi.org/10.4230/lipics.gd.2026)).
 
 ## 8. Future Work
 
@@ -114,14 +117,16 @@ The precise barrier: every known exact proof either (a) enumerates drawings, whi
 - **[Foundational]** D. J. Kleitman. *A note on the parity of the number of crossings of a graph.* Journal of Combinatorial Theory, Series B 21 (1976), 88–89.
 - **[Exact values]** S. Pan, R. B. Richter. *The crossing number of $K_{11}$ is 100.* Journal of Graph Theory 56 (2007), 128–134.
 - **[SOTA]** B. M. Ábrego, O. Aichholzer, S. Fernández-Merchant, P. Ramos, G. Salazar. *The 2-page crossing number of $K_n$.* Discrete & Computational Geometry 49 (2013), 747–777.
-- **[SOTA]** B. M. Ábrego, O. Aichholzer, S. Fernández-Merchant, P. Ramos, G. Salazar. *Shellable drawings and the cylindrical crossing number of $K_n$.* Discrete & Computational Geometry 52 (2014), 743–753.
-- **[SOTA]** B. M. Ábrego, O. Aichholzer, S. Fernández-Merchant, D. McQuillan, B. Mohar, P. Mutzel, P. Ramos, R. B. Richter, G. Salazar. *Bishellable drawings of $K_n$.* SIAM Journal on Discrete Mathematics 32 (2018), 2482–2492.
+- **[SOTA]** B. M. Ábrego, O. Aichholzer, S. Fernández-Merchant, P. Ramos, G. Salazar. *Shellable drawings and the cylindrical crossing number of $K_n$.* Discrete & Computational Geometry 52 (2014), 743–753. [DOI](https://doi.org/10.1007/s00454-014-9635-0)
+- **[SOTA]** B. M. Ábrego, O. Aichholzer, S. Fernández-Merchant, D. McQuillan, B. Mohar, P. Mutzel, P. Ramos, R. B. Richter, G. Salazar. *Bishellable drawings of $K_n$.* SIAM Journal on Discrete Mathematics 32 (2018), 2482–2492. [DOI](https://doi.org/10.1137/17m1147974)
 - **[SOTA / Recent]** J. Balogh, B. Lidický, G. Salazar. *Closing in on Hill's conjecture.* SIAM Journal on Discrete Mathematics 33 (2019), 1261–1276.
 - **[SOTA]** E. de Klerk, J. Maharry, D. V. Pasechnik, R. B. Richter, G. Salazar. *Improved bounds for the crossing numbers of $K_{m,n}$ and $K_n$.* SIAM Journal on Discrete Mathematics 20 (2006), 189–202.
 - **[SOTA]** D. McQuillan, S. Pan, R. B. Richter. *On the crossing number of $K_{13}$.* Journal of Combinatorial Theory, Series B 115 (2015), 224–235.
-- **[Survey]** L. Beineke, R. Wilson. *The early history of the brick factory problem.* The Mathematical Intelligencer 32 (2010), 41–48.
-- **[Survey]** M. Schaefer. *Crossing Numbers of Graphs.* CRC Press, 2018.
-- **[Related]** P. Mutzel, L. Oettershagen. *The crossing number of seq-shellable drawings of complete graphs.* IWOCA 2018, Lecture Notes in Computer Science 10979, Springer, 2018, 273–284.
+- **[Survey]** L. Beineke, R. Wilson. *The early history of the brick factory problem.* The Mathematical Intelligencer 32 (2010), 41–48. [DOI](https://doi.org/10.1007/s00283-009-9120-4)
+- **[Survey]** M. Schaefer. *Crossing Numbers of Graphs.* CRC Press, 2018. [DOI](https://doi.org/10.1201/9781315152394)
+- **[Related]** P. Mutzel, L. Oettershagen. *The crossing number of seq-shellable drawings of complete graphs.* IWOCA 2018, Lecture Notes in Computer Science 10979, Springer, 2018, 273–284. [DOI](https://doi.org/10.1007/978-3-319-94667-2_23)
+- **[SOTA]** Stefan Felsner. *Antipodal Pairs and Crossing Numbers.* 2026. — [DOI](https://doi.org/10.4230/lipics.gd.2026.22)
+- **[SOTA]** Maarten Löffler, Silvia Miksch. *LIPIcs, Volume 396, GD 2026, Complete Volume.* 2026. — [DOI](https://doi.org/10.4230/lipics.gd.2026)
 
 ## 10. Worked Example / Concrete Special Case
 

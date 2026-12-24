@@ -4,10 +4,11 @@ title: "Erdős Intersection Pattern Problem"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Erdős Intersection Pattern Problem
@@ -95,13 +96,15 @@ Two boundaries separate Section 4 from Section 1.
 
 Crossing (2) requires a concentration inequality on $\binom{[n]}{k}$ with sharp dependence on the intersection parameter; crossing (1) requires a stability theory valid when the extremal object is a design rather than a junta.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Global hypercontractivity school** (Keevash, Lifshitz, Long, Minzer; Oxford / HUJI / Bristol / Technion). Their JAMS-published framework replaces the requirement "$f$ has small influences" with "$f$ is global", yielding forbidden-intersection theorems for sparse families and for $[m]^n$. Work continues on pushing $\epsilon(\eta)$ to $\mathrm{poly}(\eta)$. *(frontier — verify)*
 - **Junta / stability programme** (Ellis, Keller, Lifshitz). Recent efforts aim to replace $n_0(k,\ell)$ in Frankl–Füredi by an explicit linear bound $n \ge C(\ell)\,k$. *(frontier — verify)*
 - **Spectral and Terwilliger-algebra approaches** to $L$-avoiding sets in $J(n,k)$, seeking semidefinite-programming bounds that beat the ratio bound for $\ell \ge 1$.
 - **Design-theoretic constructions** post-Keevash's existence theorem, used to build large $\{\ell\}$-avoiding families in the range $k \le 2\ell+1$.
 - **Applications feedback loop:** sharper Frankl–Rödl bounds directly improve chromatic numbers of Borsuk-type graphs and lower bounds in communication complexity, keeping the problem active outside pure extremal set theory.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kupavskii et al. (2024) on *Spread approximations for forbidden intersections problems* ([DOI](https://doi.org/10.1016/j.aim.2024.109653)); and Ellis et al. (2024) on *Stability for the complete intersection theorem, and the forbidden intersection problem of Erdős and Sós* ([DOI](https://doi.org/10.4171/jems/1441)).
 
 ## 8. Future Work
 
@@ -113,22 +116,24 @@ Crossing (2) requires a concentration inequality on $\binom{[n]}{k}$ with sharp 
 
 ## 9. Key References
 
-- **[Foundational]** P. Erdős, C. Ko, R. Rado. *Intersection theorems for systems of finite sets.* Quarterly Journal of Mathematics (Oxford), Ser. 2, 12 (1961), 313–320.
+- **[Foundational]** P. Erdős, C. Ko, R. Rado. *Intersection theorems for systems of finite sets.* Quarterly Journal of Mathematics (Oxford), Ser. 2, 12 (1961), 313–320. [DOI](https://doi.org/10.1093/qmath/12.1.313)
 - **[Foundational]** D. K. Ray-Chaudhuri, R. M. Wilson. *On $t$-designs.* Osaka Journal of Mathematics 12 (1975), 737–744.
-- **[Foundational]** P. Frankl, R. M. Wilson. *Intersection theorems with geometric consequences.* Combinatorica 1 (1981), 357–368.
+- **[Foundational]** P. Frankl, R. M. Wilson. *Intersection theorems with geometric consequences.* Combinatorica 1 (1981), 357–368. [DOI](https://doi.org/10.1007/bf02579457)
 - **[Foundational]** M. Deza, P. Frankl. *Every large set of equidistant $(0,+1,-1)$-vectors forms a sunflower.* Combinatorica 1 (1981), 225–231.
-- **[Foundational]** P. Frankl, Z. Füredi. *Forbidding just one intersection.* Journal of Combinatorial Theory, Series A 39 (1985), 160–176.
-- **[Foundational]** P. Frankl, V. Rödl. *Forbidden intersections.* Transactions of the American Mathematical Society 300 (1987), 259–286.
-- **[Method]** N. Alon, L. Babai, H. Suzuki. *Multilinear polynomials and Frankl–Ray-Chaudhuri–Wilson type intersection theorems.* Journal of Combinatorial Theory, Series A 58 (1991), 165–180.
+- **[Foundational]** P. Frankl, Z. Füredi. *Forbidding just one intersection.* Journal of Combinatorial Theory, Series A 39 (1985), 160–176. [DOI](https://doi.org/10.1016/0097-3165(85)90035-4)
+- **[Foundational]** P. Frankl, V. Rödl. *Forbidden intersections.* Transactions of the American Mathematical Society 300 (1987), 259–286. [DOI](https://doi.org/10.1090/s0002-9947-1987-0871675-6)
+- **[Method]** N. Alon, L. Babai, H. Suzuki. *Multilinear polynomials and Frankl–Ray-Chaudhuri–Wilson type intersection theorems.* Journal of Combinatorial Theory, Series A 58 (1991), 165–180. [DOI](https://doi.org/10.1016/0097-3165(91)90058-o)
 - **[Application]** J. Kahn, G. Kalai. *A counterexample to Borsuk's conjecture.* Bulletin of the American Mathematical Society 29 (1993), 60–62.
-- **[Exact theory]** R. Ahlswede, L. H. Khachatrian. *The complete intersection theorem for systems of finite sets.* European Journal of Combinatorics 18 (1997), 125–136.
-- **[Method]** I. Dinur, E. Friedgut. *Intersecting families are essentially contained in juntas.* Combinatorics, Probability and Computing 18 (2009), 107–122.
+- **[Exact theory]** R. Ahlswede, L. H. Khachatrian. *The complete intersection theorem for systems of finite sets.* European Journal of Combinatorics 18 (1997), 125–136. [DOI](https://doi.org/10.1006/eujc.1995.0092)
+- **[Method]** I. Dinur, E. Friedgut. *Intersecting families are essentially contained in juntas.* Combinatorics, Probability and Computing 18 (2009), 107–122. [DOI](https://doi.org/10.1017/s0963548308009309)
 - **[SOTA]** P. Keevash, E. Long. *Frankl–Rödl type theorems for codes and permutations.* Transactions of the American Mathematical Society 369 (2017), 1147–1162.
 - **[SOTA]** D. Ellis, N. Keller, N. Lifshitz. *Stability versions of Erdős–Ko–Rado type theorems via isoperimetry.* Journal of the European Mathematical Society 21 (2019), 3857–3902.
 - **[SOTA]** N. Keller, N. Lifshitz. *The junta method for hypergraphs and the Erdős–Chvátal simplex conjecture.* Advances in Mathematics 392 (2021), 107991.
-- **[SOTA]** P. Keevash, N. Lifshitz, E. Long, D. Minzer. *Hypercontractivity for global functions and sharp thresholds.* Journal of the American Mathematical Society 37 (2024), 245–279.
-- **[Survey/Book]** P. Frankl, N. Tokushige. *Extremal Problems for Finite Sets.* Student Mathematical Library 86, American Mathematical Society, 2018.
+- **[SOTA]** P. Keevash, N. Lifshitz, E. Long, D. Minzer. *Hypercontractivity for global functions and sharp thresholds.* Journal of the American Mathematical Society 37 (2024), 245–279. [DOI](https://doi.org/10.1090/jams/1027)
+- **[Survey/Book]** P. Frankl, N. Tokushige. *Extremal Problems for Finite Sets.* Student Mathematical Library 86, American Mathematical Society, 2018. [DOI](https://doi.org/10.1090/stml/086)
 - **[Survey]** M. Deza, P. Frankl. *The Erdős–Ko–Rado theorem — 22 years later.* SIAM Journal on Algebraic and Discrete Methods 4 (1983), 419–431.
+- **[SOTA]** Andrey Borisovich Kupavskii, Dmitrii Zakharov. *Spread approximations for forbidden intersections problems.* 2024. — [DOI](https://doi.org/10.1016/j.aim.2024.109653)
+- **[SOTA]** David Ellis, Nathan Keller, Noam Lifshitz. *Stability for the complete intersection theorem, and the forbidden intersection problem of Erdős and Sós.* 2024. — [DOI](https://doi.org/10.4171/jems/1441)
 
 ## 10. Worked Example / Concrete Special Case
 

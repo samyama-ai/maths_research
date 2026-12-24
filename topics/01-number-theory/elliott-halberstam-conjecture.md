@@ -4,10 +4,11 @@ title: "Elliott-Halberstam Conjecture"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Elliott-Halberstam Conjecture
@@ -86,13 +87,15 @@ The exact boundary separating what is unconditionally proven from the general st
 
 While Zhang crossed the $1/2$ barrier, he explicitly avoided the hardest parts of the Type-III sums by restricting to smooth moduli (where the factorizations allow for alternative combinatorial rearrangements). The gap that must be crossed is proving the necessary bounds for bilinear forms over finite fields or bounding short character sums without relying on the prime factorization structure of the modulus $q$. Crossing this gap for general moduli would immediately imply a host of results regarding primes, particularly bounded gaps of width 16 or 6.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Active research in analytic number theory aims to extend the smooth moduli results and bypass the strict $1/2$ barrier by importing tools from algebraic geometry and automorphic forms.
 
 - **Multidimensional Kloosterman Sums:** Generalizations of the Weil bound and Deligne's work on the Riemann Hypothesis over finite fields to higher-dimensional algebraic varieties are being explored to directly attack the Type-III sums.
 - **Automorphic Methods:** Using the spectral theory of automorphic forms (following the work of Iwaniec, Friedlander, and Kowalski) to understand the distribution of error terms on average.
 - **Polymath and Collaborative Sieve Enhancements:** Building upon the multi-dimensional sieve introduced by Maynard to extract smaller gap bounds, researchers are probing whether a slight strengthening of the sieve can simulate the effect of EH($\vartheta > 1/2$) unconditionally.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Pascadi (2025) on *Smooth numbers in arithmetic progressions to large moduli* ([DOI](https://doi.org/10.1112/s0010437x2500747x)); and Stadlmann (2025) on *On primes in arithmetic progressions and bounded gaps between many primes* ([DOI](https://doi.org/10.1016/j.aim.2025.110190)).
 
 ## 8. Future Work
 
@@ -104,11 +107,13 @@ Leading mathematicians suggest the following pathways:
 ## 9. Key References
 
 - **[Foundational]** Elliott, P. D. T. A., and Halberstam, H. *A Conjecture in Prime Number Theory*. Symposia Mathematica, Vol. 4 INDAM, Rome, pp. 59-72, 1968.
-- **[Foundational]** Bombieri, E. *On the large sieve*. Mathematika, 12(2): 201–225, 1965.
+- **[Foundational]** Bombieri, E. *On the large sieve*. Mathematika, 12(2): 201–225, 1965. [DOI](https://doi.org/10.1112/s0025579300005313)
 - **[Foundational]** Friedlander, J., and Granville, A. *Limitations to the equi-distribution of primes I*. Annals of Mathematics, 129(2): 363-382, 1989. [DOI](https://doi.org/10.2307/1971450)
-- **[SOTA / Recent]** Zhang, Y. *Bounded gaps between primes*. Annals of Mathematics, 179(3): 1121-1174, 2014.
+- **[SOTA / Recent]** Zhang, Y. *Bounded gaps between primes*. Annals of Mathematics, 179(3): 1121-1174, 2014. [DOI](https://doi.org/10.4007/annals.2014.179.3.7)
 - **[SOTA / Recent]** Maynard, J. *Small gaps between primes*. Annals of Mathematics, 181(1): 383-413, 2015. [DOI](https://doi.org/10.4007/annals.2015.181.1.7)
 - **[Survey]** Granville, A. *Primes in intervals of bounded length*. Bulletin of the American Mathematical Society, 52(2): 171-222, 2015. [DOI](https://doi.org/10.1090/s0273-0979-2015-01480-1)
+- **[SOTA]** Alexandru Pascadi. *Smooth numbers in arithmetic progressions to large moduli.* 2025. — [DOI](https://doi.org/10.1112/s0010437x2500747x)
+- **[SOTA]** Julia Stadlmann. *On primes in arithmetic progressions and bounded gaps between many primes.* 2025. — [DOI](https://doi.org/10.1016/j.aim.2025.110190)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "List Coloring Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # List Coloring Conjecture
@@ -110,19 +111,19 @@ Crossing the gap means producing, for an arbitrary $G$ with a fixed proper $\chi
 
 - **[Foundational]** V. G. Vizing. *Vertex colorings with given colors* (Russian). Metody Diskret. Analiz. 29 (1976), 3–10.
 - **[Foundational]** P. Erdős, A. L. Rubin, H. Taylor. *Choosability in graphs.* Congressus Numerantium 26 (1979), 125–157.
-- **[Foundational]** N. Alon, M. Tarsi. *Colorings and orientations of graphs.* Combinatorica 12 (1992), 125–134.
+- **[Foundational]** N. Alon, M. Tarsi. *Colorings and orientations of graphs.* Combinatorica 12 (1992), 125–134. [DOI](https://doi.org/10.1007/bf01204715)
 - **[Breakthrough]** F. Galvin. *The list chromatic index of a bipartite multigraph.* Journal of Combinatorial Theory, Series B 63 (1995), 153–158.
-- **[Breakthrough]** J. Kahn. *Asymptotically good list-colorings.* Journal of Combinatorial Theory, Series A 73 (1996), 1–59.
-- **[SOTA]** O. V. Borodin, A. V. Kostochka, D. R. Woodall. *List edge and list total colourings of multigraphs.* Journal of Combinatorial Theory, Series B 71 (1997), 184–204.
-- **[SOTA]** R. Häggkvist, J. Janssen. *New bounds on the list-chromatic index of the complete graph and other simple graphs.* Combinatorics, Probability and Computing 6 (1997), 295–313.
+- **[Breakthrough]** J. Kahn. *Asymptotically good list-colorings.* Journal of Combinatorial Theory, Series A 73 (1996), 1–59. [DOI](https://doi.org/10.1006/jcta.1996.0001)
+- **[SOTA]** O. V. Borodin, A. V. Kostochka, D. R. Woodall. *List edge and list total colourings of multigraphs.* Journal of Combinatorial Theory, Series B 71 (1997), 184–204. [DOI](https://doi.org/10.1006/jctb.1997.1780)
+- **[SOTA]** R. Häggkvist, J. Janssen. *New bounds on the list-chromatic index of the complete graph and other simple graphs.* Combinatorics, Probability and Computing 6 (1997), 295–313. [DOI](https://doi.org/10.1017/s0963548397002927)
 - **[SOTA]** M. Molloy, B. Reed. *Near-optimal list colourings.* Random Structures & Algorithms 17 (2000), 376–402.
-- **[SOTA]** U. Schauz. *Proof of the list edge coloring conjecture for complete graphs of prime degree.* Electronic Journal of Combinatorics 21(3) (2014), \#P3.43.
+- **[SOTA]** U. Schauz. *Proof of the list edge coloring conjecture for complete graphs of prime degree.* Electronic Journal of Combinatorics 21(3) (2014), \#P3.43. [DOI](https://doi.org/10.37236/4084)
 - **[Recent]** M. Bonamy. *Planar graphs with maximum degree $\Delta \ge 8$ are $(\Delta+1)$-edge-choosable.* SIAM Journal on Discrete Mathematics 29(3) (2015), 1735–1763.
 - **[Special classes]** M. N. Ellingham, L. Goddyn. *List edge colourings of some 1-factorizable multigraphs.* Combinatorica 16 (1996), 343–352.
 - **[Special classes]** M. Juvan, B. Mohar, R. Škrekovski. *Graphs of degree 4 are 5-edge-choosable.* Journal of Graph Theory 32 (1999), 250–264.
-- **[Survey]** D. R. Woodall. *List colourings of graphs.* In: Surveys in Combinatorics 2001, LMS Lecture Note Series 288, Cambridge University Press, 269–301.
-- **[Book]** T. R. Jensen, B. Toft. *Graph Coloring Problems.* Wiley, 1995 (Problem 12.20).
-- **[Book]** M. Molloy, B. Reed. *Graph Colouring and the Probabilistic Method.* Springer, 2002.
+- **[Survey]** D. R. Woodall. *List colourings of graphs.* In: Surveys in Combinatorics 2001, LMS Lecture Note Series 288, Cambridge University Press, 269–301. [DOI](https://doi.org/10.1017/cbo9780511721328.012)
+- **[Book]** T. R. Jensen, B. Toft. *Graph Coloring Problems.* Wiley, 1995 (Problem 12.20). [DOI](https://doi.org/10.1002/9781118032497)
+- **[Book]** M. Molloy, B. Reed. *Graph Colouring and the Probabilistic Method.* Springer, 2002. [DOI](https://doi.org/10.1007/978-3-642-04016-0)
 
 ## 10. Worked Example / Concrete Special Case
 

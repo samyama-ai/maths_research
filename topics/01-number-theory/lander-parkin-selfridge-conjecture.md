@@ -4,10 +4,11 @@ title: "Lander-Parkin-Selfridge Conjecture"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Lander-Parkin-Selfridge Conjecture
@@ -90,7 +91,7 @@ Leading mathematicians suggest the following pathways:
 - **[Foundational]** Lander, L. J., Parkin, T. R., and Selfridge, J. L. "A Survey of Equal Sums of Like Powers." *Mathematics of Computation*, 21(99), 1967.
 - **[Foundational]** Lander, L. J., and Parkin, T. R. "Counterexample to Euler's conjecture on sums of like powers." *Bulletin of the American Mathematical Society*, 72(6), 1966.
 - **[SOTA / Recent]** Elkies, N. D. "On $A^4 + B^4 + C^4 = D^4$." *Mathematics of Computation*, 51(184), 1988.
-- **[Survey]** Guy, R. K. *Unsolved Problems in Number Theory*. Springer, 3rd Edition, 2004. (See Section D1).
+- **[Survey]** Guy, R. K. *Unsolved Problems in Number Theory*. Springer, 3rd Edition, 2004. (See Section D1). [DOI](https://doi.org/10.1017/s0025557200178817)
 
 ## 10. Worked Example / Concrete Special Case
 

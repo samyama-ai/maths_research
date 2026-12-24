@@ -4,10 +4,11 @@ title: "Lang-Trotter Conjecture"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Lang-Trotter Conjecture
@@ -85,7 +86,7 @@ Leading researchers suggest three primary pathways:
 
 - **[Foundational]** S. Lang and H. Trotter. *Frobenius distributions in $\operatorname{GL}_2$-extensions*. Lecture Notes in Mathematics, Vol. 504, Springer-Verlag, 1976.
 - **[SOTA / Recent]** C. Daw and G. Papas. *Lang-Trotter phenomena and unlikely intersections*. arXiv:2605.00759, 2026.
-- **[Survey]** C. David and F. Pappalardi. *Average Frobenius distributions of elliptic curves*. International Mathematics Research Notices (IMRN), Vol. 1999, No. 4, 1999.
+- **[Survey]** C. David and F. Pappalardi. *Average Frobenius distributions of elliptic curves*. International Mathematics Research Notices (IMRN), Vol. 1999, No. 4, 1999. [DOI](https://doi.org/10.1155/s1073792899000082)
 
 ## 10. Worked Example / Concrete Special Case
 

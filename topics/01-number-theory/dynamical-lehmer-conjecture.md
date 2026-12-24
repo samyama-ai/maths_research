@@ -4,10 +4,11 @@ title: "Northcott and Lehmer Problems for Dynamical Heights"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Northcott and Lehmer Problems for Dynamical Heights
@@ -87,13 +88,15 @@ Conjectured: $C(\varphi)/D$ for *all* $\varphi$, in particular for every everywh
 
 The gap is a single structural step: producing, for a map with no bad place, a *global* arithmetic obstruction to a full Galois orbit clustering near the Julia set at every place simultaneously. For $z^d$ this obstruction is Frobenius; the missing object is its dynamical replacement — a functorial congruence relating $\varphi$ mod $\mathfrak{p}$ to the Frobenius action on the orbit, strong enough to force $\ge cD/\log D$ conjugates off the unit circle. Closing the gap for Lattès maps alone would already resolve the elliptic Lehmer conjecture in the non-CM case, itself open since Masser (1989).
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Berkovich potential theory.** Groups around Baker, Rumely, Favre, Rivera-Letelier and Fili pursue quantitative energy/mutual-energy estimates on $\mathsf{P}^{1,\mathrm{an}}_{\mathbb{C}_v}$; the aim is an effective equidistribution theorem with $O(D^{-1})$ discrepancy. *(frontier — verify)*
 - **$abc$-conditional routes.** Looper's programme derives uniform lower bounds on $\hat h_\varphi$ for polynomials from $abc$ plus a "gap principle" for critical orbits; this also implies uniform boundedness of preperiodic points in families. Active at Cambridge/Brown.
 - **Northcott numbers on infinite extensions.** Pazuki, Technau, Widmer, Pottmeyer and Checcoli–Fehm compute or bound $\mathcal{N}(L)$ for the Weil height on $\mathbb{Q}^{(d)}$, totally $p$-adic fields, and fields of bounded local degree; the dynamical analogue $\mathcal{N}_\varphi(L)$ for $z^d+c$ and Lattès maps is being developed. *(frontier — verify)*
 - **Unlikely intersections.** Baker–DeMarco, DeMarco–Krieger–Ye and Ghioca–Tucker–Zhang techniques yield rigidity statements for simultaneously small height; these feed height-gap conjectures adjacent to Lehmer.
 - **$p$-adic / Berkovich dynamical Dobrowolski.** Attempts to replace Frobenius by good-reduction dynamics on the residue tree, exploiting that $\varphi$ mod $\mathfrak p$ has $O(\mathfrak{p}^n)$-many periodic points. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Gauthier et al. (2025) on *The geometric dynamical Northcott and Bogomolov properties* ([DOI](https://doi.org/10.24033/asens.2605)); and Yuan et al. (2025) on *Adelic Line Bundles on Quasi-Projective Varieties* ([DOI](https://doi.org/10.2307/jj.31510370)).
 
 ## 8. Future Work
 
@@ -105,23 +108,25 @@ The gap is a single structural step: producing, for a map with no bad place, a *
 
 ## 9. Key References
 
-- **[Foundational]** D. H. Lehmer. *Factorization of certain cyclotomic functions.* Annals of Mathematics 34 (1933), 461–479.
-- **[Foundational]** D. G. Northcott. *Periodic points on an algebraic variety.* Annals of Mathematics 51 (1950), 167–177.
+- **[Foundational]** D. H. Lehmer. *Factorization of certain cyclotomic functions.* Annals of Mathematics 34 (1933), 461–479. [DOI](https://doi.org/10.2307/1968172)
+- **[Foundational]** D. G. Northcott. *Periodic points on an algebraic variety.* Annals of Mathematics 51 (1950), 167–177. [DOI](https://doi.org/10.2307/1969504)
 - **[Foundational]** G. Call, J. H. Silverman. *Canonical heights on varieties with morphisms.* Compositio Mathematica 89 (1993), 163–205.
-- **[Foundational]** E. Dobrowolski. *On a question of Lehmer and the number of irreducible factors of a polynomial.* Acta Arithmetica 34 (1979), 391–401.
-- **[Foundational]** C. J. Smyth. *On the product of the conjugates outside the unit circle of an algebraic integer.* Bulletin of the LMS 3 (1971), 169–175.
-- **[SOTA]** M. Baker. *A lower bound for average values of dynamical Green's functions.* Mathematical Research Letters 13 (2006), 245–257.
-- **[SOTA]** M. Baker. *A finiteness theorem for canonical heights attached to rational maps over function fields.* Journal für die reine und angewandte Mathematik 626 (2009), 205–233.
-- **[SOTA]** R. Benedetto. *Heights and preperiodic points of polynomials over function fields.* International Mathematics Research Notices 2005, no. 62, 3855–3866.
-- **[SOTA]** P. Ingram. *Lower bounds on the canonical height associated to the morphism $\phi(z)=z^d+c$.* Monatshefte für Mathematik 157 (2009), 69–89.
-- **[SOTA]** N. R. Looper. *A lower bound on the canonical height for polynomials.* Mathematische Annalen 373 (2019), 1146–1163.
+- **[Foundational]** E. Dobrowolski. *On a question of Lehmer and the number of irreducible factors of a polynomial.* Acta Arithmetica 34 (1979), 391–401. [DOI](https://doi.org/10.4064/aa-34-4-391-401)
+- **[Foundational]** C. J. Smyth. *On the product of the conjugates outside the unit circle of an algebraic integer.* Bulletin of the LMS 3 (1971), 169–175. [DOI](https://doi.org/10.1112/blms/3.2.169)
+- **[SOTA]** M. Baker. *A lower bound for average values of dynamical Green's functions.* Mathematical Research Letters 13 (2006), 245–257. [DOI](https://doi.org/10.4310/mrl.2006.v13.n2.a6)
+- **[SOTA]** M. Baker. *A finiteness theorem for canonical heights attached to rational maps over function fields.* Journal für die reine und angewandte Mathematik 626 (2009), 205–233. [DOI](https://doi.org/10.1515/crelle.2009.008)
+- **[SOTA]** R. Benedetto. *Heights and preperiodic points of polynomials over function fields.* International Mathematics Research Notices 2005, no. 62, 3855–3866. [arXiv:math/0510444](https://arxiv.org/abs/math/0510444)
+- **[SOTA]** P. Ingram. *Lower bounds on the canonical height associated to the morphism $\phi(z)=z^d+c$.* Monatshefte für Mathematik 157 (2009), 69–89. [DOI](https://doi.org/10.1007/s00605-008-0018-6)
+- **[SOTA]** N. R. Looper. *A lower bound on the canonical height for polynomials.* Mathematische Annalen 373 (2019), 1146–1163. [DOI](https://doi.org/10.1007/s00208-018-1735-3)
 - **[SOTA]** E. Bombieri, U. Zannier. *A note on heights in certain infinite extensions of $\mathbb{Q}$.* Atti della Accademia Nazionale dei Lincei (Rend. Lincei Mat. Appl.) 12 (2001), 5–14.
-- **[SOTA]** M. Widmer. *On certain infinite extensions of the rationals with Northcott property.* Monatshefte für Mathematik 162 (2011), 341–353.
-- **[SOTA]** D. Masser. *Counting points of small height on elliptic curves.* Bulletin de la Société Mathématique de France 117 (1989), 247–265.
-- **[Survey]** J. H. Silverman. *The Arithmetic of Dynamical Systems.* Graduate Texts in Mathematics 241, Springer, 2007 (Conjecture 3.25).
-- **[Survey]** C. Smyth. *The Mahler measure of algebraic numbers: a survey.* In *Number Theory and Polynomials*, LMS Lecture Note Series 352, Cambridge University Press, 2008, 322–349.
-- **[Survey]** M. Baker, R. Rumely. *Potential Theory and Dynamics on the Berkovich Projective Line.* AMS Surveys and Monographs 159, 2010.
-- **[Computational]** M. Mossinghoff, G. Rhin, Q. Wu. *Minimal Mahler measures.* Experimental Mathematics 17 (2008), 451–458.
+- **[SOTA]** M. Widmer. *On certain infinite extensions of the rationals with Northcott property.* Monatshefte für Mathematik 162 (2011), 341–353. [DOI](https://doi.org/10.1007/s00605-009-0162-7)
+- **[SOTA]** D. Masser. *Counting points of small height on elliptic curves.* Bulletin de la Société Mathématique de France 117 (1989), 247–265. [DOI](https://doi.org/10.24033/bsmf.2120)
+- **[Survey]** J. H. Silverman. *The Arithmetic of Dynamical Systems.* Graduate Texts in Mathematics 241, Springer, 2007 (Conjecture 3.25). [DOI](https://doi.org/10.1007/978-0-387-69904-2)
+- **[Survey]** C. Smyth. *The Mahler measure of algebraic numbers: a survey.* In *Number Theory and Polynomials*, LMS Lecture Note Series 352, Cambridge University Press, 2008, 322–349. [DOI](https://doi.org/10.1017/cbo9780511721274.021)
+- **[Survey]** M. Baker, R. Rumely. *Potential Theory and Dynamics on the Berkovich Projective Line.* AMS Surveys and Monographs 159, 2010. [DOI](https://doi.org/10.1090/surv/159)
+- **[Computational]** M. Mossinghoff, G. Rhin, Q. Wu. *Minimal Mahler measures.* Experimental Mathematics 17 (2008), 451–458. [DOI](https://doi.org/10.1080/10586458.2008.10128872)
+- **[SOTA]** Thomas Gauthier, Gabriel Vigny. *The geometric dynamical Northcott and Bogomolov properties.* 2025. — [DOI](https://doi.org/10.24033/asens.2605)
+- **[SOTA]** Xinyi Yuan, Shou-Wu Zhang. *Adelic Line Bundles on Quasi-Projective Varieties.* 2025. — [DOI](https://doi.org/10.2307/jj.31510370)
 
 ## 10. Worked Example / Concrete Special Case
 

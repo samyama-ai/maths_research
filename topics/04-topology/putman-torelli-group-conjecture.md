@@ -4,10 +4,11 @@ title: "Putman Torelli Group Conjecture"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Putman Torelli Group Conjecture
@@ -91,7 +92,7 @@ The precise barrier is the passage from **relative** finiteness (finitely genera
 $$E_2^{p,q} = H_p\big(\mathrm{Sp}_{2g}(\mathbb{Z});\, H_q(\mathcal{I}_g;\mathbb{Q})\big) \Longrightarrow H_{p+q}(\mathrm{Mod}(\Sigma_g);\mathbb{Q}).$$
 The right-hand side is known (Madsen–Weiss) in the stable range; the conjecture is effectively the statement that the $E_2$-page has finite-dimensional entries in that range, and no current method controls $q \ge 3$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Notre Dame (Putman and collaborators).** The partial Torelli group program: replacing $\mathcal{I}_g$ by groups $\mathcal{I}(\Sigma, \text{partial basis})$ that admit transitive actions on complexes of curves, yielding homological stability statements that feed back to $\mathcal{I}_g$.
 - **Georgia Tech / Vanderbilt (Margalit school).** Minahan's work on $H_2(\mathcal{I}_g;\mathbb{Q})$ via the "double Johnson filtration" and Bieri–Eckmann duality-style arguments; extension attempts to $H_3$ are the current frontier. *(frontier — verify)*
@@ -99,6 +100,8 @@ The right-hand side is known (Madsen–Weiss) in the stable range; the conjectur
 - **Hain, Dimca, Papadima school (Hodge theory / rational homotopy).** Mixed Hodge structures on $\mathcal{I}_g$; the weight filtration constrains which $\mathrm{Sp}$-irreducibles can appear in $H_k$, ruling out large families a priori.
 - **Chan–Galatius–Payne (tropical/graph-complex).** Computations of $H_*(\mathcal{M}_g;\mathbb{Q})$ in top weight give lower bounds on $\mathrm{Mod}(\Sigma_g)$ homology that constrain the abutment of the spectral sequence above.
 - **Related conjecture kept adjacent.** The Putman–Wieland conjecture on higher Prym representations (equivalent to Ivanov's conjecture $H^1(\Gamma;\mathbb{Q}) = 0$ for finite-index $\Gamma \le \mathrm{Mod}(\Sigma_g)$, $g \ge 3$) is a separate, also-open Putman conjecture about Torelli-type subgroups; recent work by Landesman–Litt gives strong evidence in the large-genus regime.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Faes et al. (2026) on *On the non-triviality of the torsion subgroup of the abelianized Johnson kernel* ([DOI](https://doi.org/10.5802/aif.3713)); and Gaifullin (2025) on *On infinitely generated homology of Torelli groups* ([DOI](https://doi.org/10.1090/spmj/1838)).
 
 ## 8. Future Work
 
@@ -124,6 +127,8 @@ The right-hand side is known (Madsen–Weiss) in the stable range; the conjectur
 - **[Survey]** B. Farb. *Some problems on mapping class groups and moduli space.* In *Problems on Mapping Class Groups and Related Topics*, Proc. Sympos. Pure Math. **74**, AMS, 2006, 11–55. [DOI](https://doi.org/10.1090/pspum/074/2264130)
 - **[Context]** T. Church, B. Farb. *Representation theory and homological stability.* Advances in Mathematics **245** (2013), 250–314. [DOI](https://doi.org/10.1016/j.aim.2013.06.016)
 - **[Related conjecture]** A. Putman, B. Wieland. *Abelian quotients of subgroups of the mapping class group and higher Prym representations.* Journal of the London Mathematical Society **88** (2013), 79–96. [DOI](https://doi.org/10.1112/jlms/jdt001)
+- **[SOTA]** Quentin Faes, Gwénaël Massuyeau. *On the non-triviality of the torsion subgroup of the abelianized Johnson kernel.* 2026. — [DOI](https://doi.org/10.5802/aif.3713)
+- **[SOTA]** Alexander Aleksandrovich Gaifullin. *On infinitely generated homology of Torelli groups.* 2025. — [DOI](https://doi.org/10.1090/spmj/1838)
 
 ## 10. Worked Example / Concrete Special Case
 

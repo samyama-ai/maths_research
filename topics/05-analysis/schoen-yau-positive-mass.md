@@ -4,10 +4,11 @@ title: "Schoen-Yau Positive Mass"
 topic: 05-analysis
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Schoen–Yau Positive Mass Theorem
@@ -91,13 +92,15 @@ The Riemannian statement of Section 1 is now proved in full generality; the resi
 3. **Rigidity in the spacetime case for $n \ge 8$.** Huang–Lee's argument uses the smooth $n<8$ theory as input.
 4. **Very low regularity.** PMT for metrics that are merely $W^{1,n}_{\mathrm{loc}}$ or continuous with distributional $R \ge 0$, and the corresponding quantitative stability (a Bartnik-style "small mass $\Rightarrow$ close to $\mathbb{R}^n$" statement in a metric of convergence stronger than intrinsic-flat), is open.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Stanford / Tsinghua (Schoen, Yau and collaborators):** completing and streamlining the higher-dimensional minimal-hypersurface machinery; applications to the higher-dimensional Penrose inequality.
 - **Chicago / Columbia (Lohkamp; Gromov circle):** Lohkamp's "skin structure" desingularization and Gromov's $\mu$-bubble / torical-band techniques, which recover positive-scalar-curvature obstructions without regular minimizers. Gromov's *Four lectures on scalar curvature* (2019–2023) is the reference point.
 - **Stony Brook / Fudan (Huang, Lee, Sormani):** stability of the PMT — quantifying "small ADM mass implies Euclidean-close" in intrinsic flat distance; the Huang–Lee–Sormani program on Bartnik mass and localized mass. *(frontier — verify)*
 - **Spinorial revival (Bär, Bray, Cecchini, Zeidler):** Callias-operator and index-theoretic proofs give new bounds relating scalar curvature to distance ($\mathrm{Sc} \ge n(n-1) \Rightarrow$ width bounds), and spinorial PMT variants for manifolds with boundary.
 - **Numerical relativity groups** verify $E \ge |P|$ on constructed initial data (binary black-hole punctures, Bowen–York data) as a consistency check on constraint solvers.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dong et al. (2024) on *Stability of Euclidean 3-space for the positive mass theorem* ([DOI](https://doi.org/10.1007/s00222-024-01302-z)); and Cecchini et al. (2024) on *The positive mass theorem and distance estimates in the spin setting* ([DOI](https://doi.org/10.1090/tran/8942)).
 
 ## 8. Future Work
 
@@ -120,9 +123,11 @@ The Riemannian statement of Section 1 is now proved in full generality; the resi
 - **[SOTA / Recent]** L.-H. Huang and D. A. Lee. *Equality in the spacetime positive mass theorem.* Communications in Mathematical Physics **376** (2020), 2379–2407. [DOI](https://doi.org/10.1007/s00220-019-03619-w)
 - **[SOTA / Recent]** G. Huisken and T. Ilmanen. *The inverse mean curvature flow and the Riemannian Penrose inequality.* Journal of Differential Geometry **59** (2001), 353–437. [DOI](https://doi.org/10.4310/jdg/1090349447)
 - **[SOTA / Recent]** H. L. Bray. *Proof of the Riemannian Penrose inequality using the positive mass theorem.* Journal of Differential Geometry **59** (2001), 177–267. [DOI](https://doi.org/10.4310/jdg/1090349428)
-- **[Survey]** D. A. Lee. *Geometric Relativity.* Graduate Studies in Mathematics **201**, American Mathematical Society, 2019.
+- **[Survey]** D. A. Lee. *Geometric Relativity.* Graduate Studies in Mathematics **201**, American Mathematical Society, 2019. [DOI](https://doi.org/10.1090/gsm/201)
 - **[Survey]** M. Gromov. *Four lectures on scalar curvature.* In *Perspectives in Scalar Curvature*, World Scientific, 2023. [DOI](https://doi.org/10.1142/9789811273223_0001)
 - **[Survey]** P. T. Chruściel, G. J. Galloway, D. Pollack. *Mathematical general relativity: a sampler.* Bulletin of the AMS **47** (2010), 567–638. [DOI](https://doi.org/10.1090/s0273-0979-2010-01304-5)
+- **[SOTA]** Conghan Dong, Antoine Song. *Stability of Euclidean 3-space for the positive mass theorem.* 2024. — [DOI](https://doi.org/10.1007/s00222-024-01302-z)
+- **[SOTA]** Simone Cecchini, Rudolf Zeidler. *The positive mass theorem and distance estimates in the spin setting.* 2024. — [DOI](https://doi.org/10.1090/tran/8942)
 
 ## 10. Worked Example / Concrete Special Case
 

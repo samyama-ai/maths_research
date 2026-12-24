@@ -4,10 +4,11 @@ title: "Asymmetric TSP Constant Factor Approximation"
 topic: 10-theoretical-cs
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Asymmetric TSP Constant Factor Approximation
@@ -103,13 +104,15 @@ Proven: $2 \le \rho \le 22$ for the Held–Karp gap, $22 + \varepsilon$ achievab
 
 The crossing step is a rounding procedure that converts a Held–Karp optimum $x$ directly into a connected Eulerian multi-subgraph of cost $\le (2+\varepsilon)\,d^{\top}x$, without paying separately for (i) fixing connectivity across the laminar family and (ii) fixing balance. Equivalently: prove the existence — constructively — of an $O(1)$-thin tree with constant $2$ in the relevant crossing-number sense, or exhibit an instance with $\mathrm{OPT}/\mathrm{LP} > 2$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Traub–Vygen school (Bonn).** The 2024 Cambridge monograph consolidates the $22+\varepsilon$ analysis and isolates the exact places where constants are lost. Follow-up work streamlining the subtour-cover step to push the constant into the low teens is circulating *(frontier — verify)*.
 - **EPFL / LSE (Svensson, Végh, Tarnawski).** Extending Local-Connectivity ATSP to Path-ATSP and to prize-collecting and $k$-tour variants with explicit small constants.
 - **Washington / Berkeley (Oveis Gharan, Klein, Karlin).** Transporting the max-entropy sampling and interlacing-polynomials techniques that broke $3/2$ in the symmetric case to the directed setting; the obstruction is the absence of a directed analogue of the "half-integral point" reduction.
 - **Thin trees.** Ongoing attempts to make the Anari–Oveis Gharan existence proof algorithmic via strongly Rayleigh distributions and log-concave polynomial samplers.
 - **Lower bounds.** Systematic LP-gap search (computational, via extreme-point enumeration on laminar families of size $\le 12$) has produced no instance above $2 - \varepsilon$ *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Saller et al. (2025) on *A survey on approximability of traveling salesman problems using the TSP-T3CO definition scheme* ([DOI](https://doi.org/10.1007/s10479-025-06641-5)).
 
 ## 8. Future Work
 
@@ -121,18 +124,19 @@ The crossing step is a rounding procedure that converts a Held–Karp optimum $x
 
 ## 9. Key References
 
-- **[Foundational]** M. Held and R. M. Karp. *The Traveling-Salesman Problem and Minimum Spanning Trees.* Operations Research 18(6):1138–1162, 1970.
-- **[Foundational]** A. M. Frieze, G. Galbiati, F. Maffioli. *On the worst-case performance of some algorithms for the asymmetric travelling salesman problem.* Networks 12(1):23–39, 1982.
-- **[Lower bound]** M. Charikar, M. X. Goemans, H. Karloff. *On the integrality ratio for the asymmetric traveling salesman problem.* Mathematics of Operations Research 31(2):245–252, 2006.
+- **[Foundational]** M. Held and R. M. Karp. *The Traveling-Salesman Problem and Minimum Spanning Trees.* Operations Research 18(6):1138–1162, 1970. [DOI](https://doi.org/10.1287/opre.18.6.1138)
+- **[Foundational]** A. M. Frieze, G. Galbiati, F. Maffioli. *On the worst-case performance of some algorithms for the asymmetric travelling salesman problem.* Networks 12(1):23–39, 1982. [DOI](https://doi.org/10.1002/net.3230120103)
+- **[Lower bound]** M. Charikar, M. X. Goemans, H. Karloff. *On the integrality ratio for the asymmetric traveling salesman problem.* Mathematics of Operations Research 31(2):245–252, 2006. [DOI](https://doi.org/10.1287/moor.1060.0191)
 - **[Milestone]** A. Asadpour, M. X. Goemans, A. Mądry, S. Oveis Gharan, A. Saberi. *An $O(\log n/\log\log n)$-approximation algorithm for the asymmetric traveling salesman problem.* SODA 2010; Operations Research 65(4):1043–1061, 2017.
-- **[Structural]** N. Anari, S. Oveis Gharan. *Effective-resistance-reducing flows, spectrally thin trees, and asymmetric TSP.* FOCS 2015.
-- **[Structural]** O. Svensson. *Approximating ATSP by relaxing connectivity.* FOCS 2015.
-- **[SOTA]** O. Svensson, J. Tarnawski, L. A. Végh. *A constant-factor approximation algorithm for the asymmetric traveling salesman problem.* STOC 2018; Journal of the ACM 67(6), Article 37, 2020.
-- **[SOTA]** V. Traub, J. Vygen. *An improved approximation algorithm for ATSP.* STOC 2020, pp. 1–13.
-- **[Path version]** A. Köhne, V. Traub, J. Vygen. *The asymmetric traveling salesman path LP has constant integrality ratio.* Mathematical Programming 183:379–395, 2020.
-- **[Hardness]** M. Karpinski, M. Lampis, R. Schmied. *New inapproximability bounds for TSP.* Journal of Computer and System Sciences 81(8):1665–1677, 2015.
-- **[Survey / Book]** V. Traub, J. Vygen. *Approximation Algorithms for Traveling Salesman Problems.* Cambridge University Press, 2024.
-- **[Symmetric comparison]** A. R. Karlin, N. Klein, S. Oveis Gharan. *A (slightly) improved approximation algorithm for metric TSP.* STOC 2021.
+- **[Structural]** N. Anari, S. Oveis Gharan. *Effective-resistance-reducing flows, spectrally thin trees, and asymmetric TSP.* FOCS 2015. [DOI](https://doi.org/10.1109/focs.2015.11)
+- **[Structural]** O. Svensson. *Approximating ATSP by relaxing connectivity.* FOCS 2015. [DOI](https://doi.org/10.1109/focs.2015.10)
+- **[SOTA]** O. Svensson, J. Tarnawski, L. A. Végh. *A constant-factor approximation algorithm for the asymmetric traveling salesman problem.* STOC 2018; Journal of the ACM 67(6), Article 37, 2020. [DOI](https://doi.org/10.1145/3424306)
+- **[SOTA]** V. Traub, J. Vygen. *An improved approximation algorithm for ATSP.* STOC 2020, pp. 1–13. [DOI](https://doi.org/10.1145/3357713.3384233)
+- **[Path version]** A. Köhne, V. Traub, J. Vygen. *The asymmetric traveling salesman path LP has constant integrality ratio.* Mathematical Programming 183:379–395, 2020. [DOI](https://doi.org/10.1007/s10107-019-01450-8)
+- **[Hardness]** M. Karpinski, M. Lampis, R. Schmied. *New inapproximability bounds for TSP.* Journal of Computer and System Sciences 81(8):1665–1677, 2015. [DOI](https://doi.org/10.1016/j.jcss.2015.06.003)
+- **[Survey / Book]** V. Traub, J. Vygen. *Approximation Algorithms for Traveling Salesman Problems.* Cambridge University Press, 2024. [DOI](https://doi.org/10.1017/9781009445436)
+- **[Symmetric comparison]** A. R. Karlin, N. Klein, S. Oveis Gharan. *A (slightly) improved approximation algorithm for metric TSP.* STOC 2021. [DOI](https://doi.org/10.1145/3406325.3451009)
+- **[SOTA]** Sophia Saller, Jana Koehler, Andreas Karrenbauer. *A survey on approximability of traveling salesman problems using the TSP-T3CO definition scheme.* 2025. — [DOI](https://doi.org/10.1007/s10479-025-06641-5)
 
 ## 10. Worked Example / Concrete Special Case
 

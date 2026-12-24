@@ -4,10 +4,11 @@ title: "Graph Isomorphism Problem"
 topic: 07-combinatorics
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Graph Isomorphism Problem
@@ -89,13 +90,15 @@ Concretely, Babai's algorithm recurses with multiplicative cost $q(n) = n^{O(\lo
 2. A polynomially computable complete invariant not based on WL — necessarily one immune to the CFI construction, hence not expressible in bounded-variable counting logic; or
 3. A proof that isomorphism of *strongly regular graphs*, or of Steiner systems, admits polynomial-time testing — currently at $n^{O(\log n)}$ and widely regarded as the hardest structured core.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Group-theoretic algorithms.** Groups around Babai (Chicago), Wiebking, Neuen (RWTH Aachen/Bonn), Schweitzer (Kaiserslautern) refine the quasipolynomial framework toward *canonisation with hypergraph and Steiner-system primitives*, and toward FPT results parameterised by minors, degree, and Euler genus.
 - **WL-dimension and descriptive complexity.** Kiefer, Ponomarenko, Grohe: exact WL-dimension of minor-closed classes; the Grohe programme proving that CPT (Choiceless Polynomial Time with counting) or rank logic captures PTIME on restricted classes. Dawar–Grädel and coauthors showed rank logic does *not* capture PTIME (2019), redirecting effort to CPT.
 - **Group isomorphism.** The $n^{\Theta(\log n)}$ barrier for isomorphism of groups of order $n$ given by Cayley table remains; recent work by Sun, Grochow–Qiao gives polynomial algorithms for broad classes of $p$-groups. *(frontier — verify)*
 - **Practical solvers.** Successor versions of Traces and new SAT/CP-hybrid canonisers; benchmark families from Neuen–Schweitzer remain the discriminating tests.
 - **Quantum and spectral.** No quantum speedup is known; the hidden-subgroup approach over $S_n$ is obstructed by Moore–Russell–Schulman's result that coset-state measurements require highly entangled multi-register measurements.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Pak (2024) on *What is a combinatorial interpretation?* ([DOI](https://doi.org/10.1090/pspum/110/02007)).
 
 ## 8. Future Work
 
@@ -107,18 +110,19 @@ Concretely, Babai's algorithm recurses with multiplicative cost $q(n) = n^{O(\lo
 
 ## 9. Key References
 
-- **[Foundational]** Luks, E. M. *Isomorphism of graphs of bounded valence can be tested in polynomial time.* Journal of Computer and System Sciences 25(1), 42–65, 1982.
-- **[Foundational]** Babai, L.; Luks, E. M. *Canonical labeling of graphs.* Proceedings of the 15th ACM Symposium on Theory of Computing (STOC), 171–183, 1983.
-- **[Foundational]** Cai, J.-Y.; Fürer, M.; Immerman, N. *An optimal lower bound on the number of variables for graph identification.* Combinatorica 12(4), 389–410, 1992.
+- **[Foundational]** Luks, E. M. *Isomorphism of graphs of bounded valence can be tested in polynomial time.* Journal of Computer and System Sciences 25(1), 42–65, 1982. [DOI](https://doi.org/10.1016/0022-0000(82)90009-5)
+- **[Foundational]** Babai, L.; Luks, E. M. *Canonical labeling of graphs.* Proceedings of the 15th ACM Symposium on Theory of Computing (STOC), 171–183, 1983. [DOI](https://doi.org/10.1145/800061.808746)
+- **[Foundational]** Cai, J.-Y.; Fürer, M.; Immerman, N. *An optimal lower bound on the number of variables for graph identification.* Combinatorica 12(4), 389–410, 1992. [DOI](https://doi.org/10.1007/bf01305232)
 - **[SOTA]** Babai, L. *Graph isomorphism in quasipolynomial time.* Proceedings of the 48th ACM Symposium on Theory of Computing (STOC), 684–697, 2016. arXiv:1512.03547.
 - **[SOTA]** Helfgott, H. A.; Bajpai, J.; Dona, D. *Graph isomorphisms in quasi-polynomial time.* Séminaire Bourbaki, Exposé 1125, 2017. arXiv:1710.04574.
-- **[SOTA]** Grohe, M.; Neuen, D.; Schweitzer, P. *A faster isomorphism test for graphs of small degree.* SIAM Journal on Computing 52(6), 2023 (FOCS 2018).
-- **[SOTA]** Neuen, D.; Schweitzer, P. *An exponential lower bound for individualization-refinement algorithms for graph isomorphism.* STOC 2018, 138–150.
-- **[Survey]** Grohe, M.; Schweitzer, P. *The graph isomorphism problem.* Communications of the ACM 63(11), 128–134, 2020.
-- **[Survey]** Grohe, M. *Descriptive Complexity, Canonisation, and Definable Graph Structure Theory.* Cambridge University Press (Lecture Notes in Logic 47), 2017.
+- **[SOTA]** Grohe, M.; Neuen, D.; Schweitzer, P. *A faster isomorphism test for graphs of small degree.* SIAM Journal on Computing 52(6), 2023 (FOCS 2018). [DOI](https://doi.org/10.1109/focs.2018.00018)
+- **[SOTA]** Neuen, D.; Schweitzer, P. *An exponential lower bound for individualization-refinement algorithms for graph isomorphism.* STOC 2018, 138–150. [DOI](https://doi.org/10.1145/3188745.3188900)
+- **[Survey]** Grohe, M.; Schweitzer, P. *The graph isomorphism problem.* Communications of the ACM 63(11), 128–134, 2020. [DOI](https://doi.org/10.1145/3372123)
+- **[Survey]** Grohe, M. *Descriptive Complexity, Canonisation, and Definable Graph Structure Theory.* Cambridge University Press (Lecture Notes in Logic 47), 2017. [DOI](https://doi.org/10.1017/9781139028868)
 - **[Book]** Köbler, J.; Schöning, U.; Torán, J. *The Graph Isomorphism Problem: Its Structural Complexity.* Birkhäuser, 1993.
-- **[Practical]** McKay, B. D.; Piperno, A. *Practical graph isomorphism, II.* Journal of Symbolic Computation 60, 94–112, 2014.
-- **[Complexity]** Boppana, R.; Håstad, J.; Zachos, S. *Does co-NP have short interactive proofs?* Information Processing Letters 25(2), 127–132, 1987.
+- **[Practical]** McKay, B. D.; Piperno, A. *Practical graph isomorphism, II.* Journal of Symbolic Computation 60, 94–112, 2014. [DOI](https://doi.org/10.1016/j.jsc.2013.09.003)
+- **[Complexity]** Boppana, R.; Håstad, J.; Zachos, S. *Does co-NP have short interactive proofs?* Information Processing Letters 25(2), 127–132, 1987. [DOI](https://doi.org/10.1016/0020-0190(87)90232-8)
+- **[SOTA]** Igor Pak. *What is a combinatorial interpretation?.* 2024. — [DOI](https://doi.org/10.1090/pspum/110/02007)
 
 ## 10. Worked Example / Concrete Special Case
 

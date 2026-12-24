@@ -4,10 +4,11 @@ title: "The Dvoretzky Covering Problem for Random Arcs"
 topic: 05-analysis
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # The Dvoretzky Covering Problem for Random Arcs
@@ -97,13 +98,15 @@ The proven boundary is: **one dimension, monotone lengths**. Everything beyond i
 3. **Shape dependence.** A criterion for $\mathbb{T}^d$ must interpolate between the ball case and degenerate shapes; identifying the invariant that reduces to $\ell_n$ when $d=1$ is the conceptual gap.
 4. **Critical measure.** For $\ell_n=c/n$, $c<1$, the exact gauge $h$ with $0<\mathcal H^h(U)<\infty$ is not settled in the same generality as the dimension.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Finnish school (Jyväskylä/Oulu: Järvenpää, Järvenpää, Suomala, Koivusalo, Li, Feng).** Dimension theory of random covering sets on manifolds and for affine/self-similar shapes; the active question is whether their dimension formulas can be upgraded to covering criteria at the critical scale. *(frontier — verify)*
 - **French school (Fan, Barral, Durand, following Kahane).** Multifractal analysis of covering multiplicity and large-intersection classes; connections to multiplicative chaos and to Diophantine approximation limsup sets (Duffin–Schaeffer-type analogies). *(frontier — verify)*
 - **Dynamical and noise-sensitivity programme (Steif, Jonasson, and successors).** Exceptional times for dynamical circle covering; sharp identification of the parameter window where exceptional times exist remains partially open.
 - **Percolation-flavoured approaches.** Comparison of $U_N$ with Boolean-model vacancy and with the "random interlacements"/Brownian-vacant-set literature, aiming to import multi-scale renormalisation into the $d\ge2$ Dvoretzky problem. *(frontier — verify)*
 - **Shift-and-cover / Diophantine variants.** Covering with deterministic centres $\{n\alpha\}$ or with dilated arcs (Kahane's "translation" problems) draws work from the metric number theory community.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Järvenpää et al. (2024) on *The Ekström–Persson conjecture regarding random covering sets* ([DOI](https://doi.org/10.1112/jlms.70058)).
 
 ## 8. Future Work
 
@@ -118,18 +121,19 @@ The proven boundary is: **one dimension, monotone lengths**. Everything beyond i
 
 - **[Foundational]** A. Dvoretzky. *On covering a circle by randomly placed arcs.* Proceedings of the National Academy of Sciences USA, 42 (1956), 199–203.
 - **[Foundational]** J.-P. Kahane. *Sur le recouvrement d'un cercle par des intervalles placés au hasard.* C. R. Acad. Sci. Paris, 248 (1959), 184–186.
-- **[SOTA]** L. A. Shepp. *Covering the circle with random arcs.* Israel Journal of Mathematics, 11 (1972), 328–345.
-- **[SOTA]** L. A. Shepp. *Covering the line with random intervals.* Zeitschrift für Wahrscheinlichkeitstheorie und verwandte Gebiete, 23 (1972), 163–170.
-- **[Foundational]** B. B. Mandelbrot. *On Dvoretzky coverings for the circle.* Zeitschrift für Wahrscheinlichkeitstheorie und verwandte Gebiete, 22 (1972), 158–160.
+- **[SOTA]** L. A. Shepp. *Covering the circle with random arcs.* Israel Journal of Mathematics, 11 (1972), 328–345. [DOI](https://doi.org/10.1007/bf02789327)
+- **[SOTA]** L. A. Shepp. *Covering the line with random intervals.* Zeitschrift für Wahrscheinlichkeitstheorie und verwandte Gebiete, 23 (1972), 163–170. [DOI](https://doi.org/10.1007/bf00536556)
+- **[Foundational]** B. B. Mandelbrot. *On Dvoretzky coverings for the circle.* Zeitschrift für Wahrscheinlichkeitstheorie und verwandte Gebiete, 22 (1972), 158–160. [DOI](https://doi.org/10.1007/bf00532734)
 - **[Survey/Book]** J.-P. Kahane. *Some Random Series of Functions.* 2nd edition, Cambridge University Press, 1985 (Chapter 11).
 - **[Survey]** J.-P. Kahane. *Recouvrements aléatoires et théorie du potentiel.* Colloquium Mathematicum, 60/61 (1990), 387–411.
-- **[SOTA]** S. Janson. *Random coverings in several dimensions.* Acta Mathematica, 156 (1986), 83–118.
-- **[SOTA]** A.-H. Fan, J. Wu. *On the covering by small random intervals.* Annales de l'Institut Henri Poincaré (B) Probabilités et Statistiques, 40 (2004), 125–131.
+- **[SOTA]** S. Janson. *Random coverings in several dimensions.* Acta Mathematica, 156 (1986), 83–118. [DOI](https://doi.org/10.1007/bf02399201)
+- **[SOTA]** A.-H. Fan, J. Wu. *On the covering by small random intervals.* Annales de l'Institut Henri Poincaré (B) Probabilités et Statistiques, 40 (2004), 125–131. [DOI](https://doi.org/10.1016/j.anihpb.2003.07.001)
 - **[SOTA]** A.-H. Fan, J.-P. Kahane. *Rareté des intervalles recouvrant un point dans un recouvrement aléatoire.* Annales de l'IHP Probabilités et Statistiques, 29 (1993), 453–466.
-- **[SOTA]** J. Barral, A.-H. Fan. *Covering numbers of different points in Dvoretzky covering.* Bulletin des Sciences Mathématiques, 129 (2005), 275–317.
-- **[SOTA]** J. Jonasson, J. E. Steif. *Dynamical models for circle covering: Brownian motion and Poisson updating.* Annals of Probability, 36 (2008), 739–764.
-- **[Recent]** D.-J. Feng, E. Järvenpää, M. Järvenpää, V. Suomala. *Dimensions of random covering sets in Riemann manifolds.* Annals of Probability, 46 (2018), 1542–1596.
-- **[Recent]** E. Järvenpää, M. Järvenpää, H. Koivusalo, B. Li, V. Suomala. *Hausdorff dimension of affine random covering sets in torus.* Annales de l'IHP Probabilités et Statistiques, 50 (2014), 1371–1384.
+- **[SOTA]** J. Barral, A.-H. Fan. *Covering numbers of different points in Dvoretzky covering.* Bulletin des Sciences Mathématiques, 129 (2005), 275–317. [DOI](https://doi.org/10.1016/j.bulsci.2004.05.007)
+- **[SOTA]** J. Jonasson, J. E. Steif. *Dynamical models for circle covering: Brownian motion and Poisson updating.* Annals of Probability, 36 (2008), 739–764. [DOI](https://doi.org/10.1214/07-aop340)
+- **[Recent]** D.-J. Feng, E. Järvenpää, M. Järvenpää, V. Suomala. *Dimensions of random covering sets in Riemann manifolds.* Annals of Probability, 46 (2018), 1542–1596. [DOI](https://doi.org/10.1214/17-aop1210)
+- **[Recent]** E. Järvenpää, M. Järvenpää, H. Koivusalo, B. Li, V. Suomala. *Hausdorff dimension of affine random covering sets in torus.* Annales de l'IHP Probabilités et Statistiques, 50 (2014), 1371–1384. [DOI](https://doi.org/10.1214/13-aihp556)
+- **[SOTA]** Esa Järvenpää, Maarit Järvenpää, et al.. *The Ekström–Persson conjecture regarding random covering sets.* 2024. — [DOI](https://doi.org/10.1112/jlms.70058)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Smooth 4D Poincare Conjecture"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Smooth 4D Poincaré Conjecture
@@ -89,7 +90,7 @@ The precise barrier is a **de-stabilization step**: given a diffeomorphism
 $$\Sigma \,\\#\, n(S^2\times S^2) \;\cong\; \\\\#\, n(S^2\times S^2),$$
 show that $n$ can be reduced to $0$. Equivalently, find an embedded (not merely immersed) Whitney disk realizing the algebraic cancellation of a 2-handle against a 1-handle. In the disproof direction, the gap is the absence of any smooth invariant of closed 4-manifolds that is nonzero when $b_2 = 0$ — one must invent a new invariant, not merely find a new manifold.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Zero-surgery / trace-embedding program.** Manolescu–Piccirillo's method — knots $K, K'$ with orientation-preserving homeomorphic zero-surgeries yield candidate exotic definite manifolds and homotopy 4-spheres. Nakamura's trace-embedding criterion eliminated their explicit candidates. The machinery remains the most active source of new candidates. *(frontier — verify)*
 - **Trisections.** Gay–Kirby trisection theory, pushed by Meier, Zupan, Kirby and collaborators, is attacking genus-3 homotopy 4-spheres via Heegaard-triple and bridge-trisection combinatorics.
@@ -98,6 +99,8 @@ show that $n$ can be reduced to $0$. Equivalently, find an embedded (not merely 
 - **Machine search.** Reinforcement-learning and SAT-based searches for Andrews–Curtis trivializations (following Freedman–Gompf–Morrison–Walker's computational program) have trivialized several long-standing candidate presentations. *(frontier — verify)*
 
 Active groups: Stanford/Berkeley (Manolescu, Gabai's students), MIT (Piccirillo), UT Austin (Gompf), Michigan State/Brigham Young (Meier, Zupan), Max Planck Bonn, Rényi Institute (Stipsicz).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Manolescu et al. (2024) on *Relative genus bounds in indefinite four-manifolds* ([DOI](https://doi.org/10.1007/s00208-023-02787-4)); and Hayden et al. (2024) on *Khovanov homology and exotic surfaces in the 4-ball* ([DOI](https://doi.org/10.1515/crelle-2024-0001)).
 
 ## 8. Future Work
 
@@ -109,9 +112,9 @@ Active groups: Stanford/Berkeley (Manolescu, Gabai's students), MIT (Piccirillo)
 
 ## 9. Key References
 
-- **[Foundational]** M. Freedman. *The topology of four-dimensional manifolds.* Journal of Differential Geometry 17 (1982), 357–453.
+- **[Foundational]** M. Freedman. *The topology of four-dimensional manifolds.* Journal of Differential Geometry 17 (1982), 357–453. [DOI](https://doi.org/10.4310/jdg/1214437136)
 - **[Foundational]** S. Smale. *Generalized Poincaré's conjecture in dimensions greater than four.* Annals of Mathematics 74 (1961), 391–406.
-- **[Foundational]** M. Kervaire, J. Milnor. *Groups of homotopy spheres: I.* Annals of Mathematics 77 (1963), 504–537.
+- **[Foundational]** M. Kervaire, J. Milnor. *Groups of homotopy spheres: I.* Annals of Mathematics 77 (1963), 504–537. [DOI](https://doi.org/10.2307/1970128)
 - **[Foundational]** H. Gluck. *The embedding of two-spheres in the four-sphere.* Transactions of the AMS 104 (1962), 308–333. [DOI](https://doi.org/10.1090/s0002-9904-1961-10703-9)
 - **[Foundational]** S. Cappell, J. Shaneson. *Some new four-manifolds.* Annals of Mathematics 104 (1976), 61–72. [DOI](https://doi.org/10.2307/1971056)
 - **[Foundational]** C. T. C. Wall. *On simply-connected 4-manifolds.* Journal of the London Mathematical Society 39 (1964), 141–149.
@@ -121,15 +124,17 @@ Active groups: Stanford/Berkeley (Manolescu, Gabai's students), MIT (Piccirillo)
 - **[SOTA]** R. Gompf. *More Cappell–Shaneson spheres are standard.* Algebraic & Geometric Topology 10 (2010), 1665–1681. [DOI](https://doi.org/10.2140/agt.2010.10.1665)
 - **[SOTA]** M. Freedman, R. Gompf, S. Morrison, K. Walker. *Man and machine thinking about the smooth 4-dimensional Poincaré conjecture.* Quantum Topology 1 (2010), 171–208. [DOI](https://doi.org/10.4171/qt/5)
 - **[SOTA]** J. Rasmussen. *Khovanov homology and the slice genus.* Inventiones Mathematicae 182 (2010), 419–447. [DOI](https://doi.org/10.1007/s00222-010-0275-6)
-- **[SOTA]** C. Manolescu, L. Piccirillo. *From zero surgeries to candidates for exotic definite four-manifolds.* arXiv:2102.04391 (2021).
-- **[SOTA]** K. Nakamura. *Trace embeddings from zero surgery homeomorphisms.* arXiv:2009.03053 (2020).
+- **[SOTA]** C. Manolescu, L. Piccirillo. *From zero surgeries to candidates for exotic definite four-manifolds.* arXiv:2102.04391 (2021). [DOI](https://doi.org/10.1112/jlms.12800)
+- **[SOTA]** K. Nakamura. *Trace embeddings from zero surgery homeomorphisms.* J. Topol. 16 (2023), [arXiv:2203.14270](https://arxiv.org/abs/2203.14270) — [DOI](https://doi.org/10.1112/topo.12319).
 - **[SOTA]** C. Manolescu, M. Marengon, S. Sarkar, M. Willis. *A generalization of Rasmussen's invariant, with applications to surfaces in some four-manifolds.* Duke Mathematical Journal 172 (2023). [DOI](https://doi.org/10.1215/00127094-2022-0039)
 - **[SOTA]** D. Gabai. *The 4-dimensional light bulb theorem.* Journal of the AMS 33 (2020), 609–652. [DOI](https://doi.org/10.1090/jams/920)
 - **[SOTA]** J. Meier, A. Zupan. *Genus-two trisections are standard.* Geometry & Topology 21 (2017), 1583–1630. [DOI](https://doi.org/10.2140/gt.2017.21.1583)
 - **[Survey]** R. Kirby. *Problems in low-dimensional topology.* In *Geometric Topology* (AMS/IP Studies in Advanced Mathematics 2.2), 1997. [DOI](https://doi.org/10.1090/amsip/002.2/02)
-- **[Survey]** R. Gompf, A. Stipsicz. *4-Manifolds and Kirby Calculus.* Graduate Studies in Mathematics 20, AMS, 1999.
+- **[Survey]** R. Gompf, A. Stipsicz. *4-Manifolds and Kirby Calculus.* Graduate Studies in Mathematics 20, AMS, 1999. [DOI](https://doi.org/10.1090/gsm/020)
 - **[Survey]** A. Scorpan. *The Wild World of 4-Manifolds.* AMS, 2005.
 - **[Survey]** D. Gay, R. Kirby. *Trisecting 4-manifolds.* Geometry & Topology 20 (2016), 3097–3132. [DOI](https://doi.org/10.2140/gt.2016.20.3097)
+- **[SOTA]** Ciprian Manolescu, Marco Marengon, Lisa Piccirillo. *Relative genus bounds in indefinite four-manifolds.* 2024. — [DOI](https://doi.org/10.1007/s00208-023-02787-4)
+- **[SOTA]** Kyle Hayden, Isaac Sundberg. *Khovanov homology and exotic surfaces in the 4-ball.* 2024. — [DOI](https://doi.org/10.1515/crelle-2024-0001)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Degree-Diameter Problem"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Degree-Diameter Problem
@@ -111,13 +112,15 @@ The "Gap" represents the precise boundary between known constructions and theore
 1. **The Asymptotic General Gap**: For a fixed diameter $k \ge 4$ (excluding $k=5$), the gap is catastrophic. The theoretical Moore bound is $O(d^k)$. The best known constructions, however, generally produce graphs of order $\Omega(d^{\lfloor (k+2)/2 \rfloor})$. Finding the "correct" exponent of $d$ is a massive open barrier. It is widely suspected that the true maximum order for general $k$ is closer to the lower bounds, meaning a new, stronger theoretical upper bound needs to be discovered that accounts for unavoidable cycle formations in dense graphs.
 2. **The Exact Defect Gap**: For small fixed parameters (e.g., $d=10, k=5$), the theoretical bound is $100,000$ vertices. The largest known graph might have only $60,000$ vertices. The gap is the exact integer difference between the largest computationally verified graph and the Moore bound. Crossing this barrier requires either exhaustive computational search algorithms that scale beyond $O(d^k)$ complexity, or new families of voltage graphs over non-abelian groups.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Active research in extremal graph theory operates on several fronts, primarily driven by institutions such as the University of Auckland, the University of Newcastle (Australia), and the Slovak University of Technology.
 
 - **Voltage Graphs and Liftings**: The dominant methodology for finding new record-breaking large graphs is the technique of "lifting" small base graphs using voltage assignments from finite groups. Recent preprints focus on using semi-direct products and non-abelian groups (like $PSL(2, q)$) as the voltage groups, analyzed using modern SAT solvers and integer linear programming (ILP) to prune the vast search space.
 - **The Search for the $d=57$ Moore Graph**: Computational mathematicians continue the hunt for the $(57,2)$ Moore graph ($3,250$ vertices). Theoretical work by Mačaj and Širáň has proven that if it exists, its automorphism group can have a size of at most 375, and likely is trivial. *(frontier — verify)* Recent efforts apply geometric deep learning and graph neural networks (GNNs) as heuristic filters to identify viable adjacency sub-matrices, though a formal existence proof or disproof remains elusive.
 - **Directed and Mixed Degree-Diameter Problems**: Because the undirected problem is so rigidly stalled by the lack of Moore graphs, substantial research has shifted to the *Directed Degree-Diameter Problem* (where edges are one-way) and the *Mixed Degree-Diameter Problem* (graphs containing both directed and undirected edges), which feature different spectral constraints and allow for tighter bounds.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Rajiv (2026) on *New lower bounds for the degree-diameter problem from Cayley graphs, orbit graphs and lifts* ([DOI](https://doi.org/10.5281/zenodo.22928336)); and Rajiv (2026) on *New lower bounds for the degree-diameter problem from Cayley graphs of metacyclic groups, orbit graphs and clique substitution* ([DOI](https://doi.org/10.5281/zenodo.23057002)).
 
 ## 8. Future Work
 
@@ -129,10 +132,12 @@ Leading mathematicians and combinatorialists advocate for the following research
 ## 9. Key References
 
 - **[Foundational]** Hoffman, A. J., & Singleton, R. R. *On Moore graphs with diameters 2 and 3.* IBM Journal of Research and Development, 1960.
-- **[Foundational]** Damerell, R. M. *On Moore graphs.* Mathematical Proceedings of the Cambridge Philosophical Society, 1973.
-- **[Foundational]** Bannai, E., & Ito, T. *On finite Moore graphs.* Journal of the Faculty of Science, University of Tokyo, 1973.
+- **[Foundational]** Damerell, R. M. *On Moore graphs.* Mathematical Proceedings of the Cambridge Philosophical Society, 1973. [DOI](https://doi.org/10.1017/s0305004100048015)
+- **[Foundational]** Bannai, E., & Ito, T. *On finite Moore graphs.* Journal of the Faculty of Science, University of Tokyo, 1973. [DOI](https://doi.org/10.15083/00039786)
 - **[Survey]** Miller, M., & Širáň, J. *Moore graphs and beyond: A survey of the degree/diameter problem.* Electronic Journal of Combinatorics, 2013.
 - **[SOTA / Recent]** Loz, E., & Širáň, J. *New record graphs in the degree-diameter problem.* Australasian Journal of Combinatorics, 2008.
+- **[SOTA]** Rishabh Rajiv. *New lower bounds for the degree-diameter problem from Cayley graphs, orbit graphs and lifts.* 2026. — [DOI](https://doi.org/10.5281/zenodo.22928336)
+- **[SOTA]** Rishabh Rajiv. *New lower bounds for the degree-diameter problem from Cayley graphs of metacyclic groups, orbit graphs and clique substitution.* 2026. — [DOI](https://doi.org/10.5281/zenodo.23057002)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Shafarevich Holomorphic Convexity"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Shafarevich Holomorphic Convexity Conjecture
@@ -88,7 +89,7 @@ Proven: for any $\rho : \pi_1(X) \to GL_n(K)$, the covering $X_{\ker\rho}$ is ho
 
 Equivalently: prove that no smooth projective $X$ admits an infinite chain $Z_1 \subsetneq Z_2 \subsetneq \cdots$ of compact analytic subsets of $\widetilde X$ with $\bigcup Z_i$ non-compact and unbounded hull. Every known technique gives *some* linear invariant; none gives the whole of $\Gamma$.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 * **Positive-characteristic and non-archimedean representations.** Deng–Yamanoi, *Linear Shafarevich conjecture in positive characteristic, hyperbolicity and applications* (arXiv, 2024) extends EKPR to $\rho : \pi_1(X) \to GL_n(K)$ for $K$ of arbitrary characteristic and derives hyperbolicity: varieties with generically large linear $\pi_1$ are of general type and Brody hyperbolic modulo a divisor *(frontier — verify)*.
 * **Quasi-projective / orbifold Shafarevich.** Brunebarbe, Campana–Claudon–Eyssidieux: convexity of covers of quasi-projective varieties with linear monodromy; the correct statement requires the Cartan–Remmert reduction to be Stein *modulo* the boundary orbifold structure *(frontier — verify)*.
@@ -97,6 +98,8 @@ Equivalently: prove that no smooth projective $X$ admits an infinite chain $Z_1 
 * **Candidate counterexamples.** The Bogomolov–Katzarkov surfaces remain unresolved: no proof of convexity, no proof of failure.
 
 Active groups: Grenoble (Eyssidieux), Miami/Katzarkov, CNRS-Nancy (Deng), Nantes (Claudon), Osaka (Yamanoi), Chicago/Princeton (Kollár's circle).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Deng et al. (2025) on *Linear Shafarevich conjecture in positive characteristic, hyperbolicity and applications* ([DOI](https://doi.org/10.1515/crelle-2025-0078)); and Green et al. (2024) on *Shafarevich mappings and period mappings* ([DOI](https://doi.org/10.4310/pamq.241105214711)).
 
 ## 8. Future Work
 
@@ -108,9 +111,9 @@ Active groups: Grenoble (Eyssidieux), Miami/Katzarkov, CNRS-Nancy (Deng), Nantes
 
 ## 9. Key References
 
-- **[Foundational]** I. R. Shafarevich. *Basic Algebraic Geometry.* Springer, 1974 (Russian original 1972) — statement of the problem.
+- **[Foundational]** I. R. Shafarevich. *Basic Algebraic Geometry.* Springer, 1974 (Russian original 1972) — statement of the problem — [DOI](https://doi.org/10.1007/978-3-642-96200-4)
 - **[Foundational]** T. Napier. *Convexity properties of coverings of smooth projective varieties.* Mathematische Annalen 286 (1990), 433–479. [DOI](https://doi.org/10.1007/bf01453583)
-- **[Foundational]** J. Kollár. *Shafarevich Maps and Automorphic Forms.* Princeton University Press, 1995.
+- **[Foundational]** J. Kollár. *Shafarevich Maps and Automorphic Forms.* Princeton University Press, 1995. [DOI](https://doi.org/10.1515/9781400864195)
 - **[Foundational]** F. Campana. *Remarques sur le revêtement universel des variétés kählériennes compactes.* Bulletin de la SMF 122 (1994), 255–284. [DOI](https://doi.org/10.24033/bsmf.2232)
 - **[Foundational]** D. Toledo. *Projective varieties with non-residually finite fundamental group.* Publications Mathématiques de l'IHÉS 77 (1993), 103–119. [DOI](https://doi.org/10.1007/bf02699189)
 - **[SOTA]** P. Eyssidieux, L. Katzarkov, T. Pantev, M. Ramachandran. *Linear Shafarevich conjecture.* Annals of Mathematics 176 (2012), 1545–1581. [DOI](https://doi.org/10.4007/annals.2012.176.3.4)
@@ -122,6 +125,8 @@ Active groups: Grenoble (Eyssidieux), Miami/Katzarkov, CNRS-Nancy (Deng), Nantes
 - **[Candidate counterexamples]** F. Bogomolov, L. Katzarkov. *Complex projective surfaces and infinite groups.* GAFA 8 (1998), 243–272. [DOI](https://doi.org/10.1007/s000390050055)
 - **[Technique]** M. Gromov, R. Schoen. *Harmonic maps into singular spaces and $p$-adic superrigidity for lattices in groups of rank one.* Publ. IHÉS 76 (1992), 165–246.
 - **[Survey]** P. Eyssidieux. *Lectures on the Shafarevich conjecture on uniformization.* In: Complex Manifolds, Foliations and Uniformization, Panoramas et Synthèses 34/35, SMF, 2011.
+- **[SOTA]** Ya Deng, Katsutoshi Yamanoi. *Linear Shafarevich conjecture in positive characteristic, hyperbolicity and applications.* 2025. — [DOI](https://doi.org/10.1515/crelle-2025-0078)
+- **[SOTA]** Mark Green, Phillip A. Griffiths, Ludmil Katzarkov. *Shafarevich mappings and period mappings.* 2024. — [DOI](https://doi.org/10.4310/pamq.241105214711)
 
 ## 10. Worked Example / Concrete Special Case
 

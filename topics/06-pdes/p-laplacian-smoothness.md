@@ -4,10 +4,11 @@ title: "P Laplacian Smoothness"
 topic: 06-pdes
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Optimal Regularity for the p-Laplacian (the $C^{p'}$-Conjecture)
@@ -105,17 +106,17 @@ The precise missing step is a **dimension-free lower bound $\alpha_0(n,p)\ge \fr
 - **[Foundational]** N. N. Uraltseva. *Degenerate quasilinear elliptic systems.* Zap. Nauchn. Sem. LOMI 7 (1968), 184–222.
 - **[Foundational]** K. Uhlenbeck. *Regularity for a class of non-linear elliptic systems.* Acta Mathematica 138 (1977), 219–240.
 - **[Foundational]** L. C. Evans. *A new proof of local $C^{1,\alpha}$ regularity for solutions of certain degenerate elliptic P.D.E.* Journal of Differential Equations 45 (1982), 356–373.
-- **[Foundational]** E. DiBenedetto. *$C^{1+\alpha}$ local regularity of weak solutions of degenerate elliptic equations.* Nonlinear Analysis 7 (1983), 827–850.
+- **[Foundational]** E. DiBenedetto. *$C^{1+\alpha}$ local regularity of weak solutions of degenerate elliptic equations.* Nonlinear Analysis 7 (1983), 827–850. [DOI](https://doi.org/10.21236/ada120990)
 - **[Foundational]** P. Tolksdorf. *Regularity for a more general class of quasilinear elliptic equations.* Journal of Differential Equations 51 (1984), 126–150.
 - **[Foundational]** J. L. Lewis. *Regularity of the derivatives of solutions to certain degenerate elliptic equations.* Indiana University Mathematics Journal 32 (1983), 849–858.
 - **[Sharp planar case]** T. Iwaniec, J. J. Manfredi. *Regularity of p-harmonic functions on the plane.* Revista Matemática Iberoamericana 5 (1989), 1–19.
 - **[SOTA]** D. J. Araújo, E. V. Teixeira, J. M. Urbano. *A proof of the $C^{p'}$-regularity conjecture in the plane.* Advances in Mathematics 316 (2017), 541–553.
-- **[SOTA]** E. V. Teixeira. *Regularity for the fully nonlinear dead-core problem* and *Sharp regularity for general Poisson equations with borderline sources.* J. Math. Pures Appl. 99 (2013), 150–164.
-- **[SOTA]** A. Cianchi, V. G. Maz'ya. *Second-order two-sided estimates in nonlinear elliptic problems.* Archive for Rational Mechanics and Analysis 229 (2018), 569–599.
+- **[SOTA]** E. V. Teixeira. *Regularity for the fully nonlinear dead-core problem* and *Sharp regularity for general Poisson equations with borderline sources.* J. Math. Pures Appl. 99 (2013), 150–164. [DOI](https://doi.org/10.1007/s00208-015-1247-3)
+- **[SOTA]** A. Cianchi, V. G. Maz'ya. *Second-order two-sided estimates in nonlinear elliptic problems.* Archive for Rational Mechanics and Analysis 229 (2018), 569–599. [DOI](https://doi.org/10.1007/s00205-018-1223-7)
 - **[SOTA]** H. Dong, F. Peng, Y. Zhang, Y. Zhou. *Hessian estimates for equations involving p-Laplacian via a fundamental inequality.* Advances in Mathematics 370 (2020), 107212.
-- **[Potential theory]** T. Kuusi, G. Mingione. *Guide to nonlinear potential estimates.* Bulletin of Mathematical Sciences 4 (2014), 1–82.
+- **[Potential theory]** T. Kuusi, G. Mingione. *Guide to nonlinear potential estimates.* Bulletin of Mathematical Sciences 4 (2014), 1–82. [DOI](https://doi.org/10.1007/s13373-013-0048-9)
 - **[Survey]** P. Lindqvist. *Notes on the Stationary p-Laplace Equation.* SpringerBriefs in Mathematics, Springer, 2019.
-- **[Survey]** J. M. Urbano. *The method of intrinsic scaling.* Lecture Notes in Mathematics 1930, Springer, 2008.
+- **[Survey]** J. M. Urbano. *The method of intrinsic scaling.* Lecture Notes in Mathematics 1930, Springer, 2008. [DOI](https://doi.org/10.1007/978-3-540-75932-4)
 
 ## 10. Worked Example / Concrete Special Case
 

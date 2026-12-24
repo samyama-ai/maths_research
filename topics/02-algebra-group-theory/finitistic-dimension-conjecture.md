@@ -4,10 +4,11 @@ title: "Finitistic Dimension Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Finitistic Dimension Conjecture
@@ -92,13 +93,15 @@ Unproven: that such a generator exists for **every** Artin algebra. The precise 
 $$\operatorname{pd} M < \infty \;\Longrightarrow\; \operatorname{pd} M \le f(n, \ell)$$
 for some function $f$ of the number of simples $n$ and the Loewy length $\ell$ — or, dually, a proof that the injective modules always generate $D(\operatorname{Mod}A)$ as a localizing subcategory. Equivalently: no known mechanism forbids an algebra whose $\Omega$-orbits realise every finite projective dimension.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Derived/triangulated approach.** Rickard's injective-generation criterion (Adv. Math. 2019) is the most active thread; groups in Bristol, Bielefeld, Stuttgart and Trondheim test injective generation for classical families (Hecke algebras, blocks of group algebras, Brauer graph and gentle algebras). *(frontier — verify)* extensions to infinite-dimensional and dg settings are being circulated.
 - **Igusa–Todorov theory.** Ongoing work (Lanzilotta, Mata, Barrios, and coauthors in Montevideo) on $\phi$-dimension, relative Igusa–Todorov functions, and the question whether $\phi\dim A < \infty$ characterises finiteness of $\operatorname{findim}$.
 - **Gorenstein homological algebra.** Marczinzik and collaborators compute $\operatorname{findim}$ for large algebra databases (QPA/GAP), testing FDC alongside the Nakayama and Gorenstein symmetry conjectures on all algebras of small dimension.
 - **Tilting and cotorsion pairs.** Angeleri Hügel–Herbera–Trlifaj's programme relating $\operatorname{Findim}$ to (infinitely generated) tilting modules remains a live route for the big conjecture.
 - **Reduction techniques.** Xi's idempotent/extension machinery continues to be refined (Beijing Normal), yielding new finiteness classes rather than a general proof.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Guo et al. (2025) on *Derived delooping levels and finitistic dimension* ([DOI](https://doi.org/10.1016/j.aim.2025.110152)); and Barrios et al. (2026) on *Delooping Levels* ([DOI](https://doi.org/10.1007/s10468-026-10380-x)).
 
 ## 8. Future Work
 
@@ -123,6 +126,8 @@ for some function $f$ of the number of simples $n$ and the Loewy length $\ell$ �
 - **[SOTA / Recent]** J. Rickard. *Unbounded derived categories and the finitistic dimension conjecture.* Advances in Mathematics **354** (2019), 106735. [DOI](https://doi.org/10.1016/j.aim.2019.106735)
 - **[Survey]** B. Huisgen-Zimmermann. *The finitistic dimension conjectures — a tale of 3.5 decades.* In: Abelian Groups and Modules (Padova 1994), Kluwer (1995), 501–517. [DOI](https://doi.org/10.1007/978-94-011-0443-2_41)
 - **[Survey]** L. Angeleri Hügel, D. Herbera, J. Trlifaj. *Tilting theory and the finitistic dimension conjectures.* Transactions of the AMS **358** (2006), 4405–4439.
+- **[SOTA]** Ruoyu Guo, Kiyoshi Igusa. *Derived delooping levels and finitistic dimension.* 2025. — [DOI](https://doi.org/10.1016/j.aim.2025.110152)
+- **[SOTA]** Marcos Barrios, Marcelo Lanzilotta, Gustavo Mata. *Delooping Levels.* 2026. — [DOI](https://doi.org/10.1007/s10468-026-10380-x)
 
 ## 10. Worked Example / Concrete Special Case
 

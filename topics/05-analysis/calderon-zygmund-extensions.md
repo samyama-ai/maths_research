@@ -4,10 +4,11 @@ title: "Calderon Zygmund Extensions"
 topic: 05-analysis
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Calderón–Zygmund Extensions
@@ -94,13 +95,15 @@ Precisely: the implication "$R_\mu$ bounded $\Rightarrow$ $\beta_{\mu,2}^2 \,\fr
 
 Farag's theorem rules out the obvious candidate for (1). Whether a non-symmetric, higher-order, or variational substitute exists is the open mathematical step.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Barcelona/UAB school (Tolsa, Mateu, Prat, Dąbrowski).** Extensions of the codimension-1 method; connections between Riesz transforms, elliptic measure, and the two-phase problem. Dąbrowski's work on cones and $\beta$-numbers gives new sufficient conditions for rectifiability from singular-integral hypotheses. *(frontier — verify)*
 - **Michigan State / Kent (Volberg, Jaye, Nazarov).** Reflectionless measures and Wolff energies in fractional codimension; the Mem. AMS 266 (2020) framework is being pushed toward codimension between $1$ and $2$. *(frontier — verify)*
 - **Sparse-domination community (Lerner, Ombrosi, Di Plinio, Ou, Hytönen).** Determining the sharp $A_2$ exponent for $T_\Omega$, $\Omega\in L^\infty$; the conjecture is linear in $[w]_{A_2}$, and current lower bounds do not exclude it.
 - **Metric-measure CZ theory (Hytönen, Kairema, Martikainen, Nazarov).** Non-homogeneous $Tb$ theorems in general metric spaces; the state of the art requires upper regularity.
 - **Rectifiability of measures of non-integer dimension** and the relation to $s$-Riesz transforms for $s \notin \mathbb{Z}$ (Eiderman–Nazarov–Volberg, *The $s$-Riesz transform of an $s$-dimensional measure in $\mathbb{R}^2$ is unbounded for $1<s<2$*, J. Anal. Math. 122, 2014).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Dąbrowski et al. (2025) on *Analytic capacity and dimension of sets with plenty of big projections* ([DOI](https://doi.org/10.1090/tran/9265)); and Beltran et al. (2024) on *Multi-scale Sparse Domination* ([DOI](https://doi.org/10.1090/memo/1491)).
 
 ## 8. Future Work
 
@@ -126,6 +129,8 @@ Farag's theorem rules out the obvious candidate for (1). Whether a non-symmetric
 - **[Survey]** X. Tolsa. *Analytic Capacity, the Cauchy Transform, and Non-homogeneous Calderón–Zygmund Theory.* Progress in Mathematics 307, Birkhäuser, 2014. [DOI](https://doi.org/10.1007/978-3-319-00596-6)
 - **[Survey]** A. Volberg. *Calderón–Zygmund Capacities and Operators on Nonhomogeneous Spaces.* CBMS Regional Conference Series 100, AMS, 2003. [DOI](https://doi.org/10.1090/cbms/100)
 - **[Survey]** P. Mattila. *Geometry of Sets and Measures in Euclidean Spaces.* Cambridge University Press, 1995.
+- **[SOTA]** Damian Dąbrowski, Michele Villa. *Analytic capacity and dimension of sets with plenty of big projections.* 2025. — [DOI](https://doi.org/10.1090/tran/9265)
+- **[SOTA]** David Beltran, Joris Roos, Andreas Seeger. *Multi-scale Sparse Domination.* 2024. — [DOI](https://doi.org/10.1090/memo/1491)
 
 ## 10. Worked Example / Concrete Special Case
 

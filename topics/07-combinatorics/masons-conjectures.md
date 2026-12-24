@@ -4,10 +4,11 @@ title: "Mason's Conjectures"
 topic: 07-combinatorics
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Mason's Conjectures
@@ -91,13 +92,15 @@ For Mason's three inequalities the gap is closed: Sections 4 and 1 coincide. The
 2. **Intersection analogue.** Prove or refute: for matroids $M_1, M_2$ on $E$, the numbers $J_k = \\#\{S : |S| = k,\ S \in \mathcal{I}(M_1)\cap\mathcal{I}(M_2)\}$ are log-concave. The missing step is a substitute for $M$-convexity of the support, which is exactly what intersection destroys.
 3. **Stanley's $h$-vector conjecture.** Log-concavity of the $h$-vector of a matroid complex is implied by the above machinery; purity as an $O$-sequence is not, because it is a monomial-ideal statement with no known polynomial-positivity certificate.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Lorentzian/negative-dependence school** (Brändén, Huh, Leake, and the Berkeley–Princeton–IAS orbit): classifying Lorentzian polynomials beyond matroids, and extending to polymatroids and valuated matroids.
 - **Markov-chain consequences** (Anari, Oveis Gharan, Vinzant, Liu, Cryan–Guo–Mousa): complete log-concavity yields a mixing-time bound of $O(r \log n)$ for the bases-exchange walk, giving an FPRAS for counting bases of a matroid. This application, not the inequality, drives most current activity.
 - **Combinatorial atlas** (Chan, Pak): elementary hyperbolic-matrix framework reproving Heron–Rota–Welsh and giving equality conditions; extension to independence numbers and to poset inequalities is active *(frontier — verify)*.
 - **Tautological matroid classes** (Berget, Eur, Spink, Tseng; Eur, Huh, Larson): $K$-theoretic and Chow-theoretic invariants that recover Mason's inequalities and predict new ones, e.g. for the Tutte polynomial and Merino–Welsh.
 - **Intersection and correlation** (Huh, Schröter, Wang; Bérczi–Schwartz): correlation bounds for two matroids as an approach to item 2 of Section 6 *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Chan et al. (2024) on *Log-concave poset inequalities* ([DOI](https://doi.org/10.56994/jamr.002.001.003)); and Anari et al. (2024) on *Log-concave polynomials III: Mason’s ultra-log-concavity conjecture for independent sets of matroids* ([DOI](https://doi.org/10.1090/proc/16724)).
 
 ## 8. Future Work
 
@@ -110,20 +113,22 @@ For Mason's three inequalities the gap is closed: Sections 4 and 1 coincide. The
 ## 9. Key References
 
 - **[Foundational]** J. H. Mason. *Matroids: unimodal conjectures and Motzkin's problem.* In: Combinatorics (Proc. Conf. Combinatorial Mathematics, Math. Inst., Oxford, 1972), pp. 207–220. Institute of Mathematics and its Applications, 1972.
-- **[Foundational]** D. J. A. Welsh. *Matroid Theory.* Academic Press, London, 1976.
-- **[Foundational]** J. Oxley. *Matroid Theory*, 2nd ed. Oxford University Press, 2011.
+- **[Foundational]** D. J. A. Welsh. *Matroid Theory.* Academic Press, London, 1976. [DOI](https://doi.org/10.1007/978-1-4612-9914-1_10)
+- **[Foundational]** J. Oxley. *Matroid Theory*, 2nd ed. Oxford University Press, 2011. [DOI](https://doi.org/10.1093/acprof:oso/9780198566946.001.0001)
 - **[Historical]** C. Mahoney. *On the unimodality of the independent set numbers of a class of matroids.* Journal of Combinatorial Theory, Series B, 39 (1985), 77–85.
 - **[Historical]** Y. O. Hamidoune, I. Salaün. *On the independence numbers of a matroid.* Journal of Combinatorial Theory, Series B, 47 (1989), 146–152.
 - **[Partial]** M. Lenz. *The f-vector of a representable-matroid complex is log-concave.* Advances in Applied Mathematics, 51 (2013), 543–545.
-- **[Partial]** J. Huh. *h-vectors of matroids and logarithmic concavity.* Advances in Mathematics, 270 (2015), 49–59.
-- **[SOTA]** K. Adiprasito, J. Huh, E. Katz. *Hodge theory for combinatorial geometries.* Annals of Mathematics, 188 (2018), 381–452.
-- **[SOTA]** P. Brändén, J. Huh. *Lorentzian polynomials.* Annals of Mathematics, 192 (2020), 821–891.
+- **[Partial]** J. Huh. *h-vectors of matroids and logarithmic concavity.* Advances in Mathematics, 270 (2015), 49–59. [DOI](https://doi.org/10.1016/j.aim.2014.11.002)
+- **[SOTA]** K. Adiprasito, J. Huh, E. Katz. *Hodge theory for combinatorial geometries.* Annals of Mathematics, 188 (2018), 381–452. [DOI](https://doi.org/10.4007/annals.2018.188.2.1)
+- **[SOTA]** P. Brändén, J. Huh. *Lorentzian polynomials.* Annals of Mathematics, 192 (2020), 821–891. [DOI](https://doi.org/10.4007/annals.2020.192.3.4)
 - **[SOTA]** N. Anari, K. Liu, S. Oveis Gharan, C. Vinzant. *Log-concave polynomials III: Mason's ultra-log-concavity conjecture for independent sets of matroids.* Proceedings of the American Mathematical Society, 152 (2024), 1969–1981.
-- **[SOTA]** J. Huh, B. Schröter, B. Wang. *Correlation bounds for fields and matroids.* Journal of the European Mathematical Society, 24 (2022), 1335–1351.
-- **[Recent]** A. Berget, C. Eur, H. Spink, D. Tseng. *Tautological classes of matroids.* Inventiones Mathematicae, 233 (2023), 951–1039.
-- **[Survey]** M. Baker. *Hodge theory in combinatorics.* Bulletin of the American Mathematical Society, 55 (2018), 57–80.
-- **[Survey]** S. H. Chan, I. Pak. *Introduction to the combinatorial atlas.* Expositiones Mathematicae, 40 (2022), 1014–1048.
-- **[Context]** R. P. Stanley. *Cohen–Macaulay complexes.* In: Higher Combinatorics (M. Aigner, ed.), Reidel, 1977, 51–62.
+- **[SOTA]** J. Huh, B. Schröter, B. Wang. *Correlation bounds for fields and matroids.* Journal of the European Mathematical Society, 24 (2022), 1335–1351. [DOI](https://doi.org/10.4171/jems/1119)
+- **[Recent]** A. Berget, C. Eur, H. Spink, D. Tseng. *Tautological classes of matroids.* Inventiones Mathematicae, 233 (2023), 951–1039. [DOI](https://doi.org/10.1007/s00222-023-01194-5)
+- **[Survey]** M. Baker. *Hodge theory in combinatorics.* Bulletin of the American Mathematical Society, 55 (2018), 57–80. [DOI](https://doi.org/10.1090/bull/1599)
+- **[Survey]** S. H. Chan, I. Pak. *Introduction to the combinatorial atlas.* Expositiones Mathematicae, 40 (2022), 1014–1048. [DOI](https://doi.org/10.1016/j.exmath.2022.08.003)
+- **[Context]** R. P. Stanley. *Cohen–Macaulay complexes.* In: Higher Combinatorics (M. Aigner, ed.), Reidel, 1977, 51–62. [DOI](https://doi.org/10.1007/978-94-010-1220-1_3)
+- **[SOTA]** Swee Hong Chan, Igor Pak. *Log-concave poset inequalities.* 2024. — [DOI](https://doi.org/10.56994/jamr.002.001.003)
+- **[SOTA]** Nima Anari, Kuikui Liu, et al.. *Log-concave polynomials III: Mason’s ultra-log-concavity conjecture for independent sets of matroids.* 2024. — [DOI](https://doi.org/10.1090/proc/16724)
 
 ## 10. Worked Example / Concrete Special Case
 

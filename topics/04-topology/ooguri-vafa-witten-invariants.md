@@ -4,10 +4,11 @@ title: "Ooguri-Vafa-Witten Invariants"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Ooguri-Vafa-Witten Invariants
@@ -82,13 +83,15 @@ Integrality is proven; **meaning is not**. The gap has two edges:
 1. *Open side:* between Liu–Peng's statement "$N_{R,g,Q}\in\mathbb{Z}$" and the assertion "$N_{R,g,Q}=\pm\dim$ of a BPS cohomology / an enumerative count of embedded curves". Closing it requires either (a) a construction of open Gromov–Witten theory for conormal Lagrangians that is deformation-invariant and skein-valued for *all* knots — Ekholm–Shende give the framework but a full construction covering non-algebraic knots is unfinished — or (b) an extension of the knots–quivers correspondence from rational links to all links, which would import Efimov's DT positivity/integrality wholesale.
 2. *Four-dimensional side:* between computed instanton-branch series on specific surfaces and modularity of the *total* invariant for arbitrary $r$ and arbitrary $X$. The precise missing step is a universality theorem for monopole-branch contributions in rank $r\ge 4$ plus a proof that the resulting series lies in a finite-dimensional space of (mock) modular forms.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Skein-valued curve counting.** Ekholm–Shende and collaborators (Uppsala, Berkeley, IHÉS) develop skein-valued open GW invariants; recent work extends the recursion ("skein valued mirror symmetry") to toric branes and to knot conormals beyond the algebraic case. *(frontier — verify)*
 - **Knots–quivers beyond rational links.** Warsaw (Sułkowski), Lisbon (Stošić) and Bonn groups push the correspondence to arborescent and Montesinos links, and study non-uniqueness of the quiver. Multi-cover skein relations are a leading tool. *(frontier — verify)*
 - **HOMFLY homology and refined BPS.** Gorsky, Nawata, Oblomkov, Rasmussen, Shende: categorified $N_{R,g,Q}$ as Poincaré polynomials of triply-graded homology; positivity conjectures for algebraic knots.
 - **Vafa–Witten theory.** Tanaka–Thomas, Göttsche–Kool, Laarakker, Jiang: refined and $K$-theoretic Vafa–Witten invariants, higher rank, surfaces with $\mathbb{C}^*$-actions, and links to Donaldson invariants via the Mochizuki formula.
 - **Cohomological Hall algebras** (Kontsevich–Soibelman school, Davison, Meinhardt) supply the structural source of integrality that both sides ultimately want.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Bousseau et al. (2024) on *Stable maps to Looijenga pairs* ([DOI](https://doi.org/10.2140/gt.2024.28.393)); and Cheng et al. (2024) on *3-Manifolds and VOA Characters* ([DOI](https://doi.org/10.1007/s00220-023-04889-1)).
 
 ## 8. Future Work
 
@@ -102,7 +105,7 @@ Integrality is proven; **meaning is not**. The gap has two edges:
 
 - **[Foundational]** C. Vafa, E. Witten. *A strong coupling test of S-duality.* Nuclear Physics B **431** (1994), 3–77. [DOI](https://doi.org/10.1016/0550-3213(94)90097-3)
 - **[Foundational]** H. Ooguri, C. Vafa. *Knot invariants and topological strings.* Nuclear Physics B **577** (2000), 419–438. [DOI](https://doi.org/10.1016/s0550-3213(00)00118-8)
-- **[Foundational]** R. Gopakumar, C. Vafa. *M-theory and topological strings I, II.* Preprints hep-th/9809187, hep-th/9812127 (1998).
+- **[Foundational]** R. Gopakumar, C. Vafa. *M-theory and topological strings I, II.* Preprints hep-th/9809187, hep-th/9812127 (1998). [arXiv:hep-th/9812127](https://arxiv.org/abs/hep-th/9812127)
 - **[Foundational]** J. M. F. Labastida, M. Mariño, C. Vafa. *Knots, links and branes at large N.* JHEP **2000**, no. 11, 007. [DOI](https://doi.org/10.1088/1126-6708/2000/11/007)
 - **[Foundational]** J. M. F. Labastida, M. Mariño. *A new point of view in the theory of knot and link invariants.* Journal of Knot Theory and Its Ramifications **11** (2002), 173–197. [DOI](https://doi.org/10.1142/s0218216502001561)
 - **[SOTA]** K. Liu, P. Peng. *Proof of the Labastida–Mariño–Ooguri–Vafa conjecture.* Journal of Differential Geometry **85** (2010), 479–525. [DOI](https://doi.org/10.4310/jdg/1292940692)
@@ -110,13 +113,15 @@ Integrality is proven; **meaning is not**. The gap has two edges:
 - **[SOTA]** D. Maulik. *Stable pairs and the HOMFLY polynomial.* Inventiones Mathematicae **204** (2016), 787–831. [DOI](https://doi.org/10.1007/s00222-015-0624-6)
 - **[SOTA]** P. Kucharski, M. Reineke, M. Stošić, P. Sułkowski. *Knots-quivers correspondence.* Advances in Theoretical and Mathematical Physics **23** (2019), 1849–1902. [DOI](https://doi.org/10.4310/atmp.2019.v23.n7.a4)
 - **[SOTA]** A. I. Efimov. *Cohomological Hall algebra of a symmetric quiver.* Compositio Mathematica **148** (2012), 1133–1146. [DOI](https://doi.org/10.1112/s0010437x12000152)
-- **[SOTA]** M. Stošić, P. Wedrich. *Rational links and DT invariants of quivers.* International Mathematics Research Notices (2021).
-- **[SOTA]** T. Ekholm, V. Shende. *Skeins on branes.* Preprint arXiv:1901.08027 (2019).
+- **[SOTA]** M. Stošić, P. Wedrich. *Rational links and DT invariants of quivers.* International Mathematics Research Notices (2021). [DOI](https://doi.org/10.1093/imrn/rny289)
+- **[SOTA]** T. Ekholm, V. Shende. *Skeins on branes.* Preprint arXiv:1901.08027 (2019). [DOI](https://doi.org/10.5802/pmihes.30)
 - **[SOTA]** Y. Tanaka, R. P. Thomas. *Vafa–Witten invariants for projective surfaces I: stable case.* Journal of Algebraic Geometry **29** (2020), 603–668; *II: semistable case.* Pure and Applied Mathematics Quarterly **13** (2017), 517–562. [DOI](https://doi.org/10.1090/jag/738)
 - **[SOTA]** L. Göttsche, M. Kool. *Virtual refinements of the Vafa–Witten formula.* Communications in Mathematical Physics **376** (2020), 1–49. [DOI](https://doi.org/10.1007/s00220-020-03748-7)
 - **[Related]** E. Ionel, T. Parker. *The Gopakumar–Vafa formula for symplectic manifolds.* Annals of Mathematics **187** (2018), 1–64. [DOI](https://doi.org/10.4007/annals.2018.187.1.1)
 - **[Related]** X.-S. Lin, H. Zheng. *On the Hecke algebras and the colored HOMFLY polynomial.* Transactions of the AMS **362** (2010), 1–18. [DOI](https://doi.org/10.1090/s0002-9947-09-04691-1)
-- **[Survey]** M. Mariño. *Chern–Simons Theory, Matrix Models, and Topological Strings.* Oxford University Press, 2005.
+- **[Survey]** M. Mariño. *Chern–Simons Theory, Matrix Models, and Topological Strings.* Oxford University Press, 2005. [DOI](https://doi.org/10.1093/acprof:oso/9780198568490.001.0001)
+- **[SOTA]** Pierrick Bousseau, Andrea Brini, Michel van Garrel. *Stable maps to Looijenga pairs.* 2024. — [DOI](https://doi.org/10.2140/gt.2024.28.393)
+- **[SOTA]** Miranda C. N. Cheng, Sungbong Chun, et al.. *3-Manifolds and VOA Characters.* 2024. — [DOI](https://doi.org/10.1007/s00220-023-04889-1)
 
 ## 10. Worked Example / Concrete Special Case
 

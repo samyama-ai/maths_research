@@ -4,10 +4,11 @@ title: "Macroscopic Fluctuation Theory for Driven Lattice Gases"
 topic: 09-probability
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Macroscopic Fluctuation Theory for Driven Lattice Gases
@@ -92,13 +93,15 @@ Proven: models that are simultaneously (a) gradient, (b) attractive or with prod
 
 The precise missing step is a superexponential local-equilibrium estimate at speed $N^d$ for non-gradient, non-reversible dynamics, combined with a $\Gamma$-density theorem for paths of finite $I$. Separately, even given the dynamical LDP, deducing the static LDP requires proving that the quasipotential defined by the infimum coincides with the unique viscosity solution of the Hamilton–Jacobi equation — currently verified only where an exact solution exists.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Rome/IMPA/Leiden school** (Bertini, Landim, Jona-Lasinio's successors, Gabrielli): quasipotential regularity, boundary-driven models with several conserved quantities.
 - **Gradient-flow/GENERIC reformulations** (Mielke, Peletier, Renger; Berlin–Eindhoven): MFT functionals as $\Gamma$-limits of microscopic relative-entropy functionals, giving a route to the lower bound without path-density arguments. *(frontier — verify)*
 - **Weak-solution/kinetic approaches to non-gradient LDPs** (Quastel-school, Jara, Menezes): stochastic Burgers/KPZ scaling and energy solutions used to control the crossover regime $E \sim N^{-\gamma}$, $\gamma\in(0,1)$. *(frontier — verify)*
 - **Integrable-probability cross-validation:** exact current cumulants for ASEP/KPZ fixed point used to test MFT predictions in the weakly asymmetric limit.
 - **Dynamical phase transitions:** rigorous confirmation of the Bodineau–Derrida symmetry-breaking transition in KMP-type models, and of travelling-wave optimal profiles.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Quastel et al. (2024) on *Hydrodynamic large deviations of TASEP* ([DOI](https://doi.org/10.1002/cpa.22233)); and Krajnik et al. (2024) on *Universal anomalous fluctuations in charged single-file systems* ([DOI](https://doi.org/10.1103/physrevresearch.6.013260)).
 
 ## 8. Future Work
 
@@ -110,18 +113,20 @@ The precise missing step is a superexponential local-equilibrium estimate at spe
 
 ## 9. Key References
 
-- **[Foundational]** C. Kipnis, S. Olla, S. R. S. Varadhan. *Hydrodynamics and large deviation for simple exclusion processes.* Communications on Pure and Applied Mathematics 42 (1989), 115–137.
-- **[Foundational]** C. Kipnis, C. Landim. *Scaling Limits of Interacting Particle Systems.* Grundlehren der mathematischen Wissenschaften 320, Springer, 1999.
-- **[Foundational]** L. Bertini, A. De Sole, D. Gabrielli, G. Jona-Lasinio, C. Landim. *Fluctuations in stationary nonequilibrium states of irreversible processes.* Physical Review Letters 87 (2001), 040601.
-- **[Foundational]** L. Bertini, A. De Sole, D. Gabrielli, G. Jona-Lasinio, C. Landim. *Macroscopic fluctuation theory for stationary non-equilibrium states.* Journal of Statistical Physics 107 (2002), 635–675.
-- **[Survey]** L. Bertini, A. De Sole, D. Gabrielli, G. Jona-Lasinio, C. Landim. *Macroscopic fluctuation theory.* Reviews of Modern Physics 87 (2015), 593–636.
-- **[Foundational]** B. Derrida, J. L. Lebowitz. *Exact large deviation function in the asymmetric exclusion process.* Physical Review Letters 80 (1998), 209–213.
+- **[Foundational]** C. Kipnis, S. Olla, S. R. S. Varadhan. *Hydrodynamics and large deviation for simple exclusion processes.* Communications on Pure and Applied Mathematics 42 (1989), 115–137. [DOI](https://doi.org/10.1002/cpa.3160420202)
+- **[Foundational]** C. Kipnis, C. Landim. *Scaling Limits of Interacting Particle Systems.* Grundlehren der mathematischen Wissenschaften 320, Springer, 1999. [DOI](https://doi.org/10.1007/978-3-662-03752-2)
+- **[Foundational]** L. Bertini, A. De Sole, D. Gabrielli, G. Jona-Lasinio, C. Landim. *Fluctuations in stationary nonequilibrium states of irreversible processes.* Physical Review Letters 87 (2001), 040601. [DOI](https://doi.org/10.1103/physrevlett.87.040601)
+- **[Foundational]** L. Bertini, A. De Sole, D. Gabrielli, G. Jona-Lasinio, C. Landim. *Macroscopic fluctuation theory for stationary non-equilibrium states.* Journal of Statistical Physics 107 (2002), 635–675. [DOI](https://doi.org/10.1023/a:1014525911391)
+- **[Survey]** L. Bertini, A. De Sole, D. Gabrielli, G. Jona-Lasinio, C. Landim. *Macroscopic fluctuation theory.* Reviews of Modern Physics 87 (2015), 593–636. [DOI](https://doi.org/10.1103/revmodphys.87.593)
+- **[Foundational]** B. Derrida, J. L. Lebowitz. *Exact large deviation function in the asymmetric exclusion process.* Physical Review Letters 80 (1998), 209–213. [DOI](https://doi.org/10.1103/physrevlett.80.209)
 - **[Foundational]** B. Derrida, J. L. Lebowitz, E. R. Speer. *Free energy functional for nonequilibrium systems: an exact result.* Physical Review Letters 87 (2001), 150601.
-- **[SOTA]** T. Bodineau, B. Derrida. *Current fluctuations in nonequilibrium diffusive systems: an additivity principle.* Physical Review Letters 92 (2004), 180601.
-- **[SOTA]** L. Bertini, C. Landim, M. Mourragui. *Dynamical large deviations for the boundary driven weakly asymmetric exclusion process.* Annals of Probability 37 (2009), 2357–2403.
-- **[SOTA]** L. Bertini, A. De Sole, D. Gabrielli, G. Jona-Lasinio, C. Landim. *Non equilibrium current fluctuations in stochastic lattice gases.* Journal of Statistical Physics 123 (2006), 237–276.
-- **[Survey]** B. Derrida. *Non-equilibrium steady states: fluctuations and large deviations of the density and of the current.* Journal of Statistical Mechanics: Theory and Experiment (2007), P07023.
-- **[Related]** L. Bertini, G. Giacomin. *Stochastic Burgers and KPZ equations from particle systems.* Communications in Mathematical Physics 183 (1997), 571–607.
+- **[SOTA]** T. Bodineau, B. Derrida. *Current fluctuations in nonequilibrium diffusive systems: an additivity principle.* Physical Review Letters 92 (2004), 180601. [DOI](https://doi.org/10.1103/physrevlett.92.180601)
+- **[SOTA]** L. Bertini, C. Landim, M. Mourragui. *Dynamical large deviations for the boundary driven weakly asymmetric exclusion process.* Annals of Probability 37 (2009), 2357–2403. [DOI](https://doi.org/10.1214/09-aop472)
+- **[SOTA]** L. Bertini, A. De Sole, D. Gabrielli, G. Jona-Lasinio, C. Landim. *Non equilibrium current fluctuations in stochastic lattice gases.* Journal of Statistical Physics 123 (2006), 237–276. [DOI](https://doi.org/10.1007/s10955-006-9056-4)
+- **[Survey]** B. Derrida. *Non-equilibrium steady states: fluctuations and large deviations of the density and of the current.* Journal of Statistical Mechanics: Theory and Experiment (2007), P07023. [DOI](https://doi.org/10.1088/1742-5468/2007/07/p07023)
+- **[Related]** L. Bertini, G. Giacomin. *Stochastic Burgers and KPZ equations from particle systems.* Communications in Mathematical Physics 183 (1997), 571–607. [DOI](https://doi.org/10.1007/s002200050044)
+- **[SOTA]** Jeremy Quastel, Li‐Cheng Tsai. *Hydrodynamic large deviations of TASEP.* 2024. — [DOI](https://doi.org/10.1002/cpa.22233)
+- **[SOTA]** Žiga Krajnik, Johannes Schmidt, et al.. *Universal anomalous fluctuations in charged single-file systems.* 2024. — [DOI](https://doi.org/10.1103/physrevresearch.6.013260)
 
 ## 10. Worked Example / Concrete Special Case
 

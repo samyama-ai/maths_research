@@ -4,10 +4,11 @@ title: "Marden Conjecture"
 topic: 05-analysis
 status: solved-recently
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Marden Conjecture (Tameness Conjecture for Hyperbolic 3-Manifolds)
@@ -95,13 +96,15 @@ Residual gaps in the surrounding programme:
 2. **Pinched negative curvature $\Rightarrow$ variable curvature.** Tameness holds for $-b^2 \le K \le -a^2 < 0$ (Agol; Bowditch). For curvature merely $K \le 0$ or $K < 0$ unpinched, the statement is open.
 3. **Higher rank and dimension $\ge 4$.** Tameness is false in $\mathbb{H}^4$; the correct replacement statement (e.g. for convex-cocompact or relatively hyperbolic subgroups of higher-rank Lie groups, or Anosov representations) is not formulated in full generality.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Classification and rigidity.** Post-tameness work centres on the Ending Lamination Theorem and its refinements: model-manifold bilipschitz constants (Minsky; Brock–Canary–Minsky), and quantitative versions with explicit constants *(frontier — verify)*.
 - **Cannon–Thurston maps.** Mahan Mj's theorem that every finitely generated Kleinian surface group admits a continuous Cannon–Thurston map $\partial\mathbb{H}^2 \to \partial\mathbb{H}^3$ (Annals, 2014) uses tameness; current work extends this to relatively hyperbolic and free-group settings, and to $\mathrm{Out}(F_n)$ analogues (Mj, Dowdall–Kapovich–Taylor).
 - **Effective geometrization.** Groups at Illinois (Agol, Dunfield), Warwick (Bowditch), Michigan/Utah (Canary), and Chicago/Berkeley (Calegari) pursue algorithmic and effective versions: deciding tameness data from a finite generating set, and effective bounds on convex-core geometry.
 - **Higher-dimensional and higher-rank analogues.** Ongoing search for the right tameness statement for Anosov representations and for discrete subgroups of $\mathrm{Isom}(\mathbb{H}^n)$, $n \ge 4$, under extra hypotheses such as local connectivity of the limit set *(frontier — verify)*.
 - **Random and generic Kleinian groups.** Statistical questions about the frequency of degenerate ends in the deformation space $\mathrm{AH}(M)$, and local connectivity of $\mathrm{AH}(M)$ (Bromberg's non-local-connectivity result for punctured-torus groups leaves the general picture open).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Haïssinsky et al. (2026) on *Quasi-Isometric Rigidity of Three-Manifold Groups* ([DOI](https://doi.org/10.56994/jamr.004.002.002)); and Elzenaar et al. (2024) on *Concrete One Complex Dimensional Moduli Spaces of Hyperbolic Manifolds and Orbifolds: Kleinian Groups and the Generalised Riley Slices* ([DOI](https://doi.org/10.1007/978-3-031-47417-0_2)).
 
 ## 8. Future Work
 
@@ -122,9 +125,11 @@ Residual gaps in the surrounding programme:
 - **[SOTA]** B. H. Bowditch. *Notes on tameness.* L'Enseignement Mathématique **56** (2010), 229–285. [DOI](https://doi.org/10.4171/lem/56-3-2)
 - **[SOTA]** J. Brock, R. Canary, Y. Minsky. *The classification of Kleinian surface groups, II: The Ending Lamination Conjecture.* Annals of Mathematics **176** (2012), 1–149. [DOI](https://doi.org/10.4007/annals.2012.176.1.1)
 - **[Related]** B. H. Bowditch and G. Mess. *A 4-dimensional Kleinian group.* Transactions of the AMS **344** (1994), 391–405. [DOI](https://doi.org/10.2307/2154722)
-- **[Survey]** R. D. Canary. *Marden's tameness conjecture: history and applications.* In *Geometry, Analysis and Topology of Discrete Groups*, ALM 6, Higher Education Press / International Press, 2008, 137–162.
+- **[Survey]** R. D. Canary. *Marden's tameness conjecture: history and applications.* In *Geometry, Analysis and Topology of Discrete Groups*, ALM 6, Higher Education Press / International Press, 2008, 137–162. [arXiv:1008.0118](https://arxiv.org/abs/1008.0118)
 - **[Book]** A. Marden. *Hyperbolic Manifolds: An Introduction in 2 and 3 Dimensions.* Cambridge University Press, 2016.
 - **[Book]** M. Kapovich. *Hyperbolic Manifolds and Discrete Groups.* Birkhäuser, 2001.
+- **[SOTA]** Peter Haïssinsky, Cyril Lecuire. *Quasi-Isometric Rigidity of Three-Manifold Groups.* 2026. — [DOI](https://doi.org/10.56994/jamr.004.002.002)
+- **[SOTA]** Alex Elzenaar, Gaven J. Martin, Jeroen Schillewaert. *Concrete One Complex Dimensional Moduli Spaces of Hyperbolic Manifolds and Orbifolds: Kleinian Groups and the Generalised Riley Slices.* 2024. — [DOI](https://doi.org/10.1007/978-3-031-47417-0_2)
 
 ## 10. Worked Example / Concrete Special Case
 

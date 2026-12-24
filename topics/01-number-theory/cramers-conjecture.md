@@ -4,10 +4,11 @@ title: "Cramer's Conjecture"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Cramer's Conjecture
@@ -81,13 +82,15 @@ The mathematical gap between what is proven and what is conjectured is immense, 
 
 To cross this boundary, mathematicians must develop an entirely new framework capable of proving extreme uniformity in the distribution of primes. The jump from $x^{0.5}$ to $(\log x)^2$ requires a technique that does not rely strictly on the zeroes of $L$-functions or traditional sieve theory, or it requires a profound breakthrough in bounding exponential sums over primes in microscopic intervals.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 Research approaches are largely split into analytical bounds and probabilistic modeling:
 - **Refinement of Sieve Methods:** Researchers continue to refine the Maynard-Tao sieve (which revolutionized the study of *small* gaps between primes) to see if multidimensional sieves can yield tighter bounds on *large* gaps.
 - **Improved Random Models:** Following Granville's work, groups are exploring random models that incorporate the Maier matrix method and deep structural congruences to accurately predict the frequency of extreme prime gaps.
 - **Lower Bound Exponents:** Significant energy is currently devoted to improving the constant $c$ in the Ford-Green-Konyagin-Maynard-Tao lower bound. * (frontier — verify)* Some unpublished preprints suggest the possibility of introducing an additional $\log \log \log p_n$ factor into the numerator of the lower bound.
 - **Computational Verification:** The Gaps Project continues utilizing GPU clusters and distributed computing to search for prime gaps beyond the $10^{19}$ barrier, monitoring the ratio $g_n / (\log p_n)^2$.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Msliki et al. (2026) on *The anatomy of the record prime gaps on the eight-level wheel: recurrence, merging, classes, families, and the wave that completes a gap* ([DOI](https://doi.org/10.5281/zenodo.24677664)).
 
 ## 8. Future Work
 
@@ -103,6 +106,7 @@ Leading analytic number theorists have outlined potential long-term strategies f
 - **[SOTA / Recent]** Ford, K., Green, B., Konyagin, S., Maynard, J., & Tao, T. *Long gaps between primes.* Journal of the American Mathematical Society, 29(1), 73-111, 2014.
 - **[Survey]** Granville, A. *Harald Cramér and the distribution of prime numbers.* Scandinavian Actuarial Journal, 1995(1), 12-28, 1995. [DOI](https://doi.org/10.1080/03461238.1995.10413946)
 - **[Survey]** Soundararajan, K. *Small gaps between prime numbers: The work of Goldston-Pintz-Yıldırım.* Bulletin of the American Mathematical Society, 44(1), 1-18, 2007.
+- **[SOTA]** Modhar Mohammed Torki Msliki, Fawaz Modhar Maliki. *The anatomy of the record prime gaps on the eight-level wheel: recurrence, merging, classes, families, and the wave that completes a gap.* 2026. — [DOI](https://doi.org/10.5281/zenodo.24677664)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Infinitude of Cullen Primes"
 topic: 01-number-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Infinitude of Cullen Primes
@@ -93,7 +94,7 @@ Leading number theorists suggest the following pathways:
 - **[Foundational]** Robinson, R. M. "A report on primes of the form $k \cdot 2^n + 1$ and on factors of Fermat numbers." *Proceedings of the American Mathematical Society*, 1958.
 - **[Foundational]** Hooley, C. *Applications of sieve methods to the theory of numbers*. Cambridge Tracts in Mathematics, 1976.
 - **[SOTA / Recent]** Keller, W. "Primes of the form $n \cdot 2^n + 1$ and $n \cdot 2^n - 1$." *Mathematics of Computation*, 1995.
-- **[Survey]** Guy, R. K. *Unsolved Problems in Number Theory*. Springer, 3rd Edition, 2004. (Section A).
+- **[Survey]** Guy, R. K. *Unsolved Problems in Number Theory*. Springer, 3rd Edition, 2004. (Section A). [DOI](https://doi.org/10.1017/s0025557200178817)
 - **[Survey]** Ribenboim, P. *The New Book of Prime Number Records*. Springer, 1996. [DOI](https://doi.org/10.1007/978-1-4612-0759-7)
 
 ## 10. Worked Example / Concrete Special Case

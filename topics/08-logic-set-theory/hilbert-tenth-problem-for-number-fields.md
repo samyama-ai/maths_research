@@ -4,10 +4,11 @@ title: "Hilbert Tenth Problem for Number Fields"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Hilbert's Tenth Problem for Number Fields
@@ -99,13 +100,15 @@ Wanted: undecidability of H10$/K$. The single missing step is:
 
 Equivalently: convert the known **universal** definition of $\mathbb{Z}$ in $\mathbb{Q}$ into an **existential** one, or bypass models entirely. Mazur's conjecture predicts that the direct conversion is impossible, so the gap is not quantitative but structural: the field of interpretation must change (e.g. to an anabelian, model-theoretic, or non-archimedean encoding).
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Consolidation of the 2024–25 proofs.** Koymans (Utrecht/Bonn) and Pagano (Leiden) continue with Rédei-symbol and additive-combinatorial control of $2$-Selmer groups in towers; Alpöge, Bhargava, Ho, Shnidman (Princeton/IAS, Hebrew University) develop rank-stability statements for higher-degree extensions. Both preprint lines are in refereeing/journal pipelines *(frontier — verify current publication status)*.
 - **Mazur's conjecture as a hard target.** Work relating $\overline{X(\mathbb{Q})}$ to Brauer–Manin and to the section conjecture (Stoll, Poonen, Cornelissen–Zahidi). Any counterexample to Mazur's conjecture would immediately reopen the direct route to H10$/\mathbb{Q}$.
 - **Quantifier economy over $\mathbb{Q}$.** Following Koenigsmann and Park, reduction of variable counts and quantifier alternations in definitions of $\mathbb{Z}$ in $K$; Daans (2021, 2023) improved universal definitions using quaternion-algebra and valuation-theoretic techniques.
 - **Decidability side.** No serious programme claims decidability of H10$/\mathbb{Q}$, but there is work on decidable fragments: bounded degree/variables, and the still-open decidability of H10 over $\mathbb{Q}$ restricted to $n\le 2$ variables or degree $\le 2$ (the quadratic case is decidable by Hasse–Minkowski).
 - **Adjacent open rings.** H10 over $\mathbb{C}(t_1)$ (open), $\mathbb{R}$-analogues, and $\mathbb{Z}$-analogues in $p$-adic settings; Eisenträger, Shlapentokh, Pasten and Miller (CUNY) work on Turing-degree and computability-theoretic refinements (e.g. HTP$(\mathbb{Q})$'s degree relative to HTP$(\mathbb{Z})$).
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Kundu et al. (2024) on *Studying Hilbert’s 10th problem via explicit elliptic curves* ([DOI](https://doi.org/10.1007/s00208-024-02879-9)); and Bunina et al. (2024) on *The Diophantine problem in Chevalley groups* ([DOI](https://doi.org/10.1016/j.jalgebra.2024.04.003)).
 
 ## 8. Future Work
 
@@ -117,27 +120,29 @@ Equivalently: convert the known **universal** definition of $\mathbb{Z}$ in $\ma
 
 ## 9. Key References
 
-- **[Foundational]** M. Davis, H. Putnam, J. Robinson. *The decision problem for exponential diophantine equations.* Annals of Mathematics 74 (1961), 425–436.
+- **[Foundational]** M. Davis, H. Putnam, J. Robinson. *The decision problem for exponential diophantine equations.* Annals of Mathematics 74 (1961), 425–436. [DOI](https://doi.org/10.2307/1970289)
 - **[Foundational]** Yu. Matiyasevich. *Enumerable sets are Diophantine.* Doklady Akademii Nauk SSSR 191 (1970), 279–282.
-- **[Foundational]** J. Denef. *Hilbert's tenth problem for quadratic rings.* Proceedings of the AMS 48 (1975), 214–220.
-- **[Foundational]** J. Denef. *Diophantine sets over algebraic integer rings II.* Transactions of the AMS 257 (1980), 227–236.
-- **[Foundational]** J. Denef, L. Lipshitz. *Diophantine sets over some rings of algebraic integers.* Journal of the London Mathematical Society 18 (1978), 385–391.
+- **[Foundational]** J. Denef. *Hilbert's tenth problem for quadratic rings.* Proceedings of the AMS 48 (1975), 214–220. [DOI](https://doi.org/10.1090/s0002-9939-1975-0360513-3)
+- **[Foundational]** J. Denef. *Diophantine sets over algebraic integer rings II.* Transactions of the AMS 257 (1980), 227–236. [DOI](https://doi.org/10.1090/s0002-9947-1980-0549163-x)
+- **[Foundational]** J. Denef, L. Lipshitz. *Diophantine sets over some rings of algebraic integers.* Journal of the London Mathematical Society 18 (1978), 385–391. [DOI](https://doi.org/10.1112/jlms/s2-18.3.385)
 - T. Pheidas. *Hilbert's tenth problem for a class of rings of algebraic integers.* Proceedings of the AMS 104 (1988), 611–620.
-- A. Shlapentokh. *Extension of Hilbert's tenth problem to some algebraic number fields.* Communications on Pure and Applied Mathematics 42 (1989), 939–962.
-- B. Poonen. *Using elliptic curves of rank one towards the undecidability of Hilbert's tenth problem over rings of algebraic integers.* Algorithmic Number Theory (ANTS-V), LNCS 2369, Springer, 2002, 33–42.
+- A. Shlapentokh. *Extension of Hilbert's tenth problem to some algebraic number fields.* Communications on Pure and Applied Mathematics 42 (1989), 939–962. [DOI](https://doi.org/10.1002/cpa.3160420703)
+- B. Poonen. *Using elliptic curves of rank one towards the undecidability of Hilbert's tenth problem over rings of algebraic integers.* Algorithmic Number Theory (ANTS-V), LNCS 2369, Springer, 2002, 33–42. [DOI](https://doi.org/10.1007/3-540-45455-1_4)
 - B. Poonen. *Hilbert's tenth problem and Mazur's conjecture for large subrings of $\mathbb{Q}$.* Journal of the AMS 16 (2003), 981–990.
 - G. Cornelissen, T. Pheidas, K. Zahidi. *Division-ample sets and the Diophantine problem for rings of integers.* Journal de Théorie des Nombres de Bordeaux 17 (2005), 727–735.
-- **[SOTA]** B. Mazur, K. Rubin. *Ranks of twists of elliptic curves and Hilbert's tenth problem.* Compositio Mathematica 146 (2010), 1–33.
+- **[SOTA]** B. Mazur, K. Rubin. *Ranks of twists of elliptic curves and Hilbert's tenth problem.* Compositio Mathematica 146 (2010), 1–33. [DOI](https://doi.org/10.1007/s00222-010-0252-0)
 - M. R. Murty, H. Pasten. *Elliptic curves, L-functions, and Hilbert's tenth problem.* Journal of Number Theory 182 (2018), 1–18.
 - B. Poonen. *Characterizing integers among rational numbers with a universal-existential formula.* American Journal of Mathematics 131 (2009), 675–682.
-- J. Koenigsmann. *Defining $\mathbb{Z}$ in $\mathbb{Q}$.* Annals of Mathematics 183 (2016), 73–93.
+- J. Koenigsmann. *Defining $\mathbb{Z}$ in $\mathbb{Q}$.* Annals of Mathematics 183 (2016), 73–93. [DOI](https://doi.org/10.4007/annals.2016.183.1.2)
 - J. Park. *A universal first-order formula defining the ring of integers in a number field.* Mathematical Research Letters 20 (2013), 961–980.
-- **[SOTA / Recent]** P. Koymans, C. Pagano. *Hilbert's tenth problem via additive combinatorics.* arXiv:2412.01768, 2024.
-- **[SOTA / Recent]** L. Alpöge, M. Bhargava, W. Ho, A. Shnidman. *Rank stability in quadratic extensions and Hilbert's tenth problem for the ring of integers of a number field.* arXiv:2501.18774, 2025.
-- **[Survey]** A. Shlapentokh. *Hilbert's Tenth Problem: Diophantine Classes and Extensions to Global Fields.* Cambridge University Press, 2007.
+- **[SOTA / Recent]** P. Koymans, C. Pagano. *Hilbert's tenth problem via additive combinatorics.* arXiv:2412.01768, 2024. [DOI](https://doi.org/10.1090/jams/1081)
+- **[SOTA / Recent]** L. Alpöge, M. Bhargava, W. Ho, A. Shnidman. *Rank stability in quadratic extensions and Hilbert's tenth problem for the ring of integers of a number field.* arXiv:2501.18774, 2025. [DOI](https://doi.org/10.1007/s00222-025-01392-3)
+- **[Survey]** A. Shlapentokh. *Hilbert's Tenth Problem: Diophantine Classes and Extensions to Global Fields.* Cambridge University Press, 2007. [DOI](https://doi.org/10.1017/cbo9780511542954)
 - **[Survey]** B. Poonen. *Undecidability in number theory.* Notices of the AMS 55 (2008), 344–350.
-- **[Survey]** B. Mazur. *The topology of rational points.* Experimental Mathematics 1 (1992), 35–45.
-- **[Survey]** Yu. Matiyasevich. *Hilbert's Tenth Problem.* MIT Press, 1993.
+- **[Survey]** B. Mazur. *The topology of rational points.* Experimental Mathematics 1 (1992), 35–45. [DOI](https://doi.org/10.1080/10586458.1992.10504244)
+- **[Survey]** Yu. Matiyasevich. *Hilbert's Tenth Problem.* MIT Press, 1993. [DOI](https://doi.org/10.2307/2974971)
+- **[SOTA]** Debanjana Kundu, Antonio Lei, Florian Sprung. *Studying Hilbert’s 10th problem via explicit elliptic curves.* 2024. — [DOI](https://doi.org/10.1007/s00208-024-02879-9)
+- **[SOTA]** Elena Igorevna Bunina, Alexei Myasnikov, Eugene Plotkin. *The Diophantine problem in Chevalley groups.* 2024. — [DOI](https://doi.org/10.1016/j.jalgebra.2024.04.003)
 
 ## 10. Worked Example / Concrete Special Case
 

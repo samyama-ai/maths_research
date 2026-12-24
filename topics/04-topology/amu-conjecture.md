@@ -4,10 +4,11 @@ title: "AMU Conjecture"
 topic: 04-topology
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # AMU Conjecture (Andersen–Masbaum–Ueno)
@@ -87,12 +88,14 @@ The precise barrier is a **uniform lower bound on the spectral spread**: one nee
 $$\liminf_{r\to\infty}\frac{4\pi}{r}\log\big|TV_r(M_\varphi)\big| > 0$$
 implies this, because a finite-order image would force sub-exponential (polynomial) growth of $TV_r(M_\varphi)$ via the trace formula $TV_r(M_\varphi) = \sum_c |\mathrm{tr}\,\rho_{r,c}(\varphi)|^2$-type identities. So AMU sits strictly between "hyperbolic mapping torus" and "exponential Turaev–Viro growth": the missing step is to derive exponential growth of $TV_r$ from hyperbolicity alone.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Volume-conjecture route.** Extending unconditional Chen–Yang asymptotics from fundamental shadow links to broader classes (Belletti, Detcherry, Kalfagianni, Yang, Ohtsuki). Each new family of hyperbolic fibered complements yields new AMU cases. *(frontier — verify)* Ongoing work on $TV_r$ growth under Dehn filling aims at all sufficiently long fillings of a fixed cusped manifold.
 - **Skein-module methods.** Kauffman bracket skein algebras of surfaces at roots of unity, their Azumaya loci and the Bonahon–Wong quantum trace, are being used to produce non-root-of-unity eigenvalue ratios directly from the dynamics of $\varphi$ on the character variety.
 - **Homological / arithmetic specializations.** Following Koberda–Santharoubane, quantum representations at small levels are compared with homology of finite covers; images of pseudo-Anosovs in these congruence-type quotients give order lower bounds. *(frontier — verify)*
 - **Groups.** Michigan State (Kalfagianni), Institut de Mathématiques de Bourgogne (Detcherry), IMJ-PRG Paris (Marché, Masbaum), Aarhus/QGM lineage (Andersen), and Chinese groups working on Chen–Yang asymptotics.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Brochier et al. (2026) on *A classification of modular functors via factorization homology* ([DOI](https://doi.org/10.2140/gt.2026.30.2157)).
 
 ## 8. Future Work
 
@@ -117,7 +120,8 @@ implies this, because a finite-order image would force sub-exponential (polynomi
 - **[SOTA / Recent]** T. Koberda, R. Santharoubane. *Quotients of surface groups and homology of finite covers via quantum representations.* Inventiones Mathematicae 206 (2016), 269–292. [DOI](https://doi.org/10.1007/s00222-016-0652-x)
 - **[SOTA / Recent]** J. Marché, M. Narimannejad. *Some asymptotics of topological quantum field theory via skein theory.* Duke Mathematical Journal 141 (2008), 573–587. [DOI](https://doi.org/10.1215/00127094-2007-006)
 - **[Survey]** V. Turaev. *Quantum Invariants of Knots and 3-Manifolds.* de Gruyter Studies in Mathematics 18, 1994 (3rd ed. 2016).
-- **[Survey]** B. Farb, D. Margalit. *A Primer on Mapping Class Groups.* Princeton University Press, 2012.
+- **[Survey]** B. Farb, D. Margalit. *A Primer on Mapping Class Groups.* Princeton University Press, 2012. [DOI](https://doi.org/10.1515/9781400839049)
+- **[SOTA]** Adrien Brochier, Lukas Woike. *A classification of modular functors via factorization homology.* 2026. — [DOI](https://doi.org/10.2140/gt.2026.30.2157)
 
 ## 10. Worked Example / Concrete Special Case
 

@@ -4,10 +4,11 @@ title: "Brouwer's Laplacian Spectrum Conjecture"
 topic: 07-combinatorics
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Brouwer's Laplacian Spectrum Conjecture
@@ -112,17 +113,17 @@ Concretely, the missing step is a bound of the form $S_k(G) \le S_k(H) + f(k)$ f
 
 ## 9. Key References
 
-- **[Foundational]** A. E. Brouwer and W. H. Haemers. *Spectra of Graphs.* Springer, Universitext, 2012. (Statement of the conjecture and background on Laplacian spectra.)
+- **[Foundational]** A. E. Brouwer and W. H. Haemers. *Spectra of Graphs.* Springer, Universitext, 2012. (Statement of the conjecture and background on Laplacian spectra.). [DOI](https://doi.org/10.1007/978-1-4614-1939-6)
 - **[Foundational]** R. Grone, R. Merris and V. S. Sunder. *The Laplacian spectrum of a graph.* SIAM Journal on Matrix Analysis and Applications 11 (1990), 218–238.
 - **[Foundational]** R. Grone and R. Merris. *The Laplacian spectrum of a graph II.* SIAM Journal on Discrete Mathematics 7 (1994), 221–229.
-- **[Key partial result]** W. H. Haemers, A. Mohammadian and B. Tayfeh-Rezaie. *On the sum of Laplacian eigenvalues of graphs.* Linear Algebra and its Applications 432 (2010), 2214–2221.
-- **[Key theorem]** H. Bai. *The Grone–Merris conjecture.* Transactions of the American Mathematical Society 363 (2011), 4463–4474.
-- **[SOTA / Recent]** Z. Du and B. Zhou. *Upper bounds for the sum of Laplacian eigenvalues of graphs.* Linear Algebra and its Applications 436 (2012), 3672–3683.
+- **[Key partial result]** W. H. Haemers, A. Mohammadian and B. Tayfeh-Rezaie. *On the sum of Laplacian eigenvalues of graphs.* Linear Algebra and its Applications 432 (2010), 2214–2221. [DOI](https://doi.org/10.1016/j.laa.2009.03.038)
+- **[Key theorem]** H. Bai. *The Grone–Merris conjecture.* Transactions of the American Mathematical Society 363 (2011), 4463–4474. [DOI](https://doi.org/10.1090/s0002-9947-2011-05393-6)
+- **[SOTA / Recent]** Z. Du and B. Zhou. *Upper bounds for the sum of Laplacian eigenvalues of graphs.* Linear Algebra and its Applications 436 (2012), 3672–3683. [DOI](https://doi.org/10.1016/j.laa.2012.01.007)
 - **[SOTA / Recent]** S. Wang, Y. Huang and B. Liu. *On a conjecture for the sum of Laplacian eigenvalues.* Mathematical and Computer Modelling 56 (2012), 60–68.
 - **[SOTA / Recent]** H. A. Ganie, A. M. Alghamdi and S. Pirzada. *On the sum of the Laplacian eigenvalues of a graph and Brouwer's conjecture.* Linear Algebra and its Applications 501 (2016), 376–389.
 - **[SOTA / Recent]** X. Chen. *Improved results on Brouwer's conjecture for sum of the Laplacian eigenvalues of a graph.* Linear Algebra and its Applications 557 (2018), 327–338.
 - **[Related]** F. Ashraf, G. R. Omidi and B. Tayfeh-Rezaie. *On the sum of signless Laplacian eigenvalues of a graph.* Linear Algebra and its Applications 438 (2013), 4539–4546.
-- **[Survey]** J. Rocha and V. Trevisan. *Bounding the sum of the largest Laplacian eigenvalues of graphs.* Discrete Applied Mathematics 170 (2014), 95–103.
+- **[Survey]** J. Rocha and V. Trevisan. *Bounding the sum of the largest Laplacian eigenvalues of graphs.* Discrete Applied Mathematics 170 (2014), 95–103. [DOI](https://doi.org/10.1016/j.dam.2014.01.023)
 
 ## 10. Worked Example / Concrete Special Case
 

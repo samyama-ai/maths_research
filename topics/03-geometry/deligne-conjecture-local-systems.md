@@ -4,10 +4,11 @@ title: "Deligne's Conjecture on the Semisimplicity of Local Systems"
 topic: 03-geometry
 status: partially-solved
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Deligne's Conjecture on the Semisimplicity of Local Systems
@@ -124,22 +125,22 @@ No mechanism currently converts a $\mathbb{Z}$-structure plus Hodge filtration i
 
 - **[Foundational]** P. Deligne. *Théorème de Lefschetz et critères de dégénérescence de suites spectrales.* Publ. Math. IHÉS 35 (1968), 259–278.
 - **[Foundational]** P. Deligne. *Théorie de Hodge II.* Publ. Math. IHÉS 40 (1971), 5–57.
-- **[Foundational]** P. Deligne. *La conjecture de Weil II.* Publ. Math. IHÉS 52 (1980), 137–252. (Conjecture 1.2.10; Théorème 3.4.1.)
+- **[Foundational]** P. Deligne. *La conjecture de Weil II.* Publ. Math. IHÉS 52 (1980), 137–252. (Conjecture 1.2.10; Théorème 3.4.1.). [DOI](https://doi.org/10.1007/bf02684780)
 - **[Foundational]** P. Deligne. *Un théorème de finitude pour la monodromie.* In *Discrete Groups in Geometry and Analysis*, Progr. Math. 67, Birkhäuser, 1987, 1–19.
 - **[Foundational]** A. Beĭlinson, J. Bernstein, P. Deligne. *Faisceaux pervers.* Astérisque 100, Soc. Math. France, 1982.
-- **[SOTA]** L. Lafforgue. *Chtoucas de Drinfeld et correspondance de Langlands.* Invent. Math. 147 (2002), 1–241.
+- **[SOTA]** L. Lafforgue. *Chtoucas de Drinfeld et correspondance de Langlands.* Invent. Math. 147 (2002), 1–241. [DOI](https://doi.org/10.1007/s002220100174)
 - **[SOTA]** P. Deligne. *Finitude de l'extension de $\mathbb{Q}$ engendrée par des traces de Frobenius, en caractéristique finie.* Moscow Math. J. 12 (2012), 497–514.
 - **[SOTA]** V. Drinfeld. *On a conjecture of Deligne.* Moscow Math. J. 12 (2012), 515–542.
-- **[SOTA]** T. Abe. *Langlands correspondence for isocrystals and the existence of crystalline companions for curves.* J. Amer. Math. Soc. 31 (2018), 921–1057.
-- **[SOTA]** T. Abe, H. Esnault. *A Lefschetz theorem for overconvergent isocrystals with Frobenius structure.* Ann. Sci. Éc. Norm. Supér. 52 (2019), 1243–1264.
+- **[SOTA]** T. Abe. *Langlands correspondence for isocrystals and the existence of crystalline companions for curves.* J. Amer. Math. Soc. 31 (2018), 921–1057. [DOI](https://doi.org/10.1090/jams/898)
+- **[SOTA]** T. Abe, H. Esnault. *A Lefschetz theorem for overconvergent isocrystals with Frobenius structure.* Ann. Sci. Éc. Norm. Supér. 52 (2019), 1243–1264. [DOI](https://doi.org/10.24033/asens.2408)
 - **[SOTA]** K. S. Kedlaya. *Étale and crystalline companions, I.* Épijournal de Géométrie Algébrique 6 (2022), Article 20.
-- **[SOTA]** H. Esnault, M. Groechenig. *Cohomologically rigid local systems and integrality.* Selecta Math. (N.S.) 24 (2018), 4279–4292.
-- **[SOTA]** H. Esnault, M. Groechenig. *Rigid connections and $F$-isocrystals.* Acta Math. 225 (2020), 103–158.
-- **[Foundational]** C. Simpson. *Higgs bundles and local systems.* Publ. Math. IHÉS 75 (1992), 5–95.
-- **[Foundational]** K. Corlette. *Flat $G$-bundles with canonical metrics.* J. Differential Geom. 28 (1988), 361–382.
+- **[SOTA]** H. Esnault, M. Groechenig. *Cohomologically rigid local systems and integrality.* Selecta Math. (N.S.) 24 (2018), 4279–4292. [DOI](https://doi.org/10.1007/s00029-018-0409-z)
+- **[SOTA]** H. Esnault, M. Groechenig. *Rigid connections and $F$-isocrystals.* Acta Math. 225 (2020), 103–158. [DOI](https://doi.org/10.4310/acta.2020.v225.n1.a2)
+- **[Foundational]** C. Simpson. *Higgs bundles and local systems.* Publ. Math. IHÉS 75 (1992), 5–95. [DOI](https://doi.org/10.1007/bf02699491)
+- **[Foundational]** K. Corlette. *Flat $G$-bundles with canonical metrics.* J. Differential Geom. 28 (1988), 361–382. [DOI](https://doi.org/10.4310/jdg/1214442469)
 - **[Survey]** N. Katz. *Rigid Local Systems.* Annals of Mathematics Studies 139, Princeton Univ. Press, 1996.
-- **[Survey]** H. Esnault. *Local Systems in Algebraic-Arithmetic Geometry.* Lecture Notes in Mathematics 2337, Springer, 2023.
-- **[Related]** K. Corlette, C. Simpson. *On the classification of rank-two representations of quasiprojective fundamental groups.* Compositio Math. 144 (2008), 1271–1331.
+- **[Survey]** H. Esnault. *Local Systems in Algebraic-Arithmetic Geometry.* Lecture Notes in Mathematics 2337, Springer, 2023. [DOI](https://doi.org/10.1007/978-3-031-40840-3)
+- **[Related]** K. Corlette, C. Simpson. *On the classification of rank-two representations of quasiprojective fundamental groups.* Compositio Math. 144 (2008), 1271–1331. [DOI](https://doi.org/10.1112/s0010437x08003618)
 
 ## 10. Worked Example / Concrete Special Case
 

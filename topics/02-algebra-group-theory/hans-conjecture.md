@@ -4,10 +4,11 @@ title: "Han's Conjecture"
 topic: 02-algebra-group-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Han's Conjecture
@@ -92,12 +93,14 @@ Everything proved so far falls into two buckets: (i) classes with an explicit mi
 
 Concretely, the missing step is a **lower bound on $\operatorname{hhd}$ from singularity**: produce, from the non-vanishing of the singularity category $D_{sg}(A)$, an infinite family of degrees $n$ with a nonzero Hochschild homology class. No mechanism currently converts "$A$ has a module of infinite projective dimension" into "$HH_n(A)\neq 0$ for infinitely many $n$". A plausible intermediate target is the associated graded algebra: show $\operatorname{gr} A \in \mathcal{H}$ implies $A \in \mathcal{H}$, which would immediately settle all algebras whose radical filtration has monomial associated graded — a very large class.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **CLMS extension programme** (Cibils, Montpellier; Lanzilotta, Montevideo; Marcos, São Paulo; Solotar, Buenos Aires). Continued development of Jacobi–Zariski nearly exact sequences to widen the class of extensions preserving $\mathcal{H}$, and to relative/Hochschild-homology of $B$-$A$ pairs. Recent work targets extensions where $A/B$ is only *filtered* projective *(frontier — verify)*.
 - **Singularity-category reformulations.** Attempts (Trondheim: Bergh; Bielefeld/Stuttgart schools) to phrase the conjecture as the non-vanishing of a stable or Tate version of Hochschild homology, using Keller's singular Hochschild cohomology and its $B_\infty$-structure.
 - **Quantum and Nakayama families.** Explicit computations for Brauer graph algebras, Nakayama algebras with arbitrary relations, and skew group algebras, each confirming the conjecture in new cases.
 - **Cyclic homology approach.** Since $\operatorname{gl.dim}A<\infty$ forces $HC_n(A)\cong HC_n(A/\operatorname{rad}A)$ in high degrees, some groups study whether the failure of this isomorphism can be forced directly, bypassing $HH_\bullet$ *(frontier — verify)*.
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Iusenko et al. (2025) on *Homological properties of extensions of algebras* ([DOI](https://doi.org/10.1007/s00209-025-03684-z)).
 
 ## 8. Future Work
 
@@ -120,8 +123,9 @@ Concretely, the missing step is a **lower bound on $\operatorname{hhd}$ from sin
 - **[SOTA / Recent]** Claude Cibils, Marcelo Lanzilotta, Eduardo N. Marcos, Andrea Solotar. *Jacobi–Zariski long nearly exact sequences for associative algebras.* Bulletin of the London Mathematical Society **53** (2021), 1636–1650. [DOI](https://doi.org/10.1112/blms.12516)
 - **[Technique]** Emil Sköldberg. *The Hochschild homology of truncated and quadratic monomial algebras.* Journal of the London Mathematical Society (2) **59** (1999), 246–256. [DOI](https://doi.org/10.1112/s0024610799007036)
 - **[Technique]** Bernhard Keller. *Invariance and localization for cyclic homology of DG algebras.* Journal of Pure and Applied Algebra **123** (1998), 223–273. [DOI](https://doi.org/10.1016/s0022-4049(96)00085-0)
-- **[Survey]** Jean-Louis Loday. *Cyclic Homology*, 2nd edition. Grundlehren der mathematischen Wissenschaften 301, Springer, 1998.
+- **[Survey]** Jean-Louis Loday. *Cyclic Homology*, 2nd edition. Grundlehren der mathematischen Wissenschaften 301, Springer, 1998. [DOI](https://doi.org/10.1007/978-3-662-11389-9)
 - **[Related]** Kiyoshi Igusa. *Notes on the no loops conjecture.* Journal of Pure and Applied Algebra **69** (1990), 161–176. [DOI](https://doi.org/10.1016/0022-4049(90)90040-o)
+- **[SOTA]** Kostiantyn Iusenko, John William MacQuarrie. *Homological properties of extensions of algebras.* 2025. — [DOI](https://doi.org/10.1007/s00209-025-03684-z)
 
 ## 10. Worked Example / Concrete Special Case
 

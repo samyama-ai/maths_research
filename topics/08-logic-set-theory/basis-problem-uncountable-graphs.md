@@ -4,10 +4,11 @@ title: "Todorcevic's Conjecture on Basis for Uncountable Graphs"
 topic: 08-logic-set-theory
 status: open
 first_added: 2026-09
-last_reviewed: 2026-09
-last_substantive_update: 2026-09
+last_reviewed: 2026-12
+last_substantive_update: 2026-12
 stale_since: ""
 provenance: synthesized
+refs_checked: 2026-12
 ---
 
 # Todorcevic's Conjecture on Basis for Uncountable Graphs
@@ -102,13 +103,15 @@ The precise gap has two edges.
 1. **Definability edge.** Between $\boldsymbol{\Sigma}^1_1$-open (ZFC theorem) and arbitrary (needs PFA); and between *open* $K_0$ and *Borel* or *arbitrary* $K_0$, where the axiom is outright false — Sierpiński's graph, whose colour classes are Borel-in-a-parameter given a well-order, has neither an uncountable clique nor a $\sigma$-independent decomposition. So the general basis question must be reformulated, not merely strengthened.
 2. **Cardinal edge.** OCA fixes $\mathfrak{b}$ at $\aleph_2$ but not $\mathfrak{c}$. Closing (C1) requires either a new application of the open-graph dichotomy to a structure of size $\aleph_3$, or a forcing iteration preserving OCA while blowing up $\mathfrak{c}$ — the latter is obstructed because all known OCA-preserving iterations are proper of length $\omega_2$ over a model of CH.
 
-## 7. Current Research (as of June 2026)
+## 7. Current Research (as of December 2026)
 
 - **Toronto / Paris (Todorcevic and collaborators).** Continued development of walks on ordinals and $\rho$-functions as the source of counterexamples; extension of basis theory from linear orders to trees and directed graphs.
 - **York University / Copenhagen (Farah, Vignati, McKenney).** $\mathrm{OCA}_\infty$ and "OCA lifting theorems" for quotient structures — the main engine behind rigidity of $\mathcal{P}(\omega)/\mathrm{fin}$, the Calkin algebra, and coronas. Farah's *Combinatorial Set Theory of C\*-algebras* (Springer, 2019) is the reference text.
 - **Cornell / Rutgers (Moore, and successors).** Structural analysis of Aronszajn trees and lines; the wqo programme as the strongest available surrogate for a basis.
 - **Descriptive-set-theoretic side.** Open-graph dichotomies for $\sigma$-ideals and for Borel graphs (Kechris–Solecki–Todorcevic $G_0$-dichotomy lineage), with active work on whether $G_0$-style dichotomies admit $\omega_1$-analogues. *(frontier — verify)*
 - **Status of (C1).** Still open; no announced solution as of mid-2026. *(frontier — verify)*
+
+- **OpenAlex co-citation frontier (2024–2026):** Recent work simultaneously citing multiple foundational references of this problem includes Guzmán et al. (2024) on *The P-ideal dichotomy, Martin’s axiom and entangled sets* ([DOI](https://doi.org/10.1007/s11856-024-2651-8)); and Cummings et al. (2024) on *On minimal non-σ-scattered linear orders* ([DOI](https://doi.org/10.1016/j.aim.2024.109540)).
 
 ## 8. Future Work
 
@@ -121,20 +124,22 @@ The precise gap has two edges.
 ## 9. Key References
 
 - **[Foundational]** W. Sierpiński. *Sur un problème de la théorie des relations.* Ann. Scuola Norm. Sup. Pisa (2) 2, 1933.
-- **[Foundational]** U. Abraham, M. Rubin, S. Shelah. *On the consistency of some partition theorems for continuous colorings, and the structure of $\aleph_1$-dense real order types.* Annals of Pure and Applied Logic 29, 1985, 123–206.
-- **[Foundational]** S. Todorcevic. *Partitioning pairs of countable ordinals.* Acta Mathematica 159, 1987, 261–294.
-- **[Foundational]** S. Todorcevic. *Partition Problems in Topology.* Contemporary Mathematics 84, American Mathematical Society, 1989.
-- **[Foundational]** A. Blass. *A partition theorem for perfect sets.* Proceedings of the AMS 82, 1981, 271–277.
-- **[SOTA]** Q. Feng. *Homogeneity for open partitions of pairs of reals.* Transactions of the AMS 339, 1993, 659–684.
+- **[Foundational]** U. Abraham, M. Rubin, S. Shelah. *On the consistency of some partition theorems for continuous colorings, and the structure of $\aleph_1$-dense real order types.* Annals of Pure and Applied Logic 29, 1985, 123–206. [DOI](https://doi.org/10.1016/0168-0072(84)90024-1)
+- **[Foundational]** S. Todorcevic. *Partitioning pairs of countable ordinals.* Acta Mathematica 159, 1987, 261–294. [DOI](https://doi.org/10.1007/bf02392561)
+- **[Foundational]** S. Todorcevic. *Partition Problems in Topology.* Contemporary Mathematics 84, American Mathematical Society, 1989. [DOI](https://doi.org/10.1090/conm/084)
+- **[Foundational]** A. Blass. *A partition theorem for perfect sets.* Proceedings of the AMS 82, 1981, 271–277. [DOI](https://doi.org/10.1090/s0002-9939-1981-0609665-0)
+- **[SOTA]** Q. Feng. *Homogeneity for open partitions of pairs of reals.* Transactions of the AMS 339, 1993, 659–684. [DOI](https://doi.org/10.1090/s0002-9947-1993-1113695-5)
 - **[SOTA]** B. Veličković. *OCA and automorphisms of $\mathcal{P}(\omega)/\mathrm{fin}$.* Topology and its Applications 49, 1993, 1–13.
-- **[SOTA]** J. T. Moore. *Open colorings, the continuum and the second uncountable cardinal.* Proceedings of the AMS 130, 2002, 2753–2759.
-- **[SOTA]** J. T. Moore. *A five element basis for the uncountable linear orders.* Annals of Mathematics 163, 2006, 669–688.
-- **[SOTA]** C. Martínez-Ranero. *Well-quasi-ordering Aronszajn lines.* Fundamenta Mathematicae 213, 2011, 197–211.
-- **[SOTA]** I. Farah. *All automorphisms of the Calkin algebra are inner.* Annals of Mathematics 173, 2011, 619–661.
-- **[Survey]** S. Todorcevic. *Basis problems in combinatorial set theory.* Documenta Mathematica, Extra Volume ICM 1998, Vol. II, 43–52.
-- **[Survey]** S. Todorcevic. *Walks on Ordinals and Their Characteristics.* Progress in Mathematics 263, Birkhäuser, 2007.
-- **[Survey]** S. Argyros, S. Todorcevic. *Ramsey Methods in Analysis.* Advanced Courses in Mathematics CRM Barcelona, Birkhäuser, 2005.
+- **[SOTA]** J. T. Moore. *Open colorings, the continuum and the second uncountable cardinal.* Proceedings of the AMS 130, 2002, 2753–2759. [DOI](https://doi.org/10.1090/s0002-9939-02-06376-1)
+- **[SOTA]** J. T. Moore. *A five element basis for the uncountable linear orders.* Annals of Mathematics 163, 2006, 669–688. [DOI](https://doi.org/10.4007/annals.2006.163.669)
+- **[SOTA]** C. Martínez-Ranero. *Well-quasi-ordering Aronszajn lines.* Fundamenta Mathematicae 213, 2011, 197–211. [DOI](https://doi.org/10.4064/fm213-3-1)
+- **[SOTA]** I. Farah. *All automorphisms of the Calkin algebra are inner.* Annals of Mathematics 173, 2011, 619–661. [DOI](https://doi.org/10.4007/annals.2011.173.2.1)
+- **[Survey]** S. Todorcevic. *Basis problems in combinatorial set theory.* Documenta Mathematica, Extra Volume ICM 1998, Vol. II, 43–52. [DOI](https://doi.org/10.4171/dms/1-2/4)
+- **[Survey]** S. Todorcevic. *Walks on Ordinals and Their Characteristics.* Progress in Mathematics 263, Birkhäuser, 2007. [DOI](https://doi.org/10.1007/978-3-7643-8529-3)
+- **[Survey]** S. Argyros, S. Todorcevic. *Ramsey Methods in Analysis.* Advanced Courses in Mathematics CRM Barcelona, Birkhäuser, 2005. [DOI](https://doi.org/10.1007/3-7643-7360-1)
 - **[Survey]** I. Farah. *Combinatorial Set Theory of C\*-algebras.* Springer Monographs in Mathematics, 2019.
+- **[SOTA]** Osvaldo Guzmán, Stevo B. Todorčević. *The P-ideal dichotomy, Martin’s axiom and entangled sets.* 2024. — [DOI](https://doi.org/10.1007/s11856-024-2651-8)
+- **[SOTA]** James Cummings, Todd Eisworth, Justin Tatch Moore. *On minimal non-σ-scattered linear orders.* 2024. — [DOI](https://doi.org/10.1016/j.aim.2024.109540)
 
 ## 10. Worked Example / Concrete Special Case
 
